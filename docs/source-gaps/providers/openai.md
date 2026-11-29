@@ -12,7 +12,7 @@
 
 无该类记录。
 
-## 入口有读取记录，但本条模型无字段证明（70 条）
+## 入口有读取记录，但本条模型无字段证明（66 条）
 
 | 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
 | --- | --- | --- | --- |
@@ -39,11 +39,7 @@
 | [`gpt-5.2-pro`](../../model-sources/providers/openai/models/gpt-5.2-pro.md) | [`compute/model-specs/openai.json`](../../../compute/model-specs/openai.json) | `id`、`spec.contextWindow`、`spec.defaultTemperature`、`spec.maxOutputTokens`、`spec.supportsReasoning` | [openai-models](../../model-sources/providers/openai/SOURCES.md#openai-models)：fetched |
 | [`gpt-5.2`](../../model-sources/providers/openai/models/gpt-5.2.md) | [`compute/providers/openai.json`](../../../compute/providers/openai.json) | `contextWindow`、`inputPrice`、`maxOutputTokens`、`modelName`、`outputPrice` | [openai-models](../../model-sources/providers/openai/SOURCES.md#openai-models)：fetched |
 | [`gpt-5.2`](../../model-sources/providers/openai/models/gpt-5.2.md) | [`compute/model-specs/openai.json`](../../../compute/model-specs/openai.json) | `id`、`spec.contextWindow`、`spec.defaultTemperature`、`spec.maxOutputTokens`、`spec.supportsReasoning` | [openai-models](../../model-sources/providers/openai/SOURCES.md#openai-models)：fetched |
-| [`gpt-5.3-codex-spark`](../../model-sources/providers/openai/models/gpt-5.3-codex-spark.md) | [`compute/providers/openai-codex.json`](../../../compute/providers/openai-codex.json) | `contextWindow`、`modelName` | [openai-models](../../model-sources/providers/openai/SOURCES.md#openai-models)：fetched |
 | [`gpt-5.3-codex-spark`](../../model-sources/providers/openai/models/gpt-5.3-codex-spark.md) | [`compute/model-specs/openai.json`](../../../compute/model-specs/openai.json) | `id`、`spec.contextWindow` | [openai-models](../../model-sources/providers/openai/SOURCES.md#openai-models)：fetched |
-| [`gpt-5.4-mini`](../../model-sources/providers/openai/models/gpt-5.4-mini.md) | [`compute/providers/openai-codex.json`](../../../compute/providers/openai-codex.json) | `contextWindow`、`maxOutputTokens`、`modelName` | [openai-models](../../model-sources/providers/openai/SOURCES.md#openai-models)：fetched |
-| [`gpt-5.4`](../../model-sources/providers/openai/models/gpt-5.4.md) | [`compute/providers/openai-codex.json`](../../../compute/providers/openai-codex.json) | `contextWindow`、`maxOutputTokens`、`modelName` | [openai-models](../../model-sources/providers/openai/SOURCES.md#openai-models)：fetched |
-| [`gpt-5.5`](../../model-sources/providers/openai/models/gpt-5.5.md) | [`compute/providers/openai-codex.json`](../../../compute/providers/openai-codex.json) | `contextWindow`、`maxOutputTokens`、`modelName` | [openai-models](../../model-sources/providers/openai/SOURCES.md#openai-models)：fetched |
 | [`gpt-5.6-luna-pro`](../../model-sources/providers/openai/models/gpt-5.6-luna-pro.md) | [`compute/model-specs/openai.json`](../../../compute/model-specs/openai.json) | `id`、`spec.contextWindow`、`spec.maxOutputTokens`、`spec.supportsReasoning` | [openai-models](../../model-sources/providers/openai/SOURCES.md#openai-models)：fetched |
 | [`gpt-5.6-luna`](../../model-sources/providers/openai/models/gpt-5.6-luna.md) | [`compute/providers/openai-codex.json`](../../../compute/providers/openai-codex.json) | `contextWindow`、`extra.reasoning.defaultEffort`、`extra.reasoning.supportedEfforts`、`maxOutputTokens`、`modelName` | [openai-models](../../model-sources/providers/openai/SOURCES.md#openai-models)：fetched |
 | [`gpt-5.6-luna`](../../model-sources/providers/openai/models/gpt-5.6-luna.md) | [`compute/model-specs/openai.json`](../../../compute/model-specs/openai.json) | `id`、`spec.contextWindow`、`spec.maxOutputTokens`、`spec.supportsReasoning` | [openai-models](../../model-sources/providers/openai/SOURCES.md#openai-models)：fetched |

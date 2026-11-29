@@ -1,9 +1,9 @@
 {
   "specs": 311,
   "accesses": 40,
-  "models": 373,
+  "models": 369,
   "bindings": {
-    "exact": 334,
+    "exact": 330,
     "access-local": 31,
     "dynamic": 8
   },
@@ -1714,67 +1714,6 @@
       "value": 272000,
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/openai-codex.json#gpt-5.6-luna",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-openai-codex-plan-001",
-      "apiModelId": "gpt-5.5",
-      "field": "contextWindow",
-      "value": 272000,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openai-codex.json#gpt-5.5",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-openai-codex-plan-001",
-      "apiModelId": "gpt-5.5",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "code",
-        "vision",
-        "long_context",
-        "tool_use",
-        "agent"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openai-codex.json#gpt-5.5",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-openai-codex-plan-001",
-      "apiModelId": "gpt-5.4",
-      "field": "contextWindow",
-      "value": 272000,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openai-codex.json#gpt-5.4",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-openai-codex-plan-001",
-      "apiModelId": "gpt-5.4",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "code",
-        "vision",
-        "long_context",
-        "tool_use",
-        "agent"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openai-codex.json#gpt-5.4",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-openai-codex-plan-001",
-      "apiModelId": "gpt-5.4-mini",
-      "field": "contextWindow",
-      "value": 272000,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openai-codex.json#gpt-5.4-mini",
       "verification": "inherited-not-reverified"
     },
     {

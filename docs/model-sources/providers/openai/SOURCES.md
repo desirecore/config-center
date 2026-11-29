@@ -249,6 +249,12 @@ Work/Codex 独立记录：Sol 默认上下文 500000，Astra 默认 272000；官
 - 读取日期：2026-11-18；状态：`fetched`；最终地址：https://learn.chatgpt.com/docs/agent-configuration/speed.md。
 - 适用范围：Work/Codex 6.2 Fast/Ultrafast可用性与额外额度，Ultra编排与Ultrafast服务速度是不同功能。
 
+### openai-codex-retirements-20261130
+
+- 入口：[openai-codex-retirements-20261130](https://learn.chatgpt.com/docs/models)。
+- 读取日期：2026-11-30。原入口 developers.openai.com/codex/models 跳转至 learn.chatgpt.com/docs/models，已核对退役段正文。
+- 适用范围：ChatGPT 登录的 Codex。GPT-5.4 和 GPT-5.4 mini 于 2026-08-31 退出此接入，GPT-5.3-Codex-Spark 于 2026-09-14 退出，GPT-5.5 于 2026-10-14 19:00 UTC 退出。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -256,6 +262,16 @@ Work/Codex 独立记录：Sol 默认上下文 500000，Astra 默认 272000；官
   "supplier": "openai",
   "checkedAt": "2026-10-03",
   "sources": [
+    {
+      "id": "openai-codex-retirements-20261130",
+      "url": "https://learn.chatgpt.com/docs/models",
+      "kind": "official-doc",
+      "scope": "使用 ChatGPT 登录的 Codex 官方模型目录及退役说明",
+      "retrieval": "fetched",
+      "checkedAt": "2026-11-30",
+      "contentSha256": "2ca411d02af5e803e25d60eedcac752c7a6153c2c6dffafdbd854aff61f4277c",
+      "resolvedUrl": "https://learn.chatgpt.com/docs/models"
+    },
     {
       "id": "openai-models",
       "url": "https://developers.openai.com/api/docs/models",

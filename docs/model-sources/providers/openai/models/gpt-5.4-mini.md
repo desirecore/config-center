@@ -7,7 +7,7 @@
 
 ## 适用接入面
 
-- [compute/providers/openai-codex.json](../access/providers--openai-codex.md)
+- [ChatGPT 登录的 Codex（已退役）](../access/providers--openai-codex.md)
 - [compute/providers/openai.json](../access/providers--openai.md)
 - [compute/model-specs/openai.json](../access/model-specs--openai.md)
 
@@ -19,9 +19,8 @@
 
 [查看配置](../../../../../compute/providers/openai-codex.json) · [接入面说明](../access/providers--openai-codex.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+OpenAI 已于 2026-08-31 停止通过 ChatGPT 登录的 Codex 提供此模型。下方是退役前配置快照，参数仍属当时待核实范围。参见[订阅模型退役记录](../SOURCES.md#openai-codex-retirements-20261130)。
 
-<!-- source-details: {"config":"compute/providers/openai-codex.json","id":"gpt-5.4-mini"} -->
 ```json
 {
   "contextWindow": 272000,
@@ -40,13 +39,6 @@
   ]
 }
 ```
-<!-- source-details:end -->
-
-<!-- source-config: compute/providers/openai-codex.json -->
-
-| 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
-| --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5.4-mini` | 272000 / 128000 | USD：未声明 / 未声明 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `021e6f647c868b9c5385aad2a8de08e14c3bc2b900fd2664e3af4b41ee8af386` |
 
 ### compute/providers/openai.json
 

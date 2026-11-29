@@ -19809,7 +19809,11 @@
         "tombstones": [
           "gpt-5.3-codex",
           "gpt-5.2-codex",
-          "gpt-5.1-codex-mini"
+          "gpt-5.1-codex-mini",
+          "gpt-5.4",
+          "gpt-5.4-mini",
+          "gpt-5.3-codex-spark",
+          "gpt-5.5"
         ]
       },
       "models": [
@@ -20190,147 +20194,6 @@
             },
             "recordedExtra": {},
             "sourceRecord": "compute/providers/openai-codex.json#gpt-5.6-luna"
-          }
-        },
-        {
-          "apiModelId": "gpt-5.5",
-          "modelRef": "openai:gpt-5.5",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "contextWindow": {
-              "value": 272000,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openai-codex.json#gpt-5.5",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "code",
-                "vision",
-                "long_context",
-                "tool_use",
-                "agent"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openai-codex.json#gpt-5.5",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "GPT-5.5",
-              "description": "ChatGPT 订阅额度计费，上一代旗舰模型，272K 上下文",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/openai-codex.json#gpt-5.5"
-          }
-        },
-        {
-          "apiModelId": "gpt-5.4",
-          "modelRef": "openai:gpt-5.4",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "contextWindow": {
-              "value": 272000,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openai-codex.json#gpt-5.4",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "code",
-                "vision",
-                "long_context",
-                "tool_use",
-                "agent"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openai-codex.json#gpt-5.4",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "GPT-5.4",
-              "description": "ChatGPT 订阅额度计费，高阶通用模型，272K 上下文",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/openai-codex.json#gpt-5.4"
-          }
-        },
-        {
-          "apiModelId": "gpt-5.4-mini",
-          "modelRef": "openai:gpt-5.4-mini",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "contextWindow": {
-              "value": 272000,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openai-codex.json#gpt-5.4-mini",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "GPT-5.4 Mini",
-              "description": "ChatGPT 订阅额度计费，轻量高性价比模型，是 gpt-5.1-codex-mini 的官方迁移目标，272K 上下文",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/openai-codex.json#gpt-5.4-mini"
-          }
-        },
-        {
-          "apiModelId": "gpt-5.3-codex-spark",
-          "modelRef": "openai:gpt-5.3-codex-spark",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "GPT-5.3 Codex Spark（Pro 专属）",
-              "description": "ChatGPT Pro 订阅专属研究预览模型，面向实时编程迭代优化，>1000 tok/s，纯文本，128K 上下文",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/openai-codex.json#gpt-5.3-codex-spark"
           }
         },
         {
@@ -34305,5 +34168,5 @@
     "authority": "catalog/v2/catalog.json",
     "verification": "migration-preserves-existing-evidence"
   },
-  "digest": "8cf93fb0b7f5ee02fc675307173ee13d35dfa13848742963bc13a4086a41d6e3"
+  "digest": "f8d943503292ea54589c437b93ea1cab41680eef4f65cff11f28cbee01aca07d"
 }
