@@ -16,7 +16,7 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/openai-codex.json -->
-<!-- source-config-fingerprint: e9be93466eef34a6ad0c41421b15bb7e59476a7b74594a262187ba8114912484 -->
+<!-- source-config-fingerprint: ed09cb0c2f6efbad39226f0d935710739fd27570dac7fd37f93539c886943536 -->
 
 ## 关联模型
 
@@ -34,10 +34,10 @@
 - [`gpt-5.6-sol`](../models/gpt-5.6-sol.md)
 - [`gpt-5.6-terra`](../models/gpt-5.6-terra.md)
 - [`gpt-5.6-luna`](../models/gpt-5.6-luna.md)
-- [`gpt-5.5`](../models/gpt-5.5.md)
-- [`gpt-5.4`](../models/gpt-5.4.md)
-- [`gpt-5.4-mini`](../models/gpt-5.4-mini.md)
-- [`gpt-5.3-codex-spark`](../models/gpt-5.3-codex-spark.md)
+
+## 已退出订阅目录的模型
+
+根据 OpenAI 公布的 ChatGPT 登录范围，将 GPT-5.4、GPT-5.4 mini、GPT-5.3-Codex-Spark 和 GPT-5.5 加入此接入的退役名单。导入预置更新时会移除旧的预置模型。2026-11-30，Windows 上的真实订阅请求确认 GPT-5.4 被上游拒绝，GPT-6.1 Sol 可通过原生 Responses 执行工具调用并接收结果。参见[官网退役记录](../SOURCES.md#openai-codex-retirements-20261130)。
 
 ## 更新前检查
 
