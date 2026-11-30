@@ -10,6 +10,7 @@ export const OFFICIAL_HOSTS = {
   anthropic: ['platform.claude.com', 'docs.claude.com', 'code.claude.com', 'anthropic.com', 'www.anthropic.com'],
   'github-copilot': ['docs.github.com', 'github.com'],
   deepseek: ['api-docs.deepseek.com'],
+  desirecore: ['docs.desirecore.com'],
   alibaba: ['help.aliyun.com', 'www.alibabacloud.com'],
   volcengine: ['docs.volcengine.com', 'www.volcengine.com'],
   moonshot: ['platform.kimi.com', 'platform.kimi.ai', 'www.kimi.com', 'platform.moonshot.cn', 'platform.moonshot.ai'],

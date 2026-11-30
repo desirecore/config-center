@@ -6,12 +6,12 @@
 
 - 未登记官方入口：**0 条**。
 - 未取得可读官网证据：**86 条**。
-- 入口有读取记录，但本条模型无字段证明：**180 条**。
+- 入口有读取记录，但本条模型无字段证明：**181 条**。
 - 仅确认 ID，参数来源未登记：**206 条**。
 - 已有部分参数证明，仍需区分未证明字段：**207 条**。
 - 历史身份/参数不证明当前可用性：**1 条**。
 
-总计 680 条：前四类需要补证；partial 类逐条列出已有数据中尚未登记证明的关键字段，不能全部当作数据已核；historical 另列。
+总计 681 条：前四类需要补证；partial 类逐条列出已有数据中尚未登记证明的关键字段，不能全部当作数据已核；historical 另列。
 
 | 供应商清单 | 未登记入口 | 入口不可读 | 无字段证明 | 仅 ID | 参数部分已核 | 历史 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21,6 +21,7 @@
 | [baidu](providers/baidu.md) | 0 | 0 | 5 | 13 | 2 | 0 |
 | [cohere](providers/cohere.md) | 0 | 0 | 0 | 9 | 8 | 0 |
 | [deepseek](providers/deepseek.md) | 0 | 0 | 3 | 5 | 4 | 0 |
+| [desirecore](providers/desirecore.md) | 0 | 0 | 1 | 0 | 0 | 0 |
 | [github-copilot](providers/github-copilot.md) | 0 | 0 | 0 | 0 | 0 | 0 |
 | [google](providers/google.md) | 0 | 0 | 2 | 8 | 29 | 0 |
 | [infini](providers/infini.md) | 0 | 1 | 0 | 0 | 0 | 0 |
