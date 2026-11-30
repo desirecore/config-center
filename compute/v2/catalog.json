@@ -11543,6 +11543,59 @@
       }
     },
     {
+      "modelRef": "desirecore:desirecore-flash",
+      "identity": {
+        "vendor": "desirecore",
+        "canonicalModelId": "desirecore-flash"
+      },
+      "facts": {
+        "contextWindow": 1050000,
+        "maxInputTokens": 922000,
+        "maxOutputTokens": 128000,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "tool_use",
+          "long_context"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "desirecore-flash，面向日常编程、写作与智能体任务的多模态推理模型",
+        "constraints": {
+          "thinkingOnly": true,
+          "samplingParametersDeprecated": true
+        }
+      },
+      "routing": {
+        "tier": "balanced",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultMode": "auto"
+        }
+      },
+      "lifecycle": {
+        "status": "unknown"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "sourceFile": "compute/model-specs/desirecore.json"
+      }
+    },
+    {
       "modelRef": "openai:gpt-6.2-astra",
       "identity": {
         "vendor": "openai",
@@ -34168,5 +34221,5 @@
     "authority": "catalog/v2/catalog.json",
     "verification": "migration-preserves-existing-evidence"
   },
-  "digest": "f8d943503292ea54589c437b93ea1cab41680eef4f65cff11f28cbee01aca07d"
+  "digest": "44ae57c281b6f79d05235561937a042e2041d3e202b77876f21974ad9cc12ab5"
 }
