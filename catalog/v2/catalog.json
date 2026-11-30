@@ -17681,6 +17681,83 @@
       }
     },
     {
+      "modelRef": "desirecore:desirecore-flash",
+      "identity": {
+        "vendor": "desirecore",
+        "canonicalModelId": "desirecore-flash"
+      },
+      "facts": {
+        "contextWindow": 1050000,
+        "maxInputTokens": 922000,
+        "maxOutputTokens": 128000,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "tool_use",
+          "long_context"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "desirecore-flash，面向日常编程、写作与智能体任务的多模态推理模型",
+        "constraints": {
+          "thinkingOnly": true,
+          "samplingParametersDeprecated": true
+        }
+      },
+      "routing": {
+        "tier": "balanced",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultMode": "auto"
+        }
+      },
+      "lifecycle": {
+        "status": "unknown"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "projection": {
+          "specKeys": [
+            "contextWindow",
+            "maxOutputTokens",
+            "capabilities",
+            "serviceType",
+            "supportsReasoning",
+            "description",
+            "extra"
+          ],
+          "extraKeys": [
+            "thinkingOnly",
+            "samplingParametersDeprecated"
+          ]
+        },
+        "sourceFile": "compute/model-specs/desirecore.json",
+        "legacyIdentity": {
+          "displayName": "desirecore-flash",
+          "family": "desirecore-flash",
+          "match": {
+            "exact": [
+              "desirecore-flash"
+            ]
+          }
+        }
+      }
+    },
+    {
       "modelRef": "openai:gpt-6.2-astra",
       "identity": {
         "vendor": "openai",
@@ -46513,6 +46590,9 @@
       },
       "deepseek.json": {
         "description": "DeepSeek 系列模型规格。参数来源：config-center compute/providers/deepseek.json。"
+      },
+      "desirecore.json": {
+        "description": "DesireCore 云端模型共享规格，用于匹配云端下发的精确模型 ID。"
       },
       "google.json": {
         "description": "Google Gemini 系列模型规格。参数来源：config-center compute/providers/google.json。"

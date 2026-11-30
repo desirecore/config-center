@@ -42,6 +42,7 @@ providers/<supplier>/
 | [百度千帆](providers/baidu/README.md) | 14 | 3 |
 | [Cohere](providers/cohere/README.md) | 10 | 2 |
 | [DeepSeek](providers/deepseek/README.md) | 8 | 2 |
+| [DesireCore](providers/desirecore/README.md) | 1 | 1 |
 | [GitHub Copilot](providers/github-copilot/README.md) | 0 | 1 |
 | [Google Gemini](providers/google/README.md) | 26 | 2 |
 | [无问芯穹](providers/infini/README.md) | 1 | 1 |
