@@ -24,6 +24,13 @@
     "kimi-latest",
     "kimi-thinking-preview"
   ],
+  "wireCompat": {
+    "compat": {
+      "supportsDeveloperRole": false,
+      "supportsReasoningEffort": false,
+      "kimiThinking": true
+    }
+  },
   "models": [
     {
       "modelName": "kimi-k3.1-pro-highspeed",
