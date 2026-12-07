@@ -16,12 +16,6 @@
   "tombstones": [
     "spark-x"
   ],
-  "wireCompat": {
-    "compat": {
-      "supportsDeveloperRole": false,
-      "supportsReasoningEffort": false
-    }
-  },
   "models": [
     {
       "modelName": "4.0Ultra",
