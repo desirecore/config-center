@@ -18,12 +18,6 @@
     "tts",
     "asr"
   ],
-  "wireCompat": {
-    "compat": {
-      "supportsDeveloperRole": false,
-      "supportsReasoningEffort": false
-    }
-  },
   "models": [
     {
       "modelName": "mimo-v2.6-pro",

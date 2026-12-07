@@ -12,9 +12,6 @@
   "services": [
     "chat"
   ],
-  "wireCompat": {
-    "thinkingDialect": "generic"
-  },
   "models": [
     {
       "modelName": "llama3.1:70b",

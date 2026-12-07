@@ -61,6 +61,8 @@ PR #1 曾把 reasoning 模型的 `defaultTemperature` / `defaultTopP` 写为 `nu
 3. 等大部分用户升级
 4. 再更新本仓库的 frozen schema 和数据
 
+`schemas/frozen-baseline.json` 锁定每份 Schema 的 SHA-256，`npm run validate` 第一步检查它（runtime 发布依赖这一步通过）。更新 frozen schema 时同时更新基线的 `sha256`、`baselineClientVersion` 与 `verifiedBy`，写明实际用哪个客户端版本核对过。
+
 否则老客户端会因未知字段校验失败死锁。
 
 ### 智能路由的模型规格边界

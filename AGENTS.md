@@ -28,7 +28,9 @@
 | 变更类型 | 风险 | 规则 |
 | --- | --- | --- |
 | **已知字段扩 enum 值**（如 `credentialSource` 加新值） | **毒丸**：老客户端把「已知字段的非法枚举值」判为结构性错误。pre-#1021（≤10.0.82）客户端会整份拒绝合并 → 停收所有预设更新；新装用户 compute.json 建不出来 | 必须先发布并**铺开**支持该值的客户端版本，再推送数据（v68/v69 事故教训，见 desirecore #1016/#1021） |
-| **新增可选字段** | 安全：已铺开韧性（#848/#1021）的客户端把它当未知字段（读时内存剥离、写时原样保留） | 先在 desirecore 主仓 `computeProviderSchema` 声明该字段（否则新客户端也读不到），再更新本仓 schema，最后推数据 |
+| **新增可选字段** | **同样是毒丸**：本地 compute.json 合并会剥离未知字段，但配置中心运行数据的准入（desirecore `sync/config-center-runtime-domain.ts`）按客户端当时的 `computeProviderSchema` 严格校验根 V1 记录，多一个键就整份拒收、停在旧版本（desirecore#7154：批次 144 的 `wireCompat` 让 ≤10.0.218 拒收） | 先在 desirecore 主仓 `computeProviderSchema` 声明该字段并发布，等 `schemas/frozen-baseline.json#baselineClientVersion` 推进到已包含该字段的版本后，再更新本仓 schema、基线与数据 |
+
+**冻结 Schema 门禁**：`schemas/*.schema.json` 的字节由 `schemas/frozen-baseline.json` 登记的 SHA-256 锁定，`npm run validate`（runtime 发布的前置检查）第一步运行 `scripts/check-frozen-schemas.mjs`。修改任何 Schema 都要在同一 PR 更新基线：用 `baselineClientVersion` 及更早仍受支持版本的客户端 Schema 实际校验新数据，在 `verifiedBy` 写明核对方式。不要只为让检查通过而改哈希。需要随客户端新版本下发的新信息，放在旧客户端不严格校验的位置，或等最早受支持版本已接受后再放。
 
 **requiredClientVersion 强制规约**：
 

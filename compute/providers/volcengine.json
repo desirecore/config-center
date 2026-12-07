@@ -21,12 +21,6 @@
     "image_gen",
     "video_gen"
   ],
-  "wireCompat": {
-    "compat": {
-      "supportsDeveloperRole": false,
-      "supportsReasoningEffort": false
-    }
-  },
   "models": [
     {
       "modelName": "doubao-seed-evolving",

@@ -13,12 +13,6 @@
     "chat",
     "reasoning"
   ],
-  "wireCompat": {
-    "compat": {
-      "supportsDeveloperRole": false,
-      "supportsReasoningEffort": false
-    }
-  },
   "models": [
     {
       "modelName": "hunyuan-2.0-thinking-20251109",

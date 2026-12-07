@@ -12,12 +12,6 @@
   "services": [
     "chat"
   ],
-  "wireCompat": {
-    "compat": {
-      "supportsDeveloperRole": false,
-      "supportsReasoningEffort": false
-    }
-  },
   "models": [
     {
       "modelName": "Baichuan-M3-Plus",

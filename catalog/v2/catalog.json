@@ -19458,15 +19458,7 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/baichuan.json",
-        "v1Connection": {
-          "wireCompat": {
-            "compat": {
-              "supportsDeveloperRole": false,
-              "supportsReasoningEffort": false
-            }
-          }
-        }
+        "sourceFile": "compute/providers/baichuan.json"
       }
     },
     {
@@ -19853,15 +19845,7 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/baidu.json",
-        "v1Connection": {
-          "wireCompat": {
-            "compat": {
-              "supportsDeveloperRole": false,
-              "supportsReasoningEffort": false
-            }
-          }
-        }
+        "sourceFile": "compute/providers/baidu.json"
       }
     },
     {
@@ -22819,16 +22803,7 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/dashscope.json",
-        "v1Connection": {
-          "wireCompat": {
-            "compat": {
-              "supportsDeveloperRole": false,
-              "supportsReasoningEffort": false,
-              "thinkingFormat": "qwen"
-            }
-          }
-        }
+        "sourceFile": "compute/providers/dashscope.json"
       }
     },
     {
@@ -23330,18 +23305,7 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/deepseek.json",
-        "v1Connection": {
-          "wireCompat": {
-            "compat": {
-              "supportsDeveloperRole": false,
-              "supportsReasoningEffort": false,
-              "thinkingFormat": "deepseek"
-            },
-            "thinkingDialect": "deepseek",
-            "reasoningContentReplay": true
-          }
-        }
+        "sourceFile": "compute/providers/deepseek.json"
       }
     },
     {
@@ -26499,15 +26463,7 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/minimax.json",
-        "v1Connection": {
-          "wireCompat": {
-            "compat": {
-              "supportsDeveloperRole": false,
-              "supportsReasoningEffort": false
-            }
-          }
-        }
+        "sourceFile": "compute/providers/minimax.json"
       }
     },
     {
@@ -28314,16 +28270,7 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/moonshot.json",
-        "v1Connection": {
-          "wireCompat": {
-            "compat": {
-              "supportsDeveloperRole": false,
-              "supportsReasoningEffort": false,
-              "kimiThinking": true
-            }
-          }
-        }
+        "sourceFile": "compute/providers/moonshot.json"
       }
     },
     {
@@ -28429,12 +28376,7 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/ollama.json",
-        "v1Connection": {
-          "wireCompat": {
-            "thinkingDialect": "generic"
-          }
-        }
+        "sourceFile": "compute/providers/ollama.json"
       }
     },
     {
@@ -36274,15 +36216,7 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/siliconflow.json",
-        "v1Connection": {
-          "wireCompat": {
-            "compat": {
-              "supportsDeveloperRole": false,
-              "supportsReasoningEffort": false
-            }
-          }
-        }
+        "sourceFile": "compute/providers/siliconflow.json"
       }
     },
     {
@@ -36838,15 +36772,7 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/tencent.json",
-        "v1Connection": {
-          "wireCompat": {
-            "compat": {
-              "supportsDeveloperRole": false,
-              "supportsReasoningEffort": false
-            }
-          }
-        }
+        "sourceFile": "compute/providers/tencent.json"
       }
     },
     {
@@ -38545,15 +38471,7 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/volcengine.json",
-        "v1Connection": {
-          "wireCompat": {
-            "compat": {
-              "supportsDeveloperRole": false,
-              "supportsReasoningEffort": false
-            }
-          }
-        }
+        "sourceFile": "compute/providers/volcengine.json"
       }
     },
     {
@@ -39673,15 +39591,7 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/xiaomi.json",
-        "v1Connection": {
-          "wireCompat": {
-            "compat": {
-              "supportsDeveloperRole": false,
-              "supportsReasoningEffort": false
-            }
-          }
-        }
+        "sourceFile": "compute/providers/xiaomi.json"
       }
     },
     {
@@ -39793,15 +39703,7 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/xunfei-x2.json",
-        "v1Connection": {
-          "wireCompat": {
-            "compat": {
-              "supportsDeveloperRole": false,
-              "supportsReasoningEffort": false
-            }
-          }
-        }
+        "sourceFile": "compute/providers/xunfei-x2.json"
       }
     },
     {
@@ -39883,15 +39785,7 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/xunfei.json",
-        "v1Connection": {
-          "wireCompat": {
-            "compat": {
-              "supportsDeveloperRole": false,
-              "supportsReasoningEffort": false
-            }
-          }
-        }
+        "sourceFile": "compute/providers/xunfei.json"
       }
     },
     {
@@ -41428,15 +41322,7 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/zhipu.json",
-        "v1Connection": {
-          "wireCompat": {
-            "compat": {
-              "supportsDeveloperRole": false,
-              "supportsReasoningEffort": false
-            }
-          }
-        }
+        "sourceFile": "compute/providers/zhipu.json"
       }
     },
     {

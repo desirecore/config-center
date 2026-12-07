@@ -13,12 +13,6 @@
     "chat",
     "embedding"
   ],
-  "wireCompat": {
-    "compat": {
-      "supportsDeveloperRole": false,
-      "supportsReasoningEffort": false
-    }
-  },
   "models": [
     {
       "modelName": "Qwen/Qwen3-Coder-480B-A35B-Instruct",

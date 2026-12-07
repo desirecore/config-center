@@ -91,42 +91,6 @@
       "enum": ["codex-cli", "claude-oauth", "github-copilot"],
       "description": "凭证托管来源。codex-cli：密钥由客户端本地 Codex CLI 凭证检测器托管（读取 ~/.codex/auth.json 自动刷新写回，fresh token 同步 secrets.json）。claude-oauth：Claude 订阅接入，由客户端 claude-auth 检测器托管——首选复用本机 Claude Code 登录（Agent SDK 自读，不写不刷新），或应用内 OAuth / setup-token 兜底；模型调用经 compat-proxy 内 claude-agent-sdk 后端履约，不直连。github-copilot：GitHub Copilot 订阅接入，由客户端 copilot-auth 检测器托管——GitHub Device Flow 登录，长期 GitHub OAuth token 存 config/copilot-oauth.json，定期交换约 30 分钟有效的 Copilot session token 写入 secrets.json；模型调用携带 Copilot 协议 headers 直连交换响应 endpoints.api 指定域名，模型列表由客户端在登录后经 /models 动态发现（可用集合随订阅档位与组织策略变化，故预设 models 为空）。需 requiredClientVersion ≥ 引入此字段的客户端版本——老客户端不识别本字段，必须先发版铺开 compute.json 韧性（容忍未知字段）再推送本数据"
     },
-    "wireCompat": {
-      "type": "object",
-      "description": "OpenAI Chat Completions 接入面的厂商线上方言声明（desirecore ADR-409）。只对 apiFormat=openai-completions 的请求生效；客户端按 provider slug 采用，写了的字段优先于客户端种子表（packages/shared/src/compute/openai-wire-compat.json），没写的字段仍按种子表识别。同一 slug 写了声明的预置记录之间必须一致（没写的记录不表态），否则客户端忽略该 slug 的声明。取值一律开放、对象不限制额外键：客户端只解释这里登记的字段，不认识的值视同未写，新增字段与取值不会让旧客户端整份拒收。新增或修改声明时须与种子表在该 slug 的全部模型上取值一致，或在 PR 中登记行为变化。",
-      "properties": {
-        "compat": {
-          "type": "object",
-          "description": "本来源的 compat 覆盖，逐字段覆盖种子表命中规则的同名字段；没写的字段仍按种子表与基础字段（supportsStore=false、maxTokensField=max_tokens）。要取消种子表的某个字段，写出它的相反取值（如 kimiThinking=false、thinkingFormat=openai）。",
-          "properties": {
-            "supportsDeveloperRole": {
-              "type": "boolean",
-              "description": "思考模型的 system prompt 是否用 developer 角色发送。多数非 OpenAI 端点不接受 developer，应为 false。"
-            },
-            "supportsReasoningEffort": {
-              "type": "boolean",
-              "description": "是否接受顶层 reasoning_effort 参数。false 时不发送它（思考开关改由方言参数表达）。"
-            },
-            "thinkingFormat": {
-              "type": "string",
-              "description": "产出基础思考参数的格式（如 deepseek、qwen、openrouter、zai）。客户端不认识的值原样交给 pi-ai。"
-            },
-            "kimiThinking": {
-              "type": "boolean",
-              "description": "Moonshot Kimi 的 thinking:{type} 扩展；为 true 时关闭思考按 kimi 方言发送。"
-            }
-          }
-        },
-        "thinkingDialect": {
-          "type": "string",
-          "description": "本来源的思考参数方言（deepseek / qwen / qwen-chat-template / zai / glm / kimi / openrouter / generic）。写了它就不再按模型 ID 关键字推断，所以同一来源托管多家模型（如 DashScope 套餐上的 DeepSeek、GLM）时不要写；客户端不认识的值视同未写。"
-        },
-        "reasoningContentReplay": {
-          "type": "boolean",
-          "description": "历史 assistant 消息是否必须带 reasoning_content（DeepSeek 思考模型的要求）。写了它就不再按种子表推断，同样不适合托管多家模型的来源。"
-        }
-      }
-    },
     "codingPlan": {
       "type": "object",
       "description": "Coding Plan / Token Plan 专属配置（仅当 accessMode = coding-plan 或 token-plan 时有效）",

@@ -14,7 +14,7 @@
 
 2026-11-02 数据批次 136：MiniMax 六个 speech 规格声明 `minimax-t2a-http` 协议与预置音色，解除 8 条接入的未适配标记；规格与接入数量不变。
 
-`access.metadata.v1Connection` 放只进 V1 Provider 投影的连接字段：已发布客户端的 V2 连接 Schema 为 `additionalProperties: false`，未知键会让整份配置中心数据被拒收（`算力目录Schema不兼容当前客户端`）。目前有本地 Whisper 的 `credentialMode`，以及 OpenAI 接入面厂商线上方言声明 `wireCompat`（见下方数据批次 144）。编译产物删除这个键，等客户端 V2 Schema 接受并铺开后再移入 `connection`。
+`access.metadata.v1Connection` 放只进 V1 Provider 投影的连接字段：已发布客户端的 V2 连接 Schema 为 `additionalProperties: false`，未知键会让整份配置中心数据被拒收（`算力目录Schema不兼容当前客户端`）。目前只有本地 Whisper 的 `credentialMode`。编译产物删除这个键，等客户端 V2 Schema 接受并铺开后再移入 `connection`。
 
 metadata不消费。V1布局及历史未消费extra保存在canonical metadata，完整回投影；运行时产物删除布局信息。迁移不刷新官方核验日期、不提升proof等级。价格币种和原数值保持，复杂价阶/注释保留sourceKey和源单位；没有转换为零或统一按token收费。
 
@@ -36,6 +36,6 @@ metadata不消费。V1布局及历史未消费extra保存在canonical metadata�
 
 只编辑 `catalog/v2` 中相应事实、接入覆盖或计价，运行 `npm run catalog:compile` 同步根V1与V2产物；随后更新对应官方来源记录、规格索引缓存标记及发布manifest，运行全套校验。禁止改根Provider/Spec后通过重新import制造双写或提升证明等级。`catalog:check` 会拒绝根V1漂移；用户本地compute与秘密不在生成范围。
 
-2026-12-06 数据批次 144：为 14 条预置 Provider 写入 `wireCompat`（desirecore ADR-409、desirecore#7154），放在 `metadata.v1Connection`，只进根 V1 Provider 与 `compute/v2/compatibility` 投影，`compute/v2/catalog.json` 不变。取值与客户端种子表 `packages/shared/src/compute/openai-wire-compat.json` 在该 slug 的全部模型上一致：DeepSeek 声明 compat、`thinkingDialect` 与 `reasoningContentReplay`；DashScope、Moonshot、智谱、小米与保守收敛的七家（火山、百度、腾讯、讯飞两条、百川、硅基流动、MiniMax）只声明 compat；Ollama 只声明 `thinkingDialect: generic`。DashScope、火山、百度、腾讯等来源（含同 slug 套餐）托管 DeepSeek / GLM / Kimi 模型，种子表按模型 ID 识别方言与回填，按 slug 写死会改变这些组合，所以不写；OpenRouter 在种子表里没有 compat 规则、方言随模型而变，不写声明。套餐记录不参与客户端的声明登记，不写。
+2026-12-07 数据批次 145：撤回 144 写入的 `wireCompat`（desirecore#7154 回归）。V2 目录仍是 candidate，10.0.218 及更早的客户端回退到根 V1 Provider 记录，并按当时的 `computeProviderSchema`（`additionalProperties: false`）严格校验，多出的 `wireCompat` 会让整份运行数据被拒收。所以根 V1 记录、`compute/v2/compatibility` 投影与冻结 Schema `schemas/provider.schema.json` 都恢复到 143 的内容。这些声明与客户端种子表取值一致，撤回后 10.0.219 起的客户端回落到种子表，出站行为不变。根 V1 记录与冻结 Schema 不得新增字段，`npm run check:frozen-schemas` 会拦截。
 
 2026-11-30 数据批次 142：在 ChatGPT 登录的 Codex 接入移除 GPT-5.4、GPT-5.4 mini、GPT-5.3-Codex-Spark 和 GPT-5.5，并写入该接入的 tombstones。当前共 311 条规格、369 条接入。
