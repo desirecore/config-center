@@ -24,6 +24,12 @@
     "glm-z1-flashx",
     "glm-4-0520"
   ],
+  "wireCompat": {
+    "compat": {
+      "supportsDeveloperRole": false,
+      "supportsReasoningEffort": false
+    }
+  },
   "models": [
     {
       "modelName": "glm-5.3-flashx",

@@ -18,6 +18,15 @@
     "deepseek-chat",
     "deepseek-reasoner"
   ],
+  "wireCompat": {
+    "compat": {
+      "supportsDeveloperRole": false,
+      "supportsReasoningEffort": false,
+      "thinkingFormat": "deepseek"
+    },
+    "thinkingDialect": "deepseek",
+    "reasoningContentReplay": true
+  },
   "models": [
     {
       "modelName": "deepseek-flash",
