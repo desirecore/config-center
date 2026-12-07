@@ -34,6 +34,13 @@
     "qwen3-max-trans",
     "paraformer-v2"
   ],
+  "wireCompat": {
+    "compat": {
+      "supportsDeveloperRole": false,
+      "supportsReasoningEffort": false,
+      "thinkingFormat": "qwen"
+    }
+  },
   "models": [
     {
       "modelName": "qwen-image-3.0",

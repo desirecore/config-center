@@ -27,6 +27,12 @@
     "MiniMax-M2",
     "M2-her"
   ],
+  "wireCompat": {
+    "compat": {
+      "supportsDeveloperRole": false,
+      "supportsReasoningEffort": false
+    }
+  },
   "models": [
     {
       "modelName": "MiniMax-M3.1-Flash",

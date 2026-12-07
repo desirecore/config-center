@@ -13,6 +13,12 @@
     "chat",
     "reasoning"
   ],
+  "wireCompat": {
+    "compat": {
+      "supportsDeveloperRole": false,
+      "supportsReasoningEffort": false
+    }
+  },
   "models": [
     {
       "modelName": "ernie-5.0-thinking-latest",
