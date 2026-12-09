@@ -16,6 +16,22 @@ test('canonical projections reproduce each V1 field including missing fields and
  for(const [file,data]of Object.entries(projectV1(catalog))) assert.equal(stableJson(data),stableJson(JSON.parse(fs.readFileSync(path.join(root,file),'utf8'))),file);
 });
 test('compiler is deterministic and does not depend on provider files',()=>assert.equal(stableJson(compileCatalog(catalog)),stableJson(compileCatalog(structuredClone(catalog)))));
+test('media profiles survive the typed V2 projection while V1 remains frozen', () => {
+ const draft = structuredClone(catalog);
+ const image = {kind:'image', protocol:'minimax-image', protocolVersion:'1', modes:['text-to-image','image-to-image'], capabilities:{maxForwardedReferenceImages:1}};
+ const video = {kind:'video', protocol:'dashscope-video-async', protocolVersion:'1', modes:['text-to-video'], capabilities:{duration:{minimum:2,maximum:30,automaticValues:[-1]}}};
+ const miniMax = draft.accesses.find(a => a.id === 'provider-minimax-001');
+ const model = miniMax.models.find(m => m.apiModelId === 'image-01');
+ const wan = draft.specs.find(s => s.modelRef === 'wan:wan3.0-video');
+ model.request.constraints = {mediaGeneration:image};
+ wan.facts.constraints = {mediaGeneration:video};
+ const {output,projection} = compileCatalog(draft);
+ assert.deepEqual(output.accesses.find(a => a.id === miniMax.id).models.find(m => m.apiModelId === model.apiModelId).request.constraints.mediaGeneration, image);
+ assert.deepEqual(output.specs.find(s => s.modelRef === wan.modelRef).facts.constraints.mediaGeneration, video);
+ assert.deepEqual(projection, projectV1(catalog));
+ model.request.constraints.mediaGeneration = {...image, protocolVersion: 1};
+ assert.throws(() => compileCatalog(draft), /Invalid V2 schema/);
+});
 test('candidate and invalid versions fail closed while budget/output remain independent',()=>{
  assert.ok(resolveEffectiveModel(spec,model,{...options,publicationState:'candidate'}).blockedReasons.includes('catalog-not-published'));
  assert.ok(resolveEffectiveModel(spec,model,{...options,clientVersion:'garbage'}).blockedReasons.includes('invalid-client-version'));
