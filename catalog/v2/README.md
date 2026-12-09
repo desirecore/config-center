@@ -36,4 +36,6 @@ metadata不消费。V1布局及历史未消费extra保存在canonical metadata�
 
 只编辑 `catalog/v2` 中相应事实、接入覆盖或计价，运行 `npm run catalog:compile` 同步根V1与V2产物；随后更新对应官方来源记录、规格索引缓存标记及发布manifest，运行全套校验。禁止改根Provider/Spec后通过重新import制造双写或提升证明等级。`catalog:check` 会拒绝根V1漂移；用户本地compute与秘密不在生成范围。
 
+2026-12-07 数据批次 145：撤回 144 写入的 `wireCompat`（desirecore#7154 回归）。V2 目录仍是 candidate，10.0.218 及更早的客户端回退到根 V1 Provider 记录，并按当时的 `computeProviderSchema`（`additionalProperties: false`）严格校验，多出的 `wireCompat` 会让整份运行数据被拒收。所以根 V1 记录、`compute/v2/compatibility` 投影与冻结 Schema `schemas/provider.schema.json` 都恢复到 143 的内容。这些声明与客户端种子表取值一致，撤回后 10.0.219 起的客户端回落到种子表，出站行为不变。根 V1 记录与冻结 Schema 不得新增字段，`npm run check:frozen-schemas` 会拦截。
+
 2026-11-30 数据批次 142：在 ChatGPT 登录的 Codex 接入移除 GPT-5.4、GPT-5.4 mini、GPT-5.3-Codex-Spark 和 GPT-5.5，并写入该接入的 tombstones。当前共 311 条规格、369 条接入。

@@ -558,7 +558,7 @@
                   "claude-oauth",
                   "github-copilot"
                 ],
-                "description": "凭证托管来源。codex-cli：密钥由客户端本地 Codex CLI 凭证检测器托管（读取 ~/.codex/auth.json 自动刷新写回，fresh token 同步 secrets.json）。claude-oauth：Claude 订阅接入，由客户端 claude-auth 检测器托管——首选复用本机 Claude Code 登录（Agent SDK 自读，不写不刷新），或应用内 OAuth / setup-token 兜底；模型调用经 compat-proxy 内 claude-agent-sdk 后端履约，不直连。github-copilot：GitHub Copilot 订阅接入，由客户端 copilot-auth 检测器托管——GitHub Device Flow 登录，长期 GitHub OAuth token 存 config/copilot-oauth.json，定期交换约 30 分钟有效的 Copilot session token 写入 secrets.json；模型调用携带 Copilot 协议 headers 直连交换响应 endpoints.api 指定域名，模型列表由客户端在登录后经 /models 动态发现（可用集合随订阅档位与组织策略变化，故预设 models 为空）。需 requiredClientVersion ≥ 引入此字段的客户端版本——老客户端不识别本字段，必须先发版铺开 compute.json 韧性（容忍未知字段）再推送本数据"
+                "description": "凭证托管来源（旧内置检测器的标识，均已退役）。codex-cli、claude-oauth、github-copilot 原由客户端内置检测器托管，现已改由插件经 compute.providers 贡献点接入（ADR-376、ADR-378）：Codex CLI 与 GitHub Copilot 由随包插件提供，Claude 订阅由第三方插件提供，插件托管的 Provider 以 plugin:<providerId> 为来源，不经本目录声明。保留枚举只为让带这些值的已发布目录数据继续通过校验；新客户端读到这些来源时按退役处理（显示退役提示，由同名插件承接模型绑定），新目录数据不应再写入本字段"
               },
               "codingPlan": {
                 "type": "object",

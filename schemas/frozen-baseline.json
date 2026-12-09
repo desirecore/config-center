@@ -1,0 +1,19 @@
+{
+  "description": "冻结 Schema 基线。schemas/*.schema.json 是已发布客户端的兼容契约，scripts/check-frozen-schemas.mjs 要求文件字节与这里登记的 SHA-256 一致；npm run validate 失败时 runtime 不会发布。修改任何 Schema 前，先用 baselineClientVersion 及更早仍受支持版本的客户端 Schema 实际校验新数据，再更新对应 sha256 与 verifiedBy。",
+  "formatVersion": 1,
+  "baselineClientVersion": "10.0.218",
+  "verifiedBy": "2026-12-07（desirecore#7154）：用 desirecore v10.0.218 的 computeProviderSchema 校验数据批次 145 的 compute/providers 与 compute/coding-plans，全部通过；provider.schema.json 与批次 143 时的内容逐字节一致。 2026-12-09（Config Center #137）：以 v10.0.216、v10.0.217、v10.0.218 和 v10.0.220 的客户端 Schema 核对公开运行批次 145 和本 PR 的目录投影，29 项 Provider、11 项 Coding Plan 与现行 V2 候选目录均通过。合成的媒体 Profile 在 v10.0.216、v10.0.217 被拒绝，在 v10.0.218、v10.0.220 通过，仅用于核对版本边界。",
+  "schemas": {
+    "api-provider.schema.json": "5096cba2e9e3581f358a0dca3dd15e029fdc92dcce8c8fcec2414c6278f89724",
+    "catalog-v2.schema.json": "a71dffce73fa1eb0b39dd61baf32bb1e1f4213852d5b12f41bff188bbe9df3ee",
+    "manifest.schema.json": "8075e26e129817836b755f6024e3ab7ca4d0990b8ff4c54b02e7319ba934eb2f",
+    "model-spec.schema.json": "1169df90078451d0e7d68cd7a2a986923441f39909a0c6e0f2e8b530887c78ce",
+    "model-specs-index.schema.json": "728b350de9def0112e5b7db87397eaac6009d9f0f5c51dbfeeca5f881a0378eb",
+    "pricing.schema.json": "89d4c89e8de8bbe2fb31b134d45c320e554140341d94378d9995a498c63a57e0",
+    "provider.schema.json": "4251418bbba3959f1b1082afff29a9638f5367130dc2c4518f582412e88a10b3",
+    "providers-index.schema.json": "c388e2552be54bf07345e27d526eddd1febcb13618bb73aa99f49fdddb1eee6e",
+    "runtime-recommended.schema.json": "c0d65d4268a509ccf86499ab62e5bec199519bf3deafef1942bb73900799c329",
+    "runtime-versions-fallback.schema.json": "c0521477f1e51dccddb6b0c4815115daf58c8a2cbdafb2c353e868e717b19b18",
+    "service-map.schema.json": "6585df717424c5463c000d1ce76f7fd343fd6ae8504ffd43fc21593308df98dc"
+  }
+}
