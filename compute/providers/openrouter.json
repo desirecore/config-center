@@ -832,6 +832,150 @@
         "pricingNotes": "OpenRouter官方Models/Endpoints API 2026-11-18快照；Standard USD/token×1000000。长输入价阶按源字段min_prompt_tokens=272000记录于来源与非运行元数据，USD/M输入/输出/缓存读/写为16.0/60.0/0.8/20.0；阈值开闭以平台计费为准。OpenAI Fast/Ultrafast是独立Provider端点，token价分别为Standard的2倍/3倍；当前模型未固定该层级，不把它们混入Standard费率。其他工具计量项不并入token费率；不声称客户端已按长阶或缓存写入自动估算账单。 Pro为OpenRouter独立listing，官方文档明确可直接用该model slug选择Pro，无需客户端发送reasoning.mode；同token价但通常使用更多推理tokens，不代表新原厂模型ID。",
         "samplingParametersDeprecated": true
       }
+    },
+    {
+      "modelName": "openai/gpt-6.3-astra",
+      "displayName": "GPT-6.3 Astra",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "GPT-6.3 Astra，支持视觉和音频理解的长程推理模型",
+      "contextWindow": 1050000,
+      "maxOutputTokens": 128000,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context",
+        "code",
+        "audio_understanding"
+      ],
+      "inputPrice": 8,
+      "outputPrice": 40,
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        },
+        "thinkingOnly": true,
+        "samplingParametersDeprecated": true,
+        "cachedInputPrice": 0.4,
+        "pricingNotes": "OpenRouter Standard USD/百万 tokens。缓存写10；长输入阶从目录 min_prompt_tokens=272000 记录，输入16、输出60、缓存读0.80、缓存写20；Fast 使用独立端点费率。"
+      }
+    },
+    {
+      "modelName": "minimax/minimax-m4",
+      "displayName": "MiniMax M4",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "MiniMax M4，支持视觉理解和长上下文的旗舰推理模型",
+      "contextWindow": 1000000,
+      "maxOutputTokens": 524288,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context",
+        "code",
+        "video_understanding"
+      ],
+      "inputPrice": 0.8,
+      "outputPrice": 3.1,
+      "extra": {
+        "thinkingOnly": true,
+        "forcedToolChoiceUnsupported": true,
+        "cachedInputPrice": 0.05,
+        "pricingNotes": "OpenRouter MiniMax 端点挂牌价，USD/百万 tokens。"
+      }
+    },
+    {
+      "modelName": "z-ai/glm-5.4",
+      "displayName": "GLM-5.4",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "GLM-5.4，支持图像和视频理解的旗舰推理模型",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 131072,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context",
+        "code",
+        "video_understanding"
+      ],
+      "inputPrice": 1.4,
+      "outputPrice": 4.4,
+      "extra": {
+        "thinkingOnly": true,
+        "forcedToolChoiceUnsupported": true,
+        "cachedInputPrice": 0.26,
+        "pricingNotes": "OpenRouter Models 挂牌价，USD/百万 tokens；端点费率和上限可异。"
+      }
+    },
+    {
+      "modelName": "qwen/qwen4-35b-a3b",
+      "displayName": "Qwen4-35B-A3B",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "Qwen4-35B-A3B，支持文本、图像和视频输入的通义千问开源模型",
+      "contextWindow": 262144,
+      "maxOutputTokens": 32768,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context",
+        "code",
+        "video_understanding"
+      ],
+      "inputPrice": 0.024,
+      "outputPrice": 0.144,
+      "extra": {
+        "forcedToolChoiceUnsupported": true,
+        "cachedInputPrice": 0.0012,
+        "pricingNotes": "OpenRouter Models 挂牌价，USD/百万 tokens；价格随端点和量化选择变化。"
+      }
+    },
+    {
+      "modelName": "google/gemini-4-neon",
+      "displayName": "Gemini 4 Neon",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "Gemini 4 Neon，支持多模态输入及长程推理",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 65536,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context",
+        "code",
+        "video_understanding",
+        "audio_understanding"
+      ],
+      "inputPrice": 3,
+      "outputPrice": 15,
+      "extra": {
+        "thinkingOnly": true,
+        "samplingParametersDeprecated": true,
+        "cachedInputPrice": 0.15,
+        "pricingNotes": "OpenRouter Models 挂牌价，USD/百万 tokens。按普通端点的65536输出预算配置，Flex、Priority和托管长输出各按实际端点。"
+      }
     }
   ]
 }

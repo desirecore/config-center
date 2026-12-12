@@ -379,6 +379,38 @@
         }
       },
       "source": "preset"
+    },
+    {
+      "modelName": "gpt-6.3-astra",
+      "displayName": "GPT-6.3 Astra",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "GPT-6.3 Astra，ChatGPT 登录的 Codex 接入",
+      "contextWindow": 272000,
+      "maxOutputTokens": 128000,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context",
+        "code",
+        "audio_understanding"
+      ],
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        },
+        "thinkingOnly": true
+      },
+      "source": "preset"
     }
   ]
 }

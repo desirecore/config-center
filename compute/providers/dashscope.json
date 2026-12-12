@@ -975,6 +975,38 @@
       "source": "preset",
       "inputPrice": 10,
       "outputPrice": 30
+    },
+    {
+      "modelName": "qwen4-35b-a3b",
+      "displayName": "Qwen4-35B-A3B",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "Qwen4-35B-A3B，支持文本、图像和视频输入的通义千问开源模型",
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context",
+        "code",
+        "video_understanding"
+      ],
+      "inputPrice": 0.4,
+      "outputPrice": 2.4,
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "none",
+            "high"
+          ],
+          "defaultEffort": "high"
+        },
+        "cachedInputPrice": 0.02,
+        "pricingNotes": "百炼华北2（北京），CNY/百万 tokens。显式缓存写入5分钟0.5、1小时0.8、命中0.02。"
+      }
     }
   ]
 }

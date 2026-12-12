@@ -551,6 +551,41 @@
           "default": "enabled"
         }
       }
+    },
+    {
+      "modelName": "glm-5.4",
+      "displayName": "GLM-5.4",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "GLM-5.4，支持图像和视频理解的旗舰推理模型",
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context",
+        "code",
+        "video_understanding"
+      ],
+      "inputPrice": 8,
+      "outputPrice": 28,
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "low",
+            "high",
+            "max"
+          ],
+          "defaultEffort": "max"
+        },
+        "adaptiveThinking": true,
+        "thinkingOnly": true,
+        "cacheHitPrice": 2,
+        "pricingNotes": "智谱国内 API，CNY/百万 tokens；缓存存储限时免费。"
+      }
     }
   ]
 }

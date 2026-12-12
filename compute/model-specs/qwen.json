@@ -1315,6 +1315,49 @@
           "defaultMode": "auto"
         }
       }
+    },
+    {
+      "displayName": "Qwen4-35B-A3B",
+      "family": "qwen4-35b-a3b",
+      "match": {
+        "exact": [
+          "qwen4-35b-a3b",
+          "qwen/qwen4-35b-a3b"
+        ]
+      },
+      "id": "qwen4-35b-a3b",
+      "spec": {
+        "contextWindow": 1000000,
+        "maxOutputTokens": 256000,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "vision",
+          "tool_use",
+          "long_context",
+          "code",
+          "video_understanding"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "Qwen4-35B-A3B，支持文本、图像和视频输入的通义千问开源模型"
+      },
+      "routing": {
+        "tier": "balanced",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "off",
+            "high"
+          ],
+          "defaultMode": "high"
+        }
+      }
     }
   ]
 }

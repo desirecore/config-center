@@ -501,6 +501,54 @@
           "defaultMode": "max"
         }
       }
+    },
+    {
+      "displayName": "GLM-5.4",
+      "family": "glm-5.4",
+      "match": {
+        "exact": [
+          "glm-5.4",
+          "z-ai/glm-5.4"
+        ]
+      },
+      "id": "glm-5.4",
+      "spec": {
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "vision",
+          "tool_use",
+          "long_context",
+          "code",
+          "video_understanding"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "GLM-5.4，支持图像和视频理解的旗舰推理模型",
+        "extra": {
+          "adaptiveThinking": true,
+          "thinkingOnly": true
+        }
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "high",
+            "max"
+          ],
+          "defaultMode": "max"
+        }
+      }
     }
   ]
 }
