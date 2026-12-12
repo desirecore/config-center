@@ -255,6 +255,32 @@ Work/Codex 独立记录：Sol 默认上下文 500000，Astra 默认 272000；官
 - 读取日期：2026-11-30。原入口 developers.openai.com/codex/models 跳转至 learn.chatgpt.com/docs/models，已核对退役段正文。
 - 适用范围：ChatGPT 登录的 Codex。GPT-5.4 和 GPT-5.4 mini 于 2026-08-31 退出此接入，GPT-5.3-Codex-Spark 于 2026-09-14 退出，GPT-5.5 于 2026-10-14 19:00 UTC 退出。
 
+## 2026-12-12 增量核查
+
+### openai-astra63-20261212
+
+- 入口：[openai-astra63-20261212](https://developers.openai.com/api/docs/models/gpt-6.3-astra.md)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://developers.openai.com/api/docs/models/gpt-6.3-astra.md。
+- 适用范围：原厂 API 精确 ID、模态、独立限制、固定推理档位与 Standard 计价。
+
+### openai-astra63-migration-20261212
+
+- 入口：[openai-astra63-migration-20261212](https://developers.openai.com/api/docs/guides/latest-model/gpt-6.3-astra.md)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://developers.openai.com/api/docs/guides/latest-model/gpt-6.3-astra.md。
+- 适用范围：Responses 迁移、Persistent 与固定档位、Pro 和 Ultrafast 的可用范围。
+
+### openai-codex63-20261212
+
+- 入口：[openai-codex63-20261212](https://learn.chatgpt.com/docs/models.md)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://learn.chatgpt.com/docs/models.md。
+- 适用范围：ChatGPT 登录的 Codex 型号与默认上下文，账号、CLI 和套餐权限有条件。
+
+### openai-api-retirements-20261212
+
+- 入口：[openai-api-retirements-20261212](https://developers.openai.com/api/docs/deprecations.md)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://developers.openai.com/api/docs/deprecations.md。
+- 适用范围：OpenAI API 六个基础 ID 与六个日期快照的 2026-12-11 停服表。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -651,6 +677,46 @@ Work/Codex 独立记录：Sol 默认上下文 500000，Astra 默认 272000；官
       "checkedAt": "2026-11-18",
       "contentSha256": "ea46b8409f45d012b23bf385f7f515e4c99785ccb852ce4b000dd26eb3d623ce",
       "resolvedUrl": "https://learn.chatgpt.com/docs/agent-configuration/speed.md"
+    },
+    {
+      "id": "openai-astra63-20261212",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
+      "kind": "official-doc",
+      "scope": "原厂 API 精确 ID、模态、独立限制、固定推理档位与 Standard 计价。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "7589e60720ede6414e2bd41992c65ad3dcaffd1eb187bd08d5818e5c9ae832eb",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md"
+    },
+    {
+      "id": "openai-astra63-migration-20261212",
+      "url": "https://developers.openai.com/api/docs/guides/latest-model/gpt-6.3-astra.md",
+      "kind": "official-doc",
+      "scope": "Responses 迁移、Persistent 与固定档位、Pro 和 Ultrafast 的可用范围。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "a48c75fc37493033c36fad902bbbaf249e618638607bf10e95785b25bd9df709",
+      "resolvedUrl": "https://developers.openai.com/api/docs/guides/latest-model/gpt-6.3-astra.md"
+    },
+    {
+      "id": "openai-codex63-20261212",
+      "url": "https://learn.chatgpt.com/docs/models.md",
+      "kind": "official-doc",
+      "scope": "ChatGPT 登录的 Codex 型号与默认上下文，账号、CLI 和套餐权限有条件。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "06a26a7b5cceb379316b3acee52f7df074326d3f08fcd14a4846bf29803ddf19",
+      "resolvedUrl": "https://learn.chatgpt.com/docs/models.md"
+    },
+    {
+      "id": "openai-api-retirements-20261212",
+      "url": "https://developers.openai.com/api/docs/deprecations.md",
+      "kind": "official-doc",
+      "scope": "OpenAI API 六个基础 ID 与六个日期快照的 2026-12-11 停服表。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "bd6a30aac0a8baed79aaeebe4d941fc73c938455a6a3008614e1de47fd322541",
+      "resolvedUrl": "https://developers.openai.com/api/docs/deprecations.md"
     }
   ]
 }

@@ -26,7 +26,19 @@
   "tombstones": [
     "dall-e-3",
     "gpt-4o-realtime",
-    "gpt-4o-realtime-preview"
+    "gpt-4o-realtime-preview",
+    "gpt-5",
+    "gpt-5-2025-08-07",
+    "gpt-5-mini",
+    "gpt-5-mini-2025-08-07",
+    "gpt-5-nano",
+    "gpt-5-nano-2025-08-07",
+    "gpt-5-pro",
+    "gpt-5-pro-2025-10-06",
+    "o3",
+    "o3-2025-04-16",
+    "o3-pro",
+    "o3-pro-2025-06-10"
   ],
   "models": [
     {
@@ -699,95 +711,6 @@
       "extra": {}
     },
     {
-      "modelName": "gpt-5",
-      "displayName": "GPT-5",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "OpenAI GPT-5 新一代旗舰模型，统一所有模型能力",
-      "contextWindow": 400000,
-      "maxOutputTokens": 128000,
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "vision",
-        "long_context",
-        "tool_use"
-      ],
-      "inputPrice": 1.25,
-      "outputPrice": 10,
-      "extra": {
-        "serverSideWebSearch": {
-          "enabled": true,
-          "dialect": "openai-responses",
-          "fallbackPriority": 7,
-          "toolType": "web_search",
-          "searchRequestPriceUsd": 0.01
-        }
-      }
-    },
-    {
-      "modelName": "gpt-5-pro",
-      "displayName": "GPT-5 Pro",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "OpenAI GPT-5 Pro 专业版高性能推理模型",
-      "contextWindow": 400000,
-      "maxOutputTokens": 272000,
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "vision",
-        "long_context",
-        "tool_use"
-      ],
-      "inputPrice": 15,
-      "outputPrice": 120,
-      "extra": {}
-    },
-    {
-      "modelName": "gpt-5-mini",
-      "displayName": "GPT-5-mini",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "高性价比模型，适合日常对话，400K 上下文",
-      "contextWindow": 400000,
-      "maxOutputTokens": 128000,
-      "capabilities": [
-        "chat",
-        "fast",
-        "tool_use",
-        "code",
-        "vision"
-      ],
-      "inputPrice": 0.25,
-      "outputPrice": 2,
-      "extra": {}
-    },
-    {
-      "modelName": "gpt-5-nano",
-      "displayName": "GPT-5-nano",
-      "serviceType": [
-        "fast"
-      ],
-      "description": "极速响应模型，适合简单任务，400K 上下文",
-      "contextWindow": 400000,
-      "maxOutputTokens": 128000,
-      "capabilities": [
-        "chat",
-        "code",
-        "fast",
-        "tool_use"
-      ],
-      "inputPrice": 0.05,
-      "outputPrice": 0.4,
-      "extra": {}
-    },
-    {
       "modelName": "gpt-4.1",
       "displayName": "GPT-4.1",
       "serviceType": [
@@ -1050,47 +973,6 @@
       }
     },
     {
-      "modelName": "o3",
-      "displayName": "o3",
-      "serviceType": [
-        "responses"
-      ],
-      "description": "OpenAI o3 推理模型，200K 上下文，支持工具调用",
-      "contextWindow": 200000,
-      "maxOutputTokens": 100000,
-      "capabilities": [
-        "reasoning",
-        "deep_thinking",
-        "code",
-        "math",
-        "science",
-        "tool_use"
-      ],
-      "inputPrice": 2,
-      "outputPrice": 8,
-      "extra": {}
-    },
-    {
-      "modelName": "o3-pro",
-      "displayName": "o3-pro",
-      "serviceType": [
-        "responses"
-      ],
-      "description": "OpenAI o3-pro 高级推理模型，200K 上下文",
-      "contextWindow": 200000,
-      "maxOutputTokens": 100000,
-      "capabilities": [
-        "reasoning",
-        "deep_thinking",
-        "code",
-        "math",
-        "science"
-      ],
-      "inputPrice": 20,
-      "outputPrice": 80,
-      "extra": {}
-    },
-    {
       "modelName": "o3-mini",
       "displayName": "o3-mini",
       "serviceType": [
@@ -1209,6 +1091,44 @@
         "samplingParametersDeprecated": true,
         "cachedInputPrice": 0.4,
         "pricingNotes": "USD/百万 tokens，Standard短上下文：输入8、输出40、缓存读0.4、30分钟缓存写10、12小时缓存写20。原页272K按十进制1000换算为272000；输入>272000时整次请求输入/缓存费率×2、输出×1.5；Fast同窗口×2，Batch×0.5。Ultrafast截至2027-02-28为Standard×3，2027-03-01起×6（Pacific time）。缓存写非叠加收费。默认缓存沿用上游隐式设置；不宣称旧24h retention、12h/显式缓存、Pro mode或Ultrafast已适配。"
+      }
+    },
+    {
+      "modelName": "gpt-6.3-astra",
+      "displayName": "GPT-6.3 Astra",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "GPT-6.3 Astra，支持视觉和音频理解的长程推理模型",
+      "contextWindow": 1050000,
+      "maxOutputTokens": 128000,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context",
+        "code",
+        "audio_understanding"
+      ],
+      "inputPrice": 8,
+      "outputPrice": 40,
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        },
+        "responsesOnly": true,
+        "apiFormatOverride": "openai-responses",
+        "thinkingOnly": true,
+        "samplingParametersDeprecated": true,
+        "cachedInputPrice": 0.4,
+        "pricingNotes": "OpenAI Standard USD/百万 tokens。输入≤272000：8/40、缓存读0.40、30分钟写10、12小时写20；超过272000时整次请求输入16、输出60、缓存读0.80、30分钟写20、12小时写40。Batch为Standard的0.5倍，Fast为2倍。"
       }
     }
   ]

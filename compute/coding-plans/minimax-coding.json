@@ -225,6 +225,42 @@
         "instrumental"
       ],
       "source": "preset"
+    },
+    {
+      "modelName": "MiniMax-M4",
+      "displayName": "MiniMax M4",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "MiniMax M4，国内 M Plan 订阅接入",
+      "contextWindow": 1000000,
+      "maxOutputTokens": 131072,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context",
+        "code",
+        "video_understanding"
+      ],
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultEffort": "max"
+        },
+        "adaptiveThinking": true,
+        "thinkingOnly": true,
+        "samplingParametersDeprecated": true,
+        "forcedToolChoiceUnsupported": true
+      },
+      "source": "preset"
     }
   ]
 }

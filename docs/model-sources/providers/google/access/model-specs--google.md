@@ -17,6 +17,13 @@
 
 ## 关联模型
 
+- [`gemini-4-neon`](../models/gemini-4-neon.md)
+- [`gemini-nano-banana-3`](../models/gemini-nano-banana-3.md)
+- [`gemini-transcribe-1`](../models/gemini-transcribe-1.md)
+- [`gemini-transcribe-live-1`](../models/gemini-transcribe-live-1.md)
+- [`gemini-4-live`](../models/gemini-4-live.md)
+- [`gemini-4-live-translate`](../models/gemini-4-live-translate.md)
+
 - [`gemini-nano-banana-2.1`](../models/gemini-nano-banana-2.1.md)
 
 - [`gemini-omni-1.2-flash`](../models/gemini-omni-1.2-flash.md)

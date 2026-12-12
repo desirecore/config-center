@@ -192,6 +192,38 @@
         "multilingual"
       ],
       "source": "preset"
+    },
+    {
+      "modelName": "glm-5.4",
+      "displayName": "GLM-5.4",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "GLM-5.4，Z.AI 国际 GLM Coding Plan 接入",
+      "contextWindow": 512000,
+      "maxOutputTokens": 128000,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context",
+        "code",
+        "video_understanding"
+      ],
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "low",
+            "high",
+            "max"
+          ],
+          "defaultEffort": "max"
+        },
+        "adaptiveThinking": true,
+        "thinkingOnly": true
+      },
+      "source": "preset"
     }
   ]
 }

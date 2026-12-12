@@ -2,7 +2,7 @@
 
 [更新前核查清单](../../AGENTS.md) · [维护规则](MAINTENANCE.md) · [模板](TEMPLATE.md)
 
-最新实际重新检索、字段候选与临时复核表说明见 [2026-10-04 来源重检](../source-rechecks/2026-10-04/README.md)。原核验状态保留，采纳后逐字段回写。
+全量重检、字段候选与临时复核表的历史记录见 [2026-10-04 来源重检](../source-rechecks/2026-10-04/README.md)。原核验状态保留，采纳后逐字段回写。
 
 本目录按供应商、官网证据、单模型、单接入面分层记录。索引不承载全部参数表；模型差异和核验状态在对应文件中维护。
 
@@ -32,11 +32,15 @@ providers/<supplier>/
 
 数据批次 141 新增 GPT-6.2 Sol、Astra 两条规格及 API、订阅、OpenRouter 八条接入。原厂与订阅窗口分别记录，Pro 仅为平台模式，新增条目保持手动选择；完整边界见[本轮核查](../source-rechecks/2026-11-18/README.md)。此前日期和历史计数保留。
 
+## 2026-12-12 模型批次
+
+预设批次 146 增加 10 个共享规格、13 条接入，移除 6 条停服的 OpenAI API 预置及 2 条已转发的 Google API 旧预置，并更新 Gemini 4 Carbon 和 Argon 的原厂费率。五款媒体型号仅登记规格。完整范围见[核查记录](../source-rechecks/2026-12-12/README.md)。
+
 ## 供应商导航
 
 | 供应商 | 模型文件 | 接入面文件 |
 | --- | ---: | ---: |
-| [阿里云百炼 / Qwen / Wan / HappyHorse](providers/alibaba/README.md) | 68 | 6 |
+| [阿里云百炼 / Qwen / Wan / HappyHorse](providers/alibaba/README.md) | 69 | 6 |
 | [Anthropic](providers/anthropic/README.md) | 13 | 3 |
 | [百川](providers/baichuan/README.md) | 4 | 2 |
 | [百度千帆](providers/baidu/README.md) | 14 | 3 |
@@ -44,17 +48,17 @@ providers/<supplier>/
 | [DeepSeek](providers/deepseek/README.md) | 8 | 2 |
 | [DesireCore](providers/desirecore/README.md) | 1 | 1 |
 | [GitHub Copilot](providers/github-copilot/README.md) | 0 | 1 |
-| [Google Gemini](providers/google/README.md) | 26 | 2 |
+| [Google Gemini](providers/google/README.md) | 32 | 2 |
 | [无问芯穹](providers/infini/README.md) | 1 | 1 |
 | [可灵](providers/kling/README.md) | 6 | 2 |
 | [快手 StreamLake Coding](providers/kwai/README.md) | 1 | 1 |
-| [MiniMax](providers/minimax/README.md) | 30 | 3 |
+| [MiniMax](providers/minimax/README.md) | 32 | 3 |
 | [Mistral](providers/mistral/README.md) | 6 | 2 |
 | [月之暗面 Kimi](providers/moonshot/README.md) | 14 | 3 |
 | [摩尔线程](providers/moorethread/README.md) | 1 | 1 |
 | [Ollama](providers/ollama/README.md) | 1 | 1 |
-| [OpenAI](providers/openai/README.md) | 56 | 4 |
-| [OpenRouter](providers/openrouter/README.md) | 32 | 1 |
+| [OpenAI](providers/openai/README.md) | 57 | 4 |
+| [OpenRouter](providers/openrouter/README.md) | 37 | 1 |
 | [Perplexity](providers/perplexity/README.md) | 3 | 2 |
 | [硅基流动](providers/siliconflow/README.md) | 3 | 1 |
 | [Stability AI](providers/stability/README.md) | 2 | 2 |
@@ -64,7 +68,7 @@ providers/<supplier>/
 | [xAI](providers/xai/README.md) | 7 | 2 |
 | [小米 MiMo](providers/xiaomi/README.md) | 15 | 2 |
 | [讯飞星火](providers/xunfei/README.md) | 2 | 2 |
-| [智谱](providers/zhipu/README.md) | 15 | 4 |
+| [智谱](providers/zhipu/README.md) | 16 | 4 |
 
 ## 阅读示例
 

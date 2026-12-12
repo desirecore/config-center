@@ -2558,6 +2558,13 @@
               "google/gemini-4-argon"
             ]
           }
+        },
+        "recordedFacts": {
+          "googleApiRedirect": {
+            "date": "2026-12-15",
+            "target": "gemini-4-carbon",
+            "source": "https://aistudio.google.com/docs/changelog.md"
+          }
         }
       }
     },
@@ -3397,6 +3404,13 @@
               "gemini-2.5-pro*"
             ]
           }
+        },
+        "recordedFacts": {
+          "googleApiRedirect": {
+            "date": "2026-12-01",
+            "target": "gemini-3.8-flash",
+            "source": "https://aistudio.google.com/docs/changelog.md"
+          }
         }
       }
     },
@@ -3449,6 +3463,13 @@
             "patterns": [
               "gemini-2.5-flash*"
             ]
+          }
+        },
+        "recordedFacts": {
+          "googleApiRedirect": {
+            "date": "2026-12-01",
+            "target": "gemini-3.5-flash-lite",
+            "source": "https://aistudio.google.com/docs/changelog.md"
           }
         }
       }
@@ -7961,7 +7982,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -7980,6 +8001,16 @@
         "legacyIdentity": {
           "displayName": "GPT-5",
           "family": "gpt-5"
+        },
+        "recordedFacts": {
+          "openaiApiShutdown": {
+            "date": "2026-12-11",
+            "apiIds": [
+              "gpt-5",
+              "gpt-5-2025-08-07"
+            ],
+            "source": "https://developers.openai.com/api/docs/deprecations.md"
+          }
         }
       }
     },
@@ -8007,7 +8038,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -8030,6 +8061,16 @@
             "patterns": [
               "gpt-5-mini*"
             ]
+          }
+        },
+        "recordedFacts": {
+          "openaiApiShutdown": {
+            "date": "2026-12-11",
+            "apiIds": [
+              "gpt-5-mini",
+              "gpt-5-mini-2025-08-07"
+            ],
+            "source": "https://developers.openai.com/api/docs/deprecations.md"
           }
         }
       }
@@ -8056,7 +8097,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -8078,6 +8119,16 @@
             "patterns": [
               "gpt-5-nano*"
             ]
+          }
+        },
+        "recordedFacts": {
+          "openaiApiShutdown": {
+            "date": "2026-12-11",
+            "apiIds": [
+              "gpt-5-nano",
+              "gpt-5-nano-2025-08-07"
+            ],
+            "source": "https://developers.openai.com/api/docs/deprecations.md"
           }
         }
       }
@@ -8243,7 +8294,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -8262,6 +8313,16 @@
         "legacyIdentity": {
           "displayName": "o3",
           "family": "o3"
+        },
+        "recordedFacts": {
+          "openaiApiShutdown": {
+            "date": "2026-12-11",
+            "apiIds": [
+              "o3",
+              "o3-2025-04-16"
+            ],
+            "source": "https://developers.openai.com/api/docs/deprecations.md"
+          }
         }
       }
     },
@@ -8446,7 +8507,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -8470,6 +8531,16 @@
             "exact": [
               "gpt-5-pro"
             ]
+          }
+        },
+        "recordedFacts": {
+          "openaiApiShutdown": {
+            "date": "2026-12-11",
+            "apiIds": [
+              "gpt-5-pro",
+              "gpt-5-pro-2025-10-06"
+            ],
+            "source": "https://developers.openai.com/api/docs/deprecations.md"
           }
         }
       }
@@ -8955,7 +9026,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -8979,6 +9050,16 @@
             "exact": [
               "o3-pro"
             ]
+          }
+        },
+        "recordedFacts": {
+          "openaiApiShutdown": {
+            "date": "2026-12-11",
+            "apiIds": [
+              "o3-pro",
+              "o3-pro-2025-06-10"
+            ],
+            "source": "https://developers.openai.com/api/docs/deprecations.md"
           }
         }
       }
@@ -17173,6 +17254,13 @@
               "google/gemini-omni-1.1-flash"
             ]
           }
+        },
+        "recordedFacts": {
+          "googleApiRedirect": {
+            "date": "2026-12-10",
+            "target": "gemini-omni-1.2-flash",
+            "source": "https://aistudio.google.com/docs/changelog.md"
+          }
         }
       }
     },
@@ -17587,7 +17675,14 @@
           "defaultReasoningEffort": "xhigh",
           "source": "https://help.aliyun.com/zh/model-studio/qwen4-max-preview"
         },
-        "identityBoundary": "精确预览规格防止客户端 stripped 匹配误吞正式版；无静态接入，不扩大正式版路由"
+        "identityBoundary": "精确预览规格防止客户端 stripped 匹配误吞正式版；无静态接入，不扩大正式版路由",
+        "recordedFacts": {
+          "tokenPlanRedirect": {
+            "effectiveAt": "2026-11-25T02:00:00Z",
+            "target": "qwen4-max",
+            "source": "https://help.aliyun.com/zh/model-studio/token-plan-product-updates"
+          }
+        }
       }
     },
     {
@@ -17844,6 +17939,646 @@
             "max"
           ],
           "fullEffortSupportNotAccountVerified": true
+        }
+      }
+    },
+    {
+      "modelRef": "openai:gpt-6.3-astra",
+      "identity": {
+        "vendor": "openai",
+        "canonicalModelId": "gpt-6.3-astra"
+      },
+      "facts": {
+        "contextWindow": 1050000,
+        "maxInputTokens": 922000,
+        "maxOutputTokens": 128000,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "vision",
+          "tool_use",
+          "long_context",
+          "code",
+          "audio_understanding"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "constraints": {
+          "thinkingOnly": true,
+          "samplingParametersDeprecated": true
+        },
+        "description": "GPT-6.3 Astra，支持视觉和音频理解的长程推理模型"
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultMode": "auto"
+        }
+      },
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "projection": {
+          "specKeys": [
+            "contextWindow",
+            "maxOutputTokens",
+            "capabilities",
+            "serviceType",
+            "supportsReasoning",
+            "description",
+            "extra"
+          ],
+          "extraKeys": [
+            "thinkingOnly",
+            "samplingParametersDeprecated"
+          ]
+        },
+        "sourceFile": "compute/model-specs/openai.json",
+        "legacyIdentity": {
+          "displayName": "GPT-6.3 Astra",
+          "family": "gpt-6.3-astra",
+          "match": {
+            "exact": [
+              "gpt-6.3-astra",
+              "openai/gpt-6.3-astra"
+            ]
+          }
+        },
+        "knownContract": {
+          "apiEffortDefault": null,
+          "persistentReasoningConfiguredByClient": false
+        }
+      }
+    },
+    {
+      "modelRef": "minimax:MiniMax-M4",
+      "identity": {
+        "vendor": "minimax",
+        "canonicalModelId": "MiniMax-M4"
+      },
+      "facts": {
+        "contextWindow": 1000000,
+        "maxOutputTokens": 262144,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "vision",
+          "tool_use",
+          "long_context",
+          "code",
+          "video_understanding"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "MiniMax M4，支持视觉理解和长上下文的旗舰推理模型",
+        "constraints": {
+          "thinkingOnly": true
+        }
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultMode": "max"
+        }
+      },
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "projection": {
+          "specKeys": [
+            "contextWindow",
+            "maxOutputTokens",
+            "capabilities",
+            "serviceType",
+            "supportsReasoning",
+            "description",
+            "extra"
+          ],
+          "extraKeys": [
+            "adaptiveThinking",
+            "thinkingOnly"
+          ]
+        },
+        "sourceFile": "compute/model-specs/minimax.json",
+        "legacyIdentity": {
+          "displayName": "MiniMax M4",
+          "family": "minimax-m4",
+          "match": {
+            "exact": [
+              "MiniMax-M4",
+              "minimax/minimax-m4"
+            ]
+          }
+        }
+      },
+      "protocolProfiles": [
+        {
+          "apiFormats": [
+            "anthropic-messages"
+          ],
+          "request": {
+            "adaptiveThinking": true
+          }
+        }
+      ]
+    },
+    {
+      "modelRef": "zhipu:glm-5.4",
+      "identity": {
+        "vendor": "zhipu",
+        "canonicalModelId": "glm-5.4"
+      },
+      "facts": {
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "vision",
+          "tool_use",
+          "long_context",
+          "code",
+          "video_understanding"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "GLM-5.4，支持图像和视频理解的旗舰推理模型",
+        "constraints": {
+          "thinkingOnly": true
+        }
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "high",
+            "max"
+          ],
+          "defaultMode": "max"
+        }
+      },
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "projection": {
+          "specKeys": [
+            "contextWindow",
+            "maxOutputTokens",
+            "capabilities",
+            "serviceType",
+            "supportsReasoning",
+            "description",
+            "extra"
+          ],
+          "extraKeys": [
+            "adaptiveThinking",
+            "thinkingOnly"
+          ]
+        },
+        "sourceFile": "compute/model-specs/zhipu.json",
+        "legacyIdentity": {
+          "displayName": "GLM-5.4",
+          "family": "glm-5.4",
+          "match": {
+            "exact": [
+              "glm-5.4",
+              "z-ai/glm-5.4"
+            ]
+          }
+        }
+      },
+      "protocolProfiles": [
+        {
+          "apiFormats": [
+            "anthropic-messages"
+          ],
+          "request": {
+            "adaptiveThinking": true
+          }
+        }
+      ]
+    },
+    {
+      "modelRef": "qwen:qwen4-35b-a3b",
+      "identity": {
+        "vendor": "qwen",
+        "canonicalModelId": "qwen4-35b-a3b"
+      },
+      "facts": {
+        "contextWindow": 1000000,
+        "maxInputTokens": 983000,
+        "maxOutputTokens": 256000,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "vision",
+          "tool_use",
+          "long_context",
+          "code",
+          "video_understanding"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "Qwen4-35B-A3B，支持文本、图像和视频输入的通义千问开源模型"
+      },
+      "routing": {
+        "tier": "balanced",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "off",
+            "high"
+          ],
+          "defaultMode": "high"
+        }
+      },
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "projection": {
+          "specKeys": [
+            "contextWindow",
+            "maxOutputTokens",
+            "capabilities",
+            "serviceType",
+            "supportsReasoning",
+            "description"
+          ],
+          "extraKeys": []
+        },
+        "sourceFile": "compute/model-specs/qwen.json",
+        "legacyIdentity": {
+          "displayName": "Qwen4-35B-A3B",
+          "family": "qwen4-35b-a3b",
+          "match": {
+            "exact": [
+              "qwen4-35b-a3b",
+              "qwen/qwen4-35b-a3b"
+            ]
+          }
+        },
+        "knownContract": {
+          "maxInputTokensByThinking": {
+            "enabled": 983000,
+            "disabled": 991000
+          },
+          "maxOutputTokensByThinking": {
+            "enabled": 256000,
+            "disabled": 128000
+          },
+          "maxThinkingTokens": 256000
+        }
+      }
+    },
+    {
+      "modelRef": "google:gemini-4-neon",
+      "identity": {
+        "vendor": "google",
+        "canonicalModelId": "gemini-4-neon"
+      },
+      "facts": {
+        "contextWindow": 1048576,
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "vision",
+          "tool_use",
+          "long_context",
+          "code",
+          "video_understanding",
+          "audio_understanding"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "Gemini 4 Neon，支持多模态输入及长程推理",
+        "constraints": {
+          "thinkingOnly": true,
+          "samplingParametersDeprecated": true
+        }
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "defaultMode": "high"
+        }
+      },
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "projection": {
+          "specKeys": [
+            "contextWindow",
+            "maxOutputTokens",
+            "capabilities",
+            "serviceType",
+            "supportsReasoning",
+            "description",
+            "extra"
+          ],
+          "extraKeys": [
+            "thinkingOnly",
+            "samplingParametersDeprecated"
+          ]
+        },
+        "sourceFile": "compute/model-specs/google.json",
+        "legacyIdentity": {
+          "displayName": "Gemini 4 Neon",
+          "family": "gemini-4-neon",
+          "match": {
+            "exact": [
+              "gemini-4-neon",
+              "google/gemini-4-neon"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "modelRef": "google:gemini-nano-banana-3",
+      "identity": {
+        "vendor": "google",
+        "canonicalModelId": "gemini-nano-banana-3"
+      },
+      "facts": {
+        "maxInputTokens": 131072,
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "image_generation",
+          "image_editing"
+        ],
+        "serviceType": [
+          "image_gen"
+        ],
+        "description": "文本、图像和视频输入，生成图像及文本；原生透明度与最高 8K 图像输出",
+        "supportsReasoning": true
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "projection": {
+          "specKeys": [
+            "maxOutputTokens",
+            "capabilities",
+            "serviceType",
+            "description",
+            "supportsReasoning"
+          ],
+          "extraKeys": []
+        },
+        "sourceFile": "compute/model-specs/google.json",
+        "legacyIdentity": {
+          "displayName": "Gemini Nano Banana 3",
+          "family": "gemini-nano-banana-3",
+          "match": {
+            "exact": [
+              "gemini-nano-banana-3"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "modelRef": "google:gemini-transcribe-1",
+      "identity": {
+        "vendor": "google",
+        "canonicalModelId": "gemini-transcribe-1"
+      },
+      "facts": {
+        "maxInputTokens": 1048576,
+        "maxOutputTokens": 262144,
+        "capabilities": [
+          "asr"
+        ],
+        "serviceType": [
+          "asr"
+        ],
+        "description": "最长 8 小时的音频转写，包含时间戳与说话人标注"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "projection": {
+          "specKeys": [
+            "maxOutputTokens",
+            "capabilities",
+            "serviceType",
+            "description"
+          ],
+          "extraKeys": []
+        },
+        "sourceFile": "compute/model-specs/google.json",
+        "legacyIdentity": {
+          "displayName": "Gemini Transcribe 1",
+          "family": "gemini-transcribe-1",
+          "match": {
+            "exact": [
+              "gemini-transcribe-1"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "modelRef": "google:gemini-transcribe-live-1",
+      "identity": {
+        "vendor": "google",
+        "canonicalModelId": "gemini-transcribe-live-1"
+      },
+      "facts": {
+        "maxInputTokens": 32768,
+        "maxOutputTokens": 8192,
+        "capabilities": [
+          "asr"
+        ],
+        "serviceType": [
+          "asr"
+        ],
+        "description": "实时 PCM 音频转写，输出中间与最终文本"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "projection": {
+          "specKeys": [
+            "maxOutputTokens",
+            "capabilities",
+            "serviceType",
+            "description"
+          ],
+          "extraKeys": []
+        },
+        "sourceFile": "compute/model-specs/google.json",
+        "legacyIdentity": {
+          "displayName": "Gemini Transcribe Live 1",
+          "family": "gemini-transcribe-live-1",
+          "match": {
+            "exact": [
+              "gemini-transcribe-live-1"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "modelRef": "google:gemini-4-live",
+      "identity": {
+        "vendor": "google",
+        "canonicalModelId": "gemini-4-live"
+      },
+      "facts": {
+        "maxInputTokens": 131072,
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "omni",
+          "vision",
+          "audio_understanding",
+          "video_understanding"
+        ],
+        "serviceType": [
+          "omni"
+        ],
+        "description": "Gemini Live API 原生实时双向会话，支持多模态输入、语音和文本输出",
+        "supportsReasoning": true
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "projection": {
+          "specKeys": [
+            "maxOutputTokens",
+            "capabilities",
+            "serviceType",
+            "description",
+            "supportsReasoning"
+          ],
+          "extraKeys": []
+        },
+        "sourceFile": "compute/model-specs/google.json",
+        "legacyIdentity": {
+          "displayName": "Gemini 4 Live",
+          "family": "gemini-4-live",
+          "match": {
+            "exact": [
+              "gemini-4-live"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "modelRef": "google:gemini-4-live-translate",
+      "identity": {
+        "vendor": "google",
+        "canonicalModelId": "gemini-4-live-translate"
+      },
+      "facts": {
+        "maxInputTokens": 16384,
+        "maxOutputTokens": 32768,
+        "capabilities": [
+          "translation"
+        ],
+        "serviceType": [
+          "translation"
+        ],
+        "description": "Gemini Live API 的实时语音翻译，输出译音及转写文本"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "projection": {
+          "specKeys": [
+            "maxOutputTokens",
+            "capabilities",
+            "serviceType",
+            "description"
+          ],
+          "extraKeys": []
+        },
+        "sourceFile": "compute/model-specs/google.json",
+        "legacyIdentity": {
+          "displayName": "Gemini 4 Live Translate",
+          "family": "gemini-4-live-translate",
+          "match": {
+            "exact": [
+              "gemini-4-live-translate"
+            ]
+          }
         }
       }
     }
@@ -22800,6 +23535,93 @@
             },
             "sourceRecord": "compute/providers/dashscope.json#qwen4-max"
           }
+        },
+        {
+          "apiModelId": "qwen4-35b-a3b",
+          "modelRef": "qwen:qwen4-35b-a3b",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {
+            "maxOutputTokens": {
+              "value": 128000,
+              "reason": "conservative-common-cap-across-thinking-modes-decimal-k",
+              "evidence": "https://help.aliyun.com/zh/model-studio/qwen4-35b-a3b",
+              "verification": "officially-verified-access-contract"
+            }
+          },
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "none",
+                "high"
+              ],
+              "defaultEffort": "high"
+            }
+          },
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 0.4,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 2.4,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.02,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "百炼华北2（北京），CNY/百万 tokens。显式缓存写入5分钟0.5、1小时0.8、命中0.02。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "Qwen4-35B-A3B",
+              "description": "Qwen4-35B-A3B，支持文本、图像和视频输入的通义千问开源模型"
+            },
+            "recordedExtra": {},
+            "projection": {
+              "modelKeys": [
+                "modelName",
+                "displayName",
+                "serviceType",
+                "description",
+                "contextWindow",
+                "maxOutputTokens",
+                "capabilities",
+                "inputPrice",
+                "outputPrice",
+                "extra"
+              ],
+              "extraKeys": [
+                "reasoning",
+                "cachedInputPrice",
+                "pricingNotes"
+              ]
+            },
+            "sourceRecord": "compute/providers/dashscope.json#qwen4-35b-a3b"
+          }
         }
       ],
       "metadata": {
@@ -23363,7 +24185,9 @@
           "embedding"
         ],
         "tombstones": [
-          "gemini-3.1-flash-lite-preview"
+          "gemini-3.1-flash-lite-preview",
+          "gemini-2.5-pro",
+          "gemini-2.5-flash"
         ]
       },
       "models": [
@@ -23398,7 +24222,7 @@
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 2,
+              "amount": 4,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
@@ -23406,7 +24230,7 @@
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 10,
+              "amount": 20,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
@@ -23414,14 +24238,14 @@
             },
             {
               "sourceKey": "extra.cachedInputPrice",
-              "amount": 0.1,
+              "amount": 0.2,
               "currency": "USD",
               "unit": "million-tokens",
               "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "Google Standard USD/百万 tokens：截至 2026-11-30 输入 2、输出 10、隐式缓存读 0.10；2026-12-01 起分别为 4、20、0.20。无免费层，不支持显式缓存。预置采用非流式 REST 的 32768 上限，流式单次可达 65536；未启用 long decode/Interactions 后台续传，不能把百万输出作为当前原生接入上限。",
+              "amount": "Gemini API Standard USD/百万 tokens，2026-12-01 生效。无免费层；当前仅隐式缓存。原生直连保守使用非流式 REST 32768 输出，不启用 long decode。Google 公告自 2026-12-15 转发至 Carbon 并按 Carbon 费率结算。",
               "currency": "USD",
               "unit": "annotation",
               "verification": "officially-verified-access-contract"
@@ -24203,132 +25027,6 @@
           }
         },
         {
-          "apiModelId": "gemini-2.5-pro",
-          "modelRef": "google:gemini-2.5-pro",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.95,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/google.json#gemini-2.5-pro",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 1.25,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 10,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Gemini 2.5 Pro",
-              "description": "Google Gemini 2.5 Pro，1,048,576 token 上下文，多模态"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
-                "extra"
-              ],
-              "extraKeys": []
-            },
-            "sourceRecord": "compute/providers/google.json#gemini-2.5-pro"
-          }
-        },
-        {
-          "apiModelId": "gemini-2.5-flash",
-          "modelRef": "google:gemini-2.5-flash",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.95,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/google.json#gemini-2.5-flash",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 0.3,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 2.5,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Gemini 2.5 Flash",
-              "description": "Google 高性价比模型，1,048,576 token 上下文，速度快"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
-                "extra"
-              ],
-              "extraKeys": []
-            },
-            "sourceRecord": "compute/providers/google.json#gemini-2.5-flash"
-          }
-        },
-        {
           "apiModelId": "text-embedding-005",
           "modelRef": "google:text-embedding-005",
           "binding": {
@@ -24488,7 +25186,7 @@
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 2,
+              "amount": 4,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
@@ -24496,7 +25194,7 @@
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 10,
+              "amount": 20,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
@@ -24504,14 +25202,14 @@
             },
             {
               "sourceKey": "extra.cachedInputPrice",
-              "amount": 0.1,
+              "amount": 0.2,
               "currency": "USD",
               "unit": "million-tokens",
               "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "Google Standard USD/百万 tokens：截至 2026-11-30 输入 2、输出 10、隐式缓存读 0.10；2026-12-01 起分别为 4、20、0.20。无免费层，不支持显式缓存。当前原生接入采用非流式 REST 32768；流式单次 65536，未适配 long decode。",
+              "amount": "Gemini API Standard USD/百万 tokens，2026-12-01 生效。无免费层；当前仅隐式缓存。原生直连保守使用非流式 REST 32768 输出，不启用 long decode。",
               "currency": "USD",
               "unit": "annotation",
               "verification": "officially-verified-access-contract"
@@ -24547,6 +25245,93 @@
               ]
             },
             "sourceRecord": "compute/providers/google.json#gemini-4-carbon"
+          }
+        },
+        {
+          "apiModelId": "gemini-4-neon",
+          "modelRef": "google:gemini-4-neon",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {},
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "low",
+                "medium",
+                "high"
+              ],
+              "defaultEffort": "high"
+            },
+            "constraints": {
+              "thinkingOnly": true,
+              "samplingParametersDeprecated": true
+            }
+          },
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 3,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 15,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.15,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "Gemini API Standard USD/百万 tokens。无免费层；当前仅隐式缓存。普通单次输出65536，不启用 long decode。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "Gemini 4 Neon",
+              "description": "Gemini 4 Neon，支持多模态输入及长程推理"
+            },
+            "recordedExtra": {},
+            "projection": {
+              "modelKeys": [
+                "modelName",
+                "displayName",
+                "serviceType",
+                "description",
+                "contextWindow",
+                "maxOutputTokens",
+                "capabilities",
+                "inputPrice",
+                "outputPrice",
+                "extra"
+              ],
+              "extraKeys": [
+                "reasoning",
+                "thinkingOnly",
+                "samplingParametersDeprecated",
+                "cachedInputPrice",
+                "pricingNotes"
+              ]
+            },
+            "sourceRecord": "compute/providers/google.json#gemini-4-neon"
           }
         }
       ],
@@ -26459,6 +27244,99 @@
               ]
             },
             "sourceRecord": "compute/providers/minimax.json#music-cover"
+          }
+        },
+        {
+          "apiModelId": "MiniMax-M4",
+          "modelRef": "minimax:MiniMax-M4",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {},
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ],
+              "defaultEffort": "max"
+            },
+            "adaptiveThinking": true,
+            "constraints": {
+              "thinkingOnly": true,
+              "samplingParametersDeprecated": true,
+              "forcedToolChoiceUnsupported": true
+            }
+          },
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 5,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 20,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cacheReadPrice",
+              "amount": 0.3,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "MiniMax 国内按量 Standard，CNY/百万 tokens。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "MiniMax M4",
+              "description": "MiniMax M4，支持视觉理解和长上下文的旗舰推理模型"
+            },
+            "recordedExtra": {},
+            "projection": {
+              "modelKeys": [
+                "modelName",
+                "displayName",
+                "serviceType",
+                "description",
+                "contextWindow",
+                "maxOutputTokens",
+                "capabilities",
+                "inputPrice",
+                "outputPrice",
+                "extra"
+              ],
+              "extraKeys": [
+                "reasoning",
+                "adaptiveThinking",
+                "thinkingOnly",
+                "samplingParametersDeprecated",
+                "forcedToolChoiceUnsupported",
+                "cacheReadPrice",
+                "pricingNotes"
+              ]
+            },
+            "sourceRecord": "compute/providers/minimax.json#MiniMax-M4"
           }
         }
       ],
@@ -29102,6 +29980,78 @@
               "wireLimitNotAccountVerified": true
             }
           }
+        },
+        {
+          "apiModelId": "gpt-6.3-astra",
+          "modelRef": "openai:gpt-6.3-astra",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {
+            "contextWindow": {
+              "value": 272000,
+              "reason": "official-codex-default-context",
+              "evidence": "https://learn.chatgpt.com/docs/models.md",
+              "verification": "officially-verified-access-contract"
+            },
+            "maxInputTokens": {
+              "value": null,
+              "reason": "independent-subscription-input-limit-unknown",
+              "evidence": "https://learn.chatgpt.com/docs/models.md",
+              "verification": "unknown-access-contract"
+            },
+            "maxOutputTokens": {
+              "value": 128000,
+              "reason": "local-planning-ceiling-based-on-api-limit",
+              "evidence": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
+              "verification": "local-policy-not-vendor-limit-proof"
+            }
+          },
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            },
+            "constraints": {
+              "thinkingOnly": true
+            }
+          },
+          "billing": [],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "GPT-6.3 Astra",
+              "description": "GPT-6.3 Astra，ChatGPT 登录的 Codex 接入",
+              "source": "preset"
+            },
+            "recordedExtra": {},
+            "projection": {
+              "modelKeys": [
+                "modelName",
+                "displayName",
+                "serviceType",
+                "description",
+                "contextWindow",
+                "maxOutputTokens",
+                "capabilities",
+                "extra",
+                "source"
+              ],
+              "extraKeys": [
+                "reasoning",
+                "thinkingOnly"
+              ]
+            },
+            "sourceRecord": "compute/providers/openai-codex.json#gpt-6.3-astra"
+          }
         }
       ],
       "metadata": {
@@ -29139,7 +30089,19 @@
         "tombstones": [
           "dall-e-3",
           "gpt-4o-realtime",
-          "gpt-4o-realtime-preview"
+          "gpt-4o-realtime-preview",
+          "gpt-5",
+          "gpt-5-2025-08-07",
+          "gpt-5-mini",
+          "gpt-5-mini-2025-08-07",
+          "gpt-5-nano",
+          "gpt-5-nano-2025-08-07",
+          "gpt-5-pro",
+          "gpt-5-pro-2025-10-06",
+          "o3",
+          "o3-2025-04-16",
+          "o3-pro",
+          "o3-pro-2025-06-10"
         ]
       },
       "models": [
@@ -31295,238 +32257,6 @@
           }
         },
         {
-          "apiModelId": "gpt-5",
-          "modelRef": "openai:gpt-5",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {
-            "serverSideWebSearch": {
-              "enabled": true,
-              "dialect": "openai-responses",
-              "fallbackPriority": 7,
-              "toolType": "web_search"
-            }
-          },
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 1.25,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 10,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.serverSideWebSearch.searchRequestPriceUsd",
-              "amount": 0.01,
-              "currency": "USD",
-              "unit": "search-request",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "GPT-5",
-              "description": "OpenAI GPT-5 新一代旗舰模型，统一所有模型能力"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "extra"
-              ],
-              "extraKeys": [
-                "serverSideWebSearch"
-              ]
-            },
-            "sourceRecord": "compute/providers/openai.json#gpt-5"
-          }
-        },
-        {
-          "apiModelId": "gpt-5-pro",
-          "modelRef": "openai:gpt-5-pro",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 15,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 120,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "GPT-5 Pro",
-              "description": "OpenAI GPT-5 Pro 专业版高性能推理模型"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "extra"
-              ],
-              "extraKeys": []
-            },
-            "sourceRecord": "compute/providers/openai.json#gpt-5-pro"
-          }
-        },
-        {
-          "apiModelId": "gpt-5-mini",
-          "modelRef": "openai:gpt-5-mini",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 0.25,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 2,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "GPT-5-mini",
-              "description": "高性价比模型，适合日常对话，400K 上下文"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "extra"
-              ],
-              "extraKeys": []
-            },
-            "sourceRecord": "compute/providers/openai.json#gpt-5-mini"
-          }
-        },
-        {
-          "apiModelId": "gpt-5-nano",
-          "modelRef": "openai:gpt-5-nano",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 0.05,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 0.4,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "GPT-5-nano",
-              "description": "极速响应模型，适合简单任务，400K 上下文"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "extra"
-              ],
-              "extraKeys": []
-            },
-            "sourceRecord": "compute/providers/openai.json#gpt-5-nano"
-          }
-        },
-        {
           "apiModelId": "gpt-4.1",
           "modelRef": "openai:gpt-4.1",
           "binding": {
@@ -32199,132 +32929,6 @@
           }
         },
         {
-          "apiModelId": "o3",
-          "modelRef": "openai:o3",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "responses"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openai.json#o3",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 2,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 8,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "o3",
-              "description": "OpenAI o3 推理模型，200K 上下文，支持工具调用"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "extra"
-              ],
-              "extraKeys": []
-            },
-            "sourceRecord": "compute/providers/openai.json#o3"
-          }
-        },
-        {
-          "apiModelId": "o3-pro",
-          "modelRef": "openai:o3-pro",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "responses"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openai.json#o3-pro",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 20,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 80,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "o3-pro",
-              "description": "OpenAI o3-pro 高级推理模型，200K 上下文"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "extra"
-              ],
-              "extraKeys": []
-            },
-            "sourceRecord": "compute/providers/openai.json#o3-pro"
-          }
-        },
-        {
           "apiModelId": "o3-mini",
           "modelRef": "openai:o3-mini",
           "binding": {
@@ -32648,6 +33252,98 @@
               ]
             },
             "sourceRecord": "compute/providers/openai.json#gpt-6.2-astra"
+          }
+        },
+        {
+          "apiModelId": "gpt-6.3-astra",
+          "modelRef": "openai:gpt-6.3-astra",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {},
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            },
+            "responsesOnly": true,
+            "apiFormatOverride": "openai-responses",
+            "constraints": {
+              "thinkingOnly": true,
+              "samplingParametersDeprecated": true
+            }
+          },
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 8,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 40,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.4,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "OpenAI Standard USD/百万 tokens。输入≤272000：8/40、缓存读0.40、30分钟写10、12小时写20；超过272000时整次请求输入16、输出60、缓存读0.80、30分钟写20、12小时写40。Batch为Standard的0.5倍，Fast为2倍。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "GPT-6.3 Astra",
+              "description": "GPT-6.3 Astra，支持视觉和音频理解的长程推理模型"
+            },
+            "recordedExtra": {},
+            "projection": {
+              "modelKeys": [
+                "modelName",
+                "displayName",
+                "serviceType",
+                "description",
+                "contextWindow",
+                "maxOutputTokens",
+                "capabilities",
+                "inputPrice",
+                "outputPrice",
+                "extra"
+              ],
+              "extraKeys": [
+                "reasoning",
+                "responsesOnly",
+                "apiFormatOverride",
+                "thinkingOnly",
+                "samplingParametersDeprecated",
+                "cachedInputPrice",
+                "pricingNotes"
+              ]
+            },
+            "sourceRecord": "compute/providers/openai.json#gpt-6.3-astra"
           }
         }
       ],
@@ -34544,7 +35240,7 @@
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 0.0,
+              "amount": 0,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
@@ -34552,7 +35248,7 @@
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 0.0,
+              "amount": 0,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
@@ -34966,7 +35662,7 @@
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 2.0,
+              "amount": 2,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
@@ -34974,7 +35670,7 @@
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 10.0,
+              "amount": 10,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
@@ -35195,7 +35891,7 @@
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 2.0,
+              "amount": 2,
               "currency": "USD",
               "unit": "million-tokens",
               "verification": "officially-verified-access-contract",
@@ -35203,7 +35899,7 @@
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 10.0,
+              "amount": 10,
               "currency": "USD",
               "unit": "million-tokens",
               "verification": "officially-verified-access-contract",
@@ -35267,10 +35963,10 @@
               "standardLongInputPricingRaw": [
                 {
                   "min_prompt_tokens": 272000,
-                  "inputPrice": 4.0,
-                  "outputPrice": 15.0,
+                  "inputPrice": 4,
+                  "outputPrice": 15,
                   "cacheReadPrice": 0.2,
-                  "cacheWritePrice": 5.0
+                  "cacheWritePrice": 5
                 }
               ],
               "pricingSource": "https://openrouter.ai/api/v1/models/openai/gpt-6.2-sol/endpoints",
@@ -35345,7 +36041,7 @@
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 8.0,
+              "amount": 8,
               "currency": "USD",
               "unit": "million-tokens",
               "verification": "officially-verified-access-contract",
@@ -35353,7 +36049,7 @@
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 40.0,
+              "amount": 40,
               "currency": "USD",
               "unit": "million-tokens",
               "verification": "officially-verified-access-contract",
@@ -35368,7 +36064,7 @@
             },
             {
               "sourceKey": "extra.cacheWritePrice",
-              "amount": 10.0,
+              "amount": 10,
               "currency": "USD",
               "unit": "million-tokens",
               "verification": "officially-verified-access-contract"
@@ -35417,10 +36113,10 @@
               "standardLongInputPricingRaw": [
                 {
                   "min_prompt_tokens": 272000,
-                  "inputPrice": 16.0,
-                  "outputPrice": 60.0,
+                  "inputPrice": 16,
+                  "outputPrice": 60,
                   "cacheReadPrice": 0.8,
-                  "cacheWritePrice": 20.0
+                  "cacheWritePrice": 20
                 }
               ],
               "pricingSource": "https://openrouter.ai/api/v1/models/openai/gpt-6.2-astra/endpoints",
@@ -35495,7 +36191,7 @@
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 2.0,
+              "amount": 2,
               "currency": "USD",
               "unit": "million-tokens",
               "verification": "officially-verified-access-contract",
@@ -35503,7 +36199,7 @@
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 10.0,
+              "amount": 10,
               "currency": "USD",
               "unit": "million-tokens",
               "verification": "officially-verified-access-contract",
@@ -35567,10 +36263,10 @@
               "standardLongInputPricingRaw": [
                 {
                   "min_prompt_tokens": 272000,
-                  "inputPrice": 4.0,
-                  "outputPrice": 15.0,
+                  "inputPrice": 4,
+                  "outputPrice": 15,
                   "cacheReadPrice": 0.2,
-                  "cacheWritePrice": 5.0
+                  "cacheWritePrice": 5
                 }
               ],
               "pricingSource": "https://openrouter.ai/api/v1/models/openai/gpt-6.2-sol-pro/endpoints",
@@ -35645,7 +36341,7 @@
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 8.0,
+              "amount": 8,
               "currency": "USD",
               "unit": "million-tokens",
               "verification": "officially-verified-access-contract",
@@ -35653,7 +36349,7 @@
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 40.0,
+              "amount": 40,
               "currency": "USD",
               "unit": "million-tokens",
               "verification": "officially-verified-access-contract",
@@ -35668,7 +36364,7 @@
             },
             {
               "sourceKey": "extra.cacheWritePrice",
-              "amount": 10.0,
+              "amount": 10,
               "currency": "USD",
               "unit": "million-tokens",
               "verification": "officially-verified-access-contract"
@@ -35717,16 +36413,453 @@
               "standardLongInputPricingRaw": [
                 {
                   "min_prompt_tokens": 272000,
-                  "inputPrice": 16.0,
-                  "outputPrice": 60.0,
+                  "inputPrice": 16,
+                  "outputPrice": 60,
                   "cacheReadPrice": 0.8,
-                  "cacheWritePrice": 20.0
+                  "cacheWritePrice": 20
                 }
               ],
               "pricingSource": "https://openrouter.ai/api/v1/models/openai/gpt-6.2-astra-pro/endpoints",
               "tierThresholdSemantics": "source-min_prompt_tokens-preserved-no-unverified-boundary-conversion",
               "automaticTieredBillingVerified": false
             }
+          }
+        },
+        {
+          "apiModelId": "openai/gpt-6.3-astra",
+          "modelRef": "openai:gpt-6.3-astra",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {},
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ]
+            },
+            "constraints": {
+              "thinkingOnly": true,
+              "samplingParametersDeprecated": true
+            }
+          },
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 8,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 40,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.4,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "OpenRouter Standard USD/百万 tokens。缓存写10；长输入阶从目录 min_prompt_tokens=272000 记录，输入16、输出60、缓存读0.80、缓存写20；Fast 使用独立端点费率。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "GPT-6.3 Astra",
+              "description": "GPT-6.3 Astra，支持视觉和音频理解的长程推理模型"
+            },
+            "recordedExtra": {},
+            "projection": {
+              "modelKeys": [
+                "modelName",
+                "displayName",
+                "serviceType",
+                "description",
+                "contextWindow",
+                "maxOutputTokens",
+                "capabilities",
+                "inputPrice",
+                "outputPrice",
+                "extra"
+              ],
+              "extraKeys": [
+                "reasoning",
+                "thinkingOnly",
+                "samplingParametersDeprecated",
+                "cachedInputPrice",
+                "pricingNotes"
+              ]
+            },
+            "sourceRecord": "compute/providers/openrouter.json#openai/gpt-6.3-astra"
+          }
+        },
+        {
+          "apiModelId": "minimax/minimax-m4",
+          "modelRef": "minimax:MiniMax-M4",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {
+            "maxOutputTokens": {
+              "value": 524288,
+              "reason": "openrouter-endpoint-max-completion-tokens",
+              "evidence": "https://openrouter.ai/api/v1/models/minimax/minimax-m4/endpoints",
+              "verification": "officially-verified-access-contract"
+            }
+          },
+          "request": {
+            "constraints": {
+              "thinkingOnly": true,
+              "forcedToolChoiceUnsupported": true
+            }
+          },
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 0.8,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 3.1,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.05,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "OpenRouter MiniMax 端点挂牌价，USD/百万 tokens。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "MiniMax M4",
+              "description": "MiniMax M4，支持视觉理解和长上下文的旗舰推理模型"
+            },
+            "recordedExtra": {},
+            "projection": {
+              "modelKeys": [
+                "modelName",
+                "displayName",
+                "serviceType",
+                "description",
+                "contextWindow",
+                "maxOutputTokens",
+                "capabilities",
+                "inputPrice",
+                "outputPrice",
+                "extra"
+              ],
+              "extraKeys": [
+                "thinkingOnly",
+                "forcedToolChoiceUnsupported",
+                "cachedInputPrice",
+                "pricingNotes"
+              ]
+            },
+            "sourceRecord": "compute/providers/openrouter.json#minimax/minimax-m4"
+          }
+        },
+        {
+          "apiModelId": "z-ai/glm-5.4",
+          "modelRef": "zhipu:glm-5.4",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {
+            "contextWindow": {
+              "value": 1048576,
+              "reason": "openrouter-endpoint-context",
+              "evidence": "https://openrouter.ai/api/v1/models/z-ai/glm-5.4/endpoints",
+              "verification": "officially-verified-access-contract"
+            },
+            "maxOutputTokens": {
+              "value": 131072,
+              "reason": "conservative-common-openrouter-endpoint-output-limit",
+              "evidence": "https://openrouter.ai/api/v1/models/z-ai/glm-5.4/endpoints",
+              "verification": "officially-verified-access-contract"
+            }
+          },
+          "request": {
+            "constraints": {
+              "thinkingOnly": true,
+              "forcedToolChoiceUnsupported": true
+            }
+          },
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 1.4,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 4.4,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.26,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "OpenRouter Models 挂牌价，USD/百万 tokens；端点费率和上限可异。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "GLM-5.4",
+              "description": "GLM-5.4，支持图像和视频理解的旗舰推理模型"
+            },
+            "recordedExtra": {},
+            "projection": {
+              "modelKeys": [
+                "modelName",
+                "displayName",
+                "serviceType",
+                "description",
+                "contextWindow",
+                "maxOutputTokens",
+                "capabilities",
+                "inputPrice",
+                "outputPrice",
+                "extra"
+              ],
+              "extraKeys": [
+                "thinkingOnly",
+                "forcedToolChoiceUnsupported",
+                "cachedInputPrice",
+                "pricingNotes"
+              ]
+            },
+            "sourceRecord": "compute/providers/openrouter.json#z-ai/glm-5.4"
+          }
+        },
+        {
+          "apiModelId": "qwen/qwen4-35b-a3b",
+          "modelRef": "qwen:qwen4-35b-a3b",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {
+            "contextWindow": {
+              "value": 262144,
+              "reason": "conservative-common-openrouter-endpoint-context",
+              "evidence": "https://openrouter.ai/api/v1/models/qwen/qwen4-35b-a3b/endpoints",
+              "verification": "officially-verified-access-contract"
+            },
+            "maxInputTokens": {
+              "value": null,
+              "reason": "independent-hosted-input-limit-not-listed",
+              "evidence": "https://openrouter.ai/api/v1/models/qwen/qwen4-35b-a3b/endpoints",
+              "verification": "unknown-access-contract"
+            },
+            "maxOutputTokens": {
+              "value": 32768,
+              "reason": "conservative-common-openrouter-endpoint-output-limit",
+              "evidence": "https://openrouter.ai/api/v1/models/qwen/qwen4-35b-a3b/endpoints",
+              "verification": "officially-verified-access-contract"
+            }
+          },
+          "request": {
+            "constraints": {
+              "forcedToolChoiceUnsupported": true
+            }
+          },
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 0.024,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 0.144,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.0012,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "OpenRouter Models 挂牌价，USD/百万 tokens；价格随端点和量化选择变化。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "Qwen4-35B-A3B",
+              "description": "Qwen4-35B-A3B，支持文本、图像和视频输入的通义千问开源模型"
+            },
+            "recordedExtra": {},
+            "projection": {
+              "modelKeys": [
+                "modelName",
+                "displayName",
+                "serviceType",
+                "description",
+                "contextWindow",
+                "maxOutputTokens",
+                "capabilities",
+                "inputPrice",
+                "outputPrice",
+                "extra"
+              ],
+              "extraKeys": [
+                "forcedToolChoiceUnsupported",
+                "cachedInputPrice",
+                "pricingNotes"
+              ]
+            },
+            "sourceRecord": "compute/providers/openrouter.json#qwen/qwen4-35b-a3b"
+          }
+        },
+        {
+          "apiModelId": "google/gemini-4-neon",
+          "modelRef": "google:gemini-4-neon",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {},
+          "request": {
+            "constraints": {
+              "thinkingOnly": true,
+              "samplingParametersDeprecated": true
+            }
+          },
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 3,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 15,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.15,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "OpenRouter Models 挂牌价，USD/百万 tokens。按普通端点的65536输出预算配置，Flex、Priority和托管长输出各按实际端点。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "Gemini 4 Neon",
+              "description": "Gemini 4 Neon，支持多模态输入及长程推理"
+            },
+            "recordedExtra": {},
+            "projection": {
+              "modelKeys": [
+                "modelName",
+                "displayName",
+                "serviceType",
+                "description",
+                "contextWindow",
+                "maxOutputTokens",
+                "capabilities",
+                "inputPrice",
+                "outputPrice",
+                "extra"
+              ],
+              "extraKeys": [
+                "thinkingOnly",
+                "samplingParametersDeprecated",
+                "cachedInputPrice",
+                "pricingNotes"
+              ]
+            },
+            "sourceRecord": "compute/providers/openrouter.json#google/gemini-4-neon"
           }
         }
       ],
@@ -41319,6 +42452,93 @@
             },
             "sourceRecord": "compute/providers/zhipu.json#glm-4.6"
           }
+        },
+        {
+          "apiModelId": "glm-5.4",
+          "modelRef": "zhipu:glm-5.4",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {},
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "low",
+                "high",
+                "max"
+              ],
+              "defaultEffort": "max"
+            },
+            "adaptiveThinking": true,
+            "constraints": {
+              "thinkingOnly": true
+            }
+          },
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 8,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 28,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cacheHitPrice",
+              "amount": 2,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "智谱国内 API，CNY/百万 tokens；缓存存储限时免费。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "GLM-5.4",
+              "description": "GLM-5.4，支持图像和视频理解的旗舰推理模型"
+            },
+            "recordedExtra": {},
+            "projection": {
+              "modelKeys": [
+                "modelName",
+                "displayName",
+                "serviceType",
+                "description",
+                "contextWindow",
+                "maxOutputTokens",
+                "capabilities",
+                "inputPrice",
+                "outputPrice",
+                "extra"
+              ],
+              "extraKeys": [
+                "reasoning",
+                "adaptiveThinking",
+                "thinkingOnly",
+                "cacheHitPrice",
+                "pricingNotes"
+              ]
+            },
+            "sourceRecord": "compute/providers/zhipu.json#glm-5.4"
+          }
         }
       ],
       "metadata": {
@@ -44511,6 +45731,73 @@
             },
             "sourceRecord": "compute/coding-plans/minimax-coding.json#music-2.6"
           }
+        },
+        {
+          "apiModelId": "MiniMax-M4",
+          "modelRef": "minimax:MiniMax-M4",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {
+            "maxOutputTokens": {
+              "value": 131072,
+              "reason": "local-planning-ceiling-uses-vendor-plan-example",
+              "evidence": "https://platform.minimax.cn/docs/m-plan/other-tools.md",
+              "verification": "local-policy-not-vendor-limit-proof"
+            }
+          },
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ],
+              "defaultEffort": "max"
+            },
+            "adaptiveThinking": true,
+            "constraints": {
+              "thinkingOnly": true,
+              "samplingParametersDeprecated": true,
+              "forcedToolChoiceUnsupported": true
+            }
+          },
+          "billing": [],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "MiniMax M4",
+              "description": "MiniMax M4，国内 M Plan 订阅接入",
+              "source": "preset"
+            },
+            "recordedExtra": {},
+            "projection": {
+              "modelKeys": [
+                "modelName",
+                "displayName",
+                "serviceType",
+                "description",
+                "contextWindow",
+                "maxOutputTokens",
+                "capabilities",
+                "extra",
+                "source"
+              ],
+              "extraKeys": [
+                "reasoning",
+                "adaptiveThinking",
+                "thinkingOnly",
+                "samplingParametersDeprecated",
+                "forcedToolChoiceUnsupported"
+              ]
+            },
+            "sourceRecord": "compute/coding-plans/minimax-coding.json#MiniMax-M4"
+          }
         }
       ],
       "metadata": {
@@ -46562,6 +47849,73 @@
               "extraKeys": []
             },
             "sourceRecord": "compute/coding-plans/zhipu-coding.json#glm-4.7"
+          }
+        },
+        {
+          "apiModelId": "glm-5.4",
+          "modelRef": "zhipu:glm-5.4",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {
+            "contextWindow": {
+              "value": 512000,
+              "reason": "local-budget-for-bare-model-id-without-claude-code-1m-configuration",
+              "evidence": "https://docs.z.ai/devpack/latest-model.md",
+              "verification": "local-policy-not-vendor-limit-proof"
+            },
+            "maxOutputTokens": {
+              "value": 128000,
+              "reason": "local-planning-ceiling-based-on-api-limit",
+              "evidence": "https://docs.bigmodel.cn/cn/guide/models/glm-5.4.md",
+              "verification": "local-policy-not-vendor-limit-proof"
+            }
+          },
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "low",
+                "high",
+                "max"
+              ],
+              "defaultEffort": "max"
+            },
+            "adaptiveThinking": true,
+            "constraints": {
+              "thinkingOnly": true
+            }
+          },
+          "billing": [],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "GLM-5.4",
+              "description": "GLM-5.4，Z.AI 国际 GLM Coding Plan 接入",
+              "source": "preset"
+            },
+            "recordedExtra": {},
+            "projection": {
+              "modelKeys": [
+                "modelName",
+                "displayName",
+                "serviceType",
+                "description",
+                "contextWindow",
+                "maxOutputTokens",
+                "capabilities",
+                "extra",
+                "source"
+              ],
+              "extraKeys": [
+                "reasoning",
+                "adaptiveThinking",
+                "thinkingOnly"
+              ]
+            },
+            "sourceRecord": "compute/coding-plans/zhipu-coding.json#glm-5.4"
           }
         }
       ],

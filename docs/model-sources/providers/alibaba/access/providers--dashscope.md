@@ -20,6 +20,8 @@
 
 ## 关联模型
 
+- [`qwen4-35b-a3b`](../models/qwen4-35b-a3b.md)
+
 - [`qwen4-max`](../models/qwen4-max.md)
 
 - [`qwen-image-3.0`](../models/qwen-image-3.0.md)

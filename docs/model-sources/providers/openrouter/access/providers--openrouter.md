@@ -20,6 +20,12 @@
 
 ## 关联模型
 
+- [`openai/gpt-6.3-astra`](../models/openai--gpt-6.3-astra.md)
+- [`minimax/minimax-m4`](../models/minimax--minimax-m4.md)
+- [`z-ai/glm-5.4`](../models/z-ai--glm-5.4.md)
+- [`qwen/qwen4-35b-a3b`](../models/qwen--qwen4-35b-a3b.md)
+- [`google/gemini-4-neon`](../models/google--gemini-4-neon.md)
+
 - [`openai/gpt-6.2-astra-pro`](../models/openai--gpt-6.2-astra-pro.md)
 
 - [`openai/gpt-6.2-sol-pro`](../models/openai--gpt-6.2-sol-pro.md)

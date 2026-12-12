@@ -81,6 +81,44 @@
 - 读取日期：2026-11-16；状态：`fetched`；最终地址：https://docs.bigmodel.cn/cn/guide/start/pricing.md。
 - 适用范围：智谱国内 Legal 按量标准价 CNY/百万 tokens；缓存存储限时免费。
 
+## 2026-12-12 增量核查
+
+### glm54-cn-20261212
+
+- 入口：[glm54-cn-20261212](https://docs.bigmodel.cn/cn/guide/models/glm-5.4.md)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://docs.bigmodel.cn/cn/guide/models/glm-5.4.md。
+- 适用范围：智谱国内型号、原厂上下文及输出简写、模态、工具与 JSON 能力。
+
+### glm54-cn-migration-20261212
+
+- 入口：[glm54-cn-migration-20261212](https://docs.bigmodel.cn/cn/guide/start/migrate-to-glm-new.md)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://docs.bigmodel.cn/cn/guide/start/migrate-to-glm-new.md。
+- 适用范围：国内 Chat Completions 迁移、采样默认值、强制思考和保留式思考语义。
+
+### glm54-cn-anthropic-20261212
+
+- 入口：[glm54-cn-anthropic-20261212](https://docs.bigmodel.cn/cn/guide/develop/claude/introduction.md)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://docs.bigmodel.cn/cn/guide/develop/claude/introduction.md。
+- 适用范围：国内 API Key 在 open.bigmodel.cn 的 Anthropic 兼容端点示例，精确模型 glm-5.4。
+
+### glm54-cn-pricing-20261212
+
+- 入口：[glm54-cn-pricing-20261212](https://docs.bigmodel.cn/cn/guide/start/pricing.md)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://docs.bigmodel.cn/cn/guide/start/pricing.md。
+- 适用范围：智谱国内 API 按量 CNY 标准价及缓存存储限时免费。
+
+### glm54-intl-plan-20261212
+
+- 入口：[glm54-intl-plan-20261212](https://docs.z.ai/devpack/latest-model.md)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://docs.z.ai/devpack/latest-model.md。
+- 适用范围：Z.AI 国际套餐型号、api.z.ai Anthropic 接入、思考强度和 Claude Code 的长窗口配置说明。
+
+### glm54-cn-plan-20261212
+
+- 入口：[glm54-cn-plan-20261212](https://docs.bigmodel.cn/cn/coding-plan/latest-model.md)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://docs.bigmodel.cn/cn/coding-plan/latest-model.md。
+- 适用范围：智谱国内套餐、Claude Code endpoint 和 effort 映射，以及 512000 推荐客户端窗口。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -207,6 +245,66 @@
       "checkedAt": "2026-11-16",
       "contentSha256": "615f8993915c2aea98f5ed05b401a7701dc0381db7325553fadd680e71bec70b",
       "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing.md"
+    },
+    {
+      "id": "glm54-cn-20261212",
+      "url": "https://docs.bigmodel.cn/cn/guide/models/glm-5.4.md",
+      "kind": "official-doc",
+      "scope": "智谱国内型号、原厂上下文及输出简写、模态、工具与 JSON 能力。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "2416a7d7af60b9e257ba80fe973ee116418c4278b11726f82901ed8bb5b5588b",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/models/glm-5.4.md"
+    },
+    {
+      "id": "glm54-cn-migration-20261212",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/migrate-to-glm-new.md",
+      "kind": "official-doc",
+      "scope": "国内 Chat Completions 迁移、采样默认值、强制思考和保留式思考语义。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "8713cc9d8b1b9a918a9f9edc5163f94db14145d6a97986bd1ec1ba38104deda6",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/start/migrate-to-glm-new.md"
+    },
+    {
+      "id": "glm54-cn-anthropic-20261212",
+      "url": "https://docs.bigmodel.cn/cn/guide/develop/claude/introduction.md",
+      "kind": "official-doc",
+      "scope": "国内 API Key 在 open.bigmodel.cn 的 Anthropic 兼容端点示例，精确模型 glm-5.4。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "5bbb149298f9d554513ce7b6b47eda9d0d262cd44a20806460016ca45fb18834",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/develop/claude/introduction.md"
+    },
+    {
+      "id": "glm54-cn-pricing-20261212",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
+      "kind": "official-doc",
+      "scope": "智谱国内 API 按量 CNY 标准价及缓存存储限时免费。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "8eec145238af85adadb9c8e6ce9c86dde89c5f069e16015818c3cfb51c2477f0",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing.md"
+    },
+    {
+      "id": "glm54-intl-plan-20261212",
+      "url": "https://docs.z.ai/devpack/latest-model.md",
+      "kind": "official-doc",
+      "scope": "Z.AI 国际套餐型号、api.z.ai Anthropic 接入、思考强度和 Claude Code 的长窗口配置说明。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "381b55ebb90be3d125d292874b22ef63d4ab35124e81382b68579fb577d47c94",
+      "resolvedUrl": "https://docs.z.ai/devpack/latest-model.md"
+    },
+    {
+      "id": "glm54-cn-plan-20261212",
+      "url": "https://docs.bigmodel.cn/cn/coding-plan/latest-model.md",
+      "kind": "official-doc",
+      "scope": "智谱国内套餐、Claude Code endpoint 和 effort 映射，以及 512000 推荐客户端窗口。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "f1818873b448add5a4907277e5eef43e647e5c939f69e6cdf0de55eecb0ea6d9",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/coding-plan/latest-model.md"
     }
   ]
 }

@@ -1384,6 +1384,56 @@
         ],
         "description": "MiniMax AI 翻唱模型，基于参考音频生成翻唱版本；音乐付费 API 自2026-08-20起仅历史付费用户可继续使用，不向新用户开放；免费音乐接口已停止服务"
       }
+    },
+    {
+      "displayName": "MiniMax M4",
+      "family": "minimax-m4",
+      "match": {
+        "exact": [
+          "MiniMax-M4",
+          "minimax/minimax-m4"
+        ]
+      },
+      "id": "MiniMax-M4",
+      "spec": {
+        "contextWindow": 1000000,
+        "maxOutputTokens": 262144,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "vision",
+          "tool_use",
+          "long_context",
+          "code",
+          "video_understanding"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "MiniMax M4，支持视觉理解和长上下文的旗舰推理模型",
+        "extra": {
+          "adaptiveThinking": true,
+          "thinkingOnly": true
+        }
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultMode": "max"
+        }
+      }
     }
   ]
 }

@@ -88,6 +88,44 @@ Standard 单价按 USD/token 乘 1000000：Sol 及其 Pro 输入/输出/缓存�
 - 读取日期：2026-11-18；状态：`fetched`；最终地址：https://openrouter.ai/api/v1/models/openai/gpt-6.2-astra-pro/endpoints。
 - 适用范围：OpenRouter gpt-6.2-astra-pro 各独立Provider endpoint最大输入922000及Standard/Fast/Ultrafast价格；地域价差不混入普通Standard价格。
 
+## 2026-12-12 增量核查
+
+### or-models-20261212
+
+- 入口：[or-models-20261212](https://openrouter.ai/api/v1/models)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://openrouter.ai/api/v1/models。
+- 适用范围：OpenRouter 公开 Models 列表，型号 slug、挂牌费率、模态与默认参数。
+
+### or-astra-endpoints-20261212
+
+- 入口：[or-astra-endpoints-20261212](https://openrouter.ai/api/v1/models/openai/gpt-6.3-astra/endpoints)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://openrouter.ai/api/v1/models/openai/gpt-6.3-astra/endpoints。
+- 适用范围：openai/gpt-6.3-astra 的公开 Endpoints 参数范围、限额和费率快照。不同路由可能返回不同合同。
+
+### or-m4-endpoints-20261212
+
+- 入口：[or-m4-endpoints-20261212](https://openrouter.ai/api/v1/models/minimax/minimax-m4/endpoints)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://openrouter.ai/api/v1/models/minimax/minimax-m4/endpoints。
+- 适用范围：minimax/minimax-m4 的公开 Endpoints 参数范围、限额和费率快照。不同路由可能返回不同合同。
+
+### or-glm54-endpoints-20261212
+
+- 入口：[or-glm54-endpoints-20261212](https://openrouter.ai/api/v1/models/z-ai/glm-5.4/endpoints)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://openrouter.ai/api/v1/models/z-ai/glm-5.4/endpoints。
+- 适用范围：z-ai/glm-5.4 的公开 Endpoints 参数范围、限额和费率快照。不同路由可能返回不同合同。
+
+### or-qwen-a3b-endpoints-20261212
+
+- 入口：[or-qwen-a3b-endpoints-20261212](https://openrouter.ai/api/v1/models/qwen/qwen4-35b-a3b/endpoints)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://openrouter.ai/api/v1/models/qwen/qwen4-35b-a3b/endpoints。
+- 适用范围：qwen/qwen4-35b-a3b 的公开 Endpoints 参数范围、限额和费率快照。不同路由可能返回不同合同。
+
+### or-neon-endpoints-20261212
+
+- 入口：[or-neon-endpoints-20261212](https://openrouter.ai/api/v1/models/google/gemini-4-neon/endpoints)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://openrouter.ai/api/v1/models/google/gemini-4-neon/endpoints。
+- 适用范围：google/gemini-4-neon 的公开 Endpoints 参数范围、限额和费率快照。不同路由可能返回不同合同。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -194,6 +232,66 @@ Standard 单价按 USD/token 乘 1000000：Sol 及其 Pro 输入/输出/缓存�
       "kind": "official-api",
       "contentSha256": "4339977c5d6a5b561d876e07dc181d67b428881f63c30e3f0d4fc50a58e65e46",
       "scope": "OpenRouter gpt-6.2-astra-pro 各独立Provider endpoint最大输入922000及Standard/Fast/Ultrafast价格；地域价差不混入普通Standard价格"
+    },
+    {
+      "id": "or-models-20261212",
+      "url": "https://openrouter.ai/api/v1/models",
+      "kind": "official-api",
+      "scope": "OpenRouter 公开 Models 列表，型号 slug、挂牌费率、模态与默认参数。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "f913a2ab8cf87420ef9b75338f071d04a9a714253e9dcc4d29b8c774b1404992",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models"
+    },
+    {
+      "id": "or-astra-endpoints-20261212",
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-6.3-astra/endpoints",
+      "kind": "official-api",
+      "scope": "openai/gpt-6.3-astra 的公开 Endpoints 参数范围、限额和费率快照。不同路由可能返回不同合同。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "be7a5b9b4a82577473dc27ab956c16afdb89e65aa7647b815dfef388967be0d0",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/openai/gpt-6.3-astra/endpoints"
+    },
+    {
+      "id": "or-m4-endpoints-20261212",
+      "url": "https://openrouter.ai/api/v1/models/minimax/minimax-m4/endpoints",
+      "kind": "official-api",
+      "scope": "minimax/minimax-m4 的公开 Endpoints 参数范围、限额和费率快照。不同路由可能返回不同合同。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "d63ba8ec24f9b712c94964ccc2f5ed8240a9c6cfc3190b6eff016cf1c685154b",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/minimax/minimax-m4/endpoints"
+    },
+    {
+      "id": "or-glm54-endpoints-20261212",
+      "url": "https://openrouter.ai/api/v1/models/z-ai/glm-5.4/endpoints",
+      "kind": "official-api",
+      "scope": "z-ai/glm-5.4 的公开 Endpoints 参数范围、限额和费率快照。不同路由可能返回不同合同。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "91edd1688aab229d7576485650692fd78d9c91cbc62d37bd558f2e1eb5dbb6e6",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/z-ai/glm-5.4/endpoints"
+    },
+    {
+      "id": "or-qwen-a3b-endpoints-20261212",
+      "url": "https://openrouter.ai/api/v1/models/qwen/qwen4-35b-a3b/endpoints",
+      "kind": "official-api",
+      "scope": "qwen/qwen4-35b-a3b 的公开 Endpoints 参数范围、限额和费率快照。不同路由可能返回不同合同。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "28cb4c524e39dea7cb8b63bce5f807fb0b95d37bd8fc9f7a740ca4d609d58297",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/qwen/qwen4-35b-a3b/endpoints"
+    },
+    {
+      "id": "or-neon-endpoints-20261212",
+      "url": "https://openrouter.ai/api/v1/models/google/gemini-4-neon/endpoints",
+      "kind": "official-api",
+      "scope": "google/gemini-4-neon 的公开 Endpoints 参数范围、限额和费率快照。不同路由可能返回不同合同。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "f558bc2d8707fb5061df1f1cc02b850ec8f749819026890917be8a7c2d5901fa",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/google/gemini-4-neon/endpoints"
     }
   ]
 }

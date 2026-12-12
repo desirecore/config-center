@@ -2,7 +2,7 @@
 
 [总索引](../../README.md) · [官网证据与边界](SOURCES.md) · [数据闭环核查](AUDIT.md)
 
-本目录包含 26 个单模型文件、2 个单接入面文件。各记录的核验日期与状态分别保留，新增条目见 2026-11-16 批次。
+本目录包含 32 个单模型文件、2 个单接入面文件。各记录的核验日期与状态分别保留，新增条目见 2026-11-16 批次。
 
 ## 接入面
 
@@ -10,6 +10,13 @@
 - [compute/model-specs/google.json](access/model-specs--google.md)
 
 ## 模型
+
+- [`gemini-4-neon`](models/gemini-4-neon.md)
+- [`gemini-nano-banana-3`](models/gemini-nano-banana-3.md)
+- [`gemini-transcribe-1`](models/gemini-transcribe-1.md)
+- [`gemini-transcribe-live-1`](models/gemini-transcribe-live-1.md)
+- [`gemini-4-live`](models/gemini-4-live.md)
+- [`gemini-4-live-translate`](models/gemini-4-live-translate.md)
 
 - [`gemini-nano-banana-2.1`](models/gemini-nano-banana-2.1.md)
 

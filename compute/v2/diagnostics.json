@@ -1,9 +1,9 @@
 {
-  "specs": 312,
+  "specs": 322,
   "accesses": 40,
-  "models": 369,
+  "models": 374,
   "bindings": {
-    "exact": 330,
+    "exact": 335,
     "access-local": 31,
     "dynamic": 8
   },
@@ -645,6 +645,15 @@
       "verification": "officially-verified-access-contract"
     },
     {
+      "accessId": "provider-dashscope-001",
+      "apiModelId": "qwen4-35b-a3b",
+      "field": "maxOutputTokens",
+      "value": 128000,
+      "reason": "conservative-common-cap-across-thinking-modes-decimal-k",
+      "evidence": "https://help.aliyun.com/zh/model-studio/qwen4-35b-a3b",
+      "verification": "officially-verified-access-contract"
+    },
+    {
       "accessId": "provider-deepseek-001",
       "apiModelId": "deepseek-flash",
       "field": "capabilities",
@@ -956,24 +965,6 @@
       "value": 0.95,
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/google.json#gemini-3-flash-preview",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-google-001",
-      "apiModelId": "gemini-2.5-pro",
-      "field": "defaultTopP",
-      "value": 0.95,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/google.json#gemini-2.5-pro",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-google-001",
-      "apiModelId": "gemini-2.5-flash",
-      "field": "defaultTopP",
-      "value": 0.95,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/google.json#gemini-2.5-flash",
       "verification": "inherited-not-reverified"
     },
     {
@@ -1771,6 +1762,33 @@
       "verification": "local-policy-not-subscription-limit-proof"
     },
     {
+      "accessId": "provider-openai-codex-plan-001",
+      "apiModelId": "gpt-6.3-astra",
+      "field": "contextWindow",
+      "value": 272000,
+      "reason": "official-codex-default-context",
+      "evidence": "https://learn.chatgpt.com/docs/models.md",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-openai-codex-plan-001",
+      "apiModelId": "gpt-6.3-astra",
+      "field": "maxInputTokens",
+      "value": null,
+      "reason": "independent-subscription-input-limit-unknown",
+      "evidence": "https://learn.chatgpt.com/docs/models.md",
+      "verification": "unknown-access-contract"
+    },
+    {
+      "accessId": "provider-openai-codex-plan-001",
+      "apiModelId": "gpt-6.3-astra",
+      "field": "maxOutputTokens",
+      "value": 128000,
+      "reason": "local-planning-ceiling-based-on-api-limit",
+      "evidence": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
       "accessId": "provider-openai-001",
       "apiModelId": "gpt-6.1-sol",
       "field": "serviceType",
@@ -2199,28 +2217,6 @@
       "value": 1,
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/openai.json#gpt-4o-mini",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-openai-001",
-      "apiModelId": "o3",
-      "field": "serviceType",
-      "value": [
-        "responses"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openai.json#o3",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-openai-001",
-      "apiModelId": "o3-pro",
-      "field": "serviceType",
-      "value": [
-        "responses"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openai.json#o3-pro",
       "verification": "inherited-not-reverified"
     },
     {
@@ -3198,6 +3194,60 @@
       ],
       "reason": "independent-openrouter-hosted-contract",
       "evidence": "https://openrouter.ai/api/v1/models",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-openrouter-001",
+      "apiModelId": "minimax/minimax-m4",
+      "field": "maxOutputTokens",
+      "value": 524288,
+      "reason": "openrouter-endpoint-max-completion-tokens",
+      "evidence": "https://openrouter.ai/api/v1/models/minimax/minimax-m4/endpoints",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-openrouter-001",
+      "apiModelId": "z-ai/glm-5.4",
+      "field": "contextWindow",
+      "value": 1048576,
+      "reason": "openrouter-endpoint-context",
+      "evidence": "https://openrouter.ai/api/v1/models/z-ai/glm-5.4/endpoints",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-openrouter-001",
+      "apiModelId": "z-ai/glm-5.4",
+      "field": "maxOutputTokens",
+      "value": 131072,
+      "reason": "conservative-common-openrouter-endpoint-output-limit",
+      "evidence": "https://openrouter.ai/api/v1/models/z-ai/glm-5.4/endpoints",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-openrouter-001",
+      "apiModelId": "qwen/qwen4-35b-a3b",
+      "field": "contextWindow",
+      "value": 262144,
+      "reason": "conservative-common-openrouter-endpoint-context",
+      "evidence": "https://openrouter.ai/api/v1/models/qwen/qwen4-35b-a3b/endpoints",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-openrouter-001",
+      "apiModelId": "qwen/qwen4-35b-a3b",
+      "field": "maxInputTokens",
+      "value": null,
+      "reason": "independent-hosted-input-limit-not-listed",
+      "evidence": "https://openrouter.ai/api/v1/models/qwen/qwen4-35b-a3b/endpoints",
+      "verification": "unknown-access-contract"
+    },
+    {
+      "accessId": "provider-openrouter-001",
+      "apiModelId": "qwen/qwen4-35b-a3b",
+      "field": "maxOutputTokens",
+      "value": 32768,
+      "reason": "conservative-common-openrouter-endpoint-output-limit",
+      "evidence": "https://openrouter.ai/api/v1/models/qwen/qwen4-35b-a3b/endpoints",
       "verification": "officially-verified-access-contract"
     },
     {
@@ -5162,6 +5212,15 @@
       "verification": "inherited-not-reverified"
     },
     {
+      "accessId": "provider-minimax-coding-001",
+      "apiModelId": "MiniMax-M4",
+      "field": "maxOutputTokens",
+      "value": 131072,
+      "reason": "local-planning-ceiling-uses-vendor-plan-example",
+      "evidence": "https://platform.minimax.cn/docs/m-plan/other-tools.md",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
       "accessId": "provider-moonshot-coding-001",
       "apiModelId": "k3.1-pro-highspeed",
       "field": "contextWindow",
@@ -5898,6 +5957,24 @@
       "reason": "preserved-access-contract",
       "evidence": "compute/coding-plans/zhipu-coding.json#glm-4.7",
       "verification": "inherited-not-reverified"
+    },
+    {
+      "accessId": "provider-zhipu-coding-001",
+      "apiModelId": "glm-5.4",
+      "field": "contextWindow",
+      "value": 512000,
+      "reason": "local-budget-for-bare-model-id-without-claude-code-1m-configuration",
+      "evidence": "https://docs.z.ai/devpack/latest-model.md",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-zhipu-coding-001",
+      "apiModelId": "glm-5.4",
+      "field": "maxOutputTokens",
+      "value": 128000,
+      "reason": "local-planning-ceiling-based-on-api-limit",
+      "evidence": "https://docs.bigmodel.cn/cn/guide/models/glm-5.4.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     }
   ],
   "publication": {

@@ -7,7 +7,7 @@
 
 ## 适用接入面
 
-- [compute/providers/openai.json](../access/providers--openai.md)
+- [OpenAI API（历史接入）](../access/providers--openai.md)
 - [compute/model-specs/openai.json](../access/model-specs--openai.md)
 
 ## 字段级来源记录
@@ -20,7 +20,8 @@
 
 当前配置详情（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/openai.json","id":"gpt-5-pro"} -->
+OpenAI API 将 `gpt-5-pro` 与 `gpt-5-pro-2025-10-06` 的停服日列为 2026-12-11。下方为原预置的历史快照，保留原表核验状态。[openai-api-retirements-20261212](../SOURCES.md#openai-api-retirements-20261212)
+
 ```json
 {
   "contextWindow": 400000,
@@ -40,9 +41,7 @@
   "outputPrice": 120
 }
 ```
-<!-- source-details:end -->
 
-<!-- source-config: compute/providers/openai.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
