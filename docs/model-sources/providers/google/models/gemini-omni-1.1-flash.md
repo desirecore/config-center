@@ -11,6 +11,8 @@
 
 该模型使用 Interactions 视频生成和编辑合同，当前未适配；本批只登记规格，不加入文本 Provider 或自动路由。1.1 仍为 Stable，官网说明2026-12-03起路由至1.2；该未来别名迁移不是本日已退役。价格未进入共享规格，也未用其他视频平台价格代填。
 
+2026-12-12 复核：Google 自 2026-12-10 将该 API ID 的请求转发至 `gemini-omni-1.2-flash` 并按 1.2 费率结算。1.1 已退出 AI Studio 选择器，共享旧规格用于识别存量型号，没有新增接入。[google-changelog-20261212](../SOURCES.md#google-changelog-20261212)
+
 ## 字段级来源记录
 
 ### compute/model-specs/google.json

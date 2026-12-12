@@ -7,7 +7,7 @@
 
 ## 适用接入面
 
-- [compute/providers/google.json](../access/providers--google.md)
+- [Google API（历史接入）](../access/providers--google.md)
 - [compute/model-specs/google.json](../access/model-specs--google.md)
 
 ## 字段级来源记录
@@ -20,7 +20,8 @@
 
 当前配置详情（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/google.json","id":"gemini-2.5-pro"} -->
+Google 自 2026-12-01 将此 API ID 的请求转发至 `gemini-3.8-flash`，按后继型号费率结算。Google 直连移除旧预置；下方保留原参数、费率和字段核验状态。仍使用旧 API ID 的自定义接入由上游决定转发行为。[google-changelog-20261212](../SOURCES.md#google-changelog-20261212)
+
 ```json
 {
   "contextWindow": 1048576,
@@ -42,9 +43,7 @@
   "outputPrice": 10
 }
 ```
-<!-- source-details:end -->
 
-<!-- source-config: compute/providers/google.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -744,6 +744,162 @@
           "defaultMode": "medium"
         }
       }
+    },
+    {
+      "displayName": "Gemini 4 Neon",
+      "family": "gemini-4-neon",
+      "match": {
+        "exact": [
+          "gemini-4-neon",
+          "google/gemini-4-neon"
+        ]
+      },
+      "id": "gemini-4-neon",
+      "spec": {
+        "contextWindow": 1048576,
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "vision",
+          "tool_use",
+          "long_context",
+          "code",
+          "video_understanding",
+          "audio_understanding"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "Gemini 4 Neon，支持多模态输入及长程推理",
+        "extra": {
+          "thinkingOnly": true,
+          "samplingParametersDeprecated": true
+        }
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "defaultMode": "high"
+        }
+      }
+    },
+    {
+      "displayName": "Gemini Nano Banana 3",
+      "family": "gemini-nano-banana-3",
+      "match": {
+        "exact": [
+          "gemini-nano-banana-3"
+        ]
+      },
+      "id": "gemini-nano-banana-3",
+      "spec": {
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "image_generation",
+          "image_editing"
+        ],
+        "serviceType": [
+          "image_gen"
+        ],
+        "description": "文本、图像和视频输入，生成图像及文本；原生透明度与最高 8K 图像输出",
+        "supportsReasoning": true
+      }
+    },
+    {
+      "displayName": "Gemini Transcribe 1",
+      "family": "gemini-transcribe-1",
+      "match": {
+        "exact": [
+          "gemini-transcribe-1"
+        ]
+      },
+      "id": "gemini-transcribe-1",
+      "spec": {
+        "maxOutputTokens": 262144,
+        "capabilities": [
+          "asr"
+        ],
+        "serviceType": [
+          "asr"
+        ],
+        "description": "最长 8 小时的音频转写，包含时间戳与说话人标注"
+      }
+    },
+    {
+      "displayName": "Gemini Transcribe Live 1",
+      "family": "gemini-transcribe-live-1",
+      "match": {
+        "exact": [
+          "gemini-transcribe-live-1"
+        ]
+      },
+      "id": "gemini-transcribe-live-1",
+      "spec": {
+        "maxOutputTokens": 8192,
+        "capabilities": [
+          "asr"
+        ],
+        "serviceType": [
+          "asr"
+        ],
+        "description": "实时 PCM 音频转写，输出中间与最终文本"
+      }
+    },
+    {
+      "displayName": "Gemini 4 Live",
+      "family": "gemini-4-live",
+      "match": {
+        "exact": [
+          "gemini-4-live"
+        ]
+      },
+      "id": "gemini-4-live",
+      "spec": {
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "omni",
+          "vision",
+          "audio_understanding",
+          "video_understanding"
+        ],
+        "serviceType": [
+          "omni"
+        ],
+        "description": "Gemini Live API 原生实时双向会话，支持多模态输入、语音和文本输出",
+        "supportsReasoning": true
+      }
+    },
+    {
+      "displayName": "Gemini 4 Live Translate",
+      "family": "gemini-4-live-translate",
+      "match": {
+        "exact": [
+          "gemini-4-live-translate"
+        ]
+      },
+      "id": "gemini-4-live-translate",
+      "spec": {
+        "maxOutputTokens": 32768,
+        "capabilities": [
+          "translation"
+        ],
+        "serviceType": [
+          "translation"
+        ],
+        "description": "Gemini Live API 的实时语音翻译，输出译音及转写文本"
+      }
     }
   ]
 }

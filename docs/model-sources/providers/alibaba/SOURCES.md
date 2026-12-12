@@ -136,6 +136,26 @@ Qwen3.7 Max 官网给出 1000000 上下文、131072 最大输出和北京 12/36 
 - 读取日期：2026-11-16；状态：`fetched`；最终地址：https://help.aliyun.com/zh/model-studio/token-plan-personal-overview。
 - 适用范围：百炼个人 Token Plan 当前支持 qwen4-max 与 qwen4-max-preview；不证明按量价格等同套餐额度。
 
+## 2026-12-12 增量核查
+
+### qwen4-a3b-20261212
+
+- 入口：[qwen4-a3b-20261212](https://help.aliyun.com/zh/model-studio/qwen4-35b-a3b)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://help.aliyun.com/zh/model-studio/qwen4-35b-a3b。
+- 适用范围：百炼精确模型代码、能力、各模式输入输出限制与各地区按量价，预置采用北京。
+
+### qwen4-a3b-thinking-20261212
+
+- 入口：[qwen4-a3b-thinking-20261212](https://help.aliyun.com/zh/model-studio/deep-thinking)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://help.aliyun.com/zh/model-studio/deep-thinking。
+- 适用范围：Qwen4-35B-A3B 默认开启的混合思考模式与 OpenAI 兼容请求。
+
+### qwen-preview-redirect-20261212
+
+- 入口：[qwen-preview-redirect-20261212](https://help.aliyun.com/zh/model-studio/token-plan-product-updates)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://help.aliyun.com/zh/model-studio/token-plan-product-updates。
+- 适用范围：百炼 Token Plan 产品更新记录，2026-11-25 10:00（UTC+8）结束预览、旧 ID 转发与正式计价。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -362,6 +382,36 @@ Qwen3.7 Max 官网给出 1000000 上下文、131072 最大输出和北京 12/36 
       "checkedAt": "2026-11-16",
       "contentSha256": "6522eeab6739c962622d25d0c6104dc725e3a1c6d4891fbb4f75e46a940ebd34",
       "resolvedUrl": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "id": "qwen4-a3b-20261212",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen4-35b-a3b",
+      "kind": "official-doc",
+      "scope": "百炼精确模型代码、能力、各模式输入输出限制与各地区按量价，预置采用北京。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "68dc9d62f7c8b89cfe6bcfd4dfeb5b97a2ae3a6b3f5bda923562f29fc1c85aaf",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen4-35b-a3b"
+    },
+    {
+      "id": "qwen4-a3b-thinking-20261212",
+      "url": "https://help.aliyun.com/zh/model-studio/deep-thinking",
+      "kind": "official-doc",
+      "scope": "Qwen4-35B-A3B 默认开启的混合思考模式与 OpenAI 兼容请求。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "a09622aecc1b5257676f8f16ac670da6dae432f1ef891075925f7e1f44438025",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/deep-thinking"
+    },
+    {
+      "id": "qwen-preview-redirect-20261212",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-product-updates",
+      "kind": "official-doc",
+      "scope": "百炼 Token Plan 产品更新记录，2026-11-25 10:00（UTC+8）结束预览、旧 ID 转发与正式计价。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "a4fdce6538085b57c71b078085b100df70edf082401ddc4ff6add28d9f30b386",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/token-plan-product-updates"
     }
   ]
 }

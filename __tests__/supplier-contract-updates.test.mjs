@@ -164,8 +164,8 @@ test('Gemini synchronous access cannot claim long decode while the hosted output
   assert.deepEqual(hosted.pendingOverrides, [])
   assert.equal(catalog.specs.find(item => item.modelRef === 'google:gemini-4-argon').facts.maxOutputTokens, 65536)
   const row = read('compute/providers/google.json').models.find(item => item.modelName === 'gemini-4-argon')
-  assert.match(row.extra.pricingNotes, /2026-11-30/)
   assert.match(row.extra.pricingNotes, /2026-12-01/)
+  assert.match(row.extra.pricingNotes, /2026-12-15/)
 })
 test('Mistral original unknown budgets stay unknown rather than inheriting the gateway limits', () => {
   const native = effective('compute/providers/mistral.json', 'mistral-large-4')

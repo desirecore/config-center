@@ -20,6 +20,8 @@
 
 ## 关联模型
 
+- [`glm-5.4`](../models/glm-5.4.md)
+
 - [`glm-5.3`](../models/glm-5.3.md)
 - [`glm-5.3-flash`](../models/glm-5.3-flash.md)
 - [`glm-5.2`](../models/glm-5.2.md)

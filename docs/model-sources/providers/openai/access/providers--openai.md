@@ -16,9 +16,11 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/openai.json -->
-<!-- source-config-fingerprint: 76effc95007445f14e914faa73da171dfce0fad8c2ba4ef88bfed67a5271d588 -->
+<!-- source-config-fingerprint: 20908d9830df4312d636a8f35cc45b7fe93769ed55e07fbd1d0e8ca1ee8f38c7 -->
 
 ## 关联模型
+
+- [`gpt-6.3-astra`](../models/gpt-6.3-astra.md)
 
 - [`gpt-6.2-astra`](../models/gpt-6.2-astra.md)
 
@@ -45,10 +47,6 @@
 - [`gpt-5.2`](../models/gpt-5.2.md)
 - [`gpt-5.2-pro`](../models/gpt-5.2-pro.md)
 - [`gpt-5.1`](../models/gpt-5.1.md)
-- [`gpt-5`](../models/gpt-5.md)
-- [`gpt-5-pro`](../models/gpt-5-pro.md)
-- [`gpt-5-mini`](../models/gpt-5-mini.md)
-- [`gpt-5-nano`](../models/gpt-5-nano.md)
 - [`gpt-4.1`](../models/gpt-4.1.md)
 - [`gpt-4.1-mini`](../models/gpt-4.1-mini.md)
 - [`gpt-4.1-nano`](../models/gpt-4.1-nano.md)
@@ -60,10 +58,12 @@
 - [`tts-1-hd`](../models/tts-1-hd.md)
 - [`gpt-transcribe`](../models/gpt-transcribe.md)
 - [`whisper-1`](../models/whisper-1.md)
-- [`o3`](../models/o3.md)
-- [`o3-pro`](../models/o3-pro.md)
 - [`o3-mini`](../models/o3-mini.md)
 - [`o4-mini`](../models/o4-mini.md)
+
+## 2026-12-11 API 停服
+
+OpenAI API 公告列出 GPT-5、GPT-5 mini、GPT-5 nano、GPT-5 pro、o3、o3-pro 及六个日期快照于 2026-12-11 停服。本接入移除六条原预置，并将十二个官方 ID 写入 tombstones。历史参数仍在单模型文件里。[openai-api-retirements-20261212](../SOURCES.md#openai-api-retirements-20261212)
 
 ## 更新前检查
 

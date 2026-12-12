@@ -11,6 +11,8 @@ Argon 原厂共享 1048576 窗口，GenerateContent 单次流式 65536、非流�
 
 新型号的 tier、routingPriority、eligibleForAgent=false 与 defaultReference=false 是本仓策略；保持手动选择，未扩大默认自动路由。
 
+2026-12-12 复核。Google API Standard 已在 2026-12-01 更新为 USD 4/20/0.20 每百万 token。Google 公告自 2026-12-15 将此 ID 转发到 Gemini 4 Carbon 并按 Carbon 费率结算。本批仍保留 Argon 接入与单次输出预算。[google-pricing-20261212](../SOURCES.md#google-pricing-20261212) [google-changelog-20261212](../SOURCES.md#google-changelog-20261212)
+
 ## 字段级来源记录
 
 ### compute/model-specs/google.json
@@ -94,8 +96,8 @@ Argon 原厂共享 1048576 窗口，GenerateContent 单次流式 65536、非流�
     "video_understanding",
     "audio_understanding"
   ],
-  "inputPrice": 2,
-  "outputPrice": 10,
+  "inputPrice": 4,
+  "outputPrice": 20,
   "extra": {
     "reasoning": {
       "supportedEfforts": [
@@ -106,8 +108,8 @@ Argon 原厂共享 1048576 窗口，GenerateContent 单次流式 65536、非流�
       "defaultEffort": "medium"
     },
     "samplingParametersDeprecated": true,
-    "cachedInputPrice": 0.1,
-    "pricingNotes": "Google Standard USD/百万 tokens：截至 2026-11-30 输入 2、输出 10、隐式缓存读 0.10；2026-12-01 起分别为 4、20、0.20。无免费层，不支持显式缓存。预置采用非流式 REST 的 32768 上限，流式单次可达 65536；未启用 long decode/Interactions 后台续传，不能把百万输出作为当前原生接入上限。"
+    "cachedInputPrice": 0.2,
+    "pricingNotes": "Gemini API Standard USD/百万 tokens，2026-12-01 生效。无免费层；当前仅隐式缓存。原生直连保守使用非流式 REST 32768 输出，不启用 long decode。Google 公告自 2026-12-15 转发至 Carbon 并按 Carbon 费率结算。"
   }
 }
 ```
@@ -117,7 +119,7 @@ Argon 原厂共享 1048576 窗口，GenerateContent 单次流式 65536、非流�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-4-argon` | 1048576 / 32768 | USD：2 / 10 | `modelName`→[google-argon](../SOURCES.md#google-argon)、`contextWindow`→[google-argon](../SOURCES.md#google-argon)、`maxOutputTokens`→[google-argon-generate-content](../SOURCES.md#google-argon-generate-content)、`capabilities`→[google-argon](../SOURCES.md#google-argon)、`extra.reasoning`→[google-argon-thinking](../SOURCES.md#google-argon-thinking)、`extra.samplingParametersDeprecated`→[google-argon-latest](../SOURCES.md#google-argon-latest)、`inputPrice`→[google-argon-pricing](../SOURCES.md#google-argon-pricing)、`outputPrice`→[google-argon-pricing](../SOURCES.md#google-argon-pricing)、`extra.cachedInputPrice`→[google-argon-pricing](../SOURCES.md#google-argon-pricing) | [google-argon](../SOURCES.md#google-argon)、[google-argon-generate-content](../SOURCES.md#google-argon-generate-content)、[google-argon-thinking](../SOURCES.md#google-argon-thinking)、[google-argon-latest](../SOURCES.md#google-argon-latest)、[google-argon-pricing](../SOURCES.md#google-argon-pricing) | partial | `3c1bb2867146d24bd4e212c140a651b8721b1c179a90d171ff605fbcf823e9ef` |
+| `gemini-4-argon` | 1048576 / 32768 | USD：4 / 20 | `modelName`→[google-argon](../SOURCES.md#google-argon)、`contextWindow`→[google-argon](../SOURCES.md#google-argon)、`maxOutputTokens`→[google-argon-generate-content](../SOURCES.md#google-argon-generate-content)、`capabilities`→[google-argon](../SOURCES.md#google-argon)、`extra.reasoning`→[google-argon-thinking](../SOURCES.md#google-argon-thinking)、`extra.samplingParametersDeprecated`→[google-argon-latest](../SOURCES.md#google-argon-latest)、`inputPrice`→[google-pricing-20261212](../SOURCES.md#google-pricing-20261212)、`outputPrice`→[google-pricing-20261212](../SOURCES.md#google-pricing-20261212)、`extra.cachedInputPrice`→[google-pricing-20261212](../SOURCES.md#google-pricing-20261212) | [google-argon](../SOURCES.md#google-argon)、[google-argon-generate-content](../SOURCES.md#google-argon-generate-content)、[google-argon-thinking](../SOURCES.md#google-argon-thinking)、[google-argon-latest](../SOURCES.md#google-argon-latest)、[google-argon-pricing](../SOURCES.md#google-argon-pricing)、[google-pricing-20261212](../SOURCES.md#google-pricing-20261212) | partial | `ad10ea5613c28c782349053308a2aa95a65ce7c18bf6dca2d940c0f224f16342` |
 
 ## 待核实项
 

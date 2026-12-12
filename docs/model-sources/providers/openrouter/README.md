@@ -2,13 +2,19 @@
 
 [总索引](../../README.md) · [官网证据与边界](SOURCES.md) · [数据闭环核查](AUDIT.md)
 
-本目录包含 32 个单模型文件、1 个单接入面文件。各记录的核验日期与状态分别保留，新增条目见 2026-11-16 与 2026-11-18 批次。
+本目录包含 37 个单模型文件、1 个单接入面文件。各记录的核验日期与状态分别保留。
 
 ## 接入面
 
 - [compute/providers/openrouter.json](access/providers--openrouter.md)
 
 ## 模型
+
+- [`openai/gpt-6.3-astra`](models/openai--gpt-6.3-astra.md)
+- [`minimax/minimax-m4`](models/minimax--minimax-m4.md)
+- [`z-ai/glm-5.4`](models/z-ai--glm-5.4.md)
+- [`qwen/qwen4-35b-a3b`](models/qwen--qwen4-35b-a3b.md)
+- [`google/gemini-4-neon`](models/google--gemini-4-neon.md)
 
 - [`openai/gpt-6.2-astra-pro`](models/openai--gpt-6.2-astra-pro.md)
 

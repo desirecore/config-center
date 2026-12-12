@@ -99,6 +99,32 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
 - 读取日期：2026-11-02；状态：`fetched`；最终地址：https://platform.minimax.cn/docs/m-plan/faq.md。
 - 适用范围：M Plan 订阅 Key 与按量 Key 相互独立；有按量价格的 API 端点扣减套餐额度。
 
+## 2026-12-12 增量核查
+
+### minimax-m4-sdk-20261212
+
+- 入口：[minimax-m4-sdk-20261212](https://platform.minimax.cn/docs/api-reference/text-anthropic-api.md)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://platform.minimax.cn/docs/api-reference/text-anthropic-api.md。
+- 适用范围：MiniMax 国内 Anthropic 兼容 API，M4 精确 ID、窗口、输入、默认思考、工具与采样限制。
+
+### minimax-m4-messages-20261212
+
+- 入口：[minimax-m4-messages-20261212](https://platform.minimaxi.com/docs/api-reference/text-chat-anthropic.md)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://platform.minimax.cn/docs/api-reference/text-chat-anthropic.md。
+- 适用范围：国内 Messages API 明文 M4 输出上限 262144、推荐 131072，工具调用及多模态消息示例。
+
+### minimax-m4-pricing-20261212
+
+- 入口：[minimax-m4-pricing-20261212](https://platform.minimax.cn/docs/pricing/overview.md)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://platform.minimax.cn/docs/pricing/overview.md。
+- 适用范围：MiniMax 中国区按量 CNY 标准价，USD 国际价和 M Plan 额度独立。
+
+### minimax-m4-plan-20261212
+
+- 入口：[minimax-m4-plan-20261212](https://platform.minimax.cn/docs/m-plan/other-tools.md)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://platform.minimax.cn/docs/m-plan/other-tools.md。
+- 适用范围：国内 M Plan 明列 M4、Anthropic 兼容端点及工具配置示例。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -245,6 +271,46 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
       "checkedAt": "2026-11-02",
       "contentSha256": "6a290632357f826ba2d7a4d996c8ffb062263d9acc9071c98c08d4de286f35be",
       "resolvedUrl": "https://platform.minimax.cn/docs/m-plan/faq.md"
+    },
+    {
+      "id": "minimax-m4-sdk-20261212",
+      "url": "https://platform.minimax.cn/docs/api-reference/text-anthropic-api.md",
+      "kind": "official-doc",
+      "scope": "MiniMax 国内 Anthropic 兼容 API，M4 精确 ID、窗口、输入、默认思考、工具与采样限制。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "4017591a4566be3c4ef624580fc5d0f69ef465ef90b228a903b446f0fe214b21",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/text-anthropic-api.md"
+    },
+    {
+      "id": "minimax-m4-messages-20261212",
+      "url": "https://platform.minimaxi.com/docs/api-reference/text-chat-anthropic.md",
+      "kind": "official-doc",
+      "scope": "国内 Messages API 明文 M4 输出上限 262144、推荐 131072，工具调用及多模态消息示例。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "8dac95627ccfa7444f25088e7bb366b23b57c6bd206c0634e746c2d9d5754add",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/text-chat-anthropic.md"
+    },
+    {
+      "id": "minimax-m4-pricing-20261212",
+      "url": "https://platform.minimax.cn/docs/pricing/overview.md",
+      "kind": "official-doc",
+      "scope": "MiniMax 中国区按量 CNY 标准价，USD 国际价和 M Plan 额度独立。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "0c3fe7c75ed23c9fd1912dc6829135cbc02a2e4eb7629e0f694fad91320dfffa",
+      "resolvedUrl": "https://platform.minimax.cn/docs/pricing/overview.md"
+    },
+    {
+      "id": "minimax-m4-plan-20261212",
+      "url": "https://platform.minimax.cn/docs/m-plan/other-tools.md",
+      "kind": "official-doc",
+      "scope": "国内 M Plan 明列 M4、Anthropic 兼容端点及工具配置示例。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "817eafd48c96eb6c731eadf6cea49f28907c9e8985a6bf4d1ab00115cd702468",
+      "resolvedUrl": "https://platform.minimax.cn/docs/m-plan/other-tools.md"
     }
   ]
 }

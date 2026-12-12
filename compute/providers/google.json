@@ -15,7 +15,9 @@
     "embedding"
   ],
   "tombstones": [
-    "gemini-3.1-flash-lite-preview"
+    "gemini-3.1-flash-lite-preview",
+    "gemini-2.5-pro",
+    "gemini-2.5-flash"
   ],
   "models": [
     {
@@ -37,8 +39,8 @@
         "video_understanding",
         "audio_understanding"
       ],
-      "inputPrice": 2,
-      "outputPrice": 10,
+      "inputPrice": 4,
+      "outputPrice": 20,
       "extra": {
         "reasoning": {
           "supportedEfforts": [
@@ -49,8 +51,8 @@
           "defaultEffort": "medium"
         },
         "samplingParametersDeprecated": true,
-        "cachedInputPrice": 0.1,
-        "pricingNotes": "Google Standard USD/百万 tokens：截至 2026-11-30 输入 2、输出 10、隐式缓存读 0.10；2026-12-01 起分别为 4、20、0.20。无免费层，不支持显式缓存。预置采用非流式 REST 的 32768 上限，流式单次可达 65536；未启用 long decode/Interactions 后台续传，不能把百万输出作为当前原生接入上限。"
+        "cachedInputPrice": 0.2,
+        "pricingNotes": "Gemini API Standard USD/百万 tokens，2026-12-01 生效。无免费层；当前仅隐式缓存。原生直连保守使用非流式 REST 32768 输出，不启用 long decode。Google 公告自 2026-12-15 转发至 Carbon 并按 Carbon 费率结算。"
       }
     },
     {
@@ -301,53 +303,6 @@
       }
     },
     {
-      "modelName": "gemini-2.5-pro",
-      "displayName": "Gemini 2.5 Pro",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "Google Gemini 2.5 Pro，1,048,576 token 上下文，多模态",
-      "contextWindow": 1048576,
-      "maxOutputTokens": 65536,
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "vision",
-        "ultra_long_context",
-        "tool_use"
-      ],
-      "inputPrice": 1.25,
-      "outputPrice": 10,
-      "defaultTemperature": 1,
-      "defaultTopP": 0.95,
-      "extra": {}
-    },
-    {
-      "modelName": "gemini-2.5-flash",
-      "displayName": "Gemini 2.5 Flash",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "Google 高性价比模型，1,048,576 token 上下文，速度快",
-      "contextWindow": 1048576,
-      "maxOutputTokens": 65536,
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "vision",
-        "ultra_long_context",
-        "tool_use",
-        "fast"
-      ],
-      "inputPrice": 0.3,
-      "outputPrice": 2.5,
-      "defaultTemperature": 1,
-      "defaultTopP": 0.95,
-      "extra": {}
-    },
-    {
       "modelName": "text-embedding-005",
       "displayName": "Text Embedding 005",
       "serviceType": [
@@ -416,8 +371,8 @@
         "video_understanding",
         "audio_understanding"
       ],
-      "inputPrice": 2,
-      "outputPrice": 10,
+      "inputPrice": 4,
+      "outputPrice": 20,
       "extra": {
         "reasoning": {
           "supportedEfforts": [
@@ -428,8 +383,44 @@
           "defaultEffort": "medium"
         },
         "samplingParametersDeprecated": true,
-        "cachedInputPrice": 0.1,
-        "pricingNotes": "Google Standard USD/百万 tokens：截至 2026-11-30 输入 2、输出 10、隐式缓存读 0.10；2026-12-01 起分别为 4、20、0.20。无免费层，不支持显式缓存。当前原生接入采用非流式 REST 32768；流式单次 65536，未适配 long decode。"
+        "cachedInputPrice": 0.2,
+        "pricingNotes": "Gemini API Standard USD/百万 tokens，2026-12-01 生效。无免费层；当前仅隐式缓存。原生直连保守使用非流式 REST 32768 输出，不启用 long decode。"
+      }
+    },
+    {
+      "modelName": "gemini-4-neon",
+      "displayName": "Gemini 4 Neon",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "Gemini 4 Neon，支持多模态输入及长程推理",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 65536,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context",
+        "code",
+        "video_understanding",
+        "audio_understanding"
+      ],
+      "inputPrice": 3,
+      "outputPrice": 15,
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "defaultEffort": "high"
+        },
+        "thinkingOnly": true,
+        "samplingParametersDeprecated": true,
+        "cachedInputPrice": 0.15,
+        "pricingNotes": "Gemini API Standard USD/百万 tokens。无免费层；当前仅隐式缓存。普通单次输出65536，不启用 long decode。"
       }
     }
   ]

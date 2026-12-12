@@ -160,6 +160,68 @@ Carbon 与 Hydrogen 的上下文是统一 1048576（输入、思考与输出共�
 - 读取日期：2026-11-16；状态：`fetched`；最终地址：https://aistudio.google.com/docs/models/gemini-nano-banana-2.1.md。
 - 适用范围：Gemini Nano Banana 2.1；独立输入131072/输出32768、模态、函数调用不支持及图像能力。
 
+## 2026-12-12 增量核查
+
+### google-neon-20261212
+
+- 入口：[google-neon-20261212](https://aistudio.google.com/docs/models/gemini-4-neon.md?generate-content=true)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://aistudio.google.com/docs/models/gemini-4-neon.md?generate-content=true。
+- 适用范围：Gemini API GenerateContent 正式型号、统一窗口、同步输出与模态。
+
+### google-neon-guide-20261212
+
+- 入口：[google-neon-guide-20261212](https://aistudio.google.com/docs/whats-new-gemini-4-neon.md?generate-content=true)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://aistudio.google.com/docs/whats-new-gemini-4-neon.md?generate-content=true。
+- 适用范围：Gemini 4 Neon 的 GenerateContent 默认 high、档位、采样弃用与普通单次调用。
+
+### google-long-decode-20261212
+
+- 入口：[google-long-decode-20261212](https://aistudio.google.com/docs/long-decode.md?generate-content=true)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://aistudio.google.com/docs/long-decode.md?generate-content=true。
+- 适用范围：原生 generateContent 单次窗口与 continuation token 多跳长输出边界。
+
+### google-pricing-20261212
+
+- 入口：[google-pricing-20261212](https://aistudio.google.com/docs/pricing.md)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://aistudio.google.com/docs/pricing.md。
+- 适用范围：Google Gemini API 当前 Standard 付费美元价格、缓存与不同服务层级。
+
+### google-changelog-20261212
+
+- 入口：[google-changelog-20261212](https://aistudio.google.com/docs/changelog.md)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://aistudio.google.com/docs/changelog.md。
+- 适用范围：Gemini API 上线日期、Omni 1.1 到 1.2 的转发与 2027-01-12 缓存变更公告。
+
+### google-banana3-20261212
+
+- 入口：[google-banana3-20261212](https://aistudio.google.com/docs/models/gemini-nano-banana-3.md)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://aistudio.google.com/docs/models/gemini-nano-banana-3.md。
+- 适用范围：Nano Banana 3 独立输入输出限制、模态、图像生成与分层/透明图能力。
+
+### google-transcribe-20261212
+
+- 入口：[google-transcribe-20261212](https://aistudio.google.com/docs/models/gemini-transcribe-1.md)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://aistudio.google.com/docs/models/gemini-transcribe-1.md。
+- 适用范围：音频文件转写模型、独立限制与原生文本输出。
+
+### google-transcribe-live-20261212
+
+- 入口：[google-transcribe-live-20261212](https://aistudio.google.com/docs/models/gemini-transcribe-live-1.md)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://aistudio.google.com/docs/models/gemini-transcribe-live-1.md。
+- 适用范围：实时 PCM 音频转写的 WebSocket 入口和独立限制。
+
+### google-live-20261212
+
+- 入口：[google-live-20261212](https://aistudio.google.com/docs/models/gemini-4-live.md)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://aistudio.google.com/docs/models/gemini-4-live.md。
+- 适用范围：Gemini Live API 实时双向会话，独立模型 ID、输入输出及推理模式。
+
+### google-live-translate-20261212
+
+- 入口：[google-live-translate-20261212](https://aistudio.google.com/docs/models/gemini-4-live-translate.md)。
+- 读取日期：2026-12-12，状态：`fetched`，最终地址：https://aistudio.google.com/docs/models/gemini-4-live-translate.md。
+- 适用范围：Gemini Live API 实时语音翻译模型、输入输出与计价独立于转写。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -426,6 +488,106 @@ Carbon 与 Hydrogen 的上下文是统一 1048576（输入、思考与输出共�
       "checkedAt": "2026-11-16",
       "contentSha256": "19f5c3fb92311a1116e4011d59c22c1822634c44755aa2b83700d3666f392a2f",
       "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-nano-banana-2.1.md"
+    },
+    {
+      "id": "google-neon-20261212",
+      "url": "https://aistudio.google.com/docs/models/gemini-4-neon.md?generate-content=true",
+      "kind": "official-doc",
+      "scope": "Gemini API GenerateContent 正式型号、统一窗口、同步输出与模态。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "e302597b2698b97f09a263d83fbcdfe2aff72b310be8dd18aa410d747f08d43c",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-4-neon.md?generate-content=true"
+    },
+    {
+      "id": "google-neon-guide-20261212",
+      "url": "https://aistudio.google.com/docs/whats-new-gemini-4-neon.md?generate-content=true",
+      "kind": "official-doc",
+      "scope": "Gemini 4 Neon 的 GenerateContent 默认 high、档位、采样弃用与普通单次调用。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "01f5bc17a452bee00e108c918b3b3dd1f2deaeed16bb59074a8cc891701f1a24",
+      "resolvedUrl": "https://aistudio.google.com/docs/whats-new-gemini-4-neon.md?generate-content=true"
+    },
+    {
+      "id": "google-long-decode-20261212",
+      "url": "https://aistudio.google.com/docs/long-decode.md?generate-content=true",
+      "kind": "official-doc",
+      "scope": "原生 generateContent 单次窗口与 continuation token 多跳长输出边界。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "04e96893790dac282868b686d3e7d91db891b60d61a9ef51cb609fdeab5b9b28",
+      "resolvedUrl": "https://aistudio.google.com/docs/long-decode.md?generate-content=true"
+    },
+    {
+      "id": "google-pricing-20261212",
+      "url": "https://aistudio.google.com/docs/pricing.md",
+      "kind": "official-doc",
+      "scope": "Google Gemini API 当前 Standard 付费美元价格、缓存与不同服务层级。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "67972ed3c51956a349d29d6b90467f875a23e776657930753cd12a8b93bf6602",
+      "resolvedUrl": "https://aistudio.google.com/docs/pricing.md"
+    },
+    {
+      "id": "google-changelog-20261212",
+      "url": "https://aistudio.google.com/docs/changelog.md",
+      "kind": "official-doc",
+      "scope": "Gemini API 上线日期、Omni 1.1 到 1.2 的转发与 2027-01-12 缓存变更公告。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "1a60d2adf25df92d5588147ab064525b0c4002c995b6069facc895647ce51220",
+      "resolvedUrl": "https://aistudio.google.com/docs/changelog.md"
+    },
+    {
+      "id": "google-banana3-20261212",
+      "url": "https://aistudio.google.com/docs/models/gemini-nano-banana-3.md",
+      "kind": "official-doc",
+      "scope": "Nano Banana 3 独立输入输出限制、模态、图像生成与分层/透明图能力。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "f047c5eed13aaeebdd3feae18397fe22075abe0080886900a1a3d844bfe4865f",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-nano-banana-3.md"
+    },
+    {
+      "id": "google-transcribe-20261212",
+      "url": "https://aistudio.google.com/docs/models/gemini-transcribe-1.md",
+      "kind": "official-doc",
+      "scope": "音频文件转写模型、独立限制与原生文本输出。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "a7d5476e3355934a890bf94d8a0fcffa66ca20ed65a3fe0f6f298a0031544d56",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-transcribe-1.md"
+    },
+    {
+      "id": "google-transcribe-live-20261212",
+      "url": "https://aistudio.google.com/docs/models/gemini-transcribe-live-1.md",
+      "kind": "official-doc",
+      "scope": "实时 PCM 音频转写的 WebSocket 入口和独立限制。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "5bbd862538d5c85aaf6a8483a92e5c58e202219f365ea519e172c9acb44467c4",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-transcribe-live-1.md"
+    },
+    {
+      "id": "google-live-20261212",
+      "url": "https://aistudio.google.com/docs/models/gemini-4-live.md",
+      "kind": "official-doc",
+      "scope": "Gemini Live API 实时双向会话，独立模型 ID、输入输出及推理模式。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "7bcc4e5169843df06add948d0ecf5f05d18e7053edfbf82c975260857f2fac4c",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-4-live.md"
+    },
+    {
+      "id": "google-live-translate-20261212",
+      "url": "https://aistudio.google.com/docs/models/gemini-4-live-translate.md",
+      "kind": "official-doc",
+      "scope": "Gemini Live API 实时语音翻译模型、输入输出与计价独立于转写。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-12",
+      "contentSha256": "1c0097b80504eb96cbcf5f50026ce56448c0efa59fa9fb0f64a7c2498717cfd0",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-4-live-translate.md"
     }
   ]
 }

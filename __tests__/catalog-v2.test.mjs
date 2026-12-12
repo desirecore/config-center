@@ -142,7 +142,12 @@ test('implemented Responses format handles explicit override and mandatory Respo
  const direct={...model,request:{apiFormatOverride:'openai-responses'}};assert.equal(resolveEffectiveModel(spec,direct,options).eligibleForCall,true);
  const only={...model,request:{responsesOnly:true}};const result=resolveEffectiveModel(spec,only,options);assert.equal(result.apiFormat,'openai-responses');assert.equal(result.request.apiFormatOverride,'openai-responses');assert.equal(result.eligibleForCall,true);
  assert.ok(resolveEffectiveModel(spec,{...model,request:{apiFormatOverride:'unimplemented-native-api'}},options).blockedReasons.includes('unknown-adapter'));
- const listed=catalog.accesses.flatMap(a=>a.models).filter(m=>m.request.responsesOnly);assert.equal(listed.length,6);for(const m of listed)assert.equal(m.metadata.recordedExtra.responsesOnly,undefined);
+ const listed = catalog.accesses.flatMap(access => access.models.filter(row => row.request.responsesOnly));
+ assert.deepEqual(listed.map(row => row.apiModelId).sort(), [
+  'gpt-5.4-pro', 'gpt-5.5-pro', 'gpt-6.1-sol', 'gpt-6.1-terra',
+  'gpt-6.2-astra', 'gpt-6.2-sol', 'gpt-6.3-astra',
+ ]);
+ for (const row of listed) assert.equal(row.metadata.recordedExtra.responsesOnly, undefined);
 });
 
 test('root V1 is generated from canonical, rejects manual drift and never rewrites indexes or unrelated files',()=>{

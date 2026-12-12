@@ -11,6 +11,8 @@
 
 原厂支持 low/medium/high，默认 medium。Standard USD/M 优惠为输入2、输出（含思考）10、隐式缓存读0.10，至2026-11-30；2026-12-01起分别4、20、0.20。无免费层。去除 temperature/top_p/top_k，只支持隐式缓存，不声明显式缓存。初读的旧工作区已安装 pi-ai 1.0.2，通过 thinkingBudget 映射 Gemini 4 档位（官网允许兼容但返回警告）；隔离最新 dev 按锁安装的 pi-ai 1.5.0 已识别 Gemini 4 并使用原生 thinkingLevel。两版都没有可确认的原生 xhigh 透传，本批三档接入限制保持不变；这不证明 1.5.0 已随正式客户端铺开，也没有执行账号调用。新型号保持手动选择，路由 tier/priority/eligibleForAgent/defaultReference 属于本仓策略。
 
+2026-12-12 复核实际生效价格。Google Standard 自 2026-12-01 起采用 USD 4 / 20 / 0.20 每百万 token（输入 / 输出 / 隐式缓存读），前值 2 / 10 / 0.10 为历史价格。原厂窗口、同步输出预算及 OpenRouter 费率分别维护。2027-01-12 的缓存新规仍为未来合同。[google-pricing-20261212](../SOURCES.md#google-pricing-20261212) [google-changelog-20261212](../SOURCES.md#google-changelog-20261212)
+
 ## 字段级来源记录
 
 ### compute/model-specs/google.json
@@ -94,8 +96,8 @@
     "video_understanding",
     "audio_understanding"
   ],
-  "inputPrice": 2,
-  "outputPrice": 10,
+  "inputPrice": 4,
+  "outputPrice": 20,
   "extra": {
     "reasoning": {
       "supportedEfforts": [
@@ -106,8 +108,8 @@
       "defaultEffort": "medium"
     },
     "samplingParametersDeprecated": true,
-    "cachedInputPrice": 0.1,
-    "pricingNotes": "Google Standard USD/百万 tokens：截至 2026-11-30 输入 2、输出 10、隐式缓存读 0.10；2026-12-01 起分别为 4、20、0.20。无免费层，不支持显式缓存。当前原生接入采用非流式 REST 32768；流式单次 65536，未适配 long decode。"
+    "cachedInputPrice": 0.2,
+    "pricingNotes": "Gemini API Standard USD/百万 tokens，2026-12-01 生效。无免费层；当前仅隐式缓存。原生直连保守使用非流式 REST 32768 输出，不启用 long decode。"
   }
 }
 ```
@@ -117,7 +119,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-4-carbon` | 1048576 / 32768 | USD：2 / 10 | `modelName`→[google-carbon](../SOURCES.md#google-carbon)、`contextWindow`→[google-carbon](../SOURCES.md#google-carbon)、`maxOutputTokens`→[google-gemini4-generate-content](../SOURCES.md#google-gemini4-generate-content)、`capabilities`→[google-carbon](../SOURCES.md#google-carbon)、`extra.reasoning.defaultEffort`→[google-carbon-generate-content](../SOURCES.md#google-carbon-generate-content)、`extra.reasoning.supportedEfforts`→[google-carbon-generate-content](../SOURCES.md#google-carbon-generate-content)、`extra.samplingParametersDeprecated`→[google-carbon-generate-content](../SOURCES.md#google-carbon-generate-content)、`inputPrice`→[google-gemini4-pricing](../SOURCES.md#google-gemini4-pricing)、`outputPrice`→[google-gemini4-pricing](../SOURCES.md#google-gemini4-pricing)、`extra.cachedInputPrice`→[google-gemini4-pricing](../SOURCES.md#google-gemini4-pricing) | [google-carbon](../SOURCES.md#google-carbon)、[google-gemini4-generate-content](../SOURCES.md#google-gemini4-generate-content)、[google-carbon-generate-content](../SOURCES.md#google-carbon-generate-content)、[google-gemini4-pricing](../SOURCES.md#google-gemini4-pricing) | partial | `6810ff0152a4d83799fd1b444c9b1dc5474130437ba915921cff3ddd5c295f36` |
+| `gemini-4-carbon` | 1048576 / 32768 | USD：4 / 20 | `modelName`→[google-carbon](../SOURCES.md#google-carbon)、`contextWindow`→[google-carbon](../SOURCES.md#google-carbon)、`maxOutputTokens`→[google-gemini4-generate-content](../SOURCES.md#google-gemini4-generate-content)、`capabilities`→[google-carbon](../SOURCES.md#google-carbon)、`extra.reasoning.defaultEffort`→[google-carbon-generate-content](../SOURCES.md#google-carbon-generate-content)、`extra.reasoning.supportedEfforts`→[google-carbon-generate-content](../SOURCES.md#google-carbon-generate-content)、`extra.samplingParametersDeprecated`→[google-carbon-generate-content](../SOURCES.md#google-carbon-generate-content)、`inputPrice`→[google-pricing-20261212](../SOURCES.md#google-pricing-20261212)、`outputPrice`→[google-pricing-20261212](../SOURCES.md#google-pricing-20261212)、`extra.cachedInputPrice`→[google-pricing-20261212](../SOURCES.md#google-pricing-20261212) | [google-carbon](../SOURCES.md#google-carbon)、[google-gemini4-generate-content](../SOURCES.md#google-gemini4-generate-content)、[google-carbon-generate-content](../SOURCES.md#google-carbon-generate-content)、[google-pricing-20261212](../SOURCES.md#google-pricing-20261212)、[google-gemini4-pricing](../SOURCES.md#google-gemini4-pricing) | partial | `6f54da3937cbdbf087b1d33c0ce7752ddc7377c4560cde841be64e25d19580c7` |
 
 ## 待核实项
 

@@ -13,6 +13,8 @@
 
 ## 模型
 
+- [`glm-5.4`](models/glm-5.4.md)
+
 - [`glm-5.3-flashx-legal`](models/glm-5.3-flashx-legal.md)
 
 - [`embedding-3`](models/embedding-3.md)
