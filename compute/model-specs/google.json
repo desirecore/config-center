@@ -1,0 +1,905 @@
+{
+  "description": "Google Gemini 系列模型规格。参数来源：config-center compute/providers/google.json。",
+  "specs": [
+    {
+      "displayName": "Gemini 4 Argon",
+      "family": "gemini-4-argon",
+      "match": {
+        "exact": [
+          "gemini-4-argon",
+          "google/gemini-4-argon"
+        ]
+      },
+      "id": "gemini-4-argon",
+      "spec": {
+        "contextWindow": 1048576,
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "tool_use",
+          "long_context",
+          "video_understanding",
+          "audio_understanding"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "Gemini 4 Argon，共享 1048576 token 窗口；单次流式输出 65536，非流式 REST 32768；百万输出需要额外 long decode 流程",
+        "extra": {
+          "samplingParametersDeprecated": true
+        }
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "medium",
+            "high"
+          ],
+          "defaultMode": "medium"
+        }
+      }
+    },
+    {
+      "displayName": "Gemini Embedding 2",
+      "family": "gemini-embedding-2",
+      "match": {
+        "exact": [
+          "gemini-embedding-2"
+        ]
+      },
+      "id": "gemini-embedding-2",
+      "spec": {
+        "contextWindow": 8192,
+        "capabilities": [
+          "text_embedding",
+          "vision",
+          "audio_understanding",
+          "video_understanding",
+          "multilingual"
+        ],
+        "serviceType": [
+          "embedding"
+        ],
+        "description": "Gemini Embedding 2，原生多模态嵌入，8192 token 输入，共享文本/图像/音视频向量空间",
+        "extra": {
+          "dimensions": [
+            768,
+            1536,
+            3072
+          ],
+          "defaultDimension": 3072
+        }
+      }
+    },
+    {
+      "displayName": "gemini-3.5-transcribe-live",
+      "family": "gemini-3.5-transcribe-live",
+      "match": {
+        "exact": [
+          "gemini-3.5-transcribe-live"
+        ]
+      },
+      "id": "gemini-3.5-transcribe-live",
+      "spec": {
+        "capabilities": [
+          "asr",
+          "realtime"
+        ],
+        "serviceType": [
+          "asr"
+        ],
+        "description": "gemini-3.5-transcribe-live，官方模型目录；原生音频协议需客户端适配"
+      }
+    },
+    {
+      "displayName": "gemini-3.5-transcribe",
+      "family": "gemini-3.5-transcribe",
+      "match": {
+        "exact": [
+          "gemini-3.5-transcribe"
+        ]
+      },
+      "id": "gemini-3.5-transcribe",
+      "spec": {
+        "capabilities": [
+          "asr"
+        ],
+        "serviceType": [
+          "asr"
+        ],
+        "description": "gemini-3.5-transcribe，官方模型目录；原生音频协议需客户端适配"
+      }
+    },
+    {
+      "displayName": "gemini-3.8-live-extended-thinking",
+      "family": "gemini-3.8-live-extended-thinking",
+      "match": {
+        "exact": [
+          "gemini-3.8-live-extended-thinking"
+        ]
+      },
+      "id": "gemini-3.8-live-extended-thinking",
+      "spec": {
+        "capabilities": [
+          "realtime",
+          "speech_to_speech",
+          "reasoning"
+        ],
+        "serviceType": [
+          "realtime_voice"
+        ],
+        "description": "gemini-3.8-live-extended-thinking，官方模型目录；原生音频协议需客户端适配"
+      }
+    },
+    {
+      "displayName": "gemini-3.8-live",
+      "family": "gemini-3.8-live",
+      "match": {
+        "exact": [
+          "gemini-3.8-live"
+        ]
+      },
+      "id": "gemini-3.8-live",
+      "spec": {
+        "capabilities": [
+          "realtime",
+          "speech_to_speech"
+        ],
+        "serviceType": [
+          "realtime_voice"
+        ],
+        "description": "gemini-3.8-live，官方模型目录；原生音频协议需客户端适配"
+      }
+    },
+    {
+      "displayName": "gemini-3.8-flash-lite-tts",
+      "family": "gemini-3.8-flash-lite-tts",
+      "match": {
+        "exact": [
+          "gemini-3.8-flash-lite-tts"
+        ]
+      },
+      "id": "gemini-3.8-flash-lite-tts",
+      "spec": {
+        "capabilities": [
+          "tts",
+          "fast"
+        ],
+        "serviceType": [
+          "tts"
+        ],
+        "description": "gemini-3.8-flash-lite-tts，官方模型目录；原生音频协议需客户端适配"
+      }
+    },
+    {
+      "displayName": "gemini-3.8-flash-tts",
+      "family": "gemini-3.8-flash-tts",
+      "match": {
+        "exact": [
+          "gemini-3.8-flash-tts"
+        ]
+      },
+      "id": "gemini-3.8-flash-tts",
+      "spec": {
+        "capabilities": [
+          "tts"
+        ],
+        "serviceType": [
+          "tts"
+        ],
+        "description": "gemini-3.8-flash-tts，官方模型目录；原生音频协议需客户端适配",
+        "contextWindow": 8192,
+        "maxOutputTokens": 16384
+      }
+    },
+    {
+      "displayName": "Gemini 3.8 Flash",
+      "family": "gemini-3.8-flash",
+      "match": {
+        "exact": [
+          "gemini-3.8-flash"
+        ]
+      },
+      "id": "gemini-3.8-flash",
+      "spec": {
+        "contextWindow": 1048576,
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "video_understanding",
+          "audio_understanding",
+          "ultra_long_context",
+          "tool_use",
+          "fast"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "defaultTemperature": 1,
+        "supportsReasoning": true,
+        "description": "Gemini 3.8 Flash，稳定版，支持多模态输入和 1M 上下文"
+      },
+      "routing": {
+        "tier": "balanced",
+        "routingPriority": 10,
+        "eligibleForAgent": true,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "medium",
+            "high"
+          ],
+          "defaultMode": "medium"
+        }
+      }
+    },
+    {
+      "displayName": "Gemini 3.7 Flash",
+      "family": "gemini-3.7-flash",
+      "match": {
+        "exact": [
+          "gemini-3.7-flash"
+        ]
+      },
+      "id": "gemini-3.7-flash",
+      "spec": {
+        "contextWindow": 1048576,
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "video_understanding",
+          "audio_understanding",
+          "ultra_long_context",
+          "tool_use",
+          "fast"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "defaultTemperature": 1,
+        "supportsReasoning": true,
+        "description": "Gemini 3.7 Flash，稳定版，支持多模态输入和 1M 上下文"
+      },
+      "routing": {
+        "tier": "balanced",
+        "routingPriority": 20,
+        "eligibleForAgent": true,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "medium",
+            "high"
+          ],
+          "defaultMode": "medium"
+        }
+      }
+    },
+    {
+      "displayName": "Gemini 3.5 Flash-Lite",
+      "family": "gemini-3.5-flash-lite",
+      "match": {
+        "exact": [
+          "gemini-3.5-flash-lite"
+        ]
+      },
+      "id": "gemini-3.5-flash-lite",
+      "spec": {
+        "contextWindow": 1048576,
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "video_understanding",
+          "audio_understanding",
+          "ultra_long_context",
+          "tool_use",
+          "fast"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "defaultTemperature": 1,
+        "supportsReasoning": true,
+        "description": "Gemini 3.5 Flash-Lite，稳定版，支持多模态输入和 1M 上下文"
+      },
+      "routing": {
+        "tier": "lightweight",
+        "routingPriority": 20,
+        "eligibleForAgent": true,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "medium",
+            "high"
+          ],
+          "defaultMode": "medium"
+        }
+      }
+    },
+    {
+      "displayName": "Gemini 3.1 Flash Lite Image (Nano Banana 2 Lite)",
+      "family": "gemini-3.1-flash-lite-image",
+      "match": {
+        "exact": [
+          "gemini-3.1-flash-lite-image"
+        ]
+      },
+      "id": "gemini-3.1-flash-lite-image",
+      "spec": {
+        "contextWindow": 65536,
+        "maxOutputTokens": 4096,
+        "capabilities": [
+          "chat",
+          "vision",
+          "image_generation",
+          "image_editing",
+          "tool_use"
+        ],
+        "serviceType": [
+          "image_gen"
+        ],
+        "supportsReasoning": true,
+        "description": "Nano Banana 2 Lite，Google 面向高吞吐图像生成与编辑的轻量模型",
+        "releasedAt": "2026-06-30"
+      }
+    },
+    {
+      "displayName": "Gemini 3.5 Flash",
+      "family": "gemini-3.5",
+      "match": {
+        "exact": [
+          "gemini-3.5-flash"
+        ],
+        "patterns": [
+          "gemini-3.5-flash*"
+        ]
+      },
+      "id": "gemini-3.5-flash",
+      "spec": {
+        "contextWindow": 1048576,
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "video_understanding",
+          "audio_understanding",
+          "ultra_long_context",
+          "tool_use",
+          "fast"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "defaultTemperature": 1,
+        "supportsReasoning": true,
+        "description": "Google Gemini 3.5 Flash，全模态高性价比模型，100 万上下文"
+      }
+    },
+    {
+      "displayName": "Gemini 3.1 Flash Image (Nano Banana 2)",
+      "family": "gemini-3.1",
+      "match": {
+        "exact": [
+          "gemini-3.1-flash-image"
+        ],
+        "patterns": [
+          "gemini-3.1-flash-image*"
+        ]
+      },
+      "id": "gemini-3.1-flash-image",
+      "spec": {
+        "contextWindow": 131072,
+        "maxOutputTokens": 32768,
+        "capabilities": [
+          "image_generation",
+          "image_editing",
+          "text_rendering"
+        ],
+        "serviceType": [
+          "image_gen"
+        ],
+        "description": "Google Nano Banana 2，最新文生图与编辑模型"
+      }
+    },
+    {
+      "displayName": "Gemini 3.1 Pro",
+      "family": "gemini-3.1",
+      "id": "gemini-3.1-pro-preview",
+      "spec": {
+        "contextWindow": 1048576,
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "ultra_long_context",
+          "tool_use"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "defaultTemperature": 1,
+        "supportsReasoning": true
+      }
+    },
+    {
+      "displayName": "Gemini 3 Flash",
+      "family": "gemini-3",
+      "id": "gemini-3-flash-preview",
+      "spec": {
+        "contextWindow": 1048576,
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "ultra_long_context",
+          "tool_use",
+          "fast"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "defaultTemperature": 1,
+        "supportsReasoning": true
+      }
+    },
+    {
+      "displayName": "Gemini 2.5 Pro",
+      "family": "gemini-2.5",
+      "match": {
+        "patterns": [
+          "gemini-2.5-pro*"
+        ]
+      },
+      "id": "gemini-2.5-pro",
+      "spec": {
+        "contextWindow": 1048576,
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "ultra_long_context",
+          "tool_use"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "defaultTemperature": 1,
+        "supportsReasoning": true
+      }
+    },
+    {
+      "displayName": "Gemini 2.5 Flash",
+      "family": "gemini-2.5",
+      "match": {
+        "patterns": [
+          "gemini-2.5-flash*"
+        ]
+      },
+      "id": "gemini-2.5-flash",
+      "spec": {
+        "contextWindow": 1048576,
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "ultra_long_context",
+          "tool_use",
+          "fast"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "defaultTemperature": 1,
+        "supportsReasoning": true
+      }
+    },
+    {
+      "displayName": "Gemini 3.1 Flash-Lite Preview",
+      "family": "gemini-3.1",
+      "match": {
+        "exact": [
+          "gemini-3.1-flash-lite-preview"
+        ],
+        "patterns": [
+          "gemini-3.1-flash-lite*"
+        ]
+      },
+      "id": "gemini-3.1-flash-lite-preview",
+      "spec": {
+        "contextWindow": 1048576,
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "ultra_long_context",
+          "tool_use",
+          "fast"
+        ],
+        "serviceType": [
+          "fast"
+        ],
+        "defaultTemperature": 1,
+        "description": "Google Gemini 3.1 Flash-Lite Preview，低成本高吞吐多模态模型"
+      }
+    },
+    {
+      "displayName": "Text Embedding 005",
+      "family": "text-embedding",
+      "match": {
+        "exact": [
+          "text-embedding-005"
+        ]
+      },
+      "id": "text-embedding-005",
+      "spec": {
+        "contextWindow": 2048,
+        "capabilities": [
+          "text_embedding",
+          "semantic_search"
+        ],
+        "serviceType": [
+          "embedding"
+        ],
+        "description": "Google 文本嵌入模型，768 维度"
+      }
+    },
+    {
+      "displayName": "Gemini Nano Banana 2.1",
+      "family": "gemini-nano-banana-2.1",
+      "match": {
+        "exact": [
+          "gemini-nano-banana-2.1",
+          "google/gemini-nano-banana-2.1"
+        ]
+      },
+      "id": "gemini-nano-banana-2.1",
+      "spec": {
+        "maxOutputTokens": 32768,
+        "capabilities": [
+          "image_generation",
+          "image_editing",
+          "text_rendering"
+        ],
+        "serviceType": [
+          "image_gen"
+        ],
+        "description": "Gemini Nano Banana 2.1，支持文字、图像、视频和 PDF 输入的图像生成与编辑模型",
+        "supportsReasoning": true
+      }
+    },
+    {
+      "displayName": "Gemini Omni 1.2 Flash",
+      "family": "gemini-omni-1.2-flash",
+      "match": {
+        "exact": [
+          "gemini-omni-1.2-flash",
+          "google/gemini-omni-1.2-flash"
+        ]
+      },
+      "id": "gemini-omni-1.2-flash",
+      "spec": {
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "video_generation",
+          "video_editing",
+          "audio_generation"
+        ],
+        "serviceType": [
+          "video_gen"
+        ],
+        "description": "Gemini Omni 1.2 Flash，支持原生音频的视频生成与编辑模型"
+      }
+    },
+    {
+      "displayName": "Gemini Omni 1.1 Flash",
+      "family": "gemini-omni-1.1-flash",
+      "match": {
+        "exact": [
+          "gemini-omni-1.1-flash",
+          "google/gemini-omni-1.1-flash"
+        ]
+      },
+      "id": "gemini-omni-1.1-flash",
+      "spec": {
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "video_generation",
+          "video_editing"
+        ],
+        "serviceType": [
+          "video_gen"
+        ],
+        "description": "Gemini Omni 1.1 Flash，多模态视频生成与编辑模型"
+      }
+    },
+    {
+      "displayName": "Gemini 4 Hydrogen",
+      "family": "gemini-4-hydrogen",
+      "match": {
+        "exact": [
+          "gemini-4-hydrogen",
+          "google/gemini-4-hydrogen"
+        ]
+      },
+      "id": "gemini-4-hydrogen",
+      "spec": {
+        "contextWindow": 1048576,
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "tool_use",
+          "long_context",
+          "video_understanding",
+          "audio_understanding"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "Gemini 4 Hydrogen，面向高吞吐编程与多模态智能体任务",
+        "extra": {
+          "samplingParametersDeprecated": true
+        }
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "defaultMode": "high"
+        }
+      }
+    },
+    {
+      "displayName": "Gemini 4 Carbon",
+      "family": "gemini-4-carbon",
+      "match": {
+        "exact": [
+          "gemini-4-carbon",
+          "google/gemini-4-carbon"
+        ]
+      },
+      "id": "gemini-4-carbon",
+      "spec": {
+        "contextWindow": 1048576,
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "tool_use",
+          "long_context",
+          "video_understanding",
+          "audio_understanding"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "Gemini 4 Carbon，面向编程、复杂推理与多模态长上下文任务",
+        "extra": {
+          "samplingParametersDeprecated": true
+        }
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "medium",
+            "high"
+          ],
+          "defaultMode": "medium"
+        }
+      }
+    },
+    {
+      "displayName": "Gemini 4 Neon",
+      "family": "gemini-4-neon",
+      "match": {
+        "exact": [
+          "gemini-4-neon",
+          "google/gemini-4-neon"
+        ]
+      },
+      "id": "gemini-4-neon",
+      "spec": {
+        "contextWindow": 1048576,
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "vision",
+          "tool_use",
+          "long_context",
+          "code",
+          "video_understanding",
+          "audio_understanding"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "Gemini 4 Neon，支持多模态输入及长程推理",
+        "extra": {
+          "thinkingOnly": true,
+          "samplingParametersDeprecated": true
+        }
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "defaultMode": "high"
+        }
+      }
+    },
+    {
+      "displayName": "Gemini Nano Banana 3",
+      "family": "gemini-nano-banana-3",
+      "match": {
+        "exact": [
+          "gemini-nano-banana-3"
+        ]
+      },
+      "id": "gemini-nano-banana-3",
+      "spec": {
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "image_generation",
+          "image_editing"
+        ],
+        "serviceType": [
+          "image_gen"
+        ],
+        "description": "文本、图像和视频输入，生成图像及文本；原生透明度与最高 8K 图像输出",
+        "supportsReasoning": true
+      }
+    },
+    {
+      "displayName": "Gemini Transcribe 1",
+      "family": "gemini-transcribe-1",
+      "match": {
+        "exact": [
+          "gemini-transcribe-1"
+        ]
+      },
+      "id": "gemini-transcribe-1",
+      "spec": {
+        "maxOutputTokens": 262144,
+        "capabilities": [
+          "asr"
+        ],
+        "serviceType": [
+          "asr"
+        ],
+        "description": "最长 8 小时的音频转写，包含时间戳与说话人标注"
+      }
+    },
+    {
+      "displayName": "Gemini Transcribe Live 1",
+      "family": "gemini-transcribe-live-1",
+      "match": {
+        "exact": [
+          "gemini-transcribe-live-1"
+        ]
+      },
+      "id": "gemini-transcribe-live-1",
+      "spec": {
+        "maxOutputTokens": 8192,
+        "capabilities": [
+          "asr"
+        ],
+        "serviceType": [
+          "asr"
+        ],
+        "description": "实时 PCM 音频转写，输出中间与最终文本"
+      }
+    },
+    {
+      "displayName": "Gemini 4 Live",
+      "family": "gemini-4-live",
+      "match": {
+        "exact": [
+          "gemini-4-live"
+        ]
+      },
+      "id": "gemini-4-live",
+      "spec": {
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "omni",
+          "vision",
+          "audio_understanding",
+          "video_understanding"
+        ],
+        "serviceType": [
+          "omni"
+        ],
+        "description": "Gemini Live API 原生实时双向会话，支持多模态输入、语音和文本输出",
+        "supportsReasoning": true
+      }
+    },
+    {
+      "displayName": "Gemini 4 Live Translate",
+      "family": "gemini-4-live-translate",
+      "match": {
+        "exact": [
+          "gemini-4-live-translate"
+        ]
+      },
+      "id": "gemini-4-live-translate",
+      "spec": {
+        "maxOutputTokens": 32768,
+        "capabilities": [
+          "translation"
+        ],
+        "serviceType": [
+          "translation"
+        ],
+        "description": "Gemini Live API 的实时语音翻译，输出译音及转写文本"
+      }
+    }
+  ]
+}

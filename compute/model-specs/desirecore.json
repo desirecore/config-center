@@ -1,0 +1,53 @@
+{
+  "description": "DesireCore 云端模型共享规格，用于匹配云端下发的精确模型 ID。",
+  "specs": [
+    {
+      "displayName": "desirecore-flash",
+      "family": "desirecore-flash",
+      "match": {
+        "exact": [
+          "desirecore-flash"
+        ]
+      },
+      "id": "desirecore-flash",
+      "spec": {
+        "contextWindow": 1050000,
+        "maxOutputTokens": 128000,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "tool_use",
+          "long_context"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "desirecore-flash，面向日常编程、写作与智能体任务的多模态推理模型",
+        "extra": {
+          "thinkingOnly": true,
+          "samplingParametersDeprecated": true
+        }
+      },
+      "routing": {
+        "tier": "balanced",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultMode": "auto"
+        }
+      }
+    }
+  ]
+}

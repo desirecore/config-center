@@ -1,0 +1,44 @@
+{
+  "python": {
+    "name": "3.13",
+    "version": "3.13.9",
+    "distTag": "20251014",
+    "archives": {
+      "darwin-arm64": "20251014/cpython-3.13.9+20251014-aarch64-apple-darwin-install_only_stripped.tar.gz",
+      "darwin-x64": "20251014/cpython-3.13.9+20251014-x86_64-apple-darwin-install_only_stripped.tar.gz",
+      "win32-x64": "20251014/cpython-3.13.9+20251014-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+      "win32-arm64": "20251014/cpython-3.13.9+20251014-aarch64-pc-windows-msvc-install_only_stripped.tar.gz",
+      "linux-x64": "20251014/cpython-3.13.9+20251014-x86_64-unknown-linux-gnu-install_only_stripped.tar.gz",
+      "linux-arm64": "20251014/cpython-3.13.9+20251014-aarch64-unknown-linux-gnu-install_only_stripped.tar.gz"
+    },
+    "sha256": {
+      "darwin-arm64": "52721745b0fa3196e4d0381fa5c06dda1d54343b90d49d90c3bba52d1171bd98",
+      "darwin-x64": "7c33b153a69c6255e6f2659cf39738f316b03969d6230d7bc47c73b7fde9a0d4",
+      "win32-x64": "76e0a9749c4deeb975a4b6b36d54be4e43f0c2a4c654bedab5d2e4d62dbc3006",
+      "win32-arm64": "419cce7a099d21389fca32a9fd4f7364fc61b91a760369c803de57c6ee1ddb99",
+      "linux-x64": "c0ccda275948c79996e46993c2c5476ff5cca606dee530f1dea712179131b348",
+      "linux-arm64": "baa3d107d17e4328448e30c3c9c83cca0eb41ca7a37c10982e14d46a5c3db07d"
+    }
+  },
+  "node": {
+    "version": "26.13.0",
+    "ltsCodename": "Lithium",
+    "archives": {
+      "darwin-arm64": "v26.13.0/node-v26.13.0-darwin-arm64.tar.gz",
+      "darwin-x64": "v26.13.0/node-v26.13.0-darwin-x64.tar.gz",
+      "win32-x64": "v26.13.0/node-v26.13.0-win-x64.zip",
+      "win32-arm64": "v26.13.0/node-v26.13.0-win-arm64.zip",
+      "linux-x64": "v26.13.0/node-v26.13.0-linux-x64.tar.gz",
+      "linux-arm64": "v26.13.0/node-v26.13.0-linux-arm64.tar.gz"
+    },
+    "sha256": {
+      "darwin-arm64": "d38bd5e5a2ddce6bbb5ce45e46e208337da4d51fffe611e567fd32073d6439f6",
+      "darwin-x64": "525c9b29bb0263d687de60a4cec0e2a6db876a8eb032369e5795eca71e7c358e",
+      "win32-x64": "dcc60d59a0746999f99064a01c020445d54d84228c691cdbf25b49ac3b59150a",
+      "win32-arm64": "a9427139595156ef484e1fb08957676e09d4232368dd1743a2a9f93f3d241b14",
+      "linux-x64": "5848553868b402d3fabb5b09270649977780a390f832155721025a08b5104455",
+      "linux-arm64": "439e9c438acdf6a6ffe47418da709153d66c4bed812e30a473faacb107dd2791"
+    }
+  },
+  "minClientVersion": "10.0.201"
+}

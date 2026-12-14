@@ -1,0 +1,981 @@
+{
+  "id": "provider-openrouter-001",
+  "provider": "openrouter",
+  "label": "OpenRouter",
+  "baseUrl": "https://openrouter.ai/api/v1",
+  "apiFormat": "openai-completions",
+  "apiKeyRef": "openrouter",
+  "apiKeyVerified": false,
+  "enabled": false,
+  "status": "unconfigured",
+  "priceCurrency": "USD",
+  "services": [
+    "chat",
+    "reasoning",
+    "vision"
+  ],
+  "tombstones": [
+    "stealth/ox-alpha",
+    "openai/gpt-oss-120b:free",
+    "qwen/qwen3-coder:free"
+  ],
+  "models": [
+    {
+      "modelName": "mistralai/mistral-large-4-0",
+      "displayName": "Mistral Large 4",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "Mistral Large 4，OpenRouter 独立托管入口；参数与美元计价以平台目录为准",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 262144,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "code",
+        "vision",
+        "tool_use",
+        "long_context"
+      ],
+      "inputPrice": 1.36,
+      "outputPrice": 4.18,
+      "extra": {
+        "cachedInputPrice": 0.14,
+        "pricingNotes": "OpenRouter 官方 Models API 2026-10-28 快照；USD/token 乘 1000000；窗口与输出是该平台独立托管合同，不反写原厂或订阅接入。"
+      }
+    },
+    {
+      "modelName": "google/gemini-4-argon",
+      "displayName": "Gemini 4 Argon",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "Gemini 4 Argon，OpenRouter 独立托管入口；参数与美元计价以平台目录为准",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 943718,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "code",
+        "vision",
+        "tool_use",
+        "long_context",
+        "video_understanding",
+        "audio_understanding"
+      ],
+      "inputPrice": 2,
+      "outputPrice": 10,
+      "extra": {
+        "cachedInputPrice": 0.1,
+        "pricingNotes": "OpenRouter 官方 Models API 2026-10-28 快照；USD/token 乘 1000000；窗口与输出是该平台独立托管合同，不反写原厂或订阅接入。"
+      }
+    },
+    {
+      "modelName": "moonshotai/kimi-k3.1-pro",
+      "displayName": "Kimi K3.1 Pro",
+      "serviceType": [
+        "reasoning"
+      ],
+      "description": "Kimi K3.1 Pro，OpenRouter 独立托管入口；参数与美元计价以平台目录为准",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 943718,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "code",
+        "vision",
+        "tool_use",
+        "long_context",
+        "video_understanding"
+      ],
+      "inputPrice": 2,
+      "outputPrice": 10,
+      "extra": {
+        "cachedInputPrice": 0.2,
+        "pricingNotes": "OpenRouter 官方 Models API 2026-10-28 快照；USD/token 乘 1000000；窗口与输出是该平台独立托管合同，不反写原厂或订阅接入。"
+      }
+    },
+    {
+      "modelName": "minimax/minimax-m3.1-flash",
+      "displayName": "MiniMax M3.1 Flash",
+      "serviceType": [
+        "chat",
+        "reasoning",
+        "vision"
+      ],
+      "description": "MiniMax M3.1 Flash，OpenRouter 独立托管入口；参数与美元计价以平台目录为准",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 524288,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "code",
+        "vision",
+        "tool_use",
+        "long_context",
+        "video_understanding"
+      ],
+      "inputPrice": 0.15,
+      "outputPrice": 0.6,
+      "extra": {
+        "cachedInputPrice": 0.015,
+        "pricingNotes": "OpenRouter 官方 Models API 2026-10-28 快照；USD/token 乘 1000000；窗口与输出是该平台独立托管合同，不反写原厂或订阅接入。"
+      }
+    },
+    {
+      "modelName": "anthropic/claude-haiku-5.5",
+      "displayName": "Claude Haiku 5.5",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "Claude Haiku 5.5，OpenRouter 独立托管入口；参数与美元计价以平台目录为准",
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "code",
+        "vision",
+        "tool_use",
+        "long_context"
+      ],
+      "inputPrice": 0.1,
+      "outputPrice": 0.5,
+      "extra": {
+        "cachedInputPrice": 0.01,
+        "pricingNotes": "OpenRouter 官方 Models API 2026-10-28 快照；USD/token 乘 1000000；窗口与输出是该平台独立托管合同，不反写原厂或订阅接入。长上下文价阶：[{\"min_prompt_tokens\":100000,\"prompt\":\"0.0000005\",\"completion\":\"0.0000025\",\"input_cache_read\":\"0.00000005\",\"input_cache_write\":\"0.000000625\",\"input_cache_write_1h\":\"0.000001\"}]"
+      }
+    },
+    {
+      "modelName": "openai/gpt-6.1-terra",
+      "displayName": "GPT-6.1 Terra",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "GPT-6.1 Terra，OpenRouter 独立托管入口；参数与美元计价以平台目录为准",
+      "contextWindow": 1050000,
+      "maxOutputTokens": 128000,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "code",
+        "vision",
+        "tool_use",
+        "long_context"
+      ],
+      "inputPrice": 1,
+      "outputPrice": 5,
+      "extra": {
+        "cachedInputPrice": 0.05,
+        "pricingNotes": "OpenRouter 官方 Models API 2026-10-28 快照；USD/token 乘 1000000；窗口与输出是该平台独立托管合同，不反写原厂或订阅接入。长上下文价阶：[{\"min_prompt_tokens\":272000,\"prompt\":\"0.000002\",\"completion\":\"0.0000075\",\"input_cache_read\":\"0.0000001\",\"input_cache_write\":\"0.0000025\"}]"
+      }
+    },
+    {
+      "modelName": "cohere/command-a-plus",
+      "displayName": "Cohere: Command A+",
+      "serviceType": [
+        "chat"
+      ],
+      "contextWindow": 192000,
+      "capabilities": [
+        "chat",
+        "vision",
+        "tool_use",
+        "reasoning"
+      ],
+      "inputPrice": 0.3,
+      "outputPrice": 1.5,
+      "description": "OpenRouter 官方公共目录模型，接入参数与计价以该平台为准",
+      "maxOutputTokens": 64000
+    },
+    {
+      "modelName": "mistralai/mistral-medium-3-5",
+      "displayName": "Mistral: Mistral Medium 3.5",
+      "serviceType": [
+        "chat"
+      ],
+      "contextWindow": 262144,
+      "capabilities": [
+        "chat",
+        "vision",
+        "tool_use",
+        "reasoning"
+      ],
+      "inputPrice": 1.5,
+      "outputPrice": 7.5,
+      "description": "OpenRouter 官方公共目录模型，接入参数与计价以该平台为准",
+      "maxOutputTokens": 209715
+    },
+    {
+      "modelName": "google/gemini-3.8-flash",
+      "displayName": "Google: Gemini 3.8 Flash",
+      "serviceType": [
+        "chat"
+      ],
+      "contextWindow": 1048576,
+      "capabilities": [
+        "chat",
+        "vision",
+        "tool_use",
+        "reasoning"
+      ],
+      "inputPrice": 0.75,
+      "outputPrice": 3.75,
+      "description": "OpenRouter 官方公共目录模型，接入参数与计价以该平台为准",
+      "maxOutputTokens": 65536
+    },
+    {
+      "modelName": "minimax/minimax-m3",
+      "displayName": "MiniMax: MiniMax M3",
+      "serviceType": [
+        "chat"
+      ],
+      "contextWindow": 1048576,
+      "capabilities": [
+        "chat",
+        "vision",
+        "tool_use",
+        "reasoning"
+      ],
+      "inputPrice": 0.3,
+      "outputPrice": 1.2,
+      "description": "OpenRouter 官方公共目录模型，接入参数与计价以该平台为准",
+      "maxOutputTokens": 512000
+    },
+    {
+      "modelName": "qwen/qwen3.8-omni-flash",
+      "displayName": "Qwen: Qwen3.8 Omni Flash",
+      "serviceType": [
+        "chat"
+      ],
+      "contextWindow": 1000000,
+      "capabilities": [
+        "chat",
+        "vision",
+        "tool_use",
+        "reasoning"
+      ],
+      "inputPrice": 0.15,
+      "outputPrice": 0.47,
+      "description": "OpenRouter 官方公共目录模型，接入参数与计价以该平台为准",
+      "maxOutputTokens": 131072
+    },
+    {
+      "modelName": "qwen/qwen3.8-max-prime",
+      "displayName": "Qwen: Qwen3.8 Max Prime",
+      "serviceType": [
+        "chat"
+      ],
+      "contextWindow": 1000000,
+      "capabilities": [
+        "chat",
+        "vision",
+        "tool_use",
+        "reasoning"
+      ],
+      "inputPrice": 4,
+      "outputPrice": 12,
+      "description": "OpenRouter 官方公共目录模型，接入参数与计价以该平台为准",
+      "maxOutputTokens": 131072
+    },
+    {
+      "modelName": "deepseek/deepseek-v4.1-flash",
+      "displayName": "DeepSeek: DeepSeek V4.1 Flash",
+      "serviceType": [
+        "chat"
+      ],
+      "contextWindow": 1048576,
+      "capabilities": [
+        "chat",
+        "vision",
+        "tool_use",
+        "reasoning"
+      ],
+      "inputPrice": 0.3,
+      "outputPrice": 1.2,
+      "description": "OpenRouter 官方公共目录模型；接入参数与计价以该平台为准",
+      "extra": {
+        "pricingNotes": "USD per 1M tokens; OpenRouter access-specific pricing."
+      },
+      "maxOutputTokens": 943718
+    },
+    {
+      "modelName": "tencent/hy4-preview",
+      "displayName": "Tencent: Hy4 preview",
+      "serviceType": [
+        "chat"
+      ],
+      "contextWindow": 1048576,
+      "capabilities": [
+        "chat",
+        "tool_use",
+        "reasoning"
+      ],
+      "inputPrice": 0.834,
+      "outputPrice": 2.501,
+      "description": "OpenRouter 官方公共目录模型；接入参数与计价以该平台为准",
+      "extra": {
+        "pricingNotes": "USD per 1M tokens; OpenRouter access-specific pricing."
+      },
+      "maxOutputTokens": 64000
+    },
+    {
+      "modelName": "z-ai/glm-5.3-flash",
+      "displayName": "Z.ai: GLM 5.3 Flash",
+      "serviceType": [
+        "chat"
+      ],
+      "contextWindow": 1048576,
+      "capabilities": [
+        "chat",
+        "vision",
+        "tool_use",
+        "reasoning"
+      ],
+      "inputPrice": 0.15,
+      "outputPrice": 0.5,
+      "description": "OpenRouter 官方公共目录模型；接入参数与计价以该平台为准",
+      "extra": {
+        "pricingNotes": "USD per 1M tokens; OpenRouter access-specific pricing."
+      },
+      "maxOutputTokens": 943717
+    },
+    {
+      "modelName": "z-ai/glm-5.3",
+      "displayName": "Z.ai: GLM 5.3",
+      "serviceType": [
+        "chat"
+      ],
+      "contextWindow": 1048576,
+      "capabilities": [
+        "chat",
+        "tool_use",
+        "reasoning"
+      ],
+      "inputPrice": 1.4,
+      "outputPrice": 4.4,
+      "description": "OpenRouter 官方公共目录模型；接入参数与计价以该平台为准",
+      "extra": {
+        "pricingNotes": "USD per 1M tokens; OpenRouter access-specific pricing."
+      },
+      "maxOutputTokens": 131072
+    },
+    {
+      "modelName": "moonshotai/kimi-k3",
+      "displayName": "MoonshotAI: Kimi K3",
+      "serviceType": [
+        "chat"
+      ],
+      "contextWindow": 1048576,
+      "capabilities": [
+        "chat",
+        "vision",
+        "tool_use",
+        "reasoning"
+      ],
+      "inputPrice": 2.7,
+      "outputPrice": 13.5,
+      "description": "OpenRouter 官方公共目录模型；接入参数与计价以该平台为准",
+      "extra": {
+        "pricingNotes": "USD per 1M tokens; OpenRouter access-specific pricing."
+      },
+      "maxOutputTokens": 943718
+    },
+    {
+      "modelName": "anthropic/claude-sonnet-5.5",
+      "displayName": "Anthropic: Claude Sonnet 5.5",
+      "serviceType": [
+        "chat"
+      ],
+      "contextWindow": 1000000,
+      "capabilities": [
+        "chat",
+        "vision",
+        "tool_use",
+        "reasoning"
+      ],
+      "inputPrice": 2,
+      "outputPrice": 10,
+      "description": "OpenRouter 官方公共目录模型；接入参数与计价以该平台为准",
+      "extra": {
+        "pricingNotes": "USD per 1M tokens; OpenRouter access-specific pricing."
+      },
+      "maxOutputTokens": 128000
+    },
+    {
+      "modelName": "anthropic/claude-opus-5.5",
+      "displayName": "Anthropic: Claude Opus 5.5",
+      "serviceType": [
+        "chat"
+      ],
+      "contextWindow": 1000000,
+      "capabilities": [
+        "chat",
+        "vision",
+        "tool_use",
+        "reasoning"
+      ],
+      "inputPrice": 4,
+      "outputPrice": 20,
+      "description": "OpenRouter 官方公共目录模型；接入参数与计价以该平台为准",
+      "extra": {
+        "pricingNotes": "USD per 1M tokens; OpenRouter access-specific pricing."
+      },
+      "maxOutputTokens": 128000
+    },
+    {
+      "modelName": "openai/gpt-6.1-sol",
+      "displayName": "OpenAI: GPT-6.1 Sol",
+      "serviceType": [
+        "chat"
+      ],
+      "contextWindow": 1050000,
+      "capabilities": [
+        "chat",
+        "vision",
+        "tool_use",
+        "reasoning"
+      ],
+      "inputPrice": 2,
+      "outputPrice": 10,
+      "description": "OpenRouter 官方公共目录模型；接入参数与计价以该平台为准",
+      "extra": {
+        "pricingNotes": "USD per 1M tokens; OpenRouter access-specific pricing."
+      },
+      "maxOutputTokens": 128000
+    },
+    {
+      "modelName": "openrouter/auto",
+      "displayName": "OpenRouter Auto",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "OpenRouter 自动路由，智能选择最优模型",
+      "contextWindow": 2000000,
+      "maxOutputTokens": 16384,
+      "capabilities": [
+        "chat",
+        "auto_routing",
+        "tool_use"
+      ],
+      "defaultTemperature": 1,
+      "defaultTopP": 1,
+      "extra": {
+        "pricingNotes": "OpenRouter Models API 的 prompt/completion=-1 为动态路由占位值，实际价格取决于选中的模型，不代表免费。"
+      }
+    },
+    {
+      "modelName": "baidu/ernie-light-dt-1.0-intl",
+      "displayName": "ERNIE-Light-DT-1.0",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "ERNIE-Light-DT-1.0，OpenRouter 独立托管入口；参数与美元计价以平台目录为准",
+      "contextWindow": 1024000,
+      "maxOutputTokens": 131072,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "tool_use",
+        "long_context"
+      ],
+      "inputPrice": 1.13,
+      "outputPrice": 3.94,
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "max",
+            "high",
+            "low",
+            "none"
+          ],
+          "defaultEffort": "max"
+        },
+        "cachedInputPrice": 0.113,
+        "pricingNotes": "OpenRouter 官方 Models API 2026-11-16 快照；USD/token × 1000000；窗口、输出、effort 与计价属于独立托管合同，不反写原厂或订阅。 此为平台专属精确 ID；未绑定原厂规格、不参与自动路由，不推断百度国内端点可用。"
+      }
+    },
+    {
+      "modelName": "baidu/ernie-5.5-flash-preview:free",
+      "displayName": "ERNIE-5.5-Flash-Preview (free)",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "ERNIE-5.5-Flash-Preview (free)，OpenRouter 独立托管入口；参数与美元计价以平台目录为准",
+      "contextWindow": 1024000,
+      "maxOutputTokens": 921600,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "tool_use",
+        "long_context"
+      ],
+      "inputPrice": 0,
+      "outputPrice": 0,
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "high"
+          ],
+          "defaultEffort": "high"
+        },
+        "thinkingOnly": true,
+        "pricingNotes": "OpenRouter 官方 Models API 2026-11-16 快照；USD/token × 1000000；窗口、输出、effort 与计价属于独立托管合同，不反写原厂或订阅。 此为平台专属精确 ID；未绑定原厂规格、不参与自动路由，不推断百度国内端点可用。 当前平台明确 prompt/completion 均为 0；不据此承诺持续免费或账号额度。"
+      }
+    },
+    {
+      "modelName": "z-ai/glm-5.3-flashx-legal",
+      "displayName": "GLM 5.3 FlashX Legal",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "GLM 5.3 FlashX Legal，OpenRouter 独立托管入口；参数与美元计价以平台目录为准",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 131072,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "tool_use",
+        "long_context",
+        "vision",
+        "video_understanding"
+      ],
+      "inputPrice": 0.37,
+      "outputPrice": 1.25,
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "max",
+            "high",
+            "low"
+          ],
+          "defaultEffort": "max"
+        },
+        "thinkingOnly": true,
+        "cachedInputPrice": 0.075,
+        "pricingNotes": "OpenRouter 官方 Models API 2026-11-16 快照；USD/token × 1000000；窗口、输出、effort 与计价属于独立托管合同，不反写原厂或订阅。"
+      }
+    },
+    {
+      "modelName": "tencent/hy4",
+      "displayName": "Hy4",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "Hy4，OpenRouter 独立托管入口；参数与美元计价以平台目录为准",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 65536,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "tool_use",
+        "long_context",
+        "vision"
+      ],
+      "inputPrice": 0.417,
+      "outputPrice": 1.2505,
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "high",
+            "low",
+            "none"
+          ],
+          "defaultEffort": "high"
+        },
+        "cachedInputPrice": 0.021,
+        "pricingNotes": "OpenRouter 官方 Models API 2026-11-16 快照；USD/token × 1000000；窗口、输出、effort 与计价属于独立托管合同，不反写原厂或订阅。"
+      }
+    },
+    {
+      "modelName": "google/gemini-4-hydrogen",
+      "displayName": "Gemini 4 Hydrogen",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "Gemini 4 Hydrogen，OpenRouter 独立托管入口；参数与美元计价以平台目录为准",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 943718,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "tool_use",
+        "long_context",
+        "vision",
+        "video_understanding",
+        "audio_understanding"
+      ],
+      "inputPrice": 1.5,
+      "outputPrice": 7.5,
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "xhigh",
+            "high",
+            "medium",
+            "low"
+          ],
+          "defaultEffort": "medium"
+        },
+        "thinkingOnly": true,
+        "cachedInputPrice": 0.075,
+        "pricingNotes": "OpenRouter 官方 Models API 2026-11-16 快照；USD/token × 1000000；窗口、输出、effort 与计价属于独立托管合同，不反写原厂或订阅。 平台默认 medium，原厂默认 high 分别保留。"
+      }
+    },
+    {
+      "modelName": "google/gemini-4-carbon",
+      "displayName": "Gemini 4 Carbon",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "Gemini 4 Carbon，OpenRouter 独立托管入口；参数与美元计价以平台目录为准",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 943718,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "tool_use",
+        "long_context",
+        "vision",
+        "video_understanding",
+        "audio_understanding"
+      ],
+      "inputPrice": 2,
+      "outputPrice": 10,
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "high",
+            "medium",
+            "low"
+          ],
+          "defaultEffort": "medium"
+        },
+        "thinkingOnly": true,
+        "cachedInputPrice": 0.1,
+        "pricingNotes": "OpenRouter 官方 Models API 2026-11-16 快照；USD/token × 1000000；窗口、输出、effort 与计价属于独立托管合同，不反写原厂或订阅。"
+      }
+    },
+    {
+      "modelName": "qwen/qwen4-max",
+      "displayName": "Qwen4 Max",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "Qwen4 Max，OpenRouter 独立托管入口；参数与美元计价以平台目录为准",
+      "contextWindow": 1000000,
+      "maxOutputTokens": 131072,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "tool_use",
+        "long_context",
+        "vision",
+        "video_understanding"
+      ],
+      "inputPrice": 1.5,
+      "outputPrice": 4.5,
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "xhigh",
+            "high",
+            "low",
+            "none"
+          ],
+          "defaultEffort": "high"
+        },
+        "cachedInputPrice": 0.075,
+        "pricingNotes": "OpenRouter 官方 Models API 2026-11-16 快照；USD/token × 1000000；窗口、输出、effort 与计价属于独立托管合同，不反写原厂或订阅。"
+      }
+    },
+    {
+      "modelName": "openai/gpt-6.2-sol",
+      "displayName": "GPT-6.2 Sol",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "GPT-6.2 Sol，OpenRouter 多模态推理入口",
+      "contextWindow": 1050000,
+      "maxOutputTokens": 128000,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context"
+      ],
+      "inputPrice": 2,
+      "outputPrice": 10,
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultEffort": "medium"
+        },
+        "thinkingOnly": true,
+        "cachedInputPrice": 0.1,
+        "cacheWritePrice": 2.5,
+        "pricingNotes": "OpenRouter官方Models/Endpoints API 2026-11-18快照；Standard USD/token×1000000。长输入价阶按源字段min_prompt_tokens=272000记录于来源与非运行元数据，USD/M输入/输出/缓存读/写为4.0/15.0/0.2/5.0；阈值开闭以平台计费为准。OpenAI Fast/Ultrafast是独立Provider端点，token价分别为Standard的2倍/3倍；当前模型未固定该层级，不把它们混入Standard费率。其他工具计量项不并入token费率；不声称客户端已按长阶或缓存写入自动估算账单。",
+        "samplingParametersDeprecated": true
+      }
+    },
+    {
+      "modelName": "openai/gpt-6.2-astra",
+      "displayName": "GPT-6.2 Astra",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "GPT-6.2 Astra，OpenRouter 多模态推理入口",
+      "contextWindow": 1050000,
+      "maxOutputTokens": 128000,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context"
+      ],
+      "inputPrice": 8,
+      "outputPrice": 40,
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultEffort": "medium"
+        },
+        "thinkingOnly": true,
+        "cachedInputPrice": 0.4,
+        "cacheWritePrice": 10,
+        "pricingNotes": "OpenRouter官方Models/Endpoints API 2026-11-18快照；Standard USD/token×1000000。长输入价阶按源字段min_prompt_tokens=272000记录于来源与非运行元数据，USD/M输入/输出/缓存读/写为16.0/60.0/0.8/20.0；阈值开闭以平台计费为准。OpenAI Fast/Ultrafast是独立Provider端点，token价分别为Standard的2倍/3倍；当前模型未固定该层级，不把它们混入Standard费率。其他工具计量项不并入token费率；不声称客户端已按长阶或缓存写入自动估算账单。",
+        "samplingParametersDeprecated": true
+      }
+    },
+    {
+      "modelName": "openai/gpt-6.2-sol-pro",
+      "displayName": "GPT-6.2 Sol Pro",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "GPT-6.2 Sol Pro，OpenRouter Pro 推理入口",
+      "contextWindow": 1050000,
+      "maxOutputTokens": 128000,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context"
+      ],
+      "inputPrice": 2,
+      "outputPrice": 10,
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultEffort": "medium"
+        },
+        "thinkingOnly": true,
+        "cachedInputPrice": 0.1,
+        "cacheWritePrice": 2.5,
+        "pricingNotes": "OpenRouter官方Models/Endpoints API 2026-11-18快照；Standard USD/token×1000000。长输入价阶按源字段min_prompt_tokens=272000记录于来源与非运行元数据，USD/M输入/输出/缓存读/写为4.0/15.0/0.2/5.0；阈值开闭以平台计费为准。OpenAI Fast/Ultrafast是独立Provider端点，token价分别为Standard的2倍/3倍；当前模型未固定该层级，不把它们混入Standard费率。其他工具计量项不并入token费率；不声称客户端已按长阶或缓存写入自动估算账单。 Pro为OpenRouter独立listing，官方文档明确可直接用该model slug选择Pro，无需客户端发送reasoning.mode；同token价但通常使用更多推理tokens，不代表新原厂模型ID。",
+        "samplingParametersDeprecated": true
+      }
+    },
+    {
+      "modelName": "openai/gpt-6.2-astra-pro",
+      "displayName": "GPT-6.2 Astra Pro",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "GPT-6.2 Astra Pro，OpenRouter Pro 推理入口",
+      "contextWindow": 1050000,
+      "maxOutputTokens": 128000,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context"
+      ],
+      "inputPrice": 8,
+      "outputPrice": 40,
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultEffort": "medium"
+        },
+        "thinkingOnly": true,
+        "cachedInputPrice": 0.4,
+        "cacheWritePrice": 10,
+        "pricingNotes": "OpenRouter官方Models/Endpoints API 2026-11-18快照；Standard USD/token×1000000。长输入价阶按源字段min_prompt_tokens=272000记录于来源与非运行元数据，USD/M输入/输出/缓存读/写为16.0/60.0/0.8/20.0；阈值开闭以平台计费为准。OpenAI Fast/Ultrafast是独立Provider端点，token价分别为Standard的2倍/3倍；当前模型未固定该层级，不把它们混入Standard费率。其他工具计量项不并入token费率；不声称客户端已按长阶或缓存写入自动估算账单。 Pro为OpenRouter独立listing，官方文档明确可直接用该model slug选择Pro，无需客户端发送reasoning.mode；同token价但通常使用更多推理tokens，不代表新原厂模型ID。",
+        "samplingParametersDeprecated": true
+      }
+    },
+    {
+      "modelName": "openai/gpt-6.3-astra",
+      "displayName": "GPT-6.3 Astra",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "GPT-6.3 Astra，支持视觉和音频理解的长程推理模型",
+      "contextWindow": 1050000,
+      "maxOutputTokens": 128000,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context",
+        "code",
+        "audio_understanding"
+      ],
+      "inputPrice": 8,
+      "outputPrice": 40,
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ]
+        },
+        "thinkingOnly": true,
+        "samplingParametersDeprecated": true,
+        "cachedInputPrice": 0.4,
+        "pricingNotes": "OpenRouter Standard USD/百万 tokens。缓存写10；长输入阶从目录 min_prompt_tokens=272000 记录，输入16、输出60、缓存读0.80、缓存写20；Fast 使用独立端点费率。"
+      }
+    },
+    {
+      "modelName": "minimax/minimax-m4",
+      "displayName": "MiniMax M4",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "MiniMax M4，支持视觉理解和长上下文的旗舰推理模型",
+      "contextWindow": 1000000,
+      "maxOutputTokens": 524288,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context",
+        "code",
+        "video_understanding"
+      ],
+      "inputPrice": 0.8,
+      "outputPrice": 3.1,
+      "extra": {
+        "thinkingOnly": true,
+        "forcedToolChoiceUnsupported": true,
+        "cachedInputPrice": 0.05,
+        "pricingNotes": "OpenRouter MiniMax 端点挂牌价，USD/百万 tokens。"
+      }
+    },
+    {
+      "modelName": "z-ai/glm-5.4",
+      "displayName": "GLM-5.4",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "GLM-5.4，支持图像和视频理解的旗舰推理模型",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 131072,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context",
+        "code",
+        "video_understanding"
+      ],
+      "inputPrice": 1.4,
+      "outputPrice": 4.4,
+      "extra": {
+        "thinkingOnly": true,
+        "forcedToolChoiceUnsupported": true,
+        "cachedInputPrice": 0.26,
+        "pricingNotes": "OpenRouter Models 挂牌价，USD/百万 tokens；端点费率和上限可异。"
+      }
+    },
+    {
+      "modelName": "qwen/qwen4-35b-a3b",
+      "displayName": "Qwen4-35B-A3B",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "Qwen4-35B-A3B，支持文本、图像和视频输入的通义千问开源模型",
+      "contextWindow": 262144,
+      "maxOutputTokens": 32768,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context",
+        "code",
+        "video_understanding"
+      ],
+      "inputPrice": 0.024,
+      "outputPrice": 0.144,
+      "extra": {
+        "forcedToolChoiceUnsupported": true,
+        "cachedInputPrice": 0.0012,
+        "pricingNotes": "OpenRouter Models 挂牌价，USD/百万 tokens；价格随端点和量化选择变化。"
+      }
+    },
+    {
+      "modelName": "google/gemini-4-neon",
+      "displayName": "Gemini 4 Neon",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "Gemini 4 Neon，支持多模态输入及长程推理",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 65536,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context",
+        "code",
+        "video_understanding",
+        "audio_understanding"
+      ],
+      "inputPrice": 3,
+      "outputPrice": 15,
+      "extra": {
+        "thinkingOnly": true,
+        "samplingParametersDeprecated": true,
+        "cachedInputPrice": 0.15,
+        "pricingNotes": "OpenRouter Models 挂牌价，USD/百万 tokens。按普通端点的65536输出预算配置，Flex、Priority和托管长输出各按实际端点。"
+      }
+    }
+  ]
+}
