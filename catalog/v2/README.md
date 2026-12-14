@@ -40,6 +40,12 @@ metadata不消费。V1布局及历史未消费extra保存在canonical metadata�
 
 2026-12-07 数据批次 145：撤回 144 写入的 `wireCompat`（desirecore#7154 回归）。V2 目录仍是 candidate，10.0.218 及更早的客户端回退到根 V1 Provider 记录，并按当时的 `computeProviderSchema`（`additionalProperties: false`）严格校验，多出的 `wireCompat` 会让整份运行数据被拒收。所以根 V1 记录、`compute/v2/compatibility` 投影与冻结 Schema `schemas/provider.schema.json` 都恢复到 143 的内容。这些声明与客户端种子表取值一致，撤回后 10.0.219 起的客户端回落到种子表，出站行为不变。根 V1 记录与冻结 Schema 不得新增字段，`npm run check:frozen-schemas` 会拦截。
 
+### 预置 Provider 的 OpenAI 线上方言
+
+自批次 147 起，`access.metadata.wireCompat` 随 `compute/v2/catalog.json` 发布。已有客户端接受开放的 metadata 并继续使用种子表。支持该声明的客户端校验 Provider ID 和来源 slug，再登记声明。candidate 继续使用 V1 的 Provider、套餐和模型规格，声明独立生效。根 V1 记录与 `connection` 的兼容契约保持冻结。
+
+只在 `providers` 接入登记。一个 slug 的多条 Provider 记录须都写相同声明，或全部省略。只登记与该 slug 提供的模型无关的事实，省略项仍由客户端种子表决定。本批次复用批次 144 中与种子表等效的 14 条声明。DashScope、火山、百度等平台继续让解释器按实际模型判定方言和历史回填。 [DesireCore #7909](https://github.com/desirecore/desirecore/issues/7909)
+
 2026-11-30 数据批次 142：在 ChatGPT 登录的 Codex 接入移除 GPT-5.4、GPT-5.4 mini、GPT-5.3-Codex-Spark 和 GPT-5.5，并写入该接入的 tombstones。当前共 311 条规格、369 条接入。
 
 ## 标准版 Beta 的媒体 Profile

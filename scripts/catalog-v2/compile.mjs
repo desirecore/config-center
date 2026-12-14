@@ -55,8 +55,26 @@ export function projectV1(catalog){
   }
   return outputs;
 }
+function validateWireCompatDeclarations(accesses) {
+  const declarationsBySlug = new Map();
+  for (const access of accesses) {
+    const declaration = access.metadata.wireCompat;
+    if (access.category !== 'providers') {
+      if (declaration !== undefined) throw new Error(`wireCompat only applies to API Provider records: ${access.id}`);
+      continue;
+    }
+    if (declaration !== undefined && access.id !== access.connection.id) throw new Error(`Mismatched wireCompat Provider identity: ${access.id}`);
+    const slug = access.connection.provider.toLowerCase();
+    const fingerprint = declaration === undefined ? null : stableJson(declaration);
+    if (declarationsBySlug.has(slug) && declarationsBySlug.get(slug) !== fingerprint) {
+      throw new Error(`Inconsistent wireCompat declarations for ${slug}`);
+    }
+    declarationsBySlug.set(slug, fingerprint);
+  }
+}
 export function validateCatalog(catalog){
   validateCanonicalSchema(catalog);
+  validateWireCompatDeclarations(catalog.accesses);
   const refs=new Set();
   for(const spec of catalog.specs){if(refs.has(spec.modelRef))throw new Error(`Duplicate modelRef ${spec.modelRef}`);refs.add(spec.modelRef);if(Object.keys(spec.facts).some(k=>/price|billing/i.test(k)))throw new Error('Spec contains billing');}
   const accessIds=new Set();
@@ -73,7 +91,7 @@ export function validateCatalog(catalog){
 export function compileCatalog(catalog){
   validateCatalog(catalog);
   const output=clone(catalog);
-  // Projection-only metadata never enters the runtime contract; useful descriptive values remain non-consumed.
+  // 仅删除 V1 投影布局。access.metadata.wireCompat 随 V2 产物发布。
   delete output.metadata.specFiles;
   for(const spec of output.specs){delete spec.metadata.projection;delete spec.metadata.legacyIdentity;}
   for(const access of output.accesses){
