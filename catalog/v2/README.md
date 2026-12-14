@@ -16,7 +16,7 @@
 
 `access.metadata.v1Connection` 放只进 V1 Provider 投影的连接字段：已发布客户端的 V2 连接 Schema 为 `additionalProperties: false`，未知键会让整份配置中心数据被拒收（`算力目录Schema不兼容当前客户端`）。目前只有本地 Whisper 的 `credentialMode`。编译产物删除这个键，等客户端 V2 Schema 接受并铺开后再移入 `connection`。
 
-metadata不消费。V1布局及历史未消费extra保存在canonical metadata，完整回投影；运行时产物删除布局信息。迁移不刷新官方核验日期、不提升proof等级。价格币种和原数值保持，复杂价阶/注释保留sourceKey和源单位；没有转换为零或统一按token收费。
+模型解析忽略记录性 metadata。V1 布局及历史未消费 extra 保存在 canonical metadata，完整回投影。运行时产物删除布局信息。接入线上方言的显式声明见下节。迁移不刷新官方核验日期或提升 proof 等级。价格币种和原数值保持，复杂价阶和注释保留 sourceKey 与源单位。
 
 客户端用户配置迁移不由这个仓库对用户磁盘执行，由客户端迁移器保留秘密、用户覆写与一次回滚基线；本工具只迁移受管作者数据。
 
