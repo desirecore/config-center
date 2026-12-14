@@ -16,7 +16,7 @@
 
 `access.metadata.v1Connection` 放只进 V1 Provider 投影的连接字段：已发布客户端的 V2 连接 Schema 为 `additionalProperties: false`，未知键会让整份配置中心数据被拒收（`算力目录Schema不兼容当前客户端`）。目前只有本地 Whisper 的 `credentialMode`。编译产物删除这个键，等客户端 V2 Schema 接受并铺开后再移入 `connection`。
 
-metadata不消费。V1布局及历史未消费extra保存在canonical metadata，完整回投影；运行时产物删除布局信息。迁移不刷新官方核验日期、不提升proof等级。价格币种和原数值保持，复杂价阶/注释保留sourceKey和源单位；没有转换为零或统一按token收费。
+模型解析忽略记录性 metadata。V1 布局及历史未消费 extra 保存在 canonical metadata，完整回投影。运行时产物删除布局信息。接入线上方言的显式声明见下节。迁移不刷新官方核验日期或提升 proof 等级。价格币种和原数值保持，复杂价阶和注释保留 sourceKey 与源单位。
 
 客户端用户配置迁移不由这个仓库对用户磁盘执行，由客户端迁移器保留秘密、用户覆写与一次回滚基线；本工具只迁移受管作者数据。
 
@@ -39,6 +39,12 @@ metadata不消费。V1布局及历史未消费extra保存在canonical metadata�
 只编辑 `catalog/v2` 中相应事实、接入覆盖或计价，运行 `npm run catalog:compile` 同步根V1与V2产物；随后更新对应官方来源记录、规格索引缓存标记及发布manifest，运行全套校验。禁止改根Provider/Spec后通过重新import制造双写或提升证明等级。`catalog:check` 会拒绝根V1漂移；用户本地compute与秘密不在生成范围。
 
 2026-12-07 数据批次 145：撤回 144 写入的 `wireCompat`（desirecore#7154 回归）。V2 目录仍是 candidate，10.0.218 及更早的客户端回退到根 V1 Provider 记录，并按当时的 `computeProviderSchema`（`additionalProperties: false`）严格校验，多出的 `wireCompat` 会让整份运行数据被拒收。所以根 V1 记录、`compute/v2/compatibility` 投影与冻结 Schema `schemas/provider.schema.json` 都恢复到 143 的内容。这些声明与客户端种子表取值一致，撤回后 10.0.219 起的客户端回落到种子表，出站行为不变。根 V1 记录与冻结 Schema 不得新增字段，`npm run check:frozen-schemas` 会拦截。
+
+### 预置 Provider 的 OpenAI 线上方言
+
+自批次 147 起，`access.metadata.wireCompat` 随 `compute/v2/catalog.json` 发布。已有客户端接受开放的 metadata 并继续使用种子表。支持该声明的客户端校验 Provider ID 和来源 slug，再登记声明。candidate 继续使用 V1 的 Provider、套餐和模型规格，声明独立生效。根 V1 记录与 `connection` 的兼容契约保持冻结。
+
+只在 `providers` 接入登记。一个 slug 的多条 Provider 记录须都写相同声明，或全部省略。只登记与该 slug 提供的模型无关的事实，省略项仍由客户端种子表决定。本批次复用批次 144 中与种子表等效的 14 条声明。DashScope、火山、百度等平台继续让解释器按实际模型判定方言和历史回填。 [DesireCore #7909](https://github.com/desirecore/desirecore/issues/7909)
 
 2026-11-30 数据批次 142：在 ChatGPT 登录的 Codex 接入移除 GPT-5.4、GPT-5.4 mini、GPT-5.3-Codex-Spark 和 GPT-5.5，并写入该接入的 tombstones。当前共 311 条规格、369 条接入。
 

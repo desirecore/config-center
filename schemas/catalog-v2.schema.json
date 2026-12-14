@@ -741,7 +741,45 @@
             "additionalProperties": false
           },
           "metadata": {
-            "type": "object"
+            "type": "object",
+            "properties": {
+              "wireCompat": {
+                "type": "object",
+                "description": "预置 API Provider 的 OpenAI Chat Completions 方言声明。身份和 slug 核对后，已支持的客户端从 V2 metadata 读取，即使产品目录仍是 candidate。旧客户端忽略此键，V1 文件无此键。",
+                "properties": {
+                  "compat": {
+                    "type": "object",
+                    "description": "覆盖客户端种子表里的请求兼容开关。省略的字段保留种子表行为。",
+                    "properties": {
+                      "supportsDeveloperRole": {
+                        "type": "boolean",
+                        "description": "是否使用 developer 角色。"
+                      },
+                      "supportsReasoningEffort": {
+                        "type": "boolean",
+                        "description": "是否发送顶层 reasoning_effort。"
+                      },
+                      "thinkingFormat": {
+                        "type": "string",
+                        "description": "底层库使用的思考参数格式。"
+                      },
+                      "kimiThinking": {
+                        "type": "boolean",
+                        "description": "是否按 Kimi 扩展发送 thinking 参数。"
+                      }
+                    }
+                  },
+                  "thinkingDialect": {
+                    "type": "string",
+                    "description": "厂商思考方言；不认识的值沿用种子表。"
+                  },
+                  "reasoningContentReplay": {
+                    "type": "boolean",
+                    "description": "历史助手消息是否回填 reasoning_content。"
+                  }
+                }
+              }
+            }
           },
           "models": {
             "type": "array",

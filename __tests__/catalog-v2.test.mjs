@@ -16,6 +16,23 @@ test('canonical projections reproduce each V1 field including missing fields and
  for(const [file,data]of Object.entries(projectV1(catalog))) assert.equal(stableJson(data),stableJson(JSON.parse(fs.readFileSync(path.join(root,file),'utf8'))),file);
 });
 test('compiler is deterministic and does not depend on provider files',()=>assert.equal(stableJson(compileCatalog(catalog)),stableJson(compileCatalog(structuredClone(catalog)))));
+test('wireCompat survives candidate V2 projection without changing V1 files', () => {
+ const draft = structuredClone(catalog);
+ const deepseek = draft.accesses.find(access => access.id === 'provider-deepseek-001');
+ const declaration = {thinkingDialect:'future-dialect',compat:{supportsDeveloperRole:false}};
+ deepseek.metadata.wireCompat = declaration;
+ const {output,projection} = compileCatalog(draft);
+ assert.equal(output.publication.state, 'candidate');
+ assert.deepEqual(output.accesses.find(access => access.id === deepseek.id).metadata.wireCompat, declaration);
+ assert.deepEqual(projection, projectV1(catalog));
+ deepseek.metadata.wireCompat.compat.supportsDeveloperRole = 'false';
+ assert.throws(() => compileCatalog(draft), /Invalid V2 schema/);
+});
+test('wireCompat duplicates require agreement across Provider records of a slug', () => {
+ const draft = structuredClone(catalog);
+ delete draft.accesses.find(access => access.id === 'provider-xunfei-001').metadata.wireCompat;
+ assert.throws(() => compileCatalog(draft), /Inconsistent wireCompat declarations for xunfei/);
+});
 test('media profiles survive the typed V2 projection while V1 remains frozen', () => {
  const draft = structuredClone(catalog);
  const image = {kind:'image', protocol:'minimax-image', protocolVersion:'1', modes:['text-to-image','image-to-image'], capabilities:{maxForwardedReferenceImages:1}};
