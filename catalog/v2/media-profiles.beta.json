@@ -1,0 +1,444 @@
+{
+  "$schema": "./media-profiles.beta.schema.json",
+  "description": "标准版 Beta 的媒体生成 Profile。只登记客户端已有适配器、且素材规则能由官方接口文档核实的接入型号；未登记的型号继续使用客户端原有的协议选择。核对结论与相对旧规则的收紧项见 docs/source-rechecks/2026-12-14-media-profiles/README.md。",
+  "branch": "runtime-media-beta",
+  "revision": 1,
+  "requiredClientVersion": "10.0.218",
+  "profiles": [
+    {
+      "accessId": "provider-minimax-001",
+      "apiModelId": "image-01",
+      "profile": {
+        "kind": "image",
+        "protocol": "minimax-image",
+        "protocolVersion": "1",
+        "modes": [
+          "text-to-image",
+          "image-to-image"
+        ],
+        "capabilities": {
+          "maxForwardedReferenceImages": 1
+        }
+      },
+      "sources": [
+        "https://platform.minimaxi.com/docs/api-reference/image-generation-t2i",
+        "https://platform.minimaxi.com/docs/api-reference/image-generation-i2i"
+      ]
+    },
+    {
+      "accessId": "provider-minimax-001",
+      "apiModelId": "image-01-live",
+      "profile": {
+        "kind": "image",
+        "protocol": "minimax-image",
+        "protocolVersion": "1",
+        "modes": [
+          "text-to-image",
+          "image-to-image"
+        ],
+        "capabilities": {
+          "maxForwardedReferenceImages": 1
+        }
+      },
+      "sources": [
+        "https://platform.minimaxi.com/docs/api-reference/image-generation-t2i",
+        "https://platform.minimaxi.com/docs/api-reference/image-generation-i2i"
+      ]
+    },
+    {
+      "accessId": "provider-minimax-001",
+      "apiModelId": "MiniMax-Hailuo-2.3",
+      "profile": {
+        "kind": "video",
+        "protocol": "minimax-video",
+        "protocolVersion": "1",
+        "modes": [
+          "text-to-video",
+          "image-to-video"
+        ]
+      },
+      "sources": [
+        "https://platform.minimaxi.com/docs/api-reference/video-generation-t2v",
+        "https://platform.minimaxi.com/docs/api-reference/video-generation-i2v"
+      ]
+    },
+    {
+      "accessId": "provider-minimax-001",
+      "apiModelId": "MiniMax-Hailuo-2.3-Fast",
+      "profile": {
+        "kind": "video",
+        "protocol": "minimax-video",
+        "protocolVersion": "1",
+        "modes": [
+          "image-to-video"
+        ]
+      },
+      "sources": [
+        "https://platform.minimaxi.com/docs/api-reference/video-generation-i2v"
+      ]
+    },
+    {
+      "accessId": "provider-minimax-001",
+      "apiModelId": "T2V-01-Director",
+      "profile": {
+        "kind": "video",
+        "protocol": "minimax-video",
+        "protocolVersion": "1",
+        "modes": [
+          "text-to-video"
+        ]
+      },
+      "sources": [
+        "https://platform.minimaxi.com/docs/api-reference/video-generation-t2v"
+      ]
+    },
+    {
+      "accessId": "provider-minimax-001",
+      "apiModelId": "MiniMax-Hailuo-02",
+      "profile": {
+        "kind": "video",
+        "protocol": "minimax-video",
+        "protocolVersion": "1",
+        "modes": [
+          "text-to-video",
+          "image-to-video"
+        ],
+        "capabilities": {
+          "lastFrame": true
+        }
+      },
+      "sources": [
+        "https://platform.minimaxi.com/docs/api-reference/video-generation-t2v",
+        "https://platform.minimaxi.com/docs/api-reference/video-generation-i2v",
+        "https://platform.minimaxi.com/docs/api-reference/video-generation-fl2v"
+      ]
+    },
+    {
+      "accessId": "provider-minimax-001",
+      "apiModelId": "S2V-01",
+      "profile": {
+        "kind": "video",
+        "protocol": "minimax-video",
+        "protocolVersion": "1",
+        "modes": [
+          "reference-to-video"
+        ],
+        "capabilities": {
+          "maxReferenceImages": 1
+        }
+      },
+      "sources": [
+        "https://platform.minimaxi.com/docs/api-reference/video-generation-s2v"
+      ]
+    },
+    {
+      "accessId": "provider-minimax-coding-001",
+      "apiModelId": "image-01",
+      "profile": {
+        "kind": "image",
+        "protocol": "minimax-image",
+        "protocolVersion": "1",
+        "modes": [
+          "text-to-image",
+          "image-to-image"
+        ],
+        "capabilities": {
+          "maxForwardedReferenceImages": 1
+        }
+      },
+      "sources": [
+        "https://platform.minimaxi.com/docs/api-reference/image-generation-t2i",
+        "https://platform.minimaxi.com/docs/api-reference/image-generation-i2i"
+      ]
+    },
+    {
+      "accessId": "provider-minimax-coding-001",
+      "apiModelId": "image-01-live",
+      "profile": {
+        "kind": "image",
+        "protocol": "minimax-image",
+        "protocolVersion": "1",
+        "modes": [
+          "text-to-image",
+          "image-to-image"
+        ],
+        "capabilities": {
+          "maxForwardedReferenceImages": 1
+        }
+      },
+      "sources": [
+        "https://platform.minimaxi.com/docs/api-reference/image-generation-t2i",
+        "https://platform.minimaxi.com/docs/api-reference/image-generation-i2i"
+      ]
+    },
+    {
+      "accessId": "provider-minimax-coding-001",
+      "apiModelId": "MiniMax-Hailuo-2.3",
+      "profile": {
+        "kind": "video",
+        "protocol": "minimax-video",
+        "protocolVersion": "1",
+        "modes": [
+          "text-to-video",
+          "image-to-video"
+        ]
+      },
+      "sources": [
+        "https://platform.minimaxi.com/docs/api-reference/video-generation-t2v",
+        "https://platform.minimaxi.com/docs/api-reference/video-generation-i2v"
+      ]
+    },
+    {
+      "accessId": "provider-minimax-coding-001",
+      "apiModelId": "MiniMax-Hailuo-2.3-Fast",
+      "profile": {
+        "kind": "video",
+        "protocol": "minimax-video",
+        "protocolVersion": "1",
+        "modes": [
+          "image-to-video"
+        ]
+      },
+      "sources": [
+        "https://platform.minimaxi.com/docs/api-reference/video-generation-i2v"
+      ]
+    },
+    {
+      "accessId": "provider-volcengine-001",
+      "apiModelId": "doubao-seedream-4-0-250828",
+      "profile": {
+        "kind": "image",
+        "protocol": "volcengine-seedream",
+        "protocolVersion": "1",
+        "modes": [
+          "text-to-image",
+          "image-to-image"
+        ],
+        "capabilities": {
+          "maxForwardedReferenceImages": 10
+        }
+      },
+      "sources": [
+        "https://docs.volcengine.com/docs/ark/image-generation-api?lang=zh"
+      ]
+    },
+    {
+      "accessId": "provider-volcengine-001",
+      "apiModelId": "doubao-seedance-2-0-260128",
+      "profile": {
+        "kind": "video",
+        "protocol": "volcengine-seedance",
+        "protocolVersion": "1",
+        "modes": [
+          "text-to-video",
+          "image-to-video",
+          "reference-to-video"
+        ],
+        "capabilities": {
+          "lastFrame": true,
+          "maxReferenceImages": 9,
+          "maxReferenceVideos": 3,
+          "maxReferenceAudios": 3,
+          "incompatibleInputs": [
+            {
+              "left": [
+                "first_frame",
+                "last_frame"
+              ],
+              "right": [
+                "images",
+                "reference_videos",
+                "reference_audios"
+              ]
+            }
+          ]
+        }
+      },
+      "sources": [
+        "https://docs.volcengine.com/docs/ark/create-video-generation-task-api?lang=zh"
+      ]
+    },
+    {
+      "accessId": "provider-dashscope-001",
+      "apiModelId": "wan3.0-video-prime",
+      "profile": {
+        "kind": "video",
+        "protocol": "dashscope-video-async",
+        "protocolVersion": "1",
+        "modes": [
+          "text-to-video",
+          "image-to-video",
+          "reference-to-video"
+        ],
+        "capabilities": {
+          "allowMediaOnly": true,
+          "lastFrame": true,
+          "maxReferenceImages": 10,
+          "maxReferenceVideos": 5,
+          "maxReferenceAudios": 5,
+          "referenceFileSchemes": [
+            "http",
+            "https",
+            "oss"
+          ],
+          "referenceLinkSchemes": [
+            "http",
+            "https"
+          ],
+          "incompatibleInputs": [
+            {
+              "left": [
+                "first_frame",
+                "last_frame"
+              ],
+              "right": [
+                "images",
+                "reference_videos",
+                "reference_audios",
+                "reference_file",
+                "reference_link"
+              ]
+            },
+            {
+              "left": [
+                "reference_file"
+              ],
+              "right": [
+                "reference_link"
+              ]
+            }
+          ],
+          "duration": {
+            "minimum": 2,
+            "maximum": 30,
+            "automaticValues": [
+              -1
+            ]
+          },
+          "seed": {
+            "minimum": 0,
+            "maximum": 2147483647
+          }
+        }
+      },
+      "sources": [
+        "https://help.aliyun.com/zh/model-studio/wan3-video-generation-api-reference"
+      ]
+    },
+    {
+      "accessId": "provider-dashscope-001",
+      "apiModelId": "wan3.0-video",
+      "profile": {
+        "kind": "video",
+        "protocol": "dashscope-video-async",
+        "protocolVersion": "1",
+        "modes": [
+          "text-to-video",
+          "image-to-video",
+          "reference-to-video"
+        ],
+        "capabilities": {
+          "allowMediaOnly": true,
+          "lastFrame": true,
+          "maxReferenceImages": 10,
+          "maxReferenceVideos": 5,
+          "maxReferenceAudios": 5,
+          "referenceFileSchemes": [
+            "http",
+            "https",
+            "oss"
+          ],
+          "referenceLinkSchemes": [
+            "http",
+            "https"
+          ],
+          "incompatibleInputs": [
+            {
+              "left": [
+                "first_frame",
+                "last_frame"
+              ],
+              "right": [
+                "images",
+                "reference_videos",
+                "reference_audios",
+                "reference_file",
+                "reference_link"
+              ]
+            },
+            {
+              "left": [
+                "reference_file"
+              ],
+              "right": [
+                "reference_link"
+              ]
+            }
+          ],
+          "duration": {
+            "minimum": 2,
+            "maximum": 30,
+            "automaticValues": [
+              -1
+            ]
+          },
+          "seed": {
+            "minimum": 0,
+            "maximum": 2147483647
+          }
+        }
+      },
+      "sources": [
+        "https://help.aliyun.com/zh/model-studio/wan3-video-generation-api-reference"
+      ]
+    },
+    {
+      "accessId": "provider-dashscope-001",
+      "apiModelId": "happyhorse-1.0-t2v",
+      "profile": {
+        "kind": "video",
+        "protocol": "dashscope-happyhorse-video",
+        "protocolVersion": "1",
+        "modes": [
+          "text-to-video"
+        ]
+      },
+      "sources": [
+        "https://help.aliyun.com/zh/model-studio/happyhorse-text-to-video-api-reference"
+      ]
+    },
+    {
+      "accessId": "provider-dashscope-001",
+      "apiModelId": "happyhorse-1.0-i2v",
+      "profile": {
+        "kind": "video",
+        "protocol": "dashscope-happyhorse-video",
+        "protocolVersion": "1",
+        "modes": [
+          "image-to-video"
+        ]
+      },
+      "sources": [
+        "https://help.aliyun.com/zh/model-studio/happyhorse-image-to-video-api-reference"
+      ]
+    },
+    {
+      "accessId": "provider-dashscope-001",
+      "apiModelId": "happyhorse-1.0-r2v",
+      "profile": {
+        "kind": "video",
+        "protocol": "dashscope-happyhorse-video",
+        "protocolVersion": "1",
+        "modes": [
+          "reference-to-video"
+        ],
+        "capabilities": {
+          "maxReferenceImages": 9
+        }
+      },
+      "sources": [
+        "https://help.aliyun.com/zh/model-studio/happyhorse-reference-to-video-api-reference"
+      ]
+    }
+  ]
+}

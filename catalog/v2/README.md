@@ -41,3 +41,11 @@ metadata不消费。V1布局及历史未消费extra保存在canonical metadata�
 2026-12-07 数据批次 145：撤回 144 写入的 `wireCompat`（desirecore#7154 回归）。V2 目录仍是 candidate，10.0.218 及更早的客户端回退到根 V1 Provider 记录，并按当时的 `computeProviderSchema`（`additionalProperties: false`）严格校验，多出的 `wireCompat` 会让整份运行数据被拒收。所以根 V1 记录、`compute/v2/compatibility` 投影与冻结 Schema `schemas/provider.schema.json` 都恢复到 143 的内容。这些声明与客户端种子表取值一致，撤回后 10.0.219 起的客户端回落到种子表，出站行为不变。根 V1 记录与冻结 Schema 不得新增字段，`npm run check:frozen-schemas` 会拦截。
 
 2026-11-30 数据批次 142：在 ChatGPT 登录的 Codex 接入移除 GPT-5.4、GPT-5.4 mini、GPT-5.3-Codex-Spark 和 GPT-5.5，并写入该接入的 tombstones。当前共 311 条规格、369 条接入。
+
+## 标准版 Beta 的媒体 Profile
+
+图像和视频接入的协议与素材规则写在 [`media-profiles.beta.json`](media-profiles.beta.json)，字段含义见同目录的 `media-profiles.beta.schema.json`。10.0.217 及更早的客户端不认识 `mediaGeneration`，会拒收整份目录，所以它不能写进 `catalog.json`，也不会进入 `runtime`。
+
+`npm run validate` 会检查每条 Profile 对应唯一接入型号、服务类型与协议相符、附有来源，并确认 `runtime` 目录不含该字段。main 校验通过后，发布工作流把它合并进 V2 目录，发布到文件里 `branch` 指定的分支。该分支的数据版本是 `presetDataVersion × 1000 + revision`。
+
+只改 Profile 时递增 `revision`，不升 `presetDataVersion`。登记前逐项核对官方接口文档，并把结论和相对旧规则的变化写入 `docs/source-rechecks/`。本地查看派生结果时，在一份临时检出上运行 `node .github/runtime-publication/derive-media-beta.cjs <检出目录>`，它会直接改写该目录。
