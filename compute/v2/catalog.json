@@ -13456,7 +13456,13 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/baichuan.json"
+        "sourceFile": "compute/providers/baichuan.json",
+        "wireCompat": {
+          "compat": {
+            "supportsDeveloperRole": false,
+            "supportsReasoningEffort": false
+          }
+        }
       }
     },
     {
@@ -13751,7 +13757,13 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/baidu.json"
+        "sourceFile": "compute/providers/baidu.json",
+        "wireCompat": {
+          "compat": {
+            "supportsDeveloperRole": false,
+            "supportsReasoningEffort": false
+          }
+        }
       }
     },
     {
@@ -16218,7 +16230,14 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/dashscope.json"
+        "sourceFile": "compute/providers/dashscope.json",
+        "wireCompat": {
+          "compat": {
+            "supportsDeveloperRole": false,
+            "supportsReasoningEffort": false,
+            "thinkingFormat": "qwen"
+          }
+        }
       }
     },
     {
@@ -16622,7 +16641,16 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/deepseek.json"
+        "sourceFile": "compute/providers/deepseek.json",
+        "wireCompat": {
+          "compat": {
+            "supportsDeveloperRole": false,
+            "supportsReasoningEffort": false,
+            "thinkingFormat": "deepseek"
+          },
+          "thinkingDialect": "deepseek",
+          "reasoningContentReplay": true
+        }
       }
     },
     {
@@ -19179,7 +19207,13 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/minimax.json"
+        "sourceFile": "compute/providers/minimax.json",
+        "wireCompat": {
+          "compat": {
+            "supportsDeveloperRole": false,
+            "supportsReasoningEffort": false
+          }
+        }
       }
     },
     {
@@ -20628,7 +20662,14 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/moonshot.json"
+        "sourceFile": "compute/providers/moonshot.json",
+        "wireCompat": {
+          "compat": {
+            "supportsDeveloperRole": false,
+            "supportsReasoningEffort": false,
+            "kimiThinking": true
+          }
+        }
       }
     },
     {
@@ -20719,7 +20760,10 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/ollama.json"
+        "sourceFile": "compute/providers/ollama.json",
+        "wireCompat": {
+          "thinkingDialect": "generic"
+        }
       }
     },
     {
@@ -27194,7 +27238,13 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/siliconflow.json"
+        "sourceFile": "compute/providers/siliconflow.json",
+        "wireCompat": {
+          "compat": {
+            "supportsDeveloperRole": false,
+            "supportsReasoningEffort": false
+          }
+        }
       }
     },
     {
@@ -27630,7 +27680,13 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/tencent.json"
+        "sourceFile": "compute/providers/tencent.json",
+        "wireCompat": {
+          "compat": {
+            "supportsDeveloperRole": false,
+            "supportsReasoningEffort": false
+          }
+        }
       }
     },
     {
@@ -28955,7 +29011,13 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/volcengine.json"
+        "sourceFile": "compute/providers/volcengine.json",
+        "wireCompat": {
+          "compat": {
+            "supportsDeveloperRole": false,
+            "supportsReasoningEffort": false
+          }
+        }
       }
     },
     {
@@ -29839,7 +29901,13 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/xiaomi.json"
+        "sourceFile": "compute/providers/xiaomi.json",
+        "wireCompat": {
+          "compat": {
+            "supportsDeveloperRole": false,
+            "supportsReasoningEffort": false
+          }
+        }
       }
     },
     {
@@ -29934,7 +30002,13 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/xunfei-x2.json"
+        "sourceFile": "compute/providers/xunfei-x2.json",
+        "wireCompat": {
+          "compat": {
+            "supportsDeveloperRole": false,
+            "supportsReasoningEffort": false
+          }
+        }
       }
     },
     {
@@ -29999,7 +30073,13 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/xunfei.json"
+        "sourceFile": "compute/providers/xunfei.json",
+        "wireCompat": {
+          "compat": {
+            "supportsDeveloperRole": false,
+            "supportsReasoningEffort": false
+          }
+        }
       }
     },
     {
@@ -31314,7 +31394,13 @@
         }
       ],
       "metadata": {
-        "sourceFile": "compute/providers/zhipu.json"
+        "sourceFile": "compute/providers/zhipu.json",
+        "wireCompat": {
+          "compat": {
+            "supportsDeveloperRole": false,
+            "supportsReasoningEffort": false
+          }
+        }
       }
     },
     {
@@ -35581,5 +35667,5 @@
     "authority": "catalog/v2/catalog.json",
     "verification": "migration-preserves-existing-evidence"
   },
-  "digest": "e19eacef32b7ecdb3281388cbfdcfd12f627d6d772a3deb6c1911ff5c879b60d"
+  "digest": "49e63a085a5c68ad2484a389c812c4bc77d9af734f5fdeddf87a2eb2c5119184"
 }
