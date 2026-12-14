@@ -97,6 +97,15 @@ jobs:
     timeout-minutes: 15
     permissions:
       contents: write
+    strategy:
+      # 各发布线独立成败：Beta 派生失败不影响 runtime。
+      fail-fast: false
+      matrix:
+        include:
+          - branch: runtime
+          # 旧客户端会拒收含 mediaGeneration 的整份目录，媒体 Profile 只进独立分支。
+          - branch: runtime-media-beta
+            derive: derive-media-beta.cjs
     steps:
       - name: 读取可信发布工具（不是触发运行的 artifact）
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -118,9 +127,11 @@ jobs:
         uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
           node-version: '24'
-      - name: 审核工具摘要并派生独立本地 runtime
+      - name: 审核工具摘要并派生独立本地发布历史
         env:
           SOURCE_SHA: ${{ needs.verify.outputs.source_sha }}
+          PUBLISH_BRANCH: ${{ matrix.branch }}
+          DERIVE_SCRIPT: ${{ matrix.derive }}
         shell: bash
         run: |
           node <<'NODE'
@@ -129,6 +140,8 @@ jobs:
           function main() {
             const sha1 = /^[a-f0-9]{40}$/, sha256 = /^[a-f0-9]{64}$/
             if (!sha1.test(process.env.SOURCE_SHA ?? '')) throw new Error('source')
+            const branch = process.env.PUBLISH_BRANCH, ref = `refs/heads/${branch}`
+            if (!/^runtime(?:-[a-z0-9-]{1,50})?$/.test(branch ?? '')) throw new Error('branch')
             const toolRoot = path.join(process.env.GITHUB_WORKSPACE, 'runtime-tool', '.github', 'runtime-publication')
             const tool = path.join(toolRoot, 'publisher.cjs'), metadataFile = path.join(toolRoot, 'publisher.metadata.json')
             for (const file of [tool, metadataFile]) {
@@ -164,44 +177,59 @@ jobs:
               '-c', 'gc.auto=0', '-c', 'maintenance.auto=false', ...args], { cwd: scratch, env: gitEnv,
                 encoding: 'utf8', stdio: 'pipe', timeout: 60000, maxBuffer: 8 * 1024 * 1024 }).trim()
             const url = 'https://github.com/desirecore/config-center.git'
-            const line = runGit(['ls-remote', '--refs', url, 'refs/heads/runtime'])
+            const line = runGit(['ls-remote', '--refs', url, ref])
             const expectedRuntimeCommit = line ? line.split('\t')[0] : null
-            if (line && (!sha1.test(expectedRuntimeCommit) || line !== `${expectedRuntimeCommit}\trefs/heads/runtime`)) throw new Error('runtime_ref')
-            runGit(['init', '--bare', '--object-format=sha1', '--initial-branch=runtime', runtimeDir])
+            if (line && (!sha1.test(expectedRuntimeCommit) || line !== `${expectedRuntimeCommit}\t${ref}`)) throw new Error('runtime_ref')
+            runGit(['init', '--bare', '--object-format=sha1', `--initial-branch=${branch}`, runtimeDir])
             if (expectedRuntimeCommit) {
               // 不抓作者 main、不抓 tags、不给 depth；publisher 会核整条纯 runtime 历史。
               runGit([`--git-dir=${runtimeDir}`, 'fetch', '--no-tags', '--no-recurse-submodules', '--no-write-fetch-head',
-                url, 'refs/heads/runtime:refs/heads/runtime'])
-              if (runGit([`--git-dir=${runtimeDir}`, 'rev-parse', 'refs/heads/runtime']) !== expectedRuntimeCommit) throw new Error('runtime_moved')
+                url, `${ref}:${ref}`])
+              if (runGit([`--git-dir=${runtimeDir}`, 'rev-parse', ref]) !== expectedRuntimeCommit) throw new Error('runtime_moved')
             }
             const source = path.join(process.env.GITHUB_WORKSPACE, 'runtime-source')
             // 使用已验证公开来源提交的作者身份，不读取 runner 或用户的全局身份配置。
             const author = runGit(['-C', source, 'show', '-s', '--format=%an%x00%ae', process.env.SOURCE_SHA]).split('\0')
             if (author.length !== 2) throw new Error('author')
-            const stdout = cp.execFileSync(process.execPath, [tool, '--source', source, '--source-commit', process.env.SOURCE_SHA,
-              '--output', runtimeDir, '--apply', '--author-name', author[0], '--author-email', author[1]], {
+            let sourceCommit = process.env.SOURCE_SHA
+            if (process.env.DERIVE_SCRIPT) {
+              // 派生脚本与发布工具同在可信提交里；只改写本 job 的临时检出，不推送这个提交。
+              const { deriveMediaBetaDirectory } = require(path.join(toolRoot, path.basename(process.env.DERIVE_SCRIPT)))
+              const derived = deriveMediaBetaDirectory(source)
+              if (derived.branch !== branch) throw new Error('derived_branch')
+              const date = runGit(['-C', source, 'show', '-s', '--format=%cI', sourceCommit])
+              Object.assign(gitEnv, { GIT_AUTHOR_NAME: author[0], GIT_AUTHOR_EMAIL: author[1], GIT_AUTHOR_DATE: date,
+                GIT_COMMITTER_NAME: author[0], GIT_COMMITTER_EMAIL: author[1], GIT_COMMITTER_DATE: date })
+              runGit(['-C', source, 'add', '--', ...derived.files])
+              runGit(['-C', source, 'commit', '--no-gpg-sign', '-m', `derive: ${branch} from ${sourceCommit}`])
+              sourceCommit = runGit(['-C', source, 'rev-parse', 'HEAD'])
+              if (runGit(['-C', source, 'rev-parse', 'HEAD^']) !== process.env.SOURCE_SHA) throw new Error('derived_parent')
+            }
+            const stdout = cp.execFileSync(process.execPath, [tool, '--source', source, '--source-commit', sourceCommit,
+              '--output', runtimeDir, '--branch', branch, '--apply', '--author-name', author[0], '--author-email', author[1]], {
               env: cleanEnv, encoding: 'utf8', stdio: 'pipe', timeout: 300000, maxBuffer: 2 * 1024 * 1024,
             })
             const result = JSON.parse(stdout.split('\n')[0])
-            if (result.sourceCommit !== process.env.SOURCE_SHA || result.dryRun !== false || typeof result.changed !== 'boolean'
+            if (result.sourceCommit !== sourceCommit || result.dryRun !== false || typeof result.changed !== 'boolean'
               || !sha1.test(result.runtimeCommit ?? '') || !sha256.test(result.payloadDigest ?? '')
               || !Number.isSafeInteger(result.dataVersion) || result.dataVersion < 1
               || !Number.isSafeInteger(result.fileCount) || result.fileCount < 1 || result.fileCount > 4096
               || result.validationBoundary !== 'runtime-payload-and-client-contract-only') throw new Error('result')
             fs.writeFileSync(path.join(process.env.RUNNER_TEMP, 'config-center-runtime-publication.json'), JSON.stringify({
-              sourceCommit: result.sourceCommit, runtimeDir, home, hooks, template, expectedRuntimeCommit,
+              sourceCommit: process.env.SOURCE_SHA, branch, runtimeDir, home, hooks, template, expectedRuntimeCommit,
               runtimeCommit: result.runtimeCommit, changed: result.changed, payloadDigest: result.payloadDigest,
               dataVersion: result.dataVersion, fileCount: result.fileCount,
             }), { flag: 'wx', mode: 0o600 })
-            console.log(result.changed ? '纯运行字节已改变；本地候选已派生，尚未推送。' : '纯运行字节未改变；没有新增 runtime 提交。')
+            console.log(result.changed ? '纯运行字节已改变；本地候选已派生，尚未推送。' : '纯运行字节未改变；没有新增发布提交。')
           }
           try { main() }
           catch { console.error('config_center_runtime_ci_derivation_failed'); process.exitCode = 1 }
           NODE
-      - name: 仅快进发布 runtime ref
+      - name: 仅快进发布本线 ref
         env:
           GH_TOKEN: ${{ github.token }}
           SOURCE_SHA: ${{ needs.verify.outputs.source_sha }}
+          PUBLISH_BRANCH: ${{ matrix.branch }}
         shell: bash
         run: |
           node <<'NODE'
@@ -209,7 +237,7 @@ jobs:
           function main() {
             const receipt = JSON.parse(fs.readFileSync(path.join(process.env.RUNNER_TEMP, 'config-center-runtime-publication.json'), 'utf8'))
             const sha1 = /^[a-f0-9]{40}$/
-            if (receipt.sourceCommit !== process.env.SOURCE_SHA || !sha1.test(receipt.sourceCommit)
+            if (receipt.sourceCommit !== process.env.SOURCE_SHA || receipt.branch !== process.env.PUBLISH_BRANCH || !sha1.test(receipt.sourceCommit)
               || !sha1.test(receipt.runtimeCommit) || typeof receipt.changed !== 'boolean'
               || (receipt.expectedRuntimeCommit !== null && !sha1.test(receipt.expectedRuntimeCommit))) throw new Error('receipt')
             if (!receipt.changed) { console.log('无运行内容变化；跳过推送。'); return }
@@ -226,7 +254,7 @@ jobs:
                 GIT_CONFIG_VALUE_0: `AUTHORIZATION: basic ${Buffer.from(`x-access-token:${process.env.GH_TOKEN}`).toString('base64')}` } : gitEnv,
             }).trim()
             const url = 'https://github.com/desirecore/config-center.git'
-            const ref = 'refs/heads/runtime', gitDir = `--git-dir=${receipt.runtimeDir}`
+            const ref = `refs/heads/${receipt.branch}`, gitDir = `--git-dir=${receipt.runtimeDir}`
             const remoteOid = name => {
               const line = runGit(['ls-remote', '--refs', url, name])
               if (!line) return null
@@ -246,7 +274,7 @@ jobs:
             // 普通快进 push 不冒称跨管理员外部回退的绝对 expected-old lease。
             runGit([gitDir, 'push', '--porcelain', '--no-follow-tags', url, `${receipt.runtimeCommit}:${ref}`], true)
             if (remoteOid(ref) !== receipt.runtimeCommit) throw new Error('published_ref_changed')
-            console.log(`已发布纯运行数据 ${receipt.dataVersion}，runtime ${receipt.runtimeCommit}；本流程未写作者 main。`)
+            console.log(`已发布纯运行数据 ${receipt.dataVersion}，${receipt.branch} ${receipt.runtimeCommit}；本流程未写作者 main。`)
           }
           try { main() }
           catch { console.error('config_center_runtime_ci_push_failed'); process.exitCode = 1 }

@@ -8,7 +8,7 @@
     "node": ">=20"
   },
   "scripts": {
-    "validate": "node scripts/check-frozen-schemas.mjs && node scripts/validate.mjs && node scripts/validate-sources.mjs && node scripts/validate-data-sources.mjs && node scripts/validate-runtime-sources.mjs && node scripts/update-source-gap-register.mjs --check && node scripts/catalog-v2/compile.mjs --check",
+    "validate": "node scripts/check-frozen-schemas.mjs && node scripts/validate.mjs && node scripts/validate-sources.mjs && node scripts/validate-data-sources.mjs && node scripts/validate-runtime-sources.mjs && node scripts/update-source-gap-register.mjs --check && node scripts/catalog-v2/compile.mjs --check && node scripts/catalog-v2/media-beta.mjs",
     "test": "node --test __tests__/*.test.mjs",
     "check:frozen-schemas": "node scripts/check-frozen-schemas.mjs",
     "validate:sources": "node scripts/validate-sources.mjs",
