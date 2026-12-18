@@ -1046,6 +1046,7 @@ describe('真实数据全量校验', () => {
       siliconflow: 'CNY',
       stability: 'USD',
       tencent: 'CNY',
+      typesafe: 'USD',
       volcengine: 'CNY',
       xai: 'USD',
       xiaomi: 'CNY',

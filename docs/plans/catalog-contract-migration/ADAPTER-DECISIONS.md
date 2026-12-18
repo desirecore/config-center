@@ -4,6 +4,8 @@
 
 openai-responses/openai-completions只声明通用对话协议。Realtime WebSocket/实时翻译、原生图像/视频任务、批量ASR/TTS各有不同endpoint、请求/响应和流式状态机；同域/Bearer认证或同名apiFormat不证明模型协议适配。
 
+- 2026-12-18 TypeSafe System One：客户端已进入结构化文本决策适配开发，未发布正式版本或作账号实测。配置中心保持 V1 真实 `system-one` 协议和最低版本候选 `10.0.224`；发布前核实实际包含适配器的客户端 tag。冻结 V2 协议枚举暂不表达 System One，candidate 中三条 Jev 接入为 unknown，V2 正式发布前按真实客户端 Schema 和实际适配能力重新核查。
+
 - 2026-11-02 解除 8 条 MiniMax TTS（直连 6 条、套餐 2 条）：客户端新增 `minimax-t2a-http` 适配器，规格声明语音协议；当前共 26 条，其中 ASR/TTS 2 条。未做账号调用。
 - 2026-11-01 解除两条ASR：`whisper-large-v3` 补精确规格与语音协议；dashscope 的 `paraformer-v2` 只有公网URL异步转写，移出接入面，由 `fun-asr-realtime` 替换。下文的 12 条与数量是 2026-10-03 核查时的记录，当前清单以 JSON 为准（共 34 条，其中 ASR/TTS 10 条）。
 - 3条Realtime、21条媒体和12条ASR/TTS接入确认当前没有对应注册适配器，保留候选信息，标记protocol unsupported；不猜最低版本。

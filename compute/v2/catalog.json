@@ -12181,6 +12181,79 @@
         "recordedExtra": {},
         "sourceFile": "compute/model-specs/google.json"
       }
+    },
+    {
+      "modelRef": "typesafe:jev-1.16.0",
+      "identity": {
+        "vendor": "typesafe",
+        "canonicalModelId": "jev-1.16.0"
+      },
+      "facts": {
+        "capabilities": [
+          "decision"
+        ],
+        "serviceType": [
+          "decision"
+        ],
+        "description": "TypeSafe LTSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active",
+        "releasedAt": "2026-12-16"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "sourceFile": "compute/model-specs/typesafe.json"
+      }
+    },
+    {
+      "modelRef": "typesafe:jev-1.14.0",
+      "identity": {
+        "vendor": "typesafe",
+        "canonicalModelId": "jev-1.14.0"
+      },
+      "facts": {
+        "capabilities": [
+          "decision"
+        ],
+        "serviceType": [
+          "decision"
+        ],
+        "description": "TypeSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "sourceFile": "compute/model-specs/typesafe.json"
+      }
+    },
+    {
+      "modelRef": "typesafe:jev-1.13.0",
+      "identity": {
+        "vendor": "typesafe",
+        "canonicalModelId": "jev-1.13.0"
+      },
+      "facts": {
+        "capabilities": [
+          "decision"
+        ],
+        "serviceType": [
+          "decision"
+        ],
+        "description": "TypeSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "sourceFile": "compute/model-specs/typesafe.json"
+      }
     }
   ],
   "accesses": [
@@ -35284,6 +35357,181 @@
       "metadata": {
         "sourceFile": "compute/coding-plans/zhipu-coding.json"
       }
+    },
+    {
+      "id": "provider-typesafe-001",
+      "category": "providers",
+      "connection": {
+        "id": "provider-typesafe-001",
+        "provider": "typesafe",
+        "label": "Jev (TypeSafe)",
+        "baseUrl": "https://api.typesafe.ai/v1",
+        "apiKeyRef": "typesafe-jev",
+        "apiKeyVerified": false,
+        "enabled": false,
+        "status": "unconfigured",
+        "accessMode": "api",
+        "priceCurrency": "USD",
+        "requiredClientVersion": "10.0.224",
+        "services": [
+          "decision"
+        ]
+      },
+      "models": [
+        {
+          "apiModelId": "jev-1.16.0",
+          "modelRef": "typesafe:jev-1.16.0",
+          "binding": {
+            "kind": "exact",
+            "reason": "exact-official-api-model-id"
+          },
+          "overrides": {},
+          "request": {},
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 0.042,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 0,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "标准价为美元/百万输入 tokens 0.042；截至 2026-12-31 UTC 的首发优惠为 0.021，输出免费。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "Jev 1.16",
+              "description": "TypeSafe LTSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。"
+            },
+            "recordedExtra": {},
+            "sourceRecord": "compute/providers/typesafe.json#jev-1.16.0"
+          },
+          "protocol": {
+            "state": "unknown",
+            "reason": "system-one 暂使用 V1 投影；冻结 V2 协议枚举尚未接纳该协议，候选 V2 不执行。"
+          }
+        },
+        {
+          "apiModelId": "jev-1.14.0",
+          "modelRef": "typesafe:jev-1.14.0",
+          "binding": {
+            "kind": "exact",
+            "reason": "exact-official-api-model-id"
+          },
+          "overrides": {},
+          "request": {},
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 0.042,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 0,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "官方标准价为美元/百万输入 tokens 0.042，输出免费。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "Jev 1.14",
+              "description": "TypeSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。"
+            },
+            "recordedExtra": {},
+            "sourceRecord": "compute/providers/typesafe.json#jev-1.14.0"
+          },
+          "protocol": {
+            "state": "unknown",
+            "reason": "system-one 暂使用 V1 投影；冻结 V2 协议枚举尚未接纳该协议，候选 V2 不执行。"
+          }
+        },
+        {
+          "apiModelId": "jev-1.13.0",
+          "modelRef": "typesafe:jev-1.13.0",
+          "binding": {
+            "kind": "exact",
+            "reason": "exact-official-api-model-id"
+          },
+          "overrides": {},
+          "request": {},
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 0.042,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 0,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "官方标准价为美元/百万输入 tokens 0.042，输出免费。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "Jev 1.13",
+              "description": "TypeSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。"
+            },
+            "recordedExtra": {},
+            "sourceRecord": "compute/providers/typesafe.json#jev-1.13.0"
+          },
+          "protocol": {
+            "state": "unknown",
+            "reason": "system-one 暂使用 V1 投影；冻结 V2 协议枚举尚未接纳该协议，候选 V2 不执行。"
+          }
+        }
+      ],
+      "metadata": {
+        "sourceFile": "compute/providers/typesafe.json"
+      }
     }
   ],
   "retirements": [
@@ -35312,5 +35560,5 @@
     "authority": "catalog/v2/catalog.json",
     "verification": "migration-preserves-existing-evidence"
   },
-  "digest": "08a9c71a1fc848b75d7b731a4c3d6d7728796dfdc4c7e256063af761e53499f7"
+  "digest": "499728f7cf031b27ac2e65c3c4a932d8937c1c45c91fbc042414eed3a3704633"
 }

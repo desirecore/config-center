@@ -45,6 +45,7 @@ providers/<supplier>/
 | [百川](providers/baichuan/README.md) | 4 | 2 |
 | [百度千帆](providers/baidu/README.md) | 14 | 3 |
 | [Cohere](providers/cohere/README.md) | 10 | 2 |
+| [TypeSafe Jev](providers/typesafe/README.md) | 3 | 2 |
 | [DeepSeek](providers/deepseek/README.md) | 8 | 2 |
 | [DesireCore](providers/desirecore/README.md) | 1 | 1 |
 | [GitHub Copilot](providers/github-copilot/README.md) | 0 | 1 |
