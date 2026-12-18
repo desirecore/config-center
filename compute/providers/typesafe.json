@@ -1,0 +1,68 @@
+{
+  "id": "provider-typesafe-001",
+  "provider": "typesafe",
+  "label": "Jev (TypeSafe)",
+  "baseUrl": "https://api.typesafe.ai/v1",
+  "apiKeyRef": "typesafe-jev",
+  "apiKeyVerified": false,
+  "enabled": false,
+  "status": "unconfigured",
+  "accessMode": "api",
+  "priceCurrency": "USD",
+  "requiredClientVersion": "10.0.224",
+  "services": [
+    "decision"
+  ],
+  "apiFormat": "system-one",
+  "credentialMode": "required",
+  "models": [
+    {
+      "modelName": "jev-1.16.0",
+      "displayName": "Jev 1.16",
+      "capabilities": [
+        "decision"
+      ],
+      "serviceType": [
+        "decision"
+      ],
+      "description": "TypeSafe LTSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。",
+      "inputPrice": 0.042,
+      "outputPrice": 0,
+      "extra": {
+        "pricingNotes": "标准价为美元/百万输入 tokens 0.042；截至 2026-12-31 UTC 的首发优惠为 0.021，输出免费。"
+      }
+    },
+    {
+      "modelName": "jev-1.14.0",
+      "displayName": "Jev 1.14",
+      "capabilities": [
+        "decision"
+      ],
+      "serviceType": [
+        "decision"
+      ],
+      "description": "TypeSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。",
+      "inputPrice": 0.042,
+      "outputPrice": 0,
+      "extra": {
+        "pricingNotes": "官方标准价为美元/百万输入 tokens 0.042，输出免费。"
+      }
+    },
+    {
+      "modelName": "jev-1.13.0",
+      "displayName": "Jev 1.13",
+      "capabilities": [
+        "decision"
+      ],
+      "serviceType": [
+        "decision"
+      ],
+      "description": "TypeSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。",
+      "inputPrice": 0.042,
+      "outputPrice": 0,
+      "extra": {
+        "pricingNotes": "官方标准价为美元/百万输入 tokens 0.042，输出免费。"
+      }
+    }
+  ]
+}
