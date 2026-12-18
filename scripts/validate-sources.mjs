@@ -27,6 +27,7 @@ export const OFFICIAL_HOSTS = {
   mistral: ['docs.mistral.ai', 'mistral.ai'],
   xai: ['docs.x.ai', 'x.ai'],
   cohere: ['docs.cohere.com', 'cohere.com'],
+  typesafe: ['docs.typesafe.ai', 'api.typesafe.ai'],
   kling: ['kling.ai', 'app.klingai.com', 'ir.kuaishou.com'],
   openrouter: ['openrouter.ai'],
   perplexity: ['docs.perplexity.ai', 'www.perplexity.ai', 'research.perplexity.ai'],

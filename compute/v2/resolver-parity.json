@@ -4544,6 +4544,45 @@
       "eligibleForAutoRouting": false,
       "manualOnly": false,
       "blockedReasons": []
+    },
+    {
+      "accessId": "provider-typesafe-001",
+      "apiModelId": "jev-1.16.0",
+      "digest": "7cf9bad30d8ad46a009133a92ea1a29a1e5c767d1a071932cc1cae2a9b87b782",
+      "selectable": false,
+      "effectiveApiModelId": "jev-1.16.0",
+      "eligibleForCall": false,
+      "eligibleForAutoRouting": false,
+      "manualOnly": false,
+      "blockedReasons": [
+        "unknown-adapter"
+      ]
+    },
+    {
+      "accessId": "provider-typesafe-001",
+      "apiModelId": "jev-1.14.0",
+      "digest": "c5af1f9c53d2bd825a8b4de20ce8104255511684267a2dc4fc6fcd9c09eae0d2",
+      "selectable": false,
+      "effectiveApiModelId": "jev-1.14.0",
+      "eligibleForCall": false,
+      "eligibleForAutoRouting": false,
+      "manualOnly": false,
+      "blockedReasons": [
+        "unknown-adapter"
+      ]
+    },
+    {
+      "accessId": "provider-typesafe-001",
+      "apiModelId": "jev-1.13.0",
+      "digest": "908c81613a873be895c31e6170bf181dd8a7c962a4ba9436c87413c76d2b3880",
+      "selectable": false,
+      "effectiveApiModelId": "jev-1.13.0",
+      "eligibleForCall": false,
+      "eligibleForAutoRouting": false,
+      "manualOnly": false,
+      "blockedReasons": [
+        "unknown-adapter"
+      ]
     }
   ]
 }

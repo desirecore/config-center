@@ -1,9 +1,9 @@
 {
-  "specs": 322,
-  "accesses": 40,
-  "models": 374,
+  "specs": 325,
+  "accesses": 41,
+  "models": 377,
   "bindings": {
-    "exact": 335,
+    "exact": 338,
     "access-local": 31,
     "dynamic": 8
   },

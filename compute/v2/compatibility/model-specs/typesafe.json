@@ -1,0 +1,62 @@
+{
+  "description": "TypeSafe Jev 固定版本结构化决策模型规格，官方默认上下文分别为每请求 64k、每问题 32k；当前数值字段仅记录可准确映射的事实。",
+  "specs": [
+    {
+      "displayName": "Jev 1.16",
+      "family": "jev-1.16.0",
+      "match": {
+        "exact": [
+          "jev-1.16.0"
+        ]
+      },
+      "id": "jev-1.16.0",
+      "spec": {
+        "capabilities": [
+          "decision"
+        ],
+        "serviceType": [
+          "decision"
+        ],
+        "description": "TypeSafe LTSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。"
+      }
+    },
+    {
+      "displayName": "Jev 1.14",
+      "family": "jev-1.14.0",
+      "match": {
+        "exact": [
+          "jev-1.14.0"
+        ]
+      },
+      "id": "jev-1.14.0",
+      "spec": {
+        "capabilities": [
+          "decision"
+        ],
+        "serviceType": [
+          "decision"
+        ],
+        "description": "TypeSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。"
+      }
+    },
+    {
+      "displayName": "Jev 1.13",
+      "family": "jev-1.13.0",
+      "match": {
+        "exact": [
+          "jev-1.13.0"
+        ]
+      },
+      "id": "jev-1.13.0",
+      "spec": {
+        "capabilities": [
+          "decision"
+        ],
+        "serviceType": [
+          "decision"
+        ],
+        "description": "TypeSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。"
+      }
+    }
+  ]
+}

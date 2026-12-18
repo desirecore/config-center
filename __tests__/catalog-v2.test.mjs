@@ -16,6 +16,36 @@ test('canonical projections reproduce each V1 field including missing fields and
  for(const [file,data]of Object.entries(projectV1(catalog))) assert.equal(stableJson(data),stableJson(JSON.parse(fs.readFileSync(path.join(root,file),'utf8'))),file);
 });
 test('compiler is deterministic and does not depend on provider files',()=>assert.equal(stableJson(compileCatalog(catalog)),stableJson(compileCatalog(structuredClone(catalog)))));
+test('TypeSafe decision Provider uses V1 without extending the frozen candidate V2 protocol enum', () => {
+ const {output,projection,resolverParity} = compileCatalog(catalog);
+ const provider=projection['compute/providers/typesafe.json'];
+ assert.equal(provider.id,'provider-typesafe-001');
+ assert.equal(provider.apiFormat,'system-one');
+ assert.equal(provider.requiredClientVersion,'10.0.224');
+ assert.equal(provider.enabled,false);
+ assert.equal(provider.apiKeyVerified,false);
+ assert.equal(provider.credentialMode,'required');
+ assert.deepEqual(provider.services,['decision']);
+ assert.deepEqual(provider.models.map(m=>m.modelName),['jev-1.16.0','jev-1.14.0','jev-1.13.0']);
+ assert.equal(output.publication.state,'candidate');
+ const access=output.accesses.find(entry=>entry.id===provider.id);
+ assert.equal(access.connection.apiFormat,undefined);
+ assert.equal(access.metadata.v1Connection,undefined);
+ const fixture=resolverParity.models.filter(row=>row.accessId===provider.id);
+ assert.equal(fixture.length,3);
+ for(const [index, row] of fixture.entries()) {
+  assert.equal(row.eligibleForCall,false);
+  assert.ok(row.blockedReasons.includes('unknown-adapter'));
+  const catalogModel=access.models[index];
+  const spec=output.specs.find(entry=>entry.modelRef===catalogModel.modelRef);
+  const resolved=resolveEffectiveModel(spec,{...catalogModel,protocol:{state:'supported'}},{...options,clientVersion:'10.0.224',connection:provider});
+  assert.equal(resolved.apiFormat,'system-one');
+  assert.equal(resolved.eligibleForCall,true);
+  assert.equal(resolved.eligibleForAutoRouting,false);
+  const old=resolveEffectiveModel(spec,{...catalogModel,protocol:{state:'supported'}},{...options,clientVersion:'10.0.223',connection:provider});
+  assert.ok(old.blockedReasons.includes('client-update-required'));
+ }
+});
 test('wireCompat survives candidate V2 projection without changing V1 files', () => {
  const draft = structuredClone(catalog);
  const deepseek = draft.accesses.find(access => access.id === 'provider-deepseek-001');

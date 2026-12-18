@@ -8,6 +8,8 @@
 
 当前 `publication.state=candidate` 与 `requiredClientVersion=null` 是刻意失败关闭，尚未启用线上V2。正式发布版本和行为验收后才能将发布状态及最低版本一起更新；未知协议/动态身份不能借发布变成精确可调用。
 
+2026-12-18 数据批次 148（JEV 预置）：新增 TypeSafe Jev 三个固定版本决策模型，以及 System One 接入。当前冻结 V2 协议枚举未包含 `system-one`，作者目录仅通过 `access.metadata.v1Connection.apiFormat` 投影到 V1 Provider，编译的候选 V2 不宣称该协议可调用。V1 的 `requiredClientVersion=10.0.224` 是首个包含 System One 适配器的客户端发布版本候选。经用户确认先发布此预置，现有正式客户端最高版本 10.0.223 受版本门控。客户端发版前必须核对正式安装产物是否包含 System One 适配器；实际首个适配版本变化时，须在不含适配器的版本发版前更新该字段。该提供方初始关闭，用户配置凭据后自主选择，默认用途映射沿用原配置。同一协议的新增型号或提供方仍由配置中心作者目录维护。
+
 2026-10-28 数据批次 134：新增 7 个精确原厂型号、18 条接入记录，并将 MiniMax 套餐已下线的 Preview 预置替换为正式版，当前共 293 条规格、353 条接入。原厂、订阅与 OpenRouter 的窗口、输出、推理和计价分别维护；新型号不加入默认自动路由。下文的 340 条是初次迁移核对范围，当前编译器实际对照全部 353 条。
 
 2026-11-01 数据批次 135：语音识别预置可用化，新增 3 个精确规格（`fun-asr-realtime`、`gpt-transcribe`、`whisper-large-v3`）与 1 条净增接入（`gpt-transcribe`；`fun-asr-realtime` 替换 dashscope 的 `paraformer-v2`，后者写入 tombstones、规格保留），当前共 296 条规格、354 条接入。
