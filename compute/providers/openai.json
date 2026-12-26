@@ -16,7 +16,6 @@
     "asr",
     "vision",
     "responses",
-    "image_gen",
     "omni",
     "realtime_voice",
     "simultaneous_interpret",
@@ -148,9 +147,7 @@
     {
       "modelName": "gpt-image-2.5-sunburst",
       "displayName": "GPT Image 2.5 Sunburst",
-      "serviceType": [
-        "image_gen"
-      ],
+      "serviceType": [],
       "description": "图像生成与编辑模型，适合对编辑精度要求高的任务",
       "capabilities": [
         "image_generation",
@@ -165,15 +162,14 @@
         "imageInputPrice": 8,
         "textCachedInputPrice": 1.25,
         "imageCachedInputPrice": 2,
-        "pricingNotes": "OpenAI Standard 每百万 token 文本输入 5、图像输入 8、图像输出 30 美元。文本和图像缓存价仅适用于通过 Responses API 生成的图像，Image API 不享受该折扣。"
+        "pricingNotes": "OpenAI Standard 每百万 token 文本输入 5、图像输入 8、图像输出 30 美元。文本和图像缓存价仅适用于通过 Responses API 生成的图像，Image API 不享受该折扣。",
+        "verified": false
       }
     },
     {
       "modelName": "gpt-image-2.5-flare",
       "displayName": "GPT Image 2.5 Flare",
-      "serviceType": [
-        "image_gen"
-      ],
+      "serviceType": [],
       "description": "快速图像生成与编辑模型，适合日常高质量出图",
       "capabilities": [
         "image_generation",
@@ -188,7 +184,8 @@
         "imageInputPrice": 8,
         "textCachedInputPrice": 1.25,
         "imageCachedInputPrice": 2,
-        "pricingNotes": "OpenAI Standard 每百万 token 文本输入 5、图像输入 8、图像输出 30 美元。文本和图像缓存价仅适用于通过 Responses API 生成的图像，Image API 不享受该折扣。"
+        "pricingNotes": "OpenAI Standard 每百万 token 文本输入 5、图像输入 8、图像输出 30 美元。文本和图像缓存价仅适用于通过 Responses API 生成的图像，Image API 不享受该折扣。",
+        "verified": false
       }
     },
     {
