@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`wan3.0-video`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录日期为 2026-10-03。本次仅复核下列字段，未实测账号。
+
+## 2026-12-26 复核
+
+支持文本、图片、视频、音频输入及视频生成，分辨率 480P、720P、1080P，最长 30 秒。标准版帧率值未单独核实。 [ali-wan3-0-video-20261226](../SOURCES.md#ali-wan3-0-video-20261226)
 
 ## 适用接入面
 
@@ -53,7 +57,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `wan3.0-video` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[qwen-models](../SOURCES.md#qwen-models) | [qwen-models](../SOURCES.md#qwen-models) | partial | `836febd67db928c025fee1c6b1a646d810043dc5631cb643a2447a79ffdcbf11` |
+| `wan3.0-video` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[ali-wan3-0-video-20261226](../SOURCES.md#ali-wan3-0-video-20261226)、`serviceType`→[ali-wan3-0-video-20261226](../SOURCES.md#ali-wan3-0-video-20261226)、`extra.maxVideoDuration`→[ali-wan3-0-video-20261226](../SOURCES.md#ali-wan3-0-video-20261226)、`extra.supportedResolutions`→[ali-wan3-0-video-20261226](../SOURCES.md#ali-wan3-0-video-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-wan3-0-video-20261226](../SOURCES.md#ali-wan3-0-video-20261226) | partial | `836febd67db928c025fee1c6b1a646d810043dc5631cb643a2447a79ffdcbf11` |
 
 ### compute/model-specs/wan.json
 
@@ -103,7 +107,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `wan3.0-video` | 未声明 / 未声明 | 非计价主数据 | `id`→[qwen-models](../SOURCES.md#qwen-models) | [qwen-models](../SOURCES.md#qwen-models) | partial | `a2d78f301b63bcac0f73c534b0d3000952fa04f18aae8366cd33371f65de4c8a` |
+| `wan3.0-video` | 未声明 / 未声明 | 非计价主数据 | `id`→[ali-wan3-0-video-20261226](../SOURCES.md#ali-wan3-0-video-20261226)、`spec.serviceType`→[ali-wan3-0-video-20261226](../SOURCES.md#ali-wan3-0-video-20261226)、`spec.extra.maxVideoDuration`→[ali-wan3-0-video-20261226](../SOURCES.md#ali-wan3-0-video-20261226)、`spec.extra.supportedResolutions`→[ali-wan3-0-video-20261226](../SOURCES.md#ali-wan3-0-video-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-wan3-0-video-20261226](../SOURCES.md#ali-wan3-0-video-20261226) | partial | `a2d78f301b63bcac0f73c534b0d3000952fa04f18aae8366cd33371f65de4c8a` |
 
 ## 下次更新核查
 
@@ -118,7 +122,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

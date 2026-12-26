@@ -365,7 +365,7 @@
       "id": "qwen3.7-plus",
       "spec": {
         "contextWindow": 1000000,
-        "maxOutputTokens": 65536,
+        "maxOutputTokens": 131072,
         "capabilities": [
           "chat",
           "reasoning",
@@ -591,7 +591,7 @@
       "id": "qwen-long",
       "spec": {
         "contextWindow": 10000000,
-        "maxOutputTokens": 32768,
+        "maxOutputTokens": 8192,
         "capabilities": [
           "chat",
           "ultra_long_context",
@@ -1066,7 +1066,7 @@
       },
       "id": "qwen3.5-35b-a3b",
       "spec": {
-        "contextWindow": 131072,
+        "contextWindow": 262144,
         "maxOutputTokens": 65536,
         "capabilities": [
           "chat",
@@ -1079,7 +1079,7 @@
           "chat"
         ],
         "defaultTemperature": 0.7,
-        "description": "Qwen3.5 35B-A3B MoE 模型（35B 总参/3B 激活），131K 上下文"
+        "description": "Qwen3.5 35B-A3B MoE 模型（35B 总参/3B 激活），262144 token 上下文"
       }
     },
     {
@@ -1092,7 +1092,7 @@
       },
       "id": "qwen3.5-27b",
       "spec": {
-        "contextWindow": 131072,
+        "contextWindow": 262144,
         "maxOutputTokens": 65536,
         "capabilities": [
           "chat",
@@ -1105,7 +1105,7 @@
           "chat"
         ],
         "defaultTemperature": 0.7,
-        "description": "Qwen3.5 27B Dense 模型，131K 上下文"
+        "description": "Qwen3.5 27B Dense 模型，262144 token 上下文"
       }
     },
     {

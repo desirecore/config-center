@@ -16,7 +16,9 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/volcengine.json -->
-<!-- source-config-fingerprint: 39994a8a21672ddaf8da1a02ea806b9281be0b7b2c8c02c70e24c565a4e68257 -->
+<!-- source-config-fingerprint: 8336cc2541bb32cdf2a6793d6c3f837ab36bbe4d6be4023ba6f548c370f2507f -->
+
+2026-12-26 按[下线公告](../SOURCES.md#ark-eos-20261226) 将 `doubao-seedream-4-0-250828` 记入本入口的 tombstones，切换到现行主 ID。端点与认证方式不变。
 
 ## 关联模型
 
@@ -44,7 +46,7 @@
 - [`volc-realtime-voice`](../models/volc-realtime-voice.md)
 - [`volc-simultaneous`](../models/volc-simultaneous.md)
 - [`volc-translation`](../models/volc-translation.md)
-- [`doubao-seedream-4-0-250828`](../models/doubao-seedream-4-0-250828.md)
+- [`doubao-seedream-4-0-260415`](../models/doubao-seedream-4-0-260415.md)
 - [`doubao-seedance-2-0-260128`](../models/doubao-seedance-2-0-260128.md)
 
 ## 更新前检查
@@ -58,7 +60,7 @@
 {
   "formatVersion": 1,
   "supplier": "volcengine",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

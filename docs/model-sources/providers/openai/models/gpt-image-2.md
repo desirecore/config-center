@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`gpt-image-2`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 首次记录于 2026-10-03，迁移时未提高核验状态。2026-12-26 的复核仅覆盖下列字段。
+
+## 2026-12-26 批次 150 核查
+
+型号页确认支持图像生成和编辑。图像单价沿用已有记录，未在本次重新核价。[openai-gpt-image-2-v150](../SOURCES.md#openai-gpt-image-2-v150)
+
+原厂公告停服日为 2027-02-10。本批在直连接入记录日期，保留预设至后续切换核查。[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)
 
 ## 适用接入面
 
@@ -34,7 +40,8 @@
   ],
   "inputPrice": 5,
   "outputPrice": 30,
-  "extra.pricingNotes": "Text input is $5/M tokens, image input is $8/M tokens, image output is $30/M tokens."
+  "extra.pricingNotes": "Text input is $5/M tokens, image input is $8/M tokens, image output is $30/M tokens.",
+  "description": "OpenAI GPT Image 2 图像生成和编辑模型，支持文本输入、图像输入与图像输出。OpenAI API 将于 2027-02-10 停服"
 }
 ```
 <!-- source-details:end -->
@@ -43,7 +50,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-image-2` | 未声明 / 未声明 | USD：5 / 30 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `f79f9eea0f11cc24cfc030c81d6ae935dc32256e6330e61b6267c64b711a6610` |
+| `gpt-image-2` | 未声明 / 未声明 | USD：5 / 30 | `modelName`→[openai-gpt-image-2-v150](../SOURCES.md#openai-gpt-image-2-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-image-2-v150](../SOURCES.md#openai-gpt-image-2-v150) | partial | `dbbb93c990ce2ca8cf79f3df82e9722350c3290411c94ea54ceb8e065de411e6` |
 
 ### compute/model-specs/openai.json
 
@@ -71,7 +78,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-image-2` | 400000 / 未声明 | 非计价主数据 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `79e25b30945455348024efa9a83a0a65c5c6cf9f4c8cb80681c2f63f36acea46` |
+| `gpt-image-2` | 400000 / 未声明 | 非计价主数据 | `id`→[openai-gpt-image-2-v150](../SOURCES.md#openai-gpt-image-2-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-image-2-v150](../SOURCES.md#openai-gpt-image-2-v150) | partial | `79e25b30945455348024efa9a83a0a65c5c6cf9f4c8cb80681c2f63f36acea46` |
 
 ## 下次更新核查
 
@@ -86,7 +93,7 @@
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

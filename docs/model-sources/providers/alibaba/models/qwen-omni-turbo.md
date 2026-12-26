@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`qwen-omni-turbo`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录日期为 2026-10-03。本次仅复核下列字段，未实测账号。
+
+## 2026-12-26 复核
+
+百炼已将该精确 ID 列入 2026-10-10 已下线清单。北京按量入口撤下旧预设并登记已公告的同型号别名与快照。共享规格仅供历史解析，原始预算与能力未重新核实。 [ali-model-depreciation-20261226](../SOURCES.md#ali-model-depreciation-20261226)
 
 ## 适用接入面
 
@@ -14,13 +18,13 @@
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
-### compute/providers/dashscope.json
+### 历史接入 compute/providers/dashscope.json
 
 [查看配置](../../../../../compute/providers/dashscope.json) · [接入面说明](../access/providers--dashscope.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+下线前配置详情（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/dashscope.json","id":"qwen-omni-turbo"} -->
+<!-- historical-source-details: {"config":"compute/providers/dashscope.json","id":"qwen-omni-turbo"} -->
 ```json
 {
   "contextWindow": 32768,
@@ -40,9 +44,9 @@
   "defaultTopP": 0.01
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/dashscope.json -->
+<!-- historical-source-config: compute/providers/dashscope.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -79,7 +83,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen-omni-turbo` | 32768 / 2048 | 非计价主数据 | `id`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `801c093ebd3df7df5219d4468a32335adf74ef99c792ed6f37fc133e88226b7d` |
+| `qwen-omni-turbo` | 32768 / 2048 | 非计价主数据 | `id`→[ali-model-depreciation-20261226](../SOURCES.md#ali-model-depreciation-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-model-depreciation-20261226](../SOURCES.md#ali-model-depreciation-20261226) | historical | `801c093ebd3df7df5219d4468a32335adf74ef99c792ed6f37fc133e88226b7d` |
 
 ## 下次更新核查
 
@@ -94,7 +98,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

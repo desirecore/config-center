@@ -3,7 +3,7 @@
 [供应商索引](../README.md) · [官网证据](../SOURCES.md)
 
 - 配置文件：[compute/providers/openai.json](../../../../../compute/providers/openai.json)
-- 核验日期：2026-10-03。
+- 2026-10-03 首次登记，2026-12-26 复核官方停服表和直连名单。
 - 接入类别：`providers`。
 
 ## 平台配置快照
@@ -16,7 +16,7 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/openai.json -->
-<!-- source-config-fingerprint: 20908d9830df4312d636a8f35cc45b7fe93769ed55e07fbd1d0e8ca1ee8f38c7 -->
+<!-- source-config-fingerprint: 9ad7e3b78cdff5f4a5427ae7a47e17f550a54acc679994463a460a5c7f964862 -->
 
 ## 关联模型
 
@@ -49,7 +49,6 @@
 - [`gpt-5.1`](../models/gpt-5.1.md)
 - [`gpt-4.1`](../models/gpt-4.1.md)
 - [`gpt-4.1-mini`](../models/gpt-4.1-mini.md)
-- [`gpt-4.1-nano`](../models/gpt-4.1-nano.md)
 - [`gpt-4o`](../models/gpt-4o.md)
 - [`gpt-4o-mini`](../models/gpt-4o-mini.md)
 - [`text-embedding-3-small`](../models/text-embedding-3-small.md)
@@ -58,12 +57,14 @@
 - [`tts-1-hd`](../models/tts-1-hd.md)
 - [`gpt-transcribe`](../models/gpt-transcribe.md)
 - [`whisper-1`](../models/whisper-1.md)
-- [`o3-mini`](../models/o3-mini.md)
-- [`o4-mini`](../models/o4-mini.md)
 
 ## 2026-12-11 API 停服
 
 OpenAI API 公告列出 GPT-5、GPT-5 mini、GPT-5 nano、GPT-5 pro、o3、o3-pro 及六个日期快照于 2026-12-11 停服。本接入移除六条原预置，并将十二个官方 ID 写入 tombstones。历史参数仍在单模型文件里。[openai-api-retirements-20261212](../SOURCES.md#openai-api-retirements-20261212)
+
+## 2026-12-26 批次 150
+
+移出 [`gpt-4.1-nano`](../models/gpt-4.1-nano.md)、[`o3-mini`](../models/o3-mini.md)、[`o4-mini`](../models/o4-mini.md)。原厂 API 停服表列明其与三个日期快照均已于 10 月 23 日停止服务。仅在此入口登记六个 tombstones。未改变端点、协议和币种。[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)
 
 ## 更新前检查
 
@@ -76,7 +77,7 @@ OpenAI API 公告列出 GPT-5、GPT-5 mini、GPT-5 nano、GPT-5 pro、o3、o3-pr
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

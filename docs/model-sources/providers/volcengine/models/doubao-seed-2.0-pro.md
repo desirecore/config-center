@@ -11,6 +11,12 @@
 - [compute/coding-plans/volcengine-coding.json](../access/coding-plans--volcengine-coding.md)
 - [compute/model-specs/volcengine.json](../access/model-specs--volcengine.md)
 
+## 2026-12-26 批次 150 复核
+
+方舟 Coding Plan 个人版于 2026-08-08 正式下线该套餐入口，已登记套餐墓碑。原记录仅供历史核对，其他渠道状态单独判断。[ark-cp-eos-20261226](../SOURCES.md#ark-cp-eos-20261226)
+
+按量接入只核对常规在线推理输入不超过 32K 的非音频基础费率。更高阶梯、音频与缓存另计，短名与日期快照的映射仍待验。[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -19,16 +25,15 @@
 
 [查看配置](../../../../../compute/providers/volcengine.json) · [接入面说明](../access/providers--volcengine.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
-
 <!-- source-details: {"config":"compute/providers/volcengine.json","id":"doubao-seed-2.0-pro"} -->
 ```json
 {
-  "contextWindow": 256000,
-  "maxOutputTokens": 128000,
   "serviceType": [
     "chat"
   ],
+  "description": "火山引擎豆包 Seed 2.0 旗舰模型，256K上下文，支持复杂推理、Agent 和多模态理解",
+  "contextWindow": 256000,
+  "maxOutputTokens": 128000,
   "capabilities": [
     "chat",
     "reasoning",
@@ -38,27 +43,29 @@
     "tool_use",
     "vision"
   ],
-  "defaultTemperature": 1,
-  "defaultTopP": 0.7,
   "inputPrice": 3.2,
   "outputPrice": 16,
-  "extra.pricingTiers": [
-    {
-      "maxInputTokens": 32000,
-      "inputPrice": 3.2,
-      "outputPrice": 16
-    },
-    {
-      "maxInputTokens": 128000,
-      "inputPrice": 4.8,
-      "outputPrice": 24
-    },
-    {
-      "maxInputTokens": 256000,
-      "inputPrice": 9.6,
-      "outputPrice": 48
-    }
-  ]
+  "defaultTemperature": 1,
+  "defaultTopP": 0.7,
+  "extra": {
+    "pricingTiers": [
+      {
+        "maxInputTokens": 32000,
+        "inputPrice": 3.2,
+        "outputPrice": 16
+      },
+      {
+        "maxInputTokens": 128000,
+        "inputPrice": 4.8,
+        "outputPrice": 24
+      },
+      {
+        "maxInputTokens": 256000,
+        "inputPrice": 9.6,
+        "outputPrice": 48
+      }
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -67,15 +74,15 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-2.0-pro` | 256000 / 128000 | CNY：3.2 / 16 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `af1cbf467667eeb0606fce2f05aa2d3bfb01f48b99bc867ae230c5ee0f7964b8` |
+| `doubao-seed-2.0-pro` | 256000 / 128000 | CNY：3.2 / 16 | `inputPrice`→[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)、`outputPrice`→[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226) | [ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)、[ark-api-list-20261226](../SOURCES.md#ark-api-list-20261226)、[volcengine-models](../SOURCES.md#volcengine-models) | partial | `af1cbf467667eeb0606fce2f05aa2d3bfb01f48b99bc867ae230c5ee0f7964b8` |
 
-### compute/coding-plans/volcengine-coding.json
+### 历史记录 compute/coding-plans/volcengine-coding.json
 
 [查看配置](../../../../../compute/coding-plans/volcengine-coding.json) · [接入面说明](../access/coding-plans--volcengine-coding.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+历史配置详情（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/coding-plans/volcengine-coding.json","id":"doubao-seed-2.0-pro"} -->
+<!-- historical-source-details: {"config":"compute/coding-plans/volcengine-coding.json","id":"doubao-seed-2.0-pro"} -->
 ```json
 {
   "serviceType": [
@@ -90,13 +97,13 @@
   ]
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/coding-plans/volcengine-coding.json -->
+<!-- historical-source-config: compute/coding-plans/volcengine-coding.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-2.0-pro` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `bca01f9e9cb8fefe1f9cc5d9538413d31e19b32580ff571a1580a7e98f9eeb6b` |
+| 旧 `doubao-seed-2.0-pro` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `bca01f9e9cb8fefe1f9cc5d9538413d31e19b32580ff571a1580a7e98f9eeb6b` |
 
 ### compute/model-specs/volcengine.json
 
@@ -145,7 +152,7 @@
 {
   "formatVersion": 1,
   "supplier": "volcengine",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -11,6 +11,10 @@
 
 原厂支持 low/medium/high/xhigh，默认 high；本批原生接入仅开放 low/medium/high，因为本轮已核 pi-ai Google 适配器没有 xhigh 原生透传。共享完整官方档位与接入面子集分别记录；不能用其他平台的默认值覆盖原厂 high。Standard 付费 USD/M 输入1.50、输出（含思考）7.50、隐式缓存读0.075，另有免费层。去除 temperature/top_p/top_k，只支持隐式缓存，不声明显式缓存。初读的旧工作区已安装 pi-ai 1.0.2，通过 thinkingBudget 映射 Gemini 4 档位（官网允许兼容但返回警告）；隔离最新 dev 按锁安装的 pi-ai 1.5.0 已识别 Gemini 4 并使用原生 thinkingLevel。两版都没有可确认的原生 xhigh 透传，本批三档接入限制保持不变；这不证明 1.5.0 已随正式客户端铺开，也没有执行账号调用。新型号保持手动选择，路由 tier/priority/eligibleForAgent/defaultReference 属于本仓策略。
 
+## 2027-01-12 缓存变更预告
+
+2026-12-26 复核 Google API 的 [Gemini 4 缓存写入公告](../SOURCES.md#google-cache-writes-v150)。2027-01-12 起，新写入缓存的 token 按服务档基础输入价的 1.25 倍计，缓存读维持 0.05 倍。自动缓存默认开启，读折扣资格默认至少 5 分钟。可逐次关闭新写入。该变更不涉及 Batch，未提前调整现行配置，也不推及 OpenRouter。
+
 ## 字段级来源记录
 
 ### compute/model-specs/google.json

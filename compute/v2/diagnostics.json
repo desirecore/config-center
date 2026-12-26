@@ -1,11 +1,11 @@
 {
-  "specs": 342,
-  "accesses": 41,
-  "models": 376,
+  "specs": 348,
+  "accesses": 43,
+  "models": 360,
   "bindings": {
-    "exact": 339,
-    "access-local": 29,
-    "dynamic": 8
+    "exact": 331,
+    "access-local": 20,
+    "dynamic": 9
   },
   "overrides": [
     {
@@ -492,15 +492,6 @@
     },
     {
       "accessId": "provider-dashscope-001",
-      "apiModelId": "qwen3-vl-flash",
-      "field": "defaultTopP",
-      "value": 0.8,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/dashscope.json#qwen3-vl-flash",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-001",
       "apiModelId": "wan3.0-video-prime",
       "field": "capabilities",
       "value": [
@@ -540,15 +531,6 @@
       ],
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/dashscope.json#wan3.0-video",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-001",
-      "apiModelId": "qwen-omni-turbo",
-      "field": "defaultTopP",
-      "value": 0.01,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/dashscope.json#qwen-omni-turbo",
       "verification": "inherited-not-reverified"
     },
     {
@@ -2042,15 +2024,6 @@
     },
     {
       "accessId": "provider-openai-001",
-      "apiModelId": "gpt-4.1-nano",
-      "field": "defaultTopP",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openai.json#gpt-4.1-nano",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-openai-001",
       "apiModelId": "gpt-4o",
       "field": "defaultTopP",
       "value": 1,
@@ -2065,28 +2038,6 @@
       "value": 1,
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/openai.json#gpt-4o-mini",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-openai-001",
-      "apiModelId": "o3-mini",
-      "field": "serviceType",
-      "value": [
-        "responses"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openai.json#o3-mini",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-openai-001",
-      "apiModelId": "o4-mini",
-      "field": "serviceType",
-      "value": [
-        "responses"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openai.json#o4-mini",
       "verification": "inherited-not-reverified"
     },
     {
@@ -3493,85 +3444,30 @@
       "verification": "inherited-not-reverified"
     },
     {
-      "accessId": "provider-tencent-001",
-      "apiModelId": "hunyuan-2.0-thinking-20251109",
-      "field": "defaultTemperature",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/tencent.json#hunyuan-2.0-thinking-20251109",
-      "verification": "inherited-not-reverified"
+      "accessId": "provider-tencent-tokenhub-001",
+      "apiModelId": "hy4",
+      "field": "serviceType",
+      "value": [
+        "chat",
+        "reasoning",
+        "vision"
+      ],
+      "reason": "根据 TokenHub 文本生成、深度思考及图片理解能力列出可手选服务。",
+      "evidence": "https://cloud.tencent.com/document/product/1823/130051",
+      "verification": "officially-verified-access-contract"
     },
     {
-      "accessId": "provider-tencent-001",
-      "apiModelId": "hunyuan-2.0-thinking-20251109",
-      "field": "defaultTopP",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/tencent.json#hunyuan-2.0-thinking-20251109",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-tencent-001",
-      "apiModelId": "hunyuan-2.0-instruct-20251111",
-      "field": "defaultTopP",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/tencent.json#hunyuan-2.0-instruct-20251111",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-tencent-001",
-      "apiModelId": "hunyuan-turbos-latest",
-      "field": "defaultTopP",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/tencent.json#hunyuan-turbos-latest",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-tencent-001",
-      "apiModelId": "hunyuan-t1-latest",
-      "field": "defaultTemperature",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/tencent.json#hunyuan-t1-latest",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-tencent-001",
-      "apiModelId": "hunyuan-t1-latest",
-      "field": "defaultTopP",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/tencent.json#hunyuan-t1-latest",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-tencent-001",
-      "apiModelId": "hunyuan-t1-vision",
-      "field": "defaultTemperature",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/tencent.json#hunyuan-t1-vision",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-tencent-001",
-      "apiModelId": "hunyuan-t1-vision",
-      "field": "defaultTopP",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/tencent.json#hunyuan-t1-vision",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-tencent-001",
-      "apiModelId": "hunyuan-turbos-vision",
-      "field": "defaultTopP",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/tencent.json#hunyuan-turbos-vision",
-      "verification": "inherited-not-reverified"
+      "accessId": "provider-tencent-tokenhub-001",
+      "apiModelId": "hy4-flash",
+      "field": "serviceType",
+      "value": [
+        "chat",
+        "reasoning",
+        "vision"
+      ],
+      "reason": "根据 TokenHub 文本生成、深度思考及图片理解能力列出可手选服务。",
+      "evidence": "https://cloud.tencent.com/document/product/1823/130051",
+      "verification": "officially-verified-access-contract"
     },
     {
       "accessId": "provider-volcengine-001",
@@ -3783,32 +3679,6 @@
       "value": 1,
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/volcengine.json#deepseek-v3.2",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-volcengine-001",
-      "apiModelId": "doubao-seedream-4-0-250828",
-      "field": "serviceType",
-      "value": [
-        "image_gen"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/volcengine.json#doubao-seedream-4-0-250828",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-volcengine-001",
-      "apiModelId": "doubao-seedream-4-0-250828",
-      "field": "capabilities",
-      "value": [
-        "image_generation",
-        "image_to_image",
-        "multi_image_fusion",
-        "chinese_optimized",
-        "high_quality"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/volcengine.json#doubao-seedream-4-0-250828",
       "verification": "inherited-not-reverified"
     },
     {
@@ -4593,6 +4463,15 @@
     },
     {
       "accessId": "provider-dashscope-coding-001",
+      "apiModelId": "qwen3.7-plus",
+      "field": "maxOutputTokens",
+      "value": 65536,
+      "reason": "保留既有套餐的单次输出预算，不从北京按量 API 推定套餐上限",
+      "evidence": "compute/coding-plans/dashscope-coding.json#qwen3.7-plus",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-dashscope-coding-001",
       "apiModelId": "qwen3.6-plus",
       "field": "serviceType",
       "value": [
@@ -4967,6 +4846,15 @@
       "reason": "preserved-access-contract",
       "evidence": "compute/coding-plans/dashscope-token-plan.json#qwen3.7-plus",
       "verification": "inherited-not-reverified"
+    },
+    {
+      "accessId": "provider-dashscope-token-plan-001",
+      "apiModelId": "qwen3.7-plus",
+      "field": "maxOutputTokens",
+      "value": 65536,
+      "reason": "保留既有套餐的单次输出预算，不从北京按量 API 推定套餐上限",
+      "evidence": "compute/coding-plans/dashscope-token-plan.json#qwen3.7-plus",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-dashscope-token-plan-001",
@@ -5556,6 +5444,57 @@
       "verification": "inherited-not-reverified"
     },
     {
+      "accessId": "provider-tencent-tokenhub-plan-001",
+      "apiModelId": "tc-code-latest",
+      "field": "serviceType",
+      "value": [
+        "chat"
+      ],
+      "reason": "preserved-access-contract",
+      "evidence": "https://cloud.tencent.com/document/product/1823/130060",
+      "verification": "inherited-not-reverified"
+    },
+    {
+      "accessId": "provider-tencent-tokenhub-plan-001",
+      "apiModelId": "tc-code-latest",
+      "field": "capabilities",
+      "value": [
+        "chat",
+        "reasoning",
+        "code",
+        "tool_use"
+      ],
+      "reason": "保留原接入标签；2026-10-05 按官网补 tool_use，其余标签未重新核验。",
+      "evidence": "https://cloud.tencent.com/document/product/1823/130060",
+      "verification": "tool-use-per-official-plan-docs-other-tags-inherited"
+    },
+    {
+      "accessId": "provider-tencent-tokenhub-plan-001",
+      "apiModelId": "hy4",
+      "field": "serviceType",
+      "value": [
+        "chat",
+        "reasoning",
+        "vision"
+      ],
+      "reason": "根据 TokenHub 文本生成、深度思考及图片理解能力列出可手选服务。",
+      "evidence": "https://cloud.tencent.com/document/product/1823/130051",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-tencent-tokenhub-plan-001",
+      "apiModelId": "hy4-flash",
+      "field": "serviceType",
+      "value": [
+        "chat",
+        "reasoning",
+        "vision"
+      ],
+      "reason": "根据 TokenHub 文本生成、深度思考及图片理解能力列出可手选服务。",
+      "evidence": "https://cloud.tencent.com/document/product/1823/130051",
+      "verification": "officially-verified-access-contract"
+    },
+    {
       "accessId": "provider-tencent-token-001",
       "apiModelId": "tc-code-latest",
       "field": "serviceType",
@@ -5581,202 +5520,6 @@
       "verification": "tool-use-per-official-plan-docs-other-tags-inherited"
     },
     {
-      "accessId": "provider-tencent-token-001",
-      "apiModelId": "hunyuan-2.0-instruct",
-      "field": "serviceType",
-      "value": [
-        "chat"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/tencent-token.json#hunyuan-2.0-instruct",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-tencent-token-001",
-      "apiModelId": "hunyuan-2.0-instruct",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "code",
-        "long_context",
-        "tool_use"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/tencent-token.json#hunyuan-2.0-instruct",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-tencent-token-001",
-      "apiModelId": "hunyuan-2.0-thinking",
-      "field": "serviceType",
-      "value": [
-        "chat"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/tencent-token.json#hunyuan-2.0-thinking",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-tencent-token-001",
-      "apiModelId": "hunyuan-2.0-thinking",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "code",
-        "deep_thinking",
-        "long_context"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/tencent-token.json#hunyuan-2.0-thinking",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-tencent-token-001",
-      "apiModelId": "hunyuan-t1",
-      "field": "serviceType",
-      "value": [
-        "chat"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/tencent-token.json#hunyuan-t1",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-tencent-token-001",
-      "apiModelId": "hunyuan-t1",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "code",
-        "deep_thinking"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/tencent-token.json#hunyuan-t1",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-tencent-token-001",
-      "apiModelId": "hunyuan-turbos",
-      "field": "serviceType",
-      "value": [
-        "chat"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/tencent-token.json#hunyuan-turbos",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-tencent-token-001",
-      "apiModelId": "hunyuan-turbos",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "code",
-        "fast"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/tencent-token.json#hunyuan-turbos",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-tencent-token-001",
-      "apiModelId": "glm-5.1",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "code",
-        "agent"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/tencent-token.json#glm-5.1",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-tencent-token-001",
-      "apiModelId": "glm-5",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "code",
-        "agent"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/tencent-token.json#glm-5",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-tencent-token-001",
-      "apiModelId": "minimax-m2.7",
-      "field": "serviceType",
-      "value": [
-        "chat"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/tencent-token.json#minimax-m2.7",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-tencent-token-001",
-      "apiModelId": "minimax-m2.7",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "code",
-        "agent",
-        "tool_use"
-      ],
-      "reason": "保留原接入标签；2026-10-05 按官网补 tool_use，其余标签未重新核验。",
-      "evidence": "https://cloud.tencent.com/document/product/1823/130051",
-      "verification": "tool-use-officially-verified-other-tags-inherited"
-    },
-    {
-      "accessId": "provider-tencent-token-001",
-      "apiModelId": "minimax-m2.5",
-      "field": "serviceType",
-      "value": [
-        "chat"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/tencent-token.json#minimax-m2.5",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-tencent-token-001",
-      "apiModelId": "minimax-m2.5",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "code",
-        "agent"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/tencent-token.json#minimax-m2.5",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-tencent-token-001",
-      "apiModelId": "kimi-k2.5",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "code",
-        "agent",
-        "long_context"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/tencent-token.json#kimi-k2.5",
-      "verification": "inherited-not-reverified"
-    },
-    {
       "accessId": "provider-volcengine-coding-001",
       "apiModelId": "doubao-seed-2.1-pro",
       "field": "serviceType",
@@ -5798,38 +5541,30 @@
         "vision",
         "tool_use",
         "agent",
-        "long_context"
+        "long_context",
+        "video_understanding"
       ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/volcengine-coding.json#doubao-seed-2.1-pro",
-      "verification": "inherited-not-reverified"
+      "reason": "保留原套餐标签，按个人版模型表补入视频理解。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "input-modalities-verified-other-labels-inherited"
     },
     {
       "accessId": "provider-volcengine-coding-001",
-      "apiModelId": "doubao-seed-2.1-turbo",
+      "apiModelId": "doubao-seed-2.1-pro",
+      "field": "contextWindow",
+      "value": 1048576,
+      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "doubao-seed-2.1-pro",
       "field": "maxOutputTokens",
       "value": 262144,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/volcengine-coding.json#doubao-seed-2.1-turbo",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-volcengine-coding-001",
-      "apiModelId": "doubao-seed-2.1-turbo",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "code",
-        "vision",
-        "tool_use",
-        "agent",
-        "fast",
-        "long_context"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/volcengine-coding.json#doubao-seed-2.1-turbo",
-      "verification": "inherited-not-reverified"
+      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
     },
     {
       "accessId": "provider-volcengine-coding-001",
@@ -5858,185 +5593,437 @@
     },
     {
       "accessId": "provider-volcengine-coding-001",
-      "apiModelId": "doubao-seed-2.0-code",
-      "field": "capabilities",
-      "value": [
-        "code",
-        "reasoning",
-        "chat",
-        "long_context"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/volcengine-coding.json#doubao-seed-2.0-code",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-volcengine-coding-001",
-      "apiModelId": "doubao-seed-2.0-pro",
-      "field": "capabilities",
-      "value": [
-        "code",
-        "reasoning",
-        "chat",
-        "long_context",
-        "vision"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/volcengine-coding.json#doubao-seed-2.0-pro",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-volcengine-coding-001",
-      "apiModelId": "doubao-seed-2.0-lite",
-      "field": "capabilities",
-      "value": [
-        "code",
-        "reasoning",
-        "chat",
-        "long_context",
-        "vision"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/volcengine-coding.json#doubao-seed-2.0-lite",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-volcengine-coding-001",
-      "apiModelId": "doubao-seed-code",
-      "field": "capabilities",
-      "value": [
-        "code",
-        "reasoning",
-        "chat",
-        "long_context"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/volcengine-coding.json#doubao-seed-code",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-volcengine-coding-001",
-      "apiModelId": "glm-4.7",
-      "field": "capabilities",
-      "value": [
-        "code",
-        "reasoning",
-        "chat",
-        "long_context"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/volcengine-coding.json#glm-4.7",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-volcengine-coding-001",
-      "apiModelId": "deepseek-v3.2",
-      "field": "capabilities",
-      "value": [
-        "code",
-        "reasoning",
-        "chat"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/volcengine-coding.json#deepseek-v3.2",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-volcengine-coding-001",
-      "apiModelId": "kimi-k2.5",
-      "field": "capabilities",
-      "value": [
-        "code",
-        "reasoning",
-        "chat",
-        "agent",
-        "long_context"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/volcengine-coding.json#kimi-k2.5",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-volcengine-coding-001",
-      "apiModelId": "glm-5.1",
-      "field": "capabilities",
-      "value": [
-        "code",
-        "reasoning",
-        "chat",
-        "long_context",
-        "agent"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/volcengine-coding.json#glm-5.1",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-volcengine-coding-001",
-      "apiModelId": "kimi-k2.6",
-      "field": "capabilities",
-      "value": [
-        "code",
-        "reasoning",
-        "chat",
-        "agent",
-        "long_context",
-        "vision"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/volcengine-coding.json#kimi-k2.6",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-volcengine-coding-001",
-      "apiModelId": "minimax-m2.5",
+      "apiModelId": "doubao-seed-2.2-turbo",
       "field": "serviceType",
       "value": [
         "chat"
       ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/volcengine-coding.json#minimax-m2.5",
-      "verification": "inherited-not-reverified"
+      "reason": "个人版套餐文本输出",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
     },
     {
       "accessId": "provider-volcengine-coding-001",
-      "apiModelId": "minimax-m2.5",
+      "apiModelId": "doubao-seed-2.2-turbo",
+      "field": "contextWindow",
+      "value": 1048576,
+      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "doubao-seed-2.2-turbo",
+      "field": "maxOutputTokens",
+      "value": 262144,
+      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "doubao-seed-2.2-turbo",
       "field": "capabilities",
       "value": [
-        "code",
-        "reasoning",
         "chat",
-        "agent"
+        "vision",
+        "video_understanding",
+        "audio_understanding",
+        "long_context"
       ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/volcengine-coding.json#minimax-m2.5",
-      "verification": "inherited-not-reverified"
+      "reason": "依据个人版套餐支持模型表的输入模态和上下文限制，仅声明可确认的输入类型。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
     },
     {
       "accessId": "provider-volcengine-coding-001",
-      "apiModelId": "minimax-m2.7",
+      "apiModelId": "coze-2.2-turbo",
       "field": "serviceType",
       "value": [
         "chat"
       ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/volcengine-coding.json#minimax-m2.7",
-      "verification": "inherited-not-reverified"
+      "reason": "个人版套餐文本输出",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
     },
     {
       "accessId": "provider-volcengine-coding-001",
-      "apiModelId": "minimax-m2.7",
+      "apiModelId": "coze-2.2-turbo",
+      "field": "contextWindow",
+      "value": 1048576,
+      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "coze-2.2-turbo",
+      "field": "maxOutputTokens",
+      "value": 262144,
+      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "coze-2.2-turbo",
       "field": "capabilities",
       "value": [
-        "code",
-        "reasoning",
         "chat",
-        "agent",
+        "vision",
+        "video_understanding",
+        "audio_understanding",
         "long_context"
       ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/volcengine-coding.json#minimax-m2.7",
-      "verification": "inherited-not-reverified"
+      "reason": "依据个人版套餐支持模型表的输入模态和上下文限制，仅声明可确认的输入类型。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "kimi-k3.2-flash",
+      "field": "serviceType",
+      "value": [
+        "chat"
+      ],
+      "reason": "个人版套餐文本输出",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "kimi-k3.2-flash",
+      "field": "contextWindow",
+      "value": 1048576,
+      "reason": "保守选取套餐标称预算与共享限制中较小值，未扩大原厂限制。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "kimi-k3.2-flash",
+      "field": "maxOutputTokens",
+      "value": 1048576,
+      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "kimi-k3.2-flash",
+      "field": "capabilities",
+      "value": [
+        "chat",
+        "vision",
+        "video_understanding",
+        "long_context"
+      ],
+      "reason": "依据个人版套餐支持模型表的输入模态和上下文限制，仅声明可确认的输入类型。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "doubao-seed-evolving",
+      "field": "serviceType",
+      "value": [
+        "chat"
+      ],
+      "reason": "个人版套餐文本输出",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "doubao-seed-evolving",
+      "field": "contextWindow",
+      "value": 1048576,
+      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "doubao-seed-evolving",
+      "field": "maxOutputTokens",
+      "value": 262144,
+      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "doubao-seed-evolving",
+      "field": "capabilities",
+      "value": [
+        "chat",
+        "vision",
+        "video_understanding",
+        "long_context"
+      ],
+      "reason": "依据个人版套餐支持模型表的输入模态和上下文限制，仅声明可确认的输入类型。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "doubao-seed-2.1-lite",
+      "field": "serviceType",
+      "value": [
+        "chat"
+      ],
+      "reason": "个人版套餐文本输出",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "doubao-seed-2.1-lite",
+      "field": "contextWindow",
+      "value": 1048576,
+      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "doubao-seed-2.1-lite",
+      "field": "maxOutputTokens",
+      "value": 262144,
+      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "doubao-seed-2.1-lite",
+      "field": "capabilities",
+      "value": [
+        "chat",
+        "vision",
+        "video_understanding",
+        "audio_understanding",
+        "long_context"
+      ],
+      "reason": "依据个人版套餐支持模型表的输入模态和上下文限制，仅声明可确认的输入类型。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "doubao-seed-2.0-mini",
+      "field": "serviceType",
+      "value": [
+        "chat"
+      ],
+      "reason": "个人版套餐文本输出",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "doubao-seed-2.0-mini",
+      "field": "contextWindow",
+      "value": 262144,
+      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "doubao-seed-2.0-mini",
+      "field": "maxOutputTokens",
+      "value": 131072,
+      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "doubao-seed-2.0-mini",
+      "field": "capabilities",
+      "value": [
+        "chat",
+        "vision",
+        "video_understanding",
+        "audio_understanding",
+        "long_context"
+      ],
+      "reason": "依据个人版套餐支持模型表的输入模态和上下文限制，仅声明可确认的输入类型。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "glm-5.4",
+      "field": "serviceType",
+      "value": [
+        "chat"
+      ],
+      "reason": "个人版套餐文本输出",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "glm-5.4",
+      "field": "contextWindow",
+      "value": 1000000,
+      "reason": "保守选取套餐标称预算与共享限制中较小值，未扩大原厂限制。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "glm-5.4",
+      "field": "maxOutputTokens",
+      "value": 128000,
+      "reason": "保守选取套餐标称预算与共享限制中较小值，未扩大原厂限制。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "glm-5.4",
+      "field": "capabilities",
+      "value": [
+        "chat",
+        "vision",
+        "video_understanding",
+        "long_context"
+      ],
+      "reason": "依据个人版套餐支持模型表的输入模态和上下文限制，仅声明可确认的输入类型。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "deepseek-v4.1-flash-1214",
+      "field": "serviceType",
+      "value": [
+        "chat"
+      ],
+      "reason": "个人版套餐文本输出",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "deepseek-v4.1-flash-1214",
+      "field": "contextWindow",
+      "value": 1000000,
+      "reason": "保守选取套餐标称预算与共享限制中较小值，未扩大原厂限制。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "deepseek-v4.1-flash-1214",
+      "field": "maxOutputTokens",
+      "value": 384000,
+      "reason": "保守选取套餐标称预算与共享限制中较小值，未扩大原厂限制。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "deepseek-v4.1-flash-1214",
+      "field": "capabilities",
+      "value": [
+        "chat",
+        "vision",
+        "video_understanding",
+        "long_context"
+      ],
+      "reason": "依据个人版套餐支持模型表的输入模态和上下文限制，仅声明可确认的输入类型。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "deepseek-v4.1-flash-economy",
+      "field": "serviceType",
+      "value": [
+        "chat"
+      ],
+      "reason": "个人版套餐文本输出",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "deepseek-v4.1-flash-economy",
+      "field": "contextWindow",
+      "value": 1048576,
+      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "deepseek-v4.1-flash-economy",
+      "field": "maxOutputTokens",
+      "value": 393216,
+      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "deepseek-v4.1-flash-economy",
+      "field": "capabilities",
+      "value": [
+        "chat",
+        "vision",
+        "video_understanding",
+        "long_context"
+      ],
+      "reason": "依据个人版套餐支持模型表的输入模态和上下文限制，仅声明可确认的输入类型。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "kimi-k3.1-pro",
+      "field": "serviceType",
+      "value": [
+        "chat"
+      ],
+      "reason": "个人版套餐文本输出",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "kimi-k3.1-pro",
+      "field": "contextWindow",
+      "value": 1048576,
+      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "kimi-k3.1-pro",
+      "field": "maxOutputTokens",
+      "value": 1048576,
+      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-coding-001",
+      "apiModelId": "kimi-k3.1-pro",
+      "field": "capabilities",
+      "value": [
+        "chat",
+        "vision",
+        "video_understanding",
+        "long_context"
+      ],
+      "reason": "依据个人版套餐支持模型表的输入模态和上下文限制，仅声明可确认的输入类型。",
+      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "verification": "officially-verified-access-contract"
     },
     {
       "accessId": "provider-zhipu-coding-001",

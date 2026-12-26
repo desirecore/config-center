@@ -64,6 +64,76 @@
 
 [官网原文](https://docs.volcengine.com/docs/ark/model-list?lang=zh)（`shell`）。通用模型列表正文缺少动态参数表。本轮证据来自上述三个可读取型号与定价页。
 
+## 2026-12-26 批次 150 复核
+
+旧型号仅留作历史记录。下线公告使用日期长名，现行教程同时列出两个有效写法。客户端仍按适配器最多转发 10 张图片。
+
+### ark-eos-20261226
+
+[官方正文](https://docs.volcengine.com/docs/ark/model-deprecation-notice?lang=zh) · 2026-12-26 · `fetched`。第十批 EOS 清单，旧版 250828 下线后自动替换为 20260415。
+
+### ark-seedream-20261226
+
+[官方正文](https://docs.volcengine.com/docs/ark/image-generation-tutorial?lang=zh) · 2026-12-26 · `fetched`。图片生成教程中的 Seedream 4.0 主 ID、兼容 ID、图生图与多图融合。
+
+### ark-image-20261226
+
+[官方正文](https://docs.volcengine.com/docs/ark/image-generation-api?lang=zh) · 2026-12-26 · `fetched`。图片生成接口、尺寸和参考图限制。
+
+### ark-image-price-20261226
+
+[官方正文](https://docs.volcengine.com/docs/ark/model-pricing?lang=zh) · 2026-12-26 · `fetched`。北京方舟按成功输出图计费。Seedream 4.0 输入图免费，输出图每张 0.20 元。
+
+## 2026-12-26 批次 150 的套餐和存量复核
+
+本轮独立读取套餐概览、接入指南和下线表。早期页面壳记录保留。套餐概览、套餐下线和方舟同传三页的摘要取自解压后的官方 HTML。其余摘要取自网页读取器当次返回的正文行，去除行号、空行、行首尾空白和链接编号，保留链接文字后按 LF 拼接。摘要按 UTF-8 计算。
+
+- 仅在 Coding Plan 个人版处理正式下线清单。官方表中 GLM-5.3、DeepSeek V4 Flash、Kimi K2.8 Preview 已不开放新用户，未作为新增预置。Embedding 的独立接口待验。GLM-5.3 Flash、DeepSeek V4 Pro 的现有共享规格允许自动路由，本批未在套餐中扩大自动路由。
+- 新增套餐使用官网短 ID。按同平台已公布的 256K 等于 262144 的口径换算，另有三项主动收窄预算，详见单模型页。未声明音视频传输、工具调用、多轮思考回放或套餐抵扣已经实测。
+- 按量接入的旧 Seed 与 DeepSeek 短名仍需独立核对。下线公告明确的是日期快照。方舟同传的产品接口另有 WebSocket 接入要求，未证实当前短名。
+
+### ark-cp-list-20261226
+
+[官方正文](https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh) · 2026-12-26 · `fetched`
+
+个人版的在售型号、上下文、最大输出和输入模态。Auto 以控制台实际路由为准。
+
+### ark-cp-gateway-20261226
+
+[官方正文](https://docs.volcengine.com/docs/ark/coding-plan-personal-ai-deepseek-harness?lang=zh) · 2026-12-26 · `fetched`
+
+个人版接入方式和专属 OpenAI 兼容地址 https://ark.cn-beijing.volces.com/api/coding/v3。普通 /api/v3 会产生套餐外费用。
+
+### ark-cp-eos-20261226
+
+[官方正文](https://docs.volcengine.com/docs/ark/coding-plan-personal-model-deprecation?lang=zh) · 2026-12-26 · `fetched`
+
+个人版历史下线记录。按正式下线日移除 12 条预设，公告中的过渡期与停止新用户开放不等同于实际下线。
+
+### ark-api-list-20261226
+
+[官方正文](https://docs.volcengine.com/docs/ark/model-list?lang=zh&redirect=1) · 2026-12-26 · `fetched`
+
+按量模型列表正文中两个 260628 快照的调用 ID、256K 最大输出和深度思考能力。另列 260915 新版 Pro，不能混用限制。
+
+### ark-text-fees-20261226
+
+[官方正文](https://docs.volcengine.com/docs/ark/model-pricing?lang=zh) · 2026-12-26 · `fetched`
+
+大语言模型常规在线推理表，人民币每百万 token。Seed 2.1 Pro、Turbo 与 Seed 2.0 Pro、Lite、Mini 的非音频基准费率，排除批处理和低优先级价格。
+
+### ark-names-eos-20261226
+
+[官方正文](https://docs.volcengine.com/docs/ark/model-deprecation-notice?lang=zh) · 2026-12-26 · `fetched`
+
+第六、八、九批的旧 Seed 1.6 与 1.8、DeepSeek-R1 和 V3.2 日期快照。不能据此推定短名或其他端点也已下线。
+
+### ark-sim-api-20261226
+
+[官方正文](https://docs.volcengine.com/docs/ark/simultaneous-interpretation-api?lang=zh) · 2026-12-26 · `fetched`
+
+方舟实时同传要求 WebSocket 和会话事件。实际模型标识以申请开通结果为准。网页读取器仅显示页头，直接获取官方 HTML 后成功提取正文。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -180,6 +250,116 @@
       "checkedAt": "2026-12-26",
       "contentSha256": null,
       "resolvedUrl": "https://docs.volcengine.com/docs/ark/model-list?lang=zh"
+    },
+    {
+      "id": "ark-eos-20261226",
+      "url": "https://docs.volcengine.com/docs/ark/model-deprecation-notice?lang=zh",
+      "kind": "official-announcement",
+      "scope": "第十批 EOS 清单，旧版 250828 下线后自动替换为 20260415。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.volcengine.com/docs/ark/model-deprecation-notice?lang=zh",
+      "contentSha256": "228ce6a9282a663b70e41cd9b89bd43f1445b8bc403d8d195ff4257a793d57f9"
+    },
+    {
+      "id": "ark-seedream-20261226",
+      "url": "https://docs.volcengine.com/docs/ark/image-generation-tutorial?lang=zh",
+      "kind": "official-doc",
+      "scope": "图片生成教程中的 Seedream 4.0 主 ID、兼容 ID、图生图与多图融合。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.volcengine.com/docs/ark/image-generation-tutorial?lang=zh",
+      "contentSha256": "6761b678830a8686a8914ea2a311973ddfecd664d78aa674766a8061b13c9244"
+    },
+    {
+      "id": "ark-image-20261226",
+      "url": "https://docs.volcengine.com/docs/ark/image-generation-api?lang=zh",
+      "kind": "official-doc",
+      "scope": "图片生成接口、尺寸和参考图限制。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.volcengine.com/docs/ark/image-generation-api?lang=zh",
+      "contentSha256": "d631166d96e9465e0424ed74232e609afb655a4baeebaa057fad558af8b9774c"
+    },
+    {
+      "id": "ark-image-price-20261226",
+      "url": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+      "kind": "official-doc",
+      "scope": "北京方舟按成功输出图计费。Seedream 4.0 输入图免费，输出图每张 0.20 元。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+      "contentSha256": "0d2995b3ad70fe9c5edb7691fc889aeafa7f894542ba64209ba2da236bb890dd"
+    },
+    {
+      "id": "ark-cp-list-20261226",
+      "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "resolvedUrl": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "kind": "official-doc",
+      "scope": "个人版的在售型号、上下文、最大输出和输入模态。Auto 以控制台实际路由为准。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "53d9b23534cd438b91bf4ac05cf0068f0360d3c714392a774fb73bfaa8fded72"
+    },
+    {
+      "id": "ark-cp-gateway-20261226",
+      "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-ai-deepseek-harness?lang=zh",
+      "resolvedUrl": "https://docs.volcengine.com/docs/ark/coding-plan-personal-ai-deepseek-harness?lang=zh",
+      "kind": "official-doc",
+      "scope": "个人版接入方式和专属 OpenAI 兼容地址 https://ark.cn-beijing.volces.com/api/coding/v3。普通 /api/v3 会产生套餐外费用。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "8fcc370a6d67ea5eca1bd064a2edc06f73effdd00a9a216143a64c7053c86426"
+    },
+    {
+      "id": "ark-cp-eos-20261226",
+      "url": "https://docs.volcengine.com/docs/ark/coding-plan-personal-model-deprecation?lang=zh",
+      "resolvedUrl": "https://docs.volcengine.com/docs/ark/coding-plan-personal-model-deprecation?lang=zh",
+      "kind": "official-doc",
+      "scope": "个人版历史下线记录。按正式下线日移除 12 条预设，公告中的过渡期与停止新用户开放不等同于实际下线。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "c7ce403a64b17e2aef8cd02204afef0ec89d469ee47cf9d7ad66ecba9ade648e"
+    },
+    {
+      "id": "ark-api-list-20261226",
+      "url": "https://docs.volcengine.com/docs/ark/model-list?lang=zh&redirect=1",
+      "resolvedUrl": "https://docs.volcengine.com/docs/ark/model-list?lang=zh&redirect=1",
+      "kind": "official-doc",
+      "scope": "按量模型列表正文中两个 260628 快照的调用 ID、256K 最大输出和深度思考能力。另列 260915 新版 Pro，不能混用限制。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "b8381a1aa8fc02b7a6f25e40d25d5dd0ba30a89e9a54b0d069b8bd3b049c67cc"
+    },
+    {
+      "id": "ark-text-fees-20261226",
+      "url": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+      "resolvedUrl": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+      "kind": "official-doc",
+      "scope": "大语言模型常规在线推理表，人民币每百万 token。Seed 2.1 Pro、Turbo 与 Seed 2.0 Pro、Lite、Mini 的非音频基准费率，排除批处理和低优先级价格。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "2f11059f455efda46e12fe860e0a41d1f7af5a518274b035f0a525a45aaa387e"
+    },
+    {
+      "id": "ark-names-eos-20261226",
+      "url": "https://docs.volcengine.com/docs/ark/model-deprecation-notice?lang=zh",
+      "resolvedUrl": "https://docs.volcengine.com/docs/ark/model-deprecation-notice?lang=zh",
+      "kind": "official-doc",
+      "scope": "第六、八、九批的旧 Seed 1.6 与 1.8、DeepSeek-R1 和 V3.2 日期快照。不能据此推定短名或其他端点也已下线。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "d99229db70416ed546831ce889869695e9654a1aec5ca6f7c56b149abe2214f9"
+    },
+    {
+      "id": "ark-sim-api-20261226",
+      "url": "https://docs.volcengine.com/docs/ark/simultaneous-interpretation-api?lang=zh",
+      "resolvedUrl": "https://docs.volcengine.com/docs/ark/simultaneous-interpretation-api?lang=zh",
+      "kind": "official-doc",
+      "scope": "方舟实时同传要求 WebSocket 和会话事件。实际模型标识以申请开通结果为准。网页读取器仅显示页头，直接获取官方 HTML 后成功提取正文。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "71a9a9e4a2388cee033a83138ad2cd681d2db7fda74be397322819ea7af0d23b"
     }
   ]
 }

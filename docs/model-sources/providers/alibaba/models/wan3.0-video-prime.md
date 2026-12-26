@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`wan3.0-video-prime`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录日期为 2026-10-03。本次仅复核下列字段，未实测账号。
+
+## 2026-12-26 复核
+
+支持文本、图片、视频、音频输入及视频生成，分辨率 480P、720P、1080P，最长 30 秒。Prime 列明帧率 30 fps。 [ali-wan3-0-video-prime-20261226](../SOURCES.md#ali-wan3-0-video-prime-20261226)
 
 ## 适用接入面
 
@@ -45,7 +49,8 @@
     "480P",
     "720P",
     "1080P"
-  ]
+  ],
+  "extra.fps": 30
 }
 ```
 <!-- source-details:end -->
@@ -54,7 +59,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `wan3.0-video-prime` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `7f66c887b4168ae3c95b86f5fd0f911b51abedad3e33dab8a097fb5485cb2ec0` |
+| `wan3.0-video-prime` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[ali-wan3-0-video-prime-20261226](../SOURCES.md#ali-wan3-0-video-prime-20261226)、`serviceType`→[ali-wan3-0-video-prime-20261226](../SOURCES.md#ali-wan3-0-video-prime-20261226)、`extra.maxVideoDuration`→[ali-wan3-0-video-prime-20261226](../SOURCES.md#ali-wan3-0-video-prime-20261226)、`extra.supportedResolutions`→[ali-wan3-0-video-prime-20261226](../SOURCES.md#ali-wan3-0-video-prime-20261226)、`extra.fps`→[ali-wan3-0-video-prime-20261226](../SOURCES.md#ali-wan3-0-video-prime-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-wan3-0-video-prime-20261226](../SOURCES.md#ali-wan3-0-video-prime-20261226) | partial | `7f66c887b4168ae3c95b86f5fd0f911b51abedad3e33dab8a097fb5485cb2ec0` |
 
 ### compute/model-specs/wan.json
 
@@ -96,7 +101,8 @@
       "auto"
     ],
     "defaultMode": "auto"
-  }
+  },
+  "spec.extra.fps": 30
 }
 ```
 <!-- source-details:end -->
@@ -105,7 +111,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `wan3.0-video-prime` | 未声明 / 未声明 | 非计价主数据 | `id`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `d385fb4f8fbdd7a72bf5138af63068c635ef289ae92eb62e2c1e99dfdd58c970` |
+| `wan3.0-video-prime` | 未声明 / 未声明 | 非计价主数据 | `id`→[ali-wan3-0-video-prime-20261226](../SOURCES.md#ali-wan3-0-video-prime-20261226)、`spec.serviceType`→[ali-wan3-0-video-prime-20261226](../SOURCES.md#ali-wan3-0-video-prime-20261226)、`spec.extra.maxVideoDuration`→[ali-wan3-0-video-prime-20261226](../SOURCES.md#ali-wan3-0-video-prime-20261226)、`spec.extra.supportedResolutions`→[ali-wan3-0-video-prime-20261226](../SOURCES.md#ali-wan3-0-video-prime-20261226)、`spec.extra.fps`→[ali-wan3-0-video-prime-20261226](../SOURCES.md#ali-wan3-0-video-prime-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-wan3-0-video-prime-20261226](../SOURCES.md#ali-wan3-0-video-prime-20261226) | partial | `d385fb4f8fbdd7a72bf5138af63068c635ef289ae92eb62e2c1e99dfdd58c970` |
 
 ## 下次更新核查
 
@@ -120,7 +126,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

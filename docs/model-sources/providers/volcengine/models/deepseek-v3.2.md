@@ -11,6 +11,12 @@
 - [compute/coding-plans/volcengine-coding.json](../access/coding-plans--volcengine-coding.md)
 - [compute/model-specs/volcengine.json](../access/model-specs--volcengine.md)
 
+## 2026-12-26 批次 150 复核
+
+方舟 Coding Plan 个人版于 2026-06-30 正式下线该套餐入口，已登记套餐墓碑。原记录仅供历史核对，其他渠道状态单独判断。[ark-cp-eos-20261226](../SOURCES.md#ark-cp-eos-20261226)
+
+按量渠道的日期快照 deepseek-v3-2-251201 于 7 月 30 日 下线。原公告对应具体版本，尚未确认本配置短名的实际映射、当前可用性或计价，保留 pending。[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -47,15 +53,15 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-v3.2` | 128000 / 32000 | CNY：2 / 3 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `c796a179f036da1b41b9ec57b8584b0d72b8f4f7875d6c180135e891eb8b4c4d` |
+| `deepseek-v3.2` | 128000 / 32000 | CNY：2 / 3 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `c796a179f036da1b41b9ec57b8584b0d72b8f4f7875d6c180135e891eb8b4c4d` |
 
-### compute/coding-plans/volcengine-coding.json
+### 历史记录 compute/coding-plans/volcengine-coding.json
 
 [查看配置](../../../../../compute/coding-plans/volcengine-coding.json) · [接入面说明](../access/coding-plans--volcengine-coding.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+历史配置详情（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/coding-plans/volcengine-coding.json","id":"deepseek-v3.2"} -->
+<!-- historical-source-details: {"config":"compute/coding-plans/volcengine-coding.json","id":"deepseek-v3.2"} -->
 ```json
 {
   "serviceType": [
@@ -68,13 +74,13 @@
   ]
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/coding-plans/volcengine-coding.json -->
+<!-- historical-source-config: compute/coding-plans/volcengine-coding.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-v3.2` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `069855abddb7617b6893fe36da35eb3627179b430eda53dd3e16f7c242585924` |
+| 旧 `deepseek-v3.2` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `069855abddb7617b6893fe36da35eb3627179b430eda53dd3e16f7c242585924` |
 
 ### compute/model-specs/volcengine.json
 
@@ -105,7 +111,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-v3.2` | 128000 / 32000 | 非计价主数据 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `77bd6b66420dcca1fc4213b3d4b27b9bb6ef42af2d946e9ab54862355aad207a` |
+| `deepseek-v3.2` | 128000 / 32000 | 非计价主数据 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `77bd6b66420dcca1fc4213b3d4b27b9bb6ef42af2d946e9ab54862355aad207a` |
 
 ## 下次更新核查
 
@@ -120,7 +126,7 @@
 {
   "formatVersion": 1,
   "supplier": "volcengine",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

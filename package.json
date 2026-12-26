@@ -13,6 +13,7 @@
     "check:frozen-schemas": "node scripts/check-frozen-schemas.mjs",
     "validate:sources": "node scripts/validate-sources.mjs",
     "validate:data-sources": "node scripts/validate-data-sources.mjs",
+    "models:deadlines": "node scripts/check-model-deadlines.mjs",
     "runtimes:check": "node scripts/update-runtime-catalog.mjs",
     "runtimes:update": "node scripts/update-runtime-catalog.mjs --write",
     "validate:runtimes": "node scripts/validate-runtime-sources.mjs",

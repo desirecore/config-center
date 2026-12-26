@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`gpt-4.1`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 首次记录于 2026-10-03，迁移时未提高核验状态。2026-12-26 的复核仅覆盖下列字段。
+
+## 2026-12-26 批次 150 核查
+
+原厂 API 窗口 1047576，最大输出 32768。Standard 每百万 token 输入 2 美元、输出 8 美元、缓存读 0.5 美元。本次核对不涉及订阅、批处理或特殊服务档位。[openai-gpt-4-1-v150](../SOURCES.md#openai-gpt-4-1-v150)
+
+原厂公告停服日为 2027-01-14。本批在直连接入记录日期，保留预设至后续切换核查。[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)
 
 ## 适用接入面
 
@@ -39,7 +45,9 @@
   "defaultTemperature": 1,
   "defaultTopP": 1,
   "inputPrice": 2,
-  "outputPrice": 8
+  "outputPrice": 8,
+  "description": "OpenAI GPT-4.1，支持 1M 上下文，编码和指令遵循能力大幅提升。OpenAI API 将于 2027-01-14 停服",
+  "extra.cachedInputPrice": 0.5
 }
 ```
 <!-- source-details:end -->
@@ -48,7 +56,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-4.1` | 1047576 / 32768 | USD：2 / 8 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `18435fc4eefa2ad36145414078cf0a012616c35f5ae17e12a35dc233ae247b3a` |
+| `gpt-4.1` | 1047576 / 32768 | USD：2 / 8 | `modelName`→[openai-gpt-4-1-v150](../SOURCES.md#openai-gpt-4-1-v150)、`contextWindow`→[openai-gpt-4-1-v150](../SOURCES.md#openai-gpt-4-1-v150)、`maxOutputTokens`→[openai-gpt-4-1-v150](../SOURCES.md#openai-gpt-4-1-v150)、`inputPrice`→[openai-gpt-4-1-v150](../SOURCES.md#openai-gpt-4-1-v150)、`outputPrice`→[openai-gpt-4-1-v150](../SOURCES.md#openai-gpt-4-1-v150)、`extra.cachedInputPrice`→[openai-gpt-4-1-v150](../SOURCES.md#openai-gpt-4-1-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-4-1-v150](../SOURCES.md#openai-gpt-4-1-v150) | partial | `be1e18461b914a4a42aa1fff46c8b5fb3708283d642755069772f5ae18e7ebff` |
 
 ### compute/model-specs/openai.json
 
@@ -81,7 +89,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-4.1` | 1047576 / 32768 | 非计价主数据 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `ceb8df6276daeff3aff0d2e52bbac46c047bf67b1a62bb2b49cab39460b0531a` |
+| `gpt-4.1` | 1047576 / 32768 | 非计价主数据 | `id`→[openai-gpt-4-1-v150](../SOURCES.md#openai-gpt-4-1-v150)、`spec.contextWindow`→[openai-gpt-4-1-v150](../SOURCES.md#openai-gpt-4-1-v150)、`spec.maxOutputTokens`→[openai-gpt-4-1-v150](../SOURCES.md#openai-gpt-4-1-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-4-1-v150](../SOURCES.md#openai-gpt-4-1-v150) | partial | `ceb8df6276daeff3aff0d2e52bbac46c047bf67b1a62bb2b49cab39460b0531a` |
 
 ## 下次更新核查
 
@@ -96,7 +104,7 @@
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

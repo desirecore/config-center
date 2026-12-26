@@ -9,6 +9,10 @@
 
 - [compute/coding-plans/volcengine-coding.json](../access/coding-plans--volcengine-coding.md)
 
+## 2026-12-26 批次 150 复核
+
+套餐 Auto 可在控制台切换模型，上下文、输出和模态由实际路由决定。未静态绑定特定原厂或费率。
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -17,20 +21,20 @@
 
 [查看配置](../../../../../compute/coding-plans/volcengine-coding.json) · [接入面说明](../access/coding-plans--volcengine-coding.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
-
 <!-- source-details: {"config":"compute/coding-plans/volcengine-coding.json","id":"ark-code-latest"} -->
 ```json
 {
   "serviceType": [
     "chat"
   ],
+  "description": "方舟 Coding Plan 个人版 Auto，控制台管理路由，实际窗口、输出和模态取决于所选型号。",
   "capabilities": [
     "code",
     "reasoning",
     "chat",
     "tool_use"
-  ]
+  ],
+  "source": "preset"
 }
 ```
 <!-- source-details:end -->
@@ -39,9 +43,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `ark-code-latest` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models), [volcengine-coding-get-started](../SOURCES.md#volcengine-coding-get-started), [volcengine-coding-overview](../SOURCES.md#volcengine-coding-overview), [volcengine-models-rendered](../SOURCES.md#volcengine-models-rendered) | pending | `46403787cddd2882c0efad76fffc3f355950f86f9d3472529eadcb1859a26fd8` |
-
-- 2026-10-05 工具调用核对：`capabilities` 增加 `tool_use`。Coding Plan 快速开始把 ark-code-latest 作为 Claude Code 的 ANTHROPIC_MODEL 配置；套餐概览写明套餐额度仅在 AI 编程工具中生效；方舟模型列表「工具调用能力」表里套餐内的豆包、GLM、DeepSeek 型号函数调用均为支持。别名本身没有单独的能力表，依据是套餐文档。依据：[volcengine-coding-get-started](../SOURCES.md#volcengine-coding-get-started)、[volcengine-coding-overview](../SOURCES.md#volcengine-coding-overview)、[volcengine-models-rendered](../SOURCES.md#volcengine-models-rendered)。本次只核对工具调用一项，其余标签仍是本仓产品标签，核验状态不变。
+| `ark-code-latest` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | [ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226) | partial | `27af0289ea85211c7a5d1be395dc1bf394ad9d92630c096cfc3712fb26550ef1` |
 
 ## 下次更新核查
 
@@ -56,7 +58,7 @@
 {
   "formatVersion": 1,
   "supplier": "volcengine",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

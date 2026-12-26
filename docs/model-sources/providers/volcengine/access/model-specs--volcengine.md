@@ -17,6 +17,13 @@
 
 ## 关联模型
 
+- [`doubao-seed-2.2-turbo`](../models/doubao-seed-2.2-turbo.md)
+- [`coze-2.2-turbo`](../models/coze-2.2-turbo.md)
+- [`doubao-seed-2.1-lite`](../models/doubao-seed-2.1-lite.md)
+- [`deepseek-v4.1-flash-economy`](../models/deepseek-v4.1-flash-economy.md)
+
+- [`doubao-seedream-4-0-260415`](../models/doubao-seedream-4-0-260415.md)
+
 - [`doubao-seed-2-2-turbo-261215`](../models/doubao-seed-2-2-turbo-261215.md)
 - [`coze-2-2-turbo-261215`](../models/coze-2-2-turbo-261215.md)
 - [`doubao-seed-evolving`](../models/doubao-seed-evolving.md)

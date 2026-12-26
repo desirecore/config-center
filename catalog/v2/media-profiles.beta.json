@@ -2,7 +2,7 @@
   "$schema": "./media-profiles.beta.schema.json",
   "description": "标准版 Beta 的媒体生成 Profile。只登记客户端已有适配器、且素材规则能由官方接口文档核实的接入型号；未登记的型号继续使用客户端原有的协议选择。核对结论与相对旧规则的收紧项见 docs/source-rechecks/2026-12-14-media-profiles/README.md。",
   "branch": "runtime-media-beta",
-  "revision": 1,
+  "revision": 2,
   "requiredClientVersion": "10.0.218",
   "profiles": [
     {
@@ -205,7 +205,7 @@
     },
     {
       "accessId": "provider-volcengine-001",
-      "apiModelId": "doubao-seedream-4-0-250828",
+      "apiModelId": "doubao-seedream-4-0-260415",
       "profile": {
         "kind": "image",
         "protocol": "volcengine-seedream",
@@ -219,7 +219,8 @@
         }
       },
       "sources": [
-        "https://docs.volcengine.com/docs/ark/image-generation-api?lang=zh"
+        "https://docs.volcengine.com/docs/ark/image-generation-api?lang=zh",
+        "https://docs.volcengine.com/docs/ark/image-generation-tutorial?lang=zh"
       ]
     },
     {

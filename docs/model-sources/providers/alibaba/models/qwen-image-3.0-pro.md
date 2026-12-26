@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`qwen-image-3.0-pro`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录日期为 2026-10-03。本次仅复核下列字段，未实测账号。
+
+## 2026-12-26 复核
+
+支持图像生成。北京按量输入每张 0.02 元，1K 和 2K 输出分别为每张 0.25 元和 0.5 元。 [ali-qwen-image-3-0-pro-20261226](../SOURCES.md#ali-qwen-image-3-0-pro-20261226)
+
+Token Plan 个人版表列出该 ID 和图片生成。套餐独立限额未从按量接口推定。 [ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226)
 
 ## 适用接入面
 
@@ -41,7 +47,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen-image-3.0-pro` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[qwen-models](../SOURCES.md#qwen-models) | [qwen-models](../SOURCES.md#qwen-models) | partial | `ae0851c081b3dbbc129ce9289b73627d680ae182f8898838ca6a86199892d1f4` |
+| `qwen-image-3.0-pro` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[ali-qwen-image-3-0-pro-20261226](../SOURCES.md#ali-qwen-image-3-0-pro-20261226)、`serviceType`→[ali-qwen-image-3-0-pro-20261226](../SOURCES.md#ali-qwen-image-3-0-pro-20261226)、`extra.pricingNotes`→[ali-model-pricing-20261226](../SOURCES.md#ali-model-pricing-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-qwen-image-3-0-pro-20261226](../SOURCES.md#ali-qwen-image-3-0-pro-20261226)、[ali-model-pricing-20261226](../SOURCES.md#ali-model-pricing-20261226) | partial | `ae0851c081b3dbbc129ce9289b73627d680ae182f8898838ca6a86199892d1f4` |
 
 ### compute/coding-plans/dashscope-token-plan.json
 
@@ -68,7 +74,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen-image-3.0-pro` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[qwen-models](../SOURCES.md#qwen-models) | [qwen-models](../SOURCES.md#qwen-models) | partial | `99bc9c6ed48d087f40d8fc0c5e4dd4a7be67b838b1928ee9d7bc9bb0af118656` |
+| `qwen-image-3.0-pro` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226)、`serviceType`→[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226) | partial | `99bc9c6ed48d087f40d8fc0c5e4dd4a7be67b838b1928ee9d7bc9bb0af118656` |
 
 ### compute/model-specs/qwen.json
 
@@ -95,7 +101,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen-image-3.0-pro` | 未声明 / 未声明 | 非计价主数据 | `id`→[qwen-models](../SOURCES.md#qwen-models) | [qwen-models](../SOURCES.md#qwen-models) | partial | `ffd3bdfd1f922b773782c2a1e9260ccf98dfebec13e76cdd4b425482bd01d638` |
+| `qwen-image-3.0-pro` | 未声明 / 未声明 | 非计价主数据 | `id`→[ali-qwen-image-3-0-pro-20261226](../SOURCES.md#ali-qwen-image-3-0-pro-20261226)、`spec.serviceType`→[ali-qwen-image-3-0-pro-20261226](../SOURCES.md#ali-qwen-image-3-0-pro-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-qwen-image-3-0-pro-20261226](../SOURCES.md#ali-qwen-image-3-0-pro-20261226) | partial | `ffd3bdfd1f922b773782c2a1e9260ccf98dfebec13e76cdd4b425482bd01d638` |
 
 ## 下次更新核查
 
@@ -110,7 +116,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -5,6 +5,10 @@
 - 精确模型 ID：`gpt-5.5-pro`。
 - 核验日期：2026-10-03；本轮增量核验下列字段；未列字段及其他接入面的状态保持独立。
 
+## 2026-12-26 批次 150 核查
+
+原厂 API 窗口 1050000，最大输出 128000。Standard 基础价每百万 token 输入 30 美元、输出 180 美元。本次核对不涉及订阅、批处理或特殊服务档位。[openai-gpt-5-5-pro-v150](../SOURCES.md#openai-gpt-5-5-pro-v150)
+
 ## 适用接入面
 
 - [compute/providers/openai.json](../access/providers--openai.md)
@@ -47,7 +51,8 @@
       "xhigh"
     ],
     "defaultEffort": "high"
-  }
+  },
+  "description": "OpenAI GPT-5.5 Pro，最高能力推理模型，仅面向 Responses API"
 }
 ```
 <!-- source-details:end -->
@@ -56,7 +61,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5.5-pro` | 1050000 / 128000 | USD：30 / 180 | `modelName`→[gpt-5-5-pro-api](../SOURCES.md#gpt-5-5-pro-api)；`contextWindow`→[gpt-5-5-pro-api](../SOURCES.md#gpt-5-5-pro-api)；`maxOutputTokens`→[gpt-5-5-pro-api](../SOURCES.md#gpt-5-5-pro-api)；`inputPrice`→[gpt-5-5-pro-api](../SOURCES.md#gpt-5-5-pro-api)；`outputPrice`→[gpt-5-5-pro-api](../SOURCES.md#gpt-5-5-pro-api)；`extra.reasoning.supportedEfforts`→[gpt-5-5-pro-api](../SOURCES.md#gpt-5-5-pro-api)；`extra.responsesOnly`→[gpt-5-5-pro-api](../SOURCES.md#gpt-5-5-pro-api)；`extra.reasoning.defaultEffort`→[gpt-5-5-pro-api](../SOURCES.md#gpt-5-5-pro-api) | [gpt-5-5-pro-api](../SOURCES.md#gpt-5-5-pro-api) | partial | `d375a491a9db715c7a6d18c3da85395098beb4276cd0b998f7893926c4798ab3` |
+| `gpt-5.5-pro` | 1050000 / 128000 | USD：30 / 180 | `modelName`→[openai-gpt-5-5-pro-v150](../SOURCES.md#openai-gpt-5-5-pro-v150)、`contextWindow`→[openai-gpt-5-5-pro-v150](../SOURCES.md#openai-gpt-5-5-pro-v150)、`maxOutputTokens`→[openai-gpt-5-5-pro-v150](../SOURCES.md#openai-gpt-5-5-pro-v150)、`inputPrice`→[openai-gpt-5-5-pro-v150](../SOURCES.md#openai-gpt-5-5-pro-v150)、`outputPrice`→[openai-gpt-5-5-pro-v150](../SOURCES.md#openai-gpt-5-5-pro-v150)、`extra.reasoning.supportedEfforts`→[gpt-5-5-pro-api](../SOURCES.md#gpt-5-5-pro-api)、`extra.responsesOnly`→[gpt-5-5-pro-api](../SOURCES.md#gpt-5-5-pro-api)、`extra.reasoning.defaultEffort`→[gpt-5-5-pro-api](../SOURCES.md#gpt-5-5-pro-api) | [gpt-5-5-pro-api](../SOURCES.md#gpt-5-5-pro-api)、[openai-gpt-5-5-pro-v150](../SOURCES.md#openai-gpt-5-5-pro-v150) | partial | `d375a491a9db715c7a6d18c3da85395098beb4276cd0b998f7893926c4798ab3` |
 
 本轮读取该模型官方明文规格页，确认原厂直连窗口、输出、标准价格与推理合同。Pro 仅限 Responses；GPT-5.4 Pro 官方默认 medium，修正旧 high。none 在产品层映射 off，schema 不接受将 none 写成 defaultEffort，故未伪造其他显式默认档。
 
@@ -75,7 +80,7 @@
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

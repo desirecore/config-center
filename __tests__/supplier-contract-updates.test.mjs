@@ -38,18 +38,31 @@ test('Baidu Coding Plan does not inherit native ERNIE vision or obsolete quota m
 })
 test('JavaScript shell pages cannot silently become verified Volcengine parameters', () => {
   const directory = join(root, 'docs/model-sources/providers/volcengine/models')
-  const verifiedModels = new Set(['doubao-seed-evolving', 'coze-2-2-turbo-261215', 'doubao-seed-2-2-turbo-261215'])
+  const sources = parseSourcePage(readFileSync(join(directory, '../SOURCES.md'), 'utf8')).metadata.sources
+  const fetched = new Set(sources.filter(source => source.retrieval === 'fetched').map(source => source.id))
+  const shared = ['doubao-seed-evolving', 'coze-2-2-turbo-261215', 'doubao-seed-2-2-turbo-261215', 'doubao-seedream-4-0-260415']
+  const allowed = {
+    'compute/coding-plans/volcengine-coding.json': new Set(read('compute/coding-plans/volcengine-coding.json').models.map(m => m.modelName)),
+    'compute/providers/volcengine.json': new Set([...shared,
+      'doubao-seed-2.1-pro', 'doubao-seed-2.1-turbo', 'doubao-seed-2.0-pro', 'doubao-seed-2.0-mini', 'doubao-seed-2.0-lite']),
+    'compute/model-specs/volcengine.json': new Set([...shared,
+      'doubao-seed-2.1-pro', 'doubao-seed-2.0-mini', 'doubao-seed-2.2-turbo', 'coze-2.2-turbo',
+      'doubao-seed-2.1-lite', 'deepseek-v4.1-flash-economy']),
+  }
   for (const file of readdirSync(directory)) {
     const page = parseSourcePage(readFileSync(join(directory, file), 'utf8'))
     for (const record of page.records) {
-      if (verifiedModels.has(record.id)) {
-        assert.equal(record.status, 'partial')
+      if (allowed[record.config]?.has(record.id)) {
+        assert.equal(record.status, 'partial', record.id)
         assert.ok(record.fieldSources.length > 0)
         for (const field of record.fieldSources) {
-          assert.match(field.source, /^volcengine-(?:turbo|news|price)-20261226$/)
+          assert.ok(fetched.has(field.source), field.source)
+          if (record.config.includes('coding-plans')) assert.equal(field.source, 'ark-cp-list-20261226')
+          else if (shared.slice(0, 3).includes(record.id)) assert.match(field.source, /^volcengine-(?:turbo|news|price)-20261226$/)
+          else assert.match(field.source, /^ark-(?:cp-list|api-list|text-fees|seedream|image|image-price)-20261226$/)
         }
       } else {
-        assert.equal(record.status, 'pending')
+        assert.equal(record.status, 'pending', record.id)
         assert.deepEqual(record.fieldSources, [])
       }
     }

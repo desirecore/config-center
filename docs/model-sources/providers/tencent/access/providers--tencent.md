@@ -16,9 +16,13 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/tencent.json -->
-<!-- source-config-fingerprint: d4792fa81dfb99080a2903c9da371eaabebd9d13bf32b98cad47734520ae9fb0 -->
+<!-- source-config-fingerprint: 9247df9ca233650639ef277fe69e7d4af2a1f40640a9c5828505fc0e84260bbf -->
 
-## 关联模型
+## 2026-12-26 迁移
+
+原平台不再开放调用。保留原 ID 与地址，用空模型和空服务列表传递清退信息。受管接入退役规则只匹配原 ID、主机和 /v1 路径范围，保留凭据和用户自建接入。[tx-old-api-20261226](../SOURCES.md#tx-old-api-20261226) · [新按量接入](providers--tencent-tokenhub.md)
+
+## 历史模型
 
 - [`hunyuan-2.0-thinking-20251109`](../models/hunyuan-2.0-thinking-20251109.md)
 - [`hunyuan-2.0-instruct-20251111`](../models/hunyuan-2.0-instruct-20251111.md)
@@ -38,7 +42,7 @@
 {
   "formatVersion": 1,
   "supplier": "tencent",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

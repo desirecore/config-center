@@ -16,24 +16,43 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/coding-plans/volcengine-coding.json -->
-<!-- source-config-fingerprint: a4f722bb969f33a4a2e85298583b157ab884634e9d1a05bd4c61a93899319162 -->
+<!-- source-config-fingerprint: 228d22a1008a79993337659264a82dc503f012581be887eb2362ea286159c8c7 -->
+
+## 2026-12-26 个人版复核
+
+[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226)、[ark-cp-eos-20261226](../SOURCES.md#ark-cp-eos-20261226)
+
+保留套餐专属地址，原首选仍为 Seed 2.1 Pro。可指定 Model Name，或显式选择 ark-code-latest 由控制台路由。套餐只应在官方支持的工具与场景中使用，地区和权限以控制台为准。未做付费账号调用。
 
 ## 关联模型
 
 - [`doubao-seed-2.1-pro`](../models/doubao-seed-2.1-pro.md)
-- [`doubao-seed-2.1-turbo`](../models/doubao-seed-2.1-turbo.md)
 - [`ark-code-latest`](../models/ark-code-latest.md)
+- [`doubao-seed-2.2-turbo`](../models/doubao-seed-2.2-turbo.md)
+- [`coze-2.2-turbo`](../models/coze-2.2-turbo.md)
+- [`kimi-k3.2-flash`](../models/kimi-k3.2-flash.md)
+- [`doubao-seed-evolving`](../models/doubao-seed-evolving.md)
+- [`doubao-seed-2.1-lite`](../models/doubao-seed-2.1-lite.md)
+- [`doubao-seed-2.0-mini`](../models/doubao-seed-2.0-mini.md)
+- [`glm-5.4`](../models/glm-5.4.md)
+- [`deepseek-v4.1-flash-1214`](../models/deepseek-v4.1-flash-1214.md)
+- [`deepseek-v4.1-flash-economy`](../models/deepseek-v4.1-flash-economy.md)
+- [`kimi-k3.1-pro`](../models/kimi-k3.1-pro.md)
+
+## 已下线的个人版预设
+
+- [`minimax-m2.5`](../models/minimax-m2.5.md)
+- [`kimi-k2.5`](../models/kimi-k2.5.md)
+- [`glm-4.7`](../models/glm-4.7.md)
+- [`glm-5.1`](../models/glm-5.1.md)
+- [`deepseek-v3.2`](../models/deepseek-v3.2.md)
+- [`doubao-seed-code`](../models/doubao-seed-code.md)
 - [`doubao-seed-2.0-code`](../models/doubao-seed-2.0-code.md)
 - [`doubao-seed-2.0-pro`](../models/doubao-seed-2.0-pro.md)
-- [`doubao-seed-2.0-lite`](../models/doubao-seed-2.0-lite.md)
-- [`doubao-seed-code`](../models/doubao-seed-code.md)
-- [`glm-4.7`](../models/glm-4.7.md)
-- [`deepseek-v3.2`](../models/deepseek-v3.2.md)
-- [`kimi-k2.5`](../models/kimi-k2.5.md)
-- [`glm-5.1`](../models/glm-5.1.md)
 - [`kimi-k2.6`](../models/kimi-k2.6.md)
-- [`minimax-m2.5`](../models/minimax-m2.5.md)
 - [`minimax-m2.7`](../models/minimax-m2.7.md)
+- [`doubao-seed-2.1-turbo`](../models/doubao-seed-2.1-turbo.md)
+- [`doubao-seed-2.0-lite`](../models/doubao-seed-2.0-lite.md)
 
 ## 更新前检查
 
@@ -46,7 +65,7 @@
 {
   "formatVersion": 1,
   "supplier": "volcengine",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

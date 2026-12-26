@@ -5,6 +5,10 @@
 - 精确模型 ID：`gemini-3.8-flash`。
 - 首次核验于 2026-10-03，2026-12-26 仅复核下文列出的变更。
 
+## 2026-12-26 批次 150 核查
+
+本次直连预设补入 2027-01-01 生效的 Standard 具体费率提醒。当前仍用 2026-12-31 前的优惠价。[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)
+
 ## 适用接入面
 
 - [compute/providers/google.json](../access/providers--google.md)
@@ -50,9 +54,10 @@
   "extra.cachePricing": {
     "inputCacheRead": 0.075
   },
-  "extra.pricingNotes": "Standard paid tier introductory price through 2026-12-31; standard rates rise on 2027-01-01.",
+  "extra.pricingNotes": "Google Standard 每百万 token 输入、输出和缓存读分别为 0.75、3.75、0.075 美元。2027-01-01 起分别为 1.50、7.50、0.15 美元。缓存存储每百万 token 每小时由 0.50 调至 1.00 美元。",
   "extra.thinkingOnly": true,
-  "extra.samplingParametersDeprecated": true
+  "extra.samplingParametersDeprecated": true,
+  "description": "Google 最新稳定版 Flash，面向长程编程和智能体任务，1M 上下文"
 }
 ```
 <!-- source-details:end -->
@@ -61,7 +66,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-3.8-flash` | 1048576 / 65536 | USD：0.75 / 3.75 | `modelName`→[google-models](../SOURCES.md#google-models)；`maxOutputTokens`→[gemini-3-8-flash-limits](../SOURCES.md#gemini-3-8-flash-limits)；`extra.thinkingOnly`→[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)；`extra.samplingParametersDeprecated`→[google-flash-params-20261226](../SOURCES.md#google-flash-params-20261226)；`extra.reasoning.defaultEffort`→[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)；`extra.reasoning.supportedEfforts`→[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)；`inputPrice`→[google-flash38-20261226](../SOURCES.md#google-flash38-20261226)；`outputPrice`→[google-flash38-20261226](../SOURCES.md#google-flash38-20261226)；`extra.cachePricing.inputCacheRead`→[google-flash38-20261226](../SOURCES.md#google-flash38-20261226) |[google-models](../SOURCES.md#google-models)；[gemini-3-8-flash-limits](../SOURCES.md#gemini-3-8-flash-limits)；[google-flash38-20261226](../SOURCES.md#google-flash38-20261226)；[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)；[google-flash-params-20261226](../SOURCES.md#google-flash-params-20261226) | partial | `3d4187186e8374deaeffd913cea7ce70bf71dc0bab6f53107d86540f0f35111d` |
+| `gemini-3.8-flash` | 1048576 / 65536 | USD：0.75 / 3.75 | `modelName`→[google-models](../SOURCES.md#google-models)、`maxOutputTokens`→[gemini-3-8-flash-limits](../SOURCES.md#gemini-3-8-flash-limits)、`extra.thinkingOnly`→[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)、`extra.samplingParametersDeprecated`→[google-flash-params-20261226](../SOURCES.md#google-flash-params-20261226)、`extra.reasoning.defaultEffort`→[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)、`extra.reasoning.supportedEfforts`→[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)、`inputPrice`→[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、`outputPrice`→[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、`extra.cachePricing.inputCacheRead`→[google-pricing-20261226](../SOURCES.md#google-pricing-20261226) | [google-models](../SOURCES.md#google-models)、[gemini-3-8-flash-limits](../SOURCES.md#gemini-3-8-flash-limits)、[google-flash38-20261226](../SOURCES.md#google-flash38-20261226)、[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)、[google-flash-params-20261226](../SOURCES.md#google-flash-params-20261226)、[google-pricing-20261226](../SOURCES.md#google-pricing-20261226) | partial | `709c37cb8fd2926c1a7b8ff56d9298fe021257c97e6e864fbc9b3ab5f3c057f2` |
 
 ### compute/model-specs/google.json
 
@@ -115,11 +120,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | `gemini-3.8-flash` | 1048576 / 65536 | 非计价主数据 | `id`→[google-models](../SOURCES.md#google-models)；`spec.maxOutputTokens`→[gemini-3-8-flash-limits](../SOURCES.md#gemini-3-8-flash-limits)；`spec.extra.thinkingOnly`→[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)；`spec.extra.samplingParametersDeprecated`→[google-flash-params-20261226](../SOURCES.md#google-flash-params-20261226) |[google-models](../SOURCES.md#google-models)；[gemini-3-8-flash-limits](../SOURCES.md#gemini-3-8-flash-limits)；[google-flash38-20261226](../SOURCES.md#google-flash38-20261226)；[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)；[google-flash-params-20261226](../SOURCES.md#google-flash-params-20261226) | partial | `4a47e1fa5e18e6482ec759400a5297187c0c125d69ce75cb9db6f77e54b2d62b` |
 
-## 本轮补充核验
-
-实际读取该模型页：Input token limit 1048576、Output token limit 65536。仅将输出字段标为已核；contextWindow 是既有窗口配置，本轮不将 input limit 误当 input+output 总窗口证明。价格、effort、采样与账号权限仍独立待核。
-
-## 本轮补充核验
+## 早期输出上限核查
 
 实际读取该模型页：Input token limit 1048576、Output token limit 65536。仅将输出字段标为已核；contextWindow 是既有窗口配置，本轮不将 input limit 误当 input+output 总窗口证明。价格、effort、采样与账号权限仍独立待核。
 

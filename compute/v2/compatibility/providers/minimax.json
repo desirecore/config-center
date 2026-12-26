@@ -200,7 +200,8 @@
           "url",
           "base64"
         ],
-        "urlExpiry": "24h"
+        "urlExpiry": "24h",
+        "pricePerImage": 0.025
       }
     },
     {
@@ -218,16 +219,15 @@
         "chinese_optimized"
       ],
       "extra": {
-        "maxTextLength": 10000,
+        "maxTextLength": 9999,
         "supportedFormats": [
           "mp3",
           "wav",
           "pcm",
-          "flac",
-          "aac",
-          "ogg"
+          "flac"
         ],
-        "pricePerMillionCharacters": 350
+        "pricePerMillionCharacters": 350,
+        "pricingNotes": "按量计费每万字符 3.50 元，汉字按两个字符计。"
       }
     },
     {
@@ -245,16 +245,15 @@
         "chinese_optimized"
       ],
       "extra": {
-        "maxTextLength": 10000,
+        "maxTextLength": 9999,
         "supportedFormats": [
           "mp3",
           "wav",
           "pcm",
-          "flac",
-          "aac",
-          "ogg"
+          "flac"
         ],
-        "pricePerMillionCharacters": 200
+        "pricePerMillionCharacters": 200,
+        "pricingNotes": "按量计费每万字符 2.00 元，汉字按两个字符计。"
       }
     },
     {
@@ -272,16 +271,15 @@
         "chinese_optimized"
       ],
       "extra": {
-        "maxTextLength": 10000,
+        "maxTextLength": 9999,
         "supportedFormats": [
           "mp3",
           "wav",
           "pcm",
-          "flac",
-          "aac",
-          "ogg"
+          "flac"
         ],
-        "pricePerMillionCharacters": 350
+        "pricePerMillionCharacters": 350,
+        "pricingNotes": "按量计费每万字符 3.50 元，汉字按两个字符计。"
       }
     },
     {
@@ -299,16 +297,15 @@
         "chinese_optimized"
       ],
       "extra": {
-        "maxTextLength": 10000,
+        "maxTextLength": 9999,
         "supportedFormats": [
           "mp3",
           "wav",
           "pcm",
-          "flac",
-          "aac",
-          "ogg"
+          "flac"
         ],
-        "pricePerMillionCharacters": 200
+        "pricePerMillionCharacters": 200,
+        "pricingNotes": "按量计费每万字符 2.00 元，汉字按两个字符计。"
       }
     },
     {
@@ -325,17 +322,16 @@
         "chinese_optimized"
       ],
       "extra": {
-        "maxTextLength": 10000,
+        "maxTextLength": 9999,
         "supportedFormats": [
           "mp3",
           "wav",
           "pcm",
-          "flac",
-          "aac",
-          "ogg"
+          "flac"
         ],
         "legacy": true,
-        "pricePerMillionCharacters": 350
+        "pricePerMillionCharacters": 350,
+        "pricingNotes": "按量计费每万字符 3.50 元，汉字按两个字符计。"
       }
     },
     {
@@ -352,17 +348,16 @@
         "chinese_optimized"
       ],
       "extra": {
-        "maxTextLength": 10000,
+        "maxTextLength": 9999,
         "supportedFormats": [
           "mp3",
           "wav",
           "pcm",
-          "flac",
-          "aac",
-          "ogg"
+          "flac"
         ],
         "legacy": true,
-        "pricePerMillionCharacters": 200
+        "pricePerMillionCharacters": 200,
+        "pricingNotes": "按量计费每万字符 2.00 元，汉字按两个字符计。"
       }
     },
     {
@@ -481,7 +476,7 @@
       "serviceType": [
         "music_gen"
       ],
-      "description": "MiniMax AI 音乐生成模型，支持音乐灵感描述和歌词输入，可生成带人声或纯音乐；音乐付费 API 自2026-08-20起仅历史付费用户可继续使用，不向新用户开放；免费音乐接口已停止服务",
+      "description": "仅限历史付费用户，新用户无法开通。MiniMax 歌曲生成，支持歌词与音乐灵感描述。",
       "capabilities": [
         "music_generation",
         "lyrics_input",

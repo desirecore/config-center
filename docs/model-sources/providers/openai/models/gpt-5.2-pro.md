@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`gpt-5.2-pro`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 首次记录于 2026-10-03，迁移时未提高核验状态。2026-12-26 的复核仅覆盖下列字段。
+
+## 2026-12-26 批次 150 核查
+
+原厂 API 窗口 400000，最大输出 128000。Standard 每百万 token 输入 21 美元、输出 168 美元。本次核对不涉及订阅、批处理或特殊服务档位。[openai-gpt-5-2-pro-v150](../SOURCES.md#openai-gpt-5-2-pro-v150) 仅支持 Responses API，推理档位为 medium、high、xhigh。未指定默认档位。
 
 ## 适用接入面
 
@@ -37,7 +41,16 @@
     "tool_use"
   ],
   "inputPrice": 21,
-  "outputPrice": 168
+  "outputPrice": 168,
+  "description": "OpenAI GPT-5.2 Pro，仅支持 Responses API",
+  "extra.reasoning": {
+    "supportedEfforts": [
+      "medium",
+      "high",
+      "xhigh"
+    ]
+  },
+  "extra.responsesOnly": true
 }
 ```
 <!-- source-details:end -->
@@ -46,7 +59,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5.2-pro` | 400000 / 128000 | USD：21 / 168 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `e11d88b8593be9431d6d96a5f9b0cbbd466d14656476974c99f65105ba0c865b` |
+| `gpt-5.2-pro` | 400000 / 128000 | USD：21 / 168 | `modelName`→[openai-gpt-5-2-pro-v150](../SOURCES.md#openai-gpt-5-2-pro-v150)、`contextWindow`→[openai-gpt-5-2-pro-v150](../SOURCES.md#openai-gpt-5-2-pro-v150)、`maxOutputTokens`→[openai-gpt-5-2-pro-v150](../SOURCES.md#openai-gpt-5-2-pro-v150)、`inputPrice`→[openai-gpt-5-2-pro-v150](../SOURCES.md#openai-gpt-5-2-pro-v150)、`outputPrice`→[openai-gpt-5-2-pro-v150](../SOURCES.md#openai-gpt-5-2-pro-v150)、`extra.reasoning`→[openai-gpt-5-2-pro-v150](../SOURCES.md#openai-gpt-5-2-pro-v150)、`extra.responsesOnly`→[openai-gpt-5-2-pro-v150](../SOURCES.md#openai-gpt-5-2-pro-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-5-2-pro-v150](../SOURCES.md#openai-gpt-5-2-pro-v150) | partial | `a89561d53958afaffe32662c71dae91d1a5d44415ebe215e7d044bae6bec19a6` |
 
 ### compute/model-specs/openai.json
 
@@ -80,7 +93,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5.2-pro` | 400000 / 128000 | 非计价主数据 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `18b690628f44a59c130a4e8ae41a6ace4a1caad5a6234963a60ea5ed1456dfc0` |
+| `gpt-5.2-pro` | 400000 / 128000 | 非计价主数据 | `id`→[openai-gpt-5-2-pro-v150](../SOURCES.md#openai-gpt-5-2-pro-v150)、`spec.contextWindow`→[openai-gpt-5-2-pro-v150](../SOURCES.md#openai-gpt-5-2-pro-v150)、`spec.maxOutputTokens`→[openai-gpt-5-2-pro-v150](../SOURCES.md#openai-gpt-5-2-pro-v150)、`spec.supportsReasoning`→[openai-gpt-5-2-pro-v150](../SOURCES.md#openai-gpt-5-2-pro-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-5-2-pro-v150](../SOURCES.md#openai-gpt-5-2-pro-v150) | partial | `18b690628f44a59c130a4e8ae41a6ace4a1caad5a6234963a60ea5ed1456dfc0` |
 
 ## 下次更新核查
 
@@ -95,7 +108,7 @@
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

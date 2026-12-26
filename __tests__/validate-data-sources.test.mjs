@@ -47,6 +47,21 @@ test('third-party hosts cannot be presented as official evidence', () => fixture
   writeFileSync(path, readFileSync(path, 'utf8').replace('https://docs.tavily.com/', 'https://third-party.example/'))
   assert.match(validateDataSources(root).errors.join('\n'), /unapproved source URL/)
 }))
+test('only the exact Brave documentation host is accepted for its GET contract', () => fixture(root => {
+  const path = join(root, 'docs/data-sources/api-providers/brave.md')
+  const source = readFileSync(path, 'utf8')
+  assert.match(source, /"url": "https:\/\/api-dashboard\.search\.brave\.com\/api-reference\/web\/search\/get"/)
+  writeFileSync(path, source.replaceAll('api-dashboard.search.brave.com', 'api-dashboard.search.brave.com.example.org'))
+  assert.match(validateDataSources(root).errors.join('\n'), /unapproved source URL/)
+}))
+test('Serper public example verifies only response paths while request evidence is missing', () => {
+  const text = readFileSync(join(repo, 'docs/data-sources/api-providers/serper.md'), 'utf8')
+  const record = JSON.parse(text.split('```json')[1].split('```')[0])
+  assert.equal(record.status, 'partial')
+  assert.deepEqual(record.verifiedFields, [
+    'response.resultsPath', 'response.item.titlePath', 'response.item.urlPath', 'response.item.snippetPath',
+  ])
+})
 test('an official entry cannot redirect verification to a third-party site', () => fixture(root => {
   const path = join(root, 'docs/data-sources/api-providers/tavily.md')
   writeFileSync(path, readFileSync(path, 'utf8').replace('"resolvedUrl": "https://docs.tavily.com/', '"resolvedUrl": "https://third-party.example/'))

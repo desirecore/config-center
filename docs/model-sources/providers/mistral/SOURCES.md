@@ -96,6 +96,22 @@ Large 4 推理档位及流中思考内容块的结构。
 
 原厂退役日历。Codestral 25.08 的 codestral-latest 将于 2026-12-31 退役，Medium 3.5 将于 2027-04-30 退役。
 
+## 批次 150 增量核查
+
+2026-12-26 复核原厂三款型号页，均取得正文。下列未来日期仅为本仓原厂直连接入的复核提醒。OpenRouter 等独立渠道按其服务合同判断，不由原厂日期自动下架。
+
+### mistral-codestral-v150
+
+[官方文档](https://docs.mistral.ai/models/codestral-25-08.md)。Codestral 25.08 的正式调用 ID、别名和退役日期。
+
+### mistral-medium-v150
+
+[官方文档](https://docs.mistral.ai/models/mistral-medium-3-5-26-04.md)。Medium 3.5 的两个 API 标识与退役日期。
+
+### mistral-large-v150
+
+[官方文档](https://docs.mistral.ai/models/mistral-large-3-25-12.md)。Large 3 的原厂固定版本和退役日期，当前型号页未将 mistral-large-latest 列为别名。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -242,6 +258,36 @@ Large 4 推理档位及流中思考内容块的结构。
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://docs.mistral.ai/models",
       "contentSha256": "2a7418777f5ecde4379d74cb970ec04b3c6357dfd44fc4e61f48fb7c5ed76724"
+    },
+    {
+      "id": "mistral-codestral-v150",
+      "url": "https://docs.mistral.ai/models/codestral-25-08.md",
+      "kind": "official-doc",
+      "scope": "Codestral 25.08 的正式调用 ID、别名和退役日期。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "af9d4aa1e96d30338b4201f07f1b3036c34d7c5335f882b0c9d1517f0be6ac4a",
+      "resolvedUrl": "https://docs.mistral.ai/models/codestral-25-08.md"
+    },
+    {
+      "id": "mistral-medium-v150",
+      "url": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04.md",
+      "kind": "official-doc",
+      "scope": "Medium 3.5 的两个 API 标识与退役日期。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "f37c4563e8972ad7612a54ee0c021a29a1fc9c607a9beea7df1d3892a08ff8d3",
+      "resolvedUrl": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04.md"
+    },
+    {
+      "id": "mistral-large-v150",
+      "url": "https://docs.mistral.ai/models/mistral-large-3-25-12.md",
+      "kind": "official-doc",
+      "scope": "Large 3 的原厂固定版本和退役日期，当前型号页未将 mistral-large-latest 列为别名。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "abb5c0dd7fb8025b85522a370a45ee384e1c470ba0d24f4811aedc7f2030d8d9",
+      "resolvedUrl": "https://docs.mistral.ai/models/mistral-large-3-25-12.md"
     }
   ]
 }

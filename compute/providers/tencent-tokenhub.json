@@ -1,0 +1,83 @@
+{
+  "id": "provider-tencent-tokenhub-001",
+  "provider": "tencent-tokenhub",
+  "brandGroup": "tencent-tokenhub",
+  "label": "腾讯云 TokenHub（按量）",
+  "baseUrl": "https://tokenhub.tencentmaas.com/v1",
+  "apiFormat": "openai-completions",
+  "apiKeyRef": "tencent-tokenhub",
+  "apiKeyVerified": false,
+  "enabled": false,
+  "status": "unconfigured",
+  "accessMode": "api",
+  "services": [
+    "chat",
+    "reasoning",
+    "vision"
+  ],
+  "priceCurrency": "CNY",
+  "models": [
+    {
+      "modelName": "hy4",
+      "displayName": "Tencent Hy4",
+      "serviceType": [
+        "chat",
+        "reasoning",
+        "vision"
+      ],
+      "description": "Hy4，腾讯云 TokenHub 按量 API，支持图片理解、推理和工具调用。",
+      "contextWindow": 1000000,
+      "maxOutputTokens": 64000,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context"
+      ],
+      "inputPrice": 6,
+      "outputPrice": 18,
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "high"
+          ],
+          "defaultEffort": "high"
+        },
+        "cachedInputPrice": 0.3,
+        "pricingNotes": "腾讯云 TokenHub 广州在线推理刊例价，人民币每百万 token。北京时间 2026-12-31 23:59:59 前按五折结算，之后恢复刊例价。"
+      }
+    },
+    {
+      "modelName": "hy4-flash",
+      "displayName": "Tencent Hy4.1 Flash",
+      "serviceType": [
+        "chat",
+        "reasoning",
+        "vision"
+      ],
+      "description": "Hy4.1 Flash，腾讯云 TokenHub 按量 API，支持图片理解、推理和工具调用。",
+      "contextWindow": 1000000,
+      "maxOutputTokens": 64000,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context"
+      ],
+      "inputPrice": 0.5,
+      "outputPrice": 2,
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "high"
+          ],
+          "defaultEffort": "high"
+        },
+        "cachedInputPrice": 0.02,
+        "pricingNotes": "腾讯云 TokenHub 广州在线推理刊例价，人民币每百万 token。"
+      }
+    }
+  ]
+}

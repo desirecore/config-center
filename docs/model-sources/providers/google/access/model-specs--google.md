@@ -17,6 +17,8 @@
 
 ## 关联模型
 
+- [`gemini-3.6-flash`](../models/gemini-3.6-flash.md)
+
 - [`gemini-helium`](../models/gemini-helium.md)
 - [`gemini-live-1`](../models/gemini-live-1.md)
 - [`gemini-live-duplex-1`](../models/gemini-live-duplex-1.md)

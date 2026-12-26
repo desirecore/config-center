@@ -2,7 +2,7 @@
 
 [总索引](../../README.md) · [官网证据与边界](SOURCES.md) · [数据闭环核查](AUDIT.md)
 
-本目录包含 39 个单模型文件、3 个单接入面文件。核验日期与状态来自迁移前记录。
+本目录包含 48 个单模型文件、3 个单接入面文件。核验日期与状态见各型号页。
 
 ## 接入面
 
@@ -11,6 +11,17 @@
 - [compute/model-specs/volcengine.json](access/model-specs--volcengine.md)
 
 ## 模型
+
+- [`doubao-seed-2.2-turbo`](models/doubao-seed-2.2-turbo.md)
+- [`coze-2.2-turbo`](models/coze-2.2-turbo.md)
+- [`kimi-k3.2-flash`](models/kimi-k3.2-flash.md)
+- [`doubao-seed-2.1-lite`](models/doubao-seed-2.1-lite.md)
+- [`glm-5.4`](models/glm-5.4.md)
+- [`deepseek-v4.1-flash-1214`](models/deepseek-v4.1-flash-1214.md)
+- [`deepseek-v4.1-flash-economy`](models/deepseek-v4.1-flash-economy.md)
+- [`kimi-k3.1-pro`](models/kimi-k3.1-pro.md)
+
+- [`doubao-seedream-4-0-260415`](models/doubao-seedream-4-0-260415.md)
 
 - [`doubao-seed-2-2-turbo-261215`](models/doubao-seed-2-2-turbo-261215.md)
 - [`coze-2-2-turbo-261215`](models/coze-2-2-turbo-261215.md)

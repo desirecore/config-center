@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`qwen-mt-plus`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录日期为 2026-10-03。本次仅复核下列字段，未实测账号。
+
+## 2026-12-26 复核
+
+文本翻译支持 92 种语言。总窗口 16384，输入和输出各自上限为 8192。北京按量每百万 token 输入 1.8 元，输出 5.4 元。工具、结构化输出和缓存均不支持。增量流式行为待核。 [ali-qwen-mt-plus-20261226](../SOURCES.md#ali-qwen-mt-plus-20261226)
 
 ## 适用接入面
 
@@ -34,7 +38,8 @@
     "terminology"
   ],
   "inputPrice": 1.8,
-  "outputPrice": 5.4
+  "outputPrice": 5.4,
+  "extra.supportedLanguageCount": 92
 }
 ```
 <!-- source-details:end -->
@@ -43,7 +48,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen-mt-plus` | 16384 / 8192 | CNY：1.8 / 5.4 | `modelName`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `71bd311b8e8c70b7eafac58f01d262f3a926c4fa7096f28897901942a1955356` |
+| `qwen-mt-plus` | 16384 / 8192 | CNY：1.8 / 5.4 | `modelName`→[ali-qwen-mt-plus-20261226](../SOURCES.md#ali-qwen-mt-plus-20261226)、`contextWindow`→[ali-qwen-mt-plus-20261226](../SOURCES.md#ali-qwen-mt-plus-20261226)、`maxOutputTokens`→[ali-qwen-mt-plus-20261226](../SOURCES.md#ali-qwen-mt-plus-20261226)、`inputPrice`→[ali-qwen-mt-plus-20261226](../SOURCES.md#ali-qwen-mt-plus-20261226)、`outputPrice`→[ali-qwen-mt-plus-20261226](../SOURCES.md#ali-qwen-mt-plus-20261226)、`serviceType`→[ali-qwen-mt-plus-20261226](../SOURCES.md#ali-qwen-mt-plus-20261226)、`extra.supportedLanguageCount`→[ali-qwen-mt-plus-20261226](../SOURCES.md#ali-qwen-mt-plus-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen-mt-plus-20261226](../SOURCES.md#ali-qwen-mt-plus-20261226) | partial | `71bd311b8e8c70b7eafac58f01d262f3a926c4fa7096f28897901942a1955356` |
 
 ## 下次更新核查
 
@@ -58,7 +63,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

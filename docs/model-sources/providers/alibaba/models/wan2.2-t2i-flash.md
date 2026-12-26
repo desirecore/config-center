@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`wan2.2-t2i-flash`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录日期为 2026-10-03。本次仅复核下列字段，未实测账号。
+
+## 2026-12-26 复核
+
+图像生成模型，北京按量原价每张 0.14 元。未核对所有可选尺寸、任务路径和账号权限。 [ali-wan2-2-t2i-flash-20261226](../SOURCES.md#ali-wan2-2-t2i-flash-20261226)
 
 ## 适用接入面
 
@@ -39,7 +43,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `wan2.2-t2i-flash` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `c5c94043ba663f2d51603172fcd98cc4c5f341d22e0531c90c97cef4a0a62dfc` |
+| `wan2.2-t2i-flash` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[ali-wan2-2-t2i-flash-20261226](../SOURCES.md#ali-wan2-2-t2i-flash-20261226)、`serviceType`→[ali-wan2-2-t2i-flash-20261226](../SOURCES.md#ali-wan2-2-t2i-flash-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-wan2-2-t2i-flash-20261226](../SOURCES.md#ali-wan2-2-t2i-flash-20261226) | partial | `c5c94043ba663f2d51603172fcd98cc4c5f341d22e0531c90c97cef4a0a62dfc` |
 
 ### compute/model-specs/qwen.json
 
@@ -66,7 +70,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `wan2.2-t2i-flash` | 未声明 / 未声明 | 非计价主数据 | `id`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `c3ba4340289f405fa6c99db558e666a42a722fcdc5af505c7adc9a82e6a33070` |
+| `wan2.2-t2i-flash` | 未声明 / 未声明 | 非计价主数据 | `id`→[ali-wan2-2-t2i-flash-20261226](../SOURCES.md#ali-wan2-2-t2i-flash-20261226)、`spec.serviceType`→[ali-wan2-2-t2i-flash-20261226](../SOURCES.md#ali-wan2-2-t2i-flash-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-wan2-2-t2i-flash-20261226](../SOURCES.md#ali-wan2-2-t2i-flash-20261226) | partial | `c3ba4340289f405fa6c99db558e666a42a722fcdc5af505c7adc9a82e6a33070` |
 
 ## 下次更新核查
 
@@ -81,7 +85,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

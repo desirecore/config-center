@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`gpt-6-sol`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 首次记录于 2026-10-03，迁移时未提高核验状态。2026-12-26 的复核仅覆盖下列字段。
+
+## 2026-12-26 批次 150 核查
+
+原厂 API 窗口 1050000，最大输出 128000。Standard 基础价每百万 token 输入 2 美元、输出 10 美元、缓存读 0.2 美元。本次核对不涉及订阅、批处理或特殊服务档位。[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)
 
 ## 适用接入面
 
@@ -96,7 +100,8 @@
     "defaultEffort": "medium"
   },
   "extra.cachedInputPrice": 0.2,
-  "extra.pricingNotes": "Prices are per 1M tokens. Above 272K input tokens, input and cache rates are 2x and output rates are 1.5x for the full request. Chat Completions function calling requires reasoning_effort=none."
+  "extra.pricingNotes": "Prices are per 1M tokens. Above 272K input tokens, input and cache rates are 2x and output rates are 1.5x for the full request. Chat Completions function calling requires reasoning_effort=none.",
+  "description": "兼顾复杂编程、智能体工作流与成本的 GPT-6 模型；1.05M 上下文"
 }
 ```
 <!-- source-details:end -->
@@ -105,7 +110,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6-sol` | 1050000 / 128000 | USD：2 / 10 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `b58cff20b620b9c2f735338d3dfdc91d3f1561851cfa24103e3dad65d25ef9b4` |
+| `gpt-6-sol` | 1050000 / 128000 | USD：2 / 10 | `modelName`→[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)、`contextWindow`→[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)、`maxOutputTokens`→[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)、`inputPrice`→[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)、`outputPrice`→[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)、`extra.cachedInputPrice`→[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150) | partial | `b58cff20b620b9c2f735338d3dfdc91d3f1561851cfa24103e3dad65d25ef9b4` |
 
 ### compute/model-specs/openai.json
 
@@ -154,7 +159,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6-sol` | 1050000 / 128000 | 非计价主数据 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `1cf6f14599a255a98e427301b58729b24823d75243938f20c86db3db07f565e0` |
+| `gpt-6-sol` | 1050000 / 128000 | 非计价主数据 | `id`→[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)、`spec.contextWindow`→[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)、`spec.maxOutputTokens`→[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)、`spec.supportsReasoning`→[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150) | partial | `1cf6f14599a255a98e427301b58729b24823d75243938f20c86db3db07f565e0` |
 
 ## 下次更新核查
 
@@ -169,7 +174,7 @@
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

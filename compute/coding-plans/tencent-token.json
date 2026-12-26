@@ -2,7 +2,7 @@
   "id": "provider-tencent-token-001",
   "provider": "tencent",
   "brandGroup": "tencent",
-  "label": "腾讯云 Token Plan",
+  "label": "腾讯云 Token Plan（旧地址，仅保留 Auto）",
   "baseUrl": "https://api.lkeap.cloud.tencent.com/plan/v3",
   "apiFormat": "openai-completions",
   "apiKeyRef": "",
@@ -21,6 +21,21 @@
       "consoleUrl": "https://console.cloud.tencent.com/hunyuan"
     }
   },
+  "tombstones": [
+    "hunyuan-2.0-instruct",
+    "hunyuan-2.0-thinking",
+    "hunyuan-t1",
+    "hunyuan-turbos",
+    "glm-5.1",
+    "glm-5",
+    "minimax-m2.7",
+    "minimax-m2.5",
+    "kimi-k2.5",
+    "glm-5-1",
+    "glm-5-0",
+    "minimax-m-2-5",
+    "minimax-m-2-7"
+  ],
   "models": [
     {
       "modelName": "tc-code-latest",
@@ -34,145 +49,6 @@
         "reasoning",
         "code",
         "tool_use"
-      ],
-      "source": "preset"
-    },
-    {
-      "modelName": "hunyuan-2.0-instruct",
-      "displayName": "混元 2.0 Instruct",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "腾讯混元 2.0 指令模型（Token Plan）",
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "long_context",
-        "tool_use"
-      ],
-      "source": "preset"
-    },
-    {
-      "modelName": "hunyuan-2.0-thinking",
-      "displayName": "混元 2.0 Think",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "腾讯混元 2.0 推理模型（Token Plan）",
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "deep_thinking",
-        "long_context"
-      ],
-      "source": "preset"
-    },
-    {
-      "modelName": "hunyuan-t1",
-      "displayName": "混元 T1",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "腾讯混元 T1 深度推理模型（Token Plan）",
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "deep_thinking"
-      ],
-      "source": "preset"
-    },
-    {
-      "modelName": "hunyuan-turbos",
-      "displayName": "混元 Turbo S",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "腾讯混元 Turbo S 高速模型（Token Plan）",
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "fast"
-      ],
-      "source": "preset"
-    },
-    {
-      "modelName": "glm-5.1",
-      "displayName": "GLM-5.1",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "智谱 GLM-5.1（腾讯 Token Plan 渠道）",
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "agent"
-      ],
-      "source": "preset"
-    },
-    {
-      "modelName": "glm-5",
-      "displayName": "GLM-5",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "智谱 GLM-5（腾讯 Token Plan 渠道）",
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "agent"
-      ],
-      "source": "preset"
-    },
-    {
-      "modelName": "minimax-m2.7",
-      "displayName": "MiniMax M2.7",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "MiniMax M2.7（腾讯 Token Plan 渠道）",
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "agent",
-        "tool_use"
-      ],
-      "source": "preset"
-    },
-    {
-      "modelName": "minimax-m2.5",
-      "displayName": "MiniMax M2.5",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "MiniMax M2.5（腾讯 Token Plan 渠道）",
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "agent"
-      ],
-      "source": "preset"
-    },
-    {
-      "modelName": "kimi-k2.5",
-      "displayName": "Kimi K2.5",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "Kimi K2.5（腾讯 Token Plan 渠道）",
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "agent",
-        "long_context"
       ],
       "source": "preset"
     }

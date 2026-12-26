@@ -147,6 +147,42 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
 
 [官网原文](https://platform.minimax.cn/docs/pricing/overview.md)（`fetched`）。国内官方按量价格。M4 高速版每百万 token 输入 10 元、输出 40 元、缓存读 0.60 元。
 
+## 2026-12-26 批次 150 复核
+
+本次对照原厂语音合同和当前客户端适配器。语音请求少于 10000 字符，按量直连的格式列表只保留与现有语音规格共同支持的选项。套餐与按量密钥的授权独立处理。
+
+### minimax-t2a-20261226
+
+[官方正文](https://platform.minimax.cn/docs/api-reference/speech-t2a-http.md) · 2026-12-26 · `fetched`。国内同步语音合成 HTTP 请求模型、文本上限、音频格式与采样率。
+
+### minimax-billing-20261226
+
+[官方正文](https://platform.minimax.cn/docs/pricing/overview.md) · 2026-12-26 · `fetched`。国内按量价格表，按字符、图片和歌曲分项。语音每万计费字符 HD 3.50 元、Turbo 2 元。
+
+### minimax-voices-20261226
+
+[官方正文](https://platform.minimax.cn/docs/guides/speech-voice-management.md#system-voice-list) · 2026-12-26 · `fetched`。原音色入口转至语音管理，默认普通话音色 female-shaonv 在公开系统列表中。
+
+### minimax-availability-20261226
+
+[官方正文](https://platform.minimax.cn/docs/faq/models.md) · 2026-12-26 · `fetched`。语音与图片精确型号，以及 2026-08-20 起音乐 API 对历史付费用户的限制。
+
+## 批次 150 默认用途复核
+
+音乐接口仅供存量用户，套餐资格另核。视频的分辨率和秒数必须同时满足接口约束。
+
+### minimax-music-20261226
+
+[官方正文](https://platform.minimax.cn/docs/api-reference/music-generation.md) · 2026-12-26。付费音乐模型的账号限制、提示词与歌词上限。
+
+### minimax-video-20261226
+
+[官方正文](https://platform.minimax.cn/docs/api-reference/video-generation-t2v.md) · 2026-12-26。Hailuo 文生视频时长和分辨率的对应关系。
+
+### minimax-i2v-20261226
+
+[官方正文](https://platform.minimax.cn/docs/api-reference/video-generation-i2v.md) · 2026-12-26。Hailuo 图生视频分辨率与时长的对应关系，02 额外支持 512P。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -383,6 +419,76 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
       "checkedAt": "2026-12-26",
       "contentSha256": "a3c45572fee4accfb7d24a0a919a30a498215c1f97195a6f7bc8a13aa1ef6f71",
       "resolvedUrl": "https://platform.minimax.cn/docs/pricing/overview.md"
+    },
+    {
+      "id": "minimax-t2a-20261226",
+      "url": "https://platform.minimax.cn/docs/api-reference/speech-t2a-http.md",
+      "kind": "official-doc",
+      "scope": "国内同步语音合成 HTTP 请求模型、文本上限、音频格式与采样率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/speech-t2a-http.md",
+      "contentSha256": "cb1f1b87a855a3295873d231cca207e2e565f0b7ffdd587acf921cd9cb31b1b4"
+    },
+    {
+      "id": "minimax-billing-20261226",
+      "url": "https://platform.minimax.cn/docs/pricing/overview.md",
+      "kind": "official-doc",
+      "scope": "国内按量价格表，按字符、图片和歌曲分项。语音每万计费字符 HD 3.50 元、Turbo 2 元。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.minimax.cn/docs/pricing/overview.md",
+      "contentSha256": "a3c45572fee4accfb7d24a0a919a30a498215c1f97195a6f7bc8a13aa1ef6f71"
+    },
+    {
+      "id": "minimax-voices-20261226",
+      "url": "https://platform.minimax.cn/docs/faq/system-voice-id.md",
+      "kind": "official-doc",
+      "scope": "原音色入口转至语音管理，默认普通话音色 female-shaonv 在公开系统列表中。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.minimax.cn/docs/guides/speech-voice-management.md#system-voice-list",
+      "contentSha256": "b7cd625b7f0dec6df435920cd7b80097b6b253f25f27dca10f539907a5907536"
+    },
+    {
+      "id": "minimax-availability-20261226",
+      "url": "https://platform.minimax.cn/docs/faq/models.md",
+      "kind": "official-doc",
+      "scope": "语音与图片精确型号，以及 2026-08-20 起音乐 API 对历史付费用户的限制。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.minimax.cn/docs/faq/models.md",
+      "contentSha256": "3b2f92a2be0c9d758acfcd5df2c399d5d1eb3debfbe80a5917a1de0ad2e80f04"
+    },
+    {
+      "id": "minimax-music-20261226",
+      "url": "https://platform.minimax.cn/docs/api-reference/music-generation.md",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/music-generation.md",
+      "kind": "official-doc",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "8a26666efc10d1573b66c3614f7b741af4e02f856790beddb66fbb1855182177",
+      "scope": "付费音乐模型的账号限制、提示词与歌词上限。"
+    },
+    {
+      "id": "minimax-video-20261226",
+      "url": "https://platform.minimax.cn/docs/api-reference/video-generation-t2v.md",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/video-generation-t2v.md",
+      "kind": "official-doc",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "8cd5db8ef7e6020b15d4e226c35fe434cdb263417423e847293296b731d65419",
+      "scope": "Hailuo 文生视频时长和分辨率的对应关系。"
+    },
+    {
+      "id": "minimax-i2v-20261226",
+      "url": "https://platform.minimax.cn/docs/api-reference/video-generation-i2v.md",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/video-generation-i2v.md",
+      "kind": "official-doc",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "a91bc090b661aba81d178d9a15a3207326813a89c94cfe2a8b0f564ab791cc8c",
+      "scope": "Hailuo 图生视频分辨率与时长的对应关系，02 额外支持 512P。"
     }
   ]
 }

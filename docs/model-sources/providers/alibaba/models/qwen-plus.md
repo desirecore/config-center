@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`qwen-plus`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录日期为 2026-10-03。本次仅复核下列字段，未实测账号。
+
+## 2026-12-26 复核
+
+总窗口 1000000，单次输出上限 32768。非思考与思考的输入上限分别为 997952、995904，思维链上限 81920。 [ali-qwen-plus-20261226](../SOURCES.md#ali-qwen-plus-20261226)
 
 ## 适用接入面
 
@@ -43,7 +47,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen-plus` | 1000000 / 32768 | 非计价主数据 | `id`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing), [bailian-qwen-plus-caps](../SOURCES.md#bailian-qwen-plus-caps), [bailian-function-calling](../SOURCES.md#bailian-function-calling) | partial | `a5fd883a10c7cb9e174dc802c0aac9fb050380ef064e235738cd6332e88f451d` |
+| `qwen-plus` | 1000000 / 32768 | 非计价主数据 | `id`→[ali-qwen-plus-20261226](../SOURCES.md#ali-qwen-plus-20261226)、`spec.contextWindow`→[ali-qwen-plus-20261226](../SOURCES.md#ali-qwen-plus-20261226)、`spec.maxOutputTokens`→[ali-qwen-plus-20261226](../SOURCES.md#ali-qwen-plus-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing), [bailian-qwen-plus-caps](../SOURCES.md#bailian-qwen-plus-caps), [bailian-function-calling](../SOURCES.md#bailian-function-calling)、[ali-qwen-plus-20261226](../SOURCES.md#ali-qwen-plus-20261226) | partial | `a5fd883a10c7cb9e174dc802c0aac9fb050380ef064e235738cd6332e88f451d` |
 
 - 2026-10-05 工具调用核对：`spec.capabilities` 增加 `tool_use`。百炼型号页模型能力表：华北 2（北京）Function Calling 支持，新加坡、法兰克福、弗吉尼亚、中国香港不支持；Function Calling 指南的支持清单列有 Qwen-Plus 系列。标签按北京地域记，其他地域接入不适用。依据：[bailian-qwen-plus-caps](../SOURCES.md#bailian-qwen-plus-caps)、[bailian-function-calling](../SOURCES.md#bailian-function-calling)。本次只核对工具调用一项，其余标签仍是本仓产品标签，核验状态不变。
 
@@ -60,7 +64,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

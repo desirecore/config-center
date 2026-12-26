@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`glm-5`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录日期为 2026-10-03。本次仅复核下列字段，未实测账号。
+
+## 2026-12-26 复核
+
+旧 Coding Plan 的专属上下文为 202752。套餐 FAQ 中的思维链长度不作为单次输出上限。 [ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226)
+
+Token Plan 团队版表列出该 ID 和推理模型、文本生成。个人版同名权限待核。套餐独立限额未从按量接口推定。 [ali-token-plan-team-overview-20261226](../SOURCES.md#ali-token-plan-team-overview-20261226)
 
 ## 适用接入面
 
@@ -43,7 +49,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5` | 202752 / 131072 | 套餐：未声明 / 未声明 | 待核实 | [qwen-models](../SOURCES.md#qwen-models) | pending | `66a69e048be7ea1eca4abca4d9e464d9afd690fd5e823a25d191c7214ae4405c` |
+| `glm-5` | 202752 / 131072 | 套餐：未声明 / 未声明 | `modelName`→[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226)、`contextWindow`→[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226) | partial | `66a69e048be7ea1eca4abca4d9e464d9afd690fd5e823a25d191c7214ae4405c` |
 
 ### compute/coding-plans/dashscope-token-plan.json
 
@@ -74,7 +80,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5` | 202752 / 131072 | 套餐：未声明 / 未声明 | 待核实 | [qwen-models](../SOURCES.md#qwen-models) | pending | `77d4a0be1359765ee70e1d19303dd4dbc2e925094890dd058630eee2dade5d54` |
+| `glm-5` | 202752 / 131072 | 套餐：未声明 / 未声明 | `modelName`→[ali-token-plan-team-overview-20261226](../SOURCES.md#ali-token-plan-team-overview-20261226)、`serviceType`→[ali-token-plan-team-overview-20261226](../SOURCES.md#ali-token-plan-team-overview-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-token-plan-team-overview-20261226](../SOURCES.md#ali-token-plan-team-overview-20261226) | partial | `77d4a0be1359765ee70e1d19303dd4dbc2e925094890dd058630eee2dade5d54` |
 
 ## 下次更新核查
 
@@ -89,7 +95,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

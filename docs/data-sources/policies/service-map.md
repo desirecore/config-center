@@ -2,7 +2,18 @@
 
 默认映射属于本仓产品策略，最新型号不自动替换旧默认。所有本地 providerId/modelName 必须实际存在；云端动态目录例外逐项记录。引用校验不代表新模型质量、成本、延迟或协议实测。
 
-当前保留 GPT-5.4 Mini/Nano、Sonnet 5 等默认；summary 于 2026-10-03 由 MiMo V2.5 调整为 MiMo V2.6 Flash。下一次调整前对所选接入做质量、成本、延迟、工具/多模态和失败回退比较，登记选择理由与测量日期；没有客户端实测证据时不改变默认。新增型号、退役、端点迁移后触发复查。逐模型官方事实继续使用 ../../model-sources/README.md 的分供应商来源。
+## 2026-12-26 语音合成迁移
+
+[OpenAI 公告](https://developers.openai.com/api/docs/deprecations#upcoming-deprecations)中两款 TTS 将于 2027-01-06 下线，替代型号需 Realtime 协议。现有适配器只接受 `tts-1`、`tts-1-hd` 并请求 `/audio/speech`。为保留逐字朗读能力，本批将默认 `tts` 切换为 [MiniMax Speech 2.8 Turbo](../../model-sources/providers/minimax/models/speech-2.8-turbo.md)。保留原厂在售的两款 OpenAI 语音预设供用户手动选择。
+
+- 使用 MiniMax 国内按量入口和独立凭据。新用户需要启用该入口并配置有效的 MiniMax Key。修改映射不启用提供方，不把 OpenAI 凭据转交给其他供应商。
+- 选择已支持普通话音色、单声道 24 kHz PCM 的适配器。国内按量 Turbo 每万计费字符 2 元，HD 为 3.5 元，均按汉字计两个字符。客户端默认音色为 `female-shaonv`。该选择依据接口兼容性及同平台成本，未做付费音质、延时或实际账单评测。
+- 在 v10.0.218 和 v10.0.225 标签上分别执行 25 个 MiniMax 模拟响应测试，覆盖请求、解码、限额、取消和失败。已模拟旧预设升级，未修改的映射跟随新默认，用户自选或旧快照缺失时保留当前选择。已自选旧型号的用户仍需在停服前切换。
+- 音乐生成沿用 `music-2.6` 以保留历史付费用户入口。[新账号无法开通](https://platform.minimax.cn/docs/faq/models.md)，预设明确提示该限制。暂未确认另一款同时具备新用户权限及客户端适配器的模型。
+
+其他服务保持原映射。新增型号、退役或端点变更后复查默认用途，比较质量、费用、延迟、协议和失败回退。供应商资料见[模型来源](../../model-sources/README.md)。
+
+## 历史决策
 
 调整记录（2026-10-03，summary）：`desirecore-cloud/mimo-v2.5` 已不在云端动态目录中（2026-09-30 客户端云端同步后模型列表不再包含该型号），客户端钉选落空后回退主查询模型，后台话题分析/摘要常被推理模型拖到超时。改指同系后继 `mimo-v2.6-flash`（model-specs/xiaomi.json：balanced 档，思考模式支持 off，可供辅助调用关闭思考）。本次为产品决策替换已下架型号，尚未做专门的质量、成本、延迟对比；后续以客户端审计中 callPurpose=matter-analysis / conversation-summary 的成功率与耗时复查。
 
@@ -11,7 +22,7 @@
 {
   "kind": "routing-policy",
   "config": "compute/service-map.json",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "status": "policy",
   "externalProviders": [
     {
@@ -45,8 +56,8 @@
       "providerId": "provider-openai-001"
     },
     "tts": {
-      "modelName": "tts-1",
-      "providerId": "provider-openai-001"
+      "modelName": "speech-2.8-turbo",
+      "providerId": "provider-minimax-001"
     },
     "asr": {
       "modelName": "whisper-large-v3",

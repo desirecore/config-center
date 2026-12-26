@@ -10,6 +10,10 @@
 - [compute/providers/volcengine.json](../access/providers--volcengine.md)
 - [compute/model-specs/volcengine.json](../access/model-specs--volcengine.md)
 
+## 2026-12-26 批次 150 复核
+
+按量渠道的日期快照 deepseek-r1-250528 于 5 月 11 日 下线。原公告对应具体版本，尚未确认本配置短名的实际映射、当前可用性或计价，保留 pending。[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -45,7 +49,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-r1` | 128000 / 65536 | CNY：4 / 16 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `0bd20f829484a6bd4b3fa03c566ed4866c498607dab6824375a23830abebc3bb` |
+| `deepseek-r1` | 128000 / 65536 | CNY：4 / 16 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `0bd20f829484a6bd4b3fa03c566ed4866c498607dab6824375a23830abebc3bb` |
 
 ### compute/model-specs/volcengine.json
 
@@ -78,7 +82,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-r1` | 128000 / 65536 | 非计价主数据 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `4fbfe540953f4dd270e4d915057560a1a54396ab2d2ac34166b35d5ec39e3a50` |
+| `deepseek-r1` | 128000 / 65536 | 非计价主数据 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `4fbfe540953f4dd270e4d915057560a1a54396ab2d2ac34166b35d5ec39e3a50` |
 
 ## 下次更新核查
 
@@ -93,7 +97,7 @@
 {
   "formatVersion": 1,
   "supplier": "volcengine",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

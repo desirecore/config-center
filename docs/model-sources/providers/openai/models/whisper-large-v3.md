@@ -7,7 +7,7 @@
 
 ## 接入合同与核验边界
 
-官方仓库 [whisper](../SOURCES.md#whisper) 的 README 列出 `large-v3`，没有 `whisper-large-v3` 这个模型 ID，也不提供 HTTP 服务。这个 ID 是本地部署服务常用的命名，因此两行都保持 pending。
+官方仓库 [whisper](../SOURCES.md#whisper) 的 README 列出 `large-v3`，没有 `whisper-large-v3` 这个模型 ID，也不提供 HTTP 服务。这个 ID 是本地部署服务常用的命名，因此当时两行都保持 pending。
 
 `extra.speech` 是本仓适配选择：要求本地服务暴露与 OpenAI 兼容的 `/v1/audio/transcriptions`。规格只描述这个开放权重型号，不继承云端 `whisper-1` 的接口、额度和停服日。Provider 声明 `credentialMode: none`，本地服务无需密钥。
 
@@ -15,6 +15,10 @@
 
 - [compute/providers/local-whisper.json](../access/providers--local-whisper.md)
 - [compute/model-specs/openai.json](../access/model-specs--openai.md)
+
+## 2026-12-26 默认用途复核
+
+[原厂权重卡](../SOURCES.md#whisper-weights-20261226) 确认仓库名为 `openai/whisper-large-v3`，支持多语言识别。共享规格沿用权重名称。仅核对本地入口对应模型的识别能力，HTTP 服务、实际部署的模型名和认证策略由部署方决定，未宣称已验证。
 
 ## 字段级来源记录
 
@@ -35,7 +39,19 @@
   "capabilities": [
     "asr",
     "multilingual"
-  ]
+  ],
+  "description": "本地部署的 Whisper 大模型",
+  "extra": {
+    "maxAudioLength": 7200,
+    "supportedInputFormats": [
+      "wav",
+      "mp3",
+      "flac",
+      "ogg",
+      "webm"
+    ],
+    "streamingSupported": true
+  }
 }
 ```
 <!-- source-details:end -->
@@ -44,7 +60,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `whisper-large-v3` | 未声明 / 未声明 | USD：未声明 / 未声明 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `f70d5b2a9f32872c27eb812a004a8d7f273b3bfaa466a907fd71ba824b2a4722` |
+| `whisper-large-v3` | 未声明 / 未声明 | USD：未声明 / 未声明 | `capabilities`→[whisper-weights-20261226](../SOURCES.md#whisper-weights-20261226) | [whisper-weights-20261226](../SOURCES.md#whisper-weights-20261226)、[openai-models](../SOURCES.md#openai-models) | partial | `f70d5b2a9f32872c27eb812a004a8d7f273b3bfaa466a907fd71ba824b2a4722` |
 
 ### compute/model-specs/openai.json
 
@@ -93,7 +109,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `whisper-large-v3` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [whisper](../SOURCES.md#whisper) | pending | `2f1ad1b4c9ece4b077b92ba396cfa6b63eff648b82c2d69d4b68826e8840df42` |
+| `whisper-large-v3` | 未声明 / 未声明 | 非计价主数据 | `id`→[whisper-weights-20261226](../SOURCES.md#whisper-weights-20261226)、`spec.capabilities`→[whisper-weights-20261226](../SOURCES.md#whisper-weights-20261226) | [whisper-weights-20261226](../SOURCES.md#whisper-weights-20261226)、[whisper](../SOURCES.md#whisper) | partial | `2f1ad1b4c9ece4b077b92ba396cfa6b63eff648b82c2d69d4b68826e8840df42` |
 
 ## 下次更新核查
 
@@ -108,7 +124,7 @@
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-11-01",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`gpt-6-luna`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 首次记录于 2026-10-03，迁移时未提高核验状态。2026-12-26 的复核仅覆盖下列字段。
+
+## 2026-12-26 批次 150 核查
+
+原厂 API 窗口 1050000，最大输出 128000。Standard 基础价每百万 token 输入 0.1 美元、输出 0.5 美元、缓存读 0.01 美元。本次核对不涉及订阅、批处理或特殊服务档位。[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)
 
 ## 适用接入面
 
@@ -97,7 +101,8 @@
     "defaultEffort": "medium"
   },
   "extra.cachedInputPrice": 0.01,
-  "extra.pricingNotes": "Prices are per 1M tokens. Above 272K input tokens, input and cache rates are 2x and output rates are 1.5x for the full request. Chat Completions function calling requires reasoning_effort=none."
+  "extra.pricingNotes": "Prices are per 1M tokens. Above 272K input tokens, input and cache rates are 2x and output rates are 1.5x for the full request. Chat Completions function calling requires reasoning_effort=none.",
+  "description": "面向明确任务和高吞吐场景的 GPT-6 轻量模型；1.05M 上下文"
 }
 ```
 <!-- source-details:end -->
@@ -106,7 +111,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6-luna` | 1050000 / 128000 | USD：0.1 / 0.5 | `modelName`→[openai-models](../SOURCES.md#openai-models) | [openai-models](../SOURCES.md#openai-models) | partial | `8db050e3af15294084918d9670b57b3d03b8dc34833b2111dab588096e65b212` |
+| `gpt-6-luna` | 1050000 / 128000 | USD：0.1 / 0.5 | `modelName`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`contextWindow`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`maxOutputTokens`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`inputPrice`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`outputPrice`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`extra.cachedInputPrice`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150) | partial | `8db050e3af15294084918d9670b57b3d03b8dc34833b2111dab588096e65b212` |
 
 ### compute/model-specs/openai.json
 
@@ -155,7 +160,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6-luna` | 1050000 / 128000 | 非计价主数据 | `id`→[openai-models](../SOURCES.md#openai-models) | [openai-models](../SOURCES.md#openai-models) | partial | `b8ce7f595090e2796e58aa69420c878b072d8b104f8efe5c61a08623ebca7452` |
+| `gpt-6-luna` | 1050000 / 128000 | 非计价主数据 | `id`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`spec.contextWindow`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`spec.maxOutputTokens`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`spec.supportsReasoning`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150) | partial | `b8ce7f595090e2796e58aa69420c878b072d8b104f8efe5c61a08623ebca7452` |
 
 ## 下次更新核查
 
@@ -170,7 +175,7 @@
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

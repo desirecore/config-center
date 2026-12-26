@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`wan2.6-t2i`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录日期为 2026-10-03。本次仅复核下列字段，未实测账号。
+
+## 2026-12-26 复核
+
+百炼按量 API 公告列入 2027-03-01 计划下线名单，2026-12-30 停止新购，时间以实际变更为准。此处仅记录预告，不延伸到套餐。 [ali-model-depreciation-20261226](../SOURCES.md#ali-model-depreciation-20261226)
+
+图像生成模型，北京按量原价每张 0.2 元。未核对所有可选尺寸、任务路径和账号权限。 [ali-wan2-6-t2i-20261226](../SOURCES.md#ali-wan2-6-t2i-20261226)
 
 ## 适用接入面
 
@@ -38,7 +44,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `wan2.6-t2i` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `7577a780a5fb3482eddafc898f7efa22149d81b3ad32a54724c3fc72db6f915f` |
+| `wan2.6-t2i` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[ali-wan2-6-t2i-20261226](../SOURCES.md#ali-wan2-6-t2i-20261226)、`serviceType`→[ali-wan2-6-t2i-20261226](../SOURCES.md#ali-wan2-6-t2i-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-wan2-6-t2i-20261226](../SOURCES.md#ali-wan2-6-t2i-20261226) | partial | `7577a780a5fb3482eddafc898f7efa22149d81b3ad32a54724c3fc72db6f915f` |
 
 ### compute/model-specs/qwen.json
 
@@ -64,7 +70,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `wan2.6-t2i` | 未声明 / 未声明 | 非计价主数据 | `id`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `f613777952baeacb59e495a54205e726d6700bf3b34844cc8fdcf535a8737c25` |
+| `wan2.6-t2i` | 未声明 / 未声明 | 非计价主数据 | `id`→[ali-wan2-6-t2i-20261226](../SOURCES.md#ali-wan2-6-t2i-20261226)、`spec.serviceType`→[ali-wan2-6-t2i-20261226](../SOURCES.md#ali-wan2-6-t2i-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-wan2-6-t2i-20261226](../SOURCES.md#ali-wan2-6-t2i-20261226) | partial | `f613777952baeacb59e495a54205e726d6700bf3b34844cc8fdcf535a8737c25` |
 
 ## 下次更新核查
 
@@ -79,7 +85,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

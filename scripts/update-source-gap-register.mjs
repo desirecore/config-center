@@ -27,6 +27,9 @@ export function missingFactFields(row, proofs) {
 function emptyCounts() { return Object.fromEntries(Object.keys(titles).map(key => [key, 0])) }
 export function renderRegister(root = ROOT) {
   const pages = new Map(), total = emptyCounts(), supplierStats = []
+  const routes = JSON.parse(readFileSync(join(root, 'compute/service-map.json'), 'utf8'))
+  const defaults = []
+  const accessCounts = emptyCounts()
   const link = (from, to) => relative(dirname(from), to).split('\\').join('/')
   const rowLink = (file, target, title) => `[${title}](${link(file, target)})`
   for (const supplier of readdirSync(join(root, 'docs/model-sources/providers')).sort()) {
@@ -41,7 +44,14 @@ export function renderRegister(root = ROOT) {
       for (const record of parseSourcePage(text).records) {
         const config = JSON.parse(readFileSync(join(root, record.config), 'utf8'))
         const row = (config.models ?? config.specs).find(item => (item.modelName ?? item.id) === record.id)
-        records.push({ ...record, modelDoc, gap: classifyGap(record, sources), missingFields: missingFactFields(row, record.fieldSources) })
+        if (!row) throw new Error(`${modelDoc}: 配置中缺少 ${record.config}#${record.id}`)
+        const entry = { ...record, modelDoc, gap: classifyGap(record, sources), missingFields: missingFactFields(row, record.fieldSources) }
+        records.push(entry)
+        if (config.models) {
+          accessCounts[entry.gap]++
+          const services = Object.keys(routes).filter(key => routes[key].providerId === config.id && routes[key].modelName === record.id)
+          if (services.length) defaults.push({ ...entry, services })
+        }
       }
     }
     const counts = emptyCounts()
@@ -71,6 +81,16 @@ export function renderRegister(root = ROOT) {
   index += '供应商官网入口均已登记；“没有找到供应商官网”目前没有已登记案例。能明确单列的是官网入口读取失败/页面壳、未取得型号专属规格或身份揭示证据，以及缺少字段级证明。不能把这些情况混为“没有官网”。\n\n'
   for (const [key, title] of Object.entries(titles)) index += `- ${title}：**${total[key]} 条**。\n`
   index += `\n总计 ${sum} 条：前四类需要补证；partial 类逐条列出已有数据中尚未登记证明的关键字段，不能全部当作数据已核；historical 另列。\n\n`
+  const weak = counts => counts.missing + counts.blocked + counts.pending + counts.idOnly
+  index += `其中 ${weak(total)} 条尚无 ID 以外的参数证明，涉及 ${weak(accessCounts)} 条接入和 ${weak(total) - weak(accessCounts)} 条共享规格。仅凭缺证不能认定参数错误。\n\n`
+  index += '## 默认用途优先复核\n\n仅统计本地预设。多个用途共用同一接入时合并一行，云端动态入口见[默认映射说明](../data-sources/policies/service-map.md)。空缺项以字段清单为限，账号可用性需另验。\n\n'
+  index += '| 默认用途 | 模型 | 证据状态 | 待核字段 |\n| --- | --- | --- | --- |\n'
+  for (const item of defaults) {
+    const ref = rowLink('docs/source-gaps/README.md', item.modelDoc, item.id)
+    const missing = item.missingFields.map(key => '`' + key + '`').join('、') || '—'
+    index += `| ${item.services.join('、')} | ${ref} | ${item.gap} | ${missing} |\n`
+  }
+  index += '\n## 各供应商清单\n\n'
   index += '| 供应商清单 | 未登记入口 | 入口不可读 | 无字段证明 | 仅 ID | 参数部分已核 | 历史 |\n| --- | --- | --- | --- | --- | --- | --- |\n'
   for (const { supplier, counts } of supplierStats) index += `| [${supplier}](providers/${supplier}.md) | ${Object.keys(titles).map(key => counts[key]).join(' | ')} |\n`
   const recheckRoot = join(root, 'docs/source-rechecks');

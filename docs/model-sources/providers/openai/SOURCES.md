@@ -305,6 +305,138 @@ Work/Codex 独立记录：Sol 默认上下文 500000，Astra 默认 272000；官
 
 [官方文档](https://developers.openai.com/api/docs/deprecations.md)。API 已停服表与未来计划分列。tts-1、tts-1-hd 的 2027-01-06 及 GPT-4.1、GPT-4o 系列的 2027-01-14 仍是未来日期，本轮保留。
 
+## 批次 150 增量核查
+
+2026-12-26 按原厂单模型页复核下列字段，均成功取得正文。对照 [OpenAI 停服表](#openai-deprecations-20261226) 移出 2026-10-23 已停服的三条原厂预置。十条原厂预置记录未来停服日期，保留现有可用性。语音按字符或分钟计费，文本按百万 token 计费。订阅、聚合及账号可用性另行核对。
+
+### openai-gpt-4-1-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/gpt-4.1.md)。`gpt-4.1` 原厂型号、窗口、输出限制及每百万 token 的标准费率。
+
+### openai-gpt-4-1-mini-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/gpt-4.1-mini.md)。`gpt-4.1-mini` 原厂型号、窗口、输出限制及每百万 token 的标准费率。
+
+### openai-gpt-4o-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/gpt-4o.md)。`gpt-4o` 原厂型号、窗口、输出限制及每百万 token 的标准费率。
+
+### openai-gpt-4o-mini-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/gpt-4o-mini.md)。`gpt-4o-mini` 原厂型号、窗口、输出限制及每百万 token 的标准费率。
+
+### openai-gpt-5-1-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/gpt-5.1.md)。`gpt-5.1` 原厂型号、窗口、输出限制及每百万 token 的标准费率。同时核对原厂支持的推理档位与端点。
+
+### openai-gpt-5-2-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/gpt-5.2.md)。`gpt-5.2` 原厂型号、窗口、输出限制及每百万 token 的标准费率。同时核对原厂支持的推理档位与端点。
+
+### openai-gpt-5-2-pro-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/gpt-5.2-pro.md)。`gpt-5.2-pro` 原厂型号、窗口、输出限制及每百万 token 的标准费率。同时核对原厂支持的推理档位与端点。
+
+### openai-gpt-5-4-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/gpt-5.4.md)。`gpt-5.4` 原厂型号、窗口、输出限制及每百万 token 的标准费率。
+
+### openai-gpt-5-4-pro-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/gpt-5.4-pro.md)。`gpt-5.4-pro` 原厂型号、窗口、输出限制及每百万 token 的标准费率。
+
+### openai-gpt-5-4-mini-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/gpt-5.4-mini.md)。`gpt-5.4-mini` 原厂型号、窗口、输出限制及每百万 token 的标准费率。
+
+### openai-gpt-5-4-nano-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/gpt-5.4-nano.md)。`gpt-5.4-nano` 原厂型号、窗口、输出限制及每百万 token 的标准费率。
+
+### openai-gpt-5-5-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/gpt-5.5.md)。`gpt-5.5` 原厂型号、窗口、输出限制及每百万 token 的标准费率。
+
+### openai-gpt-5-5-pro-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/gpt-5.5-pro.md)。`gpt-5.5-pro` 原厂型号、窗口、输出限制及每百万 token 的标准费率。
+
+### openai-gpt-6-sol-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/gpt-6-sol.md)。`gpt-6-sol` 原厂型号、窗口、输出限制及每百万 token 的标准费率。
+
+### openai-gpt-6-luna-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/gpt-6-luna.md)。`gpt-6-luna` 原厂型号、窗口、输出限制及每百万 token 的标准费率。
+
+### openai-gpt-6-astra-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/gpt-6-astra.md)。`gpt-6-astra` 原厂型号、窗口、输出限制及每百万 token 的标准费率。
+
+### openai-gpt-6-1-sol-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/gpt-6.1-sol.md)。`gpt-6.1-sol` 原厂型号、窗口、输出限制及每百万 token 的标准费率。
+
+### openai-gpt-6-1-terra-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/gpt-6.1-terra.md)。`gpt-6.1-terra` 原厂型号、窗口、输出限制及每百万 token 的标准费率。
+
+### openai-text-embedding-3-small-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/text-embedding-3-small.md)。`text-embedding-3-small` 的原厂 Embeddings 接口、模型 ID 和每百万输入 token 费率。
+
+### openai-text-embedding-3-large-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/text-embedding-3-large.md)。`text-embedding-3-large` 的原厂 Embeddings 接口、模型 ID 和每百万输入 token 费率。
+
+### openai-gpt-image-2-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/gpt-image-2.md)。GPT Image 2 原厂模型 ID、图像输入输出能力和弃用状态。
+
+### openai-tts-1-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/tts-1.md)。`tts-1` 的 Speech 接口、弃用状态和每百万输入字符 15 美元的费率。
+
+### openai-tts-1-hd-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/tts-1-hd.md)。`tts-1-hd` 的 Speech 接口、弃用状态和每百万输入字符 30 美元的费率。
+
+### openai-whisper-1-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/whisper-1.md)。Whisper 录音转写的公开模型 ID、弃用状态和每分钟 0.006 美元的价格。
+
+### openai-gpt-4-1-nano-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/gpt-4.1-nano.md)。`gpt-4.1-nano` 与日期快照的停服状态、原窗口和最大输出。
+
+### openai-o3-mini-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/o3-mini.md)。`o3-mini` 与日期快照的停服状态、原窗口和最大输出。
+
+### openai-o4-mini-v150
+
+[官方文档](https://developers.openai.com/api/docs/models/o4-mini.md)。`o4-mini` 与日期快照的停服状态、原窗口和最大输出。
+
+### openai-speech-migration-v150
+
+[官方文档](https://developers.openai.com/api/docs/guides/text-to-speech.md)。2027-01-06 停服及迁移到 Realtime API 的流程，实时语音型号无法在 Speech 端点直接调用。
+
+## 批次 150 默认用途复核
+
+实时会话与文件转写的接口和计量方式不同。仅核对厂商资料，未将 Realtime 接入注册为普通 TTS。
+
+### whisper-weights-20261226
+
+[官方正文](https://huggingface.co/openai/whisper-large-v3) · 2026-12-26。OpenAI 公开的 Whisper Large V3 权重与多语言语音识别。部署接口独立配置。
+
+### realtime-21-20261226
+
+[官方正文](https://developers.openai.com/api/docs/models/gpt-realtime-2.1.md) · 2026-12-26。Realtime 2.1 的输入输出模态、上下文、输出上限以及文本、图像和音频价格。
+
+### realtime-21-mini-20261226
+
+[官方正文](https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini.md) · 2026-12-26。Realtime 2.1 mini 的独立限额和分模态计价。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -791,14 +923,318 @@ Work/Codex 独立记录：Sol 默认上下文 500000，Astra 默认 272000；官
       "checkedAt": "2026-12-26",
       "contentSha256": "d9477b42ab042273cd0858d244334b8bbff9ad12f014c39b851a16bd45346573",
       "resolvedUrl": "https://developers.openai.com/api/docs/deprecations.md"
+    },
+    {
+      "id": "openai-gpt-4-1-v150",
+      "url": "https://developers.openai.com/api/docs/models/gpt-4.1.md",
+      "kind": "official-doc",
+      "scope": "`gpt-4.1` 原厂型号、窗口、输出限制及每百万 token 的标准费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "1f4c84d1375134d60524b689c58d67f326c660b0f3ab35fde8a36f42f0b6d87c",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-4.1.md"
+    },
+    {
+      "id": "openai-gpt-4-1-mini-v150",
+      "url": "https://developers.openai.com/api/docs/models/gpt-4.1-mini.md",
+      "kind": "official-doc",
+      "scope": "`gpt-4.1-mini` 原厂型号、窗口、输出限制及每百万 token 的标准费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "e6d83a044f56069b12357eeded3e828cc1ce199ce49d085a36ef9aca6ac79299",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-4.1-mini.md"
+    },
+    {
+      "id": "openai-gpt-4o-v150",
+      "url": "https://developers.openai.com/api/docs/models/gpt-4o.md",
+      "kind": "official-doc",
+      "scope": "`gpt-4o` 原厂型号、窗口、输出限制及每百万 token 的标准费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "4f8cb637f5daf531213cb3b7533ed64326ca9b89eae1ae0a1556b20f97ca080f",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-4o.md"
+    },
+    {
+      "id": "openai-gpt-4o-mini-v150",
+      "url": "https://developers.openai.com/api/docs/models/gpt-4o-mini.md",
+      "kind": "official-doc",
+      "scope": "`gpt-4o-mini` 原厂型号、窗口、输出限制及每百万 token 的标准费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "f47a879d27125461710181b4af33ff3755fc1113780ab4862efe0cb972222808",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-4o-mini.md"
+    },
+    {
+      "id": "openai-gpt-5-1-v150",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5.1.md",
+      "kind": "official-doc",
+      "scope": "`gpt-5.1` 原厂型号、窗口、输出限制及每百万 token 的标准费率。同时核对原厂支持的推理档位与端点。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "ae3b6b9f838f3facb3cf55e8dccf8dfebd3b0cbca6086fc9ea3c8d427ec1588b",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5.1.md"
+    },
+    {
+      "id": "openai-gpt-5-2-v150",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5.2.md",
+      "kind": "official-doc",
+      "scope": "`gpt-5.2` 原厂型号、窗口、输出限制及每百万 token 的标准费率。同时核对原厂支持的推理档位与端点。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "bd3f043557df283f937ae230f76db1aaf2cf6bb7fd1c5235ea5e726997fd4270",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5.2.md"
+    },
+    {
+      "id": "openai-gpt-5-2-pro-v150",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5.2-pro.md",
+      "kind": "official-doc",
+      "scope": "`gpt-5.2-pro` 原厂型号、窗口、输出限制及每百万 token 的标准费率。同时核对原厂支持的推理档位与端点。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "22650ac81c0621c2fe3f8b9aff49e905275001b48be6145e3d068a786bf19339",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5.2-pro.md"
+    },
+    {
+      "id": "openai-gpt-5-4-v150",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5.4.md",
+      "kind": "official-doc",
+      "scope": "`gpt-5.4` 原厂型号、窗口、输出限制及每百万 token 的标准费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "a80a314220696f48201cefd34839abf04d275f579bf78fe531b50f888e066b0d",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5.4.md"
+    },
+    {
+      "id": "openai-gpt-5-4-pro-v150",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5.4-pro.md",
+      "kind": "official-doc",
+      "scope": "`gpt-5.4-pro` 原厂型号、窗口、输出限制及每百万 token 的标准费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "cac68dc26c4a0d6ae27c036b891a94ea14f665f2f36cab723751deb894cfb0ac",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5.4-pro.md"
+    },
+    {
+      "id": "openai-gpt-5-4-mini-v150",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5.4-mini.md",
+      "kind": "official-doc",
+      "scope": "`gpt-5.4-mini` 原厂型号、窗口、输出限制及每百万 token 的标准费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "c63957463b8a9e5499d3e48bff4dd60f7bc91caf07b7ca75b4854806ce45439b",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5.4-mini.md"
+    },
+    {
+      "id": "openai-gpt-5-4-nano-v150",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5.4-nano.md",
+      "kind": "official-doc",
+      "scope": "`gpt-5.4-nano` 原厂型号、窗口、输出限制及每百万 token 的标准费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "1478dfb0485afb54037906e3d96b3e83f2623f72e2e48e598ccfc63e7ab86697",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5.4-nano.md"
+    },
+    {
+      "id": "openai-gpt-5-5-v150",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5.5.md",
+      "kind": "official-doc",
+      "scope": "`gpt-5.5` 原厂型号、窗口、输出限制及每百万 token 的标准费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "7c71cbe86ce883129128daf640cad6063043fbecc10c29506393f9d0b6f0351f",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5.5.md"
+    },
+    {
+      "id": "openai-gpt-5-5-pro-v150",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5.5-pro.md",
+      "kind": "official-doc",
+      "scope": "`gpt-5.5-pro` 原厂型号、窗口、输出限制及每百万 token 的标准费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "96fd21404c38f99f5be5dd11bc817ccf2eb5df3105013e37c3eb7a38b5f89fea",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5.5-pro.md"
+    },
+    {
+      "id": "openai-gpt-6-sol-v150",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6-sol.md",
+      "kind": "official-doc",
+      "scope": "`gpt-6-sol` 原厂型号、窗口、输出限制及每百万 token 的标准费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "ba1dfacd4d5a2725cceb6aa7ef5b353b5fdc6bc54194c793f274e39476a2d21d",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-6-sol.md"
+    },
+    {
+      "id": "openai-gpt-6-luna-v150",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6-luna.md",
+      "kind": "official-doc",
+      "scope": "`gpt-6-luna` 原厂型号、窗口、输出限制及每百万 token 的标准费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "d9ca7ed2544fb392016a6527e404ccf1148c593ef79d91511665164e6c48cde8",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-6-luna.md"
+    },
+    {
+      "id": "openai-gpt-6-astra-v150",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6-astra.md",
+      "kind": "official-doc",
+      "scope": "`gpt-6-astra` 原厂型号、窗口、输出限制及每百万 token 的标准费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "00102d1e23258124cc870f5215d85335c54b5f62ce90f26d9c2d598489f9bac3",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-6-astra.md"
+    },
+    {
+      "id": "openai-gpt-6-1-sol-v150",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.1-sol.md",
+      "kind": "official-doc",
+      "scope": "`gpt-6.1-sol` 原厂型号、窗口、输出限制及每百万 token 的标准费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "2e2fc3ea4d5f7d5cb89ebf93e5445275d43d97db5aceecf8cf0d0c5cd52342f3",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-6.1-sol.md"
+    },
+    {
+      "id": "openai-gpt-6-1-terra-v150",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra.md",
+      "kind": "official-doc",
+      "scope": "`gpt-6.1-terra` 原厂型号、窗口、输出限制及每百万 token 的标准费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "3eb28c6585b046ab96d4349f2bd828ed0e2caf050417f450bcd8d0c0f1935ad0",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-6.1-terra.md"
+    },
+    {
+      "id": "openai-text-embedding-3-small-v150",
+      "url": "https://developers.openai.com/api/docs/models/text-embedding-3-small.md",
+      "kind": "official-doc",
+      "scope": "`text-embedding-3-small` 的原厂 Embeddings 接口、模型 ID 和每百万输入 token 费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "3e3021a2eb258ef3c5ec22ec870cb0448699ebd725637030400afe6efe343fa3",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/text-embedding-3-small.md"
+    },
+    {
+      "id": "openai-text-embedding-3-large-v150",
+      "url": "https://developers.openai.com/api/docs/models/text-embedding-3-large.md",
+      "kind": "official-doc",
+      "scope": "`text-embedding-3-large` 的原厂 Embeddings 接口、模型 ID 和每百万输入 token 费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "09518321037d8f0dbf49eb8759350fb43ec28f431a807aa47e8da9ef432e8292",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/text-embedding-3-large.md"
+    },
+    {
+      "id": "openai-gpt-image-2-v150",
+      "url": "https://developers.openai.com/api/docs/models/gpt-image-2.md",
+      "kind": "official-doc",
+      "scope": "GPT Image 2 原厂模型 ID、图像输入输出能力和弃用状态。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "743d5da01fce32c5890c693ac54828e6a36115f71c73cbe0d0fd12034efe2da4",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-image-2.md"
+    },
+    {
+      "id": "openai-tts-1-v150",
+      "url": "https://developers.openai.com/api/docs/models/tts-1.md",
+      "kind": "official-doc",
+      "scope": "`tts-1` 的 Speech 接口、弃用状态和每百万输入字符 15 美元的费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "3a404adf080f56e893312298125dea8edfe9446c8f98e6795cda6ebe5a360e2f",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/tts-1.md"
+    },
+    {
+      "id": "openai-tts-1-hd-v150",
+      "url": "https://developers.openai.com/api/docs/models/tts-1-hd.md",
+      "kind": "official-doc",
+      "scope": "`tts-1-hd` 的 Speech 接口、弃用状态和每百万输入字符 30 美元的费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "3c886318281b4a9a4811ee880c33f799b6ec9945646a28b708f2a455cecdf069",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/tts-1-hd.md"
+    },
+    {
+      "id": "openai-whisper-1-v150",
+      "url": "https://developers.openai.com/api/docs/models/whisper-1.md",
+      "kind": "official-doc",
+      "scope": "Whisper 录音转写的公开模型 ID、弃用状态和每分钟 0.006 美元的价格。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "4c9550c82ce7b7ac67ed804567ad6b5cf2ce74829bafdd08e717a4d1830a063c",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/whisper-1.md"
+    },
+    {
+      "id": "openai-gpt-4-1-nano-v150",
+      "url": "https://developers.openai.com/api/docs/models/gpt-4.1-nano.md",
+      "kind": "official-doc",
+      "scope": "`gpt-4.1-nano` 与日期快照的停服状态、原窗口和最大输出。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "e002dd668063663d0de96c98d70ea3cc8695e38bc2047d4aa8e5fd17eb7a8ddb",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-4.1-nano.md"
+    },
+    {
+      "id": "openai-o3-mini-v150",
+      "url": "https://developers.openai.com/api/docs/models/o3-mini.md",
+      "kind": "official-doc",
+      "scope": "`o3-mini` 与日期快照的停服状态、原窗口和最大输出。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "424eb719b5015dafed031b83f3001aa927ff603f8ca7c9b83be80d0ed24c491b",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/o3-mini.md"
+    },
+    {
+      "id": "openai-o4-mini-v150",
+      "url": "https://developers.openai.com/api/docs/models/o4-mini.md",
+      "kind": "official-doc",
+      "scope": "`o4-mini` 与日期快照的停服状态、原窗口和最大输出。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "3cfa6e56dfc53e163157a39bec403f2ae243b71f900168551e489e3c5167079e",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/o4-mini.md"
+    },
+    {
+      "id": "openai-speech-migration-v150",
+      "url": "https://developers.openai.com/api/docs/guides/text-to-speech.md",
+      "kind": "official-doc",
+      "scope": "2027-01-06 停服及迁移到 Realtime API 的流程，实时语音型号无法在 Speech 端点直接调用。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "3d11e5a76d96906d1d3aedf78aad72f87e8b3ca5d079ccfa32c6403097b3e775",
+      "resolvedUrl": "https://developers.openai.com/api/docs/guides/text-to-speech.md"
+    },
+    {
+      "id": "whisper-weights-20261226",
+      "url": "https://huggingface.co/openai/whisper-large-v3",
+      "resolvedUrl": "https://huggingface.co/openai/whisper-large-v3",
+      "kind": "official-repository",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "1ae2f54ebe60fafb4764435e1fc6448da90bf6ae8a99c27ce255d163cca97c67",
+      "scope": "OpenAI 公开的 Whisper Large V3 权重与多语言语音识别。部署接口独立配置。"
+    },
+    {
+      "id": "realtime-21-20261226",
+      "url": "https://developers.openai.com/api/docs/models/gpt-realtime-2.1.md",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-realtime-2.1.md",
+      "kind": "official-doc",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "5e5ebd80ddabddebf048fe2aa901f68081b3233399ba5e2991a5d2e275c4e2dc",
+      "scope": "Realtime 2.1 的输入输出模态、上下文、输出上限以及文本、图像和音频价格。"
+    },
+    {
+      "id": "realtime-21-mini-20261226",
+      "url": "https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini.md",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini.md",
+      "kind": "official-doc",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "92b9a00bd0ce2397d15b8be5a9caabf701b0889b24df3c119afdf522a0868998",
+      "scope": "Realtime 2.1 mini 的独立限额和分模态计价。"
     }
   ]
 }
 ```
 <!-- source-metadata:end -->
-
-## 本轮增量核验与临时模型边界
-
-2026-10-03 逐一读取 GPT-5.5、5.5 Pro、5.4、5.4 Pro、5.4 Mini/Nano 明文规格页。已核字段见各单模型记录；这不能证明 Codex 订阅的参数或可用性。Mini/Nano 的总窗口 400000 与最大输入 272000 是两个不同限制，当前 schema 未声明独立最大输入字段，先记录此边界，不把 400000 宣称为可发送的输入上限。
-
-GPT-Reserve 的官方模型页本次无法读取，官方模型搜索没有取得参数证据。保留既有手动配置和假定参数供明确选择，不删除用户先前要求的模型；共享规格将 eligibleForAgent 设为 false，正式规格取得前不参与 Agent 自动选型。1050000 共享假定窗口与 Codex 272000 接入限制仍分别待核，不能互相作为证据。

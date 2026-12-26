@@ -5,6 +5,10 @@
 - 精确模型 ID：`gpt-5.4-mini`。
 - 核验日期：2026-10-03；本轮增量核验下列字段；未列字段及其他接入面的状态保持独立。
 
+## 2026-12-26 批次 150 核查
+
+原厂 API 窗口 400000，最大输出 128000。Standard 每百万 token 输入 0.75 美元、输出 4.5 美元、缓存读 0.075 美元。本次核对不涉及订阅、批处理或特殊服务档位。[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150)
+
 ## 适用接入面
 
 - [ChatGPT 登录的 Codex（已退役）](../access/providers--openai-codex.md)
@@ -76,7 +80,8 @@ OpenAI 已于 2026-08-31 停止通过 ChatGPT 登录的 Codex 提供此模型。
       "high",
       "xhigh"
     ]
-  }
+  },
+  "description": "OpenAI GPT-5.4 Mini，低延迟高性价比模型，400K 上下文，128K 最大输出"
 }
 ```
 <!-- source-details:end -->
@@ -85,7 +90,7 @@ OpenAI 已于 2026-08-31 停止通过 ChatGPT 登录的 Codex 提供此模型。
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5.4-mini` | 400000 / 128000 | USD：0.75 / 4.5 | `modelName`→[gpt-5-4-mini-api](../SOURCES.md#gpt-5-4-mini-api)；`contextWindow`→[gpt-5-4-mini-api](../SOURCES.md#gpt-5-4-mini-api)；`maxOutputTokens`→[gpt-5-4-mini-api](../SOURCES.md#gpt-5-4-mini-api)；`inputPrice`→[gpt-5-4-mini-api](../SOURCES.md#gpt-5-4-mini-api)；`outputPrice`→[gpt-5-4-mini-api](../SOURCES.md#gpt-5-4-mini-api)；`extra.reasoning.supportedEfforts`→[gpt-5-4-mini-api](../SOURCES.md#gpt-5-4-mini-api)；`extra.cachedInputPrice`→[gpt-5-4-mini-api](../SOURCES.md#gpt-5-4-mini-api) | [gpt-5-4-mini-api](../SOURCES.md#gpt-5-4-mini-api) | partial | `c7a1b65adcb143f3980e74c7c506c828863cad4b381f3273c8436b9c8cf79ca3` |
+| `gpt-5.4-mini` | 400000 / 128000 | USD：0.75 / 4.5 | `modelName`→[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150)、`contextWindow`→[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150)、`maxOutputTokens`→[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150)、`inputPrice`→[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150)、`outputPrice`→[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150)、`extra.reasoning.supportedEfforts`→[gpt-5-4-mini-api](../SOURCES.md#gpt-5-4-mini-api)、`extra.cachedInputPrice`→[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150) | [gpt-5-4-mini-api](../SOURCES.md#gpt-5-4-mini-api)、[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150) | partial | `c7a1b65adcb143f3980e74c7c506c828863cad4b381f3273c8436b9c8cf79ca3` |
 
 ### compute/model-specs/openai.json
 
@@ -133,7 +138,7 @@ OpenAI 已于 2026-08-31 停止通过 ChatGPT 登录的 Codex 提供此模型。
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5.4-mini` | 400000 / 128000 | 非计价主数据 | `id`→[gpt-5-4-mini-api](../SOURCES.md#gpt-5-4-mini-api)；`spec.contextWindow`→[gpt-5-4-mini-api](../SOURCES.md#gpt-5-4-mini-api)；`spec.maxOutputTokens`→[gpt-5-4-mini-api](../SOURCES.md#gpt-5-4-mini-api) | [gpt-5-4-mini-api](../SOURCES.md#gpt-5-4-mini-api) | partial | `fea5519f807fe1a18b9ee8f79d556da357f78b8c00f2898b6ea5cf1b7fcc72d5` |
+| `gpt-5.4-mini` | 400000 / 128000 | 非计价主数据 | `id`→[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150)、`spec.contextWindow`→[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150)、`spec.maxOutputTokens`→[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150)、`spec.supportsReasoning`→[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150) | [gpt-5-4-mini-api](../SOURCES.md#gpt-5-4-mini-api)、[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150) | partial | `fea5519f807fe1a18b9ee8f79d556da357f78b8c00f2898b6ea5cf1b7fcc72d5` |
 
 本轮读取该模型官方明文规格页，确认原厂直连窗口、输出、标准价格与推理合同。Pro 仅限 Responses；GPT-5.4 Pro 官方默认 medium，修正旧 high。none 在产品层映射 off，schema 不接受将 none 写成 defaultEffort，故未伪造其他显式默认档。
 
@@ -152,7 +157,7 @@ OpenAI 已于 2026-08-31 停止通过 ChatGPT 登录的 Codex 提供此模型。
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

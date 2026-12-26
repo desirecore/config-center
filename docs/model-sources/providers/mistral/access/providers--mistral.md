@@ -28,6 +28,10 @@
 - [`mistral-small-latest`](../models/mistral-small-latest.md)
 - [`codestral-latest`](../models/codestral-latest.md)
 
+## 批次 150 退役提醒
+
+2026-12-26 核对 [Codestral](../SOURCES.md#mistral-codestral-v150) 的 2026-12-31 退役日期和 [Medium 3.5](../SOURCES.md#mistral-medium-v150) 两个 ID 的 2027-04-30 退役日期。原厂未明确具体时刻，保留当期选择，不作 UTC 零点强制阻断。
+
 ## 更新前检查
 
 - 核对端点和地域、API 格式、凭据来源、版本要求及套餐实际支持名单。

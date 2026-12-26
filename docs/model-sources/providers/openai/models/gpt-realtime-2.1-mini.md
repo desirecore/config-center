@@ -9,6 +9,10 @@
 
 - [compute/providers/openai.json](../access/providers--openai.md)
 
+## 2026-12-26 默认用途复核
+
+原厂支持图像、文本、音频输入和文本、音频输出。文本、音频、图片的每百万 token 费率分开记录。模型的实时会话需要专用适配，不能用普通文本或 Speech API 替代。
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -37,7 +41,16 @@
     "fast"
   ],
   "inputPrice": 0.6,
-  "outputPrice": 2.4
+  "outputPrice": 2.4,
+  "description": "OpenAI 低成本实时语音模型，适合实时语音交互",
+  "extra": {
+    "textCachedInputPrice": 0.06,
+    "imageInputPrice": 0.8,
+    "imageCachedInputPrice": 0.08,
+    "audioInputPrice": 10,
+    "audioCachedInputPrice": 0.3,
+    "audioOutputPrice": 20
+  }
 }
 ```
 <!-- source-details:end -->
@@ -46,7 +59,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-realtime-2.1-mini` | 128000 / 32000 | USD：0.6 / 2.4 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `7ac9cf494f393bee751fef43a156e03e736d7b415ea5d9a01d2f181a0eaee123` |
+| `gpt-realtime-2.1-mini` | 128000 / 32000 | USD：0.6 / 2.4 | `modelName`→[realtime-21-mini-20261226](../SOURCES.md#realtime-21-mini-20261226)、`contextWindow`→[realtime-21-mini-20261226](../SOURCES.md#realtime-21-mini-20261226)、`maxOutputTokens`→[realtime-21-mini-20261226](../SOURCES.md#realtime-21-mini-20261226)、`inputPrice`→[realtime-21-mini-20261226](../SOURCES.md#realtime-21-mini-20261226)、`outputPrice`→[realtime-21-mini-20261226](../SOURCES.md#realtime-21-mini-20261226)、`extra.textCachedInputPrice`→[realtime-21-mini-20261226](../SOURCES.md#realtime-21-mini-20261226)、`extra.imageInputPrice`→[realtime-21-mini-20261226](../SOURCES.md#realtime-21-mini-20261226)、`extra.imageCachedInputPrice`→[realtime-21-mini-20261226](../SOURCES.md#realtime-21-mini-20261226)、`extra.audioInputPrice`→[realtime-21-mini-20261226](../SOURCES.md#realtime-21-mini-20261226)、`extra.audioCachedInputPrice`→[realtime-21-mini-20261226](../SOURCES.md#realtime-21-mini-20261226)、`extra.audioOutputPrice`→[realtime-21-mini-20261226](../SOURCES.md#realtime-21-mini-20261226) | [realtime-21-mini-20261226](../SOURCES.md#realtime-21-mini-20261226)、[openai-models](../SOURCES.md#openai-models) | partial | `7ac9cf494f393bee751fef43a156e03e736d7b415ea5d9a01d2f181a0eaee123` |
 
 ## 下次更新核查
 
@@ -61,7 +74,7 @@
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```
@@ -85,4 +98,4 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-realtime-2.1-mini` | 128000 / 32000 | 非计价主数据 | `id`→[realtime21mini-spec](../SOURCES.md#realtime21mini-spec)；`spec.contextWindow`→[realtime21mini-spec](../SOURCES.md#realtime21mini-spec)；`spec.maxOutputTokens`→[realtime21mini-spec](../SOURCES.md#realtime21mini-spec) | [realtime21mini-spec](../SOURCES.md#realtime21mini-spec) | partial | `8483f11c3358f3850450c28725fdc9164005a3e17b8f9e9755a11020a7590d18` |
+| `gpt-realtime-2.1-mini` | 128000 / 32000 | 非计价主数据 | `id`→[realtime-21-mini-20261226](../SOURCES.md#realtime-21-mini-20261226)、`spec.contextWindow`→[realtime-21-mini-20261226](../SOURCES.md#realtime-21-mini-20261226)、`spec.maxOutputTokens`→[realtime-21-mini-20261226](../SOURCES.md#realtime-21-mini-20261226) | [realtime-21-mini-20261226](../SOURCES.md#realtime-21-mini-20261226)、[realtime21mini-spec](../SOURCES.md#realtime21mini-spec) | partial | `8483f11c3358f3850450c28725fdc9164005a3e17b8f9e9755a11020a7590d18` |

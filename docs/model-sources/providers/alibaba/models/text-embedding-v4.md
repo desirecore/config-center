@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`text-embedding-v4`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录日期为 2026-10-03。本次仅复核下列字段，未实测账号。
+
+## 2026-12-26 复核
+
+北京同步文本向量输入每百万 token 为 0.5 元。同步 API 参考列 8192，另一个向量指南列 33000，保留较小的 8192，未把该值作为所有接口共同上限。[ali-embedding-20261226](../SOURCES.md#ali-embedding-20261226) [ali-text-embedding-v4-20261226](../SOURCES.md#ali-text-embedding-v4-20261226)
 
 ## 适用接入面
 
@@ -41,7 +45,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `text-embedding-v4` | 8192 / 未声明 | CNY：0.5 / 未声明 | `modelName`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `15bb4d126a1c6613ad86429e758f4d49bfd1b8fbe2944dfc173e01a2d6a293ae` |
+| `text-embedding-v4` | 8192 / 未声明 | CNY：0.5 / 未声明 | `modelName`→[ali-text-embedding-v4-20261226](../SOURCES.md#ali-text-embedding-v4-20261226)、`serviceType`→[ali-text-embedding-v4-20261226](../SOURCES.md#ali-text-embedding-v4-20261226)、`inputPrice`→[ali-text-embedding-v4-20261226](../SOURCES.md#ali-text-embedding-v4-20261226)、`contextWindow`→[ali-text-embedding-synchronous-api-20261226](../SOURCES.md#ali-text-embedding-synchronous-api-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-text-embedding-v4-20261226](../SOURCES.md#ali-text-embedding-v4-20261226)、[ali-text-embedding-synchronous-api-20261226](../SOURCES.md#ali-text-embedding-synchronous-api-20261226) | partial | `15bb4d126a1c6613ad86429e758f4d49bfd1b8fbe2944dfc173e01a2d6a293ae` |
 
 ### compute/model-specs/qwen.json
 
@@ -69,7 +73,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `text-embedding-v4` | 8192 / 未声明 | 非计价主数据 | `id`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `a0c809ecbe9d46f8a7df2572699f06f1d9d36006f2b9f1db1b1a8416f7d07f5e` |
+| `text-embedding-v4` | 8192 / 未声明 | 非计价主数据 | `id`→[ali-text-embedding-v4-20261226](../SOURCES.md#ali-text-embedding-v4-20261226)、`spec.serviceType`→[ali-text-embedding-v4-20261226](../SOURCES.md#ali-text-embedding-v4-20261226)、`spec.contextWindow`→[ali-text-embedding-synchronous-api-20261226](../SOURCES.md#ali-text-embedding-synchronous-api-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-text-embedding-v4-20261226](../SOURCES.md#ali-text-embedding-v4-20261226)、[ali-text-embedding-synchronous-api-20261226](../SOURCES.md#ali-text-embedding-synchronous-api-20261226) | partial | `a0c809ecbe9d46f8a7df2572699f06f1d9d36006f2b9f1db1b1a8416f7d07f5e` |
 
 ## 下次更新核查
 
@@ -84,7 +88,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { cpSync, mkdtempSync, appendFileSync, rmSync } from 'node:fs'
+import { cpSync, mkdtempSync, appendFileSync, readFileSync, rmSync } from 'node:fs'
 import { join } from 'node:path'
 import { tmpdir } from 'node:os'
 import { fileURLToPath } from 'node:url'
@@ -29,4 +29,13 @@ test('an edited register cannot silently diverge from field evidence', () => {
     appendFileSync(join(root, 'docs/source-gaps/providers/openai.md'), '\nIncorrect manual verification claim\n')
     assert.match(syncRegister(root, true).errors.join('\n'), /openai\.md: 来源缺口清单过期/)
   } finally { rmSync(root, { recursive: true, force: true }) }
+})
+
+test('默认用途按接入而非型号名对应，重复用途合并，云端动态入口单列', () => {
+  const repo = fileURLToPath(new URL('../', import.meta.url))
+  const page = readFileSync(join(repo, 'docs/source-gaps/README.md'), 'utf8')
+  const defaults = page.split('## 默认用途优先复核')[1].split('## 各供应商清单')[0]
+  assert.match(defaults, /chat、vision .*providers\/openai\/models\/gpt-5\.4-mini\.md/)
+  assert.match(defaults, /tts .*providers\/minimax\/models\/speech-2\.8-turbo\.md/)
+  assert.doesNotMatch(defaults, /\| summary \|/)
 })

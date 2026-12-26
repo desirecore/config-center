@@ -24,8 +24,8 @@
     "providerId": "provider-openai-001"
   },
   "tts": {
-    "modelName": "tts-1",
-    "providerId": "provider-openai-001"
+    "modelName": "speech-2.8-turbo",
+    "providerId": "provider-minimax-001"
   },
   "asr": {
     "modelName": "whisper-large-v3",

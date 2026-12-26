@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`cosyvoice-v2`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录日期为 2026-10-03。本次仅复核下列字段，未实测账号。
+
+## 2026-12-26 复核
+
+语音合成模型。音色、输出格式与实际可用权限尚待核实。 [ali-cosyvoice-v2-20261226](../SOURCES.md#ali-cosyvoice-v2-20261226)
 
 ## 适用接入面
 
@@ -39,7 +43,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `cosyvoice-v2` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `a976104888d0d49d15e6d3010d254f639835a79a693497d340e65367a3e5573a` |
+| `cosyvoice-v2` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[ali-cosyvoice-v2-20261226](../SOURCES.md#ali-cosyvoice-v2-20261226)、`serviceType`→[ali-cosyvoice-v2-20261226](../SOURCES.md#ali-cosyvoice-v2-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-cosyvoice-v2-20261226](../SOURCES.md#ali-cosyvoice-v2-20261226) | partial | `a976104888d0d49d15e6d3010d254f639835a79a693497d340e65367a3e5573a` |
 
 ### compute/model-specs/qwen.json
 
@@ -66,7 +70,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `cosyvoice-v2` | 未声明 / 未声明 | 非计价主数据 | `id`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `f6f6eace842ba79a629e71b1bf8a2e645e58f9f3b2a0174621d5814dd8b10fd5` |
+| `cosyvoice-v2` | 未声明 / 未声明 | 非计价主数据 | `id`→[ali-cosyvoice-v2-20261226](../SOURCES.md#ali-cosyvoice-v2-20261226)、`spec.serviceType`→[ali-cosyvoice-v2-20261226](../SOURCES.md#ali-cosyvoice-v2-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-cosyvoice-v2-20261226](../SOURCES.md#ali-cosyvoice-v2-20261226) | partial | `f6f6eace842ba79a629e71b1bf8a2e645e58f9f3b2a0174621d5814dd8b10fd5` |
 
 ## 下次更新核查
 
@@ -81,7 +85,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

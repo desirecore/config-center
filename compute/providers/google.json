@@ -112,7 +112,7 @@
           ],
           "defaultEffort": "medium"
         },
-        "pricingNotes": "Standard paid tier introductory price through 2026-12-31; standard rates rise on 2027-01-01.",
+        "pricingNotes": "Google Standard 每百万 token 输入、输出和缓存读分别为 0.75、3.75、0.075 美元。2027-01-01 起分别为 1.50、7.50、0.15 美元。缓存存储每百万 token 每小时由 0.50 调至 1.00 美元。",
         "thinkingOnly": true,
         "samplingParametersDeprecated": true
       }
@@ -149,7 +149,7 @@
           ],
           "defaultEffort": "medium"
         },
-        "pricingNotes": "Standard paid tier introductory price through 2026-12-31; standard rates rise on 2027-01-01.",
+        "pricingNotes": "Google API 已转发至 gemini-3.8-flash。此兼容 ID 的价格为历史快照，转发后的实际结算待核实。",
         "thinkingOnly": true,
         "samplingParametersDeprecated": true
       }
@@ -216,7 +216,7 @@
         "cachePricing": {
           "inputCacheRead": 0.75
         },
-        "pricingNotes": "Standard paid tier text/image/video price; audio input uses a separate Google pricing row.",
+        "pricingNotes": "Google API 已转发至 gemini-3.6-flash。此兼容 ID 的价格为历史快照，转发后的实际结算待核实。",
         "reasoning": {
           "supportedEfforts": [
             "minimal",
@@ -236,7 +236,7 @@
       "serviceType": [
         "fast"
       ],
-      "description": "Google Gemini 3.1 Flash-Lite 稳定版，低成本高吞吐多模态模型，替代已关闭的 Preview 版本",
+      "description": "Google Gemini 3.1 Flash-Lite 稳定版，低成本高吞吐多模态模型，替代已关闭的 Preview 版本。Google API 将于 2027-05-07 停服，建议改用 Gemini 3.5 Flash-Lite",
       "contextWindow": 1048576,
       "maxOutputTokens": 65536,
       "capabilities": [
@@ -255,8 +255,9 @@
       "extra": {
         "audioInputPrice": 0.5,
         "cachePricing": {
-          "inputCacheRead": 0.125,
-          "audioInputCacheRead": 0.25
+          "inputCacheRead": 0.025,
+          "audioInputCacheRead": 0.05,
+          "storagePerMillionTokensPerHour": 1
         }
       }
     },
@@ -442,6 +443,45 @@
         "samplingParametersDeprecated": true,
         "cachedInputPrice": 0.075,
         "pricingNotes": "Gemini API Standard 付费层，美元/百万 token。输出包含思考，仅支持隐式缓存。单次输出上限 65536，续传长输出另需适配。"
+      }
+    },
+    {
+      "modelName": "gemini-3.6-flash",
+      "displayName": "Gemini 3.6 Flash",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "Gemini 3.6 Flash，支持图像、音频、视频输入和函数调用，默认 medium 推理",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 65536,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "audio_understanding",
+        "video_understanding",
+        "tool_use",
+        "long_context",
+        "code"
+      ],
+      "inputPrice": 0.75,
+      "outputPrice": 3.75,
+      "extra": {
+        "cachePricing": {
+          "inputCacheRead": 0.075
+        },
+        "reasoning": {
+          "supportedEfforts": [
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "defaultEffort": "medium"
+        },
+        "pricingNotes": "Google Standard 每百万 token 输入、输出和缓存读分别为 0.75、3.75、0.075 美元。2027-01-01 起分别为 1.50、7.50、0.15 美元。缓存存储每百万 token 每小时由 0.50 调至 1.00 美元。",
+        "thinkingOnly": true,
+        "samplingParametersDeprecated": true
       }
     }
   ]

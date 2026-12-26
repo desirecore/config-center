@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`cosyvoice-clone`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录日期为 2026-10-03。本次仅复核下列字段，未实测账号。
+
+## 2026-12-26 复核
+
+CosyVoice 音色复刻要求至少 5 秒连续清晰的人声，推荐 10 至 20 秒，最长 60 秒。最低时长配置改为 5 秒。样本数量限制待核。 [ali-voice-cloning-user-guide-20261226](../SOURCES.md#ali-voice-cloning-user-guide-20261226)
+
+本仓 `cosyvoice-clone` 仅标识声音复刻用途，不能作为原厂模型 ID。原厂通过 POST `/api/v1/services/audio/tts/customization` 调用 `voice-enrollment`，由目标合成模型驱动音色。尚未验证客户端是否正确转换服务键和请求。 [ali-voice-clone-design-http-api-20261226](../SOURCES.md#ali-voice-clone-design-http-api-20261226)
 
 ## 适用接入面
 
@@ -30,7 +36,9 @@
     "voice_clone",
     "chinese_optimized",
     "few_shot"
-  ]
+  ],
+  "extra.minCloneDuration": 5,
+  "description": "通义声音复刻，至少需要 5 秒连续清晰的人声，建议提供 10 至 20 秒音频"
 }
 ```
 <!-- source-details:end -->
@@ -39,7 +47,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `cosyvoice-clone` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [qwen-models](../SOURCES.md#qwen-models) | pending | `6f7bae6d80a01b3138f02536add7e440f1c597207eee9c34136c44f25150f604` |
+| `cosyvoice-clone` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `serviceType`→[ali-voice-cloning-user-guide-20261226](../SOURCES.md#ali-voice-cloning-user-guide-20261226)、`extra.minCloneDuration`→[ali-voice-cloning-user-guide-20261226](../SOURCES.md#ali-voice-cloning-user-guide-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-voice-cloning-user-guide-20261226](../SOURCES.md#ali-voice-cloning-user-guide-20261226) | partial | `f70fd35f813d0493fc54fe1aac643644aad54743280ef510b1455619367e6e67` |
 
 ### compute/model-specs/qwen.json
 
@@ -66,7 +74,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `cosyvoice-clone` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [qwen-models](../SOURCES.md#qwen-models) | pending | `e621e40bc3fe6ef290c157646388562988fc8e608d565b7c2b566f34dda27335` |
+| `cosyvoice-clone` | 未声明 / 未声明 | 非计价主数据 | `spec.serviceType`→[ali-voice-cloning-user-guide-20261226](../SOURCES.md#ali-voice-cloning-user-guide-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-voice-cloning-user-guide-20261226](../SOURCES.md#ali-voice-cloning-user-guide-20261226) | partial | `e621e40bc3fe6ef290c157646388562988fc8e608d565b7c2b566f34dda27335` |
 
 ## 下次更新核查
 
@@ -81,7 +89,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

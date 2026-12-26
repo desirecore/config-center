@@ -18,6 +18,10 @@
 <!-- source-config: compute/coding-plans/dashscope-token-plan.json -->
 <!-- source-config-fingerprint: 5379eb428a6fcb3efc34aad315cd9ff2ea66c5817de3bcb1caca17c4945b57f7 -->
 
+## 2026-12-26 套餐名单复核
+
+[团队版](../SOURCES.md#ali-token-plan-team-overview-20261226) 列出 `qwen3.6-plus`、`kimi-k2.5`、`glm-5`、`MiniMax-M2.5`，本次读取的[个人版](../SOURCES.md#ali-token-plan-personal-overview-20261226) 未列出这四款。应以实际订阅权限为准。两个名单均未列出 `glm-4.7`，缺少明确的套餐下线日期，暂留原记录。套餐窗口、单次输出、工具与账号可用性均需独立核实。
+
 ## 关联模型
 
 - [`deepseek-v4.1-flash-1214`](../models/deepseek-v4.1-flash-1214.md)

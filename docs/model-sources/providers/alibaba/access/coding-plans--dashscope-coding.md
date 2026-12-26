@@ -18,6 +18,12 @@
 <!-- source-config: compute/coding-plans/dashscope-coding.json -->
 <!-- source-config-fingerprint: b61da7cd6059c8fb0c92352a6c21d6f25e0a3dba202be1ca4d41d1633c8d0d29 -->
 
+## 2026-12-26 套餐名单复核
+
+[Coding Plan 概述](../SOURCES.md#ali-coding-plan-20261226) 与 [套餐 FAQ](../SOURCES.md#ali-coding-plan-faq-20261226) 列出 Qwen3.7 Plus、Qwen3.6 Plus、Qwen3.5 Plus、Kimi K2.5、GLM-5 和 MiniMax M2.5。FAQ 单列的思维链预算与上下文窗口按不同含义记录。
+
+旧预设中的 `qwen3-coder-plus`、`qwen3-coder-next`、`qwen3-max-2026-01-23` 和 `glm-4.7` 未见于本轮套餐表。本轮未取得这些 ID 的套餐下线日期，保留原记录，需核实存量账号权限。既有凭据和接入地址未改。
+
 ## 关联模型
 
 - [`qwen3.7-plus`](../models/qwen3.7-plus.md)
