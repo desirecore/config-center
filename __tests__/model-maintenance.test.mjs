@@ -85,6 +85,27 @@ test('旧图像入口只推荐已支持的按量端点，清退型号仍保留�
   }
 })
 
+test('图像回退规则只认受管原端点与确切的历史图像型号', () => {
+  const rules = read('catalog/v2/retirements.json').imageModelFallbacks
+  assert.deepEqual(rules.map(rule => rule.providerId), ['provider-openai-001', 'provider-dashscope-001'])
+  assert.deepEqual(rules.flatMap(rule => rule.modelIds), [
+    'gpt-image-2', 'gpt-image-2-2026-04-21', 'wan2.6-t2i', 'wan2.2-t2i-plus',
+  ])
+  for (const rule of rules) {
+    const access = catalog.accesses.find(item => item.id === rule.providerId)
+    assert.equal(rule.baseUrl, access.connection.baseUrl)
+    assert.equal(new URL(rule.baseUrl).protocol, 'https:')
+    for (const modelId of rule.modelIds) {
+      assert.ok(access.connection.tombstones.includes(modelId))
+      assert.ok(!access.models.some(model => model.apiModelId === modelId))
+      const spec = catalog.specs.find(s => s.identity.vendor === (rule.providerId === 'provider-openai-001' ? 'openai' : 'qwen')
+        && s.metadata.legacyIdentity.match?.exact?.includes(modelId))
+      assert.equal(spec.lifecycle.status, 'historical')
+      assert.ok(spec.facts.serviceType.includes('image_gen'))
+    }
+  }
+})
+
 test('停服与调价提示按精确接入和 UTC 日期检查，不修改价格或默认值', () => {
   const original = JSON.stringify([catalog, reviews, routes])
   const events = reviewDeadlines(catalog, reviews, routes, '2026-12-26')
