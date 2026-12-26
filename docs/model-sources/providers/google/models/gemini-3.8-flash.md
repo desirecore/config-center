@@ -118,7 +118,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-3.8-flash` | 1048576 / 65536 | 非计价主数据 | `id`→[google-models](../SOURCES.md#google-models)、`spec.maxOutputTokens`→[gemini-3-8-flash-limits](../SOURCES.md#gemini-3-8-flash-limits)、`spec.extra.thinkingOnly`→[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)、`spec.extra.samplingParametersDeprecated`→[google-flash-params-20261226](../SOURCES.md#google-flash-params-20261226)、`spec.contextWindow`→[g-limit-gemini-3-8-flash-v157](../SOURCES.md#g-limit-gemini-3-8-flash-v157) | [google-models](../SOURCES.md#google-models)、[gemini-3-8-flash-limits](../SOURCES.md#gemini-3-8-flash-limits)、[google-flash38-20261226](../SOURCES.md#google-flash38-20261226)、[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)、[google-flash-params-20261226](../SOURCES.md#google-flash-params-20261226)、[g-limit-gemini-3-8-flash-v157](../SOURCES.md#g-limit-gemini-3-8-flash-v157) | partial | `4a47e1fa5e18e6482ec759400a5297187c0c125d69ce75cb9db6f77e54b2d62b` |
+| `gemini-3.8-flash` | 1048576 / 65536 | 非计价主数据 | `id`→[google-models](../SOURCES.md#google-models)、`spec.maxOutputTokens`→[gemini-3-8-flash-limits](../SOURCES.md#gemini-3-8-flash-limits)、`spec.extra.thinkingOnly`→[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)、`spec.extra.samplingParametersDeprecated`→[google-flash-params-20261226](../SOURCES.md#google-flash-params-20261226)、`spec.contextWindow`→[g-limit-gemini-3-8-flash-v157](../SOURCES.md#g-limit-gemini-3-8-flash-v157)、`spec.supportsReasoning`→[google-g-thinking-v158](../SOURCES.md#google-g-thinking-v158) | [google-models](../SOURCES.md#google-models)、[gemini-3-8-flash-limits](../SOURCES.md#gemini-3-8-flash-limits)、[google-flash38-20261226](../SOURCES.md#google-flash38-20261226)、[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)、[google-flash-params-20261226](../SOURCES.md#google-flash-params-20261226)、[g-limit-gemini-3-8-flash-v157](../SOURCES.md#g-limit-gemini-3-8-flash-v157)、[google-g-thinking-v158](../SOURCES.md#google-g-thinking-v158) | partial | `4a47e1fa5e18e6482ec759400a5297187c0c125d69ce75cb9db6f77e54b2d62b` |
 
 ## 早期输出上限核查
 
@@ -142,6 +142,10 @@ Google 已弃用 temperature、top_p 和 top_k。直连与共享规格移除采�
 
 - `compute/providers/google.json`。型号表输入上限 1048576、输出上限 65536，现有窗口字段按输入预算使用。Standard 文本输入、输出、缓存读为 0.75 / 3.75 / 0.075 美元/百万 token，缓存存储按百万 token 小时为 0.5 美元。音频与阶梯另计。2027-01-01 起输入、输出、缓存读为 1.50 / 7.50 / 0.15 美元，按生效日复查。 [g-limit-gemini-3-8-flash-v157](../SOURCES.md#g-limit-gemini-3-8-flash-v157) · [g-price-v157](../SOURCES.md#g-price-v157) · [google-flash38-20261226](../SOURCES.md#google-flash38-20261226)
 - `compute/model-specs/google.json`。型号表输入上限 1048576、输出上限 65536，现有窗口字段按输入预算使用。 [g-limit-gemini-3-8-flash-v157](../SOURCES.md#g-limit-gemini-3-8-flash-v157) · [google-flash38-20261226](../SOURCES.md#google-flash38-20261226)
+
+## 2026-12-26 批次 158 复核
+
+- `compute/model-specs/google.json`。按原厂思考档位核对该版本或实际转发目标的推理能力。采样默认由型号记录决定。 [google-g-thinking-v158](../SOURCES.md#google-g-thinking-v158)
 
 <!-- source-metadata:start -->
 ```json

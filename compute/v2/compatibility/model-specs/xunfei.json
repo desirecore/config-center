@@ -11,8 +11,6 @@
       },
       "id": "spark-x",
       "spec": {
-        "contextWindow": 65536,
-        "maxOutputTokens": 131072,
         "capabilities": [
           "chat",
           "reasoning",
@@ -26,7 +24,7 @@
         ],
         "defaultTemperature": 1.2,
         "supportsReasoning": true,
-        "description": "讯飞星火 X2，/x2 接入合同：输入 65536 / 输出 131072；spark-x 同名在 /v2 上指向 X1.5，不能复用本输出限制"
+        "description": "讯飞星火推理模型的兼容标识。相同请求名在 /x2 和 /v2 下对应不同版本与输出限制。"
       }
     },
     {
@@ -42,7 +40,6 @@
       },
       "id": "4.0Ultra",
       "spec": {
-        "contextWindow": 32768,
         "maxOutputTokens": 32768,
         "capabilities": [
           "chat",

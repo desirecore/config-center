@@ -21,6 +21,12 @@
 
 国际 Coding Plan FAQ 将 `https://api.z.ai/api/anthropic` 用于 Claude Code 与 Goose，并明确套餐只支持 GLM-5.4、GLM-5.3 与 GLM-5.3-Flash。撤下本入口的 `glm-5.2` 和请求别名 `glm-5.2[1m]`，保留国内按量与其他渠道。[国际套餐 FAQ](../SOURCES.md#zhipu-context-review-20261226) · [套餐权益](../SOURCES.md#zhipu-coding-review-20261226)
 
+## 2026-12-26 批次 158 复核
+
+**compute/providers/zhipu.json** 中国 Anthropic 兼容端点由官方迁移指南确认。去除未被此端点明确证实的采样默认值，保留供应商的请求默认。当前客户端输出预算 128000 token，型号页的缩写及其他方案不会被记成此兼容端点的精确硬限。 中国按量现价 8 / 28 / 2（入、出、缓存读，元/百万 token）。存储限时免费，去掉零价的永久数值。 [zhipu-glm-5-2-review-20261226](../SOURCES.md#zhipu-glm-5-2-review-20261226)、[glm-cn-price-v158](../SOURCES.md#glm-cn-price-v158)、[zhipu-cn-api-review-20261226](../SOURCES.md#zhipu-cn-api-review-20261226)、[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)
+
+**compute/model-specs/zhipu.json** 原厂型号页列 1M 和 128K。总窗口改用项目保守十进制 1000000，避免 1048576 超过声明；国内和国际接入限制分别维护。 [zhipu-glm-5-2-review-20261226](../SOURCES.md#zhipu-glm-5-2-review-20261226)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -35,7 +41,7 @@
 ```json
 {
   "contextWindow": 1000000,
-  "maxOutputTokens": 131072,
+  "maxOutputTokens": 128000,
   "serviceType": [
     "chat",
     "reasoning"
@@ -51,8 +57,6 @@
     "tool_use",
     "agent"
   ],
-  "defaultTemperature": 1,
-  "defaultTopP": 0.95,
   "inputPrice": 8,
   "outputPrice": 28,
   "extra.cacheHitPrice": 2,
@@ -76,7 +80,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5.2` | 1000000 / 131072 | CNY：8 / 28 | `extra.reasoning.supportedEfforts`→[glm52-cn-api](../SOURCES.md#glm52-cn-api)；`extra.reasoning.defaultEffort`→[glm52-cn-api](../SOURCES.md#glm52-cn-api) | [glm52-cn-api](../SOURCES.md#glm52-cn-api) | partial | `df3a00f4ea03862ccff3599a8011e40243b3ffb1aff74884b71d672e8b057c0a` |
+| `glm-5.2` | 1000000 / 128000 | CNY：8 / 28 | `extra.reasoning.supportedEfforts`→[glm52-cn-api](../SOURCES.md#glm52-cn-api)、`extra.reasoning.defaultEffort`→[glm52-cn-api](../SOURCES.md#glm52-cn-api)、`inputPrice`→[glm-cn-price-v158](../SOURCES.md#glm-cn-price-v158)、`outputPrice`→[glm-cn-price-v158](../SOURCES.md#glm-cn-price-v158)、`extra.cacheHitPrice`→[glm-cn-price-v158](../SOURCES.md#glm-cn-price-v158)、`modelName`→[zhipu-glm-5-2-review-20261226](../SOURCES.md#zhipu-glm-5-2-review-20261226) | [glm52-cn-api](../SOURCES.md#glm52-cn-api)、[zhipu-glm-5-2-review-20261226](../SOURCES.md#zhipu-glm-5-2-review-20261226)、[glm-cn-price-v158](../SOURCES.md#glm-cn-price-v158)、[zhipu-cn-api-review-20261226](../SOURCES.md#zhipu-cn-api-review-20261226)、[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226) | partial | `94e95596ac6ee8d4f77f914c4194bdf95e7e892e891708907b1ce3cbfb347598` |
 
 ### 历史接入 compute/coding-plans/zhipu-coding.json
 
@@ -136,7 +140,7 @@
 <!-- source-details: {"config":"compute/model-specs/zhipu.json","id":"glm-5.2"} -->
 ```json
 {
-  "spec.contextWindow": 1048576,
+  "spec.contextWindow": 1000000,
   "spec.maxOutputTokens": 128000,
   "spec.serviceType": [
     "chat"
@@ -173,7 +177,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5.2` | 1048576 / 128000 | 非计价主数据 | `id`→[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、`spec.maxOutputTokens`→[zhipu-glm-5-2-review-20261226](../SOURCES.md#zhipu-glm-5-2-review-20261226)、`spec.supportsReasoning`→[zhipu-glm-5-2-review-20261226](../SOURCES.md#zhipu-glm-5-2-review-20261226) | [glm53](../SOURCES.md#glm53)、[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、[zhipu-glm-5-2-review-20261226](../SOURCES.md#zhipu-glm-5-2-review-20261226) | partial | `b511b3e04fc1556ddf9f543faac4968badc226d3566c5529511c3b672ec355af` |
+| `glm-5.2` | 1000000 / 128000 | 非计价主数据 | `id`→[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、`spec.maxOutputTokens`→[zhipu-glm-5-2-review-20261226](../SOURCES.md#zhipu-glm-5-2-review-20261226)、`spec.supportsReasoning`→[zhipu-glm-5-2-review-20261226](../SOURCES.md#zhipu-glm-5-2-review-20261226) | [glm53](../SOURCES.md#glm53)、[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、[zhipu-glm-5-2-review-20261226](../SOURCES.md#zhipu-glm-5-2-review-20261226) | partial | `89812d50aacb30e8962cfea05633cd66964775438d8dfc8b61c4615528452958` |
 
 官方明确默认 max：none/minimal 跳过思考，low/medium 映射 high，xhigh 映射 max。仅迁移客户端不读取的旧字段到已支持的 extra.reasoning。
 

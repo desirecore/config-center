@@ -12,6 +12,10 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实
 
 **`compute/providers/openrouter.json`** 对照精确目录和 1 个公开端点。目录未标到期。 已对照现有窗口、输出和已登记计价字段。 [or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-moonshotai-kimi-k3-2-flash](../SOURCES.md#or-v157-moonshotai-kimi-k3-2-flash)
 
+## 批次 158 复核
+
+**`compute/providers/openrouter.json`** 公开 1 条路由中分别有 1 条和 1 条列出 temperature、top_p。实际执行随上游与推理模式变化，保留现有客户端兼容省略策略，不标作托管平台统一禁用。 [or-route-v158-moonshotai-kimi-k3-2-flash](../SOURCES.md#or-route-v158-moonshotai-kimi-k3-2-flash)、[or-metadata-effort-v158](../SOURCES.md#or-metadata-effort-v158)、[or-optional-fields-v158](../SOURCES.md#or-optional-fields-v158)、[or-sampling-boundary-v158](../SOURCES.md#or-sampling-boundary-v158)
+
 ## 字段级来源记录
 
 ### compute/providers/openrouter.json
@@ -62,7 +66,7 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `moonshotai/kimi-k3.2-flash` | 1048576 / 943718 | USD：0.3 / 1.2 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-moonshotai-kimi-k3-2-flash](../SOURCES.md#or-v157-moonshotai-kimi-k3-2-flash)、`maxOutputTokens`→[or-v157-moonshotai-kimi-k3-2-flash](../SOURCES.md#or-v157-moonshotai-kimi-k3-2-flash)、`extra.reasoning`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.thinkingOnly`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.forcedToolChoiceUnsupported`→[or-moonshotai-kimi-k3-2-flash-20261226](../SOURCES.md#or-moonshotai-kimi-k3-2-flash-20261226) | [or-models-20261226](../SOURCES.md#or-models-20261226)、[or-moonshotai-kimi-k3-2-flash-20261226](../SOURCES.md#or-moonshotai-kimi-k3-2-flash-20261226)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-moonshotai-kimi-k3-2-flash](../SOURCES.md#or-v157-moonshotai-kimi-k3-2-flash) | partial | `2676232ac2ca6787104fb3e75ab17588af42b75c0418441cf35b09a2393cc83f` |
+| `moonshotai/kimi-k3.2-flash` | 1048576 / 943718 | USD：0.3 / 1.2 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-moonshotai-kimi-k3-2-flash](../SOURCES.md#or-v157-moonshotai-kimi-k3-2-flash)、`maxOutputTokens`→[or-v157-moonshotai-kimi-k3-2-flash](../SOURCES.md#or-v157-moonshotai-kimi-k3-2-flash)、`extra.reasoning`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.thinkingOnly`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.forcedToolChoiceUnsupported`→[or-moonshotai-kimi-k3-2-flash-20261226](../SOURCES.md#or-moonshotai-kimi-k3-2-flash-20261226) | [or-models-20261226](../SOURCES.md#or-models-20261226)、[or-moonshotai-kimi-k3-2-flash-20261226](../SOURCES.md#or-moonshotai-kimi-k3-2-flash-20261226)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-moonshotai-kimi-k3-2-flash](../SOURCES.md#or-v157-moonshotai-kimi-k3-2-flash)、[or-route-v158-moonshotai-kimi-k3-2-flash](../SOURCES.md#or-route-v158-moonshotai-kimi-k3-2-flash)、[or-metadata-effort-v158](../SOURCES.md#or-metadata-effort-v158)、[or-optional-fields-v158](../SOURCES.md#or-optional-fields-v158)、[or-sampling-boundary-v158](../SOURCES.md#or-sampling-boundary-v158) | partial | `2676232ac2ca6787104fb3e75ab17588af42b75c0418441cf35b09a2393cc83f` |
 
 <!-- source-metadata:start -->
 ```json

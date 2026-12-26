@@ -13,6 +13,10 @@
 
 - [compute/model-specs/qwen.json](../access/model-specs--qwen.md)
 
+## 2026-12-26 批次 158 复核
+
+**compute/model-specs/qwen.json** 官方兼容接口按思考模式和载荷分别取采样默认值，撤掉单一温度与 top_p 配置，由服务端按当前模式处理。原已核模型尺寸与按量费率保留。 [ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158)、[ali-qwen3-5-27b-20261226](../SOURCES.md#ali-qwen3-5-27b-20261226)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -38,7 +42,6 @@
     "vision",
     "tool_use"
   ],
-  "spec.defaultTemperature": 0.7,
   "spec.description": "Qwen3.5 27B Dense 模型，262144 token 上下文"
 }
 ```
@@ -48,7 +51,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.5-27b` | 262144 / 65536 | 非计价主数据 | `id`→[ali-qwen3-5-27b-20261226](../SOURCES.md#ali-qwen3-5-27b-20261226)、`spec.contextWindow`→[ali-qwen3-5-27b-20261226](../SOURCES.md#ali-qwen3-5-27b-20261226)、`spec.maxOutputTokens`→[ali-qwen3-5-27b-20261226](../SOURCES.md#ali-qwen3-5-27b-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen3-5-27b-20261226](../SOURCES.md#ali-qwen3-5-27b-20261226) | partial | `99d25cbf631d58a87e4706359c985280a0e8091c07928626f99e676dd65f67df` |
+| `qwen3.5-27b` | 262144 / 65536 | 非计价主数据 | `id`→[ali-qwen3-5-27b-20261226](../SOURCES.md#ali-qwen3-5-27b-20261226)、`spec.contextWindow`→[ali-qwen3-5-27b-20261226](../SOURCES.md#ali-qwen3-5-27b-20261226)、`spec.maxOutputTokens`→[ali-qwen3-5-27b-20261226](../SOURCES.md#ali-qwen3-5-27b-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen3-5-27b-20261226](../SOURCES.md#ali-qwen3-5-27b-20261226)、[ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158) | partial | `beba0b03b348129e9769bafbeefef5d6a20eb0099ec8f61ae5bbf0b31f21263e` |
 
 ## 下次更新核查
 

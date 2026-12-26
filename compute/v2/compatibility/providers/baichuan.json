@@ -32,8 +32,6 @@
       ],
       "inputPrice": 5,
       "outputPrice": 9,
-      "defaultTemperature": 0.3,
-      "defaultTopP": 0.85,
       "extra": {
         "pricingNotes": "按全流程节点消耗的 token 总数计费。自动触发的医疗搜索另收 0.03 元/次。"
       }
@@ -56,8 +54,6 @@
       ],
       "inputPrice": 10,
       "outputPrice": 30,
-      "defaultTemperature": 0.3,
-      "defaultTopP": 0.85,
       "extra": {}
     },
     {
@@ -77,8 +73,6 @@
       ],
       "inputPrice": 10,
       "outputPrice": 30,
-      "defaultTemperature": 0.3,
-      "defaultTopP": 0.85,
       "extra": {
         "pricingNotes": "按全流程节点消耗的 token 总数计费。自动触发的医疗搜索另收 0.03 元/次。"
       }
@@ -99,8 +93,6 @@
       ],
       "inputPrice": 2,
       "outputPrice": 20,
-      "defaultTemperature": 0.3,
-      "defaultTopP": 0.85,
       "extra": {}
     }
   ]

@@ -10,6 +10,10 @@
 - [compute/providers/xiaomi.json](../access/providers--xiaomi.md)
 - [compute/model-specs/xiaomi.json](../access/model-specs--xiaomi.md)
 
+## 2026-12-26 批次 158 复核
+
+**共享规格** 原厂兼容 API 明列此型号支持 thinking.type 开关。思考模式下采样参数固定，非思考模式有独立规则。 [xm-thinking-api-v158](../SOURCES.md#xm-thinking-api-v158)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -104,7 +108,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mimo-v2.6-flash` | 1000000 / 131072 | 非计价主数据 | `id`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`spec.contextWindow`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`spec.maxOutputTokens`→[xiaomi-models](../SOURCES.md#xiaomi-models) | [xiaomi-models](../SOURCES.md#xiaomi-models) | partial | `679d23a03cbd0864aa1c2710007d78994379949cfea4bb8adbd92077a4770b97` |
+| `mimo-v2.6-flash` | 1000000 / 131072 | 非计价主数据 | `id`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`spec.contextWindow`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`spec.maxOutputTokens`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`spec.supportsReasoning`→[xm-thinking-api-v158](../SOURCES.md#xm-thinking-api-v158) | [xiaomi-models](../SOURCES.md#xiaomi-models)、[xm-thinking-api-v158](../SOURCES.md#xm-thinking-api-v158) | partial | `679d23a03cbd0864aa1c2710007d78994379949cfea4bb8adbd92077a4770b97` |
 
 ## 下次更新核查
 

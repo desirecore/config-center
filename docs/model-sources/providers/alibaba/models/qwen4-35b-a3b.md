@@ -12,6 +12,10 @@
 
 百炼于 12 月 17 日为 Token Plan 个人版和团队版上线该精确 ID，个人版限北京地域。套餐按 Credits 抵扣，支持推理、视觉理解和文本生成。本仓沿用共享规格规划 1000000 上下文及 128000 输出预算，尚未取得套餐独立硬上限。只列出套餐公告明确的能力，工具、采样、思考档位与回放限制待核。
 
+## 2026-12-26 批次 158 复核
+
+**compute/providers/dashscope.json** 北京兼容 API 公开档位映射与默认值。客户端提供不同实际思考力度 none、low、high、xhigh，默认 high。兼容拼写不另列为档位。 [ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158)、[qwen4-a3b-20261212](../SOURCES.md#qwen4-a3b-20261212)、[ali-model-pricing-review-20261226](../SOURCES.md#ali-model-pricing-review-20261226)
+
 ## 字段级来源记录
 
 ### compute/model-specs/qwen.json
@@ -91,7 +95,9 @@
     "reasoning": {
       "supportedEfforts": [
         "none",
-        "high"
+        "low",
+        "high",
+        "xhigh"
       ],
       "defaultEffort": "high"
     },
@@ -106,7 +112,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen4-35b-a3b` | 1000000 / 128000 | CNY：0.4 / 2.4 | `modelName`→[qwen4-a3b-20261212](../SOURCES.md#qwen4-a3b-20261212)、`contextWindow`→[qwen4-a3b-20261212](../SOURCES.md#qwen4-a3b-20261212)、`maxOutputTokens`→[qwen4-a3b-20261212](../SOURCES.md#qwen4-a3b-20261212)、`capabilities`→[qwen4-a3b-20261212](../SOURCES.md#qwen4-a3b-20261212)、`inputPrice`→[qwen4-a3b-20261212](../SOURCES.md#qwen4-a3b-20261212)、`outputPrice`→[qwen4-a3b-20261212](../SOURCES.md#qwen4-a3b-20261212)、`extra.cachedInputPrice`→[qwen4-a3b-20261212](../SOURCES.md#qwen4-a3b-20261212)、`extra.reasoning.defaultEffort`→[qwen4-a3b-thinking-20261212](../SOURCES.md#qwen4-a3b-thinking-20261212) | [qwen4-a3b-20261212](../SOURCES.md#qwen4-a3b-20261212)、[qwen4-a3b-thinking-20261212](../SOURCES.md#qwen4-a3b-thinking-20261212) | partial | `10f9bbc44cb06a832336f9cb4deed29ab85701adb32acc22874a1de584f23a21` |
+| `qwen4-35b-a3b` | 1000000 / 128000 | CNY：0.4 / 2.4 | `modelName`→[qwen4-a3b-20261212](../SOURCES.md#qwen4-a3b-20261212)、`contextWindow`→[qwen4-a3b-20261212](../SOURCES.md#qwen4-a3b-20261212)、`maxOutputTokens`→[qwen4-a3b-20261212](../SOURCES.md#qwen4-a3b-20261212)、`capabilities`→[qwen4-a3b-20261212](../SOURCES.md#qwen4-a3b-20261212)、`inputPrice`→[qwen4-a3b-20261212](../SOURCES.md#qwen4-a3b-20261212)、`outputPrice`→[qwen4-a3b-20261212](../SOURCES.md#qwen4-a3b-20261212)、`extra.cachedInputPrice`→[qwen4-a3b-20261212](../SOURCES.md#qwen4-a3b-20261212)、`extra.reasoning.defaultEffort`→[ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158)、`extra.reasoning.supportedEfforts`→[ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158) | [qwen4-a3b-20261212](../SOURCES.md#qwen4-a3b-20261212)、[qwen4-a3b-thinking-20261212](../SOURCES.md#qwen4-a3b-thinking-20261212)、[ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158)、[ali-model-pricing-review-20261226](../SOURCES.md#ali-model-pricing-review-20261226) | partial | `f59942fa053665a740c366974158a926fc4c7f72bbe060624c4c56eebfd0be08` |
 
 ### compute/coding-plans/dashscope-token-plan.json
 

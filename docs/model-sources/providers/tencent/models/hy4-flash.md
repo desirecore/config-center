@@ -23,6 +23,10 @@
 
 **套餐**　Octop Memory 明确将 hy4-flash 的 high 转为启用思考。仅确认该 ID 的推理适配能力，未将指定档位、实际窗口、计价或关闭开关作为套餐硬约束。匿名目录返回 401。 [tx-memory-v152](../SOURCES.md#tx-memory-v152) [octop-preset-v152](../SOURCES.md#octop-preset-v152) [t-campus-v152](../SOURCES.md#t-campus-v152) [thcli-tests-v152](../SOURCES.md#thcli-tests-v152) [tx-public-models-v152](../SOURCES.md#tx-public-models-v152)
 
+## 2026-12-26 批次 158 复核
+
+**compute/providers/tencent-tokenhub.json** 按量模型可传 high 或 no_think，默认 high。此配置的兼容客户端仅声明能发出的 high，避免把 no_think 误译为 none。 [tx-thinking-v158](../SOURCES.md#tx-thinking-v158)、[tx-models-20261226](../SOURCES.md#tx-models-20261226)、[tx-price-20261226](../SOURCES.md#tx-price-20261226)
+
 ## 字段级来源记录
 
 ### compute/model-specs/tencent.json
@@ -108,7 +112,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `hy4-flash` | 1000000 / 64000 | CNY：0.5 / 2 | `modelName`→[tx-models-20261226](../SOURCES.md#tx-models-20261226)、`contextWindow`→[tx-models-20261226](../SOURCES.md#tx-models-20261226)、`maxOutputTokens`→[tx-models-20261226](../SOURCES.md#tx-models-20261226)、`inputPrice`→[tx-price-20261226](../SOURCES.md#tx-price-20261226)、`outputPrice`→[tx-price-20261226](../SOURCES.md#tx-price-20261226)、`extra.cachedInputPrice`→[tx-price-20261226](../SOURCES.md#tx-price-20261226)、`extra.reasoning.defaultEffort`→[tx-thinking-20261226](../SOURCES.md#tx-thinking-20261226) | [tx-models-20261226](../SOURCES.md#tx-models-20261226)、[tx-price-20261226](../SOURCES.md#tx-price-20261226)、[tx-thinking-20261226](../SOURCES.md#tx-thinking-20261226) | partial | `ac820d0bceafb45d5bfa5c523cd2c74ebe4c79cd198bb391d8067ed0e40337f7` |
+| `hy4-flash` | 1000000 / 64000 | CNY：0.5 / 2 | `modelName`→[tx-models-20261226](../SOURCES.md#tx-models-20261226)、`contextWindow`→[tx-models-20261226](../SOURCES.md#tx-models-20261226)、`maxOutputTokens`→[tx-models-20261226](../SOURCES.md#tx-models-20261226)、`inputPrice`→[tx-price-20261226](../SOURCES.md#tx-price-20261226)、`outputPrice`→[tx-price-20261226](../SOURCES.md#tx-price-20261226)、`extra.cachedInputPrice`→[tx-price-20261226](../SOURCES.md#tx-price-20261226)、`extra.reasoning.defaultEffort`→[tx-thinking-20261226](../SOURCES.md#tx-thinking-20261226)、`extra.reasoning.supportedEfforts`→[tx-thinking-v158](../SOURCES.md#tx-thinking-v158) | [tx-models-20261226](../SOURCES.md#tx-models-20261226)、[tx-price-20261226](../SOURCES.md#tx-price-20261226)、[tx-thinking-20261226](../SOURCES.md#tx-thinking-20261226)、[tx-thinking-v158](../SOURCES.md#tx-thinking-v158) | partial | `ac820d0bceafb45d5bfa5c523cd2c74ebe4c79cd198bb391d8067ed0e40337f7` |
 
 ### compute/coding-plans/tencent-tokenhub-plan.json
 

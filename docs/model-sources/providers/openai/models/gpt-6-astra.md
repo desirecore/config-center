@@ -114,7 +114,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6-astra` | 1050000 / 128000 | USD：10 / 50 | `modelName`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`contextWindow`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`maxOutputTokens`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`inputPrice`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`outputPrice`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`extra.cachedInputPrice`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`extra.serverSideWebSearch.searchRequestPriceUsd`→[o-price-v157](../SOURCES.md#o-price-v157) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、[o-price-v157](../SOURCES.md#o-price-v157) | partial | `bcb8c3cc3c3cb4cb972f27881fc2fc7a54e0dc04c36c827f3e85ddecdb98cacc` |
+| `gpt-6-astra` | 1050000 / 128000 | USD：10 / 50 | `modelName`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`contextWindow`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`maxOutputTokens`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`inputPrice`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`outputPrice`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`extra.cachedInputPrice`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`extra.serverSideWebSearch.searchRequestPriceUsd`→[o-price-v157](../SOURCES.md#o-price-v157)、`extra.reasoning.supportedEfforts`→[openai-o-gpt-6-astra-v158](../SOURCES.md#openai-o-gpt-6-astra-v158) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、[o-price-v157](../SOURCES.md#o-price-v157)、[openai-o-gpt-6-astra-v158](../SOURCES.md#openai-o-gpt-6-astra-v158)、[openai-o-reason-v158](../SOURCES.md#openai-o-reason-v158) | partial | `bcb8c3cc3c3cb4cb972f27881fc2fc7a54e0dc04c36c827f3e85ddecdb98cacc` |
 
 ### compute/model-specs/openai.json
 
@@ -163,7 +163,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6-astra` | 1050000 / 128000 | 非计价主数据 | `id`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`spec.contextWindow`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`spec.maxOutputTokens`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`spec.supportsReasoning`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150) | partial | `11483d9d9822c28148540e5b3aac06614fc2fec0ceb63c16ecd3b8c22e7adfdf` |
+| `gpt-6-astra` | 1050000 / 128000 | 非计价主数据 | `id`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`spec.contextWindow`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`spec.maxOutputTokens`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`spec.supportsReasoning`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`spec.extra.thinkingOnly`→[openai-o-gpt-6-astra-v158](../SOURCES.md#openai-o-gpt-6-astra-v158) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、[openai-o-gpt-6-astra-v158](../SOURCES.md#openai-o-gpt-6-astra-v158)、[openai-o-reason-v158](../SOURCES.md#openai-o-reason-v158) | partial | `11483d9d9822c28148540e5b3aac06614fc2fec0ceb63c16ecd3b8c22e7adfdf` |
 
 ## 下次更新核查
 
@@ -178,6 +178,11 @@
 - `compute/providers/openai-codex.json`。固定提交 Codex 表列默认窗口 272000、可选大窗口 872000、默认档 low。当前只登记客户端可表达的档位。表未列固定输出，现有输出为兼容预算。 [o-git-v151](../SOURCES.md#o-git-v151) · [o-code-v151](../SOURCES.md#o-code-v151)
 - `compute/providers/openai.json`。原厂同名 Standard 文本短档按百万 token 核对，长上下文、持久缓存、批处理和加速档单独计量。Responses 版 Web Search 每千次 10 美元，搜索内容 token 另计。 [o-price-v157](../SOURCES.md#o-price-v157) · [openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)
 - `compute/model-specs/openai.json`。官方型号页可比对输入或窗口 1050000、输出 128000。对话、批量及付费平台合同按来源页所列字段边界处理。 [openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)
+
+## 2026-12-26 批次 158 复核
+
+- `compute/providers/openai.json`。原厂仅低、中、高、xhigh、max，none 返回 400；模型页未给此直连配置的默认中档保证。 [openai-o-gpt-6-astra-v158](../SOURCES.md#openai-o-gpt-6-astra-v158) · [openai-o-reason-v158](../SOURCES.md#openai-o-reason-v158)
+- `compute/model-specs/openai.json`。原厂仅低、中、高、xhigh、max，none 返回 400；模型页未给此直连配置的默认中档保证。 [openai-o-gpt-6-astra-v158](../SOURCES.md#openai-o-gpt-6-astra-v158) · [openai-o-reason-v158](../SOURCES.md#openai-o-reason-v158)
 
 <!-- source-metadata:start -->
 ```json

@@ -39,8 +39,6 @@
     "structured_output",
     "long_context"
   ],
-  "defaultTemperature": 1,
-  "defaultTopP": 1,
   "inputPrice": 1.25,
   "outputPrice": 2.5,
   "extra.cachedInputPrice": 0.2,
@@ -67,7 +65,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `grok-4.20-0309-reasoning` | 1000000 / 16384 | USD：1.25 / 2.5 | `modelName`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`contextWindow`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`inputPrice`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`outputPrice`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`extra.cachedInputPrice`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`extra.pricingTiers`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`extra.pricingNotes`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226) | [xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226) | partial | `68f08359a590cfc51bf502bab0cf28ce3712ac3acd7a20b6aaaeecc6b82881c5` |
+| `grok-4.20-0309-reasoning` | 1000000 / 16384 | USD：1.25 / 2.5 | `modelName`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`contextWindow`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`inputPrice`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`outputPrice`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`extra.cachedInputPrice`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`extra.pricingTiers`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`extra.pricingNotes`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226) | [xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、[xai-x-grok420-v158](../SOURCES.md#xai-x-grok420-v158)、[xai-x-reason-v158](../SOURCES.md#xai-x-reason-v158) | partial | `c037ab7ebc120abaeba168812be800a091ab81ed43764764cc6c32d02336ae41` |
 
 ### compute/model-specs/xai.json
 
@@ -91,8 +89,7 @@
     "vision",
     "tool_use"
   ],
-  "spec.supportsReasoning": true,
-  "spec.defaultTemperature": 1
+  "spec.supportsReasoning": true
 }
 ```
 <!-- source-details:end -->
@@ -101,7 +98,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `grok-4.20-0309-reasoning` | 1000000 / 16384 | 非计价主数据 | `id`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`spec.contextWindow`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`spec.supportsReasoning`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226) | [xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226) | partial | `5896ff394d233ec8e47ab96f1b26f395579286dcc33e59f711fc77e55fc2c35d` |
+| `grok-4.20-0309-reasoning` | 1000000 / 16384 | 非计价主数据 | `id`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`spec.contextWindow`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`spec.supportsReasoning`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226) | [xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、[xai-x-grok420-v158](../SOURCES.md#xai-x-grok420-v158)、[xai-x-reason-v158](../SOURCES.md#xai-x-reason-v158) | partial | `9e91d3cfecd771b4aee7baf9655af5bc8ea4ba50091a699b94fbcd60da816256` |
 
 ## 下次更新核查
 
@@ -110,6 +107,11 @@
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 158 复核
+
+- `compute/providers/xai.json`。原厂卡与推理指南未声明固定采样默认，当前预设省略采样值。原厂承诺总窗口；16384 仅作历史兼容输出预算。 [xai-x-grok420-v158](../SOURCES.md#xai-x-grok420-v158) · [xai-x-reason-v158](../SOURCES.md#xai-x-reason-v158)
+- `compute/model-specs/xai.json`。原厂卡与推理指南未声明固定采样默认，当前预设省略采样值。原厂承诺总窗口；16384 仅作历史兼容输出预算。 [xai-x-grok420-v158](../SOURCES.md#xai-x-grok420-v158) · [xai-x-reason-v158](../SOURCES.md#xai-x-reason-v158)
 
 <!-- source-metadata:start -->
 ```json

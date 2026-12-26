@@ -53,7 +53,7 @@
     {
       "modelName": "mistral-medium-3-5",
       "displayName": "Mistral Medium 3.5",
-      "contextWindow": 262144,
+      "contextWindow": 256000,
       "capabilities": [
         "chat",
         "reasoning",
@@ -75,7 +75,7 @@
         "chat"
       ],
       "description": "Mistral 前沿多模态模型，面向 Agentic 和 Coding 场景优化，256K 上下文。Mistral API 将于 2027-04-30 退役",
-      "contextWindow": 262144,
+      "contextWindow": 256000,
       "capabilities": [
         "chat",
         "reasoning",
@@ -128,7 +128,7 @@
         "fast"
       ],
       "description": "Mistral Small 4，指令、推理与编码混合模型，256K 上下文",
-      "contextWindow": 262144,
+      "contextWindow": 256000,
       "capabilities": [
         "chat",
         "code",

@@ -105,6 +105,36 @@
 
 原生 Embed 模型目录，列出各版本精确 ID、128k 输入和向量维度。 [官方资料](https://docs.cohere.com/v2/docs/cohere-embed.md)
 
+## 2026-12-26 批次 158 复核
+
+### cohere-co-compat-v158
+
+Cohere OpenAI 兼容接口的 Chat Completions 和 Embeddings 支持字段。 [官方资料](https://docs.cohere.com/docs/compatibility-api.md)
+
+### cohere-co-chat-v158
+
+原生 Chat V2 参考，采样默认值的适用范围。 [官方资料](https://docs.cohere.com/v2/reference/chat.md)
+
+### cohere-co-price2-v158
+
+Cohere API 的 Chat 和 Embed 计费单位，正式和试用权限有差异。 [官方资料](https://docs.cohere.com/docs/how-does-cohere-pricing-work.md)
+
+### cohere-co-models-v158
+
+Cohere 官方模型目录，分别列出接口与部署。 [官方资料](https://docs.cohere.com/docs/models.md)
+
+### cohere-co-a-live-v158
+
+Command A 正式卡列 Chat Completions 接入及公开美元费率。 [官方资料](https://docs.cohere.com/docs/command-a)
+
+### cohere-co-r7-live-v158
+
+Command R7B 正式卡列 Chat Completions 接入及公开美元费率。 [官方资料](https://docs.cohere.com/docs/command-r7b)
+
+### cohere-co-embed-v158
+
+Embed 4 及其他原生嵌入型号目录，列窗口和维度。 [官方资料](https://docs.cohere.com/docs/cohere-embed.md)
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -321,6 +351,76 @@
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "039bd8f54951d8465b18c7cd012929d8baf539125e9263b6af3c3fd9b615e253"
+    },
+    {
+      "id": "cohere-co-compat-v158",
+      "url": "https://docs.cohere.com/docs/compatibility-api.md",
+      "resolvedUrl": "https://docs.cohere.com/docs/compatibility-api.md",
+      "kind": "official-doc",
+      "scope": "Cohere OpenAI 兼容接口的 Chat Completions 和 Embeddings 支持字段。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "acba5639b657c0b9ecb99eb95d05937d2084de3cc0695ea719573814fea1135d"
+    },
+    {
+      "id": "cohere-co-chat-v158",
+      "url": "https://docs.cohere.com/v2/reference/chat.md",
+      "resolvedUrl": "https://docs.cohere.com/v2/reference/chat.md",
+      "kind": "official-doc",
+      "scope": "原生 Chat V2 参考，采样默认值的适用范围。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "e41b4d2a2a3aee02c56ac969da5dd4e3489fb09960136fa64d39cbb871fbc891"
+    },
+    {
+      "id": "cohere-co-price2-v158",
+      "url": "https://docs.cohere.com/docs/how-does-cohere-pricing-work.md",
+      "resolvedUrl": "https://docs.cohere.com/docs/how-does-cohere-pricing-work.md",
+      "kind": "official-doc",
+      "scope": "Cohere API 的 Chat 和 Embed 计费单位，正式和试用权限有差异。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "cea1e077f141784ea2203b9dafa1b76399d3c3fdfbcfd214d5122448ecaa7454"
+    },
+    {
+      "id": "cohere-co-models-v158",
+      "url": "https://docs.cohere.com/docs/models.md",
+      "resolvedUrl": "https://docs.cohere.com/docs/models.md",
+      "kind": "official-doc",
+      "scope": "Cohere 官方模型目录，分别列出接口与部署。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "8d429cf4ea006694804d88ab1261c4c6db66a1beb878019530d6b9eb922f814c"
+    },
+    {
+      "id": "cohere-co-a-live-v158",
+      "url": "https://docs.cohere.com/docs/command-a",
+      "resolvedUrl": "https://docs.cohere.com/docs/command-a",
+      "kind": "official-doc",
+      "scope": "Command A 正式卡列 Chat Completions 接入及公开美元费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "f11c11421aa0a8c93a8b8402b53ea6ff8444eb52852b6fb1250c5008c9200b52"
+    },
+    {
+      "id": "cohere-co-r7-live-v158",
+      "url": "https://docs.cohere.com/docs/command-r7b",
+      "resolvedUrl": "https://docs.cohere.com/docs/command-r7b",
+      "kind": "official-doc",
+      "scope": "Command R7B 正式卡列 Chat Completions 接入及公开美元费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "a7add407e7ef3e76b8d19d04923ca0490439a08c4ee225cd7888d68712d11af0"
+    },
+    {
+      "id": "cohere-co-embed-v158",
+      "url": "https://docs.cohere.com/docs/cohere-embed.md",
+      "resolvedUrl": "https://docs.cohere.com/docs/cohere-embed.md",
+      "kind": "official-doc",
+      "scope": "Embed 4 及其他原生嵌入型号目录，列窗口和维度。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "aaef56dac811c725cc74c1118d88b9e3315a83a463e1a9d9c70d6bc9e7594a5a"
     }
   ]
 }

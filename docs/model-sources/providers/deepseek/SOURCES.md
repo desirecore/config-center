@@ -91,6 +91,20 @@
 
 [官方来源](https://api-docs.deepseek.com/zh-cn/news/news260910/)。原厂说明旧 V4 Flash 与视觉实验版退出，旧请求名转派。
 
+## 2026-12-26 批次 158
+
+### ds-identities-v158
+
+[官方原文](https://api-docs.deepseek.com/zh-cn/updates/) · `fetched`。版本记录区分 0731、0813、1214 和原厂无版本请求 ID。
+
+### ds-0731-weights-v158
+
+[官方原文](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731/raw/main/config.json) · `fetched`。权重配置报告 1048576 个位置，适用模型权重。
+
+### ds-thinking-api-v158
+
+[官方原文](https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/) · `fetched`。原厂采样参数随模型与思考模式处理。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -267,6 +281,36 @@
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://api-docs.deepseek.com/zh-cn/news/news260910/",
       "contentSha256": "d18ff29c128897a32b37bc90b7abf1f2e477adc67e29ee9c4966c853dd9d5416"
+    },
+    {
+      "id": "ds-identities-v158",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "resolvedUrl": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "版本记录区分 0731、0813、1214 和原厂无版本请求 ID。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "82dc20e574227969cc070c5ee8785966c13c38574a74443e7f1e168d83d98a4b"
+    },
+    {
+      "id": "ds-0731-weights-v158",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731/raw/main/config.json",
+      "resolvedUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731/raw/main/config.json",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "权重配置报告 1048576 个位置，适用模型权重。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "6c8f3d2d3b48707541b88f32f22ef3f0f8a6b57d8523281e2b8d3cdb0ae9a023"
+    },
+    {
+      "id": "ds-thinking-api-v158",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/",
+      "resolvedUrl": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "原厂采样参数随模型与思考模式处理。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "cb736615a253bb01e4b2adc1c1cddcf4b730d4de45a7b9f9b27a5c4ed8061eac"
     }
   ]
 }

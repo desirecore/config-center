@@ -167,6 +167,24 @@ K3 国内端点和 low/high/max（默认 max）、始终思考、固定采样参
 
 [官方来源](https://platform.kimi.com/docs/models.md)。国内按量目录，确认 K3 系列型号及 K2 旧型号产品状态。
 
+## 批次 158 证据缺口复核
+
+### km-code-selection-v158
+
+[官方来源](https://www.kimi.com/code/docs/en/kimi-code/models)。Kimi Code 的现行模型 ID、兼容端点和会员档。短名 k3 和 k3-256k 标记即将下线，按量 kimi-k3 的状态独立。
+
+### km-k3-thinking-v158
+
+[官方来源](https://platform.kimi.com/docs/guide/kimi-k3-quickstart.md)。Kimi K3 按量指南明确思考常开，支持 low、high、max。未把固定采样设置外推到订阅短名。
+
+### km-code-native-comparison-v158
+
+[官方来源](https://platform.kimi.com/docs/guide/kimi-k3-1-pro-quickstart.md)。公开按量的 K3.1 Pro 与高速版固定采样条件，端点属于 api.moonshot.cn，不以按量参数断言 Kimi Code 订阅短名。
+
+### km-api-lifecycle-v158
+
+[官方来源](https://platform.kimi.com/docs/models.md)。K3 与两款 K3.1 为当前按量模型。K2.5 原厂按量已停止服务，第三方套餐不受此公告直接约束。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -472,6 +490,46 @@ K3 国内端点和 low/high/max（默认 max）、始终思考、固定采样参
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://platform.kimi.com/docs/models.md",
+      "contentSha256": "eae49f5ad27b4c791e67224aeae752541b655e534c7802064dcc5d098d4f7001"
+    },
+    {
+      "id": "km-code-selection-v158",
+      "url": "https://www.kimi.com/code/docs/en/kimi-code/models",
+      "resolvedUrl": "https://www.kimi.com/code/docs/en/kimi-code/models",
+      "kind": "official-doc",
+      "scope": "Kimi Code 的现行模型 ID、兼容端点和会员档。短名 k3 和 k3-256k 标记即将下线，按量 kimi-k3 的状态独立。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "4911394251be1cfe6d1363f3c06f88ae8f02045a2c37b52842ef7f32682eebe4"
+    },
+    {
+      "id": "km-k3-thinking-v158",
+      "url": "https://platform.kimi.com/docs/guide/kimi-k3-quickstart.md",
+      "resolvedUrl": "https://platform.kimi.com/docs/guide/kimi-k3-quickstart.md",
+      "kind": "official-doc",
+      "scope": "Kimi K3 按量指南明确思考常开，支持 low、high、max。未把固定采样设置外推到订阅短名。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "26da1a574ea654fd147edb07e5b08f3bccc2d779f194e7557b7268d827bcd741"
+    },
+    {
+      "id": "km-code-native-comparison-v158",
+      "url": "https://platform.kimi.com/docs/guide/kimi-k3-1-pro-quickstart.md",
+      "resolvedUrl": "https://platform.kimi.com/docs/guide/kimi-k3-1-pro-quickstart.md",
+      "kind": "official-doc",
+      "scope": "公开按量的 K3.1 Pro 与高速版固定采样条件，端点属于 api.moonshot.cn，不以按量参数断言 Kimi Code 订阅短名。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "f7100cced0270807379739d2f90aaff84ebee8026b9c9ad6e3a06a0fd77fafa1"
+    },
+    {
+      "id": "km-api-lifecycle-v158",
+      "url": "https://platform.kimi.com/docs/models.md",
+      "resolvedUrl": "https://platform.kimi.com/docs/models.md",
+      "kind": "official-doc",
+      "scope": "K3 与两款 K3.1 为当前按量模型。K2.5 原厂按量已停止服务，第三方套餐不受此公告直接约束。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
       "contentSha256": "eae49f5ad27b4c791e67224aeae752541b655e534c7802064dcc5d098d4f7001"
     }
   ]

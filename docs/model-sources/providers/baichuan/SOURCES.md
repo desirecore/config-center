@@ -29,6 +29,16 @@
 
 [官方入口](https://platform.baichuan-ai.com/docs-v2/medical) · `shell`。医疗模型文档的可读部分只有导航，未用作输出上限、输入模态或采样参数证明。
 
+## 2026-12-26 批次 158
+
+### bc-price-v158
+
+[官方原文](https://platform.baichuan-ai.com/prices) · `fetched`。四款医疗模型的人民币按千 token 费率、32k 窗口及 Plus 搜索费。
+
+### bc-sampling-v158
+
+[官方原文](https://platform.baichuan-ai.com/docs-v2/medical) · `shell`。仅取得导航正文，无法证明四款型号的采样默认值。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -64,6 +74,26 @@
       "scope": "医疗模型文档的可读部分只有导航，未用作输出上限、输入模态或采样参数证明。",
       "retrieval": "shell",
       "checkedAt": "2026-12-26"
+    },
+    {
+      "id": "bc-price-v158",
+      "url": "https://platform.baichuan-ai.com/prices",
+      "resolvedUrl": "https://platform.baichuan-ai.com/prices",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "四款医疗模型的人民币按千 token 费率、32k 窗口及 Plus 搜索费。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "64deb64b0a91f876ed3e36c4b1b468358ef57cb1edc5323ba0f915236d92d36a"
+    },
+    {
+      "id": "bc-sampling-v158",
+      "url": "https://platform.baichuan-ai.com/docs-v2/medical",
+      "resolvedUrl": "https://platform.baichuan-ai.com/docs-v2/medical",
+      "kind": "official-doc",
+      "retrieval": "shell",
+      "scope": "仅取得导航正文，无法证明四款型号的采样默认值。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "8c19bef558604baf591f644a4434aee5b79fdeece07a05bddd61d798d5107487"
     }
   ]
 }

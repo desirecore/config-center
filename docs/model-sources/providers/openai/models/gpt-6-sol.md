@@ -115,7 +115,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6-sol` | 1050000 / 128000 | USD：2 / 10 | `modelName`→[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)、`contextWindow`→[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)、`maxOutputTokens`→[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)、`inputPrice`→[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)、`outputPrice`→[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)、`extra.cachedInputPrice`→[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)、`extra.serverSideWebSearch.searchRequestPriceUsd`→[o-price-v157](../SOURCES.md#o-price-v157) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)、[o-price-v157](../SOURCES.md#o-price-v157) | partial | `b58cff20b620b9c2f735338d3dfdc91d3f1561851cfa24103e3dad65d25ef9b4` |
+| `gpt-6-sol` | 1050000 / 128000 | USD：2 / 10 | `modelName`→[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)、`contextWindow`→[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)、`maxOutputTokens`→[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)、`inputPrice`→[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)、`outputPrice`→[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)、`extra.cachedInputPrice`→[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)、`extra.serverSideWebSearch.searchRequestPriceUsd`→[o-price-v157](../SOURCES.md#o-price-v157)、`extra.reasoning.supportedEfforts`→[openai-o-gpt-6-sol-v158](../SOURCES.md#openai-o-gpt-6-sol-v158)、`extra.reasoning.defaultEffort`→[openai-o-gpt-6-sol-v158](../SOURCES.md#openai-o-gpt-6-sol-v158) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)、[o-price-v157](../SOURCES.md#o-price-v157)、[openai-o-gpt-6-sol-v158](../SOURCES.md#openai-o-gpt-6-sol-v158)、[openai-o-reason-v158](../SOURCES.md#openai-o-reason-v158) | partial | `b58cff20b620b9c2f735338d3dfdc91d3f1561851cfa24103e3dad65d25ef9b4` |
 
 ### compute/model-specs/openai.json
 
@@ -179,6 +179,10 @@
 - `compute/providers/openai-codex.json`。固定提交 Codex 表列默认窗口 272000、可选大窗口 872000、默认档 medium。当前只登记客户端可表达的档位。表未列固定输出，现有输出为兼容预算。 [o-git-v151](../SOURCES.md#o-git-v151) · [o-code-v151](../SOURCES.md#o-code-v151)
 - `compute/providers/openai.json`。原厂同名 Standard 文本短档按百万 token 核对，长上下文、持久缓存、批处理和加速档单独计量。Responses 版 Web Search 每千次 10 美元，搜索内容 token 另计。 [o-price-v157](../SOURCES.md#o-price-v157) · [openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)
 - `compute/model-specs/openai.json`。官方型号页可比对输入或窗口 1050000、输出 128000。对话、批量及付费平台合同按来源页所列字段边界处理。 [openai-gpt-6-sol-v150](../SOURCES.md#openai-gpt-6-sol-v150)
+
+## 2026-12-26 批次 158 复核
+
+- `compute/providers/openai.json`。原厂卡列 none、low、medium、high、xhigh、max，默认 medium；工具调用按请求协议限定。 [openai-o-gpt-6-sol-v158](../SOURCES.md#openai-o-gpt-6-sol-v158) · [openai-o-reason-v158](../SOURCES.md#openai-o-reason-v158)
 
 <!-- source-metadata:start -->
 ```json

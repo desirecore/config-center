@@ -151,7 +151,6 @@
           "chat",
           "reasoning"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       }
     }

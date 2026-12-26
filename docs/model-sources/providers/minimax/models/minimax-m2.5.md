@@ -19,6 +19,10 @@
 
 **`compute/model-specs/minimax.json`** 当前官网停服表记录该原厂 ID。留存旧规格，现行网页未给出历史采样硬限值。 [mm-facts-v157](../SOURCES.md#mm-facts-v157)
 
+## 批次 158 复核
+
+**`compute/model-specs/minimax.json`** 原厂按量已退役；百炼套餐仍有独立绑定，保留共享识别。历史 Messages 默认值不能代表仍可用的第三方套餐，移除无渠道证明的默认温度，历史思考字段继续待核。 [mm-model-lifecycle-v158](../SOURCES.md#mm-model-lifecycle-v158)、[minimax-messages-api](../SOURCES.md#minimax-messages-api)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -78,8 +82,7 @@
     "tool_use",
     "long_context"
   ],
-  "spec.supportsReasoning": true,
-  "spec.defaultTemperature": 1
+  "spec.supportsReasoning": true
 }
 ```
 <!-- source-details:end -->
@@ -88,7 +91,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-M2.5` | 204800 / 204800 | 非计价主数据 | `id`→[minimax-models](../SOURCES.md#minimax-models)、`spec.contextWindow`→[minimax-anthropic](../SOURCES.md#minimax-anthropic)、`spec.maxOutputTokens`→[minimax-messages-api](../SOURCES.md#minimax-messages-api) | [minimax-models](../SOURCES.md#minimax-models)、[minimax-anthropic](../SOURCES.md#minimax-anthropic)、[minimax-messages-api](../SOURCES.md#minimax-messages-api)、[mm-facts-v157](../SOURCES.md#mm-facts-v157) | partial | `4fad00e2e74af8223d018bbfdeabcd10e7e5643eb82fd337b2d64f167a7257ff` |
+| `MiniMax-M2.5` | 204800 / 204800 | 非计价主数据 | `id`→[minimax-models](../SOURCES.md#minimax-models)、`spec.contextWindow`→[minimax-anthropic](../SOURCES.md#minimax-anthropic)、`spec.maxOutputTokens`→[minimax-messages-api](../SOURCES.md#minimax-messages-api) | [minimax-models](../SOURCES.md#minimax-models)、[minimax-anthropic](../SOURCES.md#minimax-anthropic)、[minimax-messages-api](../SOURCES.md#minimax-messages-api)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-model-lifecycle-v158](../SOURCES.md#mm-model-lifecycle-v158) | partial | `2f209f669cca2f85cf527a4c92b538d30878867af478b9f1c3ffae8204b5dc67` |
 
 ## 本轮补充核验
 

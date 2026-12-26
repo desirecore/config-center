@@ -403,7 +403,6 @@
           "chat",
           "computer_use"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
         "description": "Anthropic 高智能高速度模型，适合编码、工具使用和智能体任务"
       }

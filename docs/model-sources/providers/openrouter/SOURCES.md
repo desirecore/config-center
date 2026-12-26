@@ -408,6 +408,76 @@ tencent/hy4-preview 本次未在 Models 目录列出。对应的 Endpoints API �
 
 [官方来源](https://openrouter.ai/api/v1/models/z-ai/glm-5.4/endpoints)。精确托管 ID z-ai/glm-5.4 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
 
+## 批次 158 证据缺口复核
+
+### or-optional-fields-v158
+
+[官方来源](https://openrouter.ai/docs/guides/routing/provider-selection.md)。默认路由可能忽略目标端点未支持的参数。require_parameters 限定筛选策略，应用不能据此推定所有端点均执行配置。
+
+### or-metadata-effort-v158
+
+[官方来源](https://openrouter.ai/api/v1/models)。公开目录中每个精确托管 ID 的 reasoning.supported_efforts、mandatory 与默认值。各字段仅证明 OpenRouter 报告的契约。
+
+### or-sampling-boundary-v158
+
+[官方来源](https://openrouter.ai/docs/api_reference/parameters.md)。客户端省略采样参数时网关让上游使用默认值。按模型和路由核对支持列表。
+
+### or-route-v158-anthropic-claude-opus-5-6
+
+[官方来源](https://openrouter.ai/api/v1/models/anthropic/claude-opus-5.6/endpoints)。精确托管 ID 的 4 条公开端点。temperature 列出 0 条，top_p 列出 0 条。
+
+### or-route-v158-anthropic-claude-sonnet-5-6
+
+[官方来源](https://openrouter.ai/api/v1/models/anthropic/claude-sonnet-5.6/endpoints)。精确托管 ID 的 5 条公开端点。temperature 列出 0 条，top_p 列出 0 条。
+
+### or-route-v158-deepseek-deepseek-v4-1-flash-1214
+
+[官方来源](https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints)。精确托管 ID 的 70 条公开端点。temperature 列出 69 条，top_p 列出 69 条。
+
+### or-route-v158-google-gemini-4-neon
+
+[官方来源](https://openrouter.ai/api/v1/models/google/gemini-4-neon/endpoints)。精确托管 ID 的 5 条公开端点。temperature 列出 5 条，top_p 列出 5 条。
+
+### or-route-v158-google-gemini-helium
+
+[官方来源](https://openrouter.ai/api/v1/models/google/gemini-helium/endpoints)。精确托管 ID 的 5 条公开端点。temperature 列出 5 条，top_p 列出 5 条。
+
+### or-route-v158-minimax-minimax-m4
+
+[官方来源](https://openrouter.ai/api/v1/models/minimax/minimax-m4/endpoints)。精确托管 ID 的 3 条公开端点。temperature 列出 3 条，top_p 列出 3 条。
+
+### or-route-v158-mistralai-mistral-large-4-0
+
+[官方来源](https://openrouter.ai/api/v1/models/mistralai/mistral-large-4-0/endpoints)。精确托管 ID 的 1 条公开端点。temperature 列出 1 条，top_p 列出 1 条。
+
+### or-route-v158-moonshotai-kimi-k3-2-flash
+
+[官方来源](https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.2-flash/endpoints)。精确托管 ID 的 1 条公开端点。temperature 列出 1 条，top_p 列出 1 条。
+
+### or-route-v158-openai-gpt-6-2-astra-pro
+
+[官方来源](https://openrouter.ai/api/v1/models/openai/gpt-6.2-astra-pro/endpoints)。精确托管 ID 的 4 条公开端点。temperature 列出 0 条，top_p 列出 0 条。
+
+### or-route-v158-openai-gpt-6-2-astra
+
+[官方来源](https://openrouter.ai/api/v1/models/openai/gpt-6.2-astra/endpoints)。精确托管 ID 的 6 条公开端点。temperature 列出 0 条，top_p 列出 0 条。
+
+### or-route-v158-openai-gpt-6-2-sol-pro
+
+[官方来源](https://openrouter.ai/api/v1/models/openai/gpt-6.2-sol-pro/endpoints)。精确托管 ID 的 4 条公开端点。temperature 列出 0 条，top_p 列出 0 条。
+
+### or-route-v158-openai-gpt-6-2-sol
+
+[官方来源](https://openrouter.ai/api/v1/models/openai/gpt-6.2-sol/endpoints)。精确托管 ID 的 6 条公开端点。temperature 列出 0 条，top_p 列出 0 条。
+
+### or-route-v158-openai-gpt-6-3-astra
+
+[官方来源](https://openrouter.ai/api/v1/models/openai/gpt-6.3-astra/endpoints)。精确托管 ID 的 5 条公开端点。temperature 列出 0 条，top_p 列出 0 条。
+
+### or-glm53-output-v158
+
+[官方来源](https://openrouter.ai/api/v1/models/z-ai/glm-5.3/endpoints)。GLM 5.3 精确托管 ID 的 48 个公开端点均列输出上限，最小为 131072。作为保守路由预算，和智谱原厂数值分别保存。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1172,6 +1242,176 @@ tencent/hy4-preview 本次未在 Models 目录列出。对应的 Endpoints API �
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://openrouter.ai/api/v1/models/z-ai/glm-5.4/endpoints",
       "contentSha256": "39415bc7d1a56e30a009d7398450c0d5c11920fbffa13bf6bb35c8e7ab2ed97a"
+    },
+    {
+      "id": "or-optional-fields-v158",
+      "url": "https://openrouter.ai/docs/guides/routing/provider-selection.md",
+      "resolvedUrl": "https://openrouter.ai/docs/guides/routing/provider-selection.md",
+      "kind": "official-doc",
+      "scope": "默认路由可能忽略目标端点未支持的参数。require_parameters 限定筛选策略，应用不能据此推定所有端点均执行配置。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "a187d671f372f19ebba47428b8f5c0bdb85552ac750c154da2f0bda1ff4a8660"
+    },
+    {
+      "id": "or-metadata-effort-v158",
+      "url": "https://openrouter.ai/api/v1/models",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models",
+      "kind": "official-api",
+      "scope": "公开目录中每个精确托管 ID 的 reasoning.supported_efforts、mandatory 与默认值。各字段仅证明 OpenRouter 报告的契约。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "4539c5dec166df9089109e738cdc723458b49d2222e4c423d77896ed5a41b9b3"
+    },
+    {
+      "id": "or-sampling-boundary-v158",
+      "url": "https://openrouter.ai/docs/api_reference/parameters.md",
+      "resolvedUrl": "https://openrouter.ai/docs/api_reference/parameters.md",
+      "kind": "official-doc",
+      "scope": "客户端省略采样参数时网关让上游使用默认值。按模型和路由核对支持列表。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "4d1f0beedd17c330b41c27223f2d265f9089831c39fd0c12d7180c11616d0f12"
+    },
+    {
+      "id": "or-route-v158-anthropic-claude-opus-5-6",
+      "url": "https://openrouter.ai/api/v1/models/anthropic/claude-opus-5.6/endpoints",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/anthropic/claude-opus-5.6/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID 的 4 条公开端点。temperature 列出 0 条，top_p 列出 0 条。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "74c48126ea8c6280e6a6dc78a7e2403af5ce26bdcbda22f538985d375256944d"
+    },
+    {
+      "id": "or-route-v158-anthropic-claude-sonnet-5-6",
+      "url": "https://openrouter.ai/api/v1/models/anthropic/claude-sonnet-5.6/endpoints",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/anthropic/claude-sonnet-5.6/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID 的 5 条公开端点。temperature 列出 0 条，top_p 列出 0 条。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "c657fb168c92e4b6faca40077fb701b44dfcaa4fbd82e75b568a380cce0d006a"
+    },
+    {
+      "id": "or-route-v158-deepseek-deepseek-v4-1-flash-1214",
+      "url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID 的 70 条公开端点。temperature 列出 69 条，top_p 列出 69 条。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "d1012efc873ddf252861e6cf35eb51896474d667dbedd0b61cdc45c6ba90f7f9"
+    },
+    {
+      "id": "or-route-v158-google-gemini-4-neon",
+      "url": "https://openrouter.ai/api/v1/models/google/gemini-4-neon/endpoints",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/google/gemini-4-neon/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID 的 5 条公开端点。temperature 列出 5 条，top_p 列出 5 条。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "94bf71217cd6669178f53e446d7720f0d5a16233930b6ea1c528258e332e7f33"
+    },
+    {
+      "id": "or-route-v158-google-gemini-helium",
+      "url": "https://openrouter.ai/api/v1/models/google/gemini-helium/endpoints",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/google/gemini-helium/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID 的 5 条公开端点。temperature 列出 5 条，top_p 列出 5 条。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "a22619fd90698f116faa206ca945581e033708f7f7b43803e9fb8950b5beef81"
+    },
+    {
+      "id": "or-route-v158-minimax-minimax-m4",
+      "url": "https://openrouter.ai/api/v1/models/minimax/minimax-m4/endpoints",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/minimax/minimax-m4/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID 的 3 条公开端点。temperature 列出 3 条，top_p 列出 3 条。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "faa4bd5cbbbe51854cc506728573365e6ded1d1f6c61d5c52b656d29d1f49116"
+    },
+    {
+      "id": "or-route-v158-mistralai-mistral-large-4-0",
+      "url": "https://openrouter.ai/api/v1/models/mistralai/mistral-large-4-0/endpoints",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/mistralai/mistral-large-4-0/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID 的 1 条公开端点。temperature 列出 1 条，top_p 列出 1 条。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "ebfec646b1d194432a8ec074d3b61b14f6a90167df026fa0480a3eeec76838c9"
+    },
+    {
+      "id": "or-route-v158-moonshotai-kimi-k3-2-flash",
+      "url": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.2-flash/endpoints",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.2-flash/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID 的 1 条公开端点。temperature 列出 1 条，top_p 列出 1 条。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "49438d5c0afda5a50c5d9866601a93bcde59a67a0eff055dca07609059b2f3ec"
+    },
+    {
+      "id": "or-route-v158-openai-gpt-6-2-astra-pro",
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-6.2-astra-pro/endpoints",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/openai/gpt-6.2-astra-pro/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID 的 4 条公开端点。temperature 列出 0 条，top_p 列出 0 条。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "eba26859b52ee54d691353220e94f40772f2eaf2c6a712d4eec5e103bb381330"
+    },
+    {
+      "id": "or-route-v158-openai-gpt-6-2-astra",
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-6.2-astra/endpoints",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/openai/gpt-6.2-astra/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID 的 6 条公开端点。temperature 列出 0 条，top_p 列出 0 条。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "2a9b2a86362b09e81194e8d893bfc71b8d2538062f14da35c72643f0d35d1207"
+    },
+    {
+      "id": "or-route-v158-openai-gpt-6-2-sol-pro",
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-6.2-sol-pro/endpoints",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/openai/gpt-6.2-sol-pro/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID 的 4 条公开端点。temperature 列出 0 条，top_p 列出 0 条。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "ffcd91526fd70364add3a77f0b53be719cc53684ee3d7e81a2f7b1751af100b4"
+    },
+    {
+      "id": "or-route-v158-openai-gpt-6-2-sol",
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-6.2-sol/endpoints",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/openai/gpt-6.2-sol/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID 的 6 条公开端点。temperature 列出 0 条，top_p 列出 0 条。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "06655fc89d3aca39ed47974e9d4ab7d026f957094444ab208397be0c01d775e5"
+    },
+    {
+      "id": "or-route-v158-openai-gpt-6-3-astra",
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-6.3-astra/endpoints",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/openai/gpt-6.3-astra/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID 的 5 条公开端点。temperature 列出 0 条，top_p 列出 0 条。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "e486ddd79a6d40a0e1abc8cc2d1ffdc3a4a29040da0aefe60e0809bdf75d1245"
+    },
+    {
+      "id": "or-glm53-output-v158",
+      "url": "https://openrouter.ai/api/v1/models/z-ai/glm-5.3/endpoints",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/z-ai/glm-5.3/endpoints",
+      "kind": "official-api",
+      "scope": "GLM 5.3 精确托管 ID 的 48 个公开端点均列输出上限，最小为 131072。作为保守路由预算，和智谱原厂数值分别保存。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "315aa1d1be033af61767960c8fd6989e1f3328c90e45178fb050fbbdc913086a"
     }
   ]
 }

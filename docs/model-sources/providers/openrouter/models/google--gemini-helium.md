@@ -12,6 +12,10 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。按普通端点估算，
 
 **`compute/providers/openrouter.json`** 对照精确目录和 5 个公开端点。目录未标到期。 已对照现有窗口、输出和已登记计价字段。 [or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-google-gemini-helium](../SOURCES.md#or-v157-google-gemini-helium)
 
+## 批次 158 复核
+
+**`compute/providers/openrouter.json`** 公开 5 条路由中分别有 5 条和 5 条列出 temperature、top_p。实际执行随上游与推理模式变化，保留现有客户端兼容省略策略，不标作托管平台统一禁用。 [or-route-v158-google-gemini-helium](../SOURCES.md#or-route-v158-google-gemini-helium)、[or-metadata-effort-v158](../SOURCES.md#or-metadata-effort-v158)、[or-optional-fields-v158](../SOURCES.md#or-optional-fields-v158)、[or-sampling-boundary-v158](../SOURCES.md#or-sampling-boundary-v158)
+
 ## 字段级来源记录
 
 ### compute/providers/openrouter.json
@@ -62,7 +66,7 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。按普通端点估算，
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `google/gemini-helium` | 1048576 / 65536 | USD：1.5 / 7.5 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-google-gemini-helium](../SOURCES.md#or-v157-google-gemini-helium)、`maxOutputTokens`→[or-v157-google-gemini-helium](../SOURCES.md#or-v157-google-gemini-helium)、`extra.reasoning`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.thinkingOnly`→[or-models-20261226](../SOURCES.md#or-models-20261226) | [or-models-20261226](../SOURCES.md#or-models-20261226)、[or-google-gemini-helium-20261226](../SOURCES.md#or-google-gemini-helium-20261226)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-google-gemini-helium](../SOURCES.md#or-v157-google-gemini-helium) | partial | `b33847c4f0672d5cb278530565f8c57faf3b08c1c33b6be75f20192b47ad511a` |
+| `google/gemini-helium` | 1048576 / 65536 | USD：1.5 / 7.5 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-google-gemini-helium](../SOURCES.md#or-v157-google-gemini-helium)、`maxOutputTokens`→[or-v157-google-gemini-helium](../SOURCES.md#or-v157-google-gemini-helium)、`extra.reasoning`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.thinkingOnly`→[or-models-20261226](../SOURCES.md#or-models-20261226) | [or-models-20261226](../SOURCES.md#or-models-20261226)、[or-google-gemini-helium-20261226](../SOURCES.md#or-google-gemini-helium-20261226)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-google-gemini-helium](../SOURCES.md#or-v157-google-gemini-helium)、[or-route-v158-google-gemini-helium](../SOURCES.md#or-route-v158-google-gemini-helium)、[or-metadata-effort-v158](../SOURCES.md#or-metadata-effort-v158)、[or-optional-fields-v158](../SOURCES.md#or-optional-fields-v158)、[or-sampling-boundary-v158](../SOURCES.md#or-sampling-boundary-v158) | partial | `b33847c4f0672d5cb278530565f8c57faf3b08c1c33b6be75f20192b47ad511a` |
 
 <!-- source-metadata:start -->
 ```json

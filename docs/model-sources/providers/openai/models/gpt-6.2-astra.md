@@ -128,7 +128,7 @@ Ultra是上层subagents编排，Ultrafast是速度层级；二者都不作为新
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6.2-astra` | 1050000 / 128000 | USD：8 / 40 | `modelName`→[openai-astra62-20261118](../SOURCES.md#openai-astra62-20261118)、`contextWindow`→[openai-astra62-20261118](../SOURCES.md#openai-astra62-20261118)、`maxOutputTokens`→[openai-astra62-20261118](../SOURCES.md#openai-astra62-20261118)、`capabilities`→[openai-astra62-20261118](../SOURCES.md#openai-astra62-20261118)、`inputPrice`→[openai-pricing62-20261118](../SOURCES.md#openai-pricing62-20261118)、`outputPrice`→[openai-pricing62-20261118](../SOURCES.md#openai-pricing62-20261118)、`extra.cachedInputPrice`→[openai-pricing62-20261118](../SOURCES.md#openai-pricing62-20261118)、`extra.responsesOnly`→[openai-latest62-20261118](../SOURCES.md#openai-latest62-20261118)、`extra.apiFormatOverride`→[openai-latest62-20261118](../SOURCES.md#openai-latest62-20261118)、`extra.thinkingOnly`→[openai-astra62-20261118](../SOURCES.md#openai-astra62-20261118)、`extra.samplingParametersDeprecated`→[openai-latest62-20261118](../SOURCES.md#openai-latest62-20261118) | [openai-astra62-20261118](../SOURCES.md#openai-astra62-20261118)、[openai-pricing62-20261118](../SOURCES.md#openai-pricing62-20261118)、[openai-latest62-20261118](../SOURCES.md#openai-latest62-20261118)、[o-price-v157](../SOURCES.md#o-price-v157) | partial | `58f8a80791d7a0fd96569f07acf10823c4f794bfa1d70c2b9b0fc6a3a919696a` |
+| `gpt-6.2-astra` | 1050000 / 128000 | USD：8 / 40 | `modelName`→[openai-astra62-20261118](../SOURCES.md#openai-astra62-20261118)、`contextWindow`→[openai-astra62-20261118](../SOURCES.md#openai-astra62-20261118)、`maxOutputTokens`→[openai-astra62-20261118](../SOURCES.md#openai-astra62-20261118)、`capabilities`→[openai-astra62-20261118](../SOURCES.md#openai-astra62-20261118)、`inputPrice`→[openai-pricing62-20261118](../SOURCES.md#openai-pricing62-20261118)、`outputPrice`→[openai-pricing62-20261118](../SOURCES.md#openai-pricing62-20261118)、`extra.cachedInputPrice`→[openai-pricing62-20261118](../SOURCES.md#openai-pricing62-20261118)、`extra.responsesOnly`→[openai-latest62-20261118](../SOURCES.md#openai-latest62-20261118)、`extra.apiFormatOverride`→[openai-latest62-20261118](../SOURCES.md#openai-latest62-20261118)、`extra.thinkingOnly`→[openai-astra62-20261118](../SOURCES.md#openai-astra62-20261118)、`extra.samplingParametersDeprecated`→[openai-latest62-20261118](../SOURCES.md#openai-latest62-20261118)、`extra.reasoning.supportedEfforts`→[openai-o-deploy-v158](../SOURCES.md#openai-o-deploy-v158) | [openai-astra62-20261118](../SOURCES.md#openai-astra62-20261118)、[openai-pricing62-20261118](../SOURCES.md#openai-pricing62-20261118)、[openai-latest62-20261118](../SOURCES.md#openai-latest62-20261118)、[o-price-v157](../SOURCES.md#o-price-v157)、[openai-o-deploy-v158](../SOURCES.md#openai-o-deploy-v158) | partial | `58f8a80791d7a0fd96569f07acf10823c4f794bfa1d70c2b9b0fc6a3a919696a` |
 
 ### compute/providers/openai-codex.json
 
@@ -184,6 +184,10 @@ Ultra是上层subagents编排，Ultrafast是速度层级；二者都不作为新
 - `compute/providers/openai.json`。原厂同名 Standard 文本短档按百万 token 核对，长上下文、持久缓存、批处理和加速档单独计量。 [o-price-v157](../SOURCES.md#o-price-v157) · [openai-astra62-20261118](../SOURCES.md#openai-astra62-20261118)
 - `compute/providers/openai-codex.json`。固定提交 Codex 表列默认窗口 272000、可选大窗口 872000、默认档 low。当前只登记客户端可表达的档位。表未列固定输出，现有输出为兼容预算。 [o-git-v151](../SOURCES.md#o-git-v151) · [openai-work-models-20261118](../SOURCES.md#openai-work-models-20261118)
 - `compute/model-specs/openai.json`。官方型号页可比对输入或窗口 1050000、输出 128000。对话、批量及付费平台合同按来源页所列字段边界处理。 [openai-astra62-20261118](../SOURCES.md#openai-astra62-20261118)
+
+## 2026-12-26 批次 158 复核
+
+- `compute/providers/openai.json`。部署指南逐项确认原厂 Responses 的 low、medium、high、xhigh、max；推理指南确认拒绝 none。 [openai-o-deploy-v158](../SOURCES.md#openai-o-deploy-v158)
 
 <!-- source-metadata:start -->
 ```json

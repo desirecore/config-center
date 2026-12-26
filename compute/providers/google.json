@@ -243,8 +243,6 @@
       ],
       "inputPrice": 0.25,
       "outputPrice": 1.5,
-      "defaultTemperature": 1,
-      "defaultTopP": 0.95,
       "extra": {
         "audioInputPrice": 0.5,
         "cachePricing": {
@@ -283,8 +281,6 @@
       ],
       "inputPrice": 2,
       "outputPrice": 12,
-      "defaultTemperature": 1,
-      "defaultTopP": 0.95,
       "extra": {
         "pricingNotes": "Standard paid tier text/image/video price for prompts <= 200K tokens; prompts > 200K are $4 input and $18 output per 1M tokens.",
         "cachePricing": {
@@ -314,8 +310,6 @@
       ],
       "inputPrice": 0.5,
       "outputPrice": 3,
-      "defaultTemperature": 1,
-      "defaultTopP": 0.95,
       "extra": {
         "pricingNotes": "Standard paid tier text/image/video price; audio input is $1.00 per 1M tokens.",
         "cachePricing": {

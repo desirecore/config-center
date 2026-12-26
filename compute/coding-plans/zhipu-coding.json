@@ -50,8 +50,6 @@
       "serviceType": [
         "chat"
       ],
-      "defaultTemperature": 1,
-      "defaultTopP": 0.95,
       "description": "智谱 GLM-5.3 大推理模型，面向复杂软件工程与长程 Agent 任务，100 万上下文；强制思考，无法关闭",
       "extra": {
         "adaptiveThinking": true,
@@ -65,7 +63,7 @@
           ],
           "defaultEffort": "max"
         },
-        "pricingNotes": "国内官方标准价，人民币/百万 tokens；Flash 限时优惠以控制台实际结算为准。"
+        "pricingNotes": "国际 Coding Plan 使用套餐额度，国内按量价表不适用。"
       },
       "source": "preset"
     },
@@ -94,8 +92,6 @@
         "multilingual",
         "fast"
       ],
-      "defaultTemperature": 1,
-      "defaultTopP": 0.95,
       "extra": {
         "adaptiveThinking": true,
         "supportsThinking": true,

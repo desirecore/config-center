@@ -24,7 +24,7 @@
 
 | 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
 | --- | --- | --- | --- |
-| [`BAAI/bge-m3`](../../model-sources/providers/siliconflow/models/baai--bge-m3.md) | [`compute/providers/siliconflow.json`](../../../compute/providers/siliconflow.json) | `contextWindow`、`maxOutputTokens`、`outputPrice` | [siliconflow](../../model-sources/providers/siliconflow/SOURCES.md#siliconflow)：fetched；[sf-price-v151](../../model-sources/providers/siliconflow/SOURCES.md#sf-price-v151)：fetched；[sf-live-v151](../../model-sources/providers/siliconflow/SOURCES.md#sf-live-v151)：fetched |
+| [`BAAI/bge-m3`](../../model-sources/providers/siliconflow/models/baai--bge-m3.md) | [`compute/providers/siliconflow.json`](../../../compute/providers/siliconflow.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [siliconflow](../../model-sources/providers/siliconflow/SOURCES.md#siliconflow)：fetched；[sf-price-v151](../../model-sources/providers/siliconflow/SOURCES.md#sf-price-v151)：fetched；[sf-live-v151](../../model-sources/providers/siliconflow/SOURCES.md#sf-live-v151)：fetched；[sf-m3-catalog-v158](../../model-sources/providers/siliconflow/SOURCES.md#sf-m3-catalog-v158)：fetched |
 | [`Qwen/Qwen3.8-27B`](../../model-sources/providers/siliconflow/models/qwen--qwen3.8-27b.md) | [`compute/providers/siliconflow.json`](../../../compute/providers/siliconflow.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [sf-live-v151](../../model-sources/providers/siliconflow/SOURCES.md#sf-live-v151)：fetched；[sf-price-v151](../../model-sources/providers/siliconflow/SOURCES.md#sf-price-v151)：fetched |
 
 ## 历史身份/参数不证明当前可用性（0 条）

@@ -86,8 +86,7 @@
     "long_context",
     "tool_use"
   ],
-  "spec.supportsReasoning": true,
-  "spec.defaultTemperature": 1
+  "spec.supportsReasoning": true
 }
 ```
 <!-- source-details:end -->
@@ -96,7 +95,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5.1` | 400000 / 128000 | 非计价主数据 | `id`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、`spec.contextWindow`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、`spec.maxOutputTokens`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、`spec.supportsReasoning`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150) | partial | `497b464571284b8c5a83ede641032997d1b0fcf22a132d239aa329df2f70c918` |
+| `gpt-5.1` | 400000 / 128000 | 非计价主数据 | `id`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、`spec.contextWindow`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、`spec.maxOutputTokens`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、`spec.supportsReasoning`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、[openai-o-gpt-5.1-v158](../SOURCES.md#openai-o-gpt-5.1-v158)、[openai-o-reason-v158](../SOURCES.md#openai-o-reason-v158)、[openai-o-resp-v158](../SOURCES.md#openai-o-resp-v158) | partial | `fb71c7dfca607af4f1d2d4be5c6ad851e00c4b0a738bac2abadd78748994c7e8` |
 
 ## 下次更新核查
 
@@ -105,6 +104,10 @@
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 158 复核
+
+- `compute/model-specs/openai.json`。Responses 通用采样参数的支持取决于型号和思考状态。移除未能按精确型号与完整协议核实的固定共享 temperature。 [openai-o-gpt-5.1-v158](../SOURCES.md#openai-o-gpt-5.1-v158) · [openai-o-reason-v158](../SOURCES.md#openai-o-reason-v158) · [openai-o-resp-v158](../SOURCES.md#openai-o-resp-v158)
 
 <!-- source-metadata:start -->
 ```json

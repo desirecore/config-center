@@ -205,42 +205,6 @@
       "verification": "inherited-not-reverified"
     },
     {
-      "accessId": "provider-baichuan-001",
-      "apiModelId": "Baichuan-M3-Plus",
-      "field": "defaultTopP",
-      "value": 0.85,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/baichuan.json#Baichuan-M3-Plus",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-baichuan-001",
-      "apiModelId": "Baichuan-M3",
-      "field": "defaultTopP",
-      "value": 0.85,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/baichuan.json#Baichuan-M3",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-baichuan-001",
-      "apiModelId": "Baichuan-M2-Plus",
-      "field": "defaultTopP",
-      "value": 0.85,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/baichuan.json#Baichuan-M2-Plus",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-baichuan-001",
-      "apiModelId": "Baichuan-M2",
-      "field": "defaultTopP",
-      "value": 0.85,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/baichuan.json#Baichuan-M2",
-      "verification": "inherited-not-reverified"
-    },
-    {
       "accessId": "provider-cohere-001",
       "apiModelId": "embed-v5.0-fast",
       "field": "capabilities",
@@ -265,31 +229,22 @@
       "verification": "inherited-not-reverified"
     },
     {
-      "accessId": "provider-cohere-001",
-      "apiModelId": "command-a-03-2025",
-      "field": "defaultTopP",
-      "value": 0.75,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/cohere.json#command-a-03-2025",
-      "verification": "inherited-not-reverified"
+      "accessId": "provider-dashscope-001",
+      "apiModelId": "qwen3.7-text-embedding-flash",
+      "field": "contextWindow",
+      "value": 128000,
+      "reason": "北京同步向量单条文本上限",
+      "evidence": "https://help.aliyun.com/zh/model-studio/embedding",
+      "verification": "officially-verified-access-contract"
     },
     {
-      "accessId": "provider-cohere-001",
-      "apiModelId": "command-r7b-12-2024",
-      "field": "defaultTopP",
-      "value": 0.75,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/cohere.json#command-r7b-12-2024",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-cohere-001",
-      "apiModelId": "embed-v4.0",
-      "field": "maxOutputTokens",
-      "value": 0,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/cohere.json#embed-v4.0",
-      "verification": "inherited-not-reverified"
+      "accessId": "provider-dashscope-001",
+      "apiModelId": "qwen3.7-text-embedding",
+      "field": "contextWindow",
+      "value": 128000,
+      "reason": "北京同步向量单条文本上限",
+      "evidence": "https://help.aliyun.com/zh/model-studio/embedding",
+      "verification": "officially-verified-access-contract"
     },
     {
       "accessId": "provider-dashscope-001",
@@ -372,24 +327,6 @@
     },
     {
       "accessId": "provider-dashscope-001",
-      "apiModelId": "qwen3.7-max",
-      "field": "defaultTemperature",
-      "value": 0.6,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/dashscope.json#qwen3.7-max",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-001",
-      "apiModelId": "qwen3.7-max",
-      "field": "defaultTopP",
-      "value": 0.95,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/dashscope.json#qwen3.7-max",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-001",
       "apiModelId": "qwen3.7-plus",
       "field": "serviceType",
       "value": [
@@ -420,47 +357,11 @@
     },
     {
       "accessId": "provider-dashscope-001",
-      "apiModelId": "qwen3.7-plus",
-      "field": "defaultTemperature",
-      "value": 0.6,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/dashscope.json#qwen3.7-plus",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-001",
-      "apiModelId": "qwen3.7-plus",
-      "field": "defaultTopP",
-      "value": 0.95,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/dashscope.json#qwen3.7-plus",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-001",
-      "apiModelId": "qwen3.6-flash",
-      "field": "defaultTopP",
-      "value": 0.95,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/dashscope.json#qwen3.6-flash",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-001",
       "apiModelId": "qwen-long",
       "field": "defaultTopP",
       "value": 0.8,
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/dashscope.json#qwen-long",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-001",
-      "apiModelId": "qwen3-vl-plus",
-      "field": "defaultTopP",
-      "value": 0.8,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/dashscope.json#qwen3-vl-plus",
       "verification": "inherited-not-reverified"
     },
     {
@@ -759,42 +660,6 @@
       "reason": "直连沿用原有规划窗口，原厂仅给出独立输入和输出上限",
       "evidence": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite.md",
       "verification": "local-policy-not-vendor-limit-proof"
-    },
-    {
-      "accessId": "provider-google-001",
-      "apiModelId": "gemini-3.1-flash-lite",
-      "field": "defaultTemperature",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/google.json#gemini-3.1-flash-lite",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-google-001",
-      "apiModelId": "gemini-3.1-flash-lite",
-      "field": "defaultTopP",
-      "value": 0.95,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/google.json#gemini-3.1-flash-lite",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-google-001",
-      "apiModelId": "gemini-3.1-pro-preview",
-      "field": "defaultTopP",
-      "value": 0.95,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/google.json#gemini-3.1-pro-preview",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-google-001",
-      "apiModelId": "gemini-3-flash-preview",
-      "field": "defaultTopP",
-      "value": 0.95,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/google.json#gemini-3-flash-preview",
-      "verification": "inherited-not-reverified"
     },
     {
       "accessId": "provider-minimax-001",
@@ -2004,6 +1869,15 @@
     },
     {
       "accessId": "provider-openrouter-001",
+      "apiModelId": "z-ai/glm-5.3",
+      "field": "maxOutputTokens",
+      "value": 131072,
+      "reason": "该精确托管 ID 当前公开端点中最小的已发布输出上限",
+      "evidence": "https://openrouter.ai/api/v1/models/z-ai/glm-5.3/endpoints",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-openrouter-001",
       "apiModelId": "moonshotai/kimi-k3",
       "field": "serviceType",
       "value": [
@@ -3088,18 +2962,9 @@
       "apiModelId": "BAAI/bge-m3",
       "field": "contextWindow",
       "value": 8192,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/siliconflow.json#BAAI/bge-m3",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-siliconflow-001",
-      "apiModelId": "BAAI/bge-m3",
-      "field": "maxOutputTokens",
-      "value": 0,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/siliconflow.json#BAAI/bge-m3",
-      "verification": "inherited-not-reverified"
+      "reason": "国内非 Pro 嵌入型号的单条文本输入长度",
+      "evidence": "https://www.siliconflow.cn/models/BAAI%2Fbge-m3",
+      "verification": "officially-verified-access-contract"
     },
     {
       "accessId": "provider-siliconflow-001",
@@ -3204,24 +3069,6 @@
     },
     {
       "accessId": "provider-xai-001",
-      "apiModelId": "grok-4.3",
-      "field": "defaultTemperature",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/xai.json#grok-4.3",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-xai-001",
-      "apiModelId": "grok-4.3",
-      "field": "defaultTopP",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/xai.json#grok-4.3",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-xai-001",
       "apiModelId": "grok-4.20-0309-reasoning",
       "field": "capabilities",
       "value": [
@@ -3232,15 +3079,6 @@
         "structured_output",
         "long_context"
       ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/xai.json#grok-4.20-0309-reasoning",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-xai-001",
-      "apiModelId": "grok-4.20-0309-reasoning",
-      "field": "defaultTopP",
-      "value": 1,
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/xai.json#grok-4.20-0309-reasoning",
       "verification": "inherited-not-reverified"
@@ -3339,6 +3177,33 @@
       "verification": "inherited-not-reverified"
     },
     {
+      "accessId": "provider-xunfei-001",
+      "apiModelId": "4.0Ultra",
+      "field": "maxInputTokens",
+      "value": 32768,
+      "reason": "Ultra HTTP 最大输入 32K，按同页 32K 输出对应 32768 换算。",
+      "evidence": "https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html",
+      "verification": "officially-verified-independent-budget"
+    },
+    {
+      "accessId": "provider-zhipu-001",
+      "apiModelId": "glm-5.3-flash",
+      "field": "contextWindow",
+      "value": 1000000,
+      "reason": "模型卡 1M，国内 Anthropic 接入使用保守的客户端预算",
+      "evidence": "https://docs.bigmodel.cn/cn/guide/models/vlm/glm-5.3-flash.md",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-zhipu-001",
+      "apiModelId": "glm-5.3",
+      "field": "contextWindow",
+      "value": 1000000,
+      "reason": "模型卡 1M，国内 Anthropic 接入使用保守的客户端预算",
+      "evidence": "https://docs.bigmodel.cn/cn/guide/models/text/glm-5.3.md",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
       "accessId": "provider-zhipu-001",
       "apiModelId": "glm-5.2",
       "field": "serviceType",
@@ -3363,10 +3228,10 @@
       "accessId": "provider-zhipu-001",
       "apiModelId": "glm-5.2",
       "field": "maxOutputTokens",
-      "value": 131072,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/zhipu.json#glm-5.2",
-      "verification": "inherited-not-reverified"
+      "value": 128000,
+      "reason": "模型说明给出 128K。国内 Anthropic 兼容通道按十进制采用保守的本地输出预算。",
+      "evidence": "https://docs.bigmodel.cn/cn/guide/models/text/glm-5.2.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-zhipu-001",
@@ -3389,24 +3254,6 @@
     },
     {
       "accessId": "provider-zhipu-001",
-      "apiModelId": "glm-5.2",
-      "field": "defaultTemperature",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/zhipu.json#glm-5.2",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-zhipu-001",
-      "apiModelId": "glm-5.2",
-      "field": "defaultTopP",
-      "value": 0.95,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/zhipu.json#glm-5.2",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-zhipu-001",
       "apiModelId": "glm-5.1",
       "field": "serviceType",
       "value": [
@@ -3421,19 +3268,10 @@
       "accessId": "provider-zhipu-001",
       "apiModelId": "glm-5.1",
       "field": "maxOutputTokens",
-      "value": 131072,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/zhipu.json#glm-5.1",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-zhipu-001",
-      "apiModelId": "glm-5.1",
-      "field": "defaultTopP",
-      "value": 0.95,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/zhipu.json#glm-5.1",
-      "verification": "inherited-not-reverified"
+      "value": 128000,
+      "reason": "模型说明给出 128K。国内 Anthropic 兼容通道按十进制采用保守的本地输出预算。",
+      "evidence": "https://docs.bigmodel.cn/cn/guide/models/text/glm-5.1.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-zhipu-001",
@@ -3451,10 +3289,10 @@
       "accessId": "provider-zhipu-001",
       "apiModelId": "glm-5-turbo",
       "field": "maxOutputTokens",
-      "value": 131072,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/zhipu.json#glm-5-turbo",
-      "verification": "inherited-not-reverified"
+      "value": 128000,
+      "reason": "模型说明给出 128K。国内 Anthropic 兼容通道按十进制采用保守的本地输出预算。",
+      "evidence": "https://docs.bigmodel.cn/cn/guide/models/text/glm-5-turbo.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-zhipu-001",
@@ -3476,15 +3314,6 @@
     },
     {
       "accessId": "provider-zhipu-001",
-      "apiModelId": "glm-5-turbo",
-      "field": "defaultTopP",
-      "value": 0.95,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/zhipu.json#glm-5-turbo",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-zhipu-001",
       "apiModelId": "glm-5",
       "field": "serviceType",
       "value": [
@@ -3499,19 +3328,10 @@
       "accessId": "provider-zhipu-001",
       "apiModelId": "glm-5",
       "field": "maxOutputTokens",
-      "value": 131072,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/zhipu.json#glm-5",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-zhipu-001",
-      "apiModelId": "glm-5",
-      "field": "defaultTopP",
-      "value": 0.95,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/zhipu.json#glm-5",
-      "verification": "inherited-not-reverified"
+      "value": 128000,
+      "reason": "模型说明给出 128K。国内 Anthropic 兼容通道按十进制采用保守的本地输出预算。",
+      "evidence": "https://docs.bigmodel.cn/cn/guide/models/glm-5.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-zhipu-001",
@@ -3529,10 +3349,10 @@
       "accessId": "provider-zhipu-001",
       "apiModelId": "glm-4.7",
       "field": "maxOutputTokens",
-      "value": 131072,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/zhipu.json#glm-4.7",
-      "verification": "inherited-not-reverified"
+      "value": 128000,
+      "reason": "模型说明给出 128K。国内 Anthropic 兼容通道按十进制采用保守的本地输出预算。",
+      "evidence": "https://docs.bigmodel.cn/cn/guide/models/text/glm-4.7.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-zhipu-001",
@@ -3548,15 +3368,6 @@
         "tool_use",
         "agent"
       ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/zhipu.json#glm-4.7",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-zhipu-001",
-      "apiModelId": "glm-4.7",
-      "field": "defaultTopP",
-      "value": 0.95,
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/zhipu.json#glm-4.7",
       "verification": "inherited-not-reverified"
@@ -3586,10 +3397,10 @@
       "accessId": "provider-zhipu-001",
       "apiModelId": "glm-4.7-flashx",
       "field": "maxOutputTokens",
-      "value": 131072,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/zhipu.json#glm-4.7-flashx",
-      "verification": "inherited-not-reverified"
+      "value": 128000,
+      "reason": "模型说明给出 128K。国内 Anthropic 兼容通道按十进制采用保守的本地输出预算。",
+      "evidence": "https://docs.bigmodel.cn/cn/guide/models/text/glm-4.7.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-zhipu-001",
@@ -3608,39 +3419,12 @@
     },
     {
       "accessId": "provider-zhipu-001",
-      "apiModelId": "glm-4.7-flashx",
-      "field": "defaultTemperature",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/zhipu.json#glm-4.7-flashx",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-zhipu-001",
-      "apiModelId": "glm-4.7-flashx",
-      "field": "defaultTopP",
-      "value": 0.95,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/zhipu.json#glm-4.7-flashx",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-zhipu-001",
       "apiModelId": "glm-5v-turbo",
       "field": "maxOutputTokens",
-      "value": 131072,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/zhipu.json#glm-5v-turbo",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-zhipu-001",
-      "apiModelId": "glm-5v-turbo",
-      "field": "defaultTopP",
-      "value": 0.95,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/zhipu.json#glm-5v-turbo",
-      "verification": "inherited-not-reverified"
+      "value": 128000,
+      "reason": "模型说明给出 128K。国内 Anthropic 兼容通道按十进制采用保守的本地输出预算。",
+      "evidence": "https://docs.bigmodel.cn/cn/guide/models/vlm/glm-5v-turbo.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-zhipu-001",
@@ -3662,15 +3446,6 @@
     },
     {
       "accessId": "provider-zhipu-001",
-      "apiModelId": "glm-4.6v",
-      "field": "defaultTopP",
-      "value": 0.95,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/zhipu.json#glm-4.6v",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-zhipu-001",
       "apiModelId": "glm-4.6",
       "field": "serviceType",
       "value": [
@@ -3685,10 +3460,10 @@
       "accessId": "provider-zhipu-001",
       "apiModelId": "glm-4.6",
       "field": "maxOutputTokens",
-      "value": 131072,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/zhipu.json#glm-4.6",
-      "verification": "inherited-not-reverified"
+      "value": 128000,
+      "reason": "模型说明给出 128K。国内 Anthropic 兼容通道按十进制采用保守的本地输出预算。",
+      "evidence": "https://docs.bigmodel.cn/cn/guide/models/text/glm-4.6.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-zhipu-001",
@@ -3703,15 +3478,6 @@
         "long_context",
         "tool_use"
       ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/zhipu.json#glm-4.6",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-zhipu-001",
-      "apiModelId": "glm-4.6",
-      "field": "defaultTopP",
-      "value": 0.95,
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/zhipu.json#glm-4.6",
       "verification": "inherited-not-reverified"
@@ -3762,8 +3528,8 @@
       "apiModelId": "qwen3.7-plus",
       "field": "maxOutputTokens",
       "value": 65536,
-      "reason": "保留既有套餐的单次输出预算，不从北京按量 API 推定套餐上限",
-      "evidence": "compute/coding-plans/dashscope-coding.json#qwen3.7-plus",
+      "reason": "此值复现旧 Coding Plan 官方 OpenClaw 示例，并作为客户端预算",
+      "evidence": "https://help.aliyun.com/zh/model-studio/coding-plan-faq",
       "verification": "local-policy-not-vendor-limit-proof"
     },
     {
@@ -3905,6 +3671,24 @@
       "value": 32768,
       "reason": "保留百炼套餐既有输出预算，套餐独立上限待核",
       "evidence": "compute/coding-plans/dashscope-token-plan.json#glm-5.2",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-dashscope-token-plan-001",
+      "apiModelId": "deepseek-v4-flash-0731",
+      "field": "contextWindow",
+      "value": 1000000,
+      "reason": "沿用百炼 Token Plan 客户端预算。公开工具的不同协议设置不定义本入口硬上限。",
+      "evidence": "compute/coding-plans/dashscope-token-plan.json#deepseek-v4-flash-0731",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-dashscope-token-plan-001",
+      "apiModelId": "deepseek-v4-flash-0731",
+      "field": "maxOutputTokens",
+      "value": 384000,
+      "reason": "沿用百炼 Token Plan 客户端预算。公开工具的不同协议设置不定义本入口硬上限。",
+      "evidence": "compute/coding-plans/dashscope-token-plan.json#deepseek-v4-flash-0731",
       "verification": "local-policy-not-vendor-limit-proof"
     },
     {
@@ -4733,6 +4517,24 @@
     },
     {
       "accessId": "provider-zhipu-coding-001",
+      "apiModelId": "glm-5.3",
+      "field": "contextWindow",
+      "value": 1048576,
+      "reason": "保留旧版国际套餐客户端预算。共享原厂参数调整不会改变此接入。",
+      "evidence": "https://docs.z.ai/devpack/latest-model.md",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-zhipu-coding-001",
+      "apiModelId": "glm-5.3",
+      "field": "maxOutputTokens",
+      "value": 131072,
+      "reason": "保留旧版国际套餐客户端预算。共享原厂参数调整不会改变此接入。",
+      "evidence": "https://docs.z.ai/devpack/latest-model.md",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-zhipu-coding-001",
       "apiModelId": "glm-5.3-flash",
       "field": "capabilities",
       "value": [
@@ -4752,6 +4554,24 @@
       "reason": "preserved-access-contract",
       "evidence": "compute/coding-plans/zhipu-coding.json#glm-5.3-flash",
       "verification": "inherited-not-reverified"
+    },
+    {
+      "accessId": "provider-zhipu-coding-001",
+      "apiModelId": "glm-5.3-flash",
+      "field": "contextWindow",
+      "value": 1048576,
+      "reason": "保留旧版国际套餐客户端预算。共享原厂参数调整不会改变此接入。",
+      "evidence": "https://docs.z.ai/devpack/latest-model.md",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-zhipu-coding-001",
+      "apiModelId": "glm-5.3-flash",
+      "field": "maxOutputTokens",
+      "value": 131072,
+      "reason": "保留旧版国际套餐客户端预算。共享原厂参数调整不会改变此接入。",
+      "evidence": "https://docs.z.ai/devpack/latest-model.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-zhipu-coding-001",

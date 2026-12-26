@@ -134,6 +134,16 @@
 
 [官方资料](https://github.com/XiaomiMiMo/MiMo-Code/blob/0be6ddd91514c906440b2c6503d3009f909efa39/README.zh.md#L21-L35) · `fetched`。本次核查时官方主分支仍以 V2.6 Pro、Flash 介绍桌面端，没有将 X-Preview 定义成这两个 API 的别名。
 
+## 2026-12-26 批次 158
+
+### xm-thinking-api-v158
+
+[官方原文](https://mimo.mi.com/docs/en-US/api/chat/openai-api-post) · `fetched`。三款 V2.6 指定型号的 thinking.type 默认 enabled，可关闭。
+
+### xm-retirement-v158
+
+[官方原文](https://mimo.mi.com/docs/zh-CN/updates/deprecate) · `fetched`。V2.5 旧请求名 2026-10-14 临时转发、10-21 下线。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -360,6 +370,26 @@
       "checkedAt": "2026-12-26",
       "retrieval": "fetched",
       "contentSha256": "8c4bfe86a0a5cb93592b9d6ed5ca3e92365a27ed0699309c5d343bcc2760382a"
+    },
+    {
+      "id": "xm-thinking-api-v158",
+      "url": "https://mimo.mi.com/docs/en-US/api/chat/openai-api-post",
+      "resolvedUrl": "https://mimo.mi.com/docs/en-US/api/chat/openai-api-post",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "三款 V2.6 指定型号的 thinking.type 默认 enabled，可关闭。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "b65c5e3a3cab3f8523a3f930331b9c6b9b3955019932b0222b1706fdd5f528e8"
+    },
+    {
+      "id": "xm-retirement-v158",
+      "url": "https://mimo.mi.com/docs/zh-CN/updates/deprecate",
+      "resolvedUrl": "https://mimo.mi.com/docs/zh-CN/updates/deprecate",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "V2.5 旧请求名 2026-10-14 临时转发、10-21 下线。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "fe2ff864d56587daca4f2f24f4e600b582e0be5907e36bb3a84046ec7fb74f1d"
     }
   ]
 }

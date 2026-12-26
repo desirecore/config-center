@@ -24,7 +24,6 @@
 ```json
 {
   "contextWindow": 128000,
-  "maxOutputTokens": 0,
   "serviceType": [
     "embedding"
   ],
@@ -32,10 +31,8 @@
     "text_embedding",
     "multilingual"
   ],
-  "inputPrice": 0.12,
-  "outputPrice": 0,
   "extra.defaultDimension": 1536,
-  "extra.pricingNotes": "Embedding models are priced by embedded tokens; price is per 1M tokens. Compatibility API 不接受 dimensions 参数；返回默认维度，多维度选择需原生 Embed API。"
+  "extra.pricingNotes": "按嵌入输入 token 计费。兼容端点的 Embed 4 公开单价未确认。兼容 API 不接受 dimensions 参数，维度选择使用原生 Embed API。"
 }
 ```
 <!-- source-details:end -->
@@ -44,7 +41,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `embed-v4.0` | 128000 / 0 | USD：0.12 / 0 | `modelName`→[cohere-models](../SOURCES.md#cohere-models)、`extra.defaultDimension`→[cohere-models](../SOURCES.md#cohere-models)、`contextWindow`→[c-embedding-v157](../SOURCES.md#c-embedding-v157) | [cohere-models](../SOURCES.md#cohere-models)、[c-embedding-v157](../SOURCES.md#c-embedding-v157) | partial | `1b14287bc87b2f32efa8a5a8eafc13c972fa2e4fd7bc3fa4c00262dfe33ecf0d` |
+| `embed-v4.0` | 128000 / 未声明 | USD：未声明 / 未声明 | `modelName`→[cohere-models](../SOURCES.md#cohere-models)、`extra.defaultDimension`→[cohere-models](../SOURCES.md#cohere-models)、`contextWindow`→[c-embedding-v157](../SOURCES.md#c-embedding-v157) | [cohere-models](../SOURCES.md#cohere-models)、[c-embedding-v157](../SOURCES.md#c-embedding-v157)、[cohere-co-embed-v158](../SOURCES.md#cohere-co-embed-v158)、[cohere-co-compat-v158](../SOURCES.md#cohere-co-compat-v158)、[cohere-co-price2-v158](../SOURCES.md#cohere-co-price2-v158) | partial | `2ed7628c441edcae892f9549242552cdf2ddb3723d86752c61a755149c1b1ddc` |
 
 ### compute/model-specs/cohere.json
 
@@ -100,6 +97,10 @@
 
 - `compute/providers/cohere.json`。Cohere 官方 Embed 表给出型号与 128k 输入，原生端点的维度参数和兼容层是否可透传分别核查。 [c-embedding-v157](../SOURCES.md#c-embedding-v157) · [cohere-models](../SOURCES.md#cohere-models)
 - `compute/model-specs/cohere.json`。Cohere 官方 Embed 表给出型号与 128k 输入，原生端点的维度参数和兼容层是否可透传分别核查。 [c-embedding-v157](../SOURCES.md#c-embedding-v157) · [cohere-models](../SOURCES.md#cohere-models)
+
+## 2026-12-26 批次 158 复核
+
+- `compute/providers/cohere.json`。兼容 Embeddings 返回向量，根据嵌入输入 token 收费。当前官文未列 Embed 4 在此接口的精确单价；清除旧价、输出 0 及文本输出预算。 [cohere-co-embed-v158](../SOURCES.md#cohere-co-embed-v158) · [cohere-co-compat-v158](../SOURCES.md#cohere-co-compat-v158) · [cohere-co-price2-v158](../SOURCES.md#cohere-co-price2-v158)
 
 <!-- source-metadata:start -->
 ```json

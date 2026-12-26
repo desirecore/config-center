@@ -414,6 +414,24 @@ Google API gemini-3.7-flash 型号页，区分输入 token 限制与输出 token
 
 Google API gemini-3.8-flash 型号页，区分输入 token 限制与输出 token 限制。 [官方资料](https://aistudio.google.com/docs/models/gemini-3.8-flash.md)
 
+## 2026-12-26 批次 158 复核
+
+### google-g-thinking-v158
+
+Gemini 原生思考功能页列当前精确型号的档位和默认。 [官方资料](https://aistudio.google.com/docs/thinking.md)
+
+### google-g-life-v158
+
+旧型号当前生命周期以及仍接受请求的转发关系。 [官方资料](https://aistudio.google.com/docs/deprecations.md)
+
+### google-g-schema-v158
+
+原生 GenerateContent 的采样默认由具体 Models API 记录决定。 [官方资料](https://ai.google.dev/api/generate-content.md)
+
+### google-g-embed-v158
+
+Gemini Embedding 2 精确请求 ID、输入模态与向量维度。 [官方资料](https://aistudio.google.com/docs/embeddings.md)
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1220,6 +1238,46 @@ Google API gemini-3.8-flash 型号页，区分输入 token 限制与输出 token
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "5253493950ce00fde05e32b9e231dcba5aae9c31386c9ebee345828370a5714a"
+    },
+    {
+      "id": "google-g-thinking-v158",
+      "url": "https://aistudio.google.com/docs/thinking.md",
+      "resolvedUrl": "https://aistudio.google.com/docs/thinking.md",
+      "kind": "official-doc",
+      "scope": "Gemini 原生思考功能页列当前精确型号的档位和默认。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "87ef0341b014dd7ab808cee3cad89daf6c34850ad08c8ff79e23b8ec132df745"
+    },
+    {
+      "id": "google-g-life-v158",
+      "url": "https://aistudio.google.com/docs/deprecations.md",
+      "resolvedUrl": "https://aistudio.google.com/docs/deprecations.md",
+      "kind": "official-doc",
+      "scope": "旧型号当前生命周期以及仍接受请求的转发关系。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "0732d1dec76fa5ab8d81f130d71249c8fe61ac6932c09becc1700a19944f1d17"
+    },
+    {
+      "id": "google-g-schema-v158",
+      "url": "https://ai.google.dev/api/generate-content.md",
+      "resolvedUrl": "https://ai.google.dev/api/generate-content.md",
+      "kind": "official-doc",
+      "scope": "原生 GenerateContent 的采样默认由具体 Models API 记录决定。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "05084ccd51ba3212bf3212652cfbc727305cfe021860b8ae52dd7bb42c06dafe"
+    },
+    {
+      "id": "google-g-embed-v158",
+      "url": "https://aistudio.google.com/docs/embeddings.md",
+      "resolvedUrl": "https://aistudio.google.com/docs/embeddings.md",
+      "kind": "official-doc",
+      "scope": "Gemini Embedding 2 精确请求 ID、输入模态与向量维度。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "1d393831382860b846959c7205b348aee524162c7cf4634ed178093b11e89774"
     }
   ]
 }

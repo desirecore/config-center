@@ -43,15 +43,13 @@
       "serviceType": [
         "embedding"
       ],
-      "description": "多语言 Embedding 模型，支持 8K 上下文，免费版",
+      "description": "国内非 Pro 的多语言文本嵌入。单条输入最多 8192 token，输入计费项免费。",
       "contextWindow": 8192,
-      "maxOutputTokens": 0,
       "capabilities": [
         "text_embedding",
         "multilingual"
       ],
       "inputPrice": 0,
-      "outputPrice": 0,
       "extra": {}
     }
   ]

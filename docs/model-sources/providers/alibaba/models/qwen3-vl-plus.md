@@ -16,6 +16,12 @@
 - [compute/providers/dashscope.json](../access/providers--dashscope.md)
 - [compute/model-specs/qwen.json](../access/model-specs--qwen.md)
 
+## 2026-12-26 批次 158 复核
+
+**compute/providers/dashscope.json** 官方兼容接口按思考模式和载荷分别取采样默认值，撤掉单一温度与 top_p 配置，由服务端按当前模式处理。原已核模型尺寸与按量费率保留。 [ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158)、[ali-qwen3-vl-plus-20261226](../SOURCES.md#ali-qwen3-vl-plus-20261226)、[ali-model-pricing-review-20261226](../SOURCES.md#ali-model-pricing-review-20261226)
+
+**compute/model-specs/qwen.json** 官方兼容接口按思考模式和载荷分别取采样默认值，撤掉单一温度与 top_p 配置，由服务端按当前模式处理。原已核模型尺寸与按量费率保留。 [ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158)、[ali-qwen3-vl-plus-20261226](../SOURCES.md#ali-qwen3-vl-plus-20261226)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -42,8 +48,6 @@
     "chart_analysis",
     "tool_use"
   ],
-  "defaultTemperature": 0.7,
-  "defaultTopP": 0.8,
   "inputPrice": 1,
   "outputPrice": 10,
   "extra.pricingTiers": [
@@ -74,7 +78,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3-vl-plus` | 262144 / 32768 | CNY：1 / 10 | `modelName`→[ali-qwen3-vl-plus-20261226](../SOURCES.md#ali-qwen3-vl-plus-20261226)、`contextWindow`→[ali-qwen3-vl-plus-20261226](../SOURCES.md#ali-qwen3-vl-plus-20261226)、`maxOutputTokens`→[ali-qwen3-vl-plus-20261226](../SOURCES.md#ali-qwen3-vl-plus-20261226)、`inputPrice`→[ali-qwen3-vl-plus-20261226](../SOURCES.md#ali-qwen3-vl-plus-20261226)、`outputPrice`→[ali-qwen3-vl-plus-20261226](../SOURCES.md#ali-qwen3-vl-plus-20261226)、`extra.pricingTiers`→[ali-qwen3-vl-plus-20261226](../SOURCES.md#ali-qwen3-vl-plus-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing), [bailian-qwen3-vl-plus-caps](../SOURCES.md#bailian-qwen3-vl-plus-caps), [bailian-function-calling](../SOURCES.md#bailian-function-calling)、[ali-qwen3-vl-plus-20261226](../SOURCES.md#ali-qwen3-vl-plus-20261226) | partial | `dc5410d78898d92daa3d561ae2fb56d5f6156214aa98371183d0a5f5363ee695` |
+| `qwen3-vl-plus` | 262144 / 32768 | CNY：1 / 10 | `modelName`→[ali-qwen3-vl-plus-20261226](../SOURCES.md#ali-qwen3-vl-plus-20261226)、`contextWindow`→[ali-qwen3-vl-plus-20261226](../SOURCES.md#ali-qwen3-vl-plus-20261226)、`maxOutputTokens`→[ali-qwen3-vl-plus-20261226](../SOURCES.md#ali-qwen3-vl-plus-20261226)、`inputPrice`→[ali-qwen3-vl-plus-20261226](../SOURCES.md#ali-qwen3-vl-plus-20261226)、`outputPrice`→[ali-qwen3-vl-plus-20261226](../SOURCES.md#ali-qwen3-vl-plus-20261226)、`extra.pricingTiers`→[ali-qwen3-vl-plus-20261226](../SOURCES.md#ali-qwen3-vl-plus-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[bailian-qwen3-vl-plus-caps](../SOURCES.md#bailian-qwen3-vl-plus-caps)、[bailian-function-calling](../SOURCES.md#bailian-function-calling)、[ali-qwen3-vl-plus-20261226](../SOURCES.md#ali-qwen3-vl-plus-20261226)、[ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158)、[ali-model-pricing-review-20261226](../SOURCES.md#ali-model-pricing-review-20261226) | partial | `44f2892c3f7e0874ec3fa9708e46220daf8a5f6c92075b7115d2686e577c3b5b` |
 
 - 2026-10-05 工具调用核对：`capabilities` 增加 `tool_use`。随共享规格继承。本接入是华北 2（北京）兼容端点，型号页北京地域 Function Calling 支持。依据：[bailian-qwen3-vl-plus-caps](../SOURCES.md#bailian-qwen3-vl-plus-caps)、[bailian-function-calling](../SOURCES.md#bailian-function-calling)。本次只核对工具调用一项，其余标签仍是本仓产品标签，核验状态不变。
 
@@ -99,8 +103,7 @@
     "ocr",
     "chart_analysis",
     "tool_use"
-  ],
-  "spec.defaultTemperature": 0.7
+  ]
 }
 ```
 <!-- source-details:end -->
@@ -109,7 +112,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3-vl-plus` | 262144 / 32768 | 非计价主数据 | `id`→[ali-qwen3-vl-plus-20261226](../SOURCES.md#ali-qwen3-vl-plus-20261226)、`spec.contextWindow`→[ali-qwen3-vl-plus-20261226](../SOURCES.md#ali-qwen3-vl-plus-20261226)、`spec.maxOutputTokens`→[ali-qwen3-vl-plus-20261226](../SOURCES.md#ali-qwen3-vl-plus-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing), [bailian-qwen3-vl-plus-caps](../SOURCES.md#bailian-qwen3-vl-plus-caps), [bailian-function-calling](../SOURCES.md#bailian-function-calling)、[ali-qwen3-vl-plus-20261226](../SOURCES.md#ali-qwen3-vl-plus-20261226) | partial | `c7672b30f4e396e8f3635e12553d9df4edff9390d792e99acc1de8d133600a35` |
+| `qwen3-vl-plus` | 262144 / 32768 | 非计价主数据 | `id`→[ali-qwen3-vl-plus-20261226](../SOURCES.md#ali-qwen3-vl-plus-20261226)、`spec.contextWindow`→[ali-qwen3-vl-plus-20261226](../SOURCES.md#ali-qwen3-vl-plus-20261226)、`spec.maxOutputTokens`→[ali-qwen3-vl-plus-20261226](../SOURCES.md#ali-qwen3-vl-plus-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[bailian-qwen3-vl-plus-caps](../SOURCES.md#bailian-qwen3-vl-plus-caps)、[bailian-function-calling](../SOURCES.md#bailian-function-calling)、[ali-qwen3-vl-plus-20261226](../SOURCES.md#ali-qwen3-vl-plus-20261226)、[ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158) | partial | `44f5e50cd060202638d8bb89ad9e2714e2d570092309cf7279b69deb4013f1c5` |
 
 - 2026-10-05 工具调用核对：`spec.capabilities` 增加 `tool_use`。百炼型号页模型能力表：华北 2（北京）Function Calling 支持，新加坡、法兰克福、弗吉尼亚、中国香港不支持；Function Calling 指南的支持清单列有 Qwen3-VL-Plus 系列。标签按北京地域记，其他地域接入不适用。依据：[bailian-qwen3-vl-plus-caps](../SOURCES.md#bailian-qwen3-vl-plus-caps)、[bailian-function-calling](../SOURCES.md#bailian-function-calling)。本次只核对工具调用一项，其余标签仍是本仓产品标签，核验状态不变。
 

@@ -12,6 +12,10 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。采用各公开端点共
 
 **`compute/providers/openrouter.json`** 对照精确目录和 70 个公开端点。目录未标到期。 已对照现有窗口、输出和已登记计价字段。 [or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-deepseek-deepseek-v4-1-flash-1214](../SOURCES.md#or-v157-deepseek-deepseek-v4-1-flash-1214)
 
+## 批次 158 复核
+
+**`compute/providers/openrouter.json`** 官方托管目录列出 max、high、low、none。客户端只公开 max、high、low，共享规格的兼容约束可能进一步缩小范围。 [or-route-v158-deepseek-deepseek-v4-1-flash-1214](../SOURCES.md#or-route-v158-deepseek-deepseek-v4-1-flash-1214)、[or-metadata-effort-v158](../SOURCES.md#or-metadata-effort-v158)、[or-optional-fields-v158](../SOURCES.md#or-optional-fields-v158)
+
 ## 字段级来源记录
 
 ### compute/providers/openrouter.json
@@ -57,7 +61,7 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。采用各公开端点共
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek/deepseek-v4.1-flash-1214` | 524288 / 32768 | USD：0.02 / 0.1 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-deepseek-deepseek-v4-1-flash-1214](../SOURCES.md#or-v157-deepseek-deepseek-v4-1-flash-1214)、`maxOutputTokens`→[or-v157-deepseek-deepseek-v4-1-flash-1214](../SOURCES.md#or-v157-deepseek-deepseek-v4-1-flash-1214)、`extra.reasoning.defaultEffort`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.forcedToolChoiceUnsupported`→[or-deepseek-deepseek-v4-1-flash-1214-20261226](../SOURCES.md#or-deepseek-deepseek-v4-1-flash-1214-20261226) | [or-models-20261226](../SOURCES.md#or-models-20261226)、[or-deepseek-deepseek-v4-1-flash-1214-20261226](../SOURCES.md#or-deepseek-deepseek-v4-1-flash-1214-20261226)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-deepseek-deepseek-v4-1-flash-1214](../SOURCES.md#or-v157-deepseek-deepseek-v4-1-flash-1214) | partial | `0092385788ad039cca1a70aff99924d1f03d02f0749cada271deab6044d3c9d8` |
+| `deepseek/deepseek-v4.1-flash-1214` | 524288 / 32768 | USD：0.02 / 0.1 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-deepseek-deepseek-v4-1-flash-1214](../SOURCES.md#or-v157-deepseek-deepseek-v4-1-flash-1214)、`maxOutputTokens`→[or-v157-deepseek-deepseek-v4-1-flash-1214](../SOURCES.md#or-v157-deepseek-deepseek-v4-1-flash-1214)、`extra.reasoning.defaultEffort`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.forcedToolChoiceUnsupported`→[or-deepseek-deepseek-v4-1-flash-1214-20261226](../SOURCES.md#or-deepseek-deepseek-v4-1-flash-1214-20261226)、`extra.reasoning.supportedEfforts`→[or-metadata-effort-v158](../SOURCES.md#or-metadata-effort-v158) | [or-models-20261226](../SOURCES.md#or-models-20261226)、[or-deepseek-deepseek-v4-1-flash-1214-20261226](../SOURCES.md#or-deepseek-deepseek-v4-1-flash-1214-20261226)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-deepseek-deepseek-v4-1-flash-1214](../SOURCES.md#or-v157-deepseek-deepseek-v4-1-flash-1214)、[or-route-v158-deepseek-deepseek-v4-1-flash-1214](../SOURCES.md#or-route-v158-deepseek-deepseek-v4-1-flash-1214)、[or-metadata-effort-v158](../SOURCES.md#or-metadata-effort-v158)、[or-optional-fields-v158](../SOURCES.md#or-optional-fields-v158) | partial | `0092385788ad039cca1a70aff99924d1f03d02f0749cada271deab6044d3c9d8` |
 
 <!-- source-metadata:start -->
 ```json

@@ -85,7 +85,7 @@ OpenAI 于 2026-10-23 停止提供 `gpt-4.1-nano` 及 `gpt-4.1-nano-2025-04-14`�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-4.1-nano` | 1047576 / 32768 | 非计价主数据 | `id`→[openai-gpt-4-1-nano-v150](../SOURCES.md#openai-gpt-4-1-nano-v150)、`spec.contextWindow`→[openai-gpt-4-1-nano-v150](../SOURCES.md#openai-gpt-4-1-nano-v150)、`spec.maxOutputTokens`→[openai-gpt-4-1-nano-v150](../SOURCES.md#openai-gpt-4-1-nano-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-4-1-nano-tools](../SOURCES.md#openai-gpt-4-1-nano-tools)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-4-1-nano-v150](../SOURCES.md#openai-gpt-4-1-nano-v150) | partial | `5bbaae9a35a6df5215ef9f38b1d7739131669c18ecdf3199e8f0a39a786505ee` |
+| `gpt-4.1-nano` | 1047576 / 32768 | 非计价主数据 | `id`→[openai-gpt-4-1-nano-v150](../SOURCES.md#openai-gpt-4-1-nano-v150)、`spec.contextWindow`→[openai-gpt-4-1-nano-v150](../SOURCES.md#openai-gpt-4-1-nano-v150)、`spec.maxOutputTokens`→[openai-gpt-4-1-nano-v150](../SOURCES.md#openai-gpt-4-1-nano-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-4-1-nano-tools](../SOURCES.md#openai-gpt-4-1-nano-tools)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-4-1-nano-v150](../SOURCES.md#openai-gpt-4-1-nano-v150)、[openai-o-life-v158](../SOURCES.md#openai-o-life-v158) | historical | `5bbaae9a35a6df5215ef9f38b1d7739131669c18ecdf3199e8f0a39a786505ee` |
 
 - 2026-10-05 工具调用核对：`spec.capabilities` 增加 `tool_use`。官网型号页 Supported features 列有 function_calling，Chat Completions 与 Responses 端点均为 Supported。依据：[openai-gpt-4-1-nano-tools](../SOURCES.md#openai-gpt-4-1-nano-tools)。本次只核对工具调用一项，其余标签仍是本仓产品标签，核验状态不变。
 
@@ -96,6 +96,10 @@ OpenAI 于 2026-10-23 停止提供 `gpt-4.1-nano` 及 `gpt-4.1-nano-2025-04-14`�
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 158 复核
+
+- `compute/model-specs/openai.json`。原厂已退役相关日期快照，仓库已撤下原厂入口。保留历史规格和原兼容值以解析旧数据。 [openai-o-life-v158](../SOURCES.md#openai-o-life-v158)
 
 <!-- source-metadata:start -->
 ```json

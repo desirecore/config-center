@@ -372,6 +372,20 @@
 
 [官方公告](https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-model-deprecation.md) · 2026-12-26 · `fetched`。个人套餐下线记录。12 月 22 日和 23 日批次包含 glm-5.3、kimi-k2.8-preview、deepseek-v4-flash，清退不影响其他渠道。
 
+## 2026-12-26 批次 158 来源补录
+
+### ark-think-v158
+
+[官方正文](https://docs.volcengine.com/docs/zh/ark/deep-thinking.md) · 2026-12-26 · `fetched`。原厂按量 Seed Evolving 默认 high，minimal 关闭，medium 映射 high，xhigh 映射 max。
+
+### ark-plan-limits-v158
+
+[官方正文](https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-plan-overview.md) · 2026-12-26 · `fetched`。精确列出个人 Coding Plan 的 GLM-5.4 与 DeepSeek V4.1 Flash 1214，官方值分别为 1024K/128K 与 1024K/384K。
+
+### ark-pi-budget-v158
+
+[官方正文](https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md) · 2026-12-26 · `fetched`。同 Coding Plan OpenAI 兼容接入的 Pi 手工客户端样例，区分示例预算与服务端硬上限。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1156,6 +1170,36 @@
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "42dc6f86a911026ecc484ea911571e83af99a5995de24e035dc14c44e497e66b"
+    },
+    {
+      "id": "ark-think-v158",
+      "url": "https://docs.volcengine.com/docs/zh/ark/deep-thinking.md",
+      "resolvedUrl": "https://docs.volcengine.com/docs/zh/ark/deep-thinking.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "原厂按量 Seed Evolving 默认 high，minimal 关闭，medium 映射 high，xhigh 映射 max。",
+      "contentSha256": "a8f7b3aab0cfa9bd82f331939134b9bb61300b6cc576c6ecda3d6a7f5d54139a"
+    },
+    {
+      "id": "ark-plan-limits-v158",
+      "url": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-plan-overview.md",
+      "resolvedUrl": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-plan-overview.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "精确列出个人 Coding Plan 的 GLM-5.4 与 DeepSeek V4.1 Flash 1214，官方值分别为 1024K/128K 与 1024K/384K。",
+      "contentSha256": "0108cb0078627463eac18f5cb7bc7aca861d795b8231f82cc1c4fa8bcbb208fb"
+    },
+    {
+      "id": "ark-pi-budget-v158",
+      "url": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+      "resolvedUrl": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "同 Coding Plan OpenAI 兼容接入的 Pi 手工客户端样例，区分示例预算与服务端硬上限。",
+      "contentSha256": "49adb51984785fecb7eb56f2434f34433839a8fe60f542b3720d292d29e9843d"
     }
   ]
 }

@@ -7,7 +7,7 @@
 
 ## 2026-12-26 批次 151 核查
 
-**共享规格**　型号页明确 mistral-small-latest 指向 Small 4、支持图文输入和推理。256K 窗口沿用二进制换算 262144，未单列可确认的默认温度。 [m-small-v151](../SOURCES.md#m-small-v151)
+**共享规格**　型号页明确 mistral-small-latest 指向 Small 4、支持图文输入和推理。当时按二进制换算 262144，未单列可确认的默认温度。 [m-small-v151](../SOURCES.md#m-small-v151)
 
 ## 适用接入面
 
@@ -27,7 +27,7 @@
 <!-- source-details: {"config":"compute/providers/mistral.json","id":"mistral-small-latest"} -->
 ```json
 {
-  "contextWindow": 262144,
+  "contextWindow": 256000,
   "serviceType": [
     "fast"
   ],
@@ -51,7 +51,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mistral-small-latest` | 262144 / 未声明 | USD：0.15 / 0.6 | `inputPrice`→[mistral-small](../SOURCES.md#mistral-small)、`outputPrice`→[mistral-small](../SOURCES.md#mistral-small)、`modelName`→[m-small4-v157](../SOURCES.md#m-small4-v157) | [mistral-small](../SOURCES.md#mistral-small)、[m-small4-v157](../SOURCES.md#m-small4-v157)、[m-chat-api-v157](../SOURCES.md#m-chat-api-v157) | partial | `0b7b17df104053ab1f40c1571124046d154a6b3a0222f123d57c5e7f1944c1f7` |
+| `mistral-small-latest` | 256000 / 未声明 | USD：0.15 / 0.6 | `inputPrice`→[mistral-small](../SOURCES.md#mistral-small)、`outputPrice`→[mistral-small](../SOURCES.md#mistral-small)、`modelName`→[m-small4-v157](../SOURCES.md#m-small4-v157)、`contextWindow`→[mistral-m-small-card-v158](../SOURCES.md#mistral-m-small-card-v158) | [mistral-small](../SOURCES.md#mistral-small)、[m-small4-v157](../SOURCES.md#m-small4-v157)、[m-chat-api-v157](../SOURCES.md#m-chat-api-v157)、[mistral-m-small-card-v158](../SOURCES.md#mistral-m-small-card-v158) | partial | `edfba5be10afc8650503e3b1977dbd57c9f401a16fb0e5704f88d83343ac2e27` |
 
 ### compute/model-specs/mistral.json
 
@@ -62,7 +62,7 @@
 <!-- source-details: {"config":"compute/model-specs/mistral.json","id":"mistral-small-latest"} -->
 ```json
 {
-  "spec.contextWindow": 262144,
+  "spec.contextWindow": 256000,
   "spec.serviceType": [
     "fast"
   ],
@@ -82,7 +82,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mistral-small-latest` | 262144 / 未声明 | 非计价主数据 | `id`→[m-small-v151](../SOURCES.md#m-small-v151)、`spec.contextWindow`→[m-small-v151](../SOURCES.md#m-small-v151) | [mistral-models](../SOURCES.md#mistral-models)、[m-small-v151](../SOURCES.md#m-small-v151)、[m-small4-v157](../SOURCES.md#m-small4-v157)、[m-chat-api-v157](../SOURCES.md#m-chat-api-v157) | partial | `c19b4c8cff4861dba66d4a257b80d62528413a1bb4ca288983bdb8cc98de8869` |
+| `mistral-small-latest` | 256000 / 未声明 | 非计价主数据 | `id`→[m-small-v151](../SOURCES.md#m-small-v151)、`spec.contextWindow`→[mistral-m-small-card-v158](../SOURCES.md#mistral-m-small-card-v158) | [mistral-models](../SOURCES.md#mistral-models)、[m-small-v151](../SOURCES.md#m-small-v151)、[m-small4-v157](../SOURCES.md#m-small4-v157)、[m-chat-api-v157](../SOURCES.md#m-chat-api-v157)、[mistral-m-small-card-v158](../SOURCES.md#mistral-m-small-card-v158) | partial | `a7d5aa5a821de6afcb5db340a1dc284e889fa5678dd1c7ae858c399b5a2b461d` |
 
 ## 下次更新核查
 
@@ -96,6 +96,11 @@
 
 - `compute/providers/mistral.json`。原厂别名仍指 Small 4 v26.03，官方标准每百万 token 为 0.15 / 0.60 美元。采样默认随模型查询，清除固定本地值。 [m-small4-v157](../SOURCES.md#m-small4-v157) · [m-chat-api-v157](../SOURCES.md#m-chat-api-v157) · [mistral-small](../SOURCES.md#mistral-small)
 - `compute/model-specs/mistral.json`。原厂别名仍指 Small 4 v26.03，官方标准每百万 token 为 0.15 / 0.60 美元。采样默认随模型查询，清除固定本地值。 [m-small4-v157](../SOURCES.md#m-small4-v157) · [m-chat-api-v157](../SOURCES.md#m-chat-api-v157) · [m-small-v151](../SOURCES.md#m-small-v151)
+
+## 2026-12-26 批次 158 复核
+
+- `compute/model-specs/mistral.json`。原厂型号卡只公布 256K，现按 256000 作为共享保守预算。 [型号卡](../SOURCES.md#mistral-m-small-card-v158)
+- `compute/providers/mistral.json`。原厂型号卡列出精确请求名及 256K 上下文，采用十进制 256000 的保守接入预算。 [mistral-m-small-card-v158](../SOURCES.md#mistral-m-small-card-v158)
 
 <!-- source-metadata:start -->
 ```json

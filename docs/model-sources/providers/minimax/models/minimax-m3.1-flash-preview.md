@@ -17,6 +17,10 @@ M Plan 官网明确 Preview 已下线，旧请求名转发正式 M3.1 Flash。�
 
 **`compute/model-specs/minimax.json`** 该预览版已按原订阅公告退出，历史规格保留其原有思考与调用边界。正式版按独立条目核验。 [minimax-flash31-plan](../SOURCES.md#minimax-flash31-plan)、[minimax-messages-api](../SOURCES.md#minimax-messages-api)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)
 
+## 批次 158 复核
+
+**`compute/model-specs/minimax.json`** 预览 ID 已从 M Plan 退出，旧兼容名曾映射正式版。共享规格与历史生命周期同步，只保留历史边界，不继承现行 M3.1 参数。 [minimax-flash31-plan](../SOURCES.md#minimax-flash31-plan)、[mm-model-lifecycle-v158](../SOURCES.md#mm-model-lifecycle-v158)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -57,7 +61,7 @@ M Plan 官网明确 Preview 已下线，旧请求名转发正式 M3.1 Flash。�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-M3.1-Flash-Preview` | 1000000 / 未声明 | 非计价主数据 | `id`→[minimax-models](../SOURCES.md#minimax-models)、`spec.contextWindow`→[minimax-anthropic](../SOURCES.md#minimax-anthropic)、`spec.extra.adaptiveThinking`→[minimax-anthropic](../SOURCES.md#minimax-anthropic)、`spec.extra.thinkingOnly`→[minimax-anthropic](../SOURCES.md#minimax-anthropic) | [minimax-anthropic](../SOURCES.md#minimax-anthropic)、[minimax-models](../SOURCES.md#minimax-models)、[minimax-flash31-plan](../SOURCES.md#minimax-flash31-plan)、[minimax-messages-api](../SOURCES.md#minimax-messages-api)、[mm-facts-v157](../SOURCES.md#mm-facts-v157) | partial | `7d1e887b030492d126387ca4eb1b557c628bfc86aa7298757f3aea1250abcd73` |
+| `MiniMax-M3.1-Flash-Preview` | 1000000 / 未声明 | 非计价主数据 | `id`→[minimax-models](../SOURCES.md#minimax-models)、`spec.contextWindow`→[minimax-anthropic](../SOURCES.md#minimax-anthropic)、`spec.extra.adaptiveThinking`→[minimax-anthropic](../SOURCES.md#minimax-anthropic)、`spec.extra.thinkingOnly`→[minimax-anthropic](../SOURCES.md#minimax-anthropic) | [minimax-anthropic](../SOURCES.md#minimax-anthropic)、[minimax-models](../SOURCES.md#minimax-models)、[minimax-flash31-plan](../SOURCES.md#minimax-flash31-plan)、[minimax-messages-api](../SOURCES.md#minimax-messages-api)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-model-lifecycle-v158](../SOURCES.md#mm-model-lifecycle-v158) | historical | `7d1e887b030492d126387ca4eb1b557c628bfc86aa7298757f3aea1250abcd73` |
 
 ## 下次更新核查
 

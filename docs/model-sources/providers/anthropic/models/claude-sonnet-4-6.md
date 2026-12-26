@@ -41,7 +41,6 @@
     "computer_use"
   ],
   "spec.supportsReasoning": true,
-  "spec.defaultTemperature": 1,
   "spec.description": "Anthropic 高智能高速度模型，适合编码、工具使用和智能体任务",
   "match": {
     "patterns": [
@@ -56,7 +55,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `claude-sonnet-4-6` | 1000000 / 128000 | 非计价主数据 | `id`→[a-sonnet-4-6-v151](../SOURCES.md#a-sonnet-4-6-v151)、`spec.contextWindow`→[a-sonnet-4-6-v151](../SOURCES.md#a-sonnet-4-6-v151)、`spec.maxOutputTokens`→[a-sonnet-4-6-v151](../SOURCES.md#a-sonnet-4-6-v151)、`spec.supportsReasoning`→[a-sonnet-4-6-v151](../SOURCES.md#a-sonnet-4-6-v151) | [claude-models](../SOURCES.md#claude-models)、[a-sonnet-4-6-v151](../SOURCES.md#a-sonnet-4-6-v151) | partial | `8891e9fccee263e67508d22f97de75f986aaddfff3fdabf9138d48b4e5e34939` |
+| `claude-sonnet-4-6` | 1000000 / 128000 | 非计价主数据 | `id`→[a-sonnet-4-6-v151](../SOURCES.md#a-sonnet-4-6-v151)、`spec.contextWindow`→[a-sonnet-4-6-v151](../SOURCES.md#a-sonnet-4-6-v151)、`spec.maxOutputTokens`→[a-sonnet-4-6-v151](../SOURCES.md#a-sonnet-4-6-v151)、`spec.supportsReasoning`→[a-sonnet-4-6-v151](../SOURCES.md#a-sonnet-4-6-v151) | [claude-models](../SOURCES.md#claude-models)、[a-sonnet-4-6-v151](../SOURCES.md#a-sonnet-4-6-v151)、[anthropic-a-thinking-v158](../SOURCES.md#anthropic-a-thinking-v158) | partial | `73c9d0c38c92d179f6d901815047178f522f6320a4952e0943c74878f7cffb30` |
 
 ## 下次更新核查
 
@@ -65,6 +64,10 @@
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 158 复核
+
+- `compute/model-specs/anthropic.json`。新版 Messages 不接受采样字段，旧版随思考状态限制。取消固定共享温度。 [anthropic-a-thinking-v158](../SOURCES.md#anthropic-a-thinking-v158) · [a-sonnet-4-6-v151](../SOURCES.md#a-sonnet-4-6-v151)
 
 <!-- source-metadata:start -->
 ```json

@@ -33,6 +33,12 @@
 
 [官方入口](https://www.siliconflow.cn/models) · `fetched`。硅基流动模型中心公布的 Qwen3.8-27B 精确标识、256K 上下文、图片、视频、工具和思考能力。
 
+## 批次 158 证据缺口复核
+
+### sf-m3-catalog-v158
+
+[官方来源](https://www.siliconflow.cn/models/BAAI%2Fbge-m3)。北京非 Pro BAAI/bge-m3 的目录标识、8192 token 及免费输入计费项。输出是向量，没有文本输出计费项。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -79,6 +85,16 @@
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "93399f1e70655e51eacd69802e9dd6fa78429f822a567a5400552fa0eee5a459"
+    },
+    {
+      "id": "sf-m3-catalog-v158",
+      "url": "https://www.siliconflow.cn/models/BAAI%2Fbge-m3",
+      "resolvedUrl": "https://www.siliconflow.cn/models/BAAI%2Fbge-m3",
+      "kind": "official-doc",
+      "scope": "北京非 Pro BAAI/bge-m3 的目录标识、8192 token 及免费输入计费项。输出是向量，没有文本输出计费项。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "9b4337e2c4e791c64bcc3a3f2b8997d6a3e6084072ea85ff81db5232f0f5195c"
     }
   ]
 }

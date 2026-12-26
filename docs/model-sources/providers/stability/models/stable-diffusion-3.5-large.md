@@ -20,6 +20,10 @@
 
 **`compute/model-specs/stability.json`** 旧图像 API 已退役。仅保留发布权重及历史规格，按量计价与云端调用资格仍独立。 [s-release-v157](../SOURCES.md#s-release-v157)、[s-weights-v157](../SOURCES.md#s-weights-v157)
 
+## 2026-12-26 批次 158 复核
+
+**共享规格** 官方权重名称和历史 API 请求名有各自依据，取消过宽家族匹配。图像 API 退役已由旧接入墓碑处理。 [s-sd35-card-v158](../SOURCES.md#s-sd35-card-v158)、[s-image-end-v158](../SOURCES.md#s-image-end-v158)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -83,7 +87,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `stable-diffusion-3.5-large` | 未声明 / 未声明 | 非计价主数据 | `spec.serviceType`→[s-image-v151](../SOURCES.md#s-image-v151) | [stability](../SOURCES.md#stability)、[s-image-v151](../SOURCES.md#s-image-v151)、[s-retire-v151](../SOURCES.md#s-retire-v151)、[s-release-v157](../SOURCES.md#s-release-v157)、[s-weights-v157](../SOURCES.md#s-weights-v157) | partial | `42ac5a5e4269b4e8491ddc213bae69a5f8078cd2306264120501aa0cfe40c316` |
+| `stable-diffusion-3.5-large` | 未声明 / 未声明 | 非计价主数据 | `spec.serviceType`→[s-image-v151](../SOURCES.md#s-image-v151)、`id`→[s-sd35-card-v158](../SOURCES.md#s-sd35-card-v158)、`match.exact.1`→[s-image-end-v158](../SOURCES.md#s-image-end-v158) | [stability](../SOURCES.md#stability)、[s-image-v151](../SOURCES.md#s-image-v151)、[s-retire-v151](../SOURCES.md#s-retire-v151)、[s-release-v157](../SOURCES.md#s-release-v157)、[s-weights-v157](../SOURCES.md#s-weights-v157)、[s-sd35-card-v158](../SOURCES.md#s-sd35-card-v158)、[s-image-end-v158](../SOURCES.md#s-image-end-v158) | partial | `ec8bf02bf766cbc2bc1aa24ee156a9bd5356e1dbd9134fd35776db96fa5fd2e3` |
 
 ## 下次更新核查
 

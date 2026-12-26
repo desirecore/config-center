@@ -40,6 +40,16 @@
 
 [官方入口](https://docs.ollama.com/context-length) · `fetched`。默认运行窗口取决于硬件和配置，不能直接由模型权重推断。
 
+## 2026-12-26 批次 158 复核
+
+### ollama-oll-model-v158
+
+Llama 3.1 70B 标签、窗口与接口。 [官方资料](https://ollama.com/library/llama3.1:70b)
+
+### ollama-oll-params-v158
+
+Ollama 本地引擎的通用采样及 num_predict 参数。 [官方资料](https://docs.ollama.com/modelfile.md)
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -96,6 +106,26 @@
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "ef42639a3ebe7b00bec37caf13b20c60e4ddc3ce57a2d37fb8f6cef7e40d1ff1"
+    },
+    {
+      "id": "ollama-oll-model-v158",
+      "url": "https://ollama.com/library/llama3.1:70b",
+      "resolvedUrl": "https://ollama.com/library/llama3.1:70b",
+      "kind": "official-doc",
+      "scope": "Llama 3.1 70B 标签、窗口与接口。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "4f2f6171f4bb0ba464ea6332ae8df9d42643e7f16dbf31487883344251eb0ca6"
+    },
+    {
+      "id": "ollama-oll-params-v158",
+      "url": "https://docs.ollama.com/modelfile.md",
+      "resolvedUrl": "https://docs.ollama.com/modelfile.md",
+      "kind": "official-doc",
+      "scope": "Ollama 本地引擎的通用采样及 num_predict 参数。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "36faa790b0b0ba5114a38805a80927c43beee720fcf5328d202f45d1a5ef5e36"
     }
   ]
 }

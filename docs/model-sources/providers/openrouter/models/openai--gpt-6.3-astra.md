@@ -14,6 +14,10 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。长上下文分界 min_p
 
 **`compute/providers/openrouter.json`** 对照精确目录和 5 个公开端点。目录未标到期。 已对照现有窗口、输出和已登记计价字段。 [or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-openai-gpt-6-3-astra](../SOURCES.md#or-v157-openai-gpt-6-3-astra)
 
+## 批次 158 复核
+
+**`compute/providers/openrouter.json`** 模型目录及 5 条公开端点均未列 temperature 和 top_p。本仓在此接入省略这两项，让路由遵循上游默认值；后续新增端点需再核。 [or-route-v158-openai-gpt-6-3-astra](../SOURCES.md#or-route-v158-openai-gpt-6-3-astra)、[or-metadata-effort-v158](../SOURCES.md#or-metadata-effort-v158)、[or-optional-fields-v158](../SOURCES.md#or-optional-fields-v158)、[or-sampling-boundary-v158](../SOURCES.md#or-sampling-boundary-v158)
+
 ## 字段级来源记录
 
 ### compute/providers/openrouter.json
@@ -64,7 +68,7 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。长上下文分界 min_p
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `openai/gpt-6.3-astra` | 1050000 / 128000 | USD：8 / 40 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-openai-gpt-6-3-astra](../SOURCES.md#or-v157-openai-gpt-6-3-astra)、`maxOutputTokens`→[or-v157-openai-gpt-6-3-astra](../SOURCES.md#or-v157-openai-gpt-6-3-astra)、`extra.cacheWritePrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.thinkingOnly`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.reasoning.supportedEfforts`→[or-catalog-v157](../SOURCES.md#or-catalog-v157) | [or-models-20261212](../SOURCES.md#or-models-20261212)、[or-astra-endpoints-20261212](../SOURCES.md#or-astra-endpoints-20261212)、[or-models-20261226](../SOURCES.md#or-models-20261226)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-openai-gpt-6-3-astra](../SOURCES.md#or-v157-openai-gpt-6-3-astra) | partial | `4ceef1f88c337684e48a83e91bc0c4c0ce2bc78de5bce9a2c4ccd1d23794a4e4` |
+| `openai/gpt-6.3-astra` | 1050000 / 128000 | USD：8 / 40 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-openai-gpt-6-3-astra](../SOURCES.md#or-v157-openai-gpt-6-3-astra)、`maxOutputTokens`→[or-v157-openai-gpt-6-3-astra](../SOURCES.md#or-v157-openai-gpt-6-3-astra)、`extra.cacheWritePrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.thinkingOnly`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.reasoning.supportedEfforts`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.samplingParametersDeprecated`→[or-route-v158-openai-gpt-6-3-astra](../SOURCES.md#or-route-v158-openai-gpt-6-3-astra) | [or-models-20261212](../SOURCES.md#or-models-20261212)、[or-astra-endpoints-20261212](../SOURCES.md#or-astra-endpoints-20261212)、[or-models-20261226](../SOURCES.md#or-models-20261226)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-openai-gpt-6-3-astra](../SOURCES.md#or-v157-openai-gpt-6-3-astra)、[or-route-v158-openai-gpt-6-3-astra](../SOURCES.md#or-route-v158-openai-gpt-6-3-astra)、[or-metadata-effort-v158](../SOURCES.md#or-metadata-effort-v158)、[or-optional-fields-v158](../SOURCES.md#or-optional-fields-v158)、[or-sampling-boundary-v158](../SOURCES.md#or-sampling-boundary-v158) | partial | `4ceef1f88c337684e48a83e91bc0c4c0ce2bc78de5bce9a2c4ccd1d23794a4e4` |
 
 <!-- source-metadata:start -->
 ```json

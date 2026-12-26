@@ -41,8 +41,6 @@
     "rag",
     "fast"
   ],
-  "defaultTemperature": 0.3,
-  "defaultTopP": 0.75,
   "inputPrice": 0.0375,
   "outputPrice": 0.15,
   "extra.pricingNotes": "Cohere Command R7B 发布时的美元费率，按每百万输入和输出 token 分别估算。当前账户结算价待核。",
@@ -55,7 +53,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `command-r7b-12-2024` | 128000 / 4000 | USD：0.0375 / 0.15 | `modelName`→[c-models-v151](../SOURCES.md#c-models-v151)、`contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-compat-v151](../SOURCES.md#c-compat-v151)、[c-r7b-v151](../SOURCES.md#c-r7b-v151)、[c-rate-v151](../SOURCES.md#c-rate-v151)、[c-pricing-v151](../SOURCES.md#c-pricing-v151)、[c-r7b-cost-v151](../SOURCES.md#c-r7b-cost-v151)、[c-model-index-v157](../SOURCES.md#c-model-index-v157) | partial | `47004e3a7465dc6eb9a04a208d1723d0762c65f55394616e13d3452a2c439520` |
+| `command-r7b-12-2024` | 128000 / 4000 | USD：0.0375 / 0.15 | `modelName`→[c-models-v151](../SOURCES.md#c-models-v151)、`contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151)、`inputPrice`→[cohere-co-r7-live-v158](../SOURCES.md#cohere-co-r7-live-v158)、`outputPrice`→[cohere-co-r7-live-v158](../SOURCES.md#cohere-co-r7-live-v158) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-compat-v151](../SOURCES.md#c-compat-v151)、[c-r7b-v151](../SOURCES.md#c-r7b-v151)、[c-rate-v151](../SOURCES.md#c-rate-v151)、[c-pricing-v151](../SOURCES.md#c-pricing-v151)、[c-r7b-cost-v151](../SOURCES.md#c-r7b-cost-v151)、[c-model-index-v157](../SOURCES.md#c-model-index-v157)、[cohere-co-r7-live-v158](../SOURCES.md#cohere-co-r7-live-v158)、[cohere-co-compat-v158](../SOURCES.md#cohere-co-compat-v158)、[cohere-co-chat-v158](../SOURCES.md#cohere-co-chat-v158) | partial | `2e4d77e789724547df73636c45ca59cf1f0face11b6cdfae8cefa04edfd83343` |
 
 ### compute/model-specs/cohere.json
 
@@ -77,8 +75,7 @@
     "tool_use",
     "rag",
     "fast"
-  ],
-  "spec.defaultTemperature": 0.3
+  ]
 }
 ```
 <!-- source-details:end -->
@@ -87,7 +84,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `command-r7b-12-2024` | 128000 / 4000 | 非计价主数据 | `id`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-r7b-v151](../SOURCES.md#c-r7b-v151)、[c-model-index-v157](../SOURCES.md#c-model-index-v157) | partial | `d099504d0bbed341d961b706e024f785b3a25f0a030ed0f47797e5768d155d1b` |
+| `command-r7b-12-2024` | 128000 / 4000 | 非计价主数据 | `id`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-r7b-v151](../SOURCES.md#c-r7b-v151)、[c-model-index-v157](../SOURCES.md#c-model-index-v157)、[cohere-co-r7-live-v158](../SOURCES.md#cohere-co-r7-live-v158)、[cohere-co-compat-v158](../SOURCES.md#cohere-co-compat-v158)、[cohere-co-chat-v158](../SOURCES.md#cohere-co-chat-v158) | partial | `cc7fcad09ca225aa401c660c51e68e99a8dc9d707b94c6856cc1f4f19417dce3` |
 
 ## 下次更新核查
 
@@ -96,6 +93,11 @@
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 158 复核
+
+- `compute/providers/cohere.json`。精确型号卡列 Chat Completions 以及美元百万输入输出 token 价格。采样默认只明示于原生 Chat V2；当前共享与兼容投影省略固定采样。 [cohere-co-r7-live-v158](../SOURCES.md#cohere-co-r7-live-v158) · [cohere-co-compat-v158](../SOURCES.md#cohere-co-compat-v158) · [cohere-co-chat-v158](../SOURCES.md#cohere-co-chat-v158)
+- `compute/model-specs/cohere.json`。精确型号卡列 Chat Completions 以及美元百万输入输出 token 价格。采样默认只明示于原生 Chat V2；当前共享与兼容投影省略固定采样。 [cohere-co-r7-live-v158](../SOURCES.md#cohere-co-r7-live-v158) · [cohere-co-compat-v158](../SOURCES.md#cohere-co-compat-v158) · [cohere-co-chat-v158](../SOURCES.md#cohere-co-chat-v158)
 
 <!-- source-metadata:start -->
 ```json

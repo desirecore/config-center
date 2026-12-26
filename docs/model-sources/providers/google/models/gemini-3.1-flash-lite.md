@@ -93,8 +93,6 @@ Standard 每百万 token 文本、图片和视频输入 0.25 美元，音频输�
     "long_context",
     "fast"
   ],
-  "defaultTemperature": 1,
-  "defaultTopP": 0.95,
   "inputPrice": 0.25,
   "outputPrice": 1.5,
   "extra.audioInputPrice": 0.5,
@@ -122,7 +120,7 @@ Standard 每百万 token 文本、图片和视频输入 0.25 美元，音频输�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-3.1-flash-lite` | 1048576 / 65536 | USD：0.25 / 1.5 | `modelName`→[g-31lite-v151](../SOURCES.md#g-31lite-v151)、`maxOutputTokens`→[g-31lite-v151](../SOURCES.md#g-31lite-v151)、`inputPrice`→[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、`outputPrice`→[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、`extra.audioInputPrice`→[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、`extra.cachePricing`→[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、`extra.reasoning`→[g-31think-v151](../SOURCES.md#g-31think-v151)、`extra.thinkingOnly`→[g-31think-v151](../SOURCES.md#g-31think-v151)、`contextWindow`→[g-limit-gemini-3-1-flash-lite-v157](../SOURCES.md#g-limit-gemini-3-1-flash-lite-v157)、`extra.cachePricing.inputCacheRead`→[g-price-v157](../SOURCES.md#g-price-v157)、`extra.cachePricing.storagePerMillionTokensPerHour`→[g-price-v157](../SOURCES.md#g-price-v157)、`extra.cachePricing.audioInputCacheRead`→[g-price-v157](../SOURCES.md#g-price-v157) | [google-models](../SOURCES.md#google-models)、[gemini-3-1-flash-lite-limits](../SOURCES.md#gemini-3-1-flash-lite-limits)、[google-deprecations-20261226](../SOURCES.md#google-deprecations-20261226)、[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、[g-31lite-v151](../SOURCES.md#g-31lite-v151)、[g-31think-v151](../SOURCES.md#g-31think-v151)、[g-deprecations-v151](../SOURCES.md#g-deprecations-v151)、[g-limit-gemini-3-1-flash-lite-v157](../SOURCES.md#g-limit-gemini-3-1-flash-lite-v157)、[g-price-v157](../SOURCES.md#g-price-v157) | partial | `f37d3741dc1cf38955e69f7a4e787d8dad228407675ad1a3526ff552c963aaf0` |
+| `gemini-3.1-flash-lite` | 1048576 / 65536 | USD：0.25 / 1.5 | `modelName`→[g-31lite-v151](../SOURCES.md#g-31lite-v151)、`maxOutputTokens`→[g-31lite-v151](../SOURCES.md#g-31lite-v151)、`inputPrice`→[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、`outputPrice`→[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、`extra.audioInputPrice`→[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、`extra.cachePricing`→[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、`extra.reasoning`→[g-31think-v151](../SOURCES.md#g-31think-v151)、`extra.thinkingOnly`→[g-31think-v151](../SOURCES.md#g-31think-v151)、`contextWindow`→[g-limit-gemini-3-1-flash-lite-v157](../SOURCES.md#g-limit-gemini-3-1-flash-lite-v157)、`extra.cachePricing.inputCacheRead`→[g-price-v157](../SOURCES.md#g-price-v157)、`extra.cachePricing.storagePerMillionTokensPerHour`→[g-price-v157](../SOURCES.md#g-price-v157)、`extra.cachePricing.audioInputCacheRead`→[g-price-v157](../SOURCES.md#g-price-v157) | [google-models](../SOURCES.md#google-models)、[gemini-3-1-flash-lite-limits](../SOURCES.md#gemini-3-1-flash-lite-limits)、[google-deprecations-20261226](../SOURCES.md#google-deprecations-20261226)、[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、[g-31lite-v151](../SOURCES.md#g-31lite-v151)、[g-31think-v151](../SOURCES.md#g-31think-v151)、[g-deprecations-v151](../SOURCES.md#g-deprecations-v151)、[g-limit-gemini-3-1-flash-lite-v157](../SOURCES.md#g-limit-gemini-3-1-flash-lite-v157)、[g-price-v157](../SOURCES.md#g-price-v157)、[google-g-schema-v158](../SOURCES.md#google-g-schema-v158)、[google-g-thinking-v158](../SOURCES.md#google-g-thinking-v158)、[google-g-life-v158](../SOURCES.md#google-g-life-v158) | partial | `6f5341ae32ae0e9e28a4a93dd28de0e8b3372f47806d72f36b34599b3841b939` |
 
 ## 早期输出上限核查
 
@@ -140,6 +138,10 @@ Standard 每百万 token 文本、图片和视频输入 0.25 美元，音频输�
 
 - `compute/providers/google.json`。型号表输入上限 1048576、输出上限 65536，现有窗口字段按输入预算使用。Standard 文本输入、输出、缓存读为 0.25 / 1.5 / 0.025 美元/百万 token，缓存存储按百万 token 小时为 1 美元。音频与阶梯另计。 [g-limit-gemini-3-1-flash-lite-v157](../SOURCES.md#g-limit-gemini-3-1-flash-lite-v157) · [g-price-v157](../SOURCES.md#g-price-v157) · [g-31lite-v151](../SOURCES.md#g-31lite-v151)
 - `compute/model-specs/google.json`。型号表输入上限 1048576、输出上限 65536，现有窗口字段按输入预算使用。 [g-limit-gemini-3-1-flash-lite-v157](../SOURCES.md#g-limit-gemini-3-1-flash-lite-v157) · [g-31lite-v151](../SOURCES.md#g-31lite-v151)
+
+## 2026-12-26 批次 158 复核
+
+- `compute/providers/google.json`。原生 GenerateContent 的 temperature 与 topP 默认由具体模型返回，取消固定采样值。 [google-g-schema-v158](../SOURCES.md#google-g-schema-v158) · [google-g-thinking-v158](../SOURCES.md#google-g-thinking-v158) · [google-g-life-v158](../SOURCES.md#google-g-life-v158)
 
 <!-- source-metadata:start -->
 ```json

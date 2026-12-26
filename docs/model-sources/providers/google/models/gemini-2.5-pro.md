@@ -71,8 +71,7 @@ Google 自 2026-12-01 将此 API ID 的请求转发至 `gemini-3.8-flash`，按�
     "ultra_long_context",
     "tool_use"
   ],
-  "spec.supportsReasoning": true,
-  "spec.defaultTemperature": 1
+  "spec.supportsReasoning": true
 }
 ```
 <!-- source-details:end -->
@@ -81,7 +80,7 @@ Google 自 2026-12-01 将此 API ID 的请求转发至 `gemini-3.8-flash`，按�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-2.5-pro` | 1048576 / 65536 | 非计价主数据 | `id`→[google-models](../SOURCES.md#google-models)、`spec.maxOutputTokens`→[gemini-2-5-pro-limits](../SOURCES.md#gemini-2-5-pro-limits)、`spec.contextWindow`→[gemini-2-5-pro-limits](../SOURCES.md#gemini-2-5-pro-limits) | [google-models](../SOURCES.md#google-models)、[gemini-2-5-pro-limits](../SOURCES.md#gemini-2-5-pro-limits) | partial | `60befa10269058a2885f56e99514b6b7b2d22612538f3dc7e5f9e91ae14bf940` |
+| `gemini-2.5-pro` | 1048576 / 65536 | 非计价主数据 | `id`→[google-models](../SOURCES.md#google-models)、`spec.maxOutputTokens`→[gemini-2-5-pro-limits](../SOURCES.md#gemini-2-5-pro-limits)、`spec.contextWindow`→[gemini-2-5-pro-limits](../SOURCES.md#gemini-2-5-pro-limits)、`spec.supportsReasoning`→[google-g-thinking-v158](../SOURCES.md#google-g-thinking-v158) | [google-models](../SOURCES.md#google-models)、[gemini-2-5-pro-limits](../SOURCES.md#gemini-2-5-pro-limits)、[google-g-thinking-v158](../SOURCES.md#google-g-thinking-v158)、[google-g-life-v158](../SOURCES.md#google-g-life-v158)、[google-g-schema-v158](../SOURCES.md#google-g-schema-v158) | partial | `1c30ef00f1686dc44ab113cc351c5e295bfaf6a2cde17deb3ac5d7ab8a452626` |
 
 ## 本轮补充核验
 
@@ -102,6 +101,10 @@ Google 自 2026-12-01 将此 API ID 的请求转发至 `gemini-3.8-flash`，按�
 ## 2026-12-26 批次 157 复核
 
 - `compute/model-specs/google.json`。型号表输入上限 1048576、输出上限 65536，现有窗口字段按输入预算使用。 [gemini-2-5-pro-limits](../SOURCES.md#gemini-2-5-pro-limits)
+
+## 2026-12-26 批次 158 复核
+
+- `compute/model-specs/google.json`。按原厂思考档位核对该版本或实际转发目标的推理能力。采样默认由型号记录决定。 [google-g-thinking-v158](../SOURCES.md#google-g-thinking-v158) · [google-g-life-v158](../SOURCES.md#google-g-life-v158) · [google-g-schema-v158](../SOURCES.md#google-g-schema-v158)
 
 <!-- source-metadata:start -->
 ```json

@@ -41,8 +41,6 @@
     "rag",
     "long_context"
   ],
-  "defaultTemperature": 0.3,
-  "defaultTopP": 0.75,
   "inputPrice": 2.5,
   "outputPrice": 10,
   "extra.pricingNotes": "Cohere Command A 发布时的美元费率，按每百万输入和输出 token 分别估算。当前账户结算价待核。",
@@ -55,7 +53,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `command-a-03-2025` | 256000 / 8000 | USD：2.5 / 10 | `modelName`→[c-models-v151](../SOURCES.md#c-models-v151)、`contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-compat-v151](../SOURCES.md#c-compat-v151)、[c-command-v151](../SOURCES.md#c-command-v151)、[c-rate-v151](../SOURCES.md#c-rate-v151)、[c-a-cost-v151](../SOURCES.md#c-a-cost-v151)、[c-model-index-v157](../SOURCES.md#c-model-index-v157) | partial | `ba9a23b35bc7fbb34c19f0d7898a60973beff1ad261e9171775bf2e0b8e6e5e2` |
+| `command-a-03-2025` | 256000 / 8000 | USD：2.5 / 10 | `modelName`→[c-models-v151](../SOURCES.md#c-models-v151)、`contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151)、`inputPrice`→[cohere-co-a-live-v158](../SOURCES.md#cohere-co-a-live-v158)、`outputPrice`→[cohere-co-a-live-v158](../SOURCES.md#cohere-co-a-live-v158) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-compat-v151](../SOURCES.md#c-compat-v151)、[c-command-v151](../SOURCES.md#c-command-v151)、[c-rate-v151](../SOURCES.md#c-rate-v151)、[c-a-cost-v151](../SOURCES.md#c-a-cost-v151)、[c-model-index-v157](../SOURCES.md#c-model-index-v157)、[cohere-co-a-live-v158](../SOURCES.md#cohere-co-a-live-v158)、[cohere-co-compat-v158](../SOURCES.md#cohere-co-compat-v158)、[cohere-co-chat-v158](../SOURCES.md#cohere-co-chat-v158) | partial | `71f53eb3448945ecade04dfbddbcdd08fffd5c19ab0be946994ce89090f90b6e` |
 
 ### compute/model-specs/cohere.json
 
@@ -77,8 +75,7 @@
     "tool_use",
     "rag",
     "long_context"
-  ],
-  "spec.defaultTemperature": 0.3
+  ]
 }
 ```
 <!-- source-details:end -->
@@ -87,7 +84,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `command-a-03-2025` | 256000 / 8000 | 非计价主数据 | `id`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-command-v151](../SOURCES.md#c-command-v151)、[c-model-index-v157](../SOURCES.md#c-model-index-v157) | partial | `8ba57e678a3465ac6e202d39af63ada73b440f1e028de9e93f435975e897a55c` |
+| `command-a-03-2025` | 256000 / 8000 | 非计价主数据 | `id`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-command-v151](../SOURCES.md#c-command-v151)、[c-model-index-v157](../SOURCES.md#c-model-index-v157)、[cohere-co-a-live-v158](../SOURCES.md#cohere-co-a-live-v158)、[cohere-co-compat-v158](../SOURCES.md#cohere-co-compat-v158)、[cohere-co-chat-v158](../SOURCES.md#cohere-co-chat-v158) | partial | `14ca572f1b3cd431ff7d0f6a1b05a2f512c7753d07d02b0bd6557388e1fa8c57` |
 
 ## 下次更新核查
 
@@ -96,6 +93,11 @@
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 158 复核
+
+- `compute/providers/cohere.json`。精确型号卡列 Chat Completions 以及美元百万输入输出 token 价格。采样默认只明示于原生 Chat V2；当前共享与兼容投影省略固定采样。 [cohere-co-a-live-v158](../SOURCES.md#cohere-co-a-live-v158) · [cohere-co-compat-v158](../SOURCES.md#cohere-co-compat-v158) · [cohere-co-chat-v158](../SOURCES.md#cohere-co-chat-v158)
+- `compute/model-specs/cohere.json`。精确型号卡列 Chat Completions 以及美元百万输入输出 token 价格。采样默认只明示于原生 Chat V2；当前共享与兼容投影省略固定采样。 [cohere-co-a-live-v158](../SOURCES.md#cohere-co-a-live-v158) · [cohere-co-compat-v158](../SOURCES.md#cohere-co-compat-v158) · [cohere-co-chat-v158](../SOURCES.md#cohere-co-chat-v158)
 
 <!-- source-metadata:start -->
 ```json

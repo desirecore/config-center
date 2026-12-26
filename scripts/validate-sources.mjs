@@ -31,7 +31,7 @@ export const OFFICIAL_HOSTS = {
   kling: ['kling.ai', 'app.klingai.com', 'ir.kuaishou.com'],
   openrouter: ['openrouter.ai'],
   perplexity: ['docs.perplexity.ai', 'www.perplexity.ai', 'research.perplexity.ai'],
-  stability: ['stability.ai', 'platform.stability.ai', 'docs.stability.ai'],
+  stability: ['stability.ai', 'platform.stability.ai', 'docs.stability.ai', 'huggingface.co'],
   stealth: ['openrouter.ai', 'docs.bigmodel.cn'],
   infini: ['docs.infini-ai.com', 'cloud.infini-ai.com'],
   moorethread: ['code.mthreads.com', 'www.mthreads.com', 'developer.mthreads.com', 'docs.mthreads.com'],
@@ -41,6 +41,7 @@ export const OFFICIAL_HOSTS = {
 // A public host also carries third-party repos, discussions and forks.
 const modelCards = {
   openai: ['/openai/whisper-large-v3'],
+  stability: ['/stabilityai/stable-diffusion-3.5-large'],
   alibaba: [
     '/Qwen/Qwen3-235B-A22B-Instruct-2507/raw/main/README.md',
     '/Qwen/Qwen3-Coder-480B-A35B-Instruct/raw/main/README.md',

@@ -349,7 +349,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       },
       "routing": {
@@ -394,7 +393,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       },
       "routing": {
@@ -433,7 +431,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       }
     },
@@ -455,7 +452,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       }
     },
@@ -702,7 +698,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
         "description": "OpenAI GPT-5.2 Pro 专业版，最高性能"
       }

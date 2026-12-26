@@ -17,6 +17,10 @@
 
 **`compute/model-specs/deepseek.json`** 精确权重的最大位置数为 1048576。托管套餐另行规定窗口，不将离线上限作为套餐保证。 [ds-weights-0731-v157](../SOURCES.md#ds-weights-0731-v157)、[ds-pricing-v157](../SOURCES.md#ds-pricing-v157)
 
+## 2026-12-26 批次 158 复核
+
+**共享规格** 原厂版本记录确认 0731，权重表公布 1048576 个位置。共享规格移除未获通用证明的窗口和输出，Token Plan 按原预算维护。 [ds-identities-v158](../SOURCES.md#ds-identities-v158)、[ds-0731-weights-v158](../SOURCES.md#ds-0731-weights-v158)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -31,8 +35,6 @@
 ```json
 {
   "spec": {
-    "contextWindow": 1000000,
-    "maxOutputTokens": 384000,
     "capabilities": [
       "chat",
       "code",
@@ -45,13 +47,12 @@
       "chat",
       "reasoning"
     ],
-    "defaultTemperature": 1,
     "supportsReasoning": true,
     "extra": {
       "supportsThinking": true,
       "thinkingDefault": true
     },
-    "description": "DeepSeek V4 Flash 0731 固定版本，100 万上下文"
+    "description": "DeepSeek V4 Flash 0731 固定版本，限额由实际部署或接入渠道决定。"
   }
 }
 ```
@@ -61,7 +62,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-v4-flash-0731` | 1000000 / 384000 | 非计价主数据 | `spec.supportsReasoning`→[ds-aug-v151](../SOURCES.md#ds-aug-v151) | [deepseek-pricing](../SOURCES.md#deepseek-pricing)、[ds-0731-v151](../SOURCES.md#ds-0731-v151)、[ds-events-v151](../SOURCES.md#ds-events-v151)、[ds-aug-v151](../SOURCES.md#ds-aug-v151)、[ds-weights-0731-v157](../SOURCES.md#ds-weights-0731-v157)、[ds-pricing-v157](../SOURCES.md#ds-pricing-v157) | partial | `78655b7df315439489b83557a8add0821837471cfab1177f24765323dd87f26e` |
+| `deepseek-v4-flash-0731` | 未声明 / 未声明 | 非计价主数据 | `spec.supportsReasoning`→[ds-aug-v151](../SOURCES.md#ds-aug-v151)、`id`→[ds-identities-v158](../SOURCES.md#ds-identities-v158) | [deepseek-pricing](../SOURCES.md#deepseek-pricing)、[ds-0731-v151](../SOURCES.md#ds-0731-v151)、[ds-events-v151](../SOURCES.md#ds-events-v151)、[ds-aug-v151](../SOURCES.md#ds-aug-v151)、[ds-weights-0731-v157](../SOURCES.md#ds-weights-0731-v157)、[ds-pricing-v157](../SOURCES.md#ds-pricing-v157)、[ds-identities-v158](../SOURCES.md#ds-identities-v158)、[ds-0731-weights-v158](../SOURCES.md#ds-0731-weights-v158) | partial | `d1caf41f05072b9c5e2c58a14ddc3e422b866ae7f20d73a4a3096f82beab1556` |
 
 ## 下次更新核查
 

@@ -17,6 +17,10 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实
 
 **`compute/providers/openrouter.json`** 对照精确目录和 1 个公开端点。目录未标到期。 平台目录也公布 none；共享规格仍要求思考，预设暂只提供已兼容的 high。 [or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-mistralai-mistral-large-4-0](../SOURCES.md#or-v157-mistralai-mistral-large-4-0)
 
+## 批次 158 复核
+
+**`compute/providers/openrouter.json`** 官方托管目录列出 high、none。客户端只公开 high，共享规格的兼容约束可能进一步缩小范围。 托管目录标明思考可关闭，现有共享硬门控仍启用，本条不把门控视为托管限制。 [or-route-v158-mistralai-mistral-large-4-0](../SOURCES.md#or-route-v158-mistralai-mistral-large-4-0)、[or-metadata-effort-v158](../SOURCES.md#or-metadata-effort-v158)、[or-optional-fields-v158](../SOURCES.md#or-optional-fields-v158)
+
 ## 字段级来源记录
 
 ### compute/providers/openrouter.json
@@ -63,7 +67,7 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mistralai/mistral-large-4-0` | 1048576 / 262144 | USD：0.7 / 2.1 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-mistralai-mistral-large-4-0](../SOURCES.md#or-v157-mistralai-mistral-large-4-0)、`maxOutputTokens`→[or-v157-mistralai-mistral-large-4-0](../SOURCES.md#or-v157-mistralai-mistral-large-4-0)、`capabilities`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.reasoning.defaultEffort`→[or-catalog-v157](../SOURCES.md#or-catalog-v157) | [openrouter-20261028](../SOURCES.md#openrouter-20261028)、[or-models-20261226](../SOURCES.md#or-models-20261226)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-mistralai-mistral-large-4-0](../SOURCES.md#or-v157-mistralai-mistral-large-4-0) | partial | `b1b5300f56409e3b95e7a426bb5d2a35b0b7e872b3a96e3de9edfa78aa97b792` |
+| `mistralai/mistral-large-4-0` | 1048576 / 262144 | USD：0.7 / 2.1 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-mistralai-mistral-large-4-0](../SOURCES.md#or-v157-mistralai-mistral-large-4-0)、`maxOutputTokens`→[or-v157-mistralai-mistral-large-4-0](../SOURCES.md#or-v157-mistralai-mistral-large-4-0)、`capabilities`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.reasoning.defaultEffort`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.reasoning.supportedEfforts`→[or-metadata-effort-v158](../SOURCES.md#or-metadata-effort-v158) | [openrouter-20261028](../SOURCES.md#openrouter-20261028)、[or-models-20261226](../SOURCES.md#or-models-20261226)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-mistralai-mistral-large-4-0](../SOURCES.md#or-v157-mistralai-mistral-large-4-0)、[or-route-v158-mistralai-mistral-large-4-0](../SOURCES.md#or-route-v158-mistralai-mistral-large-4-0)、[or-metadata-effort-v158](../SOURCES.md#or-metadata-effort-v158)、[or-optional-fields-v158](../SOURCES.md#or-optional-fields-v158) | partial | `b1b5300f56409e3b95e7a426bb5d2a35b0b7e872b3a96e3de9edfa78aa97b792` |
 
 ## 待核实项
 

@@ -31,6 +31,16 @@ X2 的 65536 是最大输入，不是已公开的总窗口；本仓 contextWindo
 
 [官方原文](https://www.xfyun.cn/doc/spark/Web.html)（`fetched`）。星火 WebSocket 参数用于识别协议差异，不外推到 v1 HTTP。
 
+## 2026-12-26 批次 158
+
+### xf-ultra-limits-v158
+
+[官方原文](https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html) · `fetched`。HTTP /v1 精确 4.0Ultra 最大输入和输出分别为 32K。
+
+### xf-x2-limits-v158
+
+[官方原文](https://www.xfyun.cn/doc/spark/X1http.html) · `fetched`。spark-x 的 /x2 与 /v2 界限。X2 输入 64K、输出 131072，X1.5 输出 65535。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -67,6 +77,26 @@ X2 的 65536 是最大输入，不是已公开的总窗口；本仓 contextWindo
       "checkedAt": "2026-12-26",
       "retrieval": "fetched",
       "contentSha256": "33b8b565f6d1fe3e3cda65ea339d1a49dbc3ce85abcbb86f2c82b89a1eb26baa"
+    },
+    {
+      "id": "xf-ultra-limits-v158",
+      "url": "https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html",
+      "resolvedUrl": "https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "HTTP /v1 精确 4.0Ultra 最大输入和输出分别为 32K。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "32ce01143a421ca74dddf837e07af13c2e334e5b2fdfe0ec3592a0181a4e242e"
+    },
+    {
+      "id": "xf-x2-limits-v158",
+      "url": "https://www.xfyun.cn/doc/spark/X1http.html",
+      "resolvedUrl": "https://www.xfyun.cn/doc/spark/X1http.html",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "spark-x 的 /x2 与 /v2 界限。X2 输入 64K、输出 131072，X1.5 输出 65535。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "8330cedfcd1b181099e1510656c70288befd666ba4c01c3810031e6cb9a27a4d"
     }
   ]
 }

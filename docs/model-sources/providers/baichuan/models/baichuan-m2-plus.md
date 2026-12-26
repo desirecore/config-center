@@ -16,6 +16,12 @@
 
 **共享规格**　官方按 32k 登记总窗口，保守取十进制 32000。独立最大输出未公布，移除原先与上下文相等的输出值。 [bc-prices-v151](../SOURCES.md#bc-prices-v151) [bc-med-v151](../SOURCES.md#bc-med-v151)
 
+## 2026-12-26 批次 158 复核
+
+**实际接入** 四条按量价目与 Plus 每次医疗搜索附加费复核一致。采样默认值未获得型号级证据，撤去预设，采用服务端或调用方的设置。 [bc-price-v158](../SOURCES.md#bc-price-v158)、[bc-sampling-v158](../SOURCES.md#bc-sampling-v158)
+
+**共享规格** 四条按量价目与 Plus 每次医疗搜索附加费复核一致。采样默认值未获得型号级证据，撤去预设，采用服务端或调用方的设置。 [bc-price-v158](../SOURCES.md#bc-price-v158)、[bc-sampling-v158](../SOURCES.md#bc-sampling-v158)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -43,8 +49,6 @@
   ],
   "inputPrice": 10,
   "outputPrice": 30,
-  "defaultTemperature": 0.3,
-  "defaultTopP": 0.85,
   "extra": {
     "pricingNotes": "按全流程节点消耗的 token 总数计费。自动触发的医疗搜索另收 0.03 元/次。"
   }
@@ -56,7 +60,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `Baichuan-M2-Plus` | 32000 / 未声明 | CNY：10 / 30 | `modelName`→[bc-prices-v151](../SOURCES.md#bc-prices-v151)、`contextWindow`→[bc-prices-v151](../SOURCES.md#bc-prices-v151)、`inputPrice`→[bc-prices-v151](../SOURCES.md#bc-prices-v151)、`outputPrice`→[bc-prices-v151](../SOURCES.md#bc-prices-v151) | [baichuan](../SOURCES.md#baichuan)、[bc-prices-v151](../SOURCES.md#bc-prices-v151)、[bc-med-v151](../SOURCES.md#bc-med-v151) | partial | `1c84ced6d99d238fa1dfa93794928496490964112bba1fbe15d32732f99d01f0` |
+| `Baichuan-M2-Plus` | 32000 / 未声明 | CNY：10 / 30 | `modelName`→[bc-prices-v151](../SOURCES.md#bc-prices-v151)、`contextWindow`→[bc-prices-v151](../SOURCES.md#bc-prices-v151)、`inputPrice`→[bc-prices-v151](../SOURCES.md#bc-prices-v151)、`outputPrice`→[bc-prices-v151](../SOURCES.md#bc-prices-v151) | [baichuan](../SOURCES.md#baichuan)、[bc-prices-v151](../SOURCES.md#bc-prices-v151)、[bc-med-v151](../SOURCES.md#bc-med-v151)、[bc-price-v158](../SOURCES.md#bc-price-v158)、[bc-sampling-v158](../SOURCES.md#bc-sampling-v158) | partial | `8611eab0f0fe00456ef09890e8d58947afdd6ab3ce3b69bc98e48da0593b9305` |
 
 ### compute/model-specs/baichuan.json
 
@@ -79,7 +83,6 @@
     "serviceType": [
       "chat"
     ],
-    "defaultTemperature": 0.3,
     "description": "Baichuan-M2-Plus，32K 上下文"
   }
 }
@@ -90,7 +93,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `Baichuan-M2-Plus` | 32000 / 未声明 | 非计价主数据 | `id`→[bc-prices-v151](../SOURCES.md#bc-prices-v151)、`spec.contextWindow`→[bc-prices-v151](../SOURCES.md#bc-prices-v151) | [baichuan](../SOURCES.md#baichuan)、[bc-prices-v151](../SOURCES.md#bc-prices-v151)、[bc-med-v151](../SOURCES.md#bc-med-v151) | partial | `a48f862b81e844ed4b5ec222a2c86a7354906286bff6313e254a18bb63302ab6` |
+| `Baichuan-M2-Plus` | 32000 / 未声明 | 非计价主数据 | `id`→[bc-prices-v151](../SOURCES.md#bc-prices-v151)、`spec.contextWindow`→[bc-prices-v151](../SOURCES.md#bc-prices-v151) | [baichuan](../SOURCES.md#baichuan)、[bc-prices-v151](../SOURCES.md#bc-prices-v151)、[bc-med-v151](../SOURCES.md#bc-med-v151)、[bc-price-v158](../SOURCES.md#bc-price-v158)、[bc-sampling-v158](../SOURCES.md#bc-sampling-v158) | partial | `bace36532e4b5e2561b961bd48d972675642c79b8e751c73408cee1f1e9cfcd2` |
 
 ## 下次更新核查
 
