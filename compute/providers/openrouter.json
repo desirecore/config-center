@@ -303,6 +303,7 @@
       "description": "OpenRouter 官方公共目录模型，接入参数与计价以该平台为准",
       "maxOutputTokens": 131072,
       "extra": {
+        "forcedToolChoiceUnsupported": true,
         "cachedInputPrice": 0.5,
         "pricingNotes": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。"
       }

@@ -126,13 +126,16 @@
         "chat",
         "vision"
       ],
-      "description": "小米 MiMo-X Flash 内测模型，1M 上下文，支持图片识别",
+      "description": "MiMo-X-Flash Preview，桌面邀测型号，开放平台调用权限、窗口与图像支持待核",
       "contextWindow": 1000000,
       "capabilities": [
         "chat",
         "vision"
       ],
-      "extra": {}
+      "extra": {
+        "deprecated": true,
+        "deprecationNotice": "MiMo-X 预览型号仅限获邀内测。请确认账号具有相应接口权限，桌面邀测资格不保证开放平台可用。"
+      }
     },
     {
       "modelName": "mimo-x-pro-preview",
@@ -141,13 +144,16 @@
         "chat",
         "vision"
       ],
-      "description": "小米 MiMo-X Pro 内测模型，1M 上下文，支持图片识别",
+      "description": "MiMo-X-Pro Preview，桌面邀测型号，开放平台调用权限、窗口与图像支持待核",
       "contextWindow": 1000000,
       "capabilities": [
         "chat",
         "vision"
       ],
-      "extra": {}
+      "extra": {
+        "deprecated": true,
+        "deprecationNotice": "MiMo-X 预览型号仅限获邀内测。请确认账号具有相应接口权限，桌面邀测资格不保证开放平台可用。"
+      }
     },
     {
       "modelName": "mimo-v2.5-tts",
