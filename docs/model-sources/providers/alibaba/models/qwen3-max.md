@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`qwen3-max`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录于 2026-10-03 迁移。此次补证范围见下文，尚未实测账号。
+
+## 2026-12-26 字段复核
+
+百炼于 2026-10-10 撤下该型号的按量接口。规格仅供历史解析，不据此确认旧窗口、采样值或当前可用性。 [ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226)
 
 ## 适用接入面
 
@@ -47,7 +51,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3-max` | 262144 / 65536 | 非计价主数据 | `id`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `95ab79fbcfd56e816f21d32d23cb439e622525dceb6a3ebdcc1abe53a39fe183` |
+| `qwen3-max` | 262144 / 65536 | 非计价主数据 | `id`→[ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226) | historical | `95ab79fbcfd56e816f21d32d23cb439e622525dceb6a3ebdcc1abe53a39fe183` |
 
 ## 下次更新核查
 
@@ -62,7 +66,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

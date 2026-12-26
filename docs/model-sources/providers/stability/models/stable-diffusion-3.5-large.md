@@ -3,24 +3,30 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`stable-diffusion-3.5-large`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**原厂接入**　原厂于 2026-12-10 23:59 EST 停止全部 /v2beta/stable-image 接口。清退图像预设和旧调用名，旧凭据及 URL 留在原接入，不转投其他平台。 [s-retire-v151](../SOURCES.md#s-retire-v151) [s-image-v151](../SOURCES.md#s-image-v151)
+
+**共享规格**　原厂确认 SD 3.5 Large 图像生成能力与 sd3.5-large 调用名。官方云端接口已关闭，权重和独立部署不作同一退役判断。 [s-image-v151](../SOURCES.md#s-image-v151) [s-retire-v151](../SOURCES.md#s-retire-v151)
 
 ## 适用接入面
 
-- [compute/providers/stability.json](../access/providers--stability.md)
+- [原厂历史接入](../access/providers--stability.md)
 - [compute/model-specs/stability.json](../access/model-specs--stability.md)
 
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
-### compute/providers/stability.json
+### compute/providers/stability.json（历史预设）
 
 [查看配置](../../../../../compute/providers/stability.json) · [接入面说明](../access/providers--stability.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+移除前的历史配置（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/stability.json","id":"stable-diffusion-3.5-large"} -->
+<!-- historical-details: {"config":"compute/providers/stability.json","id":"stable-diffusion-3.5-large"} -->
 ```json
 {
   "serviceType": [
@@ -33,9 +39,9 @@
   ]
 }
 ```
-<!-- source-details:end -->
+<!-- historical-details:end -->
 
-<!-- source-config: compute/providers/stability.json -->
+<!-- historical-config: compute/providers/stability.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -57,7 +63,14 @@
     "image_generation",
     "high_quality",
     "controllable"
-  ]
+  ],
+  "spec.description": "Stable Diffusion 3.5 Large 图像模型。Stability AI 的原厂图像端点已停止，独立部署需单独确认。",
+  "match": {
+    "exact": [
+      "stable-diffusion-3.5-large",
+      "sd3.5-large"
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -66,7 +79,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `stable-diffusion-3.5-large` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [stability](../SOURCES.md#stability) | pending | `e857add69197a81d9040870d29452276d33dbbf2c469b1f71e27d12b28aa7f91` |
+| `stable-diffusion-3.5-large` | 未声明 / 未声明 | 非计价主数据 | `spec.serviceType`→[s-image-v151](../SOURCES.md#s-image-v151) | [stability](../SOURCES.md#stability)、[s-image-v151](../SOURCES.md#s-image-v151)、[s-retire-v151](../SOURCES.md#s-retire-v151) | partial | `42ac5a5e4269b4e8491ddc213bae69a5f8078cd2306264120501aa0cfe40c316` |
 
 ## 下次更新核查
 
@@ -81,7 +94,7 @@
 {
   "formatVersion": 1,
   "supplier": "stability",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

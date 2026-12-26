@@ -3,11 +3,15 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`moonshot-v1-128k-vision-preview`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 
 ## 适用接入面
 
 - [compute/providers/moonshot.json](../access/providers--moonshot.md)
+
+## 2026-12-26 批次 151 复核
+
+**接入**　官方 2026 年 8 月更新明确该 API 型号已下线并会返回 404。移出原厂预设并登记旧 ID，其他套餐或平台单独判断。 [kimi-state-v151](../SOURCES.md#kimi-state-v151) [kimi-events-v151](../SOURCES.md#kimi-events-v151)
 
 ## 字段级来源记录
 
@@ -19,7 +23,7 @@
 
 当前配置详情（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/moonshot.json","id":"moonshot-v1-128k-vision-preview"} -->
+<!-- historical-source-details: {"config":"compute/providers/moonshot.json","id":"moonshot-v1-128k-vision-preview"} -->
 ```json
 {
   "contextWindow": 131072,
@@ -39,9 +43,9 @@
   "outputPrice": 30
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/moonshot.json -->
+<!-- historical-source-config: compute/providers/moonshot.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -60,7 +64,7 @@
 {
   "formatVersion": 1,
   "supplier": "moonshot",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

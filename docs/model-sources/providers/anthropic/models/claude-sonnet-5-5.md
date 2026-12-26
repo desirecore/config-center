@@ -7,6 +7,10 @@
 
 2026-12-26 按 [Claude API 费率表](../SOURCES.md#claude-pricing-20261226) 核对每百万 token 的标准价格。输入、输出分别仍为 2、10 美元，5 分钟和 1 小时缓存写分别为 2.50、4 美元，缓存读从 0.20 更正为 0.10 美元。订阅预置不写按量价。
 
+## 2026-12-26 批次 151 核查
+
+**Claude Code 订阅**　Claude Code 对 Sonnet 5.5 的默认推理档为 medium，修正原来的 high。组织策略与用户选择可能覆盖，原厂 API 记录单独保留。 [a-code-models-v151](../SOURCES.md#a-code-models-v151)
+
 ## 适用接入面
 
 - [compute/providers/anthropic-claude.json](../access/providers--anthropic-claude.md)
@@ -48,13 +52,14 @@
       "xhigh",
       "max"
     ],
-    "defaultEffort": "high"
+    "defaultEffort": "medium"
   },
   "extra.adaptiveThinking": true,
   "extra.samplingParametersDeprecated": true,
   "extra.forcedToolChoiceUnsupported": true,
-  "extra.reasoning.defaultEffort": "high",
-  "modelName": "claude-sonnet-5-5"
+  "extra.reasoning.defaultEffort": "medium",
+  "modelName": "claude-sonnet-5-5",
+  "description": "Claude Sonnet 5.5，Claude Code 默认 medium，组织策略和个人设置可能覆盖"
 }
 ```
 <!-- source-details:end -->
@@ -63,7 +68,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `claude-sonnet-5-5` | 1000000 / 128000 | USD：未声明 / 未声明 | `contextWindow`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `extra.adaptiveThinking`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `extra.forcedToolChoiceUnsupported`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `extra.reasoning.defaultEffort`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `maxOutputTokens`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `modelName`→[claude-sonnet55](../SOURCES.md#claude-sonnet55) | [claude-models](../SOURCES.md#claude-models), [claude-sonnet55](../SOURCES.md#claude-sonnet55) | partial | `deaa1823c6e0e828c96669746a571641da9d5878c7e7078834d326f290534255` |
+| `claude-sonnet-5-5` | 1000000 / 128000 | USD：未声明 / 未声明 | `contextWindow`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.adaptiveThinking`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.forcedToolChoiceUnsupported`→[claude-sonnet55](../SOURCES.md#claude-sonnet55)、`extra.reasoning.defaultEffort`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`maxOutputTokens`→[claude-sonnet55](../SOURCES.md#claude-sonnet55)、`modelName`→[claude-sonnet55](../SOURCES.md#claude-sonnet55)、`extra.reasoning.supportedEfforts`→[a-code-models-v151](../SOURCES.md#a-code-models-v151) | [claude-models](../SOURCES.md#claude-models)、[claude-sonnet55](../SOURCES.md#claude-sonnet55)、[a-code-models-v151](../SOURCES.md#a-code-models-v151) | partial | `8fdf4d7eb8d8738e6cbd8a59fe66fc4cfdb59462452884a4df077a0bd8a19904` |
 
 ### compute/providers/anthropic.json
 

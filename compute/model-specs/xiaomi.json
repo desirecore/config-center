@@ -2,7 +2,6 @@
   "description": "小米 MiMo 系列模型规格。参数来源：https://mimo.mi.com/docs/zh-CN/quick-start/summary/model。注意 v2-pro/v2-omni 自 2026-06-01 起转发到 v2.5 系列，2026-06-30 正式停用，规格库仍保留供存量 NewAPI 渠道正确展示参数。",
   "specs": [
     {
-      "id": "mimo-v2.6-pro",
       "displayName": "MiMo-V2.6-Pro",
       "family": "mimo-v2.6-pro",
       "match": {
@@ -10,6 +9,7 @@
           "mimo-v2.6-pro"
         ]
       },
+      "id": "mimo-v2.6-pro",
       "spec": {
         "contextWindow": 1000000,
         "maxOutputTokens": 131072,
@@ -51,7 +51,6 @@
       }
     },
     {
-      "id": "mimo-v2.6-flash",
       "displayName": "MiMo-V2.6-Flash",
       "family": "mimo-v2.6-flash",
       "match": {
@@ -59,6 +58,7 @@
           "mimo-v2.6-flash"
         ]
       },
+      "id": "mimo-v2.6-flash",
       "spec": {
         "contextWindow": 1000000,
         "maxOutputTokens": 131072,
@@ -101,7 +101,6 @@
       }
     },
     {
-      "id": "mimo-v2.6-pro-ultraspeed",
       "displayName": "MiMo-V2.6-Pro-UltraSpeed",
       "family": "mimo-v2.6-pro-ultraspeed",
       "match": {
@@ -109,6 +108,7 @@
           "mimo-v2.6-pro-ultraspeed"
         ]
       },
+      "id": "mimo-v2.6-pro-ultraspeed",
       "spec": {
         "contextWindow": 1000000,
         "maxOutputTokens": 131072,
@@ -138,7 +138,6 @@
       }
     },
     {
-      "id": "mimo-x-flash-preview",
       "displayName": "MiMo-X-Flash Preview",
       "family": "mimo-x-flash-preview",
       "match": {
@@ -146,6 +145,7 @@
           "mimo-x-flash-preview"
         ]
       },
+      "id": "mimo-x-flash-preview",
       "spec": {
         "contextWindow": 1000000,
         "capabilities": [
@@ -160,7 +160,6 @@
       }
     },
     {
-      "id": "mimo-x-pro-preview",
       "displayName": "MiMo-X-Pro Preview",
       "family": "mimo-x-pro-preview",
       "match": {
@@ -168,6 +167,7 @@
           "mimo-x-pro-preview"
         ]
       },
+      "id": "mimo-x-pro-preview",
       "spec": {
         "contextWindow": 1000000,
         "capabilities": [
@@ -182,7 +182,6 @@
       }
     },
     {
-      "id": "mimo-v2.5-pro",
       "displayName": "MiMo V2.5 Pro",
       "family": "mimo-v2.5-pro",
       "match": {
@@ -191,6 +190,7 @@
           "mimo-v2-5-pro*"
         ]
       },
+      "id": "mimo-v2.5-pro",
       "spec": {
         "contextWindow": 1000000,
         "maxOutputTokens": 131072,
@@ -211,7 +211,7 @@
       "routing": {
         "tier": "flagship",
         "routingPriority": 50,
-        "eligibleForAgent": true,
+        "eligibleForAgent": false,
         "defaultReference": false,
         "reasoning": {
           "supportedModes": [
@@ -228,7 +228,6 @@
       }
     },
     {
-      "id": "mimo-v2.5",
       "displayName": "MiMo V2.5",
       "family": "mimo-v2.5",
       "match": {
@@ -240,6 +239,7 @@
           "mimo-v2-5*"
         ]
       },
+      "id": "mimo-v2.5",
       "spec": {
         "contextWindow": 1000000,
         "maxOutputTokens": 131072,
@@ -261,7 +261,7 @@
       "routing": {
         "tier": "lightweight",
         "routingPriority": 40,
-        "eligibleForAgent": true,
+        "eligibleForAgent": false,
         "defaultReference": false,
         "reasoning": {
           "supportedModes": [
@@ -278,7 +278,6 @@
       }
     },
     {
-      "id": "mimo-v2-pro",
       "displayName": "MiMo V2 Pro（已停用→转发至 V2.5 Pro）",
       "family": "mimo-v2-pro",
       "match": {
@@ -286,6 +285,7 @@
           "mimo-v2-pro*"
         ]
       },
+      "id": "mimo-v2-pro",
       "spec": {
         "contextWindow": 1000000,
         "maxOutputTokens": 131072,
@@ -306,7 +306,6 @@
       }
     },
     {
-      "id": "mimo-v2-omni",
       "displayName": "MiMo V2 Omni（已停用→转发至 V2.5）",
       "family": "mimo-v2-omni",
       "match": {
@@ -314,6 +313,7 @@
           "mimo-v2-omni*"
         ]
       },
+      "id": "mimo-v2-omni",
       "spec": {
         "contextWindow": 256000,
         "maxOutputTokens": 131072,
@@ -335,7 +335,6 @@
       }
     },
     {
-      "id": "mimo-v2-flash",
       "displayName": "MiMo V2 Flash",
       "family": "mimo-v2-flash",
       "match": {
@@ -343,6 +342,7 @@
           "mimo-v2-flash*"
         ]
       },
+      "id": "mimo-v2-flash",
       "spec": {
         "contextWindow": 256000,
         "maxOutputTokens": 65536,
@@ -362,7 +362,6 @@
       }
     },
     {
-      "id": "mimo-v2.5-tts",
       "displayName": "MiMo V2.5 TTS",
       "family": "mimo-v2.5-tts",
       "match": {
@@ -370,6 +369,7 @@
           "mimo-v2.5-tts"
         ]
       },
+      "id": "mimo-v2.5-tts",
       "spec": {
         "contextWindow": 8192,
         "maxOutputTokens": 8192,
@@ -405,15 +405,42 @@
             ],
             "defaultVoice": "mimo_default",
             "voices": [
-              { "id": "mimo_default", "label": "MiMo 默认" },
-              { "id": "冰糖", "label": "冰糖" },
-              { "id": "茉莉", "label": "茉莉" },
-              { "id": "苏打", "label": "苏打" },
-              { "id": "白桦", "label": "白桦" },
-              { "id": "Mia", "label": "Mia" },
-              { "id": "Chloe", "label": "Chloe" },
-              { "id": "Milo", "label": "Milo" },
-              { "id": "Dean", "label": "Dean" }
+              {
+                "id": "mimo_default",
+                "label": "MiMo 默认"
+              },
+              {
+                "id": "冰糖",
+                "label": "冰糖"
+              },
+              {
+                "id": "茉莉",
+                "label": "茉莉"
+              },
+              {
+                "id": "苏打",
+                "label": "苏打"
+              },
+              {
+                "id": "白桦",
+                "label": "白桦"
+              },
+              {
+                "id": "Mia",
+                "label": "Mia"
+              },
+              {
+                "id": "Chloe",
+                "label": "Chloe"
+              },
+              {
+                "id": "Milo",
+                "label": "Milo"
+              },
+              {
+                "id": "Dean",
+                "label": "Dean"
+              }
             ]
           }
         },
@@ -433,7 +460,6 @@
       }
     },
     {
-      "id": "mimo-v2.5-asr",
       "displayName": "MiMo V2.5 ASR",
       "family": "mimo-v2.5-asr",
       "match": {
@@ -441,6 +467,7 @@
           "mimo-v2.5-asr"
         ]
       },
+      "id": "mimo-v2.5-asr",
       "spec": {
         "contextWindow": 8192,
         "maxOutputTokens": 2048,
@@ -487,7 +514,6 @@
       }
     },
     {
-      "id": "mimo-v2.5-tts-voiceclone",
       "displayName": "MiMo V2.5 TTS Voice Clone",
       "family": "mimo-v2.5-tts",
       "match": {
@@ -495,6 +521,7 @@
           "mimo-v2.5-tts-voiceclone"
         ]
       },
+      "id": "mimo-v2.5-tts-voiceclone",
       "spec": {
         "contextWindow": 8192,
         "capabilities": [
@@ -506,11 +533,11 @@
           "tts",
           "voice_clone"
         ],
-        "description": "小米 MiMo 声音复刻合成"
+        "description": "小米 MiMo 声音复刻合成",
+        "maxOutputTokens": 8192
       }
     },
     {
-      "id": "mimo-v2.5-tts-voicedesign",
       "displayName": "MiMo V2.5 TTS Voice Design",
       "family": "mimo-v2.5-tts",
       "match": {
@@ -518,6 +545,7 @@
           "mimo-v2.5-tts-voicedesign"
         ]
       },
+      "id": "mimo-v2.5-tts-voicedesign",
       "spec": {
         "contextWindow": 8192,
         "capabilities": [
@@ -528,11 +556,11 @@
         "serviceType": [
           "tts"
         ],
-        "description": "小米 MiMo 自定义音色设计合成"
+        "description": "小米 MiMo 自定义音色设计合成",
+        "maxOutputTokens": 8192
       }
     },
     {
-      "id": "mimo-v2-tts",
       "displayName": "MiMo V2 TTS",
       "family": "mimo-v2-tts",
       "match": {
@@ -540,6 +568,7 @@
           "mimo-v2-tts"
         ]
       },
+      "id": "mimo-v2-tts",
       "spec": {
         "contextWindow": 8192,
         "capabilities": [

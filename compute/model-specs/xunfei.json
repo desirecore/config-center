@@ -2,7 +2,6 @@
   "description": "讯飞星火系列模型规格。参数来源：config-center compute/providers/xunfei.json。spark-x 为推理模型（serviceType: reasoning）。",
   "specs": [
     {
-      "id": "spark-x",
       "displayName": "讯飞星火 X2",
       "family": "spark-x",
       "match": {
@@ -10,6 +9,7 @@
           "spark-x"
         ]
       },
+      "id": "spark-x",
       "spec": {
         "contextWindow": 65536,
         "maxOutputTokens": 131072,
@@ -30,7 +30,6 @@
       }
     },
     {
-      "id": "4.0Ultra",
       "displayName": "讯飞星火 4.0 Ultra",
       "family": "spark-4",
       "match": {
@@ -41,12 +40,12 @@
           "4.0Ultra*"
         ]
       },
+      "id": "4.0Ultra",
       "spec": {
         "contextWindow": 32768,
         "maxOutputTokens": 32768,
         "capabilities": [
           "chat",
-          "reasoning",
           "code",
           "tool_use"
         ],
@@ -54,7 +53,7 @@
           "chat"
         ],
         "defaultTemperature": 1,
-        "description": "讯飞星火最强通用模型，支持推理、代码和工具调用"
+        "description": "讯飞星火 4.0 Ultra，X1.5 快思考模式，支持函数调用"
       }
     }
   ]

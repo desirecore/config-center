@@ -11,6 +11,10 @@
 
 这条共享规格没有声明旧 Hunyuan API 或旧 Token Plan 端点可用。新 TokenHub 套餐列表与接入地址已读取，但未迁移现有整组 Provider。原厂价格和限时折扣只保存在来源目录，不能写入共享规格，也不套用为 OpenRouter 价格；OpenRouter 精确接入若列出，以平台记录独立核实。
 
+## 2026-12-26 批次 151 复核
+
+**套餐接入**  个人套餐名单和积分表均确认 hy4。额度按套餐抵扣，未单列独立窗口、输出和思考档位，按量数值不作为套餐证明。 [teplan-v151](../SOURCES.md#teplan-v151)、[teprice-v151](../SOURCES.md#teprice-v151)
+
 ## 字段级来源记录
 
 ### compute/model-specs/tencent.json
@@ -137,7 +141,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `hy4` | 1000000 / 64000 | 套餐：未声明 / 未声明 | `modelName`→[tx-plan-20261226](../SOURCES.md#tx-plan-20261226) | [tx-plan-20261226](../SOURCES.md#tx-plan-20261226)、[tx-models-20261226](../SOURCES.md#tx-models-20261226)、[tx-thinking-20261226](../SOURCES.md#tx-thinking-20261226) | partial | `47f96ffc93e1a94b447b82f1e6478247586cfbf32834863d858fc9fc7979ecee` |
+| `hy4` | 1000000 / 64000 | 套餐：未声明 / 未声明 | `modelName`→[teplan-v151](../SOURCES.md#teplan-v151) | [teplan-v151](../SOURCES.md#teplan-v151)、[teprice-v151](../SOURCES.md#teprice-v151)、[tx-plan-20261226](../SOURCES.md#tx-plan-20261226)、[tx-models-20261226](../SOURCES.md#tx-models-20261226)、[tx-thinking-20261226](../SOURCES.md#tx-thinking-20261226) | partial | `47f96ffc93e1a94b447b82f1e6478247586cfbf32834863d858fc9fc7979ecee` |
 
 ## 待核实项
 

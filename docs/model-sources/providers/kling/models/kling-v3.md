@@ -3,12 +3,16 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`kling-v3`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
 - [compute/providers/kling.json](../access/providers--kling.md)
 - [compute/model-specs/kling.json](../access/model-specs--kling.md)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格和接入**  官方视频表确认 ID 和最长 15 秒。旧任务 API 的型号记录保留，客户端未注册视频适配器，仍禁止调用。 [kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-history-v151](../SOURCES.md#kling-history-v151)、[kling-auth-v151](../SOURCES.md#kling-auth-v151)
 
 ## 字段级来源记录
 
@@ -29,7 +33,11 @@
   "capabilities": [
     "video_generation",
     "image_to_video"
-  ]
+  ],
+  "description": "可灵 3.0，支持文生视频、图生视频，最长 15 秒",
+  "extra": {
+    "maxVideoDuration": 15
+  }
 }
 ```
 <!-- source-details:end -->
@@ -38,7 +46,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kling-v3` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [kling](../SOURCES.md#kling) | pending | `192e43453004dffaf778408edc34f142606e674972ce19c7daacb4394b78a3b4` |
+| `kling-v3` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[kling-map-v151](../SOURCES.md#kling-map-v151)、`extra.maxVideoDuration`→[kling-map-v151](../SOURCES.md#kling-map-v151) | [kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-history-v151](../SOURCES.md#kling-history-v151)、[kling-auth-v151](../SOURCES.md#kling-auth-v151)、[kling](../SOURCES.md#kling) | partial | `689c4bda55656b58792b63dc8dd7091e20a053a51d355ba341ce5b977d25c956` |
 
 ### compute/model-specs/kling.json
 
@@ -49,13 +57,16 @@
 <!-- source-details: {"config":"compute/model-specs/kling.json","id":"kling-v3"} -->
 ```json
 {
-  "spec.serviceType": [
-    "video_gen"
-  ],
-  "spec.capabilities": [
-    "video_generation",
-    "image_to_video"
-  ]
+  "spec": {
+    "serviceType": [
+      "video_gen"
+    ],
+    "capabilities": [
+      "video_generation",
+      "image_to_video"
+    ],
+    "description": "可灵 3.0，支持文生视频、图生视频，最长 15 秒"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -64,7 +75,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kling-v3` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [kling](../SOURCES.md#kling) | pending | `9eb139ea49b2c2c7c79ae639317edfc49129e03b467e7726f6410e18ed945ee3` |
+| `kling-v3` | 未声明 / 未声明 | 非计价主数据 | `id`→[kling-map-v151](../SOURCES.md#kling-map-v151) | [kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-history-v151](../SOURCES.md#kling-history-v151)、[kling-auth-v151](../SOURCES.md#kling-auth-v151)、[kling](../SOURCES.md#kling) | partial | `6a197f60da70261a1c5f2b380a058f3c1b3f30155b182a42024fad8096eb9f7f` |
 
 ## 下次更新核查
 
@@ -79,7 +90,7 @@
 {
   "formatVersion": 1,
   "supplier": "kling",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -16,7 +16,11 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/google.json -->
-<!-- source-config-fingerprint: 658b6733820eb56ecb2d8a4cc981180808c272e444a3d9efbb62c05964aed85a -->
+<!-- source-config-fingerprint: 65a953ce3a12e1460c565f5e56d60ff7aba68110a48aa07fbcf47c39165f5486 -->
+
+## 2026-12-26 批次 151
+
+[text-embedding-005](../models/text-embedding-005.md) 的官方调用位于 Google Cloud 的区域预测接口，移出本入口。保留 Gemini Embedding 2。[Gemini 3.1 Flash-Lite 正式版](../models/gemini-3.1-flash-lite.md) 使用独立精确规格。
 
 ## 关联模型
 
@@ -37,7 +41,6 @@
 - [`gemini-3.1-flash-lite`](../models/gemini-3.1-flash-lite.md)
 - [`gemini-3.1-pro-preview`](../models/gemini-3.1-pro-preview.md)
 - [`gemini-3-flash-preview`](../models/gemini-3-flash-preview.md)
-- [`text-embedding-005`](../models/text-embedding-005.md)
 
 ## 2026-12-01 Google API 转发
 

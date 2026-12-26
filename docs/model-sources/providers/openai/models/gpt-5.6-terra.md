@@ -5,6 +5,10 @@
 - 精确模型 ID：`gpt-5.6-terra`。
 - 原记录日期 2026-10-03。2026-12-26 仅复核预置退役范围。
 
+## 2026-12-26 批次 151 核查
+
+**共享规格**　原厂 1050000 窗口、922000 独立输入、128000 输出，支持推理。服务端账户权限和订阅实际额度另核。 [o-gpt-5-6-terra-v151](../SOURCES.md#o-gpt-5-6-terra-v151) [o-56-v151](../SOURCES.md#o-56-v151)
+
 ## 适用接入面
 
 - [原预置 compute/providers/openai-codex.json](../access/providers--openai-codex.md)
@@ -106,7 +110,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5.6-terra` | 1050000 / 128000 | 非计价主数据 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `baa15e3c114a51f23ff38e9ddf85eb3e12e0fc36a965aac735894ca12e48241d` |
+| `gpt-5.6-terra` | 1050000 / 128000 | 非计价主数据 | `id`→[o-gpt-5-6-terra-v151](../SOURCES.md#o-gpt-5-6-terra-v151)、`spec.contextWindow`→[o-gpt-5-6-terra-v151](../SOURCES.md#o-gpt-5-6-terra-v151)、`spec.maxOutputTokens`→[o-gpt-5-6-terra-v151](../SOURCES.md#o-gpt-5-6-terra-v151)、`spec.supportsReasoning`→[o-gpt-5-6-terra-v151](../SOURCES.md#o-gpt-5-6-terra-v151) | [openai-models](../SOURCES.md#openai-models)、[o-gpt-5-6-terra-v151](../SOURCES.md#o-gpt-5-6-terra-v151)、[o-56-v151](../SOURCES.md#o-56-v151) | partial | `baa15e3c114a51f23ff38e9ddf85eb3e12e0fc36a965aac735894ca12e48241d` |
 
 ## 下次更新核查
 

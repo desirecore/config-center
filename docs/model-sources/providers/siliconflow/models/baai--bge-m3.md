@@ -3,11 +3,15 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`BAAI/bge-m3`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 
 ## 适用接入面
 
 - [compute/providers/siliconflow.json](../access/providers--siliconflow.md)
+
+## 2026-12-26 批次 151 复核
+
+**接入**　国内公开目录将此非 Pro 型号列为免费。不得套用到 Pro 版本。现有 8192 输入预算未取得平台明文限制，0 输出表示向量服务不生成文本。 [sf-price-v151](../SOURCES.md#sf-price-v151) [sf-live-v151](../SOURCES.md#sf-live-v151)
 
 ## 字段级来源记录
 
@@ -22,17 +26,19 @@
 <!-- source-details: {"config":"compute/providers/siliconflow.json","id":"BAAI/bge-m3"} -->
 ```json
 {
-  "contextWindow": 8192,
-  "maxOutputTokens": 0,
   "serviceType": [
     "embedding"
   ],
+  "description": "多语言 Embedding 模型，支持 8K 上下文，免费版",
+  "contextWindow": 8192,
+  "maxOutputTokens": 0,
   "capabilities": [
     "text_embedding",
     "multilingual"
   ],
   "inputPrice": 0,
-  "outputPrice": 0
+  "outputPrice": 0,
+  "extra": {}
 }
 ```
 <!-- source-details:end -->
@@ -41,7 +47,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `BAAI/bge-m3` | 8192 / 0 | CNY：0 / 0 | 待核实 | [siliconflow](../SOURCES.md#siliconflow) | pending | `a6f2c7da8aceafe90f572847c7a6639f3138d4e66060e0f24d3a822ac7d4ca43` |
+| `BAAI/bge-m3` | 8192 / 0 | CNY：0 / 0 | `modelName`→[sf-price-v151](../SOURCES.md#sf-price-v151)、`inputPrice`→[sf-price-v151](../SOURCES.md#sf-price-v151) | [siliconflow](../SOURCES.md#siliconflow)、[sf-price-v151](../SOURCES.md#sf-price-v151)、[sf-live-v151](../SOURCES.md#sf-live-v151) | partial | `a6f2c7da8aceafe90f572847c7a6639f3138d4e66060e0f24d3a822ac7d4ca43` |
 
 ## 下次更新核查
 
@@ -56,7 +62,7 @@
 {
   "formatVersion": 1,
   "supplier": "siliconflow",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -3,11 +3,15 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`MiniMax-Text-01`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 
 ## 适用接入面
 
 - [compute/model-specs/minimax.json](../access/model-specs--minimax.md)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格**　发布者权重卡说明训练长度 100 万，推理最长 400 万。原 API 已移出预设，不将权重能力视作托管合同，保留原来的本地预算。 [mm-text01-v151](../SOURCES.md#mm-text01-v151) [mm-list-v151](../SOURCES.md#mm-list-v151)
 
 ## 字段级来源记录
 
@@ -22,18 +26,21 @@
 <!-- source-details: {"config":"compute/model-specs/minimax.json","id":"MiniMax-Text-01"} -->
 ```json
 {
-  "spec.contextWindow": 1000000,
-  "spec.maxOutputTokens": 131072,
-  "spec.serviceType": [
-    "chat"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "reasoning",
-    "code",
-    "long_context"
-  ],
-  "spec.defaultTemperature": 0.1
+  "spec": {
+    "contextWindow": 1000000,
+    "maxOutputTokens": 131072,
+    "capabilities": [
+      "chat",
+      "reasoning",
+      "code",
+      "long_context"
+    ],
+    "serviceType": [
+      "chat"
+    ],
+    "defaultTemperature": 0.1,
+    "description": "MiniMax-Text-01，训练上下文 100 万 token，公开权重支持最长 400 万 token 推理。历史预设采用保守预算。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -42,7 +49,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-Text-01` | 1000000 / 131072 | 非计价主数据 | 待核实 | [minimax-models](../SOURCES.md#minimax-models) | pending | `d8eddc0bd84be7970db38d5e5c12f2ed98dfb5dedda0dc6ea834f06aca32b71c` |
+| `MiniMax-Text-01` | 1000000 / 131072 | 非计价主数据 | `spec.description`→[mm-text01-v151](../SOURCES.md#mm-text01-v151) | [minimax-models](../SOURCES.md#minimax-models)、[mm-text01-v151](../SOURCES.md#mm-text01-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151) | partial | `6bfd0c7fb0861cdc3435cf065e28934d1c1bb26f063ecc4bd5d50972f680a4b5` |
 
 ## 下次更新核查
 
@@ -57,7 +64,7 @@
 {
   "formatVersion": 1,
   "supplier": "minimax",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

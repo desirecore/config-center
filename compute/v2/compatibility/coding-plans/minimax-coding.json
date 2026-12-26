@@ -99,7 +99,7 @@
       "serviceType": [
         "tts"
       ],
-      "description": "MiniMax 最新高清语音合成，Token Plan Plus 及以上可用。Plus 4000字符/天，Max 11000字符/天",
+      "description": "speech-2.8-hd，存量订阅的可用性和额度以账号权益为准。",
       "capabilities": [
         "tts",
         "multilingual",
@@ -114,7 +114,7 @@
       "serviceType": [
         "tts"
       ],
-      "description": "MiniMax 快速语音合成，Token Plan Plus 及以上可用",
+      "description": "speech-2.8-turbo，存量订阅的可用性和额度以账号权益为准。",
       "capabilities": [
         "tts",
         "multilingual",
@@ -129,7 +129,7 @@
       "serviceType": [
         "image_gen"
       ],
-      "description": "MiniMax 文生图/图生图，Token Plan Plus 及以上可用。Plus 50张/天，Max 120张/天",
+      "description": "image-01，存量订阅的可用性和额度以账号权益为准。",
       "capabilities": [
         "image_generation",
         "subject_reference"
@@ -142,7 +142,7 @@
       "serviceType": [
         "image_gen"
       ],
-      "description": "MiniMax 画风控制文生图，Token Plan Plus 及以上可用",
+      "description": "image-01-live，存量订阅的可用性和额度以账号权益为准。",
       "capabilities": [
         "image_generation",
         "style_control",
@@ -156,7 +156,7 @@
       "serviceType": [
         "video_gen"
       ],
-      "description": "海螺视频 2.3，文/图生视频，Token Plan Max 及以上可用。Max 2个/天",
+      "description": "MiniMax-Hailuo-2.3，存量订阅的可用性和额度以账号权益为准。",
       "capabilities": [
         "video_generation",
         "text_to_video",
@@ -171,7 +171,7 @@
       "serviceType": [
         "video_gen"
       ],
-      "description": "海螺视频快速版，Token Plan Max 及以上可用。Max 2个/天",
+      "description": "MiniMax-Hailuo-2.3-Fast，存量订阅的可用性和额度以账号权益为准。",
       "capabilities": [
         "video_generation",
         "image_to_video",

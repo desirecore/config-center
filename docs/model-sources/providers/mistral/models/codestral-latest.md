@@ -5,6 +5,10 @@
 - 精确模型 ID：`codestral-latest`。
 - 首次记录于 2026-10-03，迁移时未提高核验状态。2026-12-26 的复核仅覆盖下列字段。
 
+## 2026-12-26 批次 151 核查
+
+**共享规格**　Codestral 25.08 的调用别名包括 codestral-latest，支持代码补全，128K 窗口按原表十进制 128000 保留。未核实单次最大输出和温度。 [m-code-v151](../SOURCES.md#m-code-v151)
+
 ## 2026-12-26 批次 150 核查
 
 Codestral 25.08 在原厂 API 支持 `codestral-2508`、`codestral-latest`，别名还包括 `codestral-25-08`。官方列出的退役日期为 2026-12-31。本批保留原厂预设及原费用，在接入说明中添加日期提醒。共享规格和独立托管入口不受此日期约束。[mistral-codestral-v150](../SOURCES.md#mistral-codestral-v150)
@@ -78,7 +82,7 @@ Codestral 25.08 在原厂 API 支持 `codestral-2508`、`codestral-latest`，别
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `codestral-latest` | 128000 / 32768 | 非计价主数据 | `id`→[mistral-codestral-v150](../SOURCES.md#mistral-codestral-v150) | [mistral-models](../SOURCES.md#mistral-models)、[mistral-codestral-v150](../SOURCES.md#mistral-codestral-v150) | partial | `87bf44866d236d56f4982f922c0825c3a0c7e179e2ee90daf2d008c3b0c74af1` |
+| `codestral-latest` | 128000 / 32768 | 非计价主数据 | `id`→[m-code-v151](../SOURCES.md#m-code-v151)、`spec.contextWindow`→[m-code-v151](../SOURCES.md#m-code-v151) | [mistral-models](../SOURCES.md#mistral-models)、[mistral-codestral-v150](../SOURCES.md#mistral-codestral-v150)、[m-code-v151](../SOURCES.md#m-code-v151) | partial | `87bf44866d236d56f4982f922c0825c3a0c7e179e2ee90daf2d008c3b0c74af1` |
 
 ## 本轮补充核验
 

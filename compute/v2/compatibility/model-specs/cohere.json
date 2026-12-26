@@ -18,7 +18,8 @@
         "serviceType": [
           "rerank"
         ],
-        "description": "Rerank 4 Fast"
+        "description": "Rerank 4 Fast",
+        "contextWindow": 32000
       }
     },
     {
@@ -72,7 +73,8 @@
         "serviceType": [
           "rerank"
         ],
-        "description": "Rerank 4 Pro"
+        "description": "Rerank 4 Pro",
+        "contextWindow": 32000
       }
     },
     {
@@ -142,7 +144,8 @@
       "match": {
         "exact": [
           "north-mini-code-1-0",
-          "north-mini-code"
+          "north-mini-code",
+          "north-mini-code-1.0"
         ]
       },
       "id": "north-mini-code-1-0",
@@ -157,7 +160,7 @@
         "serviceType": [
           "chat"
         ],
-        "description": "Cohere North Mini Code 1.0，原厂API精确ID为north-mini-code-1-0；north-mini-code仅保留本仓历史配置匹配，不声明原厂接受该简称"
+        "description": "Cohere North Mini Code 1.0，原厂模型名 north-mini-code-1.0，短名仅供既有配置匹配"
       }
     },
     {
@@ -165,7 +168,8 @@
       "family": "north-small-translate-1-0",
       "match": {
         "exact": [
-          "north-small-translate-1-0"
+          "north-small-translate-1-0",
+          "north-small-translate-1.0"
         ]
       },
       "id": "north-small-translate-1-0",
@@ -177,7 +181,9 @@
           "chat",
           "multilingual"
         ],
-        "description": "Cohere原厂机器翻译模型，支持50多种语言；官网窗口与输出为16k简写，本轮不猜测精确整数。只登记共享规格，原生接入与账号权限需独立验证"
+        "description": "Cohere North Small Translate 1.0，原厂模型名 north-small-translate-1.0，面向 50 多种语言的文本翻译",
+        "contextWindow": 16000,
+        "maxOutputTokens": 16000
       }
     },
     {

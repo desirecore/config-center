@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`glm-4.6`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录于 2026-10-03 迁移。此次补证范围见下文，尚未实测账号。
+
+## 2026-12-26 字段复核
+
+**按量接口** 型号页列出 200K 窗口和 128K 输出。窗口按十进制换算。计费页没有单列同名文本型号，不能使用 4.6V 的价格，旧报价待核。Anthropic 协议的 131072 仅保留为既有预算。 [zhipu-glm-4-6-review-20261226](../SOURCES.md#zhipu-glm-4-6-review-20261226)、[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、[zhipu-cn-api-review-20261226](../SOURCES.md#zhipu-cn-api-review-20261226)
+
+**共享规格** 型号页列出 200K 窗口和 128K 输出。窗口按十进制换算。共享输出按十进制记 128000。 [zhipu-glm-4-6-review-20261226](../SOURCES.md#zhipu-glm-4-6-review-20261226)、[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)
 
 ## 适用接入面
 
@@ -51,7 +57,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-4.6` | 200000 / 131072 | CNY：2 / 8 | `modelName`→[glm-pricing](../SOURCES.md#glm-pricing) | [glm-pricing](../SOURCES.md#glm-pricing) | partial | `460734a0f8ea0b533c4a84513b71cadca2a3dc2d0c541b42df37551c659d62ad` |
+| `glm-4.6` | 200000 / 131072 | CNY：2 / 8 | `modelName`→[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、`contextWindow`→[zhipu-glm-4-6-review-20261226](../SOURCES.md#zhipu-glm-4-6-review-20261226) | [glm-pricing](../SOURCES.md#glm-pricing)、[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、[zhipu-glm-4-6-review-20261226](../SOURCES.md#zhipu-glm-4-6-review-20261226)、[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、[zhipu-cn-api-review-20261226](../SOURCES.md#zhipu-cn-api-review-20261226) | partial | `460734a0f8ea0b533c4a84513b71cadca2a3dc2d0c541b42df37551c659d62ad` |
 
 ### compute/model-specs/zhipu.json
 
@@ -85,7 +91,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-4.6` | 200000 / 128000 | 非计价主数据 | `id`→[glm-pricing](../SOURCES.md#glm-pricing) | [glm-pricing](../SOURCES.md#glm-pricing), [zhipu-glm-4-6-page](../SOURCES.md#zhipu-glm-4-6-page) | partial | `fdc0405d98bbabb6f2afd934364f84f18d9da89bd6b7a0b5dd006b05e3c53623` |
+| `glm-4.6` | 200000 / 128000 | 非计价主数据 | `id`→[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、`spec.contextWindow`→[zhipu-glm-4-6-review-20261226](../SOURCES.md#zhipu-glm-4-6-review-20261226)、`spec.maxOutputTokens`→[zhipu-glm-4-6-review-20261226](../SOURCES.md#zhipu-glm-4-6-review-20261226)、`spec.supportsReasoning`→[zhipu-glm-4-6-review-20261226](../SOURCES.md#zhipu-glm-4-6-review-20261226) | [glm-pricing](../SOURCES.md#glm-pricing)、[zhipu-glm-4-6-page](../SOURCES.md#zhipu-glm-4-6-page)、[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、[zhipu-glm-4-6-review-20261226](../SOURCES.md#zhipu-glm-4-6-review-20261226) | partial | `fdc0405d98bbabb6f2afd934364f84f18d9da89bd6b7a0b5dd006b05e3c53623` |
 
 - 2026-10-05 工具调用核对：`spec.capabilities` 增加 `tool_use`。官网 GLM-4.6 型号页「能力支持」列有 Function Calling。依据：[zhipu-glm-4-6-page](../SOURCES.md#zhipu-glm-4-6-page)。本次只核对工具调用一项，其余标签仍是本仓产品标签，核验状态不变。
 
@@ -102,7 +108,7 @@
 {
   "formatVersion": 1,
   "supplier": "zhipu",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

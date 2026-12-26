@@ -22,6 +22,22 @@
 
 状态 `partial` 仅表示列出的字段已核实；不能推断整条配置、价格、账号权限或真实模型调用都已验收。`pending` 没有已核字段；`historical` 只作历史兼容参考。路由 tier/priority、产品标签和默认选择属于本仓策略，不伪装成官网数据。
 
+## 批次 151 字段核查
+
+2026-12-26 读取下列官方资料。记录各模型的独立上限、计费单位和接入范围。只有单模型记录中列出的字段获得对应证明，本次未做账号调用。
+
+### s-model-v151
+
+[官方入口](https://docs.stability.ai/api-reference/stable-audio/text-to-audio.md) · `fetched`。Stable Audio 3 的实际模型 ID、文本转音频端点及轮询方式。
+
+### s-retire-v151
+
+[官方入口](https://docs.stability.ai/release-notes.md) · `fetched`。官方发布时间表确认 Stable Audio 3.0 的能力与日期，以及 2026-12-10 23:59 EST 图像接口停止服务。
+
+### s-image-v151
+
+[官方入口](https://stability.ai/news-updates/introducing-stable-diffusion-3-5) · `fetched`。Stable Diffusion 3.5 Large 的权重和图像能力，不涉及云端当前可用性。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -48,6 +64,36 @@
       "checkedAt": "2026-10-03",
       "contentSha256": "87614737504ac9cf47baf41287092121031b02c759e12c4d5a824bd4b86a07c6",
       "resolvedUrl": "https://stability.ai/news-updates/introducing-stable-diffusion-3-5"
+    },
+    {
+      "id": "s-model-v151",
+      "url": "https://docs.stability.ai/api-reference/stable-audio/text-to-audio.md",
+      "kind": "official-doc",
+      "scope": "Stable Audio 3 的实际模型 ID、文本转音频端点及轮询方式。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.stability.ai/api-reference/stable-audio/text-to-audio.md",
+      "contentSha256": "d1c89cc63758f9209a177dd474f841ae4609fed600b8966b91b3fb4061bbdcf3"
+    },
+    {
+      "id": "s-retire-v151",
+      "url": "https://docs.stability.ai/release-notes.md",
+      "kind": "official-doc",
+      "scope": "官方发布时间表确认 Stable Audio 3.0 的能力与日期，以及 2026-12-10 23:59 EST 图像接口停止服务。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.stability.ai/release-notes.md",
+      "contentSha256": "6b7e7675e3d5c861cd0da947a2f4a783590529618022d1de2345dd69ef55777d"
+    },
+    {
+      "id": "s-image-v151",
+      "url": "https://stability.ai/news-updates/introducing-stable-diffusion-3-5",
+      "kind": "official-doc",
+      "scope": "Stable Diffusion 3.5 Large 的权重和图像能力，不涉及云端当前可用性。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://stability.ai/news-updates/introducing-stable-diffusion-3-5",
+      "contentSha256": "0b659763a23fb52d8ff5dc7024a8c4ef34d6643d649d8f89130bb4257b000f09"
     }
   ]
 }

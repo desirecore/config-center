@@ -3,12 +3,18 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`moonshot-v1-128k`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 
 ## 适用接入面
 
 - [compute/providers/moonshot.json](../access/providers--moonshot.md)
 - [compute/model-specs/moonshot.json](../access/model-specs--moonshot.md)
+
+## 2026-12-26 批次 151 复核
+
+**接入**　官方 2026 年 8 月更新明确该 API 型号已下线并会返回 404。移出原厂预设并登记旧 ID，其他套餐或平台单独判断。 [kimi-state-v151](../SOURCES.md#kimi-state-v151) [kimi-events-v151](../SOURCES.md#kimi-events-v151)
+
+**共享规格**　2026 年 8 月下线，仅保留该精确名称的历史窗口和输出预算。已下线表没有单列历史输出值，不能把 4096 当作已核实上限。 [kimi-state-v151](../SOURCES.md#kimi-state-v151) [kimi-events-v151](../SOURCES.md#kimi-events-v151)
 
 ## 字段级来源记录
 
@@ -20,7 +26,7 @@
 
 当前配置详情（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/moonshot.json","id":"moonshot-v1-128k"} -->
+<!-- historical-source-details: {"config":"compute/providers/moonshot.json","id":"moonshot-v1-128k"} -->
 ```json
 {
   "contextWindow": 131072,
@@ -39,9 +45,9 @@
   "outputPrice": 30
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/moonshot.json -->
+<!-- historical-source-config: compute/providers/moonshot.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -56,17 +62,19 @@
 <!-- source-details: {"config":"compute/model-specs/moonshot.json","id":"moonshot-v1-128k"} -->
 ```json
 {
-  "spec.contextWindow": 131072,
-  "spec.maxOutputTokens": 4096,
-  "spec.serviceType": [
-    "chat"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "code",
-    "long_context"
-  ],
-  "spec.defaultTemperature": 0
+  "spec": {
+    "contextWindow": 131072,
+    "maxOutputTokens": 4096,
+    "capabilities": [
+      "chat",
+      "code",
+      "long_context"
+    ],
+    "serviceType": [
+      "chat"
+    ],
+    "defaultTemperature": 0
+  }
 }
 ```
 <!-- source-details:end -->
@@ -75,7 +83,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `moonshot-v1-128k` | 131072 / 4096 | 非计价主数据 | 待核实 | [kimi-k3](../SOURCES.md#kimi-k3) | pending | `2da33f97534faad0a347502f2052a64b1d8f7a4e4b54da764e373de5b52e78d7` |
+| `moonshot-v1-128k` | 131072 / 4096 | 非计价主数据 | `id`→[kimi-state-v151](../SOURCES.md#kimi-state-v151) | [kimi-k3](../SOURCES.md#kimi-k3)、[kimi-state-v151](../SOURCES.md#kimi-state-v151)、[kimi-events-v151](../SOURCES.md#kimi-events-v151) | historical | `a03b5a8dcd17601885b5e9cc176fbbb20a5bfbcbb17be0e11f9033bc7764a703` |
 
 ## 下次更新核查
 
@@ -90,7 +98,7 @@
 {
   "formatVersion": 1,
   "supplier": "moonshot",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

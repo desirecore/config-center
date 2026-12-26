@@ -437,6 +437,158 @@ Work/Codex 独立记录：Sol 默认上下文 500000，Astra 默认 272000；官
 
 [官方正文](https://developers.openai.com/api/docs/models/gpt-realtime-2.1-mini.md) · 2026-12-26。Realtime 2.1 mini 的独立限额和分模态计价。
 
+## 批次 151 字段核查
+
+2026-12-26 读取下列官方资料。记录各模型的独立上限、计费单位和接入范围。只有单模型记录中列出的字段获得对应证明，本次未做账号调用。
+
+### o-dall-e-3-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/dall-e-3.md) · `fetched`。dall-e-3 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### o-deprecations-v151
+
+[官方入口](https://developers.openai.com/api/docs/deprecations.md) · `fetched`。OpenAI API 过去与未来的停服时间，区分原厂 API 及 Codex 订阅。
+
+### o-gpt-4o-realtime-preview-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/gpt-4o-realtime-preview.md) · `fetched`。gpt-4o-realtime-preview 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### o-gpt-4o-realtime-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/gpt-4o-realtime.md) · `unreadable`。候选型号地址 HTTP 404，未取得 gpt-4o-realtime 的独立参数，不能作为字段级证明。
+
+### o-gpt-5-mini-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/gpt-5-mini.md) · `fetched`。gpt-5-mini 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### o-gpt-5-nano-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/gpt-5-nano.md) · `fetched`。gpt-5-nano 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### o-gpt-5-pro-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/gpt-5-pro.md) · `fetched`。gpt-5-pro 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### o-code-v151
+
+[官方入口](https://learn.chatgpt.com/docs/models.md) · `fetched`。Codex 与 ChatGPT 登录方式的型号可用性、Spark 退役和 6.1 Sol 默认窗口。
+
+### o-spark-v151
+
+[官方入口](https://openai.com/index/introducing-gpt-5-3-codex-spark/) · `fetched`。Spark 研究预览发布时的 128k 文本窗口，当前可用性参看订阅公告。
+
+### o-gpt-5-3-codex-spark-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/gpt-5.3-codex-spark.md) · `unreadable`。候选型号地址 HTTP 404，未取得 gpt-5.3-codex-spark 的独立参数，不能作为字段级证明。
+
+### o-56pro-v151
+
+[官方入口](https://developers.openai.com/api/docs/guides/reasoning.md) · `fetched`。Responses API 上的 reasoning.mode 和 reasoning.effort 的区别。
+
+### o-56-v151
+
+[官方入口](https://developers.openai.com/api/docs/guides/latest-model/gpt-5.6.md) · `fetched`。GPT-5.6 系列官方型号与 Pro 请求模式。不能据此提供独立 Pro slug。
+
+### o-gpt-5-6-luna-pro-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/gpt-5.6-luna-pro.md) · `unreadable`。候选型号地址 HTTP 404，未取得 gpt-5.6-luna-pro 的独立参数，不能作为字段级证明。
+
+### o-git-v151
+
+[官方入口](https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json) · `fetched`。OpenAI Codex 官方仓库提交 219674a 的 models.json，核对默认窗口、推理档位和默认值。摘要取同一固定版本 Raw 文件，不含 GitHub 网页包装。客户端内置目录不保证账号实时可用。
+
+### o-gpt-5-6-luna-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/gpt-5.6-luna.md) · `fetched`。gpt-5.6-luna 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### o-gpt-5-6-sol-pro-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/gpt-5.6-sol-pro.md) · `unreadable`。候选型号地址 HTTP 404，未取得 gpt-5.6-sol-pro 的独立参数，不能作为字段级证明。
+
+### o-gpt-5-6-sol-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/gpt-5.6-sol.md) · `fetched`。gpt-5.6-sol 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### o-gpt-5-6-terra-pro-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/gpt-5.6-terra-pro.md) · `unreadable`。候选型号地址 HTTP 404，未取得 gpt-5.6-terra-pro 的独立参数，不能作为字段级证明。
+
+### o-gpt-5-6-terra-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/gpt-5.6-terra.md) · `fetched`。gpt-5.6-terra 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### o-gpt-5-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/gpt-5.md) · `fetched`。gpt-5 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### o-gpt-image-2-5-flare-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/gpt-image-2.5-flare.md) · `fetched`。gpt-image-2.5-flare 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### o-pricing-v151
+
+[官方入口](https://developers.openai.com/api/docs/pricing.md) · `fetched`。原厂 Standard 文字和图片的输入、输出和缓存价格，语音时长费用单列。
+
+### o-image-v151
+
+[官方入口](https://developers.openai.com/api/docs/guides/image-generation.md) · `fetched`。Image API 和 Responses API 图像工具、缓存单价适用范围及编辑能力。
+
+### o-gpt-image-2-5-sunburst-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst.md) · `fetched`。gpt-image-2.5-sunburst 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### o-gpt-image-2-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/gpt-image-2.md) · `fetched`。gpt-image-2 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### o-gpt-oss-120b-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/gpt-oss-120b.md) · `fetched`。gpt-oss-120b 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### o-gpt-realtime-translate-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/gpt-realtime-translate.md) · `fetched`。gpt-realtime-translate 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### o-gpt-reserve-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/gpt-reserve.md) · `unreadable`。候选型号地址 HTTP 404，未取得 gpt-reserve 的独立参数，不能作为字段级证明。
+
+### o-reserve-v151
+
+[官方入口](https://learn.chatgpt.com/docs/models/gpt-reserve.md) · `unreadable`。候选型号地址 HTTP 404，未取得 gpt-reserve 的独立参数，不能作为字段级证明。
+
+### o-alias-v151
+
+[官方入口](https://developers.openai.com/api/docs/models.md) · `fetched`。原厂公开型号目录。未列出的标识不能由相近型号补证。
+
+### o-o3-pro-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/o3-pro.md) · `fetched`。o3-pro 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### o-o3-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/o3.md) · `fetched`。o3 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### o-embeddings-v151
+
+[官方入口](https://developers.openai.com/api/docs/guides/embeddings.md) · `fetched`。Text Embedding 3 的 small 和 large 两款单条输入上限。
+
+### o-embedding-limit-v151
+
+[官方入口](https://developers.openai.com/api/reference/resources/embeddings/methods/create.md) · `fetched`。嵌入请求的单条 token 限制与整次请求合计限制分开。
+
+### o-tts-1-hd-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/tts-1-hd.md) · `fetched`。tts-1-hd 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### o-tts-1-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/tts-1.md) · `fetched`。tts-1 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### o-whisper-1-v151
+
+[官方入口](https://developers.openai.com/api/docs/models/whisper-1.md) · `fetched`。whisper-1 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1233,6 +1385,369 @@ Work/Codex 独立记录：Sol 默认上下文 500000，Astra 默认 272000；官
       "retrieval": "fetched",
       "contentSha256": "92b9a00bd0ce2397d15b8be5a9caabf701b0889b24df3c119afdf522a0868998",
       "scope": "Realtime 2.1 mini 的独立限额和分模态计价。"
+    },
+    {
+      "id": "o-dall-e-3-v151",
+      "url": "https://developers.openai.com/api/docs/models/dall-e-3.md",
+      "kind": "official-doc",
+      "scope": "dall-e-3 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/dall-e-3.md",
+      "contentSha256": "090e8e51303307aa99bbebe4d86c61a51e430486e69eb87e1776c0047f7c2c91"
+    },
+    {
+      "id": "o-deprecations-v151",
+      "url": "https://developers.openai.com/api/docs/deprecations.md",
+      "kind": "official-doc",
+      "scope": "OpenAI API 过去与未来的停服时间，区分原厂 API 及 Codex 订阅。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/deprecations.md",
+      "contentSha256": "d9477b42ab042273cd0858d244334b8bbff9ad12f014c39b851a16bd45346573"
+    },
+    {
+      "id": "o-gpt-4o-realtime-preview-v151",
+      "url": "https://developers.openai.com/api/docs/models/gpt-4o-realtime-preview.md",
+      "kind": "official-doc",
+      "scope": "gpt-4o-realtime-preview 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-4o-realtime-preview.md",
+      "contentSha256": "b9d3dc2499f4a5494cb8ed54bdb6d57d208859a88cdbf6e73d85f5ce81948576"
+    },
+    {
+      "id": "o-gpt-4o-realtime-v151",
+      "url": "https://developers.openai.com/api/docs/models/gpt-4o-realtime.md",
+      "kind": "official-doc",
+      "scope": "候选型号地址 HTTP 404，未取得 gpt-4o-realtime 的独立参数，不能作为字段级证明。",
+      "retrieval": "unreadable",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-4o-realtime.md"
+    },
+    {
+      "id": "o-gpt-5-mini-v151",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5-mini.md",
+      "kind": "official-doc",
+      "scope": "gpt-5-mini 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5-mini.md",
+      "contentSha256": "fa7e2b9f87e0433d5ecefbeb5a0067edf6e2d0ef306130eb6ed3714c633f9b2b"
+    },
+    {
+      "id": "o-gpt-5-nano-v151",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5-nano.md",
+      "kind": "official-doc",
+      "scope": "gpt-5-nano 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5-nano.md",
+      "contentSha256": "d2190ed14f1a84239752bf8bb27c5c31d703c7ca55bf4173e9573a69a6a34622"
+    },
+    {
+      "id": "o-gpt-5-pro-v151",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5-pro.md",
+      "kind": "official-doc",
+      "scope": "gpt-5-pro 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5-pro.md",
+      "contentSha256": "3b915f6d24a1ce7af5f6b5706456af5fa2dea7e37b6ca36d84f8504463d5c16b"
+    },
+    {
+      "id": "o-code-v151",
+      "url": "https://learn.chatgpt.com/docs/models.md",
+      "kind": "official-doc",
+      "scope": "Codex 与 ChatGPT 登录方式的型号可用性、Spark 退役和 6.1 Sol 默认窗口。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://learn.chatgpt.com/docs/models.md",
+      "contentSha256": "56d3b7ae1dac1e8545cc143a48ccb1422c38939953afd160f6adec44e0e81aab"
+    },
+    {
+      "id": "o-spark-v151",
+      "url": "https://openai.com/index/introducing-gpt-5-3-codex-spark/",
+      "kind": "official-doc",
+      "scope": "Spark 研究预览发布时的 128k 文本窗口，当前可用性参看订阅公告。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openai.com/index/introducing-gpt-5-3-codex-spark/",
+      "contentSha256": "bce2a1600e2871b32d5d24cdb00076c8d548c5a01306ffc054447d58c8626c34"
+    },
+    {
+      "id": "o-gpt-5-3-codex-spark-v151",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5.3-codex-spark.md",
+      "kind": "official-doc",
+      "scope": "候选型号地址 HTTP 404，未取得 gpt-5.3-codex-spark 的独立参数，不能作为字段级证明。",
+      "retrieval": "unreadable",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5.3-codex-spark.md"
+    },
+    {
+      "id": "o-56pro-v151",
+      "url": "https://developers.openai.com/api/docs/guides/reasoning.md",
+      "kind": "official-doc",
+      "scope": "Responses API 上的 reasoning.mode 和 reasoning.effort 的区别。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/guides/reasoning.md",
+      "contentSha256": "412897733d870e71d16523831e142f69cb09b7ed2d9fb6818b569154f4891577"
+    },
+    {
+      "id": "o-56-v151",
+      "url": "https://developers.openai.com/api/docs/guides/latest-model/gpt-5.6.md",
+      "kind": "official-doc",
+      "scope": "GPT-5.6 系列官方型号与 Pro 请求模式。不能据此提供独立 Pro slug。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/guides/latest-model/gpt-5.6.md",
+      "contentSha256": "bcbc002991e3ff6491ba5c4d38d8f5c497fa785c0b11ea27d92c9d34676ab460"
+    },
+    {
+      "id": "o-gpt-5-6-luna-pro-v151",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5.6-luna-pro.md",
+      "kind": "official-doc",
+      "scope": "候选型号地址 HTTP 404，未取得 gpt-5.6-luna-pro 的独立参数，不能作为字段级证明。",
+      "retrieval": "unreadable",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5.6-luna-pro.md"
+    },
+    {
+      "id": "o-git-v151",
+      "url": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+      "kind": "official-repository",
+      "scope": "OpenAI Codex 官方仓库提交 219674a 的 models.json，核对默认窗口、推理档位和默认值。摘要取同一固定版本 Raw 文件，不含 GitHub 网页包装。客户端内置目录不保证账号实时可用。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+      "contentSha256": "46a084eb29fd60c0c70794695f30cf0a427f02622e5c5888001bd010de64d8cb"
+    },
+    {
+      "id": "o-gpt-5-6-luna-v151",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5.6-luna.md",
+      "kind": "official-doc",
+      "scope": "gpt-5.6-luna 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5.6-luna.md",
+      "contentSha256": "30077bb8d8eb2a06d5b69254e4f65097bfc709f4fd641eb98dc8868eedbd7cbc"
+    },
+    {
+      "id": "o-gpt-5-6-sol-pro-v151",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5.6-sol-pro.md",
+      "kind": "official-doc",
+      "scope": "候选型号地址 HTTP 404，未取得 gpt-5.6-sol-pro 的独立参数，不能作为字段级证明。",
+      "retrieval": "unreadable",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5.6-sol-pro.md"
+    },
+    {
+      "id": "o-gpt-5-6-sol-v151",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5.6-sol.md",
+      "kind": "official-doc",
+      "scope": "gpt-5.6-sol 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5.6-sol.md",
+      "contentSha256": "1241938a13848cccd21ca60c4ce1a2845c660325a074cde7afa945fe01baab54"
+    },
+    {
+      "id": "o-gpt-5-6-terra-pro-v151",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5.6-terra-pro.md",
+      "kind": "official-doc",
+      "scope": "候选型号地址 HTTP 404，未取得 gpt-5.6-terra-pro 的独立参数，不能作为字段级证明。",
+      "retrieval": "unreadable",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5.6-terra-pro.md"
+    },
+    {
+      "id": "o-gpt-5-6-terra-v151",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5.6-terra.md",
+      "kind": "official-doc",
+      "scope": "gpt-5.6-terra 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5.6-terra.md",
+      "contentSha256": "abbba8549af4122de682f68475d2dbe1bd2195ff0f2c8432e90cfbca174dd038"
+    },
+    {
+      "id": "o-gpt-5-v151",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5.md",
+      "kind": "official-doc",
+      "scope": "gpt-5 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5.md",
+      "contentSha256": "56558c135738ecb7335cef6cced3d1b599ee80008080bedc00467a9fca6c8e03"
+    },
+    {
+      "id": "o-gpt-image-2-5-flare-v151",
+      "url": "https://developers.openai.com/api/docs/models/gpt-image-2.5-flare.md",
+      "kind": "official-doc",
+      "scope": "gpt-image-2.5-flare 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-image-2.5-flare.md",
+      "contentSha256": "16a8a6f4c844960815683a8ae9d49da31f38f5ddfd28086e805b68f9056bdb79"
+    },
+    {
+      "id": "o-pricing-v151",
+      "url": "https://developers.openai.com/api/docs/pricing.md",
+      "kind": "official-doc",
+      "scope": "原厂 Standard 文字和图片的输入、输出和缓存价格，语音时长费用单列。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/pricing.md",
+      "contentSha256": "6afeb283f6b6c552a91a5157be8b1c81dc9090d0f189e1f7ad8988fbf4917030"
+    },
+    {
+      "id": "o-image-v151",
+      "url": "https://developers.openai.com/api/docs/guides/image-generation.md",
+      "kind": "official-doc",
+      "scope": "Image API 和 Responses API 图像工具、缓存单价适用范围及编辑能力。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/guides/image-generation.md",
+      "contentSha256": "fc3aae9f5ef7e2c2c8518eb06733e26f15d5c98b9edcc9d24bb315e406fbe153"
+    },
+    {
+      "id": "o-gpt-image-2-5-sunburst-v151",
+      "url": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst.md",
+      "kind": "official-doc",
+      "scope": "gpt-image-2.5-sunburst 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst.md",
+      "contentSha256": "54ac5a925a98db34ec70234b8665a4d1d1b2ae2dd78f5be93f99bd68f05a5bfa"
+    },
+    {
+      "id": "o-gpt-image-2-v151",
+      "url": "https://developers.openai.com/api/docs/models/gpt-image-2.md",
+      "kind": "official-doc",
+      "scope": "gpt-image-2 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-image-2.md",
+      "contentSha256": "743d5da01fce32c5890c693ac54828e6a36115f71c73cbe0d0fd12034efe2da4"
+    },
+    {
+      "id": "o-gpt-oss-120b-v151",
+      "url": "https://developers.openai.com/api/docs/models/gpt-oss-120b.md",
+      "kind": "official-doc",
+      "scope": "gpt-oss-120b 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-oss-120b.md",
+      "contentSha256": "2ea13da25f194ee2e2030850c83c914fa68bf930a614c920b7d8ad4231759a67"
+    },
+    {
+      "id": "o-gpt-realtime-translate-v151",
+      "url": "https://developers.openai.com/api/docs/models/gpt-realtime-translate.md",
+      "kind": "official-doc",
+      "scope": "gpt-realtime-translate 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-realtime-translate.md",
+      "contentSha256": "49444a67d2cfd4d2622c9a3a51bb54becd1e9c8044ad98c6798f9ec46b81f15e"
+    },
+    {
+      "id": "o-gpt-reserve-v151",
+      "url": "https://developers.openai.com/api/docs/models/gpt-reserve.md",
+      "kind": "official-doc",
+      "scope": "候选型号地址 HTTP 404，未取得 gpt-reserve 的独立参数，不能作为字段级证明。",
+      "retrieval": "unreadable",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-reserve.md"
+    },
+    {
+      "id": "o-reserve-v151",
+      "url": "https://learn.chatgpt.com/docs/models/gpt-reserve.md",
+      "kind": "official-doc",
+      "scope": "候选型号地址 HTTP 404，未取得 gpt-reserve 的独立参数，不能作为字段级证明。",
+      "retrieval": "unreadable",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://learn.chatgpt.com/docs/models/gpt-reserve.md"
+    },
+    {
+      "id": "o-alias-v151",
+      "url": "https://developers.openai.com/api/docs/models.md",
+      "kind": "official-doc",
+      "scope": "原厂公开型号目录。未列出的标识不能由相近型号补证。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models.md",
+      "contentSha256": "4e9e8bba22b758fd2dcea5983ecebf7592f79319e822d722c96904619fd175e1"
+    },
+    {
+      "id": "o-o3-pro-v151",
+      "url": "https://developers.openai.com/api/docs/models/o3-pro.md",
+      "kind": "official-doc",
+      "scope": "o3-pro 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/o3-pro.md",
+      "contentSha256": "4691d9714923fd493043cd5676d0a3b7dd77f542cbd1a5178f63345b1b185fc2"
+    },
+    {
+      "id": "o-o3-v151",
+      "url": "https://developers.openai.com/api/docs/models/o3.md",
+      "kind": "official-doc",
+      "scope": "o3 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/o3.md",
+      "contentSha256": "86f7ecbac48852ad0e4901331c762c408e449adba21173721ed2432c1bd64492"
+    },
+    {
+      "id": "o-embeddings-v151",
+      "url": "https://developers.openai.com/api/docs/guides/embeddings.md",
+      "kind": "official-doc",
+      "scope": "Text Embedding 3 的 small 和 large 两款单条输入上限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/guides/embeddings.md",
+      "contentSha256": "14738a1ea8e5f23bffe392f9a3662c3d6aebde1d1d9644b7e93e0015d654a379"
+    },
+    {
+      "id": "o-embedding-limit-v151",
+      "url": "https://developers.openai.com/api/reference/resources/embeddings/methods/create.md",
+      "kind": "official-doc",
+      "scope": "嵌入请求的单条 token 限制与整次请求合计限制分开。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/reference/resources/embeddings/methods/create.md",
+      "contentSha256": "b3b6a99014340a1a35b9956a8ce82db269571199cef5f2515d812a681afaeda4"
+    },
+    {
+      "id": "o-tts-1-hd-v151",
+      "url": "https://developers.openai.com/api/docs/models/tts-1-hd.md",
+      "kind": "official-doc",
+      "scope": "tts-1-hd 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/tts-1-hd.md",
+      "contentSha256": "3c886318281b4a9a4811ee880c33f799b6ec9945646a28b708f2a455cecdf069"
+    },
+    {
+      "id": "o-tts-1-v151",
+      "url": "https://developers.openai.com/api/docs/models/tts-1.md",
+      "kind": "official-doc",
+      "scope": "tts-1 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/tts-1.md",
+      "contentSha256": "3a404adf080f56e893312298125dea8edfe9446c8f98e6795cda6ebe5a360e2f"
+    },
+    {
+      "id": "o-whisper-1-v151",
+      "url": "https://developers.openai.com/api/docs/models/whisper-1.md",
+      "kind": "official-doc",
+      "scope": "whisper-1 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/whisper-1.md",
+      "contentSha256": "4c9550c82ce7b7ac67ed804567ad6b5cf2ce74829bafdd08e717a4d1830a063c"
     }
   ]
 }

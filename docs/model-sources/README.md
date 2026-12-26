@@ -44,6 +44,10 @@ providers/<supplier>/
 
 按原厂和套餐清理 33 条预设，增加 17 条接入、6 条精确规格，迁移默认语音合成并修复计价单位。详见[批次 150 核查记录](../source-rechecks/2026-12-26/v150.md)和[默认用途待核清单](../source-gaps/README.md#默认用途优先复核)。
 
+## 2026-12-26 批次 151
+
+复核 115 条接入和 177 条共享规格，按原始接入与型号列出 292 条核查结论。详见[本批汇总](../source-rechecks/2026-12-26/v151/README.md)、[接入清单](../source-rechecks/2026-12-26/v151/access.md)和[共享规格清单](../source-rechecks/2026-12-26/v151/specs.md)。
+
 ## 供应商导航
 
 | 供应商 | 模型文件 | 接入面文件 |
@@ -51,7 +55,7 @@ providers/<supplier>/
 | [阿里云百炼 / Qwen / Wan / HappyHorse](providers/alibaba/README.md) | 71 | 6 |
 | [Anthropic](providers/anthropic/README.md) | 15 | 3 |
 | [百川](providers/baichuan/README.md) | 4 | 2 |
-| [百度千帆](providers/baidu/README.md) | 14 | 3 |
+| [百度千帆](providers/baidu/README.md) | 17 | 3 |
 | [Cohere](providers/cohere/README.md) | 10 | 2 |
 | [TypeSafe Jev](providers/typesafe/README.md) | 3 | 2 |
 | [DeepSeek](providers/deepseek/README.md) | 9 | 2 |
@@ -69,7 +73,7 @@ providers/<supplier>/
 | [OpenAI](providers/openai/README.md) | 59 | 4 |
 | [OpenRouter](providers/openrouter/README.md) | 45 | 1 |
 | [Perplexity](providers/perplexity/README.md) | 3 | 2 |
-| [硅基流动](providers/siliconflow/README.md) | 3 | 1 |
+| [硅基流动](providers/siliconflow/README.md) | 4 | 1 |
 | [Stability AI](providers/stability/README.md) | 2 | 2 |
 | [匿名模型历史兼容](providers/stealth/README.md) | 1 | 1 |
 | [腾讯混元](providers/tencent/README.md) | 21 | 5 |

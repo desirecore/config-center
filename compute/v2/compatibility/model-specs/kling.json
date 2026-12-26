@@ -38,7 +38,7 @@
           "video_generation",
           "image_to_video"
         ],
-        "description": "可灵 3.0，通过现有 /v1/videos/text2video 任务 API 的 model_name 调用"
+        "description": "可灵 3.0，支持文生视频、图生视频，最长 15 秒"
       }
     },
     {
@@ -63,7 +63,7 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "可灵最新视频生成模型，高性价比"
+        "description": "可灵 2.5 Turbo，最长 10 秒，最高 1080p"
       }
     },
     {
@@ -84,7 +84,7 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "可灵高品质视频生成，支持 4K 分辨率"
+        "description": "可灵 2.5 Turbo Pro 历史配置，独立视频模型 ID 待核实"
       }
     },
     {
@@ -105,7 +105,7 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "可灵文生视频旗舰模型"
+        "description": "可灵 V2 历史配置，视频接口的独立 ID 待核实"
       }
     },
     {
@@ -126,7 +126,7 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "可灵最高品质视频生成，支持 4K 分辨率"
+        "description": "可灵 2.0 Master，文生视频和图生视频，最长 10 秒，最高 1080p"
       }
     }
   ]

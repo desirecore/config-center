@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`mimo-x-flash-preview`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录于 2026-10-03 迁移。此次补证范围见下文，尚未实测账号。
+
+## 2026-12-26 字段复核
+
+**按量接口** 桌面邀测公告确认预览代号，未在开放平台公开清单和价格表查到同名 API。保留内测条目，图像能力和百万窗口未在 API 侧核实。 [xm-cn-preview-review-20261226](../SOURCES.md#xm-cn-preview-review-20261226)、[xm-list-review-20261226](../SOURCES.md#xm-list-review-20261226)、[xm-price-review-20261226](../SOURCES.md#xm-price-review-20261226)
+
+**共享规格** 桌面邀测公告确认预览代号，未在开放平台公开清单和价格表查到同名 API。保留内测条目，图像能力和百万窗口未在 API 侧核实。 [xm-cn-preview-review-20261226](../SOURCES.md#xm-cn-preview-review-20261226)、[xm-list-review-20261226](../SOURCES.md#xm-list-review-20261226)、[xm-price-review-20261226](../SOURCES.md#xm-price-review-20261226)
 
 ## 适用接入面
 
@@ -40,7 +46,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mimo-x-flash-preview` | 1000000 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [xiaomi](../SOURCES.md#xiaomi) | pending | `e4a203fd34a794bb1160d070d45d68020ff1adc17e4b27a1d8db123da0c1fc22` |
+| `mimo-x-flash-preview` | 1000000 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [xiaomi](../SOURCES.md#xiaomi)、[xm-cn-preview-review-20261226](../SOURCES.md#xm-cn-preview-review-20261226)、[xm-list-review-20261226](../SOURCES.md#xm-list-review-20261226)、[xm-price-review-20261226](../SOURCES.md#xm-price-review-20261226) | pending | `e4a203fd34a794bb1160d070d45d68020ff1adc17e4b27a1d8db123da0c1fc22` |
 
 ### compute/model-specs/xiaomi.json
 
@@ -68,7 +74,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mimo-x-flash-preview` | 1000000 / 未声明 | 非计价主数据 | 待核实 | [xiaomi](../SOURCES.md#xiaomi) | pending | `bdbd179f0ebe3a338a2e119162963733f73f318b3e4c79e666b0379c94bcac5c` |
+| `mimo-x-flash-preview` | 1000000 / 未声明 | 非计价主数据 | 待核实 | [xiaomi](../SOURCES.md#xiaomi)、[xm-cn-preview-review-20261226](../SOURCES.md#xm-cn-preview-review-20261226)、[xm-list-review-20261226](../SOURCES.md#xm-list-review-20261226)、[xm-price-review-20261226](../SOURCES.md#xm-price-review-20261226) | pending | `bdbd179f0ebe3a338a2e119162963733f73f318b3e4c79e666b0379c94bcac5c` |
 
 ## 下次更新核查
 
@@ -83,7 +89,7 @@
 {
   "formatVersion": 1,
   "supplier": "xiaomi",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

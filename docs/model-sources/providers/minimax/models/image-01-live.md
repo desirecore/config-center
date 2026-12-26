@@ -3,7 +3,7 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`image-01-live`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 
 ## 适用接入面
 
@@ -14,6 +14,12 @@
 ## 2026-12-26 复核
 
 国内按量接口每张 0.025 元。套餐配额仍待独立复核。
+
+## 2026-12-26 批次 151 复核
+
+**套餐**　M Plan 公布图片权益，但没有把这个旧 ID 的逐日配额与当前档位逐项对应。旧 Token Plan 的自动续费权益保留，撤去未证实的固定额度或等级承诺，账号权限待核。 [mm-sub-v151](../SOURCES.md#mm-sub-v151) [mm-legacy-v151](../SOURCES.md#mm-legacy-v151) [mm-faq-v151](../SOURCES.md#mm-faq-v151) [mm-list-v151](../SOURCES.md#mm-list-v151)
+
+**共享规格**　文生图接口列出精确 ID，提示词最多 1500 字符。Live 版支持画风控制。不把按量价格写入原厂规格。 [mm-t2i-v151](../SOURCES.md#mm-t2i-v151) [mm-i2i-v151](../SOURCES.md#mm-i2i-v151) [mm-list-v151](../SOURCES.md#mm-list-v151)
 
 ## 字段级来源记录
 
@@ -85,11 +91,13 @@
   "serviceType": [
     "image_gen"
   ],
+  "description": "image-01-live，存量订阅的可用性和额度以账号权益为准。",
   "capabilities": [
     "image_generation",
     "style_control",
     "subject_reference"
-  ]
+  ],
+  "source": "preset"
 }
 ```
 <!-- source-details:end -->
@@ -98,7 +106,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `image-01-live` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[minimax-models](../SOURCES.md#minimax-models) | [minimax-models](../SOURCES.md#minimax-models) | partial | `435ab2a34f355e8ee77438bb06398fb58bfcfe6967660a2b625fadfd0196eb3e` |
+| `image-01-live` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[minimax-models](../SOURCES.md#minimax-models) | [minimax-models](../SOURCES.md#minimax-models)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151)、[mm-faq-v151](../SOURCES.md#mm-faq-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151) | partial | `54064d97f3cdb7830fd12110a048857dcd9613b28df96dfaf1b2c8c001f71576` |
 
 ### compute/model-specs/minimax.json
 
@@ -109,15 +117,18 @@
 <!-- source-details: {"config":"compute/model-specs/minimax.json","id":"image-01-live"} -->
 ```json
 {
-  "spec.serviceType": [
-    "image_gen"
-  ],
-  "spec.capabilities": [
-    "image_generation",
-    "style_control",
-    "subject_reference",
-    "chinese_optimized"
-  ]
+  "spec": {
+    "capabilities": [
+      "image_generation",
+      "style_control",
+      "subject_reference",
+      "chinese_optimized"
+    ],
+    "serviceType": [
+      "image_gen"
+    ],
+    "description": "支持画风控制的图片生成，提示词上限 1500 字符。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -126,7 +137,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `image-01-live` | 未声明 / 未声明 | 非计价主数据 | `id`→[minimax-models](../SOURCES.md#minimax-models) | [minimax-models](../SOURCES.md#minimax-models) | partial | `d65736ce0901b4b19479c266e909f570ad2736dabea611a0a04ccbb9928a62c3` |
+| `image-01-live` | 未声明 / 未声明 | 非计价主数据 | `id`→[mm-t2i-v151](../SOURCES.md#mm-t2i-v151)、`spec.description`→[mm-t2i-v151](../SOURCES.md#mm-t2i-v151) | [minimax-models](../SOURCES.md#minimax-models)、[mm-t2i-v151](../SOURCES.md#mm-t2i-v151)、[mm-i2i-v151](../SOURCES.md#mm-i2i-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151) | partial | `24849d193ac5de55c2bb66f4a70975cd0c030a4762b012cb36a54284dcf064a4` |
 
 ## 下次更新核查
 

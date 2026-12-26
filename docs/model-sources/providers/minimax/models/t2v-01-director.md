@@ -3,12 +3,18 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`T2V-01-Director`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 
 ## 适用接入面
 
 - [compute/providers/minimax.json](../access/providers--minimax.md)
 - [compute/model-specs/minimax.json](../access/model-specs--minimax.md)
+
+## 2026-12-26 批次 151 复核
+
+**接入**　按量视频接口为异步任务。720P 6 秒每条 3 元。不同分辨率、时长不可随意组合。 [mm-t2v-v151](../SOURCES.md#mm-t2v-v151) [mm-list-v151](../SOURCES.md#mm-list-v151) [mm-fees-v151](../SOURCES.md#mm-fees-v151)
+
+**共享规格**　文生视频，支持运镜控制，720P、6 秒。各模式分别遵守官方任务接口限制。 [mm-list-v151](../SOURCES.md#mm-list-v151) [mm-t2v-v151](../SOURCES.md#mm-t2v-v151)
 
 ## 字段级来源记录
 
@@ -26,16 +32,22 @@
   "serviceType": [
     "video_gen"
   ],
+  "description": "导演级文生视频模型，精准运镜控制（历史版本）",
   "capabilities": [
     "video_generation",
     "text_to_video",
     "camera_control",
     "chinese_optimized"
   ],
-  "extra.maxVideoDuration": 6,
-  "extra.supportedResolutions": [
-    "720p"
-  ]
+  "extra": {
+    "maxVideoDuration": 6,
+    "supportedResolutions": [
+      "720p"
+    ],
+    "asyncMode": true,
+    "legacy": true,
+    "pricingNotes": "720P 6 秒每条 3 元。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -44,7 +56,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `T2V-01-Director` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[minimax-hailuo](../SOURCES.md#minimax-hailuo) | [minimax-hailuo](../SOURCES.md#minimax-hailuo) | partial | `f30748008c9482444561d044efa60f2d0dabcd58f606700e97814a8ca57b6875` |
+| `T2V-01-Director` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[mm-t2v-v151](../SOURCES.md#mm-t2v-v151)、`extra.asyncMode`→[mm-t2v-v151](../SOURCES.md#mm-t2v-v151)、`extra.maxVideoDuration`→[mm-list-v151](../SOURCES.md#mm-list-v151)、`extra.supportedResolutions`→[mm-list-v151](../SOURCES.md#mm-list-v151) | [minimax-hailuo](../SOURCES.md#minimax-hailuo)、[mm-t2v-v151](../SOURCES.md#mm-t2v-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151)、[mm-fees-v151](../SOURCES.md#mm-fees-v151) | partial | `a9a1dc0b7f0433f921820527469882329e4a188c53fcee03f745c58b5f068e42` |
 
 ### compute/model-specs/minimax.json
 
@@ -55,15 +67,18 @@
 <!-- source-details: {"config":"compute/model-specs/minimax.json","id":"T2V-01-Director"} -->
 ```json
 {
-  "spec.serviceType": [
-    "video_gen"
-  ],
-  "spec.capabilities": [
-    "video_generation",
-    "text_to_video",
-    "camera_control",
-    "chinese_optimized"
-  ]
+  "spec": {
+    "capabilities": [
+      "video_generation",
+      "text_to_video",
+      "camera_control",
+      "chinese_optimized"
+    ],
+    "serviceType": [
+      "video_gen"
+    ],
+    "description": "文生视频，支持运镜控制，720P、6 秒。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -72,7 +87,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `T2V-01-Director` | 未声明 / 未声明 | 非计价主数据 | `id`→[minimax-hailuo](../SOURCES.md#minimax-hailuo) | [minimax-hailuo](../SOURCES.md#minimax-hailuo) | partial | `0f2049c2c710bea11995021ada06ca598cf80619496733b1e63d1f740b2c92da` |
+| `T2V-01-Director` | 未声明 / 未声明 | 非计价主数据 | `id`→[mm-list-v151](../SOURCES.md#mm-list-v151)、`spec.description`→[mm-list-v151](../SOURCES.md#mm-list-v151) | [minimax-hailuo](../SOURCES.md#minimax-hailuo)、[mm-list-v151](../SOURCES.md#mm-list-v151)、[mm-t2v-v151](../SOURCES.md#mm-t2v-v151) | partial | `9b80a6d2984a6ba12ba3b07db606733ff26b26387f6b07b89f1ce74758dffdd8` |
 
 ## 下次更新核查
 
@@ -87,7 +102,7 @@
 {
   "formatVersion": 1,
   "supplier": "minimax",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

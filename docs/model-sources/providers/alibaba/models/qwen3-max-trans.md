@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`qwen3-max-trans`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录于 2026-10-03 迁移。此次补证范围见下文，尚未实测账号。
+
+## 2026-12-26 字段复核
+
+百炼价目表与历史发布清单未找到完整调用名。Qwen-MT 翻译系列和 Qwen3 Max 主线都不能证明这个独立条目。 [ali-newly-released-models-review-20261226](../SOURCES.md#ali-newly-released-models-review-20261226)、[ali-model-pricing-review-20261226](../SOURCES.md#ali-model-pricing-review-20261226)
 
 ## 适用接入面
 
@@ -41,7 +45,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3-max-trans` | 131072 / 8192 | 非计价主数据 | 待核实 | [qwen-models](../SOURCES.md#qwen-models) | pending | `4e7eb4c5a4698bfde2f7ba190688e589e772a8909fbb90e57fabaed1af34f022` |
+| `qwen3-max-trans` | 131072 / 8192 | 非计价主数据 | 待核实 | [qwen-models](../SOURCES.md#qwen-models)、[ali-newly-released-models-review-20261226](../SOURCES.md#ali-newly-released-models-review-20261226)、[ali-model-pricing-review-20261226](../SOURCES.md#ali-model-pricing-review-20261226) | pending | `4e7eb4c5a4698bfde2f7ba190688e589e772a8909fbb90e57fabaed1af34f022` |
 
 ## 下次更新核查
 
@@ -56,7 +60,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

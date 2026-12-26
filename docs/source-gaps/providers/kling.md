@@ -8,33 +8,35 @@
 
 无该类记录。
 
-## 未取得可读官网证据（11 条）
+## 未取得可读官网证据（0 条）
+
+无该类记录。
+
+## 入口有读取记录，但本条模型无字段证明（4 条）
 
 | 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
 | --- | --- | --- | --- |
-| [`kling-3.0-turbo`](../../model-sources/providers/kling/models/kling-3.0-turbo.md) | [`compute/model-specs/kling.json`](../../../compute/model-specs/kling.json) | `id` | [kling](../../model-sources/providers/kling/SOURCES.md#kling)：shell |
-| [`kling-v2-5-turbo-pro`](../../model-sources/providers/kling/models/kling-v2-5-turbo-pro.md) | [`compute/providers/kling.json`](../../../compute/providers/kling.json) | `extra.pricePerGeneration`、`modelName` | [kling](../../model-sources/providers/kling/SOURCES.md#kling)：shell |
-| [`kling-v2-5-turbo-pro`](../../model-sources/providers/kling/models/kling-v2-5-turbo-pro.md) | [`compute/model-specs/kling.json`](../../../compute/model-specs/kling.json) | `id` | [kling](../../model-sources/providers/kling/SOURCES.md#kling)：shell |
-| [`kling-v2-5-turbo`](../../model-sources/providers/kling/models/kling-v2-5-turbo.md) | [`compute/providers/kling.json`](../../../compute/providers/kling.json) | `extra.pricePerGeneration`、`modelName` | [kling](../../model-sources/providers/kling/SOURCES.md#kling)：shell |
-| [`kling-v2-5-turbo`](../../model-sources/providers/kling/models/kling-v2-5-turbo.md) | [`compute/model-specs/kling.json`](../../../compute/model-specs/kling.json) | `id` | [kling](../../model-sources/providers/kling/SOURCES.md#kling)：shell |
-| [`kling-v2-master`](../../model-sources/providers/kling/models/kling-v2-master.md) | [`compute/providers/kling.json`](../../../compute/providers/kling.json) | `modelName` | [kling](../../model-sources/providers/kling/SOURCES.md#kling)：shell |
-| [`kling-v2-master`](../../model-sources/providers/kling/models/kling-v2-master.md) | [`compute/model-specs/kling.json`](../../../compute/model-specs/kling.json) | `id` | [kling](../../model-sources/providers/kling/SOURCES.md#kling)：shell |
-| [`kling-v2`](../../model-sources/providers/kling/models/kling-v2.md) | [`compute/providers/kling.json`](../../../compute/providers/kling.json) | `modelName` | [kling](../../model-sources/providers/kling/SOURCES.md#kling)：shell |
-| [`kling-v2`](../../model-sources/providers/kling/models/kling-v2.md) | [`compute/model-specs/kling.json`](../../../compute/model-specs/kling.json) | `id` | [kling](../../model-sources/providers/kling/SOURCES.md#kling)：shell |
-| [`kling-v3`](../../model-sources/providers/kling/models/kling-v3.md) | [`compute/providers/kling.json`](../../../compute/providers/kling.json) | `modelName` | [kling](../../model-sources/providers/kling/SOURCES.md#kling)：shell |
-| [`kling-v3`](../../model-sources/providers/kling/models/kling-v3.md) | [`compute/model-specs/kling.json`](../../../compute/model-specs/kling.json) | `id` | [kling](../../model-sources/providers/kling/SOURCES.md#kling)：shell |
+| [`kling-v2-5-turbo-pro`](../../model-sources/providers/kling/models/kling-v2-5-turbo-pro.md) | [`compute/providers/kling.json`](../../../compute/providers/kling.json) | `modelName` | [kling-history-v151](../../model-sources/providers/kling/SOURCES.md#kling-history-v151)：fetched；[kling-map-v151](../../model-sources/providers/kling/SOURCES.md#kling-map-v151)：fetched；[kling-price-v151](../../model-sources/providers/kling/SOURCES.md#kling-price-v151)：fetched；[kling](../../model-sources/providers/kling/SOURCES.md#kling)：shell |
+| [`kling-v2-5-turbo-pro`](../../model-sources/providers/kling/models/kling-v2-5-turbo-pro.md) | [`compute/model-specs/kling.json`](../../../compute/model-specs/kling.json) | `id` | [kling-history-v151](../../model-sources/providers/kling/SOURCES.md#kling-history-v151)：fetched；[kling-map-v151](../../model-sources/providers/kling/SOURCES.md#kling-map-v151)：fetched；[kling-price-v151](../../model-sources/providers/kling/SOURCES.md#kling-price-v151)：fetched；[kling](../../model-sources/providers/kling/SOURCES.md#kling)：shell |
+| [`kling-v2`](../../model-sources/providers/kling/models/kling-v2.md) | [`compute/providers/kling.json`](../../../compute/providers/kling.json) | `modelName` | [kling-history-v151](../../model-sources/providers/kling/SOURCES.md#kling-history-v151)：fetched；[kling3-v151](../../model-sources/providers/kling/SOURCES.md#kling3-v151)：fetched；[kling](../../model-sources/providers/kling/SOURCES.md#kling)：shell |
+| [`kling-v2`](../../model-sources/providers/kling/models/kling-v2.md) | [`compute/model-specs/kling.json`](../../../compute/model-specs/kling.json) | `id` | [kling-history-v151](../../model-sources/providers/kling/SOURCES.md#kling-history-v151)：fetched；[kling3-v151](../../model-sources/providers/kling/SOURCES.md#kling3-v151)：fetched；[kling](../../model-sources/providers/kling/SOURCES.md#kling)：shell |
 
-## 入口有读取记录，但本条模型无字段证明（0 条）
+## 仅确认 ID，参数来源未登记（4 条）
 
-无该类记录。
+| 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
+| --- | --- | --- | --- |
+| [`kling-3.0-turbo`](../../model-sources/providers/kling/models/kling-3.0-turbo.md) | [`compute/model-specs/kling.json`](../../../compute/model-specs/kling.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [kling-map-v151](../../model-sources/providers/kling/SOURCES.md#kling-map-v151)：fetched；[kling-30-v151](../../model-sources/providers/kling/SOURCES.md#kling-30-v151)：fetched；[kling](../../model-sources/providers/kling/SOURCES.md#kling)：shell |
+| [`kling-v2-5-turbo`](../../model-sources/providers/kling/models/kling-v2-5-turbo.md) | [`compute/model-specs/kling.json`](../../../compute/model-specs/kling.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [kling-map-v151](../../model-sources/providers/kling/SOURCES.md#kling-map-v151)：fetched；[kling-25-v151](../../model-sources/providers/kling/SOURCES.md#kling-25-v151)：fetched；[kling-price-v151](../../model-sources/providers/kling/SOURCES.md#kling-price-v151)：fetched；[kling](../../model-sources/providers/kling/SOURCES.md#kling)：shell |
+| [`kling-v2-master`](../../model-sources/providers/kling/models/kling-v2-master.md) | [`compute/model-specs/kling.json`](../../../compute/model-specs/kling.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [kling3-v151](../../model-sources/providers/kling/SOURCES.md#kling3-v151)：fetched；[kling-history-v151](../../model-sources/providers/kling/SOURCES.md#kling-history-v151)：fetched；[kling](../../model-sources/providers/kling/SOURCES.md#kling)：shell |
+| [`kling-v3`](../../model-sources/providers/kling/models/kling-v3.md) | [`compute/model-specs/kling.json`](../../../compute/model-specs/kling.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [kling-map-v151](../../model-sources/providers/kling/SOURCES.md#kling-map-v151)：fetched；[kling-history-v151](../../model-sources/providers/kling/SOURCES.md#kling-history-v151)：fetched；[kling-auth-v151](../../model-sources/providers/kling/SOURCES.md#kling-auth-v151)：fetched；[kling](../../model-sources/providers/kling/SOURCES.md#kling)：shell |
 
-## 仅确认 ID，参数来源未登记（0 条）
+## 已有部分参数证明，仍需区分未证明字段（3 条）
 
-无该类记录。
-
-## 已有部分参数证明，仍需区分未证明字段（0 条）
-
-无该类记录。
+| 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
+| --- | --- | --- | --- |
+| [`kling-v2-5-turbo`](../../model-sources/providers/kling/models/kling-v2-5-turbo.md) | [`compute/providers/kling.json`](../../../compute/providers/kling.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [kling-map-v151](../../model-sources/providers/kling/SOURCES.md#kling-map-v151)：fetched；[kling-25-v151](../../model-sources/providers/kling/SOURCES.md#kling-25-v151)：fetched；[kling-price-v151](../../model-sources/providers/kling/SOURCES.md#kling-price-v151)：fetched；[kling](../../model-sources/providers/kling/SOURCES.md#kling)：shell |
+| [`kling-v2-master`](../../model-sources/providers/kling/models/kling-v2-master.md) | [`compute/providers/kling.json`](../../../compute/providers/kling.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [kling3-v151](../../model-sources/providers/kling/SOURCES.md#kling3-v151)：fetched；[kling-history-v151](../../model-sources/providers/kling/SOURCES.md#kling-history-v151)：fetched；[kling](../../model-sources/providers/kling/SOURCES.md#kling)：shell |
+| [`kling-v3`](../../model-sources/providers/kling/models/kling-v3.md) | [`compute/providers/kling.json`](../../../compute/providers/kling.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [kling-map-v151](../../model-sources/providers/kling/SOURCES.md#kling-map-v151)：fetched；[kling-history-v151](../../model-sources/providers/kling/SOURCES.md#kling-history-v151)：fetched；[kling-auth-v151](../../model-sources/providers/kling/SOURCES.md#kling-auth-v151)：fetched；[kling](../../model-sources/providers/kling/SOURCES.md#kling)：shell |
 
 ## 历史身份/参数不证明当前可用性（0 条）
 

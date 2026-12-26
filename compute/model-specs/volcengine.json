@@ -48,7 +48,7 @@
           "vision"
         ],
         "description": "火山方舟豆包 Seed 2.1 Pro，生产级 Coding、Agent 与多模态旗舰模型",
-        "contextWindow": 256000,
+        "contextWindow": 262144,
         "maxOutputTokens": 262144,
         "capabilities": [
           "chat",
@@ -713,7 +713,7 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "Seedance 1.5 Pro 音画同生，12秒视频，多参考图输入（即将下线）"
+        "description": "Seedance 1.5 Pro，保留历史匹配，方舟 doubao-seedance-1-5-pro-251215 已于 2026-09-21 停止服务"
       }
     },
     {
@@ -739,7 +739,7 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "Seedance 1.0 Pro 文生视频/图生视频，支持首尾帧控制"
+        "description": "Seedance 1.0 Pro，保留历史匹配，方舟 doubao-seedance-1-0-pro-250528 已于 2026-11-24 停止服务"
       }
     },
     {
@@ -765,15 +765,15 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "Seedance 1.0 Pro 快速版，图生视频-首帧，5秒 720P 仅需 10 秒"
+        "description": "Seedance 1.0 Pro Fast，保留历史匹配，方舟 doubao-seedance-1-0-pro-fast-251015 已于 2026-11-24 停止服务"
       }
     },
     {
       "displayName": "Doubao Seed 2.1 Turbo",
       "id": "doubao-seed-2.1-turbo",
       "spec": {
-        "contextWindow": 256000,
-        "maxOutputTokens": 128000,
+        "contextWindow": 262144,
+        "maxOutputTokens": 262144,
         "capabilities": [
           "chat",
           "reasoning",

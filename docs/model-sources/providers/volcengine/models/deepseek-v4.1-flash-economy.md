@@ -6,6 +6,10 @@
 
 个人版套餐列明 1024K 窗口、384K 最大输出，支持文本、图片、视频输入。K 参照同平台 256K 对应 262144 的口径换算。套餐使用独立短名，共享规格只保留精确身份，不继承日期快照、家族参数或自动路由。套餐不继承按量费率，独立工具、采样、思考回放与账号权益待验。
 
+## 2026-12-26 批次 151 复核
+
+**共享规格**  个人套餐确认此短 ID。原厂另有日期版本，型号未唯一锁定，合同限制继续只在套餐内维护。 [ark-cp-v151](../SOURCES.md#ark-cp-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)
+
 ## 字段级来源记录
 
 ### compute/model-specs/volcengine.json
@@ -26,7 +30,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-v4.1-flash-economy` | 未声明 / 未声明 | 非计价主数据 | `id`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | [ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | partial | `9bd90f79639ffd5e9e3972445df9bcc74af8a3a44580ed9d22d578b60a326601` |
+| `deepseek-v4.1-flash-economy` | 未声明 / 未声明 | 非计价主数据 | `id`→[ark-cp-v151](../SOURCES.md#ark-cp-v151) | [ark-cp-v151](../SOURCES.md#ark-cp-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | partial | `9bd90f79639ffd5e9e3972445df9bcc74af8a3a44580ed9d22d578b60a326601` |
 
 ### compute/coding-plans/volcengine-coding.json
 

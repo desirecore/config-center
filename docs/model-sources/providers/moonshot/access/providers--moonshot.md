@@ -16,7 +16,11 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/moonshot.json -->
-<!-- source-config-fingerprint: 4f9bc01560572949497a23b270586cbdaa4d7686be62ca81d32986001505af52 -->
+<!-- source-config-fingerprint: 2397f0b863aeb47cb2bc4eb476496e90d5590067b48be7c040f157197fa2ee2a -->
+
+## 2026-12-26 变更
+
+按原厂退役表撤下 K2.5 和六款 V1，登记旧别名及自动入口。K2.6 与两款 K2.7 仍仅供存量用户使用。
 
 ## 关联模型
 
@@ -28,13 +32,6 @@
 - [`kimi-k2.7-code`](../models/kimi-k2.7-code.md)
 - [`kimi-k2.7-code-highspeed`](../models/kimi-k2.7-code-highspeed.md)
 - [`kimi-k2.6`](../models/kimi-k2.6.md)
-- [`kimi-k2.5`](../models/kimi-k2.5.md)
-- [`moonshot-v1-8k`](../models/moonshot-v1-8k.md)
-- [`moonshot-v1-32k`](../models/moonshot-v1-32k.md)
-- [`moonshot-v1-128k`](../models/moonshot-v1-128k.md)
-- [`moonshot-v1-8k-vision-preview`](../models/moonshot-v1-8k-vision-preview.md)
-- [`moonshot-v1-32k-vision-preview`](../models/moonshot-v1-32k-vision-preview.md)
-- [`moonshot-v1-128k-vision-preview`](../models/moonshot-v1-128k-vision-preview.md)
 
 ## 更新前检查
 
@@ -47,7 +44,7 @@
 {
   "formatVersion": 1,
   "supplier": "moonshot",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

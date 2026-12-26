@@ -12,21 +12,20 @@
 
 无该类记录。
 
-## 入口有读取记录，但本条模型无字段证明（3 条）
+## 入口有读取记录，但本条模型无字段证明（0 条）
 
-| 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
-| --- | --- | --- | --- |
-| [`stable-audio-3.0`](../../model-sources/providers/stability/models/stable-audio-3.0.md) | [`compute/model-specs/stability.json`](../../../compute/model-specs/stability.json) | `id` | [stability](../../model-sources/providers/stability/SOURCES.md#stability)：fetched |
-| [`stable-diffusion-3.5-large`](../../model-sources/providers/stability/models/stable-diffusion-3.5-large.md) | [`compute/providers/stability.json`](../../../compute/providers/stability.json) | `modelName` | [stability](../../model-sources/providers/stability/SOURCES.md#stability)：fetched |
-| [`stable-diffusion-3.5-large`](../../model-sources/providers/stability/models/stable-diffusion-3.5-large.md) | [`compute/model-specs/stability.json`](../../../compute/model-specs/stability.json) | `id` | [stability](../../model-sources/providers/stability/SOURCES.md#stability)：fetched |
+无该类记录。
 
 ## 仅确认 ID，参数来源未登记（0 条）
 
 无该类记录。
 
-## 已有部分参数证明，仍需区分未证明字段（0 条）
+## 已有部分参数证明，仍需区分未证明字段（2 条）
 
-无该类记录。
+| 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
+| --- | --- | --- | --- |
+| [`stable-audio-3.0`](../../model-sources/providers/stability/models/stable-audio-3.0.md) | [`compute/model-specs/stability.json`](../../../compute/model-specs/stability.json) | `id` | [stability](../../model-sources/providers/stability/SOURCES.md#stability)：fetched；[s-model-v151](../../model-sources/providers/stability/SOURCES.md#s-model-v151)：fetched；[s-retire-v151](../../model-sources/providers/stability/SOURCES.md#s-retire-v151)：fetched |
+| [`stable-diffusion-3.5-large`](../../model-sources/providers/stability/models/stable-diffusion-3.5-large.md) | [`compute/model-specs/stability.json`](../../../compute/model-specs/stability.json) | `id` | [stability](../../model-sources/providers/stability/SOURCES.md#stability)：fetched；[s-image-v151](../../model-sources/providers/stability/SOURCES.md#s-image-v151)：fetched；[s-retire-v151](../../model-sources/providers/stability/SOURCES.md#s-retire-v151)：fetched |
 
 ## 历史身份/参数不证明当前可用性（0 条）
 

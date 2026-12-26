@@ -128,3 +128,22 @@ test('本地 Whisper 只接受 OpenAI 发布的精确模型卡', () => {
   assert.ok(sourceUrlError('openai', card + '-fork'))
   assert.ok(sourceUrlError('google', card))
 })
+
+test('共享托管域名只允许登记的原厂证据文件，拒绝其他组织、衍生库和讨论页', () => {
+  for (const [vendor, path] of [
+    ['alibaba', 'Qwen/Qwen3-Coder-480B-A35B-Instruct/raw/main/README.md'],
+    ['deepseek', 'deepseek-ai/DeepSeek-V4-Flash-0731/raw/main/config.json'],
+    ['minimax', 'MiniMaxAI/MiniMax-Text-01'],
+    ['moonshot', 'moonshotai/Kimi-K2.5/raw/main/config.json'],
+  ]) {
+    const url = 'https://huggingface.co/' + path
+    assert.equal(sourceUrlError(vendor, url), null)
+    assert.ok(sourceUrlError('openai', url))
+    assert.ok(sourceUrlError(vendor, url + '/discussions/1'))
+    assert.ok(sourceUrlError(vendor, url.replace('huggingface.co/', 'huggingface.co/fork/')))
+    assert.ok(sourceUrlError(vendor, url.replace('huggingface.co/', 'huggingface.co.example.com/')))
+  }
+  assert.equal(sourceUrlError('google', 'https://docs.cloud.google.com/gemini/platform/models/model-versions'), null)
+  assert.ok(sourceUrlError('google', 'https://docs.cloud.google.com/example'))
+  assert.ok(sourceUrlError('stability', 'https://docs.stability.ai.example.com'))
+})

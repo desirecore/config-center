@@ -17,6 +17,22 @@
 
 状态 `partial` 仅表示列出的字段已核实；不能推断整条配置、价格、账号权限或真实模型调用都已验收。`pending` 没有已核字段；`historical` 只作历史兼容参考。路由 tier/priority、产品标签和默认选择属于本仓策略，不伪装成官网数据。
 
+## 2026-12-26 批次 151 的逐项复核
+
+本节链接在 2026-12-26 读取，成功项记录官方 HTML、Markdown 或文本的原始响应正文摘要。早期页面壳和失败记录保留。 未执行付费调用。
+
+### infini-mod-v151
+
+[官方入口](https://docs.infini-ai.com/gen-studio/models/) · `fetched`。GenStudio 公开预置模型列表及查询入口。未提供本仓旧 Coding 包的精确模型合同。
+
+### infini-code-v151
+
+[官方入口](https://docs.infini-ai.com/shared/gen-studio/coding-tools/gs-use-zcode.html) · `fetched`。ZCode 的 GenStudio 接入示例使用普通 /maas/v1，不能据此确认 /maas/coding/v1。
+
+### infini-deepseek-v151
+
+[官方入口](https://docs.infini-ai.com/gen-studio/api/text-generation/tutorial-reasoning/deepseek.html) · `fetched`。GenStudio 的 DeepSeek 推理文档。未找到旧套餐 deepseek-v3 的专属参数。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -33,6 +49,36 @@
       "checkedAt": "2026-10-03",
       "contentSha256": null,
       "resolvedUrl": null
+    },
+    {
+      "id": "infini-mod-v151",
+      "url": "https://docs.infini-ai.com/gen-studio/models/",
+      "resolvedUrl": "https://docs.infini-ai.com/gen-studio/models/",
+      "kind": "official-doc",
+      "scope": "GenStudio 公开预置模型列表及查询入口。未提供本仓旧 Coding 包的精确模型合同。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "64ffb5dec95f61e544b1d3af6651b20ac57d442ece51a2d7fa80a806bb7917c0"
+    },
+    {
+      "id": "infini-code-v151",
+      "url": "https://docs.infini-ai.com/shared/gen-studio/coding-tools/gs-use-zcode.html",
+      "resolvedUrl": "https://docs.infini-ai.com/shared/gen-studio/coding-tools/gs-use-zcode.html",
+      "kind": "official-doc",
+      "scope": "ZCode 的 GenStudio 接入示例使用普通 /maas/v1，不能据此确认 /maas/coding/v1。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "382e27d06fe41ff49bc967b854222a984122a04dc71e71cde9a633603f3b6ecd"
+    },
+    {
+      "id": "infini-deepseek-v151",
+      "url": "https://docs.infini-ai.com/gen-studio/api/text-generation/tutorial-reasoning/deepseek.html",
+      "resolvedUrl": "https://docs.infini-ai.com/gen-studio/api/text-generation/tutorial-reasoning/deepseek.html",
+      "kind": "official-doc",
+      "scope": "GenStudio 的 DeepSeek 推理文档。未找到旧套餐 deepseek-v3 的专属参数。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "ac99a5cd3d5dcbc78b85edca98217b742d7cc88e504e73b20faadb8821550845"
     }
   ]
 }

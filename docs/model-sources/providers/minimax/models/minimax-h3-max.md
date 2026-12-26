@@ -3,11 +3,15 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`MiniMax-H3-Max`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 
 ## 适用接入面
 
 - [compute/model-specs/minimax.json](../access/model-specs--minimax.md)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格**　H3 Max 支持 480P 或 768P、5 至 15 秒。两款都支持文本、图像和多模态参考。仅维护原生视频 V2 规格，不扩大可调用接入。 [mm-h3-v151](../SOURCES.md#mm-h3-v151) [mm-list-v151](../SOURCES.md#mm-list-v151)
 
 ## 字段级来源记录
 
@@ -22,14 +26,20 @@
 <!-- source-details: {"config":"compute/model-specs/minimax.json","id":"MiniMax-H3-Max"} -->
 ```json
 {
-  "spec.serviceType": [
-    "video_gen"
-  ],
-  "spec.capabilities": [
-    "video_generation",
-    "image_to_video"
-  ],
-  "spec.extra.maxVideoDuration": 15
+  "spec": {
+    "capabilities": [
+      "video_generation",
+      "image_to_video",
+      "text_to_video"
+    ],
+    "serviceType": [
+      "video_gen"
+    ],
+    "description": "视频 V2 极速模型，支持文生视频与多模态参考，480P 或 768P，5 至 15 秒。",
+    "extra": {
+      "maxVideoDuration": 15
+    }
+  }
 }
 ```
 <!-- source-details:end -->
@@ -38,7 +48,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-H3-Max` | 未声明 / 未声明 | 非计价主数据 | `id`→[minimax-video](../SOURCES.md#minimax-video) | [minimax-video](../SOURCES.md#minimax-video) | partial | `6a4b991edc97b9b80bc91b0f7ce5cbdfab2fd4fc2ea178c6217afeb3157336ba` |
+| `MiniMax-H3-Max` | 未声明 / 未声明 | 非计价主数据 | `id`→[mm-h3-v151](../SOURCES.md#mm-h3-v151)、`spec.extra.maxVideoDuration`→[mm-h3-v151](../SOURCES.md#mm-h3-v151)、`spec.description`→[mm-h3-v151](../SOURCES.md#mm-h3-v151) | [minimax-video](../SOURCES.md#minimax-video)、[mm-h3-v151](../SOURCES.md#mm-h3-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151) | partial | `68f4733e18a41df7ab30fba40d7f5e03bcfd3bc599bab0c2441a001e426aefa4` |
 
 ## 下次更新核查
 
@@ -53,7 +63,7 @@
 {
   "formatVersion": 1,
   "supplier": "minimax",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

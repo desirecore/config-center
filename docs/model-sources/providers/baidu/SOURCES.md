@@ -57,6 +57,46 @@
 - 读取日期：2026-11-16；状态：`fetched`；最终地址：https://cloud.baidu.com/doc/qianfan-api/s/3m7of64lb。
 - 适用范围：百度通用 Chat Completions API；本次正文不含新型号精确请求代码。
 
+## 2026-12-26 旧记录逐项复核
+
+按量 API 原有五款文心预设均已退役。新型号采用国内文本生成表中的精确 model 参数。旧版 Coding Plan 仍按存量账户单独核验。
+
+### bd-api-review-20261226
+
+[官方原文](https://cloud.baidu.com/doc/qianfan-api/s/3m7of64lb)（`fetched`）。千帆 v2 Chat Completions 路径和请求格式。
+
+### bd-catalog-review-20261226
+
+[官方原文](https://cloud.baidu.com/doc/qianfan/s/rmh4stp0j)（`fetched`）。百度国内模型列表。逐项核实文本生成精确模型名、总窗口、输入和输出，区分深度思考与视觉理解分表。
+
+### bd-function-review-20261226
+
+[官方原文](https://cloud.baidu.com/doc/qianfan-docs/s/xm95lyys5)（`fetched`）。千帆 Function Calling 指南的 ERNIE 支持列表。
+
+### bd-params-review-20261226
+
+[官方原文](https://cloud.baidu.com/doc/qianfan/s/6mh4stoyf)（`fetched`）。所列型号的思考强度、采样限制、默认输出和参数上限。
+
+### bd-plan-review-20261226
+
+[官方原文](https://cloud.baidu.com/doc/qianfan/s/imlg0beiu)（`fetched`）。千帆 Coding Plan 对话入口、控制台选型、固定 ID 和各档扣费系数。未列的存量合同仍需账号核验。
+
+### bd-price-review-20261226
+
+[官方原文](https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya)（`fetched`）。百度国内文本生成在线推理标准计价，人民币每百万 token。另列的深度思考活动价不作为通用原价。
+
+### bd-reasoning-review-20261226
+
+[官方原文](https://cloud.baidu.com/doc/qianfan-docs/s/Wm95lyynv)（`fetched`）。思考开关、预算和强度的独立模型支持范围。
+
+### bd-retire-review-20261226
+
+[官方原文](https://cloud.baidu.com/doc/qianfan/s/zmh4stou3)（`fetched`）。千帆预置 API 版本退役清单。只用于按量接口和相关历史记录，不把替代建议视为自动转发。
+
+### bd-stop-plan-review-20261226
+
+[官方原文](https://cloud.baidu.com/doc/qianfan/s/Fmrexuejc)（`fetched`）。千帆 Coding Plan 自 2026-07-13 停止新购，存量账户在有效期内继续使用。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -133,6 +173,96 @@
       "checkedAt": "2026-11-16",
       "contentSha256": "1404d478a721699fb3cfd5db220024813ba1b4cd60e19a8dd96e94031690907f",
       "resolvedUrl": "https://cloud.baidu.com/doc/qianfan-api/s/3m7of64lb"
+    },
+    {
+      "id": "bd-api-review-20261226",
+      "url": "https://cloud.baidu.com/doc/qianfan-api/s/3m7of64lb",
+      "resolvedUrl": "https://cloud.baidu.com/doc/qianfan-api/s/3m7of64lb",
+      "kind": "official-doc",
+      "scope": "千帆 v2 Chat Completions 路径和请求格式。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "cbd07cd762acaa5176e59985f01c6d971ecdd7730520ce91f926a8aff9858023"
+    },
+    {
+      "id": "bd-catalog-review-20261226",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/rmh4stp0j",
+      "resolvedUrl": "https://cloud.baidu.com/doc/qianfan/s/rmh4stp0j",
+      "kind": "official-doc",
+      "scope": "百度国内模型列表。逐项核实文本生成精确模型名、总窗口、输入和输出，区分深度思考与视觉理解分表。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "bda3995ff92c2920e8a4cf58df5674f011423bed7aece7d8588c4430afd3ff54"
+    },
+    {
+      "id": "bd-function-review-20261226",
+      "url": "https://cloud.baidu.com/doc/qianfan-docs/s/xm95lyys5",
+      "resolvedUrl": "https://cloud.baidu.com/doc/qianfan-docs/s/xm95lyys5",
+      "kind": "official-doc",
+      "scope": "千帆 Function Calling 指南的 ERNIE 支持列表。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "65b926854d2199149b1d767c8306866f73f79512ba273373405ad8710e78a036"
+    },
+    {
+      "id": "bd-params-review-20261226",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/6mh4stoyf",
+      "resolvedUrl": "https://cloud.baidu.com/doc/qianfan/s/6mh4stoyf",
+      "kind": "official-doc",
+      "scope": "所列型号的思考强度、采样限制、默认输出和参数上限。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "c302e47242ce811913b1a606a3f08f3cc66316d0b2bbadaa431f45834edd376c"
+    },
+    {
+      "id": "bd-plan-review-20261226",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/imlg0beiu",
+      "resolvedUrl": "https://cloud.baidu.com/doc/qianfan/s/imlg0beiu",
+      "kind": "official-doc",
+      "scope": "千帆 Coding Plan 对话入口、控制台选型、固定 ID 和各档扣费系数。未列的存量合同仍需账号核验。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "c179afde723bc81f3278b46697c149dafdd70574c9e1cfd1b6271d4e6da72dfd"
+    },
+    {
+      "id": "bd-price-review-20261226",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
+      "resolvedUrl": "https://cloud.baidu.com/doc/qianfan/s/wmh4sv6ya",
+      "kind": "official-doc",
+      "scope": "百度国内文本生成在线推理标准计价，人民币每百万 token。另列的深度思考活动价不作为通用原价。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "beac6d8a28c9693908d7ea443b3a7fb8a78e9feb8386da5247868b72eeb49d1d"
+    },
+    {
+      "id": "bd-reasoning-review-20261226",
+      "url": "https://cloud.baidu.com/doc/qianfan-docs/s/Wm95lyynv",
+      "resolvedUrl": "https://cloud.baidu.com/doc/qianfan-docs/s/Wm95lyynv",
+      "kind": "official-doc",
+      "scope": "思考开关、预算和强度的独立模型支持范围。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "76e71c7b5460ea8ac80f71d37511dbfd6dc51026f095f3e469ba17e7b684c514"
+    },
+    {
+      "id": "bd-retire-review-20261226",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/zmh4stou3",
+      "resolvedUrl": "https://cloud.baidu.com/doc/qianfan/s/zmh4stou3",
+      "kind": "official-doc",
+      "scope": "千帆预置 API 版本退役清单。只用于按量接口和相关历史记录，不把替代建议视为自动转发。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "73a280bd1dcc81f404d689ba7cc324671e2eeae6b083aa5174c451b27503b388"
+    },
+    {
+      "id": "bd-stop-plan-review-20261226",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/Fmrexuejc",
+      "resolvedUrl": "https://cloud.baidu.com/doc/qianfan/s/Fmrexuejc",
+      "kind": "official-doc",
+      "scope": "千帆 Coding Plan 自 2026-07-13 停止新购，存量账户在有效期内继续使用。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "f192780f65c51320e7927ec15eab2f6221aa20787947f2e7941725d2d48f21ad"
     }
   ]
 }

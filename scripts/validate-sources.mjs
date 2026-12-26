@@ -6,24 +6,24 @@ import { createHash } from 'node:crypto'
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 export const OFFICIAL_HOSTS = {
-  openai: ['developers.openai.com', 'platform.openai.com', 'learn.chatgpt.com', 'github.com', 'huggingface.co'],
+  openai: ['openai.com', 'developers.openai.com', 'platform.openai.com', 'learn.chatgpt.com', 'github.com', 'huggingface.co'],
   anthropic: ['platform.claude.com', 'docs.claude.com', 'code.claude.com', 'anthropic.com', 'www.anthropic.com'],
   'github-copilot': ['docs.github.com', 'github.com'],
-  deepseek: ['api-docs.deepseek.com'],
+  deepseek: ['huggingface.co', 'api-docs.deepseek.com'],
   desirecore: ['docs.desirecore.com'],
-  alibaba: ['help.aliyun.com', 'www.alibabacloud.com'],
+  alibaba: ['huggingface.co', 'help.aliyun.com', 'www.alibabacloud.com'],
   volcengine: ['docs.volcengine.com', 'www.volcengine.com'],
-  moonshot: ['platform.kimi.com', 'platform.kimi.ai', 'www.kimi.com', 'platform.moonshot.cn', 'platform.moonshot.ai'],
+  moonshot: ['huggingface.co', 'platform.kimi.com', 'platform.kimi.ai', 'www.kimi.com', 'platform.moonshot.cn', 'platform.moonshot.ai'],
   zhipu: ['docs.bigmodel.cn', 'open.bigmodel.cn', 'docs.z.ai'],
   baichuan: ['www.baichuan-ai.com', 'platform.baichuan-ai.com'],
-  minimax: ['platform.minimax.cn', 'platform.minimaxi.com', 'platform.minimax.io'],
+  minimax: ['huggingface.co', 'platform.minimax.cn', 'platform.minimaxi.com', 'platform.minimax.io'],
   xiaomi: ['mimo.mi.com', 'mimo.xiaomi.com', 'platform.xiaomimimo.com'],
   baidu: ['cloud.baidu.com', 'intl.cloud.baidu.com', 'ernie.baidu.com'],
   tencent: ['www.tencent.com', 'cloud.tencent.com', 'cloud.tencent.com.cn', 'intl.cloud.tencent.com'],
   xunfei: ['www.xfyun.cn', 'xinghuo.xfyun.cn'],
   siliconflow: ['www.siliconflow.cn', 'docs.siliconflow.cn', 'www.siliconflow.com', 'docs.siliconflow.com'],
   ollama: ['ollama.com', 'docs.ollama.com'],
-  google: ['ai.google.dev', 'aistudio.google.com', 'cloud.google.com'],
+  google: ['ai.google.dev', 'aistudio.google.com', 'cloud.google.com', 'docs.cloud.google.com'],
   mistral: ['docs.mistral.ai', 'mistral.ai'],
   xai: ['docs.x.ai', 'x.ai', 'docs.grok.com'],
   cohere: ['docs.cohere.com', 'cohere.com'],
@@ -31,11 +31,30 @@ export const OFFICIAL_HOSTS = {
   kling: ['kling.ai', 'app.klingai.com', 'ir.kuaishou.com'],
   openrouter: ['openrouter.ai'],
   perplexity: ['docs.perplexity.ai', 'www.perplexity.ai', 'research.perplexity.ai'],
-  stability: ['stability.ai', 'platform.stability.ai'],
+  stability: ['stability.ai', 'platform.stability.ai', 'docs.stability.ai'],
   stealth: ['openrouter.ai', 'docs.bigmodel.cn'],
   infini: ['docs.infini-ai.com', 'cloud.infini-ai.com'],
-  moorethread: ['code.mthreads.com', 'www.mthreads.com', 'developer.mthreads.com'],
+  moorethread: ['code.mthreads.com', 'www.mthreads.com', 'developer.mthreads.com', 'docs.mthreads.com'],
   kwai: ['www.streamlake.ai', 'streamlake.com', 'www.streamlake.com'],
+}
+
+// A public host also carries third-party repos, discussions and forks.
+const modelCards = {
+  openai: ['/openai/whisper-large-v3'],
+  alibaba: [
+    '/Qwen/Qwen3-235B-A22B-Instruct-2507/raw/main/README.md',
+    '/Qwen/Qwen3-Coder-480B-A35B-Instruct/raw/main/README.md',
+  ],
+  deepseek: [
+    '/deepseek-ai/DeepSeek-V4-Flash-0731/raw/main/config.json',
+    '/deepseek-ai/DeepSeek-V4-Pro-0813/raw/main/config.json',
+  ],
+  minimax: ['/MiniMaxAI/MiniMax-Text-01'],
+  moonshot: [
+    '/moonshotai/Kimi-K2-Instruct', '/moonshotai/Kimi-K2-Instruct-0905',
+    '/moonshotai/Kimi-K2.5', '/moonshotai/Kimi-K2-Thinking',
+    '/moonshotai/Kimi-K2.5/raw/main/config.json', '/moonshotai/Kimi-K2-Thinking/raw/main/config.json',
+  ],
 }
 
 export function sourceUrlError(supplier, value) {
@@ -43,7 +62,8 @@ export function sourceUrlError(supplier, value) {
   try { u = new URL(value) } catch { return '不是合法 URL' }
   if (u.protocol !== 'https:' || u.username || u.password) return '必须是无凭据的 HTTPS URL'
   if (!OFFICIAL_HOSTS[supplier]?.includes(u.hostname)) return `未登记为 ${supplier} 的官方域名`
-  if (u.hostname === 'huggingface.co' && u.pathname !== '/openai/whisper-large-v3') return '仅允许 OpenAI 的 Whisper Large V3 官方模型卡'
+  if (u.hostname === 'huggingface.co' && !modelCards[supplier]?.includes(u.pathname)) return '模型仓库必须匹配已登记的原厂与文件'
+  if (u.hostname === 'docs.cloud.google.com' && !u.pathname.startsWith('/gemini/')) return '仅接受 Gemini 平台文档'
   if (u.hostname === 'github.com' && supplier === 'openai' && !u.pathname.startsWith('/openai/')) return 'GitHub 来源必须属于 openai 官方组织'
   if (/\/(?:article|articles|ask|community)\//i.test(u.pathname)) return '社区/用户文章不能作为官网主证据'
   if ([...u.searchParams.keys()].some((k) => /^(?:api[_-]?key|token|password|secret|access_token)$/i.test(k))) return '来源 URL 不得包含凭据参数'

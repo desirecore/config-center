@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`claude-sonnet-4-5`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**共享规格**　Sonnet 4.5 的 1M 测试窗口已撤销，最终标准窗口 200k 按十进制记为 200000。日期版和无日期版均于 2026-11-30 退役，仅保留历史规格。 [a-retirement-v151](../SOURCES.md#a-retirement-v151) [a-retire-archive-v151](../SOURCES.md#a-retire-archive-v151)
 
 ## 适用接入面
 
@@ -22,7 +26,7 @@
 <!-- source-details: {"config":"compute/model-specs/anthropic.json","id":"claude-sonnet-4-5"} -->
 ```json
 {
-  "spec.contextWindow": 1000000,
+  "spec.contextWindow": 200000,
   "spec.maxOutputTokens": 64000,
   "spec.serviceType": [
     "chat"
@@ -35,7 +39,13 @@
     "tool_use"
   ],
   "spec.supportsReasoning": true,
-  "spec.defaultTemperature": 1
+  "spec.defaultTemperature": 1,
+  "spec.description": "Claude Sonnet 4.5，1M 测试窗口已撤回，原厂 API 已于 2026-11-30 停服",
+  "match": {
+    "patterns": [
+      "claude-sonnet-4-5*"
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -44,7 +54,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `claude-sonnet-4-5` | 1000000 / 64000 | 非计价主数据 | 待核实 | [claude-models](../SOURCES.md#claude-models) | pending | `cc97cd7eca6305eb9f184a704229b310af9ba944048f0d6b511c97f5b92e9bef` |
+| `claude-sonnet-4-5` | 200000 / 64000 | 非计价主数据 | `id`→[a-retirement-v151](../SOURCES.md#a-retirement-v151)、`spec.contextWindow`→[a-retire-archive-v151](../SOURCES.md#a-retire-archive-v151) | [claude-models](../SOURCES.md#claude-models)、[a-retirement-v151](../SOURCES.md#a-retirement-v151)、[a-retire-archive-v151](../SOURCES.md#a-retire-archive-v151) | historical | `5c5cf5bc50c8a3bd2e1c3ded8a780a1a51dd5a06499fca5d78ace1004193572b` |
 
 ## 下次更新核查
 
@@ -59,7 +69,7 @@
 {
   "formatVersion": 1,
   "supplier": "anthropic",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

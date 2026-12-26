@@ -7,6 +7,10 @@
 
 2026-12-26 复核 [原厂型号页](../SOURCES.md#xai-grok47-20261226)。按每百万 token 的美元价，提示词达到 200000 token 时整次请求的输入、缓存读与输出费用均翻倍。阶梯上界包含端点，末档上界以窗口为界，独立最大输入待核。Batch 另有 20% 折扣。
 
+## 2026-12-26 批次 151 核查
+
+**共享规格**　原厂确认图文输入、推理、函数调用和 500000 窗口。未将总窗口当作单次输出。 [x-grok-4-7-v151](../SOURCES.md#x-grok-4-7-v151) [x-change-v151](../SOURCES.md#x-change-v151)
+
 ## 适用接入面
 
 - [compute/providers/xai.json](../access/providers--xai.md)
@@ -120,7 +124,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `grok-4.7` | 500000 / 未声明 | 非计价主数据 | `id`→[xai](../SOURCES.md#xai) | [xai](../SOURCES.md#xai) | partial | `a5d32750e0ae4157df10b5e495e002d64ceff291f57d2972421249942f8d3606` |
+| `grok-4.7` | 500000 / 未声明 | 非计价主数据 | `id`→[x-grok-4-7-v151](../SOURCES.md#x-grok-4-7-v151)、`spec.contextWindow`→[x-grok-4-7-v151](../SOURCES.md#x-grok-4-7-v151)、`spec.supportsReasoning`→[x-grok-4-7-v151](../SOURCES.md#x-grok-4-7-v151) | [xai](../SOURCES.md#xai)、[x-grok-4-7-v151](../SOURCES.md#x-grok-4-7-v151)、[x-change-v151](../SOURCES.md#x-change-v151) | partial | `a5d32750e0ae4157df10b5e495e002d64ceff291f57d2972421249942f8d3606` |
 
 ## 下次更新核查
 

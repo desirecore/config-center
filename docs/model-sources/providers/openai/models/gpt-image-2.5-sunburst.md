@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`gpt-image-2.5-sunburst`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**原厂接入**　Standard 文本输入、图像输入和图像输出每百万 token 分别为 5、8、30 美元。缓存文本和图像分别为 1.25、2 美元，仅适用于 Responses API 生成的图像。 [o-gpt-image-2-5-sunburst-v151](../SOURCES.md#o-gpt-image-2-5-sunburst-v151) [o-pricing-v151](../SOURCES.md#o-pricing-v151) [o-image-v151](../SOURCES.md#o-image-v151)
+
+**共享规格**　原厂列出文本与图像输入、图像生成及编辑端点。不从主对话模型继承窗口。 [o-gpt-image-2-5-sunburst-v151](../SOURCES.md#o-gpt-image-2-5-sunburst-v151) [o-image-v151](../SOURCES.md#o-image-v151)
 
 ## 适用接入面
 
@@ -35,7 +41,8 @@
   ],
   "inputPrice": 5,
   "outputPrice": 30,
-  "extra.pricingNotes": "Text input $5/M tokens, image input $8/M tokens, image output $30/M tokens; quality supports low, medium, high, xhigh, max, auto."
+  "extra.pricingNotes": "OpenAI Standard 每百万 token 文本输入 5、图像输入 8、图像输出 30 美元。文本和图像缓存价仅适用于通过 Responses API 生成的图像，Image API 不享受该折扣。",
+  "description": "图像生成与编辑模型，适合对编辑精度要求高的任务"
 }
 ```
 <!-- source-details:end -->
@@ -44,7 +51,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-image-2.5-sunburst` | 未声明 / 未声明 | USD：5 / 30 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `1887dc0a8953e82adb85ae659912427e9d3152b1541e71be0ea50f3c256252ca` |
+| `gpt-image-2.5-sunburst` | 未声明 / 未声明 | USD：5 / 30 | `modelName`→[o-gpt-image-2-5-sunburst-v151](../SOURCES.md#o-gpt-image-2-5-sunburst-v151)、`inputPrice`→[o-pricing-v151](../SOURCES.md#o-pricing-v151)、`outputPrice`→[o-pricing-v151](../SOURCES.md#o-pricing-v151)、`extra.imageInputPrice`→[o-pricing-v151](../SOURCES.md#o-pricing-v151)、`extra.textCachedInputPrice`→[o-pricing-v151](../SOURCES.md#o-pricing-v151)、`extra.imageCachedInputPrice`→[o-pricing-v151](../SOURCES.md#o-pricing-v151) | [openai-models](../SOURCES.md#openai-models)、[o-gpt-image-2-5-sunburst-v151](../SOURCES.md#o-gpt-image-2-5-sunburst-v151)、[o-pricing-v151](../SOURCES.md#o-pricing-v151)、[o-image-v151](../SOURCES.md#o-image-v151) | partial | `f04f1a19ff4a85d5272563ac7165fb24c1cdc32a683507bfda2bdc7f264bd26a` |
 
 ### compute/model-specs/openai.json
 
@@ -73,7 +80,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-image-2.5-sunburst` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `2f21291b27cb2d43b340c43d7cf7611e95d19a28b792ec0fe7f6eb736e405157` |
+| `gpt-image-2.5-sunburst` | 未声明 / 未声明 | 非计价主数据 | `id`→[o-gpt-image-2-5-sunburst-v151](../SOURCES.md#o-gpt-image-2-5-sunburst-v151)、`spec.serviceType`→[o-gpt-image-2-5-sunburst-v151](../SOURCES.md#o-gpt-image-2-5-sunburst-v151) | [openai-models](../SOURCES.md#openai-models)、[o-gpt-image-2-5-sunburst-v151](../SOURCES.md#o-gpt-image-2-5-sunburst-v151)、[o-image-v151](../SOURCES.md#o-image-v151) | partial | `2f21291b27cb2d43b340c43d7cf7611e95d19a28b792ec0fe7f6eb736e405157` |
 
 ## 下次更新核查
 
@@ -88,7 +95,7 @@
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

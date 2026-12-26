@@ -12,21 +12,20 @@
 
 无该类记录。
 
-## 入口有读取记录，但本条模型无字段证明（2 条）
+## 入口有读取记录，但本条模型无字段证明（0 条）
 
-| 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
-| --- | --- | --- | --- |
-| [`4.0Ultra`](../../model-sources/providers/xunfei/models/4.0ultra.md) | [`compute/providers/xunfei.json`](../../../compute/providers/xunfei.json) | `contextWindow`、`defaultTemperature`、`defaultTopP`、`maxOutputTokens`、`modelName` | [xunfei](../../model-sources/providers/xunfei/SOURCES.md#xunfei)：fetched |
-| [`4.0Ultra`](../../model-sources/providers/xunfei/models/4.0ultra.md) | [`compute/model-specs/xunfei.json`](../../../compute/model-specs/xunfei.json) | `id`、`spec.contextWindow`、`spec.defaultTemperature`、`spec.maxOutputTokens` | [xunfei](../../model-sources/providers/xunfei/SOURCES.md#xunfei)：fetched |
+无该类记录。
 
 ## 仅确认 ID，参数来源未登记（0 条）
 
 无该类记录。
 
-## 已有部分参数证明，仍需区分未证明字段（2 条）
+## 已有部分参数证明，仍需区分未证明字段（4 条）
 
 | 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
 | --- | --- | --- | --- |
+| [`4.0Ultra`](../../model-sources/providers/xunfei/models/4.0ultra.md) | [`compute/providers/xunfei.json`](../../../compute/providers/xunfei.json) | `contextWindow` | [xunfei](../../model-sources/providers/xunfei/SOURCES.md#xunfei)：fetched；[xf-http-review-20261226](../../model-sources/providers/xunfei/SOURCES.md#xf-http-review-20261226)：fetched；[xf-index-review-20261226](../../model-sources/providers/xunfei/SOURCES.md#xf-index-review-20261226)：fetched |
+| [`4.0Ultra`](../../model-sources/providers/xunfei/models/4.0ultra.md) | [`compute/model-specs/xunfei.json`](../../../compute/model-specs/xunfei.json) | `spec.contextWindow` | [xunfei](../../model-sources/providers/xunfei/SOURCES.md#xunfei)：fetched；[xf-http-review-20261226](../../model-sources/providers/xunfei/SOURCES.md#xf-http-review-20261226)：fetched；[xf-index-review-20261226](../../model-sources/providers/xunfei/SOURCES.md#xf-index-review-20261226)：fetched |
 | [`spark-x`](../../model-sources/providers/xunfei/models/spark-x.md) | [`compute/providers/xunfei-x2.json`](../../../compute/providers/xunfei-x2.json) | `contextWindow` | [xunfei](../../model-sources/providers/xunfei/SOURCES.md#xunfei)：fetched |
 | [`spark-x`](../../model-sources/providers/xunfei/models/spark-x.md) | [`compute/model-specs/xunfei.json`](../../../compute/model-specs/xunfei.json) | `spec.contextWindow`、`spec.supportsReasoning` | [xunfei](../../model-sources/providers/xunfei/SOURCES.md#xunfei)：fetched |
 

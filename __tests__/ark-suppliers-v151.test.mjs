@@ -1,0 +1,80 @@
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import test from 'node:test'
+import { parseSourcePage } from '../scripts/validate-sources.mjs'
+import { resolveEffectiveModel } from '../scripts/catalog-v2/effective-model.mjs'
+
+const read = path => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8')
+const json = path => JSON.parse(read(path))
+const catalog = json('compute/v2/catalog.json')
+const spec = ref => catalog.specs.find(s => s.modelRef === ref)
+const access = id => catalog.accesses.find(a => a.id === id)
+const model = (file, name) => json(`compute/${file}.json`).models.find(m => m.modelName === name)
+const sources = (supplier, id) => parseSourcePage(read(`docs/model-sources/providers/${supplier}/models/${id}.md`)).records
+const options = {
+  publicationState: 'published', requiredClientVersion: '0.0.0', clientVersion: '10.0.218',
+  now: '2026-12-26T00:00:00Z',
+}
+
+test('Seed 2.1 日期快照使用独立的按量限制，个人套餐预算不受影响', () => {
+  for (const variant of ['pro', 'turbo']) {
+    const id = `doubao-seed-2.1-${variant}`
+    const provider = access('provider-volcengine-001')
+    const entry = provider.models.find(m => m.apiModelId === id)
+    const result = resolveEffectiveModel(spec(entry.modelRef), entry, { ...options, connection: provider.connection })
+    const row = model('providers/volcengine', id)
+    assert.equal(result.apiModelId, `doubao-seed-2-1-${variant}-260628`)
+    assert.deepEqual([row.contextWindow, row.maxOutputTokens], [262144, 262144])
+    assert.deepEqual([result.facts.contextWindow, result.facts.maxInputTokens, result.facts.maxOutputTokens],
+      [262144, 262144, 262144])
+    assert.deepEqual(result.pendingOverrides, [])
+    assert.equal(spec(entry.modelRef).facts.maxInputTokens, undefined)
+  }
+  assert.equal(model('coding-plans/volcengine-coding', 'doubao-seed-2.1-pro').contextWindow, 1048576)
+})
+
+test('Seedance 旧快照保留历史匹配，当前视频任务与同传短名分别核实', () => {
+  for (const id of ['doubao-seedance-1.0-pro', 'doubao-seedance-1.0-pro-fast', 'doubao-seedance-1.5-pro']) {
+    const s = spec(`volcengine:${id}`)
+    assert.equal(s.lifecycle.status, 'historical')
+    const row = json('compute/model-specs/volcengine.json').specs.find(item => item.id === id)
+    assert.equal(s.metadata.recordedFacts.arkSnapshotShutdown.apiModelId, row.match.exact[0])
+    assert.ok(catalog.accesses.every(a => !a.models.some(m => m.modelRef === s.modelRef)))
+  }
+  const video = sources('volcengine', 'doubao-seedance-2-0-260128')[0]
+  assert.ok(video.fieldSources.some(f => f.field === 'extra.maxReferenceImages' && f.source === 'ark-video-api-v151'))
+  for (const id of ['volc-simultaneous', 'volc-realtime-voice', 'volc-translation', 'volc-mega-tts-clone']) {
+    for (const record of sources('volcengine', id)) assert.equal(record.status, 'pending')
+  }
+})
+
+test('可灵任务保持协议门控，按秒计费不能冒充人民币固定单次价格', () => {
+  const provider = access('provider-kling-001')
+  for (const m of provider.models) {
+    const result = resolveEffectiveModel(spec(m.modelRef), m, { ...options, connection: provider.connection })
+    assert.ok(result.blockedReasons.includes('unsupported-adapter'), m.apiModelId)
+    assert.equal(model('providers/kling', m.apiModelId).extra?.pricePerGeneration, undefined)
+  }
+  assert.deepEqual(model('providers/kling', 'kling-v2-master').extra.supportedResolutions, ['1080p'])
+  assert.equal(model('providers/kling', 'kling-v3').extra.maxVideoDuration, 15)
+  for (const id of ['kling-v2', 'kling-v2-5-turbo-pro']) {
+    assert.equal(model('providers/kling', id).extra, undefined)
+    assert.ok(sources('kling', id).every(r => r.status === 'pending'))
+  }
+})
+
+test('腾讯渠道日期公告不全局退役共享标识，其他平台短名仍须独立核验', () => {
+  for (const [id, target] of [['hy3-preview', 'hy3'], ['hy3', 'hy4-flash']]) {
+    const s = spec(`tencent:${id}`)
+    assert.equal(s.metadata.recordedFacts.tokenHubRetirement.conditionalRedirect, target)
+    assert.equal(s.lifecycle.retiredAt, undefined)
+  }
+  const old = sources('tencent', 'tc-code-latest').find(r => r.config === 'compute/coding-plans/tencent-token.json')
+  assert.deepEqual(old.fieldSources.map(f => f.field), ['modelName'])
+  for (const [supplier, id] of [['kwai', 'kwai-coder'], ['infini', 'deepseek-v3'], ['moorethread', 'mt-coder']]) {
+    const [record] = sources(supplier, id)
+    assert.equal(record.status, 'pending')
+    assert.deepEqual(record.fieldSources, [])
+    assert.equal(access(`provider-${supplier}-coding-001`).models.find(m => m.apiModelId === id).modelRef, null)
+  }
+})

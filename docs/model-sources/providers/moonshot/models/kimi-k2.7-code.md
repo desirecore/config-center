@@ -10,6 +10,10 @@
 - [compute/providers/moonshot.json](../access/providers--moonshot.md)
 - [compute/model-specs/moonshot.json](../access/model-specs--moonshot.md)
 
+## 2026-12-26 批次 151 复核
+
+**接入**　按量平台仅向存量账号开放，官方预计 12 月底下线，未给出具体时刻。保留预设，去掉可导致请求失败的显式采样默认值并限制强制工具选择。 [kimi-state-v151](../SOURCES.md#kimi-state-v151) [kimi-params-v151](../SOURCES.md#kimi-params-v151)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -23,12 +27,13 @@
 <!-- source-details: {"config":"compute/providers/moonshot.json","id":"kimi-k2.7-code"} -->
 ```json
 {
-  "contextWindow": 262144,
-  "maxOutputTokens": 32768,
   "serviceType": [
     "chat",
     "reasoning"
   ],
+  "description": "kimi-k2.7-code，仅历史账号可用，官方预计 2026 年 12 月底下线。",
+  "contextWindow": 262144,
+  "maxOutputTokens": 32768,
   "capabilities": [
     "chat",
     "reasoning",
@@ -41,13 +46,35 @@
     "video_understanding",
     "image_understanding"
   ],
-  "defaultTemperature": 1,
-  "defaultTopP": 0.95,
   "inputPrice": 6.5,
   "outputPrice": 27,
-  "extra.cacheHitPrice": 1.3,
-  "extra.thinking.default": "enabled",
-  "extra.thinking.disableSupported": false
+  "extra": {
+    "thinking": {
+      "default": "enabled",
+      "disableSupported": false,
+      "preserveReasoningContent": true
+    },
+    "cacheHitPrice": 1.3,
+    "supportedImageFormats": [
+      "png",
+      "jpeg",
+      "webp",
+      "gif"
+    ],
+    "supportedVideoFormats": [
+      "mp4",
+      "mpeg",
+      "mov",
+      "avi",
+      "x-flv",
+      "mpg",
+      "webm",
+      "wmv",
+      "3gpp"
+    ],
+    "forcedToolChoiceUnsupported": true,
+    "samplingParametersDeprecated": true
+  }
 }
 ```
 <!-- source-details:end -->
@@ -56,7 +83,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kimi-k2.7-code` | 262144 / 32768 | CNY：6.5 / 27 | `modelName`→[kimi-pricing](../SOURCES.md#kimi-pricing)、`contextWindow`→[kimi-pricing](../SOURCES.md#kimi-pricing)、`inputPrice`→[kimi-pricing](../SOURCES.md#kimi-pricing)、`outputPrice`→[kimi-pricing](../SOURCES.md#kimi-pricing)、`extra.cacheHitPrice`→[kimi-pricing](../SOURCES.md#kimi-pricing)、`defaultTemperature`→[kimi-k27](../SOURCES.md#kimi-k27)、`extra.thinking.default`→[kimi-k27](../SOURCES.md#kimi-k27)、`extra.thinking.disableSupported`→[kimi-k27](../SOURCES.md#kimi-k27) | [kimi-pricing](../SOURCES.md#kimi-pricing)、[kimi-k27](../SOURCES.md#kimi-k27) | partial | `937bb4f3796dea8a1a02f846c7670452dcfbe5d9db0ed0fc1364763cde449aca` |
+| `kimi-k2.7-code` | 262144 / 32768 | CNY：6.5 / 27 | `modelName`→[kimi-state-v151](../SOURCES.md#kimi-state-v151)、`contextWindow`→[kimi-pricing](../SOURCES.md#kimi-pricing)、`inputPrice`→[kimi-pricing](../SOURCES.md#kimi-pricing)、`outputPrice`→[kimi-pricing](../SOURCES.md#kimi-pricing)、`extra.cacheHitPrice`→[kimi-pricing](../SOURCES.md#kimi-pricing)、`extra.thinking.default`→[kimi-k27](../SOURCES.md#kimi-k27)、`extra.thinking.disableSupported`→[kimi-k27](../SOURCES.md#kimi-k27)、`extra.samplingParametersDeprecated`→[kimi-params-v151](../SOURCES.md#kimi-params-v151)、`extra.forcedToolChoiceUnsupported`→[kimi-params-v151](../SOURCES.md#kimi-params-v151) | [kimi-pricing](../SOURCES.md#kimi-pricing)、[kimi-k27](../SOURCES.md#kimi-k27)、[kimi-state-v151](../SOURCES.md#kimi-state-v151)、[kimi-params-v151](../SOURCES.md#kimi-params-v151) | partial | `29de99731dbbd7e62a11b762415273c625bb56e9873ad18eb45f2d7905641db8` |
 
 ### compute/model-specs/moonshot.json
 
@@ -112,7 +139,7 @@
 {
   "formatVersion": 1,
   "supplier": "moonshot",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

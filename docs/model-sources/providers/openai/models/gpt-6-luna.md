@@ -5,6 +5,10 @@
 - 精确模型 ID：`gpt-6-luna`。
 - 首次记录于 2026-10-03，迁移时未提高核验状态。2026-12-26 的复核仅覆盖下列字段。
 
+## 2026-12-26 批次 151 核查
+
+**Codex 订阅**　官方 Codex 固定版本清单列默认窗口 272000，默认推理 medium。仅开放客户端能表达的 low 至 max 交集，128000 是本仓输出预算，未核实账号硬上限。 [o-git-v151](../SOURCES.md#o-git-v151) [o-code-v151](../SOURCES.md#o-code-v151)
+
 ## 2026-12-26 批次 150 核查
 
 原厂 API 窗口 1050000，最大输出 128000。Standard 基础价每百万 token 输入 0.1 美元、输出 0.5 美元、缓存读 0.01 美元。本次核对不涉及订阅、批处理或特殊服务档位。[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)
@@ -28,7 +32,7 @@
 <!-- source-details: {"config":"compute/providers/openai-codex.json","id":"gpt-6-luna"} -->
 ```json
 {
-  "contextWindow": 1050000,
+  "contextWindow": 272000,
   "maxOutputTokens": 128000,
   "serviceType": [
     "chat"
@@ -51,7 +55,8 @@
       "max"
     ],
     "defaultEffort": "medium"
-  }
+  },
+  "description": "GPT-6 Luna，Codex 默认窗口 272000，订阅额度与实际可用性取决于账号"
 }
 ```
 <!-- source-details:end -->
@@ -60,7 +65,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6-luna` | 1050000 / 128000 | USD：未声明 / 未声明 | `modelName`→[openai-models](../SOURCES.md#openai-models) | [openai-models](../SOURCES.md#openai-models) | partial | `0149d5e531630f51fd64c24df6cd7a78cc2ca21034af09e1dee706bda0ef65f1` |
+| `gpt-6-luna` | 272000 / 128000 | USD：未声明 / 未声明 | `modelName`→[o-git-v151](../SOURCES.md#o-git-v151)、`contextWindow`→[o-git-v151](../SOURCES.md#o-git-v151)、`extra.reasoning.defaultEffort`→[o-git-v151](../SOURCES.md#o-git-v151)、`extra.reasoning.supportedEfforts`→[o-git-v151](../SOURCES.md#o-git-v151) | [openai-models](../SOURCES.md#openai-models)、[o-git-v151](../SOURCES.md#o-git-v151)、[o-code-v151](../SOURCES.md#o-code-v151) | partial | `b4497c7cd2ae6294ea468442470a688da0d5b41ae9fb3c745832804850af2288` |
 
 ### compute/providers/openai.json
 

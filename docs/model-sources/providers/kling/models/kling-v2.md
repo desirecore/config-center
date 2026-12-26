@@ -3,12 +3,16 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`kling-v2`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
 - [compute/providers/kling.json](../access/providers--kling.md)
 - [compute/model-specs/kling.json](../access/model-specs--kling.md)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格和接入**  可灵更新记录把 kling-v2 用于图像，2.0 视频另列 kling-v2-master。保留短名兼容，不再宣称其视频分辨率或时长。 [kling-history-v151](../SOURCES.md#kling-history-v151)、[kling3-v151](../SOURCES.md#kling3-v151)
 
 ## 字段级来源记录
 
@@ -26,15 +30,11 @@
   "serviceType": [
     "video_gen"
   ],
+  "description": "可灵 V2 历史配置，视频接口的独立 ID 待核实",
   "capabilities": [
     "video_generation",
     "chinese_optimized",
     "high_quality"
-  ],
-  "extra.maxVideoDuration": 10,
-  "extra.supportedResolutions": [
-    "720p",
-    "1080p"
   ]
 }
 ```
@@ -44,7 +44,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kling-v2` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [kling](../SOURCES.md#kling) | pending | `dbc92387f15cd1a865ffdc992c74e170a5091de49a77f64d71d8289cdf3f6f8c` |
+| `kling-v2` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [kling-history-v151](../SOURCES.md#kling-history-v151)、[kling3-v151](../SOURCES.md#kling3-v151)、[kling](../SOURCES.md#kling) | pending | `210100fa8d44fd25876adc88a5f73c0ba73a2ea3df060cf740aad7bb3c9e660c` |
 
 ### compute/model-specs/kling.json
 
@@ -55,14 +55,17 @@
 <!-- source-details: {"config":"compute/model-specs/kling.json","id":"kling-v2"} -->
 ```json
 {
-  "spec.serviceType": [
-    "video_gen"
-  ],
-  "spec.capabilities": [
-    "video_generation",
-    "chinese_optimized",
-    "high_quality"
-  ]
+  "spec": {
+    "capabilities": [
+      "video_generation",
+      "chinese_optimized",
+      "high_quality"
+    ],
+    "serviceType": [
+      "video_gen"
+    ],
+    "description": "可灵 V2 历史配置，视频接口的独立 ID 待核实"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -71,7 +74,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kling-v2` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [kling](../SOURCES.md#kling) | pending | `ef33b6de441dfe9389c33f0de85489cc1e1a4582c10ffca109bab08782d4f034` |
+| `kling-v2` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [kling-history-v151](../SOURCES.md#kling-history-v151)、[kling3-v151](../SOURCES.md#kling3-v151)、[kling](../SOURCES.md#kling) | pending | `151e6d16d13dbdfb583e5bac95eb2f619f76d09a10427bcafffabcd65dd38de4` |
 
 ## 下次更新核查
 
@@ -86,7 +89,7 @@
 {
   "formatVersion": 1,
   "supplier": "kling",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

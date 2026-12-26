@@ -10,6 +10,10 @@
 
 国内 M Plan 明列 M4 与 Anthropic 协议，预设取官方工具示例的 131072 作为本仓输出规划预算。官方新文档示例使用 api.minimax.cn，仓库现有国内接入使用 api.minimaxi.com，当前仅验证公共端点的连通性，账号权限和配额待验。[minimax-m4-plan-20261212](../SOURCES.md#minimax-m4-plan-20261212)
 
+## 2026-12-26 批次 151 复核
+
+**套餐**　订阅指南明确 MiniMax-M4 必须开启思考。工具接入示例中 512K 是客户端配置，现有 1000000 窗口与 131072 输出仍是本仓预算，不作为套餐专属上限。 [mm-tools-v151](../SOURCES.md#mm-tools-v151) [mm-sub-v151](../SOURCES.md#mm-sub-v151) [mm-legacy-v151](../SOURCES.md#mm-legacy-v151)
+
 ## 字段级来源记录
 
 ### compute/model-specs/minimax.json
@@ -167,14 +171,14 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-M4` | 1000000 / 131072 | 套餐：未声明 / 未声明 | `modelName`→[minimax-m4-plan-20261212](../SOURCES.md#minimax-m4-plan-20261212) | [minimax-m4-plan-20261212](../SOURCES.md#minimax-m4-plan-20261212)、[minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、[minimax-m4-messages-20261212](../SOURCES.md#minimax-m4-messages-20261212) | partial | `8c50d649562be18aa2aba90cc318810915f23fd7af9beb61cbe0c626e53a257e` |
+| `MiniMax-M4` | 1000000 / 131072 | 套餐：未声明 / 未声明 | `modelName`→[mm-tools-v151](../SOURCES.md#mm-tools-v151)、`extra.thinkingOnly`→[mm-tools-v151](../SOURCES.md#mm-tools-v151) | [minimax-m4-plan-20261212](../SOURCES.md#minimax-m4-plan-20261212)、[minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、[minimax-m4-messages-20261212](../SOURCES.md#minimax-m4-messages-20261212)、[mm-tools-v151](../SOURCES.md#mm-tools-v151)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151) | partial | `8c50d649562be18aa2aba90cc318810915f23fd7af9beb61cbe0c626e53a257e` |
 
 <!-- source-metadata:start -->
 ```json
 {
   "formatVersion": 1,
   "supplier": "minimax",
-  "checkedAt": "2026-12-12",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

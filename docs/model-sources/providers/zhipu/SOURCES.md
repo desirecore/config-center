@@ -119,6 +119,74 @@
 - 读取日期：2026-12-12，状态：`fetched`，最终地址：https://docs.bigmodel.cn/cn/coding-plan/latest-model.md。
 - 适用范围：智谱国内套餐、Claude Code endpoint 和 effort 映射，以及 512000 推荐客户端窗口。
 
+## 2026-12-26 旧记录逐项复核
+
+按量原厂、国际 Coding Plan 与共享规格分别核对。窗口和输出使用 K、M 简写时，注明当前采用的预算换算，不据此宣称精确整数。
+
+### zhipu-46v-review-20261226
+
+[官方原文](https://docs.bigmodel.cn/cn/guide/models/vlm/glm-4.6v.md)（`fetched`）。GLM-4.6V 的原厂型号说明、输入模态和窗口。未将型号页上限视为套餐限额。
+
+### zhipu-5v-review-20261226
+
+[官方原文](https://docs.bigmodel.cn/cn/guide/models/vlm/glm-5v-turbo.md)（`fetched`）。GLM-5V-TURBO 的原厂型号说明、输入模态和窗口。未将型号页上限视为套餐限额。
+
+### zhipu-cn-api-review-20261226
+
+[官方原文](https://docs.bigmodel.cn/cn/guide/develop/claude/introduction.md)（`fetched`）。智谱中国兼容 Anthropic 的接口与映射说明，不作为国际套餐授权证明。
+
+### zhipu-coding-review-20261226
+
+[官方原文](https://docs.z.ai/devpack/overview.md)（`fetched`）。国际 GLM Coding Plan 服务说明的支持范围，独立于国内按量 API。
+
+### zhipu-context-review-20261226
+
+[官方原文](https://docs.z.ai/devpack/faq.md)（`fetched`）。国际 GLM Coding Plan 的公开 FAQ，列明当期套餐支持模型。
+
+### zhipu-current-api-review-20261226
+
+[官方原文](https://docs.bigmodel.cn/api-reference/%E6%A8%A1%E5%9E%8B-api/%E5%AF%B9%E8%AF%9D%E8%A1%A5%E5%85%A8.md)（`fetched`）。智谱中国 Chat Completions 的精确模型名、最大输出与思考控制。Anthropic 协议的用法独立核验。
+
+### zhipu-embed-api-review-20261226
+
+[官方原文](https://docs.bigmodel.cn/api-reference/%E6%A8%A1%E5%9E%8B-api/%E6%96%87%E6%9C%AC%E5%B5%8C%E5%85%A5.md)（`fetched`）。文本嵌入 API 的精确 ID、单条与批次限制及可选向量维度。
+
+### zhipu-embedding-review-20261226
+
+[官方原文](https://docs.bigmodel.cn/cn/guide/models/embedding/embedding-3.md)（`fetched`）。Embedding-3 的 8K 窗口、单条文本与批次数量、默认维度和输入原价。
+
+### zhipu-glm-4-6-review-20261226
+
+[官方原文](https://docs.bigmodel.cn/cn/guide/models/text/glm-4.6.md)（`fetched`）。GLM-4.6 的原厂型号说明、输入模态和窗口。未将型号页上限视为套餐限额。
+
+### zhipu-glm-4-7-review-20261226
+
+[官方原文](https://docs.bigmodel.cn/cn/guide/models/text/glm-4.7.md)（`fetched`）。GLM-4.7 与 GLM-4.7-FlashX 的原厂型号说明、输入模态和窗口。未将型号页上限视为套餐限额。
+
+### zhipu-glm-5-review-20261226
+
+[官方原文](https://docs.bigmodel.cn/cn/guide/models/text/glm-5.md)（`fetched`）。GLM-5 的原厂型号说明、输入模态和窗口。未将型号页上限视为套餐限额。
+
+### zhipu-glm-5-1-review-20261226
+
+[官方原文](https://docs.bigmodel.cn/cn/guide/models/text/glm-5.1.md)（`fetched`）。GLM-5.1 的原厂型号说明、输入模态和窗口。未将型号页上限视为套餐限额。
+
+### zhipu-glm-5-2-review-20261226
+
+[官方原文](https://docs.bigmodel.cn/cn/guide/models/text/glm-5.2.md)（`fetched`）。GLM-5.2 的原厂型号说明、输入模态和窗口。未将型号页上限视为套餐限额。
+
+### zhipu-plan-review-20261226
+
+[官方原文](https://docs.z.ai/devpack/latest-model.md)（`fetched`）。国际 Coding Plan 的切换模型说明。未列出的旧档位仍需账户核验。
+
+### zhipu-price-review-20261226
+
+[官方原文](https://docs.bigmodel.cn/cn/guide/start/pricing.md)（`fetched`）。智谱中国按量价格及历史价表，包含输入长度、输出长度、缓存读和限时免费存储。历史价格不证明服务可用。
+
+### zhipu-turbo-review-20261226
+
+[官方原文](https://docs.bigmodel.cn/cn/guide/models/text/glm-5-turbo.md)（`fetched`）。GLM-5-TURBO 的原厂型号说明、输入模态和窗口。未将型号页上限视为套餐限额。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -305,12 +373,168 @@
       "checkedAt": "2026-12-12",
       "contentSha256": "f1818873b448add5a4907277e5eef43e647e5c939f69e6cdf0de55eecb0ea6d9",
       "resolvedUrl": "https://docs.bigmodel.cn/cn/coding-plan/latest-model.md"
+    },
+    {
+      "id": "zhipu-46v-review-20261226",
+      "url": "https://docs.bigmodel.cn/cn/guide/models/vlm/glm-4.6v.md",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/models/vlm/glm-4.6v.md",
+      "kind": "official-doc",
+      "scope": "GLM-4.6V 的原厂型号说明、输入模态和窗口。未将型号页上限视为套餐限额。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "b8c30cbe640b738688e0ced95f85d173e7fbc7b4fd1a40a8c59e22f2552ad4bc"
+    },
+    {
+      "id": "zhipu-5v-review-20261226",
+      "url": "https://docs.bigmodel.cn/cn/guide/models/vlm/glm-5v-turbo.md",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/models/vlm/glm-5v-turbo.md",
+      "kind": "official-doc",
+      "scope": "GLM-5V-TURBO 的原厂型号说明、输入模态和窗口。未将型号页上限视为套餐限额。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "4017de828926a98e8b998b0fcdae5818cd2e51b86b262923804876522865bfe4"
+    },
+    {
+      "id": "zhipu-cn-api-review-20261226",
+      "url": "https://docs.bigmodel.cn/cn/guide/develop/claude/introduction.md",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/develop/claude/introduction.md",
+      "kind": "official-doc",
+      "scope": "智谱中国兼容 Anthropic 的接口与映射说明，不作为国际套餐授权证明。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "5bbb149298f9d554513ce7b6b47eda9d0d262cd44a20806460016ca45fb18834"
+    },
+    {
+      "id": "zhipu-coding-review-20261226",
+      "url": "https://docs.z.ai/devpack/overview.md",
+      "resolvedUrl": "https://docs.z.ai/devpack/overview.md",
+      "kind": "official-doc",
+      "scope": "国际 GLM Coding Plan 服务说明的支持范围，独立于国内按量 API。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "18195ccda754633ab387283bf738013c3ef841ea1ff78054190747c191378dd3"
+    },
+    {
+      "id": "zhipu-context-review-20261226",
+      "url": "https://docs.z.ai/devpack/faq.md",
+      "resolvedUrl": "https://docs.z.ai/devpack/faq.md",
+      "kind": "official-doc",
+      "scope": "国际 GLM Coding Plan 的公开 FAQ，列明当期套餐支持模型。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "5f0ad34cc3ba47c493be31b4dc1c7e7fd851162ea90825e3d0d10ad823aa2570"
+    },
+    {
+      "id": "zhipu-current-api-review-20261226",
+      "url": "https://docs.bigmodel.cn/api-reference/%E6%A8%A1%E5%9E%8B-api/%E5%AF%B9%E8%AF%9D%E8%A1%A5%E5%85%A8.md",
+      "resolvedUrl": "https://docs.bigmodel.cn/api-reference/%E6%A8%A1%E5%9E%8B-api/%E5%AF%B9%E8%AF%9D%E8%A1%A5%E5%85%A8.md",
+      "kind": "official-doc",
+      "scope": "智谱中国 Chat Completions 的精确模型名、最大输出与思考控制。Anthropic 协议的用法独立核验。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "16be7a490329c3c48d5548647aab08f2179a2e64096ef73650fb9412cecff07c"
+    },
+    {
+      "id": "zhipu-embed-api-review-20261226",
+      "url": "https://docs.bigmodel.cn/api-reference/%E6%A8%A1%E5%9E%8B-api/%E6%96%87%E6%9C%AC%E5%B5%8C%E5%85%A5.md",
+      "resolvedUrl": "https://docs.bigmodel.cn/api-reference/%E6%A8%A1%E5%9E%8B-api/%E6%96%87%E6%9C%AC%E5%B5%8C%E5%85%A5.md",
+      "kind": "official-doc",
+      "scope": "文本嵌入 API 的精确 ID、单条与批次限制及可选向量维度。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "af2c4cdef4bb707388bf9154ccb5f37284babed0f326c72a0d2e6f5bfad9228a"
+    },
+    {
+      "id": "zhipu-embedding-review-20261226",
+      "url": "https://docs.bigmodel.cn/cn/guide/models/embedding/embedding-3.md",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/models/embedding/embedding-3.md",
+      "kind": "official-doc",
+      "scope": "Embedding-3 的 8K 窗口、单条文本与批次数量、默认维度和输入原价。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "c7843cdea3ff4abfc9695f1672813aefb85a51e95d99f47ba412dda092a72273"
+    },
+    {
+      "id": "zhipu-glm-4-6-review-20261226",
+      "url": "https://docs.bigmodel.cn/cn/guide/models/text/glm-4.6.md",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/models/text/glm-4.6.md",
+      "kind": "official-doc",
+      "scope": "GLM-4.6 的原厂型号说明、输入模态和窗口。未将型号页上限视为套餐限额。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "b6ae5f80da5bccd5a4b69ef5ba00ad48bb540605e836b0a5e6e4bd89ad39e4d0"
+    },
+    {
+      "id": "zhipu-glm-4-7-review-20261226",
+      "url": "https://docs.bigmodel.cn/cn/guide/models/text/glm-4.7.md",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/models/text/glm-4.7.md",
+      "kind": "official-doc",
+      "scope": "GLM-4.7 与 GLM-4.7-FlashX 的原厂型号说明、输入模态和窗口。未将型号页上限视为套餐限额。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "990e91daa0e3dcd493ffc7bea01d4cbabcdc716a63cb2aa3c482f54225a14387"
+    },
+    {
+      "id": "zhipu-glm-5-review-20261226",
+      "url": "https://docs.bigmodel.cn/cn/guide/models/text/glm-5.md",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/models/text/glm-5.md",
+      "kind": "official-doc",
+      "scope": "GLM-5 的原厂型号说明、输入模态和窗口。未将型号页上限视为套餐限额。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "83b8b46e305b534c13500303a0ce278f6fec3f6dc2412727b222c471ac5ee204"
+    },
+    {
+      "id": "zhipu-glm-5-1-review-20261226",
+      "url": "https://docs.bigmodel.cn/cn/guide/models/text/glm-5.1.md",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/models/text/glm-5.1.md",
+      "kind": "official-doc",
+      "scope": "GLM-5.1 的原厂型号说明、输入模态和窗口。未将型号页上限视为套餐限额。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "86581f11064b7eebce56507876b270bfeb0fa7dd4747bee66c1b5b8b25d2cf3e"
+    },
+    {
+      "id": "zhipu-glm-5-2-review-20261226",
+      "url": "https://docs.bigmodel.cn/cn/guide/models/text/glm-5.2.md",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/models/text/glm-5.2.md",
+      "kind": "official-doc",
+      "scope": "GLM-5.2 的原厂型号说明、输入模态和窗口。未将型号页上限视为套餐限额。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "4cc00ef3586af9543ed2d87b20e5c3e20d2f5a465ce0232eed04d050490447ca"
+    },
+    {
+      "id": "zhipu-plan-review-20261226",
+      "url": "https://docs.z.ai/devpack/latest-model.md",
+      "resolvedUrl": "https://docs.z.ai/devpack/latest-model.md",
+      "kind": "official-doc",
+      "scope": "国际 Coding Plan 的切换模型说明。未列出的旧档位仍需账户核验。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "381b55ebb90be3d125d292874b22ef63d4ab35124e81382b68579fb577d47c94"
+    },
+    {
+      "id": "zhipu-price-review-20261226",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
+      "kind": "official-doc",
+      "scope": "智谱中国按量价格及历史价表，包含输入长度、输出长度、缓存读和限时免费存储。历史价格不证明服务可用。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "8eec145238af85adadb9c8e6ce9c86dde89c5f069e16015818c3cfb51c2477f0"
+    },
+    {
+      "id": "zhipu-turbo-review-20261226",
+      "url": "https://docs.bigmodel.cn/cn/guide/models/text/glm-5-turbo.md",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/models/text/glm-5-turbo.md",
+      "kind": "official-doc",
+      "scope": "GLM-5-TURBO 的原厂型号说明、输入模态和窗口。未将型号页上限视为套餐限额。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "8a283efa4a7873c58bd4cd52a513b1b3a887fa84433a6390d1f719edaaa0d2b0"
     }
   ]
 }
 ```
 <!-- source-metadata:end -->
-
-## GLM-5.2 推理合同
-
-本轮分别读取中国与国际 Chat API 明文参考，双方均明确七个接受值与默认 max；none/minimal 跳过思考，low/medium 映射 high，xhigh 映射 max。已把旧 ignored 字段迁移为 Provider 可读取的 extra.reasoning。国际通用接口参考只能证明参数合同，不能代替 Coding Plan 账号权限或长上下文别名的调用验收。

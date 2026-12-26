@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`glm-4.7`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录于 2026-10-03 迁移。此次补证范围见下文，尚未实测账号。
+
+## 2026-12-26 字段复核
+
+**旧 Coding Plan** 旧 Coding Plan 当前套餐表与上下文 FAQ 都不列该型号。按量 API 的退役表未明确覆盖此套餐，窗口和输出保持未核。 [ali-coding-plan-review-20261226](../SOURCES.md#ali-coding-plan-review-20261226)、[ali-coding-plan-faq-review-20261226](../SOURCES.md#ali-coding-plan-faq-review-20261226)、[ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226)
+
+**Token Plan** 个人及团队 Token Plan 当前公开清单均未列出该 ID。按量 API 的下线日期未明确覆盖该套餐，保留历史预算，账号权限另核。 [ali-token-plan-personal-overview-review-20261226](../SOURCES.md#ali-token-plan-personal-overview-review-20261226)、[ali-token-plan-team-overview-review-20261226](../SOURCES.md#ali-token-plan-team-overview-review-20261226)、[ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226)
 
 ## 适用接入面
 
@@ -42,7 +48,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-4.7` | 202752 / 131072 | 套餐：未声明 / 未声明 | `modelName`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing), [bailian-glm-4-7-caps](../SOURCES.md#bailian-glm-4-7-caps), [bailian-coding-plan-tools](../SOURCES.md#bailian-coding-plan-tools), [bailian-function-calling](../SOURCES.md#bailian-function-calling) | partial | `6176023da60e0822986ef3dd927fad84d1d1e07eef6c9af3b98fb7a860616945` |
+| `glm-4.7` | 202752 / 131072 | 套餐：未声明 / 未声明 | `modelName`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[bailian-glm-4-7-caps](../SOURCES.md#bailian-glm-4-7-caps)、[bailian-coding-plan-tools](../SOURCES.md#bailian-coding-plan-tools)、[bailian-function-calling](../SOURCES.md#bailian-function-calling)、[ali-coding-plan-review-20261226](../SOURCES.md#ali-coding-plan-review-20261226)、[ali-coding-plan-faq-review-20261226](../SOURCES.md#ali-coding-plan-faq-review-20261226)、[ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226) | partial | `6176023da60e0822986ef3dd927fad84d1d1e07eef6c9af3b98fb7a860616945` |
 
 - 2026-10-05 工具调用核对：`capabilities` 增加 `tool_use`。百炼 glm-4.7 型号页模型能力表 Function Calling 支持；Coding Plan 概述的支持模型含 glm-4.7。百炼 Function Calling 指南注明调用 GLM 系列需在请求中传 tool_stream=true，否则不返回 tool_calls；套餐端点是否同样要求未核。依据：[bailian-glm-4-7-caps](../SOURCES.md#bailian-glm-4-7-caps)、[bailian-coding-plan-tools](../SOURCES.md#bailian-coding-plan-tools)、[bailian-function-calling](../SOURCES.md#bailian-function-calling)。本次只核对工具调用一项，其余标签仍是本仓产品标签，核验状态不变。
 
@@ -74,7 +80,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-4.7` | 200000 / 131072 | 套餐：未声明 / 未声明 | `modelName`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `edb6d1644b051d34288744e827e6cfce1fa61fa49f23844a64e8cd6decc41e23` |
+| `glm-4.7` | 200000 / 131072 | 套餐：未声明 / 未声明 | `modelName`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-token-plan-personal-overview-review-20261226](../SOURCES.md#ali-token-plan-personal-overview-review-20261226)、[ali-token-plan-team-overview-review-20261226](../SOURCES.md#ali-token-plan-team-overview-review-20261226)、[ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226) | partial | `edb6d1644b051d34288744e827e6cfce1fa61fa49f23844a64e8cd6decc41e23` |
 
 ## 下次更新核查
 
@@ -89,7 +95,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

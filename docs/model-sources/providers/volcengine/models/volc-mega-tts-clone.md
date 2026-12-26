@@ -3,12 +3,16 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`volc-mega-tts-clone`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
 - [compute/providers/volcengine.json](../access/providers--volcengine.md)
 - [compute/model-specs/volcengine.json](../access/model-specs--volcengine.md)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格和接入**  语音复刻 V3 需专用 /api/v3/tts/voice_clone 及音色资源。未找到与本地短名的正式映射，保留协议待验。 [ark-clone-v151](../SOURCES.md#ark-clone-v151)
 
 ## 字段级来源记录
 
@@ -39,7 +43,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `volc-mega-tts-clone` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `96105d9f0987cbf4bf3142571bd209611253422c1f7d737fd77321ca42de5e10` |
+| `volc-mega-tts-clone` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [ark-clone-v151](../SOURCES.md#ark-clone-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `96105d9f0987cbf4bf3142571bd209611253422c1f7d737fd77321ca42de5e10` |
 
 ### compute/model-specs/volcengine.json
 
@@ -66,7 +70,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `volc-mega-tts-clone` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `184791d990ba768f7f64bf9c93da592c712c35ee424f2cb99af70baf888134f3` |
+| `volc-mega-tts-clone` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [ark-clone-v151](../SOURCES.md#ark-clone-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `184791d990ba768f7f64bf9c93da592c712c35ee424f2cb99af70baf888134f3` |
 
 ## 下次更新核查
 
@@ -81,7 +85,7 @@
 {
   "formatVersion": 1,
   "supplier": "volcengine",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

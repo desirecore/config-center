@@ -13,9 +13,17 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/model-specs/baidu.json -->
-<!-- source-config-fingerprint: c10395683f30ac2d661e3e85e99ca2d46f72ff602639d1ff91e4ad5f7afb70e6 -->
+<!-- source-config-fingerprint: ac5b06ac896d85cb0fad7a6391c630ed9cca2f543895b80c95661f563c2603c2 -->
+
+## 2026-12-26 复核
+
+新型号仅使用国内型号精确匹配，避免国际、免费或预览后缀继承国内合同。已有旧接口的历史规格继续保留。
 
 ## 关联模型
+
+- [`ernie-5.1`](../models/ernie-5.1.md)
+- [`ernie-light-dt-1.0`](../models/ernie-light-dt-1.0.md)
+- [`ernie-5.5-flash-preview`](../models/ernie-5.5-flash-preview.md)
 
 - [`ernie-5.0-thinking-latest`](../models/ernie-5.0-thinking-latest.md)
 - [`ernie-5.0`](../models/ernie-5.0.md)
@@ -34,7 +42,7 @@
 {
   "formatVersion": 1,
   "supplier": "baidu",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

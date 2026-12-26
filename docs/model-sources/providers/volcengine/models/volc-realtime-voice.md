@@ -3,12 +3,16 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`volc-realtime-voice`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
 - [compute/providers/volcengine.json](../access/providers--volcengine.md)
 - [compute/model-specs/volcengine.json](../access/model-specs--volcengine.md)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格和接入**  豆包端到端语音要求独立 WebSocket 会话 /api/v3/realtime/dialogue，未证实本地短名可用或可走通用对话协议。 [ark-speech-v151](../SOURCES.md#ark-speech-v151)
 
 ## 字段级来源记录
 
@@ -40,7 +44,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `volc-realtime-voice` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `2846a78337f50bcd601ba07b7b4430f0c7fd2bb685f02686823cb368348f8b7e` |
+| `volc-realtime-voice` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [ark-speech-v151](../SOURCES.md#ark-speech-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `2846a78337f50bcd601ba07b7b4430f0c7fd2bb685f02686823cb368348f8b7e` |
 
 ### compute/model-specs/volcengine.json
 
@@ -68,7 +72,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `volc-realtime-voice` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `bff4fb32b24b366a2392efb5ad3e20b9cfcdb597617f153cae36e227ab770331` |
+| `volc-realtime-voice` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [ark-speech-v151](../SOURCES.md#ark-speech-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `bff4fb32b24b366a2392efb5ad3e20b9cfcdb597617f153cae36e227ab770331` |
 
 ## 下次更新核查
 
@@ -83,7 +87,7 @@
 {
   "formatVersion": 1,
   "supplier": "volcengine",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

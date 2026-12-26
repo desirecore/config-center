@@ -13,145 +13,109 @@
     "chat",
     "reasoning"
   ],
+  "tombstones": [
+    "ernie-x1.1",
+    "ernie-5.0-thinking-latest",
+    "ernie-5.0",
+    "ernie-4.5-turbo-128k",
+    "ernie-4.5-turbo-20260402",
+    "ernie-x1.1-preview",
+    "ernie-5.0-thinking-preview"
+  ],
   "models": [
     {
-      "modelName": "ernie-5.0-thinking-latest",
-      "displayName": "文心 ERNIE 5.0",
+      "modelName": "ernie-5.1",
+      "displayName": "文心 ERNIE 5.1",
       "serviceType": [
         "chat",
         "reasoning"
       ],
-      "description": "百度最新旗舰模型，支持深度推理、多模态和工具调用，119K输入/64K输出",
-      "contextWindow": 128000,
+      "description": "文心 ERNIE 5.1，支持文本生成、思考与函数调用",
+      "contextWindow": 131072,
       "maxOutputTokens": 65536,
       "capabilities": [
         "chat",
         "reasoning",
-        "vision",
-        "multimodal",
-        "tool_use"
+        "tool_use",
+        "long_context"
       ],
-      "inputPrice": 6,
-      "outputPrice": 24,
+      "inputPrice": 4,
+      "outputPrice": 18,
       "extra": {
         "pricingTiers": [
           {
             "maxInputTokens": 32768,
-            "inputPrice": 6,
-            "outputPrice": 24
+            "inputPrice": 4,
+            "outputPrice": 18
           },
           {
             "maxInputTokens": 131072,
-            "inputPrice": 10,
-            "outputPrice": 40
+            "inputPrice": 6,
+            "outputPrice": 22
           }
         ],
-        "thinkingMaxTokens": 60000
+        "pricingNotes": "千帆国内在线推理按量原价，人民币每百万 token。输入不超过 32K 时为 4/18 元，超过 32K 至 128K 时为 6/22 元。"
       }
     },
     {
-      "modelName": "ernie-5.0",
-      "displayName": "文心 ERNIE 5.0 非思考",
+      "modelName": "ernie-light-dt-1.0",
+      "displayName": "文心 ERNIE Light DT 1.0",
       "serviceType": [
-        "chat"
-      ],
-      "description": "百度 ERNIE 5.0 旗舰模型，128K 上下文，119K 最大输入，最大输出 65,536 token",
-      "contextWindow": 131072,
-      "maxOutputTokens": 65536,
-      "capabilities": [
         "chat",
-        "vision",
-        "multimodal",
-        "tool_use"
-      ],
-      "inputPrice": 6,
-      "outputPrice": 24,
-      "defaultTemperature": 0.95,
-      "defaultTopP": 0.7,
-      "extra": {
-        "pricingTiers": [
-          {
-            "maxInputTokens": 32768,
-            "inputPrice": 6,
-            "outputPrice": 24
-          },
-          {
-            "maxInputTokens": 131072,
-            "inputPrice": 10,
-            "outputPrice": 40
-          }
-        ]
-      }
-    },
-    {
-      "modelName": "ernie-4.5-turbo-128k",
-      "displayName": "文心 ERNIE 4.5 Turbo",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "百度高性价比长上下文模型，128K 窗口，最大输出 12,288 token",
-      "contextWindow": 131072,
-      "maxOutputTokens": 12288,
-      "capabilities": [
-        "chat",
-        "code",
-        "vision",
-        "long_context",
-        "fast"
-      ],
-      "inputPrice": 0.8,
-      "outputPrice": 3.2,
-      "defaultTemperature": 0.8,
-      "defaultTopP": 1,
-      "extra": {
-        "cacheHitPrice": 0.2
-      }
-    },
-    {
-      "modelName": "ernie-4.5-turbo-20260402",
-      "displayName": "文心 ERNIE 4.5 Turbo 20260402",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "百度 ERNIE 4.5 Turbo 20260402 快照，128K 上下文，最大输出 12,288 token",
-      "contextWindow": 131072,
-      "maxOutputTokens": 12288,
-      "capabilities": [
-        "chat",
-        "code",
-        "vision",
-        "long_context",
-        "fast"
-      ],
-      "inputPrice": 0.8,
-      "outputPrice": 3.2,
-      "defaultTemperature": 0.8,
-      "defaultTopP": 1,
-      "extra": {
-        "cacheHitPrice": 0.2
-      }
-    },
-    {
-      "modelName": "ernie-x1.1",
-      "displayName": "文心 ERNIE X1.1",
-      "serviceType": [
         "reasoning"
       ],
-      "description": "百度 ERNIE X1.1 深度思考模型，64K 上下文，最大输出 65,536 token",
-      "contextWindow": 65536,
-      "maxOutputTokens": 65536,
+      "description": "文心 ERNIE Light DT 1.0，支持文本生成、思考与函数调用",
+      "contextWindow": 1000000,
+      "maxOutputTokens": 131072,
       "capabilities": [
         "chat",
         "reasoning",
-        "deep_thinking",
-        "math",
-        "code",
-        "tool_use"
+        "tool_use",
+        "long_context"
       ],
-      "inputPrice": 1,
-      "outputPrice": 4,
+      "inputPrice": 8,
+      "outputPrice": 28,
       "extra": {
-        "thinkingMaxTokens": 65536
+        "cacheHitPrice": 0.8,
+        "pricingNotes": "千帆国内在线推理按量原价，人民币每百万 token。缓存命中每百万 token 为 0.8 元。"
+      }
+    },
+    {
+      "modelName": "ernie-5.5-flash-preview",
+      "displayName": "文心 ERNIE 5.5 Flash Preview",
+      "serviceType": [
+        "chat",
+        "reasoning"
+      ],
+      "description": "文心 ERNIE 5.5 Flash Preview，支持文本生成、思考与函数调用",
+      "contextWindow": 1000000,
+      "maxOutputTokens": 1000000,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "tool_use",
+        "long_context"
+      ],
+      "inputPrice": 2,
+      "outputPrice": 8,
+      "extra": {
+        "samplingParametersDeprecated": true,
+        "cacheHitPrice": 0.2,
+        "pricingTiers": [
+          {
+            "condition": "peak",
+            "inputPrice": 2,
+            "outputPrice": 8,
+            "cacheHitPrice": 0.2
+          },
+          {
+            "condition": "idle",
+            "inputPrice": 1,
+            "outputPrice": 4,
+            "cacheHitPrice": 0.1
+          }
+        ],
+        "pricingNotes": "千帆国内在线推理按量原价，人民币每百万 token。08:00 至 22:00 的输入、输出、缓存命中为 2/8/0.2 元，其余时段为 1/4/0.1 元。深度思考活动折扣依账单另计。"
       }
     }
   ]

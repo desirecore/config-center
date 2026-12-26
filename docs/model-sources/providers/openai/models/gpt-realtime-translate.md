@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`gpt-realtime-translate`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**原厂接入**　实时翻译专用协议，16000 窗口、2000 输出，按音频时长每分钟 0.034 美元。未实现相应适配器，仍禁止普通对话调用。 [o-gpt-realtime-translate-v151](../SOURCES.md#o-gpt-realtime-translate-v151) [o-pricing-v151](../SOURCES.md#o-pricing-v151)
 
 ## 适用接入面
 
@@ -43,7 +47,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-realtime-translate` | 16000 / 2000 | USD：未声明 / 未声明 | `modelName`→[openai-models](../SOURCES.md#openai-models) | [openai-models](../SOURCES.md#openai-models) | partial | `8509625abb490c7d5a8e62d116d878f319e49d4ef5b4cc57602c8df52d9ccb1a` |
+| `gpt-realtime-translate` | 16000 / 2000 | USD：未声明 / 未声明 | `modelName`→[o-gpt-realtime-translate-v151](../SOURCES.md#o-gpt-realtime-translate-v151)、`contextWindow`→[o-gpt-realtime-translate-v151](../SOURCES.md#o-gpt-realtime-translate-v151)、`maxOutputTokens`→[o-gpt-realtime-translate-v151](../SOURCES.md#o-gpt-realtime-translate-v151)、`extra.audioOutputPricePerMinute`→[o-gpt-realtime-translate-v151](../SOURCES.md#o-gpt-realtime-translate-v151) | [openai-models](../SOURCES.md#openai-models)、[o-gpt-realtime-translate-v151](../SOURCES.md#o-gpt-realtime-translate-v151)、[o-pricing-v151](../SOURCES.md#o-pricing-v151) | partial | `8509625abb490c7d5a8e62d116d878f319e49d4ef5b4cc57602c8df52d9ccb1a` |
 
 ## 下次更新核查
 
@@ -58,7 +62,7 @@
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

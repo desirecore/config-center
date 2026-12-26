@@ -418,7 +418,7 @@ describe('真实数据全量校验', () => {
     const gemini = google.specs.find((item) => item.id === 'gemini-3.1-flash-lite-image')
     assert.ok(gemini, 'model-specs/google.json 缺少 gemini-3.1-flash-lite-image')
     assert.deepEqual(gemini.match.exact, ['gemini-3.1-flash-lite-image'])
-    assert.equal(gemini.spec.contextWindow, 65536)
+    assert.equal(gemini.spec.contextWindow, undefined)
     assert.equal(gemini.spec.maxOutputTokens, 4096)
     assert.ok(gemini.spec.capabilities.includes('image_generation'))
     assert.ok(gemini.spec.capabilities.includes('image_editing'))
@@ -433,7 +433,7 @@ describe('真实数据全量校验', () => {
     assert.ok(grok, 'model-specs/xai.json 缺少 grok-4.5')
     assert.deepEqual(grok.match.exact, ['grok-4.5'])
     assert.equal(grok.spec.contextWindow, 500000)
-    assert.equal(grok.spec.maxOutputTokens, 450000)
+    assert.equal(grok.spec.maxOutputTokens, undefined)
     assert.equal(grok.spec.extra.thinkingOnly, true)
 
     const watermark = readFileSync(join(ROOT, '.sync-watermark'), 'utf8')
@@ -623,7 +623,7 @@ describe('真实数据全量校验', () => {
       const model = codex.models.find((item) => item.modelName === id)
       assert.ok(model, `Codex 订阅 Provider 缺少 ${id}`)
       assert.equal(model.source, 'preset')
-      assert.equal(model.extra.reasoning.defaultEffort, 'medium')
+      assert.equal(model.extra.reasoning.defaultEffort, id === 'gpt-6.1-sol' ? 'low' : 'medium')
     }
   })
 
@@ -643,7 +643,7 @@ describe('真实数据全量校验', () => {
     assert.deepEqual(gpt.routing.reasoning.supportedModes, ['auto', ...efforts])
     for (const provider of ['anthropic', 'anthropic-claude']) {
       const model = read('providers', provider).models.find((item) => item.modelName === 'claude-sonnet-5-5')
-      assert.equal(model.extra.reasoning.defaultEffort, 'high')
+      assert.equal(model.extra.reasoning.defaultEffort, provider === 'anthropic' ? 'high' : 'medium')
       assert.equal(model.extra.forcedToolChoiceUnsupported, true)
       assert.equal(model.extra.samplingParametersDeprecated, true)
       assert.equal(model.extra.thinkingOnly, undefined)

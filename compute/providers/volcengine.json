@@ -77,7 +77,7 @@
         "vision"
       ],
       "description": "火山方舟豆包 Seed 2.1 Pro，生产级 Coding、Agent 与多模态旗舰模型",
-      "contextWindow": 256000,
+      "contextWindow": 262144,
       "maxOutputTokens": 262144,
       "capabilities": [
         "chat",
@@ -111,7 +111,7 @@
         "vision"
       ],
       "description": "火山方舟豆包 Seed 2.1 Turbo，高吞吐低成本生产模型，适合规模化 Agent 和 Coding 调用",
-      "contextWindow": 256000,
+      "contextWindow": 262144,
       "maxOutputTokens": 262144,
       "capabilities": [
         "chat",

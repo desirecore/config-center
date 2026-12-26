@@ -17,6 +17,22 @@
 
 状态 `partial` 仅表示列出的字段已核实；不能推断整条配置、价格、账号权限或真实模型调用都已验收。`pending` 没有已核字段；`historical` 只作历史兼容参考。路由 tier/priority、产品标签和默认选择属于本仓策略，不伪装成官网数据。
 
+## 2026-12-26 批次 151 的逐项复核
+
+本节链接在 2026-12-26 读取，成功项记录官方 HTML、Markdown 或文本的原始响应正文摘要。早期页面壳和失败记录保留。 未执行付费调用。
+
+### kwai-code-v151
+
+[官方入口](https://www.streamlake.com/document/WANQING/mmbwl465t71egh812sq) · `fetched`。国内万擎 OpenCode 指南，区分套餐 /api/gateway/coding/v1 和按量 /api/gateway/v1/endpoints。
+
+### kwai-open-v151
+
+[官方入口](https://www.streamlake.com/document/WANQING/mmaj4mk45nity5j3k3p) · `fetched`。国内万擎 OpenClaw 接入步骤和套餐端点。示例型号不等于完整套餐清单。
+
+### kwai-plan-v151
+
+[官方入口](https://www.streamlake.com/marketing/coding-plan) · `unreadable`。国内 Coding Plan 活动页本次返回 HTTP 404。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -33,6 +49,35 @@
       "checkedAt": "2026-10-03",
       "contentSha256": "8775665035fa5f6f4edfae825828e6e75d715e3705dac7de37583e35b2d04b23",
       "resolvedUrl": "https://www.streamlake.ai/document/DOC/mg6k6nlp8j6qxicx4c9"
+    },
+    {
+      "id": "kwai-code-v151",
+      "url": "https://www.streamlake.com/document/WANQING/mmbwl465t71egh812sq",
+      "resolvedUrl": "https://www.streamlake.com/document/WANQING/mmbwl465t71egh812sq",
+      "kind": "official-doc",
+      "scope": "国内万擎 OpenCode 指南，区分套餐 /api/gateway/coding/v1 和按量 /api/gateway/v1/endpoints。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "ffc54435a3e0d4e2fe80bcf5e34a6e6082796d516ee1e42327d04f327e99a92e"
+    },
+    {
+      "id": "kwai-open-v151",
+      "url": "https://www.streamlake.com/document/WANQING/mmaj4mk45nity5j3k3p",
+      "resolvedUrl": "https://www.streamlake.com/document/WANQING/mmaj4mk45nity5j3k3p",
+      "kind": "official-doc",
+      "scope": "国内万擎 OpenClaw 接入步骤和套餐端点。示例型号不等于完整套餐清单。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "ea96c0c200581fe8ee6cbafd8f33f2ecb304d95c4aef4b0b4e11caccd6fa43b2"
+    },
+    {
+      "id": "kwai-plan-v151",
+      "url": "https://www.streamlake.com/marketing/coding-plan",
+      "resolvedUrl": "https://www.streamlake.com/marketing/coding-plan",
+      "kind": "official-doc",
+      "scope": "国内 Coding Plan 活动页本次返回 HTTP 404。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "unreadable"
     }
   ]
 }

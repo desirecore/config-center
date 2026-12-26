@@ -308,6 +308,74 @@ Carbon 与 Hydrogen 的上下文是统一 1048576（输入、思考与输出共�
 
 本次对 Carbon、Hydrogen、Neon 登记未来变更，未提前改价。缓存表包含 Helium，但新规段未逐项枚举模型 ID，Helium 单独确认。具体路由、实际账单及客户端是否支持退出选项待验。
 
+## 批次 151 字段核查
+
+2026-12-26 读取下列官方资料。记录各模型的独立上限、计费单位和接入范围。只有单模型记录中列出的字段获得对应证明，本次未做账号调用。
+
+### g-gemini-3-1-flash-image-v151
+
+[官方入口](https://aistudio.google.com/docs/models/gemini-3.1-flash-image.md) · `fetched`。gemini-3.1-flash-image 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### g-gemini-3-1-flash-lite-image-v151
+
+[官方入口](https://aistudio.google.com/docs/models/gemini-3.1-flash-lite-image.md) · `fetched`。gemini-3.1-flash-lite-image 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### g-gemini-3-1-flash-lite-preview-v151
+
+[官方入口](https://aistudio.google.com/docs/models/gemini-3.1-flash-lite-preview.md) · `fetched`。gemini-3.1-flash-lite-preview 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### g-deprecations-v151
+
+[官方入口](https://aistudio.google.com/docs/deprecations.md) · `fetched`。Google Developer API 退役公告及 Flash-Lite 正式版、预览版的独立日期。
+
+### g-change-v151
+
+[官方入口](https://aistudio.google.com/docs/changelog.md) · `fetched`。Gemini 3.5 Transcribe Live 的发布、语音编辑和后续版本。新旧 ID 的服务限额分别核对。
+
+### g-gemini-3-5-transcribe-live-v151
+
+[官方入口](https://aistudio.google.com/docs/models/gemini-3.5-transcribe-live.md) → [实际地址](https://aistudio.google.com/docs/models/gemini-transcribe-live-1.md) · `fetched`。旧 URL 转到 Gemini Transcribe Live 1，只确认跳转，不将后继型号限额反写旧版。
+
+### g-gemini-3-5-transcribe-v151
+
+[官方入口](https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md) · `fetched`。gemini-3.5-transcribe 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### g-gemini-3-8-flash-lite-tts-v151
+
+[官方入口](https://aistudio.google.com/docs/models/gemini-3.8-flash-lite-tts.md) · `fetched`。gemini-3.8-flash-lite-tts 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### g-gemini-3-8-live-extended-thinking-v151
+
+[官方入口](https://aistudio.google.com/docs/models/gemini-3.8-live-extended-thinking.md) · `fetched`。gemini-3.8-live-extended-thinking 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### g-gemini-3-8-live-v151
+
+[官方入口](https://aistudio.google.com/docs/models/gemini-3.8-live.md) · `fetched`。gemini-3.8-live 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### g-embedding-v151
+
+[官方入口](https://aistudio.google.com/docs/embeddings.md) · `fetched`。Gemini Developer API 的 embedContent 入口和模型示例，不能证明区域预测接口可在此运行。
+
+### g-vertex-v151
+
+[官方入口](https://docs.cloud.google.com/gemini/platform/models/embeddings/get-text-embeddings) · `fetched`。Google Cloud 区域模型预测接口及 text-embedding-005 的 2048 token 输入与最高 768 维。
+
+### g-vertexlife-v151
+
+[官方入口](https://docs.cloud.google.com/gemini/platform/models/model-versions) · `fetched`。Google Cloud 模型退役日历，与 Gemini Developer API 单独判断。
+
+### g-31lite-v151
+
+[官方入口](https://aistudio.google.com/docs/models/gemini-3.1-flash-lite.md) · `fetched`。gemini-3.1-flash-lite 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### g-31think-v151
+
+[官方入口](https://aistudio.google.com/docs/thinking.md?generate-content=true) · `fetched`。Google GenerateContent 的显式思考参数、Flash-Lite 正式版与图像版档位。
+
+### g-31pro-v151
+
+[官方入口](https://aistudio.google.com/docs/models/gemini-3.1-pro-preview.md) · `fetched`。gemini-3.1-pro-preview 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -864,6 +932,166 @@ Carbon 与 Hydrogen 的上下文是统一 1048576（输入、思考与输出共�
       "checkedAt": "2026-12-26",
       "contentSha256": "8cbed79fa0a91b30ddc60b8d30f0be1661a29a6290326c5af6a56ccb51b0859a",
       "resolvedUrl": "https://aistudio.google.com/docs/caching.md"
+    },
+    {
+      "id": "g-gemini-3-1-flash-image-v151",
+      "url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-image.md",
+      "kind": "official-doc",
+      "scope": "gemini-3.1-flash-image 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-3.1-flash-image.md",
+      "contentSha256": "67c4f0dcbe63a897f43abbbc50edb05653b00e55fa9baeac36ebbaa69a186a6b"
+    },
+    {
+      "id": "g-gemini-3-1-flash-lite-image-v151",
+      "url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite-image.md",
+      "kind": "official-doc",
+      "scope": "gemini-3.1-flash-lite-image 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite-image.md",
+      "contentSha256": "6882c8f412aaa153e5b45c511779f1c3b2c6a0bff0007f57c826c14687647c82"
+    },
+    {
+      "id": "g-gemini-3-1-flash-lite-preview-v151",
+      "url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite-preview.md",
+      "kind": "official-doc",
+      "scope": "gemini-3.1-flash-lite-preview 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite-preview.md",
+      "contentSha256": "e5d57111e4f7a8b01993f2f14709a4ad529238e0caaed5a2603e71f1cd88a078"
+    },
+    {
+      "id": "g-deprecations-v151",
+      "url": "https://aistudio.google.com/docs/deprecations.md",
+      "kind": "official-doc",
+      "scope": "Google Developer API 退役公告及 Flash-Lite 正式版、预览版的独立日期。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://aistudio.google.com/docs/deprecations.md",
+      "contentSha256": "0732d1dec76fa5ab8d81f130d71249c8fe61ac6932c09becc1700a19944f1d17"
+    },
+    {
+      "id": "g-change-v151",
+      "url": "https://aistudio.google.com/docs/changelog.md",
+      "kind": "official-doc",
+      "scope": "Gemini 3.5 Transcribe Live 的发布、语音编辑和后续版本。新旧 ID 的服务限额分别核对。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://aistudio.google.com/docs/changelog.md",
+      "contentSha256": "5c9741ca240d1b8fac160afef57e94edf4342760cbb11f14fd23e26d283d7d6c"
+    },
+    {
+      "id": "g-gemini-3-5-transcribe-live-v151",
+      "url": "https://aistudio.google.com/docs/models/gemini-3.5-transcribe-live.md",
+      "kind": "official-doc",
+      "scope": "旧 URL 转到 Gemini Transcribe Live 1，只确认跳转，不将后继型号限额反写旧版。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-transcribe-live-1.md",
+      "contentSha256": "142f63bbbe865b66ed5844de2a17c0154e01676b40d4f5111a9878c4a70f8ad9"
+    },
+    {
+      "id": "g-gemini-3-5-transcribe-v151",
+      "url": "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md",
+      "kind": "official-doc",
+      "scope": "gemini-3.5-transcribe 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-3.5-transcribe.md",
+      "contentSha256": "c9a2029be2741d6d0f24619e2721e29ae3516e4e584eeb907de238cf8e73777f"
+    },
+    {
+      "id": "g-gemini-3-8-flash-lite-tts-v151",
+      "url": "https://aistudio.google.com/docs/models/gemini-3.8-flash-lite-tts.md",
+      "kind": "official-doc",
+      "scope": "gemini-3.8-flash-lite-tts 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-3.8-flash-lite-tts.md",
+      "contentSha256": "852f48288d8e41468be5544e7cbf3dc7594e449925b94534a407e3a13cfc29ac"
+    },
+    {
+      "id": "g-gemini-3-8-live-extended-thinking-v151",
+      "url": "https://aistudio.google.com/docs/models/gemini-3.8-live-extended-thinking.md",
+      "kind": "official-doc",
+      "scope": "gemini-3.8-live-extended-thinking 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-3.8-live-extended-thinking.md",
+      "contentSha256": "5e9f28287672eb5f95f7fccfa30392d5cf32561567d4a2d3cee110a07dc6e02a"
+    },
+    {
+      "id": "g-gemini-3-8-live-v151",
+      "url": "https://aistudio.google.com/docs/models/gemini-3.8-live.md",
+      "kind": "official-doc",
+      "scope": "gemini-3.8-live 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-3.8-live.md",
+      "contentSha256": "aab207184e071a98d51e4358cc1f1a88619d3e2a4b4c848d2ffe2c67278f95f1"
+    },
+    {
+      "id": "g-embedding-v151",
+      "url": "https://aistudio.google.com/docs/embeddings.md",
+      "kind": "official-doc",
+      "scope": "Gemini Developer API 的 embedContent 入口和模型示例，不能证明区域预测接口可在此运行。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://aistudio.google.com/docs/embeddings.md",
+      "contentSha256": "1d393831382860b846959c7205b348aee524162c7cf4634ed178093b11e89774"
+    },
+    {
+      "id": "g-vertex-v151",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/embeddings/get-text-embeddings",
+      "kind": "official-doc",
+      "scope": "Google Cloud 区域模型预测接口及 text-embedding-005 的 2048 token 输入与最高 768 维。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.cloud.google.com/gemini/platform/models/embeddings/get-text-embeddings",
+      "contentSha256": "15548300b62b23146acce8546da32f8abdfe8b49550ff8ed591307e3b2834d8f"
+    },
+    {
+      "id": "g-vertexlife-v151",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+      "kind": "official-doc",
+      "scope": "Google Cloud 模型退役日历，与 Gemini Developer API 单独判断。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+      "contentSha256": "024b7658cbae4255f0cc0f9a23bbd81f294ef79c4cc4ffea7e4698656adaf873"
+    },
+    {
+      "id": "g-31lite-v151",
+      "url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite.md",
+      "kind": "official-doc",
+      "scope": "gemini-3.1-flash-lite 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite.md",
+      "contentSha256": "bd27d4b5c3ef6b0d8e38e3d160acaf2fc71b38e3dded79fb62845223637b3d20"
+    },
+    {
+      "id": "g-31think-v151",
+      "url": "https://aistudio.google.com/docs/thinking.md?generate-content=true",
+      "kind": "official-doc",
+      "scope": "Google GenerateContent 的显式思考参数、Flash-Lite 正式版与图像版档位。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://aistudio.google.com/docs/thinking.md?generate-content=true",
+      "contentSha256": "ede535d7351d9e834fabae015b22ed7f2e3cf562fc0b5242d6db256f5a3f835f"
+    },
+    {
+      "id": "g-31pro-v151",
+      "url": "https://aistudio.google.com/docs/models/gemini-3.1-pro-preview.md",
+      "kind": "official-doc",
+      "scope": "gemini-3.1-pro-preview 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-3.1-pro-preview.md",
+      "contentSha256": "2244930167bf4ecd243bd149427942fa43b8280604cdf35d278172720884e301"
     }
   ]
 }

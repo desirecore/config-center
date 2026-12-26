@@ -378,6 +378,58 @@ Qwen3.7 Max 官网给出 1000000 上下文、131072 最大输出和北京 12/36 
 
 [官方文档](https://help.aliyun.com/zh/model-studio/happyhorse-1-1-r2v)。happyhorse-1.1-r2v 型号页。参考生视频模型。北京按量 480P、720P、1080P 每秒分别为 0.45、0.9、1.2 元，套餐另计。
 
+## 2026-12-26 旧记录逐项复核
+
+按量下线和套餐授权按各自公告处理。开源模型只核对官方模型卡与本仓精确匹配名，不以族名补写输出预算。
+
+### ali-coding-plan-review-20261226
+
+[官方原文](https://help.aliyun.com/zh/model-studio/coding-plan.md)（`fetched`）。旧 Coding Plan 当前支持清单，包括精确版本要求。历史用户的账户权限单独核验。
+
+### ali-coding-plan-faq-review-20261226
+
+[官方原文](https://help.aliyun.com/zh/model-studio/coding-plan-faq.md)（`fetched`）。旧 Coding Plan 各型号上下文与思维链表，未列型号不推定限制。
+
+### ali-faq-review-20261226
+
+[官方原文](https://help.aliyun.com/zh/simple-application-server/use-cases/openclaw-faq.md)（`fetched`）。阿里云轻量应用服务器 OpenClaw 部署指南的 Coding Plan 配置示例，只能作为历史接入线索。
+
+### ali-model-235-review-20261226
+
+[官方原文](https://huggingface.co/Qwen/Qwen3-235B-A22B-Instruct-2507/raw/main/README.md)（`fetched`）。Qwen 官方 235B-A22B-Instruct-2507 模型卡，精确仓库名与原生上下文。可选扩展上下文不作为默认值。
+
+### ali-model-480-review-20261226
+
+[官方原文](https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct/raw/main/README.md)（`fetched`）。Qwen 官方 Coder-480B-A35B-Instruct 模型卡，精确仓库名与原生上下文。示例输出参数不作为上限。
+
+### ali-model-depreciation-review-20261226
+
+[官方原文](https://help.aliyun.com/zh/model-studio/model-depreciation.md)（`fetched`）。中国区模型下线机制、按量 API 历史退役日期和别名转发范围。仅明确覆盖套餐的公告可用于判定套餐停服。
+
+### ali-model-pricing-review-20261226
+
+[官方原文](https://help.aliyun.com/zh/model-studio/model-pricing.md)（`fetched`）。百炼在线按量价表与支持型号。未列明的型号不据此推定停服或免费。
+
+### ali-newly-released-models-review-20261226
+
+[官方原文](https://help.aliyun.com/zh/model-studio/newly-released-models.md)（`fetched`）。百炼历史上架记录，区分完整版本名、仓库短名和模型家族。未确认任何旧套餐的当前可用性。
+
+### ali-qwen-coder-review-20261226
+
+[官方原文](https://help.aliyun.com/zh/model-studio/qwen-coder.md)（`fetched`）。百炼代码能力说明。系列介绍不证明 OpenRouter 免费路由的具体身份和额度。
+
+### ali-qwen3-8-max-prime-review-20261226
+
+[官方原文](https://help.aliyun.com/zh/model-studio/qwen3-8-max-prime.md)（`shell`）。直访候选型号页取得通用页面壳，缺少正文。
+
+### ali-token-plan-personal-overview-review-20261226
+
+[官方原文](https://help.aliyun.com/zh/model-studio/token-plan-personal-overview.md)（`fetched`）。百炼个人 Token Plan 套餐当前支持清单。
+
+### ali-token-plan-team-overview-review-20261226
+
+[官方原文](https://help.aliyun.com/zh/model-studio/token-plan-team-overview.md)（`fetched`）。百炼团队 Token Plan 套餐当前支持清单。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1174,6 +1226,126 @@ Qwen3.7 Max 官网给出 1000000 上下文、131072 最大输出和北京 12/36 
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "99997fcecaaaa1b6e8919983a896650aabf69603a4644866e9742511af625867"
+    },
+    {
+      "id": "ali-coding-plan-review-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/coding-plan.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/coding-plan.md",
+      "kind": "official-doc",
+      "scope": "旧 Coding Plan 当前支持清单，包括精确版本要求。历史用户的账户权限单独核验。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "2ba4ca9acc95806c88cb730f9e1b18b9e65396dab0b593b6ce08f7c440ca65ae"
+    },
+    {
+      "id": "ali-coding-plan-faq-review-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/coding-plan-faq.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/coding-plan-faq.md",
+      "kind": "official-doc",
+      "scope": "旧 Coding Plan 各型号上下文与思维链表，未列型号不推定限制。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "75994a69f207f00beaf1e5350ffb5b2974567a65eaa423a12209d0486d308c36"
+    },
+    {
+      "id": "ali-faq-review-20261226",
+      "url": "https://help.aliyun.com/zh/simple-application-server/use-cases/openclaw-faq.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/simple-application-server/use-cases/openclaw-faq.md",
+      "kind": "official-doc",
+      "scope": "阿里云轻量应用服务器 OpenClaw 部署指南的 Coding Plan 配置示例，只能作为历史接入线索。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "43e86ce2355829c61960e29f2adf6d2f9e65fc220a91c9a19f790208206df1be"
+    },
+    {
+      "id": "ali-model-235-review-20261226",
+      "url": "https://huggingface.co/Qwen/Qwen3-235B-A22B-Instruct-2507/raw/main/README.md",
+      "resolvedUrl": "https://huggingface.co/Qwen/Qwen3-235B-A22B-Instruct-2507/raw/main/README.md",
+      "kind": "official-repository",
+      "scope": "Qwen 官方 235B-A22B-Instruct-2507 模型卡，精确仓库名与原生上下文。可选扩展上下文不作为默认值。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "af233f6e013228859d81a2088521781d4e6a06c5960ab3b7ceee6466f550b5f6"
+    },
+    {
+      "id": "ali-model-480-review-20261226",
+      "url": "https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct/raw/main/README.md",
+      "resolvedUrl": "https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct/raw/main/README.md",
+      "kind": "official-repository",
+      "scope": "Qwen 官方 Coder-480B-A35B-Instruct 模型卡，精确仓库名与原生上下文。示例输出参数不作为上限。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "435afee9137a46ceb1e510fb8d2cef921d69ca1f5f7d5a1d9252ba22ebe21149"
+    },
+    {
+      "id": "ali-model-depreciation-review-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/model-depreciation.md",
+      "kind": "official-doc",
+      "scope": "中国区模型下线机制、按量 API 历史退役日期和别名转发范围。仅明确覆盖套餐的公告可用于判定套餐停服。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "83ff7e92515a272329c545548c3fa627b7ecafcaaf6ba5843c27d45b8bf4b572"
+    },
+    {
+      "id": "ali-model-pricing-review-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/model-pricing.md",
+      "kind": "official-doc",
+      "scope": "百炼在线按量价表与支持型号。未列明的型号不据此推定停服或免费。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "b091f6280b61a468b3f69e2f7e9cdbfa215dc4a01b51395e5c51c6c48c20d7a7"
+    },
+    {
+      "id": "ali-newly-released-models-review-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/newly-released-models.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/newly-released-models.md",
+      "kind": "official-doc",
+      "scope": "百炼历史上架记录，区分完整版本名、仓库短名和模型家族。未确认任何旧套餐的当前可用性。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "cfd825c4d7ec67adfa0148b2f7087726023f22f6b96c5b6e85061bc44ab58c47"
+    },
+    {
+      "id": "ali-qwen-coder-review-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-coder.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen-coder.md",
+      "kind": "official-doc",
+      "scope": "百炼代码能力说明。系列介绍不证明 OpenRouter 免费路由的具体身份和额度。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "e3b29b1e220835f1e22b473a4221ce8e984df6faa8c3162c36b929ad0cec7c93"
+    },
+    {
+      "id": "ali-qwen3-8-max-prime-review-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-8-max-prime.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen3-8-max-prime.md",
+      "kind": "official-doc",
+      "scope": "直访候选型号页取得通用页面壳，缺少正文。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "shell",
+      "contentSha256": "4a8b564cf7dadf4e795ee6759f8636ab86bc0f7d78fd96dbaa19bf983be86bf2"
+    },
+    {
+      "id": "ali-token-plan-personal-overview-review-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview.md",
+      "kind": "official-doc",
+      "scope": "百炼个人 Token Plan 套餐当前支持清单。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "287568eeefd6581d6cf20004139b6b0712495e5357cea208aa6c911aa82c1d01"
+    },
+    {
+      "id": "ali-token-plan-team-overview-review-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-team-overview.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/token-plan-team-overview.md",
+      "kind": "official-doc",
+      "scope": "百炼团队 Token Plan 套餐当前支持清单。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "d8744c7a892f45bc068c2cc6a5429251e5aa650d572dd59548696898e11d80d4"
     }
   ]
 }

@@ -5,9 +5,17 @@
 - 精确模型 ID：`ernie-4.5-turbo-20260402`。
 - 核验日期：2026-10-03；本轮重新读取官网，逐接入面只确认下表列出的字段；其余仍待核实。
 
+## 2026-12-26 字段复核
+
+**按量接口** 国内按量 API 已于 2026-10-29 退役。移出该入口预设并加入 tombstones，历史报价保留在原记录中。 [bd-retire-review-20261226](../SOURCES.md#bd-retire-review-20261226)、[bd-catalog-review-20261226](../SOURCES.md#bd-catalog-review-20261226)
+
+**共享规格** 千帆按量接口于 2026-10-29 退役。Coding Plan 仍有存量条目，不在共享层禁止调用。 [bd-retire-review-20261226](../SOURCES.md#bd-retire-review-20261226)
+
+**订阅接入** 国内按量下线不直接证明 Coding Plan 的存量权限。套餐名单未列此快照，保留原 ID，取消可用性暗示。 [bd-plan-review-20261226](../SOURCES.md#bd-plan-review-20261226)、[bd-stop-plan-review-20261226](../SOURCES.md#bd-stop-plan-review-20261226)、[bd-retire-review-20261226](../SOURCES.md#bd-retire-review-20261226)
+
 ## 适用接入面
 
-- [compute/providers/baidu.json](../access/providers--baidu.md)
+- 历史按量接入 [compute/providers/baidu.json](../access/providers--baidu.md)
 - [compute/coding-plans/baidu-coding.json](../access/coding-plans--baidu-coding.md)
 - [compute/model-specs/baidu.json](../access/model-specs--baidu.md)
 
@@ -15,13 +23,13 @@
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
-### compute/providers/baidu.json
+### 历史记录 compute/providers/baidu.json
 
 [查看配置](../../../../../compute/providers/baidu.json) · [接入面说明](../access/providers--baidu.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+退役前配置详情（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/baidu.json","id":"ernie-4.5-turbo-20260402"} -->
+<!-- historical-source-details: {"config":"compute/providers/baidu.json","id":"ernie-4.5-turbo-20260402"} -->
 ```json
 {
   "contextWindow": 131072,
@@ -43,9 +51,9 @@
   "extra.cacheHitPrice": 0.2
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/baidu.json -->
+<!-- historical-source-config: compute/providers/baidu.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -68,7 +76,8 @@
     "code",
     "fast"
   ],
-  "description": "百度 ERNIE 4.5 Turbo（千帆 Coding Plan 渠道）；套餐当前不支持图像理解"
+  "description": "文心 ERNIE 4.5 Turbo，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
+  "displayName": "文心 ERNIE 4.5 Turbo"
 }
 ```
 <!-- source-details:end -->
@@ -77,7 +86,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `ernie-4.5-turbo-20260402` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[baidu-plan](../SOURCES.md#baidu-plan)、`description`→[baidu-plan](../SOURCES.md#baidu-plan) | [baidu-plan](../SOURCES.md#baidu-plan) | partial | `337c98aa957e3d321a455737fceb12bf03e6ed75e31b777c6b6c309323c7dcfa` |
+| `ernie-4.5-turbo-20260402` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[baidu-plan](../SOURCES.md#baidu-plan)、`description`→[baidu-plan](../SOURCES.md#baidu-plan) | [baidu-plan](../SOURCES.md#baidu-plan)、[bd-plan-review-20261226](../SOURCES.md#bd-plan-review-20261226)、[bd-stop-plan-review-20261226](../SOURCES.md#bd-stop-plan-review-20261226)、[bd-retire-review-20261226](../SOURCES.md#bd-retire-review-20261226) | partial | `88bd25de4a2362c269c9ea027880af7b7bcf19b7e9cfba8ef9cf83994cf79911` |
 
 ### compute/model-specs/baidu.json
 
@@ -109,7 +118,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `ernie-4.5-turbo-20260402` | 131072 / 12288 | 非计价主数据 | `id`→[baidu-plan](../SOURCES.md#baidu-plan) | [baidu-plan](../SOURCES.md#baidu-plan) | partial | `41652e73e47acc3553d0214becda9e5522a520c966591ecbcfa7bfab29c9d16c` |
+| `ernie-4.5-turbo-20260402` | 131072 / 12288 | 非计价主数据 | `id`→[bd-retire-review-20261226](../SOURCES.md#bd-retire-review-20261226) | [baidu-plan](../SOURCES.md#baidu-plan)、[bd-retire-review-20261226](../SOURCES.md#bd-retire-review-20261226) | partial | `41652e73e47acc3553d0214becda9e5522a520c966591ecbcfa7bfab29c9d16c` |
 
 ## 下次更新核查
 
@@ -124,7 +133,7 @@
 {
   "formatVersion": 1,
   "supplier": "baidu",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

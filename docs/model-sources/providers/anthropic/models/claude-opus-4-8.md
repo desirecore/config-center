@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`claude-opus-4-8`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**共享规格**　原厂 1M 窗口、128K 输出按十进制取 1000000 和 128000。支持自适应思考，非默认采样参数会引发 400。 [a-opus-4-8-v151](../SOURCES.md#a-opus-4-8-v151) [a-retire-archive-v151](../SOURCES.md#a-retire-archive-v151)
 
 ## 适用接入面
 
@@ -46,7 +50,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `claude-opus-4-8` | 1000000 / 128000 | 非计价主数据 | 待核实 | [claude-models](../SOURCES.md#claude-models) | pending | `0d19e7ebc61e6500c8c04ba320a4b21d1b68e9a9c6313d5bfbdb11115c83ff2e` |
+| `claude-opus-4-8` | 1000000 / 128000 | 非计价主数据 | `id`→[a-opus-4-8-v151](../SOURCES.md#a-opus-4-8-v151)、`spec.contextWindow`→[a-opus-4-8-v151](../SOURCES.md#a-opus-4-8-v151)、`spec.maxOutputTokens`→[a-opus-4-8-v151](../SOURCES.md#a-opus-4-8-v151)、`spec.supportsReasoning`→[a-opus-4-8-v151](../SOURCES.md#a-opus-4-8-v151)、`spec.extra.adaptiveThinking`→[a-opus-4-8-v151](../SOURCES.md#a-opus-4-8-v151)、`spec.extra.samplingParametersDeprecated`→[a-retire-archive-v151](../SOURCES.md#a-retire-archive-v151) | [claude-models](../SOURCES.md#claude-models)、[a-opus-4-8-v151](../SOURCES.md#a-opus-4-8-v151)、[a-retire-archive-v151](../SOURCES.md#a-retire-archive-v151) | partial | `0d19e7ebc61e6500c8c04ba320a4b21d1b68e9a9c6313d5bfbdb11115c83ff2e` |
 
 ## 下次更新核查
 
@@ -61,7 +65,7 @@
 {
   "formatVersion": 1,
   "supplier": "anthropic",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -134,6 +134,54 @@
 
 方舟实时同传要求 WebSocket 和会话事件。实际模型标识以申请开通结果为准。网页读取器仅显示页头，直接获取官方 HTML 后成功提取正文。
 
+## 2026-12-26 批次 151 的逐项复核
+
+本节链接在 2026-12-26 读取，成功项记录官方 HTML、Markdown 或文本的原始响应正文摘要。早期页面壳和失败记录保留。 未执行付费调用。
+
+### ark-table-v151
+
+[官方入口](https://docs.volcengine.com/docs/zh/ark/model-list.md) · `fetched`。方舟按量模型列表正文。核对 260628 的 Seed 2.1 Pro 与 Turbo，Seedance 2.0 三个日期 ID 和有效输出规格。
+
+### ark-chat-v151
+
+[官方入口](https://docs.volcengine.com/docs/zh/ark/chat-api.md) · `fetched`。Chat Completions 参数说明。方舟文档明确 256K 对应 262144、128K 对应 131072。按量快照与套餐分别核对。
+
+### ark-cp-v151
+
+[官方入口](https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-plan-overview.md) · `fetched`。方舟 Coding Plan 个人版专属短名、公开窗口与输出限制。说明原厂限制和实际路由差异。
+
+### ark-eosmd-v151
+
+[官方入口](https://docs.volcengine.com/docs/zh/ark/model-deprecation-notice.md) · `fetched`。第六至第十批下线记录。按量公告指定日期版本，旧向量模型仅停止新建接入点。
+
+### ark-embedding-v151
+
+[官方入口](https://docs.volcengine.com/docs/zh/ark/vectorization.md) · `fetched`。向量化接口文档当前描述多模态 Embedding Vision，不据此覆盖旧纯文本型号。
+
+### ark-video-api-v151
+
+[官方入口](https://docs.volcengine.com/docs/zh/ark/create-video-generation-task-api.md) · `fetched`。方舟创建视频生成任务的 URL、任务流程、参考图张数及视频输出规则。
+
+### ark-vidref-v151
+
+[官方入口](https://docs.volcengine.com/docs/zh/ark/seedance-2-0.md) · `fetched`。Seedance 2.0 系列对照表，按标准版、Fast、Mini 分别核对。
+
+### ark-trans-v151
+
+[官方入口](https://docs.volcengine.com/docs/zh/machine-translation/text-translation-api.md) · `fetched`。机器翻译专用接口，签名调用 TranslateText，不属于方舟对话协议。
+
+### ark-clone-v151
+
+[官方入口](https://docs.volcengine.com/docs/zh/doubao-voice/sound-replica-api-v3.md) · `fetched`。豆包语音复刻 V3，音色训练使用独立服务和请求路径。
+
+### ark-speech-v151
+
+[官方入口](https://docs.volcengine.com/docs/zh/doubao-voice/end-to-endreal-time-speech-large-model-api-access-document.md) · `fetched`。端到端实时语音使用独立的 WebSocket 双向会话。
+
+### volc-sim-v151
+
+[官方入口](https://docs.volcengine.com/docs/ark/simultaneous-interpretation-api?lang=zh) · `fetched`。方舟同声传译的 WebSocket 及会话参数，未列出本仓短名。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -360,6 +408,116 @@
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "71a9a9e4a2388cee033a83138ad2cd681d2db7fda74be397322819ea7af0d23b"
+    },
+    {
+      "id": "ark-table-v151",
+      "url": "https://docs.volcengine.com/docs/zh/ark/model-list.md",
+      "resolvedUrl": "https://docs.volcengine.com/docs/zh/ark/model-list.md",
+      "kind": "official-doc",
+      "scope": "方舟按量模型列表正文。核对 260628 的 Seed 2.1 Pro 与 Turbo，Seedance 2.0 三个日期 ID 和有效输出规格。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "4092cca1fa4df515bbfe149b09c2ac049f640508f637e8a5ff4c90ce845eae7e"
+    },
+    {
+      "id": "ark-chat-v151",
+      "url": "https://docs.volcengine.com/docs/zh/ark/chat-api.md",
+      "resolvedUrl": "https://docs.volcengine.com/docs/zh/ark/chat-api.md",
+      "kind": "official-doc",
+      "scope": "Chat Completions 参数说明。方舟文档明确 256K 对应 262144、128K 对应 131072。按量快照与套餐分别核对。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "20c5ffb1ff77f67daeb1e95e102b4db3c5ee329893ccc0635903fcb6fbde4120"
+    },
+    {
+      "id": "ark-cp-v151",
+      "url": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-plan-overview.md",
+      "resolvedUrl": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-plan-overview.md",
+      "kind": "official-doc",
+      "scope": "方舟 Coding Plan 个人版专属短名、公开窗口与输出限制。说明原厂限制和实际路由差异。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "0108cb0078627463eac18f5cb7bc7aca861d795b8231f82cc1c4fa8bcbb208fb"
+    },
+    {
+      "id": "ark-eosmd-v151",
+      "url": "https://docs.volcengine.com/docs/zh/ark/model-deprecation-notice.md",
+      "resolvedUrl": "https://docs.volcengine.com/docs/zh/ark/model-deprecation-notice.md",
+      "kind": "official-doc",
+      "scope": "第六至第十批下线记录。按量公告指定日期版本，旧向量模型仅停止新建接入点。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "c90c81d8edd55e43e36094414c2e6847c7f980b9b2e746445a39f0e42ecd3c5a"
+    },
+    {
+      "id": "ark-embedding-v151",
+      "url": "https://docs.volcengine.com/docs/zh/ark/vectorization.md",
+      "resolvedUrl": "https://docs.volcengine.com/docs/zh/ark/vectorization.md",
+      "kind": "official-doc",
+      "scope": "向量化接口文档当前描述多模态 Embedding Vision，不据此覆盖旧纯文本型号。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "3404e0a23d629e68d4385fd48ded7dce96fe086f4a5618fda1f13c6996ed3d75"
+    },
+    {
+      "id": "ark-video-api-v151",
+      "url": "https://docs.volcengine.com/docs/zh/ark/create-video-generation-task-api.md",
+      "resolvedUrl": "https://docs.volcengine.com/docs/zh/ark/create-video-generation-task-api.md",
+      "kind": "official-doc",
+      "scope": "方舟创建视频生成任务的 URL、任务流程、参考图张数及视频输出规则。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "17da922da3c983be80acee31e590c9ad14e6e507264aeb954ce9f786c05d03bb"
+    },
+    {
+      "id": "ark-vidref-v151",
+      "url": "https://docs.volcengine.com/docs/zh/ark/seedance-2-0.md",
+      "resolvedUrl": "https://docs.volcengine.com/docs/zh/ark/seedance-2-0.md",
+      "kind": "official-doc",
+      "scope": "Seedance 2.0 系列对照表，按标准版、Fast、Mini 分别核对。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "3e848f562fd59c99e856bb082c28b7780d3e4c5d4b96df1e508569ab2b63cd6c"
+    },
+    {
+      "id": "ark-trans-v151",
+      "url": "https://docs.volcengine.com/docs/zh/machine-translation/text-translation-api.md",
+      "resolvedUrl": "https://docs.volcengine.com/docs/zh/machine-translation/text-translation-api.md",
+      "kind": "official-doc",
+      "scope": "机器翻译专用接口，签名调用 TranslateText，不属于方舟对话协议。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "6676045a58ad69a1c896a39358d306dddd0ddcedfc59bf7c23848c2cecdeef40"
+    },
+    {
+      "id": "ark-clone-v151",
+      "url": "https://docs.volcengine.com/docs/zh/doubao-voice/sound-replica-api-v3.md",
+      "resolvedUrl": "https://docs.volcengine.com/docs/zh/doubao-voice/sound-replica-api-v3.md",
+      "kind": "official-doc",
+      "scope": "豆包语音复刻 V3，音色训练使用独立服务和请求路径。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "9b14824bcfa7f02a9ce0da99560d2133fb76216f58d59462f2eab3a5a532bcdd"
+    },
+    {
+      "id": "ark-speech-v151",
+      "url": "https://docs.volcengine.com/docs/zh/doubao-voice/end-to-endreal-time-speech-large-model-api-access-document.md",
+      "resolvedUrl": "https://docs.volcengine.com/docs/zh/doubao-voice/end-to-endreal-time-speech-large-model-api-access-document.md",
+      "kind": "official-doc",
+      "scope": "端到端实时语音使用独立的 WebSocket 双向会话。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "55a42bcc27a2917e56b4e85aaa75c73101c799f728bf375bdd295237cc982909"
+    },
+    {
+      "id": "volc-sim-v151",
+      "url": "https://docs.volcengine.com/docs/ark/simultaneous-interpretation-api?lang=zh",
+      "resolvedUrl": "https://docs.volcengine.com/docs/ark/simultaneous-interpretation-api?lang=zh",
+      "kind": "official-doc",
+      "scope": "方舟同声传译的 WebSocket 及会话参数，未列出本仓短名。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "6bd1da3d4972df13830761874f78c1ba2203aba4b1e7fb170020cb7f64c2d394"
     }
   ]
 }

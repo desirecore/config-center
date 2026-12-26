@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`stable-audio-3.0`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**共享规格**　稳定版于 2026-05-20 发布，原厂使用 stable-audio-3，最长 6 分钟，44.1kHz 立体声。补原厂精确别名，音频需要单独接入，不继承图像协议。 [s-model-v151](../SOURCES.md#s-model-v151) [s-retire-v151](../SOURCES.md#s-retire-v151)
 
 ## 适用接入面
 
@@ -29,7 +33,14 @@
     "music_generation",
     "audio_generation"
   ],
-  "spec.releasedAt": "2026-05-20"
+  "spec.releasedAt": "2026-05-20",
+  "spec.description": "Stable Audio 3.0，原厂模型名 stable-audio-3，支持最长 6 分钟的音频生成。未配置音频接入。",
+  "match": {
+    "exact": [
+      "stable-audio-3.0",
+      "stable-audio-3"
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -38,7 +49,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `stable-audio-3.0` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [stability](../SOURCES.md#stability) | pending | `8ca27cf7c48f2e8f28451c2afccfaf86022bf2f9e07d2196a2e8037d620a2024` |
+| `stable-audio-3.0` | 未声明 / 未声明 | 非计价主数据 | `spec.releasedAt`→[s-retire-v151](../SOURCES.md#s-retire-v151)、`spec.serviceType`→[s-model-v151](../SOURCES.md#s-model-v151) | [stability](../SOURCES.md#stability)、[s-model-v151](../SOURCES.md#s-model-v151)、[s-retire-v151](../SOURCES.md#s-retire-v151) | partial | `ad5b2829d8879b947ed3cf94f894bee60f229f5515dba662b7f33cab5128b363` |
 
 ## 下次更新核查
 
@@ -53,7 +64,7 @@
 {
   "formatVersion": 1,
   "supplier": "stability",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

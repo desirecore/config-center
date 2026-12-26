@@ -20,7 +20,8 @@ test('Anthropic API defaults do not retain contradictory legacy flat effort', ()
     const models = read(`compute/providers/${config}.json`).models
     for (const model of models) assert.equal(model.extra?.defaultEffort, undefined)
     for (const id of ['claude-opus-5', 'claude-sonnet-5', 'claude-sonnet-5-5']) {
-      assert.equal(models.find(model => model.modelName === id).extra.reasoning.defaultEffort, 'high')
+      const expected = config === 'anthropic-claude' && id === 'claude-sonnet-5-5' ? 'medium' : 'high'
+      assert.equal(models.find(model => model.modelName === id).extra.reasoning.defaultEffort, expected)
     }
     assert.equal(models.find(model => model.modelName === 'claude-opus-5-5').extra.reasoning.defaultEffort, 'medium')
   }

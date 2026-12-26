@@ -5,6 +5,10 @@
 - 精确模型 ID：`claude-opus-5`。
 - 核验日期：2026-10-03；本轮复核仅限下表已核字段，其余仍待核实。
 
+## 2026-12-26 批次 151 核查
+
+**Claude Code 订阅**　Claude Code 默认 1M 窗口按十进制取 1000000，采用自适应思考，支持 low、medium、high、xhigh、max，默认 high。128000 是沿用原厂上限的规划值，订阅独立输出上限和账号权限待验。 [a-code-models-v151](../SOURCES.md#a-code-models-v151) [a-opus-5-v151](../SOURCES.md#a-opus-5-v151)
+
 ## 适用接入面
 
 - [compute/providers/anthropic-claude.json](../access/providers--anthropic-claude.md)
@@ -58,7 +62,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `claude-opus-5` | 1000000 / 128000 | USD：未声明 / 未声明 | `modelName`→[claude-opus5](../SOURCES.md#claude-opus5) | [claude-models](../SOURCES.md#claude-models), [claude-opus5](../SOURCES.md#claude-opus5) | partial | `ef23d88fc4278a457a6556b7f6ada39411ea55853a19e93a83f851dd832bb66f` |
+| `claude-opus-5` | 1000000 / 128000 | USD：未声明 / 未声明 | `modelName`→[claude-opus5](../SOURCES.md#claude-opus5)、`contextWindow`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.adaptiveThinking`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.reasoning.defaultEffort`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.reasoning.supportedEfforts`→[a-code-models-v151](../SOURCES.md#a-code-models-v151) | [claude-models](../SOURCES.md#claude-models)、[claude-opus5](../SOURCES.md#claude-opus5)、[a-code-models-v151](../SOURCES.md#a-code-models-v151)、[a-opus-5-v151](../SOURCES.md#a-opus-5-v151) | partial | `ef23d88fc4278a457a6556b7f6ada39411ea55853a19e93a83f851dd832bb66f` |
 
 ### compute/providers/anthropic.json
 
@@ -185,7 +189,7 @@
 {
   "formatVersion": 1,
   "supplier": "anthropic",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

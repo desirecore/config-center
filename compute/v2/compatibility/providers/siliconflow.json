@@ -13,51 +13,29 @@
     "chat",
     "embedding"
   ],
+  "tombstones": [
+    "Qwen/Qwen3-Coder-480B-A35B-Instruct",
+    "Qwen/Qwen3-235B-A22B-Instruct-2507"
+  ],
   "models": [
     {
-      "modelName": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
-      "displayName": "Qwen3 Coder 480B (硅基)",
+      "modelName": "Qwen/Qwen3.8-27B",
+      "displayName": "Qwen3.8 27B（硅基流动）",
       "serviceType": [
         "chat"
       ],
-      "description": "Qwen3-Coder-480B-A35B-Instruct，480B MoE（35B 激活），原生 256K 上下文，可通过外推扩展至 1M，面向 Agentic Coding",
+      "description": "硅基流动国内托管，支持文本、图片与视频输入，默认开启思考。",
       "contextWindow": 262144,
-      "maxOutputTokens": 262144,
       "capabilities": [
         "chat",
-        "code",
-        "long_context",
-        "agent",
-        "tool_use"
-      ],
-      "inputPrice": 8,
-      "outputPrice": 16,
-      "defaultTemperature": 0.7,
-      "defaultTopP": 0.7,
-      "extra": {}
-    },
-    {
-      "modelName": "Qwen/Qwen3-235B-A22B-Instruct-2507",
-      "displayName": "Qwen3 235B (硅基)",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "Qwen3-235B-A22B-Instruct-2507，235B MoE（22B 激活）通用指令模型，262K 上下文",
-      "contextWindow": 262144,
-      "maxOutputTokens": 262144,
-      "capabilities": [
-        "chat",
-        "code",
-        "multilingual",
+        "vision",
+        "video_understanding",
         "tool_use",
-        "agent",
+        "reasoning",
         "long_context"
       ],
-      "inputPrice": 2.5,
-      "outputPrice": 10,
-      "defaultTemperature": 0.7,
-      "defaultTopP": 0.7,
-      "extra": {}
+      "inputPrice": 3,
+      "outputPrice": 12
     },
     {
       "modelName": "BAAI/bge-m3",

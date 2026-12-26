@@ -18,6 +18,10 @@
 <!-- source-config: compute/providers/openai-codex.json -->
 <!-- source-config-fingerprint: 924c8c73059d39dec0821ee144c6e38ba6245b7513265d7be572ff1a0cb74163 -->
 
+## 2026-12-26 批次 151
+
+[Codex 官方模型清单](../SOURCES.md#o-git-v151) 用于区分默认窗口和可选大窗口。GPT-6 系列按 272000、GPT-6.1 两款按 500000 设定，订阅不复制原厂 API 费用。按各型号支持范围与冻结枚举取交集。
+
 ## 关联模型
 
 - [`gpt-6.3-astra`](../models/gpt-6.3-astra.md)

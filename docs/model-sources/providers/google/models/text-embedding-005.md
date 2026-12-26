@@ -3,24 +3,30 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`text-embedding-005`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**原厂接入**　Google Cloud 的区域 predict 接口与此处 Gemini Developer API 的 embedContent 不同。未能确认该型号有可用的直连协议和计价，移出该预设并记录 tombstone，不影响其他平台。 [g-embedding-v151](../SOURCES.md#g-embedding-v151) [g-vertex-v151](../SOURCES.md#g-vertex-v151) [g-vertexlife-v151](../SOURCES.md#g-vertexlife-v151)
+
+**共享规格**　Google Cloud 的模型表确认每条文本最多 2048 token、最高 768 维。记录独立输入上限，保留共享规格。云端列明的 2027-04-01 退役日仅约束该平台。 [g-vertex-v151](../SOURCES.md#g-vertex-v151) [g-vertexlife-v151](../SOURCES.md#g-vertexlife-v151)
 
 ## 适用接入面
 
-- [compute/providers/google.json](../access/providers--google.md)
+- [原厂历史接入](../access/providers--google.md)
 - [compute/model-specs/google.json](../access/model-specs--google.md)
 
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
-### compute/providers/google.json
+### compute/providers/google.json（历史预设）
 
 [查看配置](../../../../../compute/providers/google.json) · [接入面说明](../access/providers--google.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+移除前的历史配置（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/google.json","id":"text-embedding-005"} -->
+<!-- historical-details: {"config":"compute/providers/google.json","id":"text-embedding-005"} -->
 ```json
 {
   "contextWindow": 2048,
@@ -34,9 +40,9 @@
   "inputPrice": 0.1
 }
 ```
-<!-- source-details:end -->
+<!-- historical-details:end -->
 
-<!-- source-config: compute/providers/google.json -->
+<!-- historical-config: compute/providers/google.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -58,7 +64,13 @@
   "spec.capabilities": [
     "text_embedding",
     "semantic_search"
-  ]
+  ],
+  "spec.description": "Google Cloud 文本嵌入模型，最大输入 2048 token，最多 768 维，需使用对应的云端预测接口",
+  "match": {
+    "exact": [
+      "text-embedding-005"
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -67,7 +79,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `text-embedding-005` | 2048 / 未声明 | 非计价主数据 | 待核实 | [google-models](../SOURCES.md#google-models) | pending | `18b20213216fbd2c002ceecd99f4fc540d8770fd52ac0e2d9960c8abc20ba1d3` |
+| `text-embedding-005` | 2048 / 未声明 | 非计价主数据 | `id`→[g-vertex-v151](../SOURCES.md#g-vertex-v151)、`spec.contextWindow`→[g-vertex-v151](../SOURCES.md#g-vertex-v151)、`spec.serviceType`→[g-vertex-v151](../SOURCES.md#g-vertex-v151) | [google-models](../SOURCES.md#google-models)、[g-vertex-v151](../SOURCES.md#g-vertex-v151)、[g-vertexlife-v151](../SOURCES.md#g-vertexlife-v151) | partial | `45a4f0f3e7795579ece3b42e52fb2586304c3397b3a48f335be5ec9f0d800988` |
 
 ## 下次更新核查
 
@@ -82,7 +94,7 @@
 {
   "formatVersion": 1,
   "supplier": "google",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

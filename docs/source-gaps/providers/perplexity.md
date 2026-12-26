@@ -12,21 +12,20 @@
 
 无该类记录。
 
-## 入口有读取记录，但本条模型无字段证明（4 条）
+## 入口有读取记录，但本条模型无字段证明（0 条）
+
+无该类记录。
+
+## 仅确认 ID，参数来源未登记（6 条）
 
 | 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
 | --- | --- | --- | --- |
-| [`sonar-pro`](../../model-sources/providers/perplexity/models/sonar-pro.md) | [`compute/providers/perplexity.json`](../../../compute/providers/perplexity.json) | `contextWindow`、`extra.requestPricingPer1k.high`、`extra.requestPricingPer1k.low`、`extra.requestPricingPer1k.medium`、`inputPrice`、`maxOutputTokens`、`modelName`、`outputPrice` | [perplexity](../../model-sources/providers/perplexity/SOURCES.md#perplexity)：fetched |
-| [`sonar-pro`](../../model-sources/providers/perplexity/models/sonar-pro.md) | [`compute/model-specs/perplexity.json`](../../../compute/model-specs/perplexity.json) | `id`、`spec.contextWindow`、`spec.maxOutputTokens` | [perplexity](../../model-sources/providers/perplexity/SOURCES.md#perplexity)：fetched |
-| [`sonar-reasoning-pro`](../../model-sources/providers/perplexity/models/sonar-reasoning-pro.md) | [`compute/providers/perplexity.json`](../../../compute/providers/perplexity.json) | `contextWindow`、`extra.requestPricingPer1k.high`、`extra.requestPricingPer1k.low`、`extra.requestPricingPer1k.medium`、`inputPrice`、`maxOutputTokens`、`modelName`、`outputPrice` | [perplexity](../../model-sources/providers/perplexity/SOURCES.md#perplexity)：fetched |
-| [`sonar-reasoning-pro`](../../model-sources/providers/perplexity/models/sonar-reasoning-pro.md) | [`compute/model-specs/perplexity.json`](../../../compute/model-specs/perplexity.json) | `id`、`spec.contextWindow`、`spec.defaultTemperature`、`spec.maxOutputTokens`、`spec.supportsReasoning` | [perplexity](../../model-sources/providers/perplexity/SOURCES.md#perplexity)：fetched |
-
-## 仅确认 ID，参数来源未登记（2 条）
-
-| 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
-| --- | --- | --- | --- |
-| [`sonar`](../../model-sources/providers/perplexity/models/sonar.md) | [`compute/providers/perplexity.json`](../../../compute/providers/perplexity.json) | `contextWindow`、`extra.requestPricingPer1k.high`、`extra.requestPricingPer1k.low`、`extra.requestPricingPer1k.medium`、`inputPrice`、`maxOutputTokens`、`outputPrice` | [perplexity](../../model-sources/providers/perplexity/SOURCES.md#perplexity)：fetched |
-| [`sonar`](../../model-sources/providers/perplexity/models/sonar.md) | [`compute/model-specs/perplexity.json`](../../../compute/model-specs/perplexity.json) | `spec.contextWindow`、`spec.maxOutputTokens` | [perplexity](../../model-sources/providers/perplexity/SOURCES.md#perplexity)：fetched |
+| [`sonar-pro`](../../model-sources/providers/perplexity/models/sonar-pro.md) | [`compute/providers/perplexity.json`](../../../compute/providers/perplexity.json) | `contextWindow`、`maxOutputTokens` | [perplexity](../../model-sources/providers/perplexity/SOURCES.md#perplexity)：fetched；[p-mark-v151](../../model-sources/providers/perplexity/SOURCES.md#p-mark-v151)：fetched；[p-how-v151](../../model-sources/providers/perplexity/SOURCES.md#p-how-v151)：fetched；[p-price-v151](../../model-sources/providers/perplexity/SOURCES.md#p-price-v151)：fetched |
+| [`sonar-pro`](../../model-sources/providers/perplexity/models/sonar-pro.md) | [`compute/model-specs/perplexity.json`](../../../compute/model-specs/perplexity.json) | `spec.contextWindow`、`spec.maxOutputTokens` | [perplexity](../../model-sources/providers/perplexity/SOURCES.md#perplexity)：fetched；[p-mark-v151](../../model-sources/providers/perplexity/SOURCES.md#p-mark-v151)：fetched；[p-how-v151](../../model-sources/providers/perplexity/SOURCES.md#p-how-v151)：fetched；[p-price-v151](../../model-sources/providers/perplexity/SOURCES.md#p-price-v151)：fetched |
+| [`sonar-reasoning-pro`](../../model-sources/providers/perplexity/models/sonar-reasoning-pro.md) | [`compute/providers/perplexity.json`](../../../compute/providers/perplexity.json) | `contextWindow`、`maxOutputTokens` | [perplexity](../../model-sources/providers/perplexity/SOURCES.md#perplexity)：fetched；[p-mark-v151](../../model-sources/providers/perplexity/SOURCES.md#p-mark-v151)：fetched；[p-how-v151](../../model-sources/providers/perplexity/SOURCES.md#p-how-v151)：fetched；[p-price-v151](../../model-sources/providers/perplexity/SOURCES.md#p-price-v151)：fetched |
+| [`sonar-reasoning-pro`](../../model-sources/providers/perplexity/models/sonar-reasoning-pro.md) | [`compute/model-specs/perplexity.json`](../../../compute/model-specs/perplexity.json) | `spec.contextWindow`、`spec.defaultTemperature`、`spec.maxOutputTokens`、`spec.supportsReasoning` | [perplexity](../../model-sources/providers/perplexity/SOURCES.md#perplexity)：fetched；[p-mark-v151](../../model-sources/providers/perplexity/SOURCES.md#p-mark-v151)：fetched；[p-how-v151](../../model-sources/providers/perplexity/SOURCES.md#p-how-v151)：fetched；[p-price-v151](../../model-sources/providers/perplexity/SOURCES.md#p-price-v151)：fetched |
+| [`sonar`](../../model-sources/providers/perplexity/models/sonar.md) | [`compute/providers/perplexity.json`](../../../compute/providers/perplexity.json) | `contextWindow`、`maxOutputTokens` | [perplexity](../../model-sources/providers/perplexity/SOURCES.md#perplexity)：fetched；[p-mark-v151](../../model-sources/providers/perplexity/SOURCES.md#p-mark-v151)：fetched；[p-how-v151](../../model-sources/providers/perplexity/SOURCES.md#p-how-v151)：fetched；[p-price-v151](../../model-sources/providers/perplexity/SOURCES.md#p-price-v151)：fetched |
+| [`sonar`](../../model-sources/providers/perplexity/models/sonar.md) | [`compute/model-specs/perplexity.json`](../../../compute/model-specs/perplexity.json) | `spec.contextWindow`、`spec.maxOutputTokens` | [perplexity](../../model-sources/providers/perplexity/SOURCES.md#perplexity)：fetched；[p-mark-v151](../../model-sources/providers/perplexity/SOURCES.md#p-mark-v151)：fetched；[p-how-v151](../../model-sources/providers/perplexity/SOURCES.md#p-how-v151)：fetched；[p-price-v151](../../model-sources/providers/perplexity/SOURCES.md#p-price-v151)：fetched |
 
 ## 已有部分参数证明，仍需区分未证明字段（0 条）
 

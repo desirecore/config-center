@@ -3,12 +3,16 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`kling-v2-5-turbo-pro`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
 - [compute/providers/kling.json](../access/providers--kling.md)
 - [compute/model-specs/kling.json](../access/model-specs--kling.md)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格和接入**  官方记录的 PRO 是 2.5 Turbo 模式，未确认此拼接 ID。保留兼容标识，撤下未经证实的 4K、时长与每次 2.5 元报价。 [kling-history-v151](../SOURCES.md#kling-history-v151)、[kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-price-v151](../SOURCES.md#kling-price-v151)
 
 ## 字段级来源记录
 
@@ -26,15 +30,11 @@
   "serviceType": [
     "video_gen"
   ],
+  "description": "可灵 2.5 Turbo Pro 历史配置，独立视频模型 ID 待核实",
   "capabilities": [
     "video_generation",
     "chinese_optimized",
     "ultra_quality"
-  ],
-  "extra.maxVideoDuration": 10,
-  "extra.supportedResolutions": [
-    "1080p",
-    "4k"
   ]
 }
 ```
@@ -44,7 +44,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kling-v2-5-turbo-pro` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [kling](../SOURCES.md#kling) | pending | `07bc51726c6400563365410033a01f80149b3636fba2fe96ff681a035aa21163` |
+| `kling-v2-5-turbo-pro` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [kling-history-v151](../SOURCES.md#kling-history-v151)、[kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-price-v151](../SOURCES.md#kling-price-v151)、[kling](../SOURCES.md#kling) | pending | `58a08007640449c4a59e049eaa7bed357c0e774e58498a6a36cb0c32302ae855` |
 
 ### compute/model-specs/kling.json
 
@@ -55,14 +55,17 @@
 <!-- source-details: {"config":"compute/model-specs/kling.json","id":"kling-v2-5-turbo-pro"} -->
 ```json
 {
-  "spec.serviceType": [
-    "video_gen"
-  ],
-  "spec.capabilities": [
-    "video_generation",
-    "chinese_optimized",
-    "ultra_quality"
-  ]
+  "spec": {
+    "capabilities": [
+      "video_generation",
+      "chinese_optimized",
+      "ultra_quality"
+    ],
+    "serviceType": [
+      "video_gen"
+    ],
+    "description": "可灵 2.5 Turbo Pro 历史配置，独立视频模型 ID 待核实"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -71,7 +74,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kling-v2-5-turbo-pro` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [kling](../SOURCES.md#kling) | pending | `bffdb0f5af86afb391aad2b09b0ffa1842d753e9cd688324296274ffbf4ea66a` |
+| `kling-v2-5-turbo-pro` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [kling-history-v151](../SOURCES.md#kling-history-v151)、[kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-price-v151](../SOURCES.md#kling-price-v151)、[kling](../SOURCES.md#kling) | pending | `c64e2d47c53c31a29052d668e3f27af4153bbac2af21f5e77bc6ac09208388b1` |
 
 ## 下次更新核查
 
@@ -86,7 +89,7 @@
 {
   "formatVersion": 1,
   "supplier": "kling",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

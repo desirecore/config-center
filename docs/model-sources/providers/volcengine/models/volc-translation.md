@@ -3,12 +3,16 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`volc-translation`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
 - [compute/providers/volcengine.json](../access/providers--volcengine.md)
 - [compute/model-specs/volcengine.json](../access/model-specs--volcengine.md)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格和接入**  专用 TranslateText 请求使用独立主机和签名鉴权。未证实该短名及现有方舟对话端点适用。 [ark-trans-v151](../SOURCES.md#ark-trans-v151)
 
 ## 字段级来源记录
 
@@ -39,7 +43,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `volc-translation` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `db122b875c7b59baec587c6f6396f19ae87f927a8ed70a80fb255b17daa2fa41` |
+| `volc-translation` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [ark-trans-v151](../SOURCES.md#ark-trans-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `db122b875c7b59baec587c6f6396f19ae87f927a8ed70a80fb255b17daa2fa41` |
 
 ### compute/model-specs/volcengine.json
 
@@ -66,7 +70,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `volc-translation` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `6d7a8eb0de1238718b1363aed9e105bef3de13e253e8e7bcb7fd9c9cdc9012c1` |
+| `volc-translation` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [ark-trans-v151](../SOURCES.md#ark-trans-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `6d7a8eb0de1238718b1363aed9e105bef3de13e253e8e7bcb7fd9c9cdc9012c1` |
 
 ## 下次更新核查
 
@@ -81,7 +85,7 @@
 {
   "formatVersion": 1,
   "supplier": "volcengine",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

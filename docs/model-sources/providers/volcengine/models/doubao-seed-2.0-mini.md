@@ -3,7 +3,7 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`doubao-seed-2.0-mini`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
@@ -16,6 +16,10 @@
 按量接入只核对常规在线推理输入不超过 32K 的非音频基础费率。更高阶梯、音频与缓存另计，短名与日期快照的映射仍待验。[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)
 
 个人版套餐列明 256K 窗口、128K 最大输出，支持文本、图片、视频及音频输入。K 参照同平台 256K 对应 262144 的口径换算。套餐不继承按量费率，独立工具、采样、思考回放与账号权益待验。
+
+## 2026-12-26 批次 151 复核
+
+**共享规格**  个人套餐确认该短名，按量另有 260428 版本。没有证据证明共享 32000 输出适用于所有版本，不以套餐上限覆盖。 [ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-cp-v151](../SOURCES.md#ark-cp-v151)
 
 ## 字段级来源记录
 
@@ -114,7 +118,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-2.0-mini` | 256000 / 32000 | 非计价主数据 | `id`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | [volcengine-models](../SOURCES.md#volcengine-models)、[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | partial | `ed4e6b530891073e23b5a274d02fea972188c593ff3c951b1ae43d872c05b732` |
+| `doubao-seed-2.0-mini` | 256000 / 32000 | 非计价主数据 | `id`→[ark-cp-v151](../SOURCES.md#ark-cp-v151) | [ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-cp-v151](../SOURCES.md#ark-cp-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | partial | `ed4e6b530891073e23b5a274d02fea972188c593ff3c951b1ae43d872c05b732` |
 
 ### compute/coding-plans/volcengine-coding.json
 

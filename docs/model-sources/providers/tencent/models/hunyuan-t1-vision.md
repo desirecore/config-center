@@ -3,12 +3,16 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`hunyuan-t1-vision`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
 - [compute/providers/tencent.json](../access/providers--tencent.md)
 - [compute/model-specs/tencent.json](../access/model-specs--tencent.md)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格**  当前协议表列出 hunyuan-t1-vision-20250916。12 月 30 日下线通知针对该日期版本，不能替代未标日期的视觉短名证明。 [teapi-v151](../SOURCES.md#teapi-v151)、[te3ret-v151](../SOURCES.md#te3ret-v151)
 
 ## 字段级来源记录
 
@@ -88,7 +92,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `hunyuan-t1-vision` | 131072 / 32768 | 非计价主数据 | 待核实 | [tencent](../SOURCES.md#tencent) | pending | `4a80d50b9ed7878d6d705c0f97696bf018ee19c9208c774e0b942050277c8ee6` |
+| `hunyuan-t1-vision` | 131072 / 32768 | 非计价主数据 | 待核实 | [teapi-v151](../SOURCES.md#teapi-v151)、[te3ret-v151](../SOURCES.md#te3ret-v151)、[tencent](../SOURCES.md#tencent) | pending | `4a80d50b9ed7878d6d705c0f97696bf018ee19c9208c774e0b942050277c8ee6` |
 
 ## 下次更新核查
 
@@ -103,7 +107,7 @@
 {
   "formatVersion": 1,
   "supplier": "tencent",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

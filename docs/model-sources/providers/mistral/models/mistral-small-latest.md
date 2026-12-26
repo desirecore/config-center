@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`mistral-small-latest`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**共享规格**　型号页明确 mistral-small-latest 指向 Small 4、支持图文输入和推理。256K 窗口沿用二进制换算 262144，未单列可确认的默认温度。 [m-small-v151](../SOURCES.md#m-small-v151)
 
 ## 适用接入面
 
@@ -81,7 +85,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mistral-small-latest` | 262144 / 未声明 | 非计价主数据 | 待核实 | [mistral-models](../SOURCES.md#mistral-models) | pending | `e8b00c523efc0bb3e7eebc7443fd41e204c37479bc6854fdf93bfd81a21184de` |
+| `mistral-small-latest` | 262144 / 未声明 | 非计价主数据 | `id`→[m-small-v151](../SOURCES.md#m-small-v151)、`spec.contextWindow`→[m-small-v151](../SOURCES.md#m-small-v151) | [mistral-models](../SOURCES.md#mistral-models)、[m-small-v151](../SOURCES.md#m-small-v151) | partial | `e8b00c523efc0bb3e7eebc7443fd41e204c37479bc6854fdf93bfd81a21184de` |
 
 ## 下次更新核查
 
@@ -96,7 +100,7 @@
 {
   "formatVersion": 1,
   "supplier": "mistral",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

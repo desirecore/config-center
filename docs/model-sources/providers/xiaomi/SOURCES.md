@@ -54,6 +54,30 @@
 
 [官网原文](https://mimo.mi.com/docs/updates/deprecate)（`shell`）。退役详情链接只返回页面壳，停服时点使用上述模型页可读正文。
 
+## 2026-12-26 旧记录逐项复核
+
+区分桌面邀测名与开放平台 API，系统切换日与最终停服日分别记录。
+
+### xm-cn-preview-review-20261226
+
+[官方原文](https://mimo.mi.com/docs/zh-CN/news/latest/mimo-desktop)（`fetched`）。小米 MiMo Desktop 邀测公告，只证明预览代号与桌面使用场景。
+
+### xm-list-review-20261226
+
+[官方原文](https://mimo.mi.com/docs/en-US/quick-start/summary/model)（`fetched`）。小米开放平台公开 API 型号表。语音合成的窗口和输出单元格共同覆盖三条 TTS 型号。
+
+### xm-price-review-20261226
+
+[官方原文](https://mimo.mi.com/docs/en-US/price/pay-as-you-go)（`fetched`）。小米按量价格表。未列入的 TTS 及内测型号没有据此填入零价。
+
+### xm-retire-review-20261226
+
+[官方原文](https://mimo.mi.com/docs/zh-CN/updates/deprecate)（`fetched`）。小米下线公告。系统替换时间与原始 ID 最终失效时间分别核对。
+
+### xm-tts-cn-review-20261226
+
+[官方原文](https://mimo.mi.com/docs/zh-CN/quick-start/usage-guide/audio/speech-synthesis-v2.5)（`fetched`）。MiMo-V2.5-TTS 三款语音合成模型的精确名称和使用方式，区分预设、复刻和音色设计。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -120,6 +144,56 @@
       "checkedAt": "2026-12-26",
       "contentSha256": null,
       "resolvedUrl": "https://mimo.mi.com/docs/updates/deprecate"
+    },
+    {
+      "id": "xm-cn-preview-review-20261226",
+      "url": "https://mimo.mi.com/docs/zh-CN/news/latest/mimo-desktop",
+      "resolvedUrl": "https://mimo.mi.com/docs/zh-CN/news/latest/mimo-desktop",
+      "kind": "official-doc",
+      "scope": "小米 MiMo Desktop 邀测公告，只证明预览代号与桌面使用场景。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "ac67b50c1c177ed05b258b7023597e116d1483f67b222ad69bddc00f37d5d756"
+    },
+    {
+      "id": "xm-list-review-20261226",
+      "url": "https://mimo.mi.com/docs/en-US/quick-start/summary/model",
+      "resolvedUrl": "https://mimo.mi.com/docs/en-US/quick-start/summary/model",
+      "kind": "official-doc",
+      "scope": "小米开放平台公开 API 型号表。语音合成的窗口和输出单元格共同覆盖三条 TTS 型号。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "5f0cae198d228243f136058e39ff6e64c2ef09a638a2acae7c4bde2f5594b03e"
+    },
+    {
+      "id": "xm-price-review-20261226",
+      "url": "https://mimo.mi.com/docs/en-US/price/pay-as-you-go",
+      "resolvedUrl": "https://mimo.mi.com/docs/en-US/price/pay-as-you-go",
+      "kind": "official-doc",
+      "scope": "小米按量价格表。未列入的 TTS 及内测型号没有据此填入零价。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "40f8eedad2b7032389d579e89cf4d8010e5664b879d418ca8013905b36a29199"
+    },
+    {
+      "id": "xm-retire-review-20261226",
+      "url": "https://mimo.mi.com/docs/zh-CN/updates/deprecate",
+      "resolvedUrl": "https://mimo.mi.com/docs/zh-CN/updates/deprecate",
+      "kind": "official-doc",
+      "scope": "小米下线公告。系统替换时间与原始 ID 最终失效时间分别核对。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "fe2ff864d56587daca4f2f24f4e600b582e0be5907e36bb3a84046ec7fb74f1d"
+    },
+    {
+      "id": "xm-tts-cn-review-20261226",
+      "url": "https://mimo.mi.com/docs/zh-CN/quick-start/usage-guide/audio/speech-synthesis-v2.5",
+      "resolvedUrl": "https://mimo.mi.com/docs/zh-CN/quick-start/usage-guide/audio/speech-synthesis-v2.5",
+      "kind": "official-doc",
+      "scope": "MiMo-V2.5-TTS 三款语音合成模型的精确名称和使用方式，区分预设、复刻和音色设计。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "0f45cec5d0961259d284708e1550d374baf5d5b274f3940db6af01b631b5872d"
     }
   ]
 }

@@ -9,6 +9,10 @@
 
 小米在 2026 年 10 月 21 日北京时间 10:00 退役 V2.5 和 V2.5 Pro 两个语言模型，原 ID 已失效。登记两个 tombstones，保留历史规格。2.5 ASR 与 TTS 仍在官方目录中。[xiaomi-list-20261226](../SOURCES.md#xiaomi-list-20261226)
 
+## 2026-12-26 字段复核
+
+官方曾将该型号转至 mimo-v2.6-flash，原始 ID 在北京时间 2026-10-21 10:00 正式失效。仅作历史解析，未把继任型号的上下文与能力反写到该规格。 [xm-retire-review-20261226](../SOURCES.md#xm-retire-review-20261226)
+
 ## 适用接入面
 
 - [compute/model-specs/xiaomi.json](../access/model-specs--xiaomi.md)
@@ -43,7 +47,7 @@
   "spec.defaultTemperature": 1,
   "routing.tier": "lightweight",
   "routing.routingPriority": 40,
-  "routing.eligibleForAgent": true,
+  "routing.eligibleForAgent": false,
   "routing.reasoning": {
     "supportedModes": [
       "auto",
@@ -60,11 +64,13 @@
 ```
 <!-- source-details:end -->
 
+已退役型号保留历史匹配。V1 规格同步关闭自动路由资格，防止仅识别旧投影的客户端继续将它作为候选。
+
 <!-- source-config: compute/model-specs/xiaomi.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mimo-v2.5` | 1000000 / 131072 | 非计价主数据 | `id`→[xiaomi](../SOURCES.md#xiaomi) | [xiaomi](../SOURCES.md#xiaomi) | partial | `e95844e05b8817aa51f17bae22b0c4029779d0080c324e1b60bc672c6f7c2acf` |
+| `mimo-v2.5` | 1000000 / 131072 | 非计价主数据 | `id`→[xm-retire-review-20261226](../SOURCES.md#xm-retire-review-20261226) | [xiaomi](../SOURCES.md#xiaomi)、[xm-retire-review-20261226](../SOURCES.md#xm-retire-review-20261226) | historical | `ee494a99baf75380b131f2f3a0540c8707fb0c1bd9bbd23066fbadca551c5556` |
 
 ## 下次更新核查
 

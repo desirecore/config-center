@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`gpt-5.3-codex-spark`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**共享规格**　发布公告列明最初 128k 文本窗口，按十进制保留 128000。Codex 已于 2026-09-14 退役 Spark，关闭自动选择，保留历史规格。通用 API 型号地址返回 404。 [o-code-v151](../SOURCES.md#o-code-v151) [o-spark-v151](../SOURCES.md#o-spark-v151) [o-gpt-5-3-codex-spark-v151](../SOURCES.md#o-gpt-5-3-codex-spark-v151)
 
 ## 适用接入面
 
@@ -56,12 +60,24 @@ OpenAI 已于 2026-09-14 停止通过 ChatGPT 登录的 Codex 提供此模型。
   ],
   "routing.tier": "lightweight",
   "routing.routingPriority": 30,
-  "routing.eligibleForAgent": true,
+  "routing.eligibleForAgent": false,
   "routing.reasoning": {
     "supportedModes": [
       "auto"
     ],
     "defaultMode": "auto"
+  },
+  "routing": {
+    "tier": "lightweight",
+    "routingPriority": 30,
+    "eligibleForAgent": false,
+    "defaultReference": false,
+    "reasoning": {
+      "supportedModes": [
+        "auto"
+      ],
+      "defaultMode": "auto"
+    }
   }
 }
 ```
@@ -71,7 +87,7 @@ OpenAI 已于 2026-09-14 停止通过 ChatGPT 登录的 Codex 提供此模型。
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5.3-codex-spark` | 128000 / 未声明 | 非计价主数据 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `929093bb5d6d7dc9371275566214f155aefd42f6111ee0fb16132c65f8fe9218` |
+| `gpt-5.3-codex-spark` | 128000 / 未声明 | 非计价主数据 | `id`→[o-code-v151](../SOURCES.md#o-code-v151)、`spec.contextWindow`→[o-spark-v151](../SOURCES.md#o-spark-v151) | [openai-models](../SOURCES.md#openai-models)、[o-code-v151](../SOURCES.md#o-code-v151)、[o-spark-v151](../SOURCES.md#o-spark-v151)、[o-gpt-5-3-codex-spark-v151](../SOURCES.md#o-gpt-5-3-codex-spark-v151) | historical | `5d7892997db6f0647d61e56504a319e02091e0d1647139abb136c6bcb892f19a` |
 
 ## 下次更新核查
 
@@ -86,7 +102,7 @@ OpenAI 已于 2026-09-14 停止通过 ChatGPT 登录的 Codex 提供此模型。
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

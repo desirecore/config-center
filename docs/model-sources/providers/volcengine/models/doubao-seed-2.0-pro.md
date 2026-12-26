@@ -3,7 +3,7 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`doubao-seed-2.0-pro`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
@@ -16,6 +16,10 @@
 方舟 Coding Plan 个人版于 2026-08-08 正式下线该套餐入口，已登记套餐墓碑。原记录仅供历史核对，其他渠道状态单独判断。[ark-cp-eos-20261226](../SOURCES.md#ark-cp-eos-20261226)
 
 按量接入只核对常规在线推理输入不超过 32K 的非音频基础费率。更高阶梯、音频与缓存另计，短名与日期快照的映射仍待验。[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格**  260215 版将于 2027 年 1 月 22 日停止服务。未核实该短名是否指定此版本，不把公告日期或固定采样参数套给共享短名。 [ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-chat-v151](../SOURCES.md#ark-chat-v151)
 
 ## 字段级来源记录
 
@@ -137,7 +141,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-2.0-pro` | 256000 / 128000 | 非计价主数据 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `9a6e5f7752fb6a3a8a45a61be385b1fa31808f06094f8eff7280113aeb9a814c` |
+| `doubao-seed-2.0-pro` | 256000 / 128000 | 非计价主数据 | 待核实 | [ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-chat-v151](../SOURCES.md#ark-chat-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `9a6e5f7752fb6a3a8a45a61be385b1fa31808f06094f8eff7280113aeb9a814c` |
 
 ## 下次更新核查
 

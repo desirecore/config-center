@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`mistral-medium-3.5`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**共享规格**　原厂型号为 mistral-medium-3-5，匹配本仓的点号规格。256K 窗口沿用二进制换算 262144，支持可调思考，未取得独立输出上限和默认采样值。 [m-med-v151](../SOURCES.md#m-med-v151) [m-think-v151](../SOURCES.md#m-think-v151)
 
 ## 适用接入面
 
@@ -43,7 +47,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mistral-medium-3.5` | 262144 / 未声明 | 非计价主数据 | 待核实 | [mistral-models](../SOURCES.md#mistral-models) | pending | `58214f7ba5abcf3bb6b03ae17dc601268048ca832999d2ea58167ff27b0dfcfb` |
+| `mistral-medium-3.5` | 262144 / 未声明 | 非计价主数据 | `spec.contextWindow`→[m-med-v151](../SOURCES.md#m-med-v151)、`spec.supportsReasoning`→[m-med-v151](../SOURCES.md#m-med-v151) | [mistral-models](../SOURCES.md#mistral-models)、[m-med-v151](../SOURCES.md#m-med-v151)、[m-think-v151](../SOURCES.md#m-think-v151) | partial | `58214f7ba5abcf3bb6b03ae17dc601268048ca832999d2ea58167ff27b0dfcfb` |
 
 ## 下次更新核查
 
@@ -58,7 +62,7 @@
 {
   "formatVersion": 1,
   "supplier": "mistral",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

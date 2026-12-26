@@ -23,7 +23,10 @@
         "video_generation",
         "image_to_video"
       ],
-      "description": "可灵 3.0，官方 legacy /v1/videos/text2video 协议已支持该 model_name"
+      "description": "可灵 3.0，支持文生视频、图生视频，最长 15 秒",
+      "extra": {
+        "maxVideoDuration": 15
+      }
     },
     {
       "modelName": "kling-v2-5-turbo",
@@ -31,7 +34,7 @@
       "serviceType": [
         "video_gen"
       ],
-      "description": "可灵最新视频生成模型，高性价比",
+      "description": "可灵 2.5 Turbo，最长 10 秒，最高 1080p",
       "capabilities": [
         "video_generation",
         "chinese_optimized",
@@ -43,8 +46,7 @@
         "supportedResolutions": [
           "720p",
           "1080p"
-        ],
-        "pricePerGeneration": 1.5
+        ]
       }
     },
     {
@@ -53,20 +55,12 @@
       "serviceType": [
         "video_gen"
       ],
-      "description": "可灵高品质视频生成",
+      "description": "可灵 2.5 Turbo Pro 历史配置，独立视频模型 ID 待核实",
       "capabilities": [
         "video_generation",
         "chinese_optimized",
         "ultra_quality"
-      ],
-      "extra": {
-        "maxVideoDuration": 10,
-        "supportedResolutions": [
-          "1080p",
-          "4k"
-        ],
-        "pricePerGeneration": 2.5
-      }
+      ]
     },
     {
       "modelName": "kling-v2",
@@ -74,19 +68,12 @@
       "serviceType": [
         "video_gen"
       ],
-      "description": "可灵文生视频旗舰模型",
+      "description": "可灵 V2 历史配置，视频接口的独立 ID 待核实",
       "capabilities": [
         "video_generation",
         "chinese_optimized",
         "high_quality"
-      ],
-      "extra": {
-        "maxVideoDuration": 10,
-        "supportedResolutions": [
-          "720p",
-          "1080p"
-        ]
-      }
+      ]
     },
     {
       "modelName": "kling-v2-master",
@@ -94,7 +81,7 @@
       "serviceType": [
         "video_gen"
       ],
-      "description": "可灵最高品质视频生成",
+      "description": "可灵 2.0 Master，文生视频和图生视频，最长 10 秒，最高 1080p",
       "capabilities": [
         "video_generation",
         "chinese_optimized",
@@ -103,8 +90,7 @@
       "extra": {
         "maxVideoDuration": 10,
         "supportedResolutions": [
-          "1080p",
-          "4k"
+          "1080p"
         ]
       }
     }

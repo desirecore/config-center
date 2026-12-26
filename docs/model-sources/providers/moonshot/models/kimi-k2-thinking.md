@@ -3,11 +3,15 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`kimi-k2-thinking`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 
 ## 适用接入面
 
 - [compute/model-specs/moonshot.json](../access/model-specs--moonshot.md)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格**　2026 年 5 月已下线。官方权重卡列 256K 上下文和思考能力。保留历史保守预算，权重位置数不等于生成上限。 [kimi-events-v151](../SOURCES.md#kimi-events-v151) [kimi-state-v151](../SOURCES.md#kimi-state-v151) [kimi-think-model-v151](../SOURCES.md#kimi-think-model-v151) [kimi-think-config-v151](../SOURCES.md#kimi-think-config-v151)
 
 ## 字段级来源记录
 
@@ -22,20 +26,22 @@
 <!-- source-details: {"config":"compute/model-specs/moonshot.json","id":"kimi-k2-thinking"} -->
 ```json
 {
-  "spec.contextWindow": 256000,
-  "spec.maxOutputTokens": 16384,
-  "spec.serviceType": [
-    "reasoning"
-  ],
-  "spec.capabilities": [
-    "reasoning",
-    "math",
-    "code",
-    "deep_thinking",
-    "long_context"
-  ],
-  "spec.supportsReasoning": true,
-  "spec.defaultTemperature": 1
+  "spec": {
+    "contextWindow": 256000,
+    "maxOutputTokens": 16384,
+    "capabilities": [
+      "reasoning",
+      "math",
+      "code",
+      "deep_thinking",
+      "long_context"
+    ],
+    "serviceType": [
+      "reasoning"
+    ],
+    "defaultTemperature": 1,
+    "supportsReasoning": true
+  }
 }
 ```
 <!-- source-details:end -->
@@ -44,7 +50,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kimi-k2-thinking` | 256000 / 16384 | 非计价主数据 | 待核实 | [kimi-k3](../SOURCES.md#kimi-k3) | pending | `aa749121bf3ce298db7abc9a7300bee94029e31da7192adf60fcae691db51fbf` |
+| `kimi-k2-thinking` | 256000 / 16384 | 非计价主数据 | `id`→[kimi-state-v151](../SOURCES.md#kimi-state-v151)、`spec.supportsReasoning`→[kimi-think-model-v151](../SOURCES.md#kimi-think-model-v151) | [kimi-k3](../SOURCES.md#kimi-k3)、[kimi-events-v151](../SOURCES.md#kimi-events-v151)、[kimi-state-v151](../SOURCES.md#kimi-state-v151)、[kimi-think-model-v151](../SOURCES.md#kimi-think-model-v151)、[kimi-think-config-v151](../SOURCES.md#kimi-think-config-v151) | historical | `bc68e8fa954fc900dbb9e002e6de7207c1a61cd75f2af789d9e5ae9d449506cd` |
 
 ## 下次更新核查
 
@@ -59,7 +65,7 @@
 {
   "formatVersion": 1,
   "supplier": "moonshot",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

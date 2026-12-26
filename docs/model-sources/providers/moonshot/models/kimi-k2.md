@@ -3,11 +3,15 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`kimi-k2`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 
 ## 适用接入面
 
 - [compute/model-specs/moonshot.json](../access/model-specs--moonshot.md)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格**　2026 年 5 月下线的 K2 系列。原始 Instruct 与 0905 分别标明 128K 与 256K，短名未指定版本，不为其推定统一硬上限。仅留历史匹配。 [kimi-events-v151](../SOURCES.md#kimi-events-v151) [kimi-k2-original-v151](../SOURCES.md#kimi-k2-original-v151) [kimi-k2-revision-v151](../SOURCES.md#kimi-k2-revision-v151)
 
 ## 字段级来源记录
 
@@ -22,21 +26,23 @@
 <!-- source-details: {"config":"compute/model-specs/moonshot.json","id":"kimi-k2"} -->
 ```json
 {
-  "spec.contextWindow": 256000,
-  "spec.maxOutputTokens": 8192,
-  "spec.serviceType": [
-    "chat"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "reasoning",
-    "code",
-    "tool_use",
-    "agent",
-    "long_context"
-  ],
-  "spec.supportsReasoning": true,
-  "spec.defaultTemperature": 0.6
+  "spec": {
+    "contextWindow": 256000,
+    "maxOutputTokens": 8192,
+    "capabilities": [
+      "chat",
+      "reasoning",
+      "code",
+      "tool_use",
+      "agent",
+      "long_context"
+    ],
+    "serviceType": [
+      "chat"
+    ],
+    "defaultTemperature": 0.6,
+    "supportsReasoning": true
+  }
 }
 ```
 <!-- source-details:end -->
@@ -45,7 +51,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kimi-k2` | 256000 / 8192 | 非计价主数据 | 待核实 | [kimi-pricing](../SOURCES.md#kimi-pricing) | pending | `48869de6be6f8d9381db79c242a9e730549032ebb3fdc2065775a997e7d571c5` |
+| `kimi-k2` | 256000 / 8192 | 非计价主数据 | 仅历史兼容 | [kimi-pricing](../SOURCES.md#kimi-pricing)、[kimi-events-v151](../SOURCES.md#kimi-events-v151)、[kimi-k2-original-v151](../SOURCES.md#kimi-k2-original-v151)、[kimi-k2-revision-v151](../SOURCES.md#kimi-k2-revision-v151) | historical | `1026bd6a72b14f44abfcf5dc2948eb61d3457a44fd6a923f7d264c7c198b65d6` |
 
 ## 下次更新核查
 
@@ -60,7 +66,7 @@
 {
   "formatVersion": 1,
   "supplier": "moonshot",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

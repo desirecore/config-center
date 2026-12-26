@@ -3,7 +3,7 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`doubao-seed-2.0-code`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
@@ -14,6 +14,12 @@
 ## 2026-12-26 批次 150 复核
 
 方舟 Coding Plan 个人版于 2026-08-08 正式下线该套餐入口，已登记套餐墓碑。原记录仅供历史核对，其他渠道状态单独判断。[ark-cp-eos-20261226](../SOURCES.md#ark-cp-eos-20261226)
+
+## 2026-12-26 批次 151 复核
+
+**按量接入**  方舟下线表列出 doubao-seed-2-0-code-preview-260215。未证实当前接入短名会路由至哪个版本，旧费率、调用资格待验。 [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)
+
+**共享规格**  方舟下线表列出 doubao-seed-2-0-code-preview-260215。未证实该短名固定映射到公告快照，不能据替换型号回填共享窗口与输出。 [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)
 
 ## 字段级来源记录
 
@@ -71,7 +77,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-2.0-code` | 256000 / 128000 | CNY：3.2 / 16 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `31638b64bb784e6aa0cdbdd3288c116b61d5e6014907cdd1960770e50f449a2f` |
+| `doubao-seed-2.0-code` | 256000 / 128000 | CNY：3.2 / 16 | 待核实 | [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `31638b64bb784e6aa0cdbdd3288c116b61d5e6014907cdd1960770e50f449a2f` |
 
 ### 历史记录 compute/coding-plans/volcengine-coding.json
 
@@ -133,7 +139,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-2.0-code` | 256000 / 128000 | 非计价主数据 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `cf70b712624ad35352dfd19f8d906fb50adfc457d3b39391456f564361fb9df6` |
+| `doubao-seed-2.0-code` | 256000 / 128000 | 非计价主数据 | 待核实 | [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `cf70b712624ad35352dfd19f8d906fb50adfc457d3b39391456f564361fb9df6` |
 
 ## 下次更新核查
 

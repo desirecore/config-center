@@ -3,11 +3,15 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`doubao-seedance-1.0-pro`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
 - [compute/model-specs/volcengine.json](../access/model-specs--volcengine.md)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格**  下线公告明确 doubao-seedance-1-0-pro-250528 于 11 月 24 日关停。保留历史匹配，不新增接入。 [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)
 
 ## 字段级来源记录
 
@@ -22,15 +26,19 @@
 <!-- source-details: {"config":"compute/model-specs/volcengine.json","id":"doubao-seedance-1.0-pro"} -->
 ```json
 {
-  "spec.serviceType": [
-    "video_gen"
-  ],
-  "spec.capabilities": [
-    "video_generation",
-    "image_to_video",
-    "text_to_video",
-    "first_last_frame"
-  ]
+  "spec": {
+    "capabilities": [
+      "video_generation",
+      "image_to_video",
+      "text_to_video",
+      "first_last_frame"
+    ],
+    "serviceType": [
+      "video_gen"
+    ],
+    "description": "Seedance 1.0 Pro，保留历史匹配，方舟 doubao-seedance-1-0-pro-250528 已于 2026-11-24 停止服务"
+  },
+  "match.exact.0": "doubao-seedance-1-0-pro-250528"
 }
 ```
 <!-- source-details:end -->
@@ -39,7 +47,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seedance-1.0-pro` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `32051a9f04462e68b7bcc122f2ecc86e97165caaf57498eb130c5464f5aeab24` |
+| `doubao-seedance-1.0-pro` | 未声明 / 未声明 | 非计价主数据 | `match.exact.0`→[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151) | [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | historical | `f6984557d5641391e202f7ac01df9fc422f3a80ea36f2fbd8c525ef6e1f72d59` |
 
 ## 下次更新核查
 
@@ -54,7 +62,7 @@
 {
   "formatVersion": 1,
   "supplier": "volcengine",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

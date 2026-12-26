@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`grok-4-3`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**共享规格**　原厂确认图文输入、推理、函数调用和 1000000 窗口。未将总窗口当作单次输出。目录使用 grok-4.3，旧连字符 ID 保留为本地规格键。 [x-grok-4-3-v151](../SOURCES.md#x-grok-4-3-v151) [x-change-v151](../SOURCES.md#x-change-v151)
 
 ## 适用接入面
 
@@ -42,7 +46,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `grok-4-3` | 1000000 / 未声明 | 非计价主数据 | 待核实 | [xai](../SOURCES.md#xai) | pending | `3a98611d4bdf605df812b42990f46e24f033ba5a671a0920011feb103954fffe` |
+| `grok-4-3` | 1000000 / 未声明 | 非计价主数据 | `spec.contextWindow`→[x-grok-4-3-v151](../SOURCES.md#x-grok-4-3-v151)、`spec.supportsReasoning`→[x-grok-4-3-v151](../SOURCES.md#x-grok-4-3-v151) | [xai](../SOURCES.md#xai)、[x-grok-4-3-v151](../SOURCES.md#x-grok-4-3-v151)、[x-change-v151](../SOURCES.md#x-change-v151) | partial | `3a98611d4bdf605df812b42990f46e24f033ba5a671a0920011feb103954fffe` |
 
 ## 下次更新核查
 
@@ -57,7 +61,7 @@
 {
   "formatVersion": 1,
   "supplier": "xai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -3,12 +3,16 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`hunyuan-turbos-vision`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
 - [compute/providers/tencent.json](../access/providers--tencent.md)
 - [compute/model-specs/tencent.json](../access/model-specs--tencent.md)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格**  智能体平台曾使用此短名，但其公告仅限该入口。TokenHub 的 vision-video 日期型号不能证明旧混元视觉规格。 [adp-vision-v151](../SOURCES.md#adp-vision-v151)、[teapi-v151](../SOURCES.md#teapi-v151)
 
 ## 字段级来源记录
 
@@ -87,7 +91,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `hunyuan-turbos-vision` | 32768 / 16384 | 非计价主数据 | 待核实 | [tencent](../SOURCES.md#tencent) | pending | `53202b5db52d8b440298d412236108c8499c869dd1f270c368febc9c8a6d3a8a` |
+| `hunyuan-turbos-vision` | 32768 / 16384 | 非计价主数据 | 待核实 | [adp-vision-v151](../SOURCES.md#adp-vision-v151)、[teapi-v151](../SOURCES.md#teapi-v151)、[tencent](../SOURCES.md#tencent) | pending | `53202b5db52d8b440298d412236108c8499c869dd1f270c368febc9c8a6d3a8a` |
 
 ## 下次更新核查
 
@@ -102,7 +106,7 @@
 {
   "formatVersion": 1,
   "supplier": "tencent",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -16,3 +16,4 @@
 - [2026-12-14 媒体生成 Profile 来源复核](source-rechecks/2026-12-14-media-profiles/README.md)
 
 - [2026-12-26 批次 150 迁移、计价与到期检查](source-rechecks/2026-12-26/v150.md)
+- [2026-12-26 批次 151 实际接入与共享规格逐项复核](source-rechecks/2026-12-26/v151/README.md)

@@ -1,6 +1,6 @@
 # TypeSafe Jev：来源导航
 
-[总索引](../../README.md) · [官网证据与边界](SOURCES.md)
+[总索引](../../README.md) · [官网证据与边界](SOURCES.md) · [规格核查](AUDIT.md)
 
 ## 接入面
 

@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`gpt-5.6-sol-pro`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**共享规格**　原厂说明 Pro 是支持型号上的 reasoning.mode，独立 Pro ID 页返回 404。保留精确平台历史标识作为兼容预算，无法把基础型号的窗口、输出、可用性直接认定为该标识的合同。 [o-56pro-v151](../SOURCES.md#o-56pro-v151) [o-56-v151](../SOURCES.md#o-56-v151) [o-gpt-5-6-sol-pro-v151](../SOURCES.md#o-gpt-5-6-sol-pro-v151)
 
 ## 适用接入面
 
@@ -37,7 +41,13 @@
     "agent"
   ],
   "spec.supportsReasoning": true,
-  "spec.releasedAt": "2026-07-09"
+  "spec.releasedAt": "2026-07-09",
+  "spec.description": "GPT-5.6 Sol Pro 为历史平台标识，未证实可直接作为原厂模型 ID。保留本仓兼容预算。",
+  "match": {
+    "exact": [
+      "gpt-5.6-sol-pro"
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -46,7 +56,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5.6-sol-pro` | 1050000 / 128000 | 非计价主数据 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `ad1c5f20e4315049e8b54c0a0a38592c8956b43b2ad3e76d1229beec4474ae42` |
+| `gpt-5.6-sol-pro` | 1050000 / 128000 | 非计价主数据 | 待核实 | [openai-models](../SOURCES.md#openai-models)、[o-56pro-v151](../SOURCES.md#o-56pro-v151)、[o-56-v151](../SOURCES.md#o-56-v151)、[o-gpt-5-6-sol-pro-v151](../SOURCES.md#o-gpt-5-6-sol-pro-v151) | pending | `d1eaf596f97e636d0da73c498e985e4632d45e1f611e861eb63410062d80b62f` |
 
 ## 下次更新核查
 
@@ -61,7 +71,7 @@
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

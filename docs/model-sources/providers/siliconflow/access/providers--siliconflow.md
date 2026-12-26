@@ -16,12 +16,16 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/siliconflow.json -->
-<!-- source-config-fingerprint: ca5a1f931ce95c420fdb0704dbfcc4ac9936ceec2844c8767c3934acc5aa096f -->
+<!-- source-config-fingerprint: 7b5e4d121e56e9fa0233dcd16bdac5f0f594a050109873d3a560b4207e8486e6 -->
+
+## 2026-12-26 变更
+
+下线两款旧 Qwen，改列当前可用的 Qwen3.8-27B。保留免费版向量模型。
 
 ## 关联模型
 
-- [`Qwen/Qwen3-Coder-480B-A35B-Instruct`](../models/qwen--qwen3-coder-480b-a35b-instruct.md)
-- [`Qwen/Qwen3-235B-A22B-Instruct-2507`](../models/qwen--qwen3-235b-a22b-instruct-2507.md)
+- [`Qwen/Qwen3.8-27B`](../models/qwen--qwen3.8-27b.md)
+
 - [`BAAI/bge-m3`](../models/baai--bge-m3.md)
 
 ## 更新前检查
@@ -35,7 +39,7 @@
 {
   "formatVersion": 1,
   "supplier": "siliconflow",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

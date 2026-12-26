@@ -5,6 +5,10 @@
 - 精确模型 ID：`claude-fable-5-1`。
 - 核验日期：2026-10-03；本轮复核仅限下表已核字段，其余仍待核实。
 
+## 2026-12-26 批次 151 核查
+
+**Claude Code 订阅**　Claude Code 默认 1M 窗口按十进制取 1000000，采用自适应思考，支持 low、medium、high、xhigh、max，默认 high。Fable 5.1 始终思考，保存的型号可能自动迁移到 Fable 别名。128000 是沿用原厂上限的规划值，订阅独立输出上限和账号权限待验。 [a-code-models-v151](../SOURCES.md#a-code-models-v151) [a-fable-5-1-v151](../SOURCES.md#a-fable-5-1-v151)
+
 ## 适用接入面
 
 - [compute/providers/anthropic-claude.json](../access/providers--anthropic-claude.md)
@@ -59,7 +63,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `claude-fable-5-1` | 1000000 / 128000 | USD：未声明 / 未声明 | `modelName`→[claude-fable51](../SOURCES.md#claude-fable51) | [claude-models](../SOURCES.md#claude-models), [claude-fable51](../SOURCES.md#claude-fable51) | partial | `8676a78498c4b22fa8d9a383970c53c8a20da7a335a507290c4e5513c29d0e99` |
+| `claude-fable-5-1` | 1000000 / 128000 | USD：未声明 / 未声明 | `modelName`→[claude-fable51](../SOURCES.md#claude-fable51)、`contextWindow`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.adaptiveThinking`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.reasoning.defaultEffort`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.reasoning.supportedEfforts`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.thinkingOnly`→[a-fable-5-1-v151](../SOURCES.md#a-fable-5-1-v151) | [claude-models](../SOURCES.md#claude-models)、[claude-fable51](../SOURCES.md#claude-fable51)、[a-code-models-v151](../SOURCES.md#a-code-models-v151)、[a-fable-5-1-v151](../SOURCES.md#a-fable-5-1-v151) | partial | `8676a78498c4b22fa8d9a383970c53c8a20da7a335a507290c4e5513c29d0e99` |
 
 ### compute/providers/anthropic.json
 
@@ -191,7 +195,7 @@
 {
   "formatVersion": 1,
   "supplier": "anthropic",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

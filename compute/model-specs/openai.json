@@ -322,7 +322,6 @@
       },
       "id": "gpt-image-2",
       "spec": {
-        "contextWindow": 400000,
         "capabilities": [
           "image_generation",
           "image_editing",
@@ -331,7 +330,7 @@
         "serviceType": [
           "image_gen"
         ],
-        "description": "OpenAI GPT Image 2 文生图模型，支持高质量图片生成与编辑，400K 上下文"
+        "description": "GPT Image 2 图像生成与编辑，支持文本和图像输入、图像输出"
       }
     },
     {
@@ -1017,7 +1016,7 @@
         "serviceType": [
           "image_gen"
         ],
-        "description": "OpenAI 高质量文生图模型"
+        "description": "DALL·E 3 已停服，仅保留历史图像模型规格"
       }
     },
     {
@@ -1043,7 +1042,7 @@
           "omni"
         ],
         "defaultTemperature": 0.7,
-        "description": "OpenAI 全能实时模型，支持语音 + 文本 + 视觉"
+        "description": "GPT-4o Realtime 旧标识，原厂公告 2027-01-20 停服，当前未预设直连"
       }
     },
     {
@@ -1070,7 +1069,7 @@
           "realtime_voice"
         ],
         "defaultTemperature": 0.7,
-        "description": "OpenAI 实时语音交互模型（预览版）"
+        "description": "GPT-4o Realtime Preview 已停服，仅保留历史规格"
       }
     },
     {
@@ -1085,8 +1084,8 @@
       },
       "id": "gpt-oss-120b",
       "spec": {
-        "contextWindow": 128000,
-        "maxOutputTokens": 16384,
+        "contextWindow": 131072,
+        "maxOutputTokens": 131072,
         "capabilities": [
           "chat",
           "code",
@@ -1096,7 +1095,7 @@
         "serviceType": [
           "chat"
         ],
-        "description": "OpenAI 开源 120B 模型（通过 OpenRouter 提供，:free 层）"
+        "description": "OpenAI gpt-oss-120b 开放权重推理模型，部署端的可用窗口和输出上限需单独确认"
       }
     },
     {
@@ -1163,7 +1162,7 @@
           "chat"
         ],
         "supportsReasoning": true,
-        "description": "GPT-5.6 Sol 的 Pro 固定推理变体，由上游以 reasoning.mode=pro 提供",
+        "description": "GPT-5.6 Sol Pro 为历史平台标识，未证实可直接作为原厂模型 ID。保留本仓兼容预算。",
         "releasedAt": "2026-07-09"
       }
     },
@@ -1231,7 +1230,7 @@
           "chat"
         ],
         "supportsReasoning": true,
-        "description": "GPT-5.6 Terra 的 Pro 固定推理变体，由上游以 reasoning.mode=pro 提供",
+        "description": "GPT-5.6 Terra Pro 为历史平台标识，未证实可直接作为原厂模型 ID。保留本仓兼容预算。",
         "releasedAt": "2026-07-09"
       }
     },
@@ -1300,7 +1299,7 @@
           "chat"
         ],
         "supportsReasoning": true,
-        "description": "GPT-5.6 Luna 的 Pro 固定推理变体，由上游以 reasoning.mode=pro 提供",
+        "description": "GPT-5.6 Luna Pro 为历史平台标识，未证实可直接作为原厂模型 ID。保留本仓兼容预算。",
         "releasedAt": "2026-07-09"
       }
     },
@@ -1343,7 +1342,7 @@
       }
     },
     {
-      "displayName": "GPT-5.3 Codex Spark（Pro 专属）",
+      "displayName": "GPT-5.3 Codex Spark（订阅已退役）",
       "id": "gpt-5.3-codex-spark",
       "spec": {
         "contextWindow": 128000,
@@ -1360,7 +1359,7 @@
       "routing": {
         "tier": "lightweight",
         "routingPriority": 30,
-        "eligibleForAgent": true,
+        "eligibleForAgent": false,
         "defaultReference": false,
         "reasoning": {
           "supportedModes": [

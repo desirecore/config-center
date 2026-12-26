@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`gemini-3.8-flash-lite-tts`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**共享规格**　型号页分别列出最大输入 8192 与最大输出 16384。V2 记录独立输入，V1 保留输出，未假定总窗口。语音输出为 Gemini API 服务端限制，输出大于输入是独立额度。仅登记规格。 [g-gemini-3-8-flash-lite-tts-v151](../SOURCES.md#g-gemini-3-8-flash-lite-tts-v151)
 
 ## 适用接入面
 
@@ -28,7 +32,14 @@
   "spec.capabilities": [
     "tts",
     "fast"
-  ]
+  ],
+  "spec.maxOutputTokens": 16384,
+  "spec.description": "gemini-3.8-flash-lite-tts，官方模型目录；原生音频协议需客户端适配",
+  "match": {
+    "exact": [
+      "gemini-3.8-flash-lite-tts"
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -37,7 +48,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-3.8-flash-lite-tts` | 未声明 / 未声明 | 非计价主数据 | `id`→[google-models](../SOURCES.md#google-models) | [google-models](../SOURCES.md#google-models) | partial | `b28ee963b0339b8c5c3146926f37e8d7e9e101e3bb93a079173a9b60516a70b1` |
+| `gemini-3.8-flash-lite-tts` | 未声明 / 16384 | 非计价主数据 | `id`→[g-gemini-3-8-flash-lite-tts-v151](../SOURCES.md#g-gemini-3-8-flash-lite-tts-v151)、`spec.maxOutputTokens`→[g-gemini-3-8-flash-lite-tts-v151](../SOURCES.md#g-gemini-3-8-flash-lite-tts-v151)、`spec.serviceType`→[g-gemini-3-8-flash-lite-tts-v151](../SOURCES.md#g-gemini-3-8-flash-lite-tts-v151) | [google-models](../SOURCES.md#google-models)、[g-gemini-3-8-flash-lite-tts-v151](../SOURCES.md#g-gemini-3-8-flash-lite-tts-v151) | partial | `1e17e1cb53b672fc2e164f45b5c93014991266d131936f67ce7eb888089f9cf4` |
 
 ## 下次更新核查
 
@@ -52,7 +63,7 @@
 {
   "formatVersion": 1,
   "supplier": "google",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -3,11 +3,15 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`doubao-seedance-2-0-260128`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
 - [compute/providers/volcengine.json](../access/providers--volcengine.md)
+
+## 2026-12-26 批次 151 复核
+
+**按量接入**  官方任务接口确认日期 ID、15 秒上限、最多 9 张参考图及任务路径。720p、1080p 为客户端子集，不扩展到 4K。 [ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-video-api-v151](../SOURCES.md#ark-video-api-v151)、[ark-vidref-v151](../SOURCES.md#ark-vidref-v151)
 
 ## 字段级来源记录
 
@@ -48,7 +52,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seedance-2-0-260128` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `a95a20d81bb8080a004c156a0d477848793fa2ae83a4172fd7089d0618f3b69e` |
+| `doubao-seedance-2-0-260128` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[ark-table-v151](../SOURCES.md#ark-table-v151)、`extra.endpoint`→[ark-video-api-v151](../SOURCES.md#ark-video-api-v151)、`extra.maxVideoDuration`→[ark-table-v151](../SOURCES.md#ark-table-v151)、`extra.maxReferenceImages`→[ark-video-api-v151](../SOURCES.md#ark-video-api-v151) | [ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-video-api-v151](../SOURCES.md#ark-video-api-v151)、[ark-vidref-v151](../SOURCES.md#ark-vidref-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | partial | `a95a20d81bb8080a004c156a0d477848793fa2ae83a4172fd7089d0618f3b69e` |
 
 ## 下次更新核查
 
@@ -63,7 +67,7 @@
 {
   "formatVersion": 1,
   "supplier": "volcengine",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

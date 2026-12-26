@@ -5,6 +5,10 @@
 - 精确模型 ID：`whisper-1`。
 - 核验日期：2026-11-01；只核对弃用公告与精确 ID，其余字段仍是 2026-10-03 迁移记录。
 
+## 2026-12-26 批次 151 核查
+
+**共享规格**　型号页明确录音转写，按时长计费，原厂将于 2027-02-26 停服。共享规格只登记服务类型，不写入价格。 [o-whisper-1-v151](../SOURCES.md#o-whisper-1-v151) [o-deprecations-v151](../SOURCES.md#o-deprecations-v151)
+
 ## 2026-12-26 批次 150 核查
 
 每分钟音频 0.006 美元。V2 保留金额及输入方向，单位为 `minute`。V1 移除按 token 解释的 `inputPrice`，以现有计费说明展示每分钟价格。[openai-whisper-1-v150](../SOURCES.md#openai-whisper-1-v150)
@@ -76,7 +80,7 @@ OpenAI 于 2026-08-26 公告弃用，2027-02-26 停服，推荐替代 `gpt-trans
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `whisper-1` | 未声明 / 未声明 | 非计价主数据 | `id`→[openai-whisper-1-v150](../SOURCES.md#openai-whisper-1-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-transcription-deprecations](../SOURCES.md#openai-transcription-deprecations)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-whisper-1-v150](../SOURCES.md#openai-whisper-1-v150) | partial | `1dee3ac7f8e5ba204e6d9f570802686666143bd596c6b8a0ddccec1b53f80b85` |
+| `whisper-1` | 未声明 / 未声明 | 非计价主数据 | `id`→[o-whisper-1-v151](../SOURCES.md#o-whisper-1-v151)、`spec.serviceType`→[o-whisper-1-v151](../SOURCES.md#o-whisper-1-v151) | [openai-models](../SOURCES.md#openai-models)、[openai-transcription-deprecations](../SOURCES.md#openai-transcription-deprecations)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-whisper-1-v150](../SOURCES.md#openai-whisper-1-v150)、[o-whisper-1-v151](../SOURCES.md#o-whisper-1-v151)、[o-deprecations-v151](../SOURCES.md#o-deprecations-v151) | partial | `1dee3ac7f8e5ba204e6d9f570802686666143bd596c6b8a0ddccec1b53f80b85` |
 
 ## 下次更新核查
 

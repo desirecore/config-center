@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`gpt-reserve`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**Codex 订阅**　原厂 API 和订阅候选页均返回 404，公开目录及固定版本客户端清单未列出此标识。保留既有手选兼容预算，未认定其窗口、推理或账号权限。 [o-gpt-reserve-v151](../SOURCES.md#o-gpt-reserve-v151) [o-reserve-v151](../SOURCES.md#o-reserve-v151) [o-git-v151](../SOURCES.md#o-git-v151) [o-code-v151](../SOURCES.md#o-code-v151) [o-alias-v151](../SOURCES.md#o-alias-v151)
+
+**共享规格**　原厂 API 和订阅候选页均返回 404，公开目录及固定版本客户端清单未列出此标识。保留既有手选兼容预算，未认定其窗口、推理或账号权限。 [o-gpt-reserve-v151](../SOURCES.md#o-gpt-reserve-v151) [o-reserve-v151](../SOURCES.md#o-reserve-v151) [o-git-v151](../SOURCES.md#o-git-v151) [o-code-v151](../SOURCES.md#o-code-v151) [o-alias-v151](../SOURCES.md#o-alias-v151)
 
 ## 适用接入面
 
@@ -55,7 +61,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-reserve` | 272000 / 128000 | USD：未声明 / 未声明 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `51eb1a1ba49b545eba97e2ae1ceb60d7e36b19a7e31ba018e31b4f33ba788bda` |
+| `gpt-reserve` | 272000 / 128000 | USD：未声明 / 未声明 | 待核实 | [openai-models](../SOURCES.md#openai-models)、[o-gpt-reserve-v151](../SOURCES.md#o-gpt-reserve-v151)、[o-reserve-v151](../SOURCES.md#o-reserve-v151)、[o-git-v151](../SOURCES.md#o-git-v151)、[o-code-v151](../SOURCES.md#o-code-v151)、[o-alias-v151](../SOURCES.md#o-alias-v151) | pending | `51eb1a1ba49b545eba97e2ae1ceb60d7e36b19a7e31ba018e31b4f33ba788bda` |
 
 ### compute/model-specs/openai.json
 
@@ -104,7 +110,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-reserve` | 1050000 / 128000 | 非计价主数据 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `5798fa677d14df133dc99ed0d8624da2f1e750125e0358ed6d004767d0f4c065` |
+| `gpt-reserve` | 1050000 / 128000 | 非计价主数据 | 待核实 | [openai-models](../SOURCES.md#openai-models)、[o-gpt-reserve-v151](../SOURCES.md#o-gpt-reserve-v151)、[o-reserve-v151](../SOURCES.md#o-reserve-v151)、[o-git-v151](../SOURCES.md#o-git-v151)、[o-code-v151](../SOURCES.md#o-code-v151)、[o-alias-v151](../SOURCES.md#o-alias-v151) | pending | `5798fa677d14df133dc99ed0d8624da2f1e750125e0358ed6d004767d0f4c065` |
 
 ## 下次更新核查
 
@@ -119,7 +125,7 @@
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

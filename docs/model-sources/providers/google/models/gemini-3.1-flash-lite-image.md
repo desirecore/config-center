@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`gemini-3.1-flash-lite-image`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**共享规格**　型号页分别列出最大输入 65536 与最大输出 4096。V2 记录独立输入，V1 保留输出，未假定总窗口。此型号支持 minimal 和 high 思考。仅登记规格。 [g-gemini-3-1-flash-lite-image-v151](../SOURCES.md#g-gemini-3-1-flash-lite-image-v151)
 
 ## 适用接入面
 
@@ -22,7 +26,6 @@
 <!-- source-details: {"config":"compute/model-specs/google.json","id":"gemini-3.1-flash-lite-image"} -->
 ```json
 {
-  "spec.contextWindow": 65536,
   "spec.maxOutputTokens": 4096,
   "spec.serviceType": [
     "image_gen"
@@ -35,7 +38,13 @@
     "tool_use"
   ],
   "spec.supportsReasoning": true,
-  "spec.releasedAt": "2026-06-30"
+  "spec.releasedAt": "2026-06-30",
+  "spec.description": "Nano Banana 2 Lite，Google 面向高吞吐图像生成与编辑的轻量模型",
+  "match": {
+    "exact": [
+      "gemini-3.1-flash-lite-image"
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -44,7 +53,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-3.1-flash-lite-image` | 65536 / 4096 | 非计价主数据 | `id`→[google-models](../SOURCES.md#google-models) | [google-models](../SOURCES.md#google-models) | partial | `49ab18e2d07ece4c88a2b23c93fe741ed0f5426330ed4f0ef6272c0b0024cd33` |
+| `gemini-3.1-flash-lite-image` | 未声明 / 4096 | 非计价主数据 | `id`→[g-gemini-3-1-flash-lite-image-v151](../SOURCES.md#g-gemini-3-1-flash-lite-image-v151)、`spec.maxOutputTokens`→[g-gemini-3-1-flash-lite-image-v151](../SOURCES.md#g-gemini-3-1-flash-lite-image-v151)、`spec.serviceType`→[g-gemini-3-1-flash-lite-image-v151](../SOURCES.md#g-gemini-3-1-flash-lite-image-v151)、`spec.supportsReasoning`→[g-gemini-3-1-flash-lite-image-v151](../SOURCES.md#g-gemini-3-1-flash-lite-image-v151) | [google-models](../SOURCES.md#google-models)、[g-gemini-3-1-flash-lite-image-v151](../SOURCES.md#g-gemini-3-1-flash-lite-image-v151) | partial | `3e9c950ac0e17162a950bb232a529775b8ced6fab4854993bb8e1432240f1da2` |
 
 ## 下次更新核查
 
@@ -59,7 +68,7 @@
 {
   "formatVersion": 1,
   "supplier": "google",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

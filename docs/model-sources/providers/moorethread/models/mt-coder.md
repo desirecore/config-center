@@ -3,11 +3,15 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`mt-coder`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
 - [compute/coding-plans/moorethread-coding.json](../access/coding-plans--moorethread-coding.md)
+
+## 2026-12-26 批次 151 复核
+
+**套餐接入**  现行夸娥云套餐使用 coding-plan-endpoint.kuaecloud.net/v1 和 GLM-4.7 示例。未证实 mt-coder 别名与旧地址的去向，保留原有凭据边界。 [mt-plan-v151](../SOURCES.md#mt-plan-v151)、[mt-tools-v151](../SOURCES.md#mt-tools-v151)
 
 ## 字段级来源记录
 
@@ -37,7 +41,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mt-coder` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [moorethread](../SOURCES.md#moorethread) | pending | `62161081d412a0f1212c68ded49b74bbd8ef15277807b7a71cee948a244a0a66` |
+| `mt-coder` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [mt-plan-v151](../SOURCES.md#mt-plan-v151)、[mt-tools-v151](../SOURCES.md#mt-tools-v151)、[moorethread](../SOURCES.md#moorethread) | pending | `62161081d412a0f1212c68ded49b74bbd8ef15277807b7a71cee948a244a0a66` |
 
 ## 下次更新核查
 
@@ -52,7 +56,7 @@
 {
   "formatVersion": 1,
   "supplier": "moorethread",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

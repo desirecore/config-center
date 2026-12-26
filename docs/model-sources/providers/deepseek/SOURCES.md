@@ -37,6 +37,34 @@
 
 [官网原文](https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/)（`fetched`）。中文原厂思考指南列出 low、high 和 max 三档及默认值，说明关闭方式、不同型号的采样限制和工具轮次思考回传要求。英文入口重试超时，使用此页正文。
 
+## 2026-12-26 批次 151 逐项复核
+
+旧名称和固定版本分别核查。下线或转发只针对 DeepSeek 的直连入口，不把其他供应商仍使用的版本名判为全局停服。权重配置的位置数与托管 API 对外公布的预算独立记录。
+
+### ds-events-v151
+
+[官方入口](https://api-docs.deepseek.com/zh-cn/updates/) · `fetched`。历史兼容名称在 V4 上对应的思考模式、7 月切换、视觉实验版与 9 月转发记录。
+
+### ds-apr-v151
+
+[官方入口](https://api-docs.deepseek.com/zh-cn/news/news260424/) · `fetched`。2026 年 4 月 V4 Flash 与 Pro 的 1M 窗口。
+
+### ds-aug-v151
+
+[官方入口](https://api-docs.deepseek.com/zh-cn/news/news260813/) · `fetched`。0813 正式版、V4 Pro 与 Flash 的思考档位和协议支持。
+
+### ds-now-v151
+
+[官方入口](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/) · `fetched`。直连 Pro 当前是 0813，支持思考和非思考，1M 总窗口、最大输出 384K。
+
+### ds-0731-v151
+
+[官方入口](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731/raw/main/config.json) · `fetched`。Flash 0731 权重的最大位置数为 1048576，不能当作托管端的输入上限。
+
+### ds-0813-v151
+
+[官方入口](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813/raw/main/config.json) · `fetched`。Pro 0813 最大位置数与原厂托管窗口分开。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -93,6 +121,66 @@
       "checkedAt": "2026-12-26",
       "contentSha256": "2bef8f1baa83d3031a0aa9797a849818ffcea113554f7b1e89eeca9a9e7baab7",
       "resolvedUrl": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/"
+    },
+    {
+      "id": "ds-events-v151",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "resolvedUrl": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "kind": "official-doc",
+      "scope": "历史兼容名称在 V4 上对应的思考模式、7 月切换、视觉实验版与 9 月转发记录。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "dcbc1471d1ef15c754aa5d4920ab24b093760c6d4110db3cf4d2f1848a5c5cf2"
+    },
+    {
+      "id": "ds-apr-v151",
+      "url": "https://api-docs.deepseek.com/zh-cn/news/news260424/",
+      "resolvedUrl": "https://api-docs.deepseek.com/zh-cn/news/news260424/",
+      "kind": "official-doc",
+      "scope": "2026 年 4 月 V4 Flash 与 Pro 的 1M 窗口。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "221bfe8670d7db0be673c0420e841d529d61bf8bd9394fcd5f74f49a4271d569"
+    },
+    {
+      "id": "ds-aug-v151",
+      "url": "https://api-docs.deepseek.com/zh-cn/news/news260813/",
+      "resolvedUrl": "https://api-docs.deepseek.com/zh-cn/news/news260813/",
+      "kind": "official-doc",
+      "scope": "0813 正式版、V4 Pro 与 Flash 的思考档位和协议支持。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "d7a60e2da133128cc5f82d73b556e4fd52bc543785d3a323be1bb86d0253baa8"
+    },
+    {
+      "id": "ds-now-v151",
+      "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+      "resolvedUrl": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+      "kind": "official-doc",
+      "scope": "直连 Pro 当前是 0813，支持思考和非思考，1M 总窗口、最大输出 384K。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "ee96605e4f544e39919083e282456a783cc99786a68b505fb8c3442bc7892b39"
+    },
+    {
+      "id": "ds-0731-v151",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731/raw/main/config.json",
+      "resolvedUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731/raw/main/config.json",
+      "kind": "official-repository",
+      "scope": "Flash 0731 权重的最大位置数为 1048576，不能当作托管端的输入上限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "6c8f3d2d3b48707541b88f32f22ef3f0f8a6b57d8523281e2b8d3cdb0ae9a023"
+    },
+    {
+      "id": "ds-0813-v151",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813/raw/main/config.json",
+      "resolvedUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813/raw/main/config.json",
+      "kind": "official-repository",
+      "scope": "Pro 0813 最大位置数与原厂托管窗口分开。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "9dd2a89255469e120b333668ef5a169b7ae46c00f6bbab786bf0be457546aec0"
     }
   ]
 }

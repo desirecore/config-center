@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`o3-pro`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**共享规格**　原厂标为已停服，只保留历史匹配。型号页确认窗口 200000、最大输出 100000。 [o-o3-pro-v151](../SOURCES.md#o-o3-pro-v151) [o-deprecations-v151](../SOURCES.md#o-deprecations-v151)
 
 ## 适用接入面
 
@@ -77,7 +81,7 @@ OpenAI API 将 `o3-pro` 与 `o3-pro-2025-06-10` 的停服日列为 2026-12-11。
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `o3-pro` | 200000 / 100000 | 非计价主数据 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `9053d8e0be39ea24bb76e636bbd15e4007cff45f270d6696281564b4e4d4a8f0` |
+| `o3-pro` | 200000 / 100000 | 非计价主数据 | `id`→[o-o3-pro-v151](../SOURCES.md#o-o3-pro-v151)、`spec.contextWindow`→[o-o3-pro-v151](../SOURCES.md#o-o3-pro-v151)、`spec.maxOutputTokens`→[o-o3-pro-v151](../SOURCES.md#o-o3-pro-v151)、`spec.supportsReasoning`→[o-o3-pro-v151](../SOURCES.md#o-o3-pro-v151) | [openai-models](../SOURCES.md#openai-models)、[o-o3-pro-v151](../SOURCES.md#o-o3-pro-v151)、[o-deprecations-v151](../SOURCES.md#o-deprecations-v151) | historical | `9053d8e0be39ea24bb76e636bbd15e4007cff45f270d6696281564b4e4d4a8f0` |
 
 ## 下次更新核查
 
@@ -92,7 +96,7 @@ OpenAI API 将 `o3-pro` 与 `o3-pro-2025-06-10` 的停服日列为 2026-12-11。
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

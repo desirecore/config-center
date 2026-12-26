@@ -8,15 +8,15 @@
 
 无该类记录。
 
-## 未取得可读官网证据（1 条）
+## 未取得可读官网证据（0 条）
+
+无该类记录。
+
+## 入口有读取记录，但本条模型无字段证明（1 条）
 
 | 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
 | --- | --- | --- | --- |
-| [`mt-coder`](../../model-sources/providers/moorethread/models/mt-coder.md) | [`compute/coding-plans/moorethread-coding.json`](../../../compute/coding-plans/moorethread-coding.json) | `modelName` | [moorethread](../../model-sources/providers/moorethread/SOURCES.md#moorethread)：shell |
-
-## 入口有读取记录，但本条模型无字段证明（0 条）
-
-无该类记录。
+| [`mt-coder`](../../model-sources/providers/moorethread/models/mt-coder.md) | [`compute/coding-plans/moorethread-coding.json`](../../../compute/coding-plans/moorethread-coding.json) | `modelName` | [mt-plan-v151](../../model-sources/providers/moorethread/SOURCES.md#mt-plan-v151)：fetched；[mt-tools-v151](../../model-sources/providers/moorethread/SOURCES.md#mt-tools-v151)：fetched；[moorethread](../../model-sources/providers/moorethread/SOURCES.md#moorethread)：shell |
 
 ## 仅确认 ID，参数来源未登记（0 条）
 

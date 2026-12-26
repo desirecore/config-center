@@ -3,12 +3,16 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`hunyuan-t1-latest`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
 - [compute/providers/tencent.json](../access/providers--tencent.md)
 - [compute/model-specs/tencent.json](../access/model-specs--tencent.md)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格**  迁移指南点名 TokenHub 不支持 hunyuan-t1-latest，旧平台已停服。共享记录仅供识别，未重新核实其窗口、输出及采样参数。 [migration-v151](../SOURCES.md#migration-v151)、[legacy-v151](../SOURCES.md#legacy-v151)
 
 ## 字段级来源记录
 
@@ -86,7 +90,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `hunyuan-t1-latest` | 262144 / 32768 | 非计价主数据 | 待核实 | [tencent](../SOURCES.md#tencent) | pending | `833f1126bb1553fdfa9720fad7f9e00af6a585b2c3ca3f9544a6daa351b5aa85` |
+| `hunyuan-t1-latest` | 262144 / 32768 | 非计价主数据 | `id`→[migration-v151](../SOURCES.md#migration-v151) | [migration-v151](../SOURCES.md#migration-v151)、[legacy-v151](../SOURCES.md#legacy-v151)、[tencent](../SOURCES.md#tencent) | historical | `833f1126bb1553fdfa9720fad7f9e00af6a585b2c3ca3f9544a6daa351b5aa85` |
 
 ## 下次更新核查
 
@@ -101,7 +105,7 @@
 {
   "formatVersion": 1,
   "supplier": "tencent",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

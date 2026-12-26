@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`gpt-5.6-luna`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**Codex 订阅**　官方 Codex 固定版本清单列默认窗口 272000，默认推理 medium。仅开放客户端能表达的 low 至 max 交集，128000 是本仓输出预算，未核实账号硬上限。 [o-git-v151](../SOURCES.md#o-git-v151) [o-code-v151](../SOURCES.md#o-code-v151)
+
+**共享规格**　原厂 1050000 窗口、922000 独立输入、128000 输出，支持推理。服务端账户权限和订阅实际额度另核。 [o-gpt-5-6-luna-v151](../SOURCES.md#o-gpt-5-6-luna-v151) [o-56-v151](../SOURCES.md#o-56-v151)
 
 ## 适用接入面
 
@@ -46,7 +52,8 @@
       "max"
     ],
     "defaultEffort": "medium"
-  }
+  },
+  "description": "GPT-5.6 Luna，Codex 默认窗口 272000，订阅额度与实际可用性取决于账号"
 }
 ```
 <!-- source-details:end -->
@@ -55,7 +62,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5.6-luna` | 272000 / 128000 | USD：未声明 / 未声明 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `93c616f629edcb11750fe6771d2cb8b64e69b63329636bbade10f11a982a2716` |
+| `gpt-5.6-luna` | 272000 / 128000 | USD：未声明 / 未声明 | `modelName`→[o-git-v151](../SOURCES.md#o-git-v151)、`contextWindow`→[o-git-v151](../SOURCES.md#o-git-v151)、`extra.reasoning.defaultEffort`→[o-git-v151](../SOURCES.md#o-git-v151)、`extra.reasoning.supportedEfforts`→[o-git-v151](../SOURCES.md#o-git-v151) | [openai-models](../SOURCES.md#openai-models)、[o-git-v151](../SOURCES.md#o-git-v151)、[o-code-v151](../SOURCES.md#o-code-v151) | partial | `88952d8d1eaa47cf7987330a798d3f6e49239437a7e9073c8a785db4641d7b2a` |
 
 ### compute/model-specs/openai.json
 
@@ -104,7 +111,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5.6-luna` | 1050000 / 128000 | 非计价主数据 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `0bbc623ae4a38aa0fd2e3d38cfb1bb9d562221bbaececcab78bf8c6e9224aef6` |
+| `gpt-5.6-luna` | 1050000 / 128000 | 非计价主数据 | `id`→[o-gpt-5-6-luna-v151](../SOURCES.md#o-gpt-5-6-luna-v151)、`spec.contextWindow`→[o-gpt-5-6-luna-v151](../SOURCES.md#o-gpt-5-6-luna-v151)、`spec.maxOutputTokens`→[o-gpt-5-6-luna-v151](../SOURCES.md#o-gpt-5-6-luna-v151)、`spec.supportsReasoning`→[o-gpt-5-6-luna-v151](../SOURCES.md#o-gpt-5-6-luna-v151) | [openai-models](../SOURCES.md#openai-models)、[o-gpt-5-6-luna-v151](../SOURCES.md#o-gpt-5-6-luna-v151)、[o-56-v151](../SOURCES.md#o-56-v151) | partial | `0bbc623ae4a38aa0fd2e3d38cfb1bb9d562221bbaececcab78bf8c6e9224aef6` |
 
 ## 下次更新核查
 
@@ -119,7 +126,7 @@
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`grok-4.5`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**共享规格**　原厂确认图文输入、推理、函数调用和 500000 窗口。4.5 页未单列输出上限，移除缺少证据的 450000。 [x-grok-4-5-v151](../SOURCES.md#x-grok-4-5-v151) [x-change-v151](../SOURCES.md#x-change-v151)
 
 ## 适用接入面
 
@@ -23,7 +27,6 @@
 ```json
 {
   "spec.contextWindow": 500000,
-  "spec.maxOutputTokens": 450000,
   "spec.serviceType": [
     "chat",
     "reasoning"
@@ -38,7 +41,13 @@
   ],
   "spec.supportsReasoning": true,
   "spec.releasedAt": "2026-07-08",
-  "spec.extra.thinkingOnly": true
+  "spec.extra.thinkingOnly": true,
+  "spec.description": "xAI Grok 4.5，面向编程、知识工作和 STEM 的旗舰推理模型",
+  "match": {
+    "exact": [
+      "grok-4.5"
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -47,7 +56,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `grok-4.5` | 500000 / 450000 | 非计价主数据 | 待核实 | [xai](../SOURCES.md#xai) | pending | `3ce065e502bf8d1e6297adee096f6b4a7111ec0a0044f7e0184c0956528735a4` |
+| `grok-4.5` | 500000 / 未声明 | 非计价主数据 | `id`→[x-grok-4-5-v151](../SOURCES.md#x-grok-4-5-v151)、`spec.contextWindow`→[x-grok-4-5-v151](../SOURCES.md#x-grok-4-5-v151)、`spec.supportsReasoning`→[x-grok-4-5-v151](../SOURCES.md#x-grok-4-5-v151) | [xai](../SOURCES.md#xai)、[x-grok-4-5-v151](../SOURCES.md#x-grok-4-5-v151)、[x-change-v151](../SOURCES.md#x-change-v151) | partial | `2b4022314e4103ff865af7fe1b333a93f299860f75dc435d72356ac0036e91e9` |
 
 ## 下次更新核查
 
@@ -62,7 +71,7 @@
 {
   "formatVersion": 1,
   "supplier": "xai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

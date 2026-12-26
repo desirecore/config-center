@@ -85,6 +85,54 @@ K3 国内端点和 low/high/max（默认 max）、始终思考、固定采样参
 
 [官网原文](https://www.kimi.com/code/docs/en/kimi-code/models)（`fetched`）。Kimi Code 模型配置表明确 k3.2-flash 的账户档位、最大窗口、模态与强制思考三档。该订阅未列明独立输出上限。
 
+## 2026-12-26 批次 151 逐项复核
+
+按量 API 将已下线与仅限存量账号的模型分开处理。Kimi Code 订阅使用独立的模型表和推理参数。原厂权重卡用于核对历史标识及模型结构，不能代替当前各渠道的可用性和费用。
+
+### kimi-state-v151
+
+[官方入口](https://platform.kimi.com/docs/models.md) · `fetched`。模型列表逐个注明已下线的 API ID，以及 K2.6、K2.7 Code 和高速版的存量账号限制。
+
+### kimi-events-v151
+
+[官方入口](https://platform.kimi.com/docs/changelog.md) · `fetched`。2026 年 5 月和 8 月旧 K2 及 Moonshot V1 停服记录。
+
+### kimi-params-v151
+
+[官方入口](https://platform.kimi.com/docs/api/models-overview.md) · `fetched`。原厂存量 K2 模型的思考、采样和工具选择限制。
+
+### kimi-code-current-v151
+
+[官方入口](https://www.kimi.com/code/docs/en/kimi-code/models) · `fetched`。Kimi Code 公共套餐页面中 K2.8 Preview 的调用 ID、档位、图像与视频输入以及最高窗口。
+
+### kimi-cost-v151
+
+[官方入口](https://platform.kimi.com/docs/pricing/chat.md) · `fetched`。K2 系列当时的 262144 窗口。K2.5 已列入下线表，不能从本页推测托管供应商上限。
+
+### kimi-k25-model-v151
+
+[官方入口](https://huggingface.co/moonshotai/Kimi-K2.5) · `fetched`。K2.5 发布者模型卡，256K 及多模态、思考模式、工具说明。
+
+### kimi-k25-config-v151
+
+[官方入口](https://huggingface.co/moonshotai/Kimi-K2.5/raw/main/config.json) · `fetched`。K2.5 官方权重配置中最大位置数 262144。
+
+### kimi-think-model-v151
+
+[官方入口](https://huggingface.co/moonshotai/Kimi-K2-Thinking) · `fetched`。K2 Thinking 原厂 256K 规格和推理能力。
+
+### kimi-think-config-v151
+
+[官方入口](https://huggingface.co/moonshotai/Kimi-K2-Thinking/raw/main/config.json) · `fetched`。K2 Thinking 官方权重的最大位置数，不据此推断生成上限。
+
+### kimi-k2-original-v151
+
+[官方入口](https://huggingface.co/moonshotai/Kimi-K2-Instruct) · `fetched`。原始 K2 Instruct 上下文为 128K。
+
+### kimi-k2-revision-v151
+
+[官方入口](https://huggingface.co/moonshotai/Kimi-K2-Instruct-0905) · `fetched`。0905 更新为 256K，不能将其套用于所有未注明版本的短名。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -201,6 +249,116 @@ K3 国内端点和 low/high/max（默认 max）、始终思考、固定采样参
       "checkedAt": "2026-12-26",
       "contentSha256": "4911394251be1cfe6d1363f3c06f88ae8f02045a2c37b52842ef7f32682eebe4",
       "resolvedUrl": "https://www.kimi.com/code/docs/en/kimi-code/models"
+    },
+    {
+      "id": "kimi-state-v151",
+      "url": "https://platform.kimi.com/docs/models.md",
+      "resolvedUrl": "https://platform.kimi.com/docs/models.md",
+      "kind": "official-doc",
+      "scope": "模型列表逐个注明已下线的 API ID，以及 K2.6、K2.7 Code 和高速版的存量账号限制。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "eae49f5ad27b4c791e67224aeae752541b655e534c7802064dcc5d098d4f7001"
+    },
+    {
+      "id": "kimi-events-v151",
+      "url": "https://platform.kimi.com/docs/changelog.md",
+      "resolvedUrl": "https://platform.kimi.com/docs/changelog.md",
+      "kind": "official-doc",
+      "scope": "2026 年 5 月和 8 月旧 K2 及 Moonshot V1 停服记录。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "3d18a56bb05f53c929842a62a5cd2dac98c6bd97098a76605d15605028489175"
+    },
+    {
+      "id": "kimi-params-v151",
+      "url": "https://platform.kimi.com/docs/api/models-overview.md",
+      "resolvedUrl": "https://platform.kimi.com/docs/api/models-overview.md",
+      "kind": "official-doc",
+      "scope": "原厂存量 K2 模型的思考、采样和工具选择限制。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "5640c9ef70fba0ba3c5e9f623b5bbf804be92711ba280589292f3cc8335f2a3f"
+    },
+    {
+      "id": "kimi-code-current-v151",
+      "url": "https://www.kimi.com/code/docs/en/kimi-code/models",
+      "resolvedUrl": "https://www.kimi.com/code/docs/en/kimi-code/models",
+      "kind": "official-doc",
+      "scope": "Kimi Code 公共套餐页面中 K2.8 Preview 的调用 ID、档位、图像与视频输入以及最高窗口。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "4911394251be1cfe6d1363f3c06f88ae8f02045a2c37b52842ef7f32682eebe4"
+    },
+    {
+      "id": "kimi-cost-v151",
+      "url": "https://platform.kimi.com/docs/pricing/chat.md",
+      "resolvedUrl": "https://platform.kimi.com/docs/pricing/chat.md",
+      "kind": "official-doc",
+      "scope": "K2 系列当时的 262144 窗口。K2.5 已列入下线表，不能从本页推测托管供应商上限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "e8b974967eb10e074a9cd1a7a863cef12b99685a90d5b12bbec765005a218f39"
+    },
+    {
+      "id": "kimi-k25-model-v151",
+      "url": "https://huggingface.co/moonshotai/Kimi-K2.5",
+      "resolvedUrl": "https://huggingface.co/moonshotai/Kimi-K2.5",
+      "kind": "official-repository",
+      "scope": "K2.5 发布者模型卡，256K 及多模态、思考模式、工具说明。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "963b450c0d01e5dc7081110c524a1dcd24601a5b1f185b18b97bbd13d1e9ac74"
+    },
+    {
+      "id": "kimi-k25-config-v151",
+      "url": "https://huggingface.co/moonshotai/Kimi-K2.5/raw/main/config.json",
+      "resolvedUrl": "https://huggingface.co/moonshotai/Kimi-K2.5/raw/main/config.json",
+      "kind": "official-repository",
+      "scope": "K2.5 官方权重配置中最大位置数 262144。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "acd5bb01a16f64b309599cd6ed196be056f613c99d6bc9300692b82cd10882f6"
+    },
+    {
+      "id": "kimi-think-model-v151",
+      "url": "https://huggingface.co/moonshotai/Kimi-K2-Thinking",
+      "resolvedUrl": "https://huggingface.co/moonshotai/Kimi-K2-Thinking",
+      "kind": "official-repository",
+      "scope": "K2 Thinking 原厂 256K 规格和推理能力。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "9e9c8b25113ddfdb0124d8257a7f889284de2139fd67e5598c6335988049f7cd"
+    },
+    {
+      "id": "kimi-think-config-v151",
+      "url": "https://huggingface.co/moonshotai/Kimi-K2-Thinking/raw/main/config.json",
+      "resolvedUrl": "https://huggingface.co/moonshotai/Kimi-K2-Thinking/raw/main/config.json",
+      "kind": "official-repository",
+      "scope": "K2 Thinking 官方权重的最大位置数，不据此推断生成上限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "666ee58fc3871ecc369a22bc8c100075c2ad24ccbe8b3e336fa5f726e6111c15"
+    },
+    {
+      "id": "kimi-k2-original-v151",
+      "url": "https://huggingface.co/moonshotai/Kimi-K2-Instruct",
+      "resolvedUrl": "https://huggingface.co/moonshotai/Kimi-K2-Instruct",
+      "kind": "official-repository",
+      "scope": "原始 K2 Instruct 上下文为 128K。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "137c7a340dc0fb2e53ee8588a2c0beea23b23f016957e2b779713546ac4828e6"
+    },
+    {
+      "id": "kimi-k2-revision-v151",
+      "url": "https://huggingface.co/moonshotai/Kimi-K2-Instruct-0905",
+      "resolvedUrl": "https://huggingface.co/moonshotai/Kimi-K2-Instruct-0905",
+      "kind": "official-repository",
+      "scope": "0905 更新为 256K，不能将其套用于所有未注明版本的短名。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "044770aef8cd0a4da801d3a9c8060103d4139910d804fa37238d80f213bb9be4"
     }
   ]
 }

@@ -3,11 +3,15 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`deepseek-reasoner`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 
 ## 适用接入面
 
 - [compute/model-specs/deepseek.json](../access/model-specs--deepseek.md)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格**　官方公告将此兼容名映射至 V4 Flash 的思考模式，明确原定 2026-07-24 停用。只保留精确历史匹配，旧额度不代表现行 API。 [ds-events-v151](../SOURCES.md#ds-events-v151) [ds-apr-v151](../SOURCES.md#ds-apr-v151)
 
 ## 字段级来源记录
 
@@ -22,21 +26,23 @@
 <!-- source-details: {"config":"compute/model-specs/deepseek.json","id":"deepseek-reasoner"} -->
 ```json
 {
-  "spec.contextWindow": 1000000,
-  "spec.maxOutputTokens": 384000,
-  "spec.serviceType": [
-    "reasoning"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "reasoning",
-    "deep_thinking",
-    "code",
-    "math",
-    "tool_use"
-  ],
-  "spec.supportsReasoning": true,
-  "spec.defaultTemperature": null
+  "spec": {
+    "contextWindow": 1000000,
+    "maxOutputTokens": 384000,
+    "capabilities": [
+      "chat",
+      "reasoning",
+      "deep_thinking",
+      "code",
+      "math",
+      "tool_use"
+    ],
+    "serviceType": [
+      "reasoning"
+    ],
+    "defaultTemperature": null,
+    "supportsReasoning": true
+  }
 }
 ```
 <!-- source-details:end -->
@@ -45,7 +51,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-reasoner` | 1000000 / 384000 | 非计价主数据 | 待核实 | [deepseek-pricing](../SOURCES.md#deepseek-pricing) | pending | `8f2441d9d31de23051041e5616f3d2b0dc6268524f0bf8e6a1fa499264b23eda` |
+| `deepseek-reasoner` | 1000000 / 384000 | 非计价主数据 | `id`→[ds-events-v151](../SOURCES.md#ds-events-v151)、`spec.supportsReasoning`→[ds-events-v151](../SOURCES.md#ds-events-v151) | [deepseek-pricing](../SOURCES.md#deepseek-pricing)、[ds-events-v151](../SOURCES.md#ds-events-v151)、[ds-apr-v151](../SOURCES.md#ds-apr-v151) | historical | `3454782f4c7250f25f43e61699d643c4d46ccea4fad506659f15c2ed1be05f92` |
 
 ## 下次更新核查
 
@@ -60,7 +66,7 @@
 {
   "formatVersion": 1,
   "supplier": "deepseek",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

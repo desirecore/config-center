@@ -3,11 +3,15 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`llama3.1:70b`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 
 ## 适用接入面
 
 - [compute/providers/ollama.json](../access/providers--ollama.md)
+
+## 2026-12-26 批次 151 复核
+
+**接入**　模型页所指权重 de20d2cf2dc4 的 llama.context_length 为 131072。部署可用窗口取决于实际显存和 num_ctx。8192 为旧预设输出预算，采样值为本地选择。 [ollama-70b-v151](../SOURCES.md#ollama-70b-v151) [ollama-weight-v151](../SOURCES.md#ollama-weight-v151) [ollama-runtime-v151](../SOURCES.md#ollama-runtime-v151)
 
 ## 字段级来源记录
 
@@ -22,11 +26,12 @@
 <!-- source-details: {"config":"compute/providers/ollama.json","id":"llama3.1:70b"} -->
 ```json
 {
-  "contextWindow": 131072,
-  "maxOutputTokens": 8192,
   "serviceType": [
     "chat"
   ],
+  "description": "Llama 3.1 70B，本地部署窗口取决于服务器的 num_ctx 和可用显存。",
+  "contextWindow": 131072,
+  "maxOutputTokens": 8192,
   "capabilities": [
     "chat",
     "code",
@@ -34,7 +39,8 @@
     "tool_use"
   ],
   "defaultTemperature": 0.8,
-  "defaultTopP": 0.9
+  "defaultTopP": 0.9,
+  "extra": {}
 }
 ```
 <!-- source-details:end -->
@@ -43,7 +49,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `llama3.1:70b` | 131072 / 8192 | USD：未声明 / 未声明 | 待核实 | [ollama](../SOURCES.md#ollama), [ollama-llama31-70b](../SOURCES.md#ollama-llama31-70b) | pending | `875fdb8c434149be5fa974c0baa22f6e2e5399a43f79ea45b98412e9c944b61f` |
+| `llama3.1:70b` | 131072 / 8192 | USD：未声明 / 未声明 | `contextWindow`→[ollama-weight-v151](../SOURCES.md#ollama-weight-v151)、`modelName`→[ollama-70b-v151](../SOURCES.md#ollama-70b-v151) | [ollama](../SOURCES.md#ollama)、[ollama-llama31-70b](../SOURCES.md#ollama-llama31-70b)、[ollama-70b-v151](../SOURCES.md#ollama-70b-v151)、[ollama-weight-v151](../SOURCES.md#ollama-weight-v151)、[ollama-runtime-v151](../SOURCES.md#ollama-runtime-v151) | partial | `6b95444beea4b63965c7d4fe633e5920f34d5578933f3bd9e66b650f650675ae` |
 
 - 2026-10-05 工具调用核对：`capabilities` 增加 `tool_use`。Ollama 官方模型库 llama3.1:70b 页带 tools 能力标记。本地实际能力取决于用户拉取的权重与 Ollama 版本。依据：[ollama-llama31-70b](../SOURCES.md#ollama-llama31-70b)。本次只核对工具调用一项，其余标签仍是本仓产品标签，核验状态不变。
 
@@ -60,7 +66,7 @@
 {
   "formatVersion": 1,
   "supplier": "ollama",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

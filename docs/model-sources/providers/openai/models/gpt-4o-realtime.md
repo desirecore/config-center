@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`gpt-4o-realtime`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**共享规格**　停服表列明旧 ID 于 2027-01-20 关闭。独立规格地址返回 404，未能确认原有窗口、采样、输出限制，不将 Preview 规格当作无后缀版本的证据。 [o-deprecations-v151](../SOURCES.md#o-deprecations-v151) [o-gpt-4o-realtime-v151](../SOURCES.md#o-gpt-4o-realtime-v151)
 
 ## 适用接入面
 
@@ -34,7 +38,13 @@
     "asr",
     "realtime"
   ],
-  "spec.defaultTemperature": 0.7
+  "spec.defaultTemperature": 0.7,
+  "spec.description": "GPT-4o Realtime 旧标识，原厂公告 2027-01-20 停服，当前未预设直连",
+  "match": {
+    "exact": [
+      "gpt-4o-realtime"
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -43,7 +53,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-4o-realtime` | 32000 / 4096 | 非计价主数据 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `8fefdf45c38c788b9b7d10f5d849559592541495899f0932ea48c4cc903b1da8` |
+| `gpt-4o-realtime` | 32000 / 4096 | 非计价主数据 | `id`→[o-deprecations-v151](../SOURCES.md#o-deprecations-v151) | [openai-models](../SOURCES.md#openai-models)、[o-deprecations-v151](../SOURCES.md#o-deprecations-v151)、[o-gpt-4o-realtime-v151](../SOURCES.md#o-gpt-4o-realtime-v151) | partial | `f6da048f1f983fc85d1188f3ddc062688c5bf221acb476e47b3ed6d1a8ec3720` |
 
 ## 下次更新核查
 
@@ -58,7 +68,7 @@
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

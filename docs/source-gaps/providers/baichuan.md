@@ -8,18 +8,9 @@
 
 无该类记录。
 
-## 未取得可读官网证据（8 条）
+## 未取得可读官网证据（0 条）
 
-| 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
-| --- | --- | --- | --- |
-| [`Baichuan-M2-Plus`](../../model-sources/providers/baichuan/models/baichuan-m2-plus.md) | [`compute/providers/baichuan.json`](../../../compute/providers/baichuan.json) | `contextWindow`、`defaultTemperature`、`defaultTopP`、`inputPrice`、`maxOutputTokens`、`modelName`、`outputPrice` | [baichuan](../../model-sources/providers/baichuan/SOURCES.md#baichuan)：unreadable |
-| [`Baichuan-M2-Plus`](../../model-sources/providers/baichuan/models/baichuan-m2-plus.md) | [`compute/model-specs/baichuan.json`](../../../compute/model-specs/baichuan.json) | `id`、`spec.contextWindow`、`spec.defaultTemperature`、`spec.maxOutputTokens` | [baichuan](../../model-sources/providers/baichuan/SOURCES.md#baichuan)：unreadable |
-| [`Baichuan-M2`](../../model-sources/providers/baichuan/models/baichuan-m2.md) | [`compute/providers/baichuan.json`](../../../compute/providers/baichuan.json) | `contextWindow`、`defaultTemperature`、`defaultTopP`、`inputPrice`、`maxOutputTokens`、`modelName`、`outputPrice` | [baichuan](../../model-sources/providers/baichuan/SOURCES.md#baichuan)：unreadable |
-| [`Baichuan-M2`](../../model-sources/providers/baichuan/models/baichuan-m2.md) | [`compute/model-specs/baichuan.json`](../../../compute/model-specs/baichuan.json) | `id`、`spec.contextWindow`、`spec.defaultTemperature`、`spec.maxOutputTokens` | [baichuan](../../model-sources/providers/baichuan/SOURCES.md#baichuan)：unreadable |
-| [`Baichuan-M3-Plus`](../../model-sources/providers/baichuan/models/baichuan-m3-plus.md) | [`compute/providers/baichuan.json`](../../../compute/providers/baichuan.json) | `contextWindow`、`defaultTemperature`、`defaultTopP`、`inputPrice`、`maxOutputTokens`、`modelName`、`outputPrice` | [baichuan](../../model-sources/providers/baichuan/SOURCES.md#baichuan)：unreadable |
-| [`Baichuan-M3-Plus`](../../model-sources/providers/baichuan/models/baichuan-m3-plus.md) | [`compute/model-specs/baichuan.json`](../../../compute/model-specs/baichuan.json) | `id`、`spec.contextWindow`、`spec.defaultTemperature`、`spec.maxOutputTokens` | [baichuan](../../model-sources/providers/baichuan/SOURCES.md#baichuan)：unreadable |
-| [`Baichuan-M3`](../../model-sources/providers/baichuan/models/baichuan-m3.md) | [`compute/providers/baichuan.json`](../../../compute/providers/baichuan.json) | `contextWindow`、`defaultTemperature`、`defaultTopP`、`inputPrice`、`maxOutputTokens`、`modelName`、`outputPrice` | [baichuan](../../model-sources/providers/baichuan/SOURCES.md#baichuan)：unreadable |
-| [`Baichuan-M3`](../../model-sources/providers/baichuan/models/baichuan-m3.md) | [`compute/model-specs/baichuan.json`](../../../compute/model-specs/baichuan.json) | `id`、`spec.contextWindow`、`spec.defaultTemperature`、`spec.maxOutputTokens` | [baichuan](../../model-sources/providers/baichuan/SOURCES.md#baichuan)：unreadable |
+无该类记录。
 
 ## 入口有读取记录，但本条模型无字段证明（0 条）
 
@@ -29,9 +20,18 @@
 
 无该类记录。
 
-## 已有部分参数证明，仍需区分未证明字段（0 条）
+## 已有部分参数证明，仍需区分未证明字段（8 条）
 
-无该类记录。
+| 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
+| --- | --- | --- | --- |
+| [`Baichuan-M2-Plus`](../../model-sources/providers/baichuan/models/baichuan-m2-plus.md) | [`compute/providers/baichuan.json`](../../../compute/providers/baichuan.json) | `defaultTemperature`、`defaultTopP` | [baichuan](../../model-sources/providers/baichuan/SOURCES.md#baichuan)：unreadable；[bc-prices-v151](../../model-sources/providers/baichuan/SOURCES.md#bc-prices-v151)：fetched；[bc-med-v151](../../model-sources/providers/baichuan/SOURCES.md#bc-med-v151)：shell |
+| [`Baichuan-M2-Plus`](../../model-sources/providers/baichuan/models/baichuan-m2-plus.md) | [`compute/model-specs/baichuan.json`](../../../compute/model-specs/baichuan.json) | `spec.defaultTemperature` | [baichuan](../../model-sources/providers/baichuan/SOURCES.md#baichuan)：unreadable；[bc-prices-v151](../../model-sources/providers/baichuan/SOURCES.md#bc-prices-v151)：fetched；[bc-med-v151](../../model-sources/providers/baichuan/SOURCES.md#bc-med-v151)：shell |
+| [`Baichuan-M2`](../../model-sources/providers/baichuan/models/baichuan-m2.md) | [`compute/providers/baichuan.json`](../../../compute/providers/baichuan.json) | `defaultTemperature`、`defaultTopP` | [baichuan](../../model-sources/providers/baichuan/SOURCES.md#baichuan)：unreadable；[bc-prices-v151](../../model-sources/providers/baichuan/SOURCES.md#bc-prices-v151)：fetched；[bc-med-v151](../../model-sources/providers/baichuan/SOURCES.md#bc-med-v151)：shell |
+| [`Baichuan-M2`](../../model-sources/providers/baichuan/models/baichuan-m2.md) | [`compute/model-specs/baichuan.json`](../../../compute/model-specs/baichuan.json) | `spec.defaultTemperature` | [baichuan](../../model-sources/providers/baichuan/SOURCES.md#baichuan)：unreadable；[bc-prices-v151](../../model-sources/providers/baichuan/SOURCES.md#bc-prices-v151)：fetched；[bc-med-v151](../../model-sources/providers/baichuan/SOURCES.md#bc-med-v151)：shell |
+| [`Baichuan-M3-Plus`](../../model-sources/providers/baichuan/models/baichuan-m3-plus.md) | [`compute/providers/baichuan.json`](../../../compute/providers/baichuan.json) | `defaultTemperature`、`defaultTopP` | [baichuan](../../model-sources/providers/baichuan/SOURCES.md#baichuan)：unreadable；[bc-prices-v151](../../model-sources/providers/baichuan/SOURCES.md#bc-prices-v151)：fetched；[bc-med-v151](../../model-sources/providers/baichuan/SOURCES.md#bc-med-v151)：shell |
+| [`Baichuan-M3-Plus`](../../model-sources/providers/baichuan/models/baichuan-m3-plus.md) | [`compute/model-specs/baichuan.json`](../../../compute/model-specs/baichuan.json) | `spec.defaultTemperature` | [baichuan](../../model-sources/providers/baichuan/SOURCES.md#baichuan)：unreadable；[bc-prices-v151](../../model-sources/providers/baichuan/SOURCES.md#bc-prices-v151)：fetched；[bc-med-v151](../../model-sources/providers/baichuan/SOURCES.md#bc-med-v151)：shell |
+| [`Baichuan-M3`](../../model-sources/providers/baichuan/models/baichuan-m3.md) | [`compute/providers/baichuan.json`](../../../compute/providers/baichuan.json) | `defaultTemperature`、`defaultTopP` | [baichuan](../../model-sources/providers/baichuan/SOURCES.md#baichuan)：unreadable；[bc-prices-v151](../../model-sources/providers/baichuan/SOURCES.md#bc-prices-v151)：fetched；[bc-med-v151](../../model-sources/providers/baichuan/SOURCES.md#bc-med-v151)：shell |
+| [`Baichuan-M3`](../../model-sources/providers/baichuan/models/baichuan-m3.md) | [`compute/model-specs/baichuan.json`](../../../compute/model-specs/baichuan.json) | `spec.defaultTemperature` | [baichuan](../../model-sources/providers/baichuan/SOURCES.md#baichuan)：unreadable；[bc-prices-v151](../../model-sources/providers/baichuan/SOURCES.md#bc-prices-v151)：fetched；[bc-med-v151](../../model-sources/providers/baichuan/SOURCES.md#bc-med-v151)：shell |
 
 ## 历史身份/参数不证明当前可用性（0 条）
 

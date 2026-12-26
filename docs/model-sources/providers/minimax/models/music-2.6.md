@@ -3,7 +3,7 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`music-2.6`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 
 ## 适用接入面
 
@@ -14,6 +14,12 @@
 ## 2026-12-26 复核
 
 原厂明确此付费音乐服务仅向历史付费用户保留。预设保留兼容入口，不再承诺新套餐免费或固定日额度。套餐权限仍需用有效账号核实。 按量价格为 1 元每首，价格表未重新核实歌曲时长限制。
+
+## 2026-12-26 批次 151 复核
+
+**套餐**　音乐按量服务仅限历史付费用户。当前订阅表未公开此 ID 的套餐授权与额度，保留存量入口，不推定新用户可用。 [mm-sub-v151](../SOURCES.md#mm-sub-v151) [mm-legacy-v151](../SOURCES.md#mm-legacy-v151) [mm-music-v151](../SOURCES.md#mm-music-v151)
+
+**共享规格**　支持纯音乐与非纯音乐。后者歌词最多 3500 字符，仅限存量付费用户。 [mm-music-v151](../SOURCES.md#mm-music-v151) [mm-list-v151](../SOURCES.md#mm-list-v151)
 
 ## 字段级来源记录
 
@@ -81,12 +87,13 @@
   "serviceType": [
     "music_gen"
   ],
+  "description": "MiniMax 歌曲生成，原厂音乐服务已停止向新用户开放。存量套餐的可用性和额度以账号为准。",
   "capabilities": [
     "music_generation",
     "lyrics_input",
     "instrumental"
   ],
-  "description": "MiniMax 歌曲生成，原厂音乐服务已停止向新用户开放。存量套餐的可用性和额度以账号为准。"
+  "source": "preset"
 }
 ```
 <!-- source-details:end -->
@@ -95,7 +102,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `music-2.6` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[minimax-models](../SOURCES.md#minimax-models) | [minimax-models](../SOURCES.md#minimax-models)、[minimax-availability-20261226](../SOURCES.md#minimax-availability-20261226) | partial | `5e545e14d0f3c9c1d5d761e3e742e78dbe46d97365d618108a8b4c090de6d680` |
+| `music-2.6` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[minimax-models](../SOURCES.md#minimax-models) | [minimax-models](../SOURCES.md#minimax-models)、[minimax-availability-20261226](../SOURCES.md#minimax-availability-20261226)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151)、[mm-music-v151](../SOURCES.md#mm-music-v151) | partial | `5e545e14d0f3c9c1d5d761e3e742e78dbe46d97365d618108a8b4c090de6d680` |
 
 ### compute/model-specs/minimax.json
 
@@ -106,15 +113,18 @@
 <!-- source-details: {"config":"compute/model-specs/minimax.json","id":"music-2.6"} -->
 ```json
 {
-  "spec.serviceType": [
-    "music_gen"
-  ],
-  "spec.capabilities": [
-    "music_generation",
-    "lyrics_input",
-    "instrumental",
-    "chinese_optimized"
-  ]
+  "spec": {
+    "capabilities": [
+      "music_generation",
+      "lyrics_input",
+      "instrumental",
+      "chinese_optimized"
+    ],
+    "serviceType": [
+      "music_gen"
+    ],
+    "description": "仅历史付费用户可用，支持歌词和纯音乐模式。非纯音乐歌词上限 3500 字符。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -123,7 +133,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `music-2.6` | 未声明 / 未声明 | 非计价主数据 | `id`→[minimax-models](../SOURCES.md#minimax-models) | [minimax-models](../SOURCES.md#minimax-models) | partial | `35e96dfb6d660d5789f0c24fec304a6db7e80433abfd07a756ffea1efa83b6ea` |
+| `music-2.6` | 未声明 / 未声明 | 非计价主数据 | `id`→[mm-music-v151](../SOURCES.md#mm-music-v151)、`spec.description`→[mm-music-v151](../SOURCES.md#mm-music-v151) | [minimax-models](../SOURCES.md#minimax-models)、[mm-music-v151](../SOURCES.md#mm-music-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151) | partial | `fac71fd13d38b60181199bd85ce6dce45adce4d4dde6c1ec6e81e483756e3873` |
 
 ## 下次更新核查
 
