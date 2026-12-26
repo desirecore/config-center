@@ -7,7 +7,7 @@
 
 ## 适用接入面
 
-- [compute/providers/volcengine.json](../access/providers--volcengine.md)
+- 历史接入 [compute/providers/volcengine.json](../access/providers--volcengine.md)
 - [compute/coding-plans/volcengine-coding.json](../access/coding-plans--volcengine-coding.md)
 - [compute/model-specs/volcengine.json](../access/model-specs--volcengine.md)
 
@@ -29,17 +29,23 @@
 
 **共享规格**  个人套餐下线清单可核实历史短名。VeADK 使用 deepseek-v3-2-251201，保留历史身份与按量限制的区别。 [ark-sdk-v32-v152](../SOURCES.md#ark-sdk-v32-v152)、[ark-launch25-v152](../SOURCES.md#ark-launch25-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-cp-eos-v152](../SOURCES.md#ark-cp-eos-v152)
 
+## 2026-12-26 批次 154 复核
+
+**北京按量** 下线表列出的对应日期版本为 251201。未确认短名的固定转发关系。移出按量预设，仅在此入口登记清退。 [ark-eos-v154](../SOURCES.md#ark-eos-v154)、[ark-registry-v152](../SOURCES.md#ark-registry-v152)
+
+**共享规格** 下线表列出的对应日期版本为 251201。未确认短名的固定转发关系。仅保留历史 ID 的精确匹配，原有参数仍为兼容快照。 [ark-eos-v154](../SOURCES.md#ark-eos-v154)、[ark-registry-v152](../SOURCES.md#ark-registry-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
-### compute/providers/volcengine.json
+### 历史记录 compute/providers/volcengine.json
 
 [查看配置](../../../../../compute/providers/volcengine.json) · [接入面说明](../access/providers--volcengine.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+撤下前配置快照（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/volcengine.json","id":"deepseek-v3.2"} -->
+<!-- historical-source-details: {"config":"compute/providers/volcengine.json","id":"deepseek-v3.2"} -->
 ```json
 {
   "contextWindow": 128000,
@@ -59,13 +65,13 @@
   "outputPrice": 3
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/volcengine.json -->
+<!-- historical-source-config: compute/providers/volcengine.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-v3.2` | 128000 / 32000 | CNY：2 / 3 | 待核实 | [ark-sdk-v32-v152](../SOURCES.md#ark-sdk-v32-v152)、[ark-launch25-v152](../SOURCES.md#ark-launch25-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-cp-eos-v152](../SOURCES.md#ark-cp-eos-v152)、[ark-api-models-v152](../SOURCES.md#ark-api-models-v152)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `c796a179f036da1b41b9ec57b8584b0d72b8f4f7875d6c180135e891eb8b4c4d` |
+| 旧 `deepseek-v3.2` | 128000 / 32000 | CNY：2 / 3 | 待核实 | [ark-sdk-v32-v152](../SOURCES.md#ark-sdk-v32-v152)、[ark-launch25-v152](../SOURCES.md#ark-launch25-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-cp-eos-v152](../SOURCES.md#ark-cp-eos-v152)、[ark-api-models-v152](../SOURCES.md#ark-api-models-v152)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `c796a179f036da1b41b9ec57b8584b0d72b8f4f7875d6c180135e891eb8b4c4d` |
 
 ### 历史记录 compute/coding-plans/volcengine-coding.json
 
@@ -102,20 +108,7 @@
 
 <!-- source-details: {"config":"compute/model-specs/volcengine.json","id":"deepseek-v3.2"} -->
 ```json
-{
-  "spec.contextWindow": 128000,
-  "spec.maxOutputTokens": 32000,
-  "spec.serviceType": [
-    "chat"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "reasoning",
-    "code",
-    "multilingual"
-  ],
-  "spec.defaultTemperature": 1
-}
+{}
 ```
 <!-- source-details:end -->
 
@@ -123,7 +116,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-v3.2` | 128000 / 32000 | 非计价主数据 | `id`→[ark-cp-eos-v152](../SOURCES.md#ark-cp-eos-v152) | [ark-sdk-v32-v152](../SOURCES.md#ark-sdk-v32-v152)、[ark-launch25-v152](../SOURCES.md#ark-launch25-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-cp-eos-v152](../SOURCES.md#ark-cp-eos-v152)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | partial | `77bd6b66420dcca1fc4213b3d4b27b9bb6ef42af2d946e9ab54862355aad207a` |
+| `deepseek-v3.2` | 128000 / 32000 | 非计价主数据 | `id`→[ark-cp-eos-v152](../SOURCES.md#ark-cp-eos-v152) | [ark-sdk-v32-v152](../SOURCES.md#ark-sdk-v32-v152)、[ark-launch25-v152](../SOURCES.md#ark-launch25-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-cp-eos-v152](../SOURCES.md#ark-cp-eos-v152)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | historical | `0442b551183a4139557b3a963a29b17301ffd4ca5a18b822eaa4b718d30f4875` |
 
 ## 下次更新核查
 

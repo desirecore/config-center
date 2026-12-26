@@ -1006,7 +1006,6 @@
     },
     {
       "displayName": "Qwen3-Max（翻译）",
-      "family": "qwen3-trans",
       "match": {
         "exact": [
           "qwen3-max-trans"
@@ -1014,23 +1013,11 @@
       },
       "id": "qwen3-max-trans",
       "spec": {
-        "contextWindow": 131072,
-        "maxOutputTokens": 8192,
-        "capabilities": [
-          "translation",
-          "multilingual",
-          "chinese_optimized"
-        ],
-        "serviceType": [
-          "translation"
-        ],
-        "defaultTemperature": 0.65,
-        "description": "历史翻译兼容名，原厂型号与参数待核"
+        "description": "旧百炼翻译预设，仅保留精确名称。未确认其与当前 Qwen MT 的版本关系。"
       }
     },
     {
       "displayName": "Qwen3 Coder",
-      "family": "qwen3-coder",
       "match": {
         "exact": [
           "qwen3-coder",
@@ -1040,20 +1027,7 @@
       },
       "id": "qwen3-coder",
       "spec": {
-        "contextWindow": 262144,
-        "maxOutputTokens": 65536,
-        "capabilities": [
-          "chat",
-          "code",
-          "long_context",
-          "agent",
-          "tool_use"
-        ],
-        "serviceType": [
-          "chat"
-        ],
-        "defaultTemperature": 0.7,
-        "description": "Qwen3 Coder 旧免费路由兼容名，原厂型号与参数待核"
+        "description": "已移除的 OpenRouter 免费路由及本地别名，仅作旧配置匹配。付费路由和原厂版本单独核对。"
       }
     },
     {

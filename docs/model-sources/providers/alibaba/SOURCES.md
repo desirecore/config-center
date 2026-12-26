@@ -506,6 +506,16 @@ Qwen3.7 Max 官网给出 1000000 上下文、131072 最大输出和北京 12/36 
 
 [官方来源](https://openrouter.ai/api/v1/models/qwen/qwen3.8-max-prime/endpoints)（`fetched`）。OpenRouter 唯一公开的 Alibaba 托管端点，核对完整 slug、推理能力、窗口、独立输入输出和工具选择规则。不得外推到百炼直连。
 
+## 2026-12-26 批次 154 核查
+
+### qwen-beijing-plan-v154
+
+[官方来源](https://github.com/QwenLM/qwen-code/blob/a552df899828ad57a89e4e173ec74c4929031067/packages/core/src/providers/presets/alibaba-token-plan.ts)（`fetched`）。北京 Token Plan 早期静态模板列出的是 glm-5，不能从中推导 glm-4.7 的访问权限或窗口。
+
+### qwen-plan-split-v154
+
+[官方来源](https://github.com/QwenLM/qwen-code/blob/e625c9b5a5c953072b897dc65a6af995831bc5b0/packages/harness/core/src/provider/presets/presets.ts)（`fetched`）。Qwen Code 为百炼 Coding Plan 和 Token Plan 维护独立预设。glm-4.7 的 202752 仅出现在 Coding Plan 表。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1602,6 +1612,26 @@ Qwen3.7 Max 官网给出 1000000 上下文、131072 最大输出和北京 12/36 
       "checkedAt": "2026-12-26",
       "retrieval": "fetched",
       "contentSha256": "47c1019faa2f18bfe1146b35a3d29f7c41034fb0de30bfb0a3f85a0590aca32b"
+    },
+    {
+      "id": "qwen-beijing-plan-v154",
+      "url": "https://github.com/QwenLM/qwen-code/blob/a552df899828ad57a89e4e173ec74c4929031067/packages/core/src/providers/presets/alibaba-token-plan.ts",
+      "resolvedUrl": "https://github.com/QwenLM/qwen-code/blob/a552df899828ad57a89e4e173ec74c4929031067/packages/core/src/providers/presets/alibaba-token-plan.ts",
+      "kind": "official-repository",
+      "scope": "北京 Token Plan 早期静态模板列出的是 glm-5，不能从中推导 glm-4.7 的访问权限或窗口。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "918fcf65f210776a7220cfb8709ae82817b39c4483f067dbd78e97e7af73bd53"
+    },
+    {
+      "id": "qwen-plan-split-v154",
+      "url": "https://github.com/QwenLM/qwen-code/blob/e625c9b5a5c953072b897dc65a6af995831bc5b0/packages/harness/core/src/provider/presets/presets.ts",
+      "resolvedUrl": "https://github.com/QwenLM/qwen-code/blob/e625c9b5a5c953072b897dc65a6af995831bc5b0/packages/harness/core/src/provider/presets/presets.ts",
+      "kind": "official-repository",
+      "scope": "Qwen Code 为百炼 Coding Plan 和 Token Plan 维护独立预设。glm-4.7 的 202752 仅出现在 Coding Plan 表。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "636e64d892690a9dcdf7bd51f2cc84e5c30e12d4ee9fe3cc95971ba5d1b040b9"
     }
   ]
 }

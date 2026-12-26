@@ -178,11 +178,16 @@ test('unimplemented native models remain blocked and the retired Stability prese
  assert.equal(count,23);
 });
 test('actual outgoing aliases survive canonical transport IDs and V1 projection',()=>{
- const expected={ 'glm-5.2':'glm-5.2[1m]','doubao-seed-2.1-pro':'doubao-seed-2-1-pro-260628','doubao-seed-2.1-turbo':'doubao-seed-2-1-turbo-260628'};
- for(const [stable,wire]of Object.entries(expected)){
-  const access=catalog.accesses.find(a=>a.models.some(m=>m.apiModelId===stable&&m.request.upstreamModelId===wire));const m=access.models.find(m=>m.apiModelId===stable),s=catalog.specs.find(s=>s.modelRef===m.modelRef);
-  assert.equal(m.request.upstreamModelId,wire);assert.equal(m.metadata.attributes.apiModelId,undefined);assert.equal(resolveEffectiveModel(s,m,{...options,connection:access.connection}).apiModelId,wire);
-  assert.equal(projectV1(catalog)[access.metadata.sourceFile].models.find(m=>m.modelName===stable).apiModelId,wire);
+ const projection=projectV1(catalog);
+ const coding=catalog.accesses.find(a=>a.id==='provider-zhipu-coding-001');
+ assert.equal(coding.models.find(m=>m.apiModelId==='glm-5.2').request.upstreamModelId,'glm-5.2[1m]');
+ for(const access of catalog.accesses) for(const m of access.models) {
+  const wire=m.request.upstreamModelId;
+  if(!wire) continue;
+  const s=catalog.specs.find(s=>s.modelRef===m.modelRef);
+  assert.equal(m.metadata.attributes.apiModelId,undefined);
+  assert.equal(resolveEffectiveModel(s,m,{...options,connection:access.connection}).apiModelId,wire);
+  assert.equal(projection[access.metadata.sourceFile].models.find(row=>row.modelName===m.apiModelId).apiModelId,wire);
  }
 });
 test('search unit price ownership is billing at the leaf, while protocol group remains request',()=>{
@@ -190,21 +195,15 @@ test('search unit price ownership is billing at the leaf, while protocol group r
  assert.equal(classifyExtra('serverSideWebSearch',['consumer.ts']),'request');
  const decisions=JSON.parse(fs.readFileSync(path.join(root,'catalog/v2/field-decisions.json'),'utf8'));assert.equal(decisions.find(x=>x.path==='extra.serverSideWebSearch.searchRequestPriceUsd').owner,'billing');
 });
-test('deprecated Seed aliases retain explicit calls but unadapted service protocols stay blocked',()=>{
- const access=catalog.accesses.find(a=>a.id==='provider-volcengine-001');
- const models=access.models.filter(m=>m.lifecycle.deprecated===true);
- const legacy=models.filter(m=>m.apiModelId.startsWith('doubao-seed-1.'));
- const unadapted=models.filter(m=>m.protocol?.state==='unsupported');
- assert.equal(legacy.length,6);
- assert.equal(unadapted.length,4);
- assert.equal(models.length,legacy.length+unadapted.length);
- for(const model of models){
-  const spec=catalog.specs.find(s=>s.modelRef===model.modelRef);
-  const result=resolveEffectiveModel(spec,model,{...options,connection:access.connection});
-  assert.equal(result.eligibleForCall,legacy.includes(model),model.apiModelId);
+test('deprecated models allow explicit calls but not selection, unsupported protocols stay blocked',()=>{
+ for (const unsupported of [false, true]) {
+  const entry={...model, lifecycle:{status:'active',deprecated:true}};
+  if (unsupported) entry.protocol={state:'unsupported'};
+  const result=resolveEffectiveModel(spec,entry,options);
+  assert.equal(result.eligibleForCall,!unsupported);
   assert.equal(result.selectable,false);
   assert.equal(result.eligibleForAutoRouting,false);
-  assert.equal(result.blockedReasons.includes('unsupported-adapter'),unadapted.includes(model));
+  assert.equal(result.blockedReasons.includes('unsupported-adapter'),unsupported);
   assert.ok(!result.blockedReasons.includes('retired-model'));
  }
 });

@@ -649,6 +649,18 @@ Work/Codex 独立记录：Sol 默认上下文 500000，Astra 默认 272000；官
 
 [官方源码](https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/app-server-client/src/cloud_backend/model_defaults.rs) · `fetched`。桌面云端任务读取默认模型时排除 gpt-reserve。
 
+## 2026-12-26 批次 154 复核
+
+重读[退役表](#o-rt-deprecation-v152)、[价目](#o-pricing-v151)和[Codex 公开型号表](#o-code-v151)。旧 Realtime 标识与 Preview 分列。Reserve 是特定额度条件下的临时路由。两者均未获得单独的窗口或输出上限。
+
+### o-realtime-contract-v154
+
+[官方入口](https://developers.openai.com/api/docs/guides/realtime.md) · `fetched`。Realtime API 的连接方式及当前模型。不能据此为旧无后缀标识确定参数。
+
+### reserve-turn-v154
+
+[官方源码](https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/app/tests/luna_reserve_recovery_tests.rs) · `fetched`。Codex 回归测试在模拟额度状态下检查排队的用户轮次和线程设置。用例中的模型数据来自测试构造，不能据此核实线上窗口、推理档位或账号权限。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1946,6 +1958,26 @@ Work/Codex 独立记录：Sol 默认上下文 500000，Astra 默认 272000；官
       "checkedAt": "2026-12-26",
       "contentSha256": "b3133f8da61f9b2b9ecca57ff0bea00a914f7ded76b88f113c703ebcf2aa8e59",
       "resolvedUrl": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/app-server-client/src/cloud_backend/model_defaults.rs"
+    },
+    {
+      "id": "o-realtime-contract-v154",
+      "url": "https://developers.openai.com/api/docs/guides/realtime.md",
+      "resolvedUrl": "https://developers.openai.com/api/docs/guides/realtime.md",
+      "kind": "official-doc",
+      "scope": "Realtime API 的连接方式及当前模型。不能据此为旧无后缀标识确定参数。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "f15fd3d298da1098b06405fe645213a50a3c788cb31aae8e82fecb1be740b323"
+    },
+    {
+      "id": "reserve-turn-v154",
+      "url": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/app/tests/luna_reserve_recovery_tests.rs",
+      "resolvedUrl": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/app/tests/luna_reserve_recovery_tests.rs",
+      "kind": "official-repository",
+      "scope": "Codex 回归测试在模拟额度状态下检查排队的用户轮次和线程设置。用例中的模型数据来自测试构造，不能据此核实线上窗口、推理档位或账号权限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "2e9ad7a387433a7ac80687680dd4f96c507072b540a8cf6ab6d861cb44c630b0"
     }
   ]
 }

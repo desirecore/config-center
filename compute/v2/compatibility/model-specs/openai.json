@@ -1011,7 +1011,6 @@
     },
     {
       "displayName": "GPT-4o Realtime",
-      "family": "gpt-4o-realtime",
       "match": {
         "exact": [
           "gpt-4o-realtime"

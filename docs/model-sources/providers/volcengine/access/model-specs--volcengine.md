@@ -15,6 +15,10 @@
 <!-- source-config: compute/model-specs/volcengine.json -->
 <!-- source-config-fingerprint: 55cc9d28b5af742857ebe757debb6522da634d994396dea3e2d38a90f665d81c -->
 
+## 2026-12-26 批次 154
+
+20 条不再有接入的旧短名转为历史精确匹配。保留套餐 Seed 2.2 Turbo 的同名专用规格，补录输入能力和工具支持，未继承日期版的限制。
+
 ## 关联模型
 
 - [`doubao-seed-2-0-lite-260215`](../models/doubao-seed-2-0-lite-260215.md)

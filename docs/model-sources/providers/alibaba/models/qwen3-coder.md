@@ -17,6 +17,10 @@
 
 - [compute/model-specs/qwen.json](../access/model-specs--qwen.md)
 
+## 2026-12-26 批次 154 复核
+
+**共享规格** 旧 OpenRouter 免费路由已撤下。原厂 Plus、Next、480B 和付费路由均不能证明旧免费入口的固定参数。仅保留旧短名和两个免费别名精确匹配，取消家族与未证实参数。 [本仓移除记录](https://github.com/desirecore/config-center/commit/cccf14f72d910f77766d29f7ad0191c984fe6816) [v152-ali-qwen-coder](../SOURCES.md#v152-ali-qwen-coder)、[v152-ali-model-depreciation](../SOURCES.md#v152-ali-model-depreciation)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -30,20 +34,7 @@
 <!-- source-details: {"config":"compute/model-specs/qwen.json","id":"qwen3-coder"} -->
 ```json
 {
-  "spec.contextWindow": 262144,
-  "spec.maxOutputTokens": 65536,
-  "spec.serviceType": [
-    "chat"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "code",
-    "long_context",
-    "agent",
-    "tool_use"
-  ],
-  "spec.defaultTemperature": 0.7,
-  "spec.description": "Qwen3 Coder 旧免费路由兼容名，原厂型号与参数待核"
+  "spec.description": "已移除的 OpenRouter 免费路由及本地别名，仅作旧配置匹配。付费路由和原厂版本单独核对。"
 }
 ```
 <!-- source-details:end -->
@@ -52,7 +43,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3-coder` | 262144 / 65536 | 非计价主数据 | 待核实 | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen-coder-review-20261226](../SOURCES.md#ali-qwen-coder-review-20261226)、[ali-newly-released-models-review-20261226](../SOURCES.md#ali-newly-released-models-review-20261226)、[v152-ali-qwen-coder](../SOURCES.md#v152-ali-qwen-coder)、[v152-ali-qwen3-coder-flash](../SOURCES.md#v152-ali-qwen3-coder-flash)、[v152-ali-discontinued](../SOURCES.md#v152-ali-discontinued)、[v152-ali-general](../SOURCES.md#v152-ali-general) | pending | `eec85ce8686112bd4445ac22235023733666b4d16e2924dcc890b23220e57d59` |
+| `qwen3-coder` | 未声明 / 未声明 | 非计价主数据 | 仅保留历史匹配 | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen-coder-review-20261226](../SOURCES.md#ali-qwen-coder-review-20261226)、[ali-newly-released-models-review-20261226](../SOURCES.md#ali-newly-released-models-review-20261226)、[v152-ali-qwen-coder](../SOURCES.md#v152-ali-qwen-coder)、[v152-ali-qwen3-coder-flash](../SOURCES.md#v152-ali-qwen3-coder-flash)、[v152-ali-discontinued](../SOURCES.md#v152-ali-discontinued)、[v152-ali-general](../SOURCES.md#v152-ali-general)、[v152-ali-model-depreciation](../SOURCES.md#v152-ali-model-depreciation) | historical | `631702953c3af74f897f3309712c823e0a66ad5c4bcd1b7fa2706530c0e04abf` |
 
 ## 下次更新核查
 

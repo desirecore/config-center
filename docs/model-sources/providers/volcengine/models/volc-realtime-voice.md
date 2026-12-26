@@ -7,7 +7,7 @@
 
 ## 适用接入面
 
-- [compute/providers/volcengine.json](../access/providers--volcengine.md)
+- 历史接入 [compute/providers/volcengine.json](../access/providers--volcengine.md)
 - [compute/model-specs/volcengine.json](../access/model-specs--volcengine.md)
 
 ## 2026-12-26 批次 151 复核
@@ -22,17 +22,23 @@
 
 v10.0.225 的原始对话入口没有为此短名提供所需协议。V1 的 `extra.deprecated` 仅用于选择器，不能保证阻断显式调用。候选 V2 在协议层标记 `unsupported`。
 
+## 2026-12-26 批次 154 复核
+
+**北京按量** 实时语音使用独立的 OpenSpeech 双向会话。当前通用对话协议不能承载此接口。移出按量预设，仅在此入口登记清退。 [ark-voice-v152](../SOURCES.md#ark-voice-v152)
+
+**共享规格** 实时语音使用独立的 OpenSpeech 双向会话。当前通用对话协议不能承载此接口。仅保留历史 ID 的精确匹配，原有参数仍为兼容快照。 [ark-voice-v152](../SOURCES.md#ark-voice-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
-### compute/providers/volcengine.json
+### 历史记录 compute/providers/volcengine.json
 
 [查看配置](../../../../../compute/providers/volcengine.json) · [接入面说明](../access/providers--volcengine.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+撤下前配置快照（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/volcengine.json","id":"volc-realtime-voice"} -->
+<!-- historical-source-details: {"config":"compute/providers/volcengine.json","id":"volc-realtime-voice"} -->
 ```json
 {
   "serviceType": [
@@ -55,13 +61,13 @@ v10.0.225 的原始对话入口没有为此短名提供所需协议。V1 的 `ex
   }
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/volcengine.json -->
+<!-- historical-source-config: compute/providers/volcengine.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `volc-realtime-voice` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [ark-sdk-dialogue-v152](../SOURCES.md#ark-sdk-dialogue-v152)、[ark-voice-v152](../SOURCES.md#ark-voice-v152)、[ark-speech-v151](../SOURCES.md#ark-speech-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `4af1c0487fb8794cde00dfb3e90da2af823bf355aa6f684543cf5a712f01c922` |
+| 旧 `volc-realtime-voice` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [ark-sdk-dialogue-v152](../SOURCES.md#ark-sdk-dialogue-v152)、[ark-voice-v152](../SOURCES.md#ark-voice-v152)、[ark-speech-v151](../SOURCES.md#ark-speech-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `4af1c0487fb8794cde00dfb3e90da2af823bf355aa6f684543cf5a712f01c922` |
 
 ### compute/model-specs/volcengine.json
 
@@ -71,17 +77,7 @@ v10.0.225 的原始对话入口没有为此短名提供所需协议。V1 的 `ex
 
 <!-- source-details: {"config":"compute/model-specs/volcengine.json","id":"volc-realtime-voice"} -->
 ```json
-{
-  "spec.serviceType": [
-    "realtime_voice"
-  ],
-  "spec.capabilities": [
-    "realtime",
-    "speech_to_speech",
-    "low_latency",
-    "chinese_optimized"
-  ]
-}
+{}
 ```
 <!-- source-details:end -->
 
@@ -89,7 +85,7 @@ v10.0.225 的原始对话入口没有为此短名提供所需协议。V1 的 `ex
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `volc-realtime-voice` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [ark-sdk-dialogue-v152](../SOURCES.md#ark-sdk-dialogue-v152)、[ark-voice-v152](../SOURCES.md#ark-voice-v152)、[ark-speech-v151](../SOURCES.md#ark-speech-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `bff4fb32b24b366a2392efb5ad3e20b9cfcdb597617f153cae36e227ab770331` |
+| `volc-realtime-voice` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [ark-sdk-dialogue-v152](../SOURCES.md#ark-sdk-dialogue-v152)、[ark-voice-v152](../SOURCES.md#ark-voice-v152)、[ark-speech-v151](../SOURCES.md#ark-speech-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | historical | `a08cfc657604ece4863e9aabdf293f78e7c4081833f6dfd01fa92765e43106b5` |
 
 ## 下次更新核查
 

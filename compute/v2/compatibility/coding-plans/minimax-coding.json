@@ -223,7 +223,7 @@
       "serviceType": [
         "music_gen"
       ],
-      "description": "存量音乐入口。新用户无法开通，套餐是否包含该型号及额度需按账号确认。",
+      "description": "仅供仍有权限的存量用户。提示词最多 2000 字符，歌词最多 3500 字符，支持纯音乐。套餐权益和额度以账号为准。",
       "capabilities": [
         "music_generation",
         "lyrics_input",

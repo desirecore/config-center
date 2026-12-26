@@ -202,21 +202,7 @@
       },
       "id": "hunyuan-t1-vision",
       "spec": {
-        "capabilities": [
-          "chat",
-          "reasoning",
-          "deep_thinking",
-          "code",
-          "math",
-          "vision",
-          "image_understanding"
-        ],
-        "serviceType": [
-          "reasoning"
-        ],
-        "defaultTemperature": null,
-        "supportsReasoning": true,
-        "description": "混元 T1 Vision 兼容短名。具体限额需按版本和入口确认。"
+        "description": "旧腾讯混元入口的历史短名，不继承带日期版本的视觉参数。"
       }
     },
     {

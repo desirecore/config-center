@@ -10,6 +10,10 @@
 
 火山方舟北京按量接口使用常规在线推理价，人民币每百万 token 非音频输入 3、缓存命中 0.15，音频输入 45、缓存命中 2.25，输出 15。缓存存储每百万 token 每小时 0.017 元。音视频输入转换、工具回放和实际账单待验。
 
+## 2026-12-26 批次 154 复核
+
+**北京按量** 本仓精简按量预设。当前按量目录仍有对应版本，不表示上游停服。移出按量预设，仅在此入口登记清退。 [ark-registry-v152](../SOURCES.md#ark-registry-v152)、[ark-eos-v154](../SOURCES.md#ark-eos-v154)
+
 ## 字段级来源记录
 
 ### compute/model-specs/volcengine.json
@@ -67,11 +71,11 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | `coze-2-2-turbo-261215` | 1048576 / 262144 | 非计价主数据 | `id`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`spec.contextWindow`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`spec.maxOutputTokens`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`spec.capabilities`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`spec.supportsReasoning`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226) | [volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226) | partial | `2279321886862d43dda82bb7a483dc997161be441370f7250cf3a2ca6bbc3b34` |
 
-### compute/providers/volcengine.json
+### 历史记录 compute/providers/volcengine.json
 
 [查看配置](../../../../../compute/providers/volcengine.json) · [接入面说明](../access/providers--volcengine.md)
 
-<!-- source-details: {"config":"compute/providers/volcengine.json","id":"coze-2-2-turbo-261215"} -->
+<!-- historical-source-details: {"config":"compute/providers/volcengine.json","id":"coze-2-2-turbo-261215"} -->
 ```json
 {
   "serviceType": [
@@ -114,13 +118,13 @@
   }
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/volcengine.json -->
+<!-- historical-source-config: compute/providers/volcengine.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `coze-2-2-turbo-261215` | 1048576 / 262144 | CNY：3 / 15 | `modelName`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`contextWindow`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`maxOutputTokens`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`capabilities`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`extra.reasoning.defaultEffort`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`extra.reasoning.supportedEfforts`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`extra.samplingParametersDeprecated`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`inputPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`outputPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.cacheHitPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.audioInputPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.audioCachedInputPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.cacheStoragePricePerMillionTokenHour`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226) | [volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226) | partial | `bd890cf91a276b46e70e18ddb59ebfa18ed0168b16e1e1332c0d6e7891458ef4` |
+| 旧 `coze-2-2-turbo-261215` | 1048576 / 262144 | CNY：3 / 15 | `modelName`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`contextWindow`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`maxOutputTokens`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`capabilities`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`extra.reasoning.defaultEffort`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`extra.reasoning.supportedEfforts`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`extra.samplingParametersDeprecated`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`inputPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`outputPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.cacheHitPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.audioInputPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.audioCachedInputPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.cacheStoragePricePerMillionTokenHour`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226) | [volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226) | partial | `bd890cf91a276b46e70e18ddb59ebfa18ed0168b16e1e1332c0d6e7891458ef4` |
 
 <!-- source-metadata:start -->
 ```json

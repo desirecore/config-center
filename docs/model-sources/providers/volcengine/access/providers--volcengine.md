@@ -16,7 +16,7 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/volcengine.json -->
-<!-- source-config-fingerprint: 8336cc2541bb32cdf2a6793d6c3f837ab36bbe4d6be4023ba6f548c370f2507f -->
+<!-- source-config-fingerprint: ae51334e61a84a1ac45b920c840117024e547e3b7fee99a7274c9fcef390f7ae -->
 
 2026-12-26 按[下线公告](../SOURCES.md#ark-eos-20261226) 将 `doubao-seedream-4-0-250828` 记入本入口的 tombstones，切换到现行主 ID。端点与认证方式不变。
 
@@ -24,11 +24,20 @@
 
 Seed 2.0 Lite、Mini 的按量请求使用[260428 长期支持版](../SOURCES.md#ark-registry-v152)，原菜单名称保留。六款 Seed 1.x 短名继续兼容历史配置。声音复刻、实时语音、同传和机器翻译需要独立协议，菜单不再提供这四项。旧客户端显式请求另需核查，未将凭据改发至其他主机。
 
+## 2026-12-26 批次 154
+
+按量保留通用、图片和视频生成，撤下 22 条。停止声明向量、复刻、实时语音、同传和翻译服务。下线和停止新购的精确日期版本、旧预设与其请求别名分别纳入本入口的 tombstones。移出预设不等于供应商对全部型号停服。 [ark-eos-v154](../SOURCES.md#ark-eos-v154)、[ark-registry-v152](../SOURCES.md#ark-registry-v152)
+
 ## 关联模型
 
 - [`doubao-seed-2-2-turbo-261215`](../models/doubao-seed-2-2-turbo-261215.md)
-- [`coze-2-2-turbo-261215`](../models/coze-2-2-turbo-261215.md)
 - [`doubao-seed-evolving`](../models/doubao-seed-evolving.md)
+- [`doubao-seedream-4-0-260415`](../models/doubao-seedream-4-0-260415.md)
+- [`doubao-seedance-2-0-260128`](../models/doubao-seedance-2-0-260128.md)
+
+## 本批撤下的预设
+
+- [`coze-2-2-turbo-261215`](../models/coze-2-2-turbo-261215.md)
 - [`doubao-seed-2.1-pro`](../models/doubao-seed-2.1-pro.md)
 - [`doubao-seed-2.1-turbo`](../models/doubao-seed-2.1-turbo.md)
 - [`doubao-seed-2.0-pro`](../models/doubao-seed-2.0-pro.md)
@@ -50,8 +59,6 @@ Seed 2.0 Lite、Mini 的按量请求使用[260428 长期支持版](../SOURCES.md
 - [`volc-realtime-voice`](../models/volc-realtime-voice.md)
 - [`volc-simultaneous`](../models/volc-simultaneous.md)
 - [`volc-translation`](../models/volc-translation.md)
-- [`doubao-seedream-4-0-260415`](../models/doubao-seedream-4-0-260415.md)
-- [`doubao-seedance-2-0-260128`](../models/doubao-seedance-2-0-260128.md)
 
 ## 更新前检查
 

@@ -139,7 +139,6 @@
     },
     {
       "displayName": "MiMo-X-Flash Preview",
-      "family": "mimo-x-flash-preview",
       "match": {
         "exact": [
           "mimo-x-flash-preview"
@@ -161,7 +160,6 @@
     },
     {
       "displayName": "MiMo-X-Pro Preview",
-      "family": "mimo-x-pro-preview",
       "match": {
         "exact": [
           "mimo-x-pro-preview"

@@ -7,7 +7,7 @@
 
 ## 适用接入面
 
-- [compute/providers/volcengine.json](../access/providers--volcengine.md)
+- 历史接入 [compute/providers/volcengine.json](../access/providers--volcengine.md)
 - [compute/model-specs/volcengine.json](../access/model-specs--volcengine.md)
 
 ## 2026-12-26 批次 151 复核
@@ -22,17 +22,23 @@
 
 v10.0.225 的原始对话入口没有为此短名提供所需协议。V1 的 `extra.deprecated` 仅用于选择器，不能保证阻断显式调用。候选 V2 在协议层标记 `unsupported`。
 
+## 2026-12-26 批次 154 复核
+
+**北京按量** 声音复刻使用 OpenSpeech 训练接口、专有凭据和音色槽位。当前通用对话协议不能承载此接口。移出按量预设，仅在此入口登记清退。 [ark-clone-v152](../SOURCES.md#ark-clone-v152)
+
+**共享规格** 声音复刻使用 OpenSpeech 训练接口、专有凭据和音色槽位。当前通用对话协议不能承载此接口。仅保留历史 ID 的精确匹配，原有参数仍为兼容快照。 [ark-clone-v152](../SOURCES.md#ark-clone-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
-### compute/providers/volcengine.json
+### 历史记录 compute/providers/volcengine.json
 
 [查看配置](../../../../../compute/providers/volcengine.json) · [接入面说明](../access/providers--volcengine.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+撤下前配置快照（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/volcengine.json","id":"volc-mega-tts-clone"} -->
+<!-- historical-source-details: {"config":"compute/providers/volcengine.json","id":"volc-mega-tts-clone"} -->
 ```json
 {
   "serviceType": [
@@ -52,13 +58,13 @@ v10.0.225 的原始对话入口没有为此短名提供所需协议。V1 的 `ex
   }
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/volcengine.json -->
+<!-- historical-source-config: compute/providers/volcengine.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `volc-mega-tts-clone` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [ark-clone-v152](../SOURCES.md#ark-clone-v152)、[ark-sdk-discovery-v152](../SOURCES.md#ark-sdk-discovery-v152)、[ark-clone-v151](../SOURCES.md#ark-clone-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `20d5db13155fc6868a3ef69e08388146a2c381ab8a9ed43086b13c5d1c0d5d18` |
+| 旧 `volc-mega-tts-clone` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [ark-clone-v152](../SOURCES.md#ark-clone-v152)、[ark-sdk-discovery-v152](../SOURCES.md#ark-sdk-discovery-v152)、[ark-clone-v151](../SOURCES.md#ark-clone-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `20d5db13155fc6868a3ef69e08388146a2c381ab8a9ed43086b13c5d1c0d5d18` |
 
 ### compute/model-specs/volcengine.json
 
@@ -68,16 +74,7 @@ v10.0.225 的原始对话入口没有为此短名提供所需协议。V1 的 `ex
 
 <!-- source-details: {"config":"compute/model-specs/volcengine.json","id":"volc-mega-tts-clone"} -->
 ```json
-{
-  "spec.serviceType": [
-    "voice_clone"
-  ],
-  "spec.capabilities": [
-    "voice_clone",
-    "chinese_optimized",
-    "few_shot"
-  ]
-}
+{}
 ```
 <!-- source-details:end -->
 
@@ -85,7 +82,7 @@ v10.0.225 的原始对话入口没有为此短名提供所需协议。V1 的 `ex
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `volc-mega-tts-clone` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [ark-clone-v152](../SOURCES.md#ark-clone-v152)、[ark-sdk-discovery-v152](../SOURCES.md#ark-sdk-discovery-v152)、[ark-clone-v151](../SOURCES.md#ark-clone-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `184791d990ba768f7f64bf9c93da592c712c35ee424f2cb99af70baf888134f3` |
+| `volc-mega-tts-clone` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [ark-clone-v152](../SOURCES.md#ark-clone-v152)、[ark-sdk-discovery-v152](../SOURCES.md#ark-sdk-discovery-v152)、[ark-clone-v151](../SOURCES.md#ark-clone-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | historical | `cca4e647bab3e757e06815c6fd00196daa6160b4a9277916eb3d47cc2b6ec909` |
 
 ## 下次更新核查
 

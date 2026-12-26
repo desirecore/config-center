@@ -7,7 +7,7 @@
 
 ## 适用接入面
 
-- [compute/providers/volcengine.json](../access/providers--volcengine.md)
+- 历史接入 [compute/providers/volcengine.json](../access/providers--volcengine.md)
 - [compute/model-specs/volcengine.json](../access/model-specs--volcengine.md)
 
 ## 2026-12-26 批次 150 复核
@@ -26,17 +26,23 @@
 
 **共享规格**  MineContext 设置页明确区分 1.6 Flash 显示短名和 250828 请求值。仅用作本地历史名称，旧参数未获版本级证明。 [ark-sdk-app-v152](../SOURCES.md#ark-sdk-app-v152)、[ark-history25-v152](../SOURCES.md#ark-history25-v152)、[ark-launch25-v152](../SOURCES.md#ark-launch25-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-api-models-v152](../SOURCES.md#ark-api-models-v152)
 
+## 2026-12-26 批次 154 复核
+
+**北京按量** 下线表列出的对应日期版本为 250615、250715、250828。未确认短名的固定转发关系。移出按量预设，仅在此入口登记清退。 [ark-eos-v154](../SOURCES.md#ark-eos-v154)、[ark-registry-v152](../SOURCES.md#ark-registry-v152)
+
+**共享规格** 下线表列出的对应日期版本为 250615、250715、250828。未确认短名的固定转发关系。仅保留历史 ID 的精确匹配，原有参数仍为兼容快照。 [ark-eos-v154](../SOURCES.md#ark-eos-v154)、[ark-registry-v152](../SOURCES.md#ark-registry-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
-### compute/providers/volcengine.json
+### 历史记录 compute/providers/volcengine.json
 
 [查看配置](../../../../../compute/providers/volcengine.json) · [接入面说明](../access/providers--volcengine.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+撤下前配置快照（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/volcengine.json","id":"doubao-seed-1.6-flash"} -->
+<!-- historical-source-details: {"config":"compute/providers/volcengine.json","id":"doubao-seed-1.6-flash"} -->
 ```json
 {
   "serviceType": [
@@ -63,13 +69,13 @@
   }
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/volcengine.json -->
+<!-- historical-source-config: compute/providers/volcengine.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-1.6-flash` | 256000 / 16000 | CNY：0.15 / 1.5 | 待核实 | [ark-sdk-app-v152](../SOURCES.md#ark-sdk-app-v152)、[ark-history25-v152](../SOURCES.md#ark-history25-v152)、[ark-launch25-v152](../SOURCES.md#ark-launch25-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-api-models-v152](../SOURCES.md#ark-api-models-v152)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `d8aa8280543d0e7698f96e0580dd273589c90c05bf756a22d5e8f8465eee11e7` |
+| 旧 `doubao-seed-1.6-flash` | 256000 / 16000 | CNY：0.15 / 1.5 | 待核实 | [ark-sdk-app-v152](../SOURCES.md#ark-sdk-app-v152)、[ark-history25-v152](../SOURCES.md#ark-history25-v152)、[ark-launch25-v152](../SOURCES.md#ark-launch25-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-api-models-v152](../SOURCES.md#ark-api-models-v152)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `d8aa8280543d0e7698f96e0580dd273589c90c05bf756a22d5e8f8465eee11e7` |
 
 ### compute/model-specs/volcengine.json
 
@@ -79,21 +85,7 @@
 
 <!-- source-details: {"config":"compute/model-specs/volcengine.json","id":"doubao-seed-1.6-flash"} -->
 ```json
-{
-  "spec.contextWindow": 256000,
-  "spec.maxOutputTokens": 16000,
-  "spec.serviceType": [
-    "chat"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "code",
-    "fast",
-    "long_context",
-    "vision"
-  ],
-  "spec.defaultTemperature": 1
-}
+{}
 ```
 <!-- source-details:end -->
 
@@ -101,7 +93,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-1.6-flash` | 256000 / 16000 | 非计价主数据 | `id`→[ark-sdk-app-v152](../SOURCES.md#ark-sdk-app-v152) | [ark-sdk-app-v152](../SOURCES.md#ark-sdk-app-v152)、[ark-history25-v152](../SOURCES.md#ark-history25-v152)、[ark-launch25-v152](../SOURCES.md#ark-launch25-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-api-models-v152](../SOURCES.md#ark-api-models-v152)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | partial | `741e3d542cb1c65f18dc55e7501f9c01857cfa66ed59c231634baddd8a25c327` |
+| `doubao-seed-1.6-flash` | 256000 / 16000 | 非计价主数据 | `id`→[ark-sdk-app-v152](../SOURCES.md#ark-sdk-app-v152) | [ark-sdk-app-v152](../SOURCES.md#ark-sdk-app-v152)、[ark-history25-v152](../SOURCES.md#ark-history25-v152)、[ark-launch25-v152](../SOURCES.md#ark-launch25-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-api-models-v152](../SOURCES.md#ark-api-models-v152)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | historical | `569644d85fd25b9461ea464a998d8a187bcc8536d454dd6985b529ecf6c5deca` |
 
 ## 下次更新核查
 

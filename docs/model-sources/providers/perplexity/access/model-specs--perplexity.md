@@ -15,6 +15,10 @@
 <!-- source-config: compute/model-specs/perplexity.json -->
 <!-- source-config-fingerprint: ff9eac633ae62936752669aef03f3f08e161d61fe0957c88ef987ea40693e78b -->
 
+## 2026-12-26 批次 154
+
+三条规格均按精确 ID 识别。[变更公告](../SOURCES.md#p-release-v152)已移除 sonar-reasoning，[OpenAPI](../SOURCES.md#p-openapi-v152)单列 sonar-deep-research，均不沿用其他 Sonar 规格。
+
 ## 关联模型
 
 - [`sonar-pro`](../models/sonar-pro.md)

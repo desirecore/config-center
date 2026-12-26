@@ -5,6 +5,10 @@
 - 精确模型 ID：`gpt-4o-realtime`。
 - 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
 
+## 2026-12-26 批次 154 核查
+
+**共享规格**　无后缀 ID 的原厂退役日期为 2027-01-20，本仓已从原厂入口撤下此 ID 并登记 tombstone，当前没有其他接入引用该规格。本批取消家族匹配，仅作为历史精确标识保留，未将计划日期提前判作上游停服。Realtime 指南和现行价目未列该 ID 的硬限制，不使用 Preview 或新系列参数。 [o-rt-deprecation-v152](../SOURCES.md#o-rt-deprecation-v152) [o-realtime-contract-v154](../SOURCES.md#o-realtime-contract-v154) [o-pricing-v151](../SOURCES.md#o-pricing-v151) [o-rt-types-v152](../SOURCES.md#o-rt-types-v152)
+
 ## 2026-12-26 批次 152 核查
 
 **共享规格**　官方停服表确认无后缀 ID 于 2027-01-20 关闭。SDK 仅列 Preview 系列的具体类型，原厂无后缀型号页 404、接口需认证，撤去借自预览版的 32000 窗口、4096 输出和采样默认值。 [o-rt-deprecation-v152](../SOURCES.md#o-rt-deprecation-v152) [o-rt-types-v152](../SOURCES.md#o-rt-types-v152) [o-rt-page-v152](../SOURCES.md#o-rt-page-v152) [o-rt-api-v152](../SOURCES.md#o-rt-api-v152)
@@ -31,7 +35,6 @@
 ```json
 {
   "displayName": "GPT-4o Realtime",
-  "family": "gpt-4o-realtime",
   "match": {
     "exact": [
       "gpt-4o-realtime"
@@ -54,7 +57,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-4o-realtime` | 未声明 / 未声明 | 非计价主数据 | `id`→[o-rt-deprecation-v152](../SOURCES.md#o-rt-deprecation-v152) | [openai-models](../SOURCES.md#openai-models)、[o-deprecations-v151](../SOURCES.md#o-deprecations-v151)、[o-gpt-4o-realtime-v151](../SOURCES.md#o-gpt-4o-realtime-v151)、[o-rt-deprecation-v152](../SOURCES.md#o-rt-deprecation-v152)、[o-rt-types-v152](../SOURCES.md#o-rt-types-v152)、[o-rt-page-v152](../SOURCES.md#o-rt-page-v152)、[o-rt-api-v152](../SOURCES.md#o-rt-api-v152) | partial | `6349aa763c70aee93191b6cb11c335250f9972010ed37d38a76b084131627b55` |
+| `gpt-4o-realtime` | 未声明 / 未声明 | 非计价主数据 | `id`→[o-rt-deprecation-v152](../SOURCES.md#o-rt-deprecation-v152) | [openai-models](../SOURCES.md#openai-models)、[o-deprecations-v151](../SOURCES.md#o-deprecations-v151)、[o-gpt-4o-realtime-v151](../SOURCES.md#o-gpt-4o-realtime-v151)、[o-rt-deprecation-v152](../SOURCES.md#o-rt-deprecation-v152)、[o-rt-types-v152](../SOURCES.md#o-rt-types-v152)、[o-rt-page-v152](../SOURCES.md#o-rt-page-v152)、[o-rt-api-v152](../SOURCES.md#o-rt-api-v152)、[o-realtime-contract-v154](../SOURCES.md#o-realtime-contract-v154)、[o-pricing-v151](../SOURCES.md#o-pricing-v151) | historical | `ef9e3e603baf6d2af141644b6e422b112b257e5190cdc13bef94b0d5a47f2bdc` |
 
 ## 下次更新核查
 

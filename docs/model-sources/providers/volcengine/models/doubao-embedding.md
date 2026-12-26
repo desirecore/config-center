@@ -7,7 +7,7 @@
 
 ## 适用接入面
 
-- [compute/providers/volcengine.json](../access/providers--volcengine.md)
+- 历史接入 [compute/providers/volcengine.json](../access/providers--volcengine.md)
 - [compute/model-specs/volcengine.json](../access/model-specs--volcengine.md)
 
 ## 2026-12-26 批次 151 复核
@@ -22,17 +22,23 @@
 
 **共享规格**  2024 发布表确认 Doubao-embedding 商品名，官方知识库 SDK 有同名常量。4K 是 240515 的说明，240715 的 2560 是向量维度，未据此确定短名上限。 [ark-launch24-v152](../SOURCES.md#ark-launch24-v152)、[ark-sdk-kb-v152](../SOURCES.md#ark-sdk-kb-v152)、[ark-sdk-dialogue-v152](../SOURCES.md#ark-sdk-dialogue-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)
 
+## 2026-12-26 批次 154 复核
+
+**北京按量** 旧文本向量版本 240715已停止新购。存量接入点可能仍可用，未证明短名指向该日期版本。更换向量模型需重建索引。移出按量预设，仅在此入口登记清退。 [ark-eos-v154](../SOURCES.md#ark-eos-v154)、[ark-launch24-v152](../SOURCES.md#ark-launch24-v152)
+
+**共享规格** 旧文本向量版本 240715已停止新购。存量接入点可能仍可用，未证明短名指向该日期版本。更换向量模型需重建索引。仅保留历史 ID 的精确匹配，原有参数仍为兼容快照。 [ark-eos-v154](../SOURCES.md#ark-eos-v154)、[ark-launch24-v152](../SOURCES.md#ark-launch24-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
-### compute/providers/volcengine.json
+### 历史记录 compute/providers/volcengine.json
 
 [查看配置](../../../../../compute/providers/volcengine.json) · [接入面说明](../access/providers--volcengine.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+撤下前配置快照（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/volcengine.json","id":"doubao-embedding"} -->
+<!-- historical-source-details: {"config":"compute/providers/volcengine.json","id":"doubao-embedding"} -->
 ```json
 {
   "contextWindow": 4096,
@@ -48,13 +54,13 @@
   "inputPrice": 0.5
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/volcengine.json -->
+<!-- historical-source-config: compute/providers/volcengine.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-embedding` | 4096 / 未声明 | CNY：0.5 / 未声明 | 待核实 | [ark-sdk-dialogue-v152](../SOURCES.md#ark-sdk-dialogue-v152)、[ark-launch24-v152](../SOURCES.md#ark-launch24-v152)、[ark-sdk-kb-v152](../SOURCES.md#ark-sdk-kb-v152)、[ark-fees-v152](../SOURCES.md#ark-fees-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-api-models-v152](../SOURCES.md#ark-api-models-v152)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-embedding-v151](../SOURCES.md#ark-embedding-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `9020891c5eadf98e1cee233c54f8600fa5a8ed84edf7681c78e51ebe8d0e763e` |
+| 旧 `doubao-embedding` | 4096 / 未声明 | CNY：0.5 / 未声明 | 待核实 | [ark-sdk-dialogue-v152](../SOURCES.md#ark-sdk-dialogue-v152)、[ark-launch24-v152](../SOURCES.md#ark-launch24-v152)、[ark-sdk-kb-v152](../SOURCES.md#ark-sdk-kb-v152)、[ark-fees-v152](../SOURCES.md#ark-fees-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-api-models-v152](../SOURCES.md#ark-api-models-v152)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-embedding-v151](../SOURCES.md#ark-embedding-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `9020891c5eadf98e1cee233c54f8600fa5a8ed84edf7681c78e51ebe8d0e763e` |
 
 ### compute/model-specs/volcengine.json
 
@@ -64,18 +70,7 @@
 
 <!-- source-details: {"config":"compute/model-specs/volcengine.json","id":"doubao-embedding"} -->
 ```json
-{
-  "spec.contextWindow": 4096,
-  "spec.serviceType": [
-    "embedding"
-  ],
-  "spec.capabilities": [
-    "text_embedding",
-    "semantic_search",
-    "rag",
-    "chinese_optimized"
-  ]
-}
+{}
 ```
 <!-- source-details:end -->
 
@@ -83,7 +78,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-embedding` | 4096 / 未声明 | 非计价主数据 | `id`→[ark-sdk-kb-v152](../SOURCES.md#ark-sdk-kb-v152) | [ark-launch24-v152](../SOURCES.md#ark-launch24-v152)、[ark-sdk-kb-v152](../SOURCES.md#ark-sdk-kb-v152)、[ark-sdk-dialogue-v152](../SOURCES.md#ark-sdk-dialogue-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-embedding-v151](../SOURCES.md#ark-embedding-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | partial | `c71b9d32840c48cfc49eee9e27b45e7132a722d04320a4e9ab898db12354aaea` |
+| `doubao-embedding` | 4096 / 未声明 | 非计价主数据 | `id`→[ark-sdk-kb-v152](../SOURCES.md#ark-sdk-kb-v152) | [ark-launch24-v152](../SOURCES.md#ark-launch24-v152)、[ark-sdk-kb-v152](../SOURCES.md#ark-sdk-kb-v152)、[ark-sdk-dialogue-v152](../SOURCES.md#ark-sdk-dialogue-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-embedding-v151](../SOURCES.md#ark-embedding-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | historical | `5affea7d18c8a28aac0cd156fdbaad4b5e32a88c29cb73ab08298593eb49d1e4` |
 
 ## 下次更新核查
 

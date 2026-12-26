@@ -231,6 +231,26 @@ ZCode 的普通 API、国际套餐和 Start Plan 模板分别核查。内置选�
 
 [官方来源](https://api.z.ai/api/coding/paas/v4/models)（`unreadable`）。国际 Coding Plan 的兼容目录查询返回 HTTP 401，未取得账号可选模型。
 
+## 2026-12-26 批次 154 核查
+
+复读 [ZCode 规则](#v152-glm-builtin)的 modelRules 与 modelApiRules。GLM-4.7 和 GLM-5-Turbo 各有专用模型表达式和 Anthropic Messages 思考开关映射。前者的客户端窗口与输出预算为 200000、131072，后者为 200000、64000。预算只用于本地规划，未作为账户硬上限登记。
+
+### zcode-maintenance-v154
+
+[官方来源](https://github.com/zai-org/ZCode/blob/82a618d43999f50b22115cfba5d602ec2c6b9e8b/docs/builtin-provider-maintenance/current-state.md)（`fetched`）。ZCode 内置配置说明。Z.AI 订阅 API、标准 API 和登录后的个人版等由不同模板管理，默认启用状态不等于型号实际可用性。
+
+### zcode-turbo-switch-v154
+
+[官方来源](https://github.com/zai-org/ZCode/blob/82a618d43999f50b22115cfba5d602ec2c6b9e8b/docs/working-memory/provider-refactor/steps/todo-126-glm-flash-pdf-and-coding-plan-turbo-defaults.md)（`fetched`）。GLM-5-Turbo 在订阅 API 模板中的默认关闭机制，既有实例和手动配置不等同于默认成员。
+
+### zai-switch-v154
+
+[官方来源](https://docs.z.ai/devpack/latest-model.md)（`fetched`）。国际套餐模型切换文档列明 Claude Code 使用 Anthropic 兼容协议，其他客户端可能使用不同的接口。
+
+### zai-keys-v154
+
+[官方来源](https://docs.z.ai/devpack/notice/api-key-management.md)（`fetched`）。国际站从 2026-10-16 起按密钥类型核算额度，同一个兼容地址本身不能证明套餐权益。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -677,6 +697,46 @@ ZCode 的普通 API、国际套餐和 Start Plan 模板分别核查。内置选�
       "checkedAt": "2026-12-26",
       "retrieval": "unreadable",
       "contentSha256": null
+    },
+    {
+      "id": "zcode-maintenance-v154",
+      "url": "https://github.com/zai-org/ZCode/blob/82a618d43999f50b22115cfba5d602ec2c6b9e8b/docs/builtin-provider-maintenance/current-state.md",
+      "resolvedUrl": "https://github.com/zai-org/ZCode/blob/82a618d43999f50b22115cfba5d602ec2c6b9e8b/docs/builtin-provider-maintenance/current-state.md",
+      "kind": "official-repository",
+      "scope": "ZCode 内置配置说明。Z.AI 订阅 API、标准 API 和登录后的个人版等由不同模板管理，默认启用状态不等于型号实际可用性。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "e99a543e77ca94666e714f49542da05255e18ba69fae128b6c75546d582dbb4a"
+    },
+    {
+      "id": "zcode-turbo-switch-v154",
+      "url": "https://github.com/zai-org/ZCode/blob/82a618d43999f50b22115cfba5d602ec2c6b9e8b/docs/working-memory/provider-refactor/steps/todo-126-glm-flash-pdf-and-coding-plan-turbo-defaults.md",
+      "resolvedUrl": "https://github.com/zai-org/ZCode/blob/82a618d43999f50b22115cfba5d602ec2c6b9e8b/docs/working-memory/provider-refactor/steps/todo-126-glm-flash-pdf-and-coding-plan-turbo-defaults.md",
+      "kind": "official-repository",
+      "scope": "GLM-5-Turbo 在订阅 API 模板中的默认关闭机制，既有实例和手动配置不等同于默认成员。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "3d282d87af1dbc559e708c53db3722de3130e58553466f24df667eb4f1b029d7"
+    },
+    {
+      "id": "zai-switch-v154",
+      "url": "https://docs.z.ai/devpack/latest-model.md",
+      "resolvedUrl": "https://docs.z.ai/devpack/latest-model.md",
+      "kind": "official-doc",
+      "scope": "国际套餐模型切换文档列明 Claude Code 使用 Anthropic 兼容协议，其他客户端可能使用不同的接口。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "381b55ebb90be3d125d292874b22ef63d4ab35124e81382b68579fb577d47c94"
+    },
+    {
+      "id": "zai-keys-v154",
+      "url": "https://docs.z.ai/devpack/notice/api-key-management.md",
+      "resolvedUrl": "https://docs.z.ai/devpack/notice/api-key-management.md",
+      "kind": "official-doc",
+      "scope": "国际站从 2026-10-16 起按密钥类型核算额度，同一个兼容地址本身不能证明套餐权益。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "5ef47237932a8fbd74fb70104070ee741749d68686ae683798f51ee45003a1a1"
     }
   ]
 }

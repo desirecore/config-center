@@ -22,6 +22,10 @@
 - 历史接入 [compute/coding-plans/dashscope-coding.json](../access/coding-plans--dashscope-coding.md)
 - [compute/coding-plans/dashscope-token-plan.json](../access/coding-plans--dashscope-token-plan.md)
 
+## 2026-12-26 批次 154 复核
+
+**套餐接入** 北京 Token Plan 早期与现行 Qwen Code 预设均未列该 ID。202752 窗口属于另一个 Coding Plan。按量主线的下线公告不作为套餐结论，目录查询返回 401，继续按存量配置待核。 [qwen-beijing-plan-v154](../SOURCES.md#qwen-beijing-plan-v154)、[qwen-plan-split-v154](../SOURCES.md#qwen-plan-split-v154)、[v152-ali-model-depreciation](../SOURCES.md#v152-ali-model-depreciation)、[v152-ali-p-list](../SOURCES.md#v152-ali-p-list)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -87,7 +91,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-4.7` | 200000 / 131072 | 套餐：未声明 / 未声明 | `modelName`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-token-plan-personal-overview-review-20261226](../SOURCES.md#ali-token-plan-personal-overview-review-20261226)、[ali-token-plan-team-overview-review-20261226](../SOURCES.md#ali-token-plan-team-overview-review-20261226)、[ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226)、[v152-ali-token-plan-product-updates](../SOURCES.md#v152-ali-token-plan-product-updates)、[v152-ali-token-plan-faq](../SOURCES.md#v152-ali-token-plan-faq)、[v152-ali-token-plan-personal-overview](../SOURCES.md#v152-ali-token-plan-personal-overview)、[v152-ali-token-plan-team-overview](../SOURCES.md#v152-ali-token-plan-team-overview)、[v152-ali-p-list](../SOURCES.md#v152-ali-p-list) | partial | `9ae6d22fec26502bf82bbc67c721890ba3114f7b76f3772ac6093c74c35b3372` |
+| `glm-4.7` | 200000 / 131072 | 套餐：未声明 / 未声明 | `modelName`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-token-plan-personal-overview-review-20261226](../SOURCES.md#ali-token-plan-personal-overview-review-20261226)、[ali-token-plan-team-overview-review-20261226](../SOURCES.md#ali-token-plan-team-overview-review-20261226)、[ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226)、[v152-ali-token-plan-product-updates](../SOURCES.md#v152-ali-token-plan-product-updates)、[v152-ali-token-plan-faq](../SOURCES.md#v152-ali-token-plan-faq)、[v152-ali-token-plan-personal-overview](../SOURCES.md#v152-ali-token-plan-personal-overview)、[v152-ali-token-plan-team-overview](../SOURCES.md#v152-ali-token-plan-team-overview)、[v152-ali-p-list](../SOURCES.md#v152-ali-p-list)、[qwen-beijing-plan-v154](../SOURCES.md#qwen-beijing-plan-v154)、[qwen-plan-split-v154](../SOURCES.md#qwen-plan-split-v154)、[v152-ali-model-depreciation](../SOURCES.md#v152-ali-model-depreciation) | partial | `9ae6d22fec26502bf82bbc67c721890ba3114f7b76f3772ac6093c74c35b3372` |
 
 ## 下次更新核查
 

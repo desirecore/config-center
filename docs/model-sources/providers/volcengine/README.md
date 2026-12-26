@@ -4,6 +4,8 @@
 
 本目录包含 50 个单模型文件、3 个单接入面文件。核验日期与状态见各型号页。
 
+[批次 154 保留型号和升级影响](../../../source-rechecks/2026-12-26/v154/README.md) · [现行字段缺口](../../../source-gaps/providers/volcengine.md)
+
 ## 接入面
 
 - [compute/providers/volcengine.json](access/providers--volcengine.md)

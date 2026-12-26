@@ -6252,7 +6252,9 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "checkedAt": "2026-12-26",
+        "evidence": "https://developers.openai.com/api/docs/deprecations.md"
       },
       "metadata": {
         "recordedExtra": {},
@@ -6809,13 +6811,12 @@
         "capabilities": [
           "chat",
           "web_search",
-          "reasoning",
           "citation"
         ],
         "serviceType": [
           "chat"
         ],
-        "description": "Sonar Pro 兼容标识，具体窗口与输出上限取决于接入端。"
+        "description": "Sonar Pro 兼容标识，支持联网检索和来源引用。高级搜索的多步推理取决于实际请求。"
       },
       "routing": {},
       "lifecycle": {
@@ -8103,22 +8104,11 @@
         "canonicalModelId": "qwen3-max-trans"
       },
       "facts": {
-        "contextWindow": 131072,
-        "maxOutputTokens": 8192,
-        "capabilities": [
-          "translation",
-          "multilingual",
-          "chinese_optimized"
-        ],
-        "serviceType": [
-          "translation"
-        ],
-        "defaultTemperature": 0.65,
-        "description": "历史翻译兼容名，原厂型号与参数待核"
+        "description": "旧百炼翻译预设，仅保留精确名称。未确认其与当前 Qwen MT 的版本关系。"
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -8132,24 +8122,11 @@
         "canonicalModelId": "qwen3-coder"
       },
       "facts": {
-        "contextWindow": 262144,
-        "maxOutputTokens": 65536,
-        "capabilities": [
-          "chat",
-          "code",
-          "long_context",
-          "agent",
-          "tool_use"
-        ],
-        "serviceType": [
-          "chat"
-        ],
-        "defaultTemperature": 0.7,
-        "description": "Qwen3 Coder 旧免费路由兼容名，原厂型号与参数待核"
+        "description": "已移除的 OpenRouter 免费路由及本地别名，仅作旧配置匹配。付费路由和原厂版本单独核对。"
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -8726,25 +8703,11 @@
         "canonicalModelId": "hunyuan-t1-vision"
       },
       "facts": {
-        "capabilities": [
-          "chat",
-          "reasoning",
-          "deep_thinking",
-          "code",
-          "math",
-          "vision",
-          "image_understanding"
-        ],
-        "serviceType": [
-          "reasoning"
-        ],
-        "defaultTemperature": null,
-        "supportsReasoning": true,
-        "description": "混元 T1 Vision 兼容短名。具体限额需按版本和入口确认。"
+        "description": "旧腾讯混元入口的历史短名，不继承带日期版本的视觉参数。"
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -8887,7 +8850,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -9000,7 +8963,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -9033,7 +8996,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -9066,7 +9029,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -9098,7 +9061,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -9129,7 +9092,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -9158,7 +9121,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -9189,7 +9152,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -9219,7 +9182,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -9249,7 +9212,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -9281,7 +9244,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -9309,7 +9272,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -9337,7 +9300,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -9363,7 +9326,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -9390,7 +9353,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -9416,7 +9379,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -9442,7 +9405,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -9704,7 +9667,7 @@
       "routing": {
         "tier": "balanced",
         "routingPriority": 40,
-        "eligibleForAgent": true,
+        "eligibleForAgent": false,
         "defaultReference": false,
         "reasoning": {
           "supportedModes": [
@@ -11212,25 +11175,11 @@
         "canonicalModelId": "glm-4.7-thinking"
       },
       "facts": {
-        "contextWindow": 200000,
-        "maxOutputTokens": 128000,
-        "capabilities": [
-          "reasoning",
-          "math",
-          "code",
-          "deep_thinking",
-          "long_context"
-        ],
-        "serviceType": [
-          "reasoning"
-        ],
-        "defaultTemperature": null,
-        "supportsReasoning": true,
-        "description": "GLM-4.7 思考模式的历史兼容名，未确认独立 API 型号"
+        "description": "旧智谱思考模式兼容标识。现有 GLM-4.7 通过请求参数控制思考。"
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -13403,7 +13352,15 @@
         "canonicalModelId": "doubao-seed-2.2-turbo"
       },
       "facts": {
-        "description": "豆包 Seed 2.2 Turbo，方舟套餐独立标识，仅用于精确匹配。"
+        "description": "豆包 Seed 2.2 Turbo，方舟套餐独立标识，仅用于精确匹配。",
+        "capabilities": [
+          "chat",
+          "vision",
+          "video_understanding",
+          "audio_understanding",
+          "long_context",
+          "tool_use"
+        ]
       },
       "routing": {},
       "lifecycle": {
@@ -13425,7 +13382,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -13443,7 +13400,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -13461,7 +13418,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -28094,7 +28051,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Sonar Pro",
-              "description": "Sonar Pro 兼容接入。仅支持同步和流式转发，窗口与输出数值为本地规划预算。"
+              "description": "Sonar Pro 同步和流式兼容接入。支持联网检索和来源引用，Pro Search 取决于搜索选项。窗口与输出为本地预算。"
             },
             "recordedExtra": {},
             "sourceRecord": "compute/providers/perplexity.json#sonar-pro"
@@ -28620,16 +28577,102 @@
           "chat",
           "reasoning",
           "vision",
-          "embedding",
-          "voice_clone",
-          "realtime_voice",
-          "simultaneous_interpret",
-          "translation",
           "image_gen",
           "video_gen"
         ],
         "tombstones": [
-          "doubao-seedream-4-0-250828"
+          "doubao-seedream-4-0-250828",
+          "doubao-seed-2.1-pro",
+          "doubao-seed-2-1-pro-260628",
+          "doubao-seed-2.1-turbo",
+          "doubao-seed-2-1-turbo-260628",
+          "doubao-seed-2.0-pro",
+          "doubao-seed-2.0-lite",
+          "doubao-seed-2-0-lite-260428",
+          "doubao-seed-2.0-mini",
+          "doubao-seed-2-0-mini-260428",
+          "doubao-seed-2.0-code",
+          "doubao-seed-1.8",
+          "doubao-seed-1.6",
+          "doubao-seed-1.6-thinking",
+          "doubao-seed-1.6-flash",
+          "doubao-seed-1.6-lite",
+          "doubao-seed-1.6-vision",
+          "doubao-seed-code",
+          "deepseek-v3.2",
+          "deepseek-r1",
+          "doubao-embedding",
+          "doubao-embedding-large",
+          "volc-mega-tts-clone",
+          "volc-realtime-voice",
+          "volc-simultaneous",
+          "volc-translation",
+          "coze-2-2-turbo-261215",
+          "doubao-2.0-pro",
+          "glm-4-7",
+          "kimi-k2-volcengine",
+          "doubao-seed-2-0-lite-260215",
+          "doubao-seed-2-0-mini-260215",
+          "doubao-seed-2-0-pro-260215",
+          "doubao-embedding-vision-250615",
+          "doubao-seedance-1-0-pro-250528",
+          "doubao-seedance-1-0-pro-fast-251015",
+          "doubao-seed-2-0-code-preview-260215",
+          "doubao-seedream-4-5-251128",
+          "doubao-seedream-5-0-lite-260128",
+          "glm-5-1-260428",
+          "deepseek-v4-pro-260425",
+          "kimi-k2-5-260127",
+          "glm-4-7-251222",
+          "deepseek-v4-flash-260425",
+          "deepseek-v3-2-251201",
+          "doubao-seed-code-preview-251028",
+          "doubao-seed-1-8-251228",
+          "doubao-seed-1-6-vision-250815",
+          "doubao-seed-1-6-250615",
+          "doubao-seed-1-6-251015",
+          "doubao-seed-1-6-flash-250828",
+          "doubao-seed-1-6-flash-250615",
+          "doubao-1-5-lite-32k-250115",
+          "doubao-1-5-vision-pro-32k-250115",
+          "doubao-1-5-pro-32k-250115",
+          "doubao-1-5-pro-32k-character-250715",
+          "doubao-seedance-1-5-pro-251215",
+          "deepseek-r1-250528",
+          "deepseek-v3-250324",
+          "deepseek-v3-1-terminus",
+          "doubao-1-5-pro-32k-character-250228",
+          "doubao-seed-1-6-lite-251015",
+          "doubao-seed-1-8-251215",
+          "doubao-seedance-1-0-lite-i2v-250428",
+          "doubao-seedance-1-0-lite-t2v-250428",
+          "doubao-seedream-3-0-t2i-250415",
+          "gpt-oss-120b-250805",
+          "doubao-lite-32k-character-250228",
+          "doubao-lite-4k-browsing-intent-240828",
+          "doubao-seed3d-1-0-250928",
+          "doubao-seed-1-6-thinking-250615",
+          "doubao-seed-1-6-thinking-250715",
+          "doubao-seed-1-6-flash-250715",
+          "doubao-1-5-vision-pro-250328",
+          "doubao-1-5-thinking-vision-pro-250428",
+          "doubao-1-5-vision-lite-250315",
+          "doubao-1-5-thinking-pro-250415",
+          "doubao-1-5-thinking-pro-m-250428",
+          "doubao-1-5-ui-tars-250428",
+          "deepseek-v3-1-250821",
+          "doubao-embedding-text-240715",
+          "doubao-embedding-vision-250328",
+          "doubao-embedding-large-text-240915",
+          "doubao-embedding-large-text-250515",
+          "doubao-seededit-3-0-i2i-250628",
+          "kimi-k2-250905",
+          "kimi-k2-thinking-251104",
+          "doubao-clasi-s2t-241215",
+          "doubao-seedream-5-0-260128",
+          "doubao-seedance-1.0-pro",
+          "doubao-seedance-1.0-pro-fast",
+          "doubao-seedance-1.5-pro"
         ]
       },
       "models": [
@@ -28718,1182 +28761,6 @@
             },
             "recordedExtra": {},
             "sourceRecord": "compute/providers/volcengine.json#doubao-seed-evolving"
-          }
-        },
-        {
-          "apiModelId": "doubao-seed-2.1-pro",
-          "modelRef": "volcengine:doubao-seed-2.1-pro",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTemperature": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/volcengine.json#doubao-seed-2.1-pro",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 0.7,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/volcengine.json#doubao-seed-2.1-pro",
-              "verification": "inherited-not-reverified"
-            },
-            "maxInputTokens": {
-              "value": 262144,
-              "reason": "方舟按量 260628 日期版本的单独输入上限为 256K，按每 K 1024 token 换算。",
-              "evidence": "https://docs.volcengine.com/docs/zh/ark/model-list.md",
-              "verification": "officially-verified-access-contract"
-            }
-          },
-          "request": {
-            "upstreamModelId": "doubao-seed-2-1-pro-260628"
-          },
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 6,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 30,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.cacheHitPrice",
-              "amount": 1.2,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.cacheStoragePricePerMillionTokenHour",
-              "amount": 0.017,
-              "currency": "CNY",
-              "unit": "million-token-hour",
-              "verification": "officially-verified-access-contract"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "豆包 Seed 2.1 Pro",
-              "description": "火山方舟豆包 Seed 2.1 Pro，生产级 Coding、Agent 与多模态旗舰模型"
-            },
-            "recordedExtra": {
-              "supportsResponsesApi": true,
-              "supportsChatApi": true
-            },
-            "sourceRecord": "compute/providers/volcengine.json#doubao-seed-2.1-pro"
-          }
-        },
-        {
-          "apiModelId": "doubao-seed-2.1-turbo",
-          "modelRef": "volcengine:doubao-seed-2.1-turbo",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat",
-                "reasoning",
-                "vision"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/volcengine.json#doubao-seed-2.1-turbo",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "code",
-                "vision",
-                "multilingual",
-                "long_context",
-                "tool_use",
-                "agent",
-                "fast"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/volcengine.json#doubao-seed-2.1-turbo",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTemperature": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/volcengine.json#doubao-seed-2.1-turbo",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 0.7,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/volcengine.json#doubao-seed-2.1-turbo",
-              "verification": "inherited-not-reverified"
-            },
-            "maxInputTokens": {
-              "value": 262144,
-              "reason": "方舟按量 260628 日期版本的单独输入上限为 256K，按每 K 1024 token 换算。",
-              "evidence": "https://docs.volcengine.com/docs/zh/ark/model-list.md",
-              "verification": "officially-verified-access-contract"
-            }
-          },
-          "request": {
-            "upstreamModelId": "doubao-seed-2-1-turbo-260628"
-          },
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 3,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 15,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.cacheHitPrice",
-              "amount": 0.6,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.cacheStoragePricePerMillionTokenHour",
-              "amount": 0.017,
-              "currency": "CNY",
-              "unit": "million-token-hour",
-              "verification": "officially-verified-access-contract"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "豆包 Seed 2.1 Turbo",
-              "description": "火山方舟豆包 Seed 2.1 Turbo，高吞吐低成本生产模型，适合规模化 Agent 和 Coding 调用"
-            },
-            "recordedExtra": {
-              "supportsResponsesApi": true,
-              "supportsChatApi": true
-            },
-            "sourceRecord": "compute/providers/volcengine.json#doubao-seed-2.1-turbo"
-          }
-        },
-        {
-          "apiModelId": "doubao-seed-2.0-pro",
-          "modelRef": "volcengine:doubao-seed-2.0-pro",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.7,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/volcengine.json#doubao-seed-2.0-pro",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 3.2,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 16,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.pricingTiers",
-              "amount": [
-                {
-                  "maxInputTokens": 32000,
-                  "inputPrice": 3.2,
-                  "outputPrice": 16
-                },
-                {
-                  "maxInputTokens": 128000,
-                  "inputPrice": 4.8,
-                  "outputPrice": 24
-                },
-                {
-                  "maxInputTokens": 256000,
-                  "inputPrice": 9.6,
-                  "outputPrice": 48
-                }
-              ],
-              "currency": "CNY",
-              "unit": "tiered-source-unit",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "豆包 2.0 Pro",
-              "description": "豆包 Seed 2.0 Pro。260215 版本计划于北京时间 2027-01-22 14:00 停服，具体接入点请核实版本。"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/volcengine.json#doubao-seed-2.0-pro"
-          }
-        },
-        {
-          "apiModelId": "doubao-seed-2.0-lite",
-          "modelRef": "volcengine:doubao-seed-2.0-lite",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.7,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/volcengine.json#doubao-seed-2.0-lite",
-              "verification": "inherited-not-reverified"
-            },
-            "maxInputTokens": {
-              "value": 229376,
-              "reason": "方舟按量 260428 LTS 版本独立输入上限 224K，按每 K 1024 token 换算。",
-              "evidence": "https://docs.volcengine.com/docs/zh/ark/model-list.md",
-              "verification": "officially-verified-access-contract"
-            }
-          },
-          "request": {
-            "upstreamModelId": "doubao-seed-2-0-lite-260428"
-          },
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 0.6,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 3.6,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.pricingTiers",
-              "amount": [
-                {
-                  "maxInputTokens": 32000,
-                  "inputPrice": 0.6,
-                  "outputPrice": 3.6
-                },
-                {
-                  "maxInputTokens": 128000,
-                  "inputPrice": 0.9,
-                  "outputPrice": 5.4
-                },
-                {
-                  "maxInputTokens": 256000,
-                  "inputPrice": 1.8,
-                  "outputPrice": 10.8
-                }
-              ],
-              "currency": "CNY",
-              "unit": "tiered-source-unit",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.pricingNotes",
-              "amount": "北京方舟常规在线推理，人民币每百万 token。按 ≤32K、>32K 至 128K、>128K 至 256K 区分，音频输入 9/13.5/27，非音频缓存命中 0.12/0.18/0.36，音频缓存命中 1.8/2.7/5.4。缓存存储每百万 token 每小时 0.017 元。",
-              "currency": "CNY",
-              "unit": "annotation",
-              "verification": "officially-verified-access-contract"
-            }
-          ],
-          "lifecycle": {
-            "status": "active"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "豆包 2.0 Lite",
-              "description": "豆包 Seed 2.0 Lite，按量请求使用 260428 长期支持版，支持文本、图像、音频和视频。"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/volcengine.json#doubao-seed-2.0-lite"
-          }
-        },
-        {
-          "apiModelId": "doubao-seed-2.0-mini",
-          "modelRef": "volcengine:doubao-seed-2.0-mini",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.7,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/volcengine.json#doubao-seed-2.0-mini",
-              "verification": "inherited-not-reverified"
-            },
-            "maxInputTokens": {
-              "value": 229376,
-              "reason": "方舟按量 260428 LTS 版本独立输入上限 224K，按每 K 1024 token 换算。",
-              "evidence": "https://docs.volcengine.com/docs/zh/ark/model-list.md",
-              "verification": "officially-verified-access-contract"
-            }
-          },
-          "request": {
-            "upstreamModelId": "doubao-seed-2-0-mini-260428"
-          },
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 0.2,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 2,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.pricingTiers",
-              "amount": [
-                {
-                  "maxInputTokens": 32000,
-                  "inputPrice": 0.2,
-                  "outputPrice": 2
-                },
-                {
-                  "maxInputTokens": 128000,
-                  "inputPrice": 0.4,
-                  "outputPrice": 4
-                },
-                {
-                  "maxInputTokens": 256000,
-                  "inputPrice": 0.8,
-                  "outputPrice": 8
-                }
-              ],
-              "currency": "CNY",
-              "unit": "tiered-source-unit",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.pricingNotes",
-              "amount": "北京方舟常规在线推理，人民币每百万 token。按 ≤32K、>32K 至 128K、>128K 至 256K 区分，音频输入 3/6/12，非音频缓存命中 0.04/0.08/0.16，音频缓存命中 0.6/1.2/2.4。缓存存储每百万 token 每小时 0.017 元。",
-              "currency": "CNY",
-              "unit": "annotation",
-              "verification": "officially-verified-access-contract"
-            }
-          ],
-          "lifecycle": {
-            "status": "active"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "豆包 2.0 Mini",
-              "description": "豆包 Seed 2.0 Mini，按量请求使用 260428 长期支持版，支持文本、图像、音频和视频。"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/volcengine.json#doubao-seed-2.0-mini"
-          }
-        },
-        {
-          "apiModelId": "doubao-seed-2.0-code",
-          "modelRef": "volcengine:doubao-seed-2.0-code",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.7,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/volcengine.json#doubao-seed-2.0-code",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 3.2,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 16,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.pricingTiers",
-              "amount": [
-                {
-                  "maxInputTokens": 32000,
-                  "inputPrice": 3.2,
-                  "outputPrice": 16
-                },
-                {
-                  "maxInputTokens": 128000,
-                  "inputPrice": 4.8,
-                  "outputPrice": 24
-                },
-                {
-                  "maxInputTokens": 256000,
-                  "inputPrice": 9.6,
-                  "outputPrice": 48
-                }
-              ],
-              "currency": "CNY",
-              "unit": "tiered-source-unit",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "豆包 2.0 Code",
-              "description": "火山引擎豆包 Seed 2.0 编程模型，面向 Agentic Coding 场景优化"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/volcengine.json#doubao-seed-2.0-code"
-          }
-        },
-        {
-          "apiModelId": "doubao-seed-1.8",
-          "modelRef": "volcengine:doubao-seed-1.8",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.7,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/volcengine.json#doubao-seed-1.8",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 0.8,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 8,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.pricingTiers",
-              "amount": [
-                {
-                  "maxInputTokens": 32000,
-                  "inputPrice": 0.8,
-                  "outputPrice": 8,
-                  "pricingNotes": "Short outputs up to 0.2K tokens are priced at 2 CNY/M output tokens."
-                },
-                {
-                  "maxInputTokens": 128000,
-                  "inputPrice": 1.2,
-                  "outputPrice": 16
-                },
-                {
-                  "maxInputTokens": 256000,
-                  "inputPrice": 2.4,
-                  "outputPrice": 24
-                }
-              ],
-              "currency": "CNY",
-              "unit": "tiered-source-unit",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown",
-            "deprecated": true,
-            "deprecationNotice": "方舟对应日期版本 251215、251228 已停止服务，原短名仅供兼容。请手动选择当前可用模型。",
-            "replacedBy": "doubao-seed-2.1-turbo"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "豆包 Seed-1.8",
-              "description": "火山引擎豆包1.8旗舰模型，256K上下文，支持深度思考和多模态"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/volcengine.json#doubao-seed-1.8"
-          }
-        },
-        {
-          "apiModelId": "doubao-seed-1.6",
-          "modelRef": "volcengine:doubao-seed-1.6",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.7,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/volcengine.json#doubao-seed-1.6",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 0.8,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 8,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.pricingTiers",
-              "amount": [
-                {
-                  "maxInputTokens": 32000,
-                  "inputPrice": 0.8,
-                  "outputPrice": 8,
-                  "pricingNotes": "Short outputs up to 0.2K tokens are priced at 2 CNY/M output tokens."
-                },
-                {
-                  "maxInputTokens": 128000,
-                  "inputPrice": 1.2,
-                  "outputPrice": 16
-                },
-                {
-                  "maxInputTokens": 256000,
-                  "inputPrice": 2.4,
-                  "outputPrice": 24
-                }
-              ],
-              "currency": "CNY",
-              "unit": "tiered-source-unit",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown",
-            "deprecated": true,
-            "deprecationNotice": "方舟对应日期版本 250615、251015 已停止服务，原短名仅供兼容。请手动选择当前可用模型。",
-            "replacedBy": "doubao-seed-2.1-turbo"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "豆包 Seed-1.6",
-              "description": "火山引擎豆包1.6旗舰模型，256K上下文"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/volcengine.json#doubao-seed-1.6"
-          }
-        },
-        {
-          "apiModelId": "doubao-seed-1.6-thinking",
-          "modelRef": "volcengine:doubao-seed-1.6-thinking",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTemperature": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/volcengine.json#doubao-seed-1.6-thinking",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 0.7,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/volcengine.json#doubao-seed-1.6-thinking",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 0.8,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 8,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown",
-            "deprecated": true,
-            "deprecationNotice": "方舟对应日期版本 250615、250715 已停止服务，原短名仅供兼容。请手动选择当前可用模型。",
-            "replacedBy": "doubao-seed-2.1-turbo"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "豆包 Seed-1.6 思考版",
-              "description": "火山引擎豆包1.6深度思考模型，256K上下文"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/volcengine.json#doubao-seed-1.6-thinking"
-          }
-        },
-        {
-          "apiModelId": "doubao-seed-1.6-flash",
-          "modelRef": "volcengine:doubao-seed-1.6-flash",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.7,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/volcengine.json#doubao-seed-1.6-flash",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 0.15,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 1.5,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown",
-            "deprecated": true,
-            "deprecationNotice": "方舟对应日期版本 250615、250715、250828 已停止服务，原短名仅供兼容。请手动选择当前可用模型。",
-            "replacedBy": "doubao-seed-2.1-turbo"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "豆包 Seed-1.6 Flash",
-              "description": "火山引擎豆包1.6快速版，成本较前代下降63%"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/volcengine.json#doubao-seed-1.6-flash"
-          }
-        },
-        {
-          "apiModelId": "doubao-seed-1.6-lite",
-          "modelRef": "volcengine:doubao-seed-1.6-lite",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.7,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/volcengine.json#doubao-seed-1.6-lite",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 0.3,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 2.4,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.pricingTiers",
-              "amount": [
-                {
-                  "maxInputTokens": 32000,
-                  "inputPrice": 0.3,
-                  "outputPrice": 2.4
-                },
-                {
-                  "maxInputTokens": 128000,
-                  "inputPrice": 0.6,
-                  "outputPrice": 4
-                },
-                {
-                  "maxInputTokens": 256000,
-                  "inputPrice": 1.2,
-                  "outputPrice": 12
-                }
-              ],
-              "currency": "CNY",
-              "unit": "tiered-source-unit",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown",
-            "deprecated": true,
-            "deprecationNotice": "方舟对应日期版本 251015 已停止服务，原短名仅供兼容。请手动选择当前可用模型。",
-            "replacedBy": "doubao-seed-2.1-turbo"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "豆包 Seed-1.6 Lite",
-              "description": "火山引擎豆包1.6轻量版，极致性价比"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/volcengine.json#doubao-seed-1.6-lite"
-          }
-        },
-        {
-          "apiModelId": "doubao-seed-1.6-vision",
-          "modelRef": "volcengine:doubao-seed-1.6-vision",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.7,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/volcengine.json#doubao-seed-1.6-vision",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 0.8,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 8,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown",
-            "deprecated": true,
-            "deprecationNotice": "方舟对应日期版本 250815 已停止服务，原短名仅供兼容。请手动选择当前可用模型。",
-            "replacedBy": "doubao-seed-2.1-turbo"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "豆包 Seed-1.6 视觉版",
-              "description": "火山引擎豆包1.6视觉模型，256K上下文，支持视频理解"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/volcengine.json#doubao-seed-1.6-vision"
-          }
-        },
-        {
-          "apiModelId": "doubao-seed-code",
-          "modelRef": "volcengine:doubao-seed-code",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.7,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/volcengine.json#doubao-seed-code",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 1.2,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 8,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "豆包 Seed-Code",
-              "description": "火山引擎豆包编程专用模型，256K上下文"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/volcengine.json#doubao-seed-code"
-          }
-        },
-        {
-          "apiModelId": "deepseek-v3.2",
-          "modelRef": "volcengine:deepseek-v3.2",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/volcengine.json#deepseek-v3.2",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 2,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 3,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "DeepSeek V3.2 (火山引擎)",
-              "description": "火山引擎托管的DeepSeek V3.2，128K上下文"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/volcengine.json#deepseek-v3.2"
-          }
-        },
-        {
-          "apiModelId": "deepseek-r1",
-          "modelRef": "volcengine:deepseek-r1",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 4,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 16,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "DeepSeek R1 (火山引擎)",
-              "description": "火山引擎托管的DeepSeek R1推理模型，128K上下文"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/volcengine.json#deepseek-r1"
-          }
-        },
-        {
-          "apiModelId": "doubao-embedding",
-          "modelRef": "volcengine:doubao-embedding",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 0.5,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "豆包 Embedding",
-              "description": "火山引擎豆包标准向量模型，默认2048维度，可选512/1024/2048维度"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/volcengine.json#doubao-embedding"
-          }
-        },
-        {
-          "apiModelId": "doubao-embedding-large",
-          "modelRef": "volcengine:doubao-embedding-large",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 0.5,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "豆包 Embedding Large",
-              "description": "火山引擎豆包大号向量模型，默认2048维度，可选512/1024/2048/4096维度"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/volcengine.json#doubao-embedding-large"
-          }
-        },
-        {
-          "apiModelId": "volc-mega-tts-clone",
-          "modelRef": "volcengine:volc-mega-tts-clone",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown",
-            "deprecated": true,
-            "deprecationNotice": "声音复刻需要专用音色训练接口及音色资源，当前接入未适配。"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "火山声音复刻",
-              "description": "火山引擎声音复刻，支持极少样本"
-            },
-            "recordedExtra": {
-              "maxCloneSamples": 3,
-              "minCloneDuration": 5
-            },
-            "sourceRecord": "compute/providers/volcengine.json#volc-mega-tts-clone"
-          },
-          "protocol": {
-            "state": "unsupported",
-            "adapterId": "required-adapter:volc-voice-clone",
-            "reason": "声音复刻需要专用音色训练接口及音色资源，当前方舟对话协议未实现。"
-          }
-        },
-        {
-          "apiModelId": "volc-realtime-voice",
-          "modelRef": "volcengine:volc-realtime-voice",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown",
-            "deprecated": true,
-            "deprecationNotice": "实时语音对话需要独立的 WebSocket 会话，当前接入未适配。"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "火山实时语音",
-              "description": "火山引擎实时语音交互"
-            },
-            "recordedExtra": {
-              "supportedModes": [
-                "speech-to-speech"
-              ],
-              "latencyMs": 200
-            },
-            "sourceRecord": "compute/providers/volcengine.json#volc-realtime-voice"
-          },
-          "protocol": {
-            "state": "unsupported",
-            "adapterId": "required-adapter:volc-realtime-dialogue",
-            "reason": "实时语音对话需要独立的 WebSocket 会话，当前方舟对话协议未实现。"
-          }
-        },
-        {
-          "apiModelId": "volc-simultaneous",
-          "modelRef": "volcengine:volc-simultaneous",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown",
-            "deprecated": true,
-            "deprecationNotice": "实时同传需要独立的同传 WebSocket 会话，当前接入未适配。"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "火山同声传译",
-              "description": "火山引擎同声传译，支持中英双向"
-            },
-            "recordedExtra": {
-              "streamingSupported": true
-            },
-            "sourceRecord": "compute/providers/volcengine.json#volc-simultaneous"
-          },
-          "protocol": {
-            "state": "unsupported",
-            "adapterId": "required-adapter:volc-interpretation",
-            "reason": "实时同传需要独立的同传 WebSocket 会话，当前方舟对话协议未实现。"
-          }
-        },
-        {
-          "apiModelId": "volc-translation",
-          "modelRef": "volcengine:volc-translation",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown",
-            "deprecated": true,
-            "deprecationNotice": "机器翻译需要独立的 TranslateText 签名接口，当前接入未适配。"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "火山翻译",
-              "description": "火山引擎机器翻译，支持多语种互译"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/volcengine.json#volc-translation"
-          },
-          "protocol": {
-            "state": "unsupported",
-            "adapterId": "required-adapter:volc-translate-text",
-            "reason": "机器翻译需要独立的 TranslateText 签名接口，当前方舟对话协议未实现。"
           }
         },
         {
@@ -30067,93 +28934,6 @@
             },
             "recordedExtra": {},
             "sourceRecord": "compute/providers/volcengine.json#doubao-seed-2-2-turbo-261215"
-          }
-        },
-        {
-          "apiModelId": "coze-2-2-turbo-261215",
-          "modelRef": "volcengine:coze-2-2-turbo-261215",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {
-            "reasoning": {
-              "supportedEfforts": [
-                "none",
-                "low",
-                "high",
-                "max"
-              ],
-              "defaultEffort": "high"
-            },
-            "constraints": {
-              "samplingParametersDeprecated": true
-            }
-          },
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 3,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 15,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.cacheHitPrice",
-              "amount": 0.15,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.audioInputPrice",
-              "amount": 45,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.audioCachedInputPrice",
-              "amount": 2.25,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.cacheStoragePricePerMillionTokenHour",
-              "amount": 0.017,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.pricingNotes",
-              "amount": "火山方舟在线推理常规价，人民币每百万 token，缓存存储另按每百万 token 每小时计费。",
-              "currency": "CNY",
-              "unit": "annotation",
-              "verification": "officially-verified-access-contract"
-            }
-          ],
-          "lifecycle": {
-            "status": "active"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Coze 2.2 Turbo",
-              "description": "Coze 2.2 Turbo，火山方舟多模态推理与工具调用模型，支持图像、视频和音频输入"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/volcengine.json#coze-2-2-turbo-261215"
           }
         }
       ],
@@ -34537,7 +33317,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Music 2.6 (Token Plan)",
-              "description": "存量音乐入口。新用户无法开通，套餐是否包含该型号及额度需按账号确认。",
+              "description": "仅供仍有权限的存量用户。提示词最多 2000 字符，歌词最多 3500 字符，支持纯音乐。套餐权益和额度以账号为准。",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -35302,69 +34082,26 @@
           "glm-5.1",
           "kimi-k2.6",
           "minimax-m2.5",
-          "minimax-m2.7"
+          "minimax-m2.7",
+          "doubao-seed-2.1-pro",
+          "coze-2.2-turbo",
+          "kimi-k3.2-flash",
+          "doubao-seed-evolving",
+          "doubao-seed-2.1-lite",
+          "doubao-seed-2.0-mini",
+          "deepseek-v4.1-flash-economy",
+          "kimi-k3.1-pro",
+          "kimi-k2.8-preview",
+          "deepseek-v4-flash",
+          "glm-5.3",
+          "kimi-k3",
+          "minimax-m3",
+          "kimi-k2.7-code",
+          "glm-5.2",
+          "kimi-k2-thinking"
         ]
       },
       "models": [
-        {
-          "apiModelId": "doubao-seed-2.1-pro",
-          "modelRef": "volcengine:doubao-seed-2.1-pro",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/volcengine-coding.json#doubao-seed-2.1-pro",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "code",
-                "vision",
-                "tool_use",
-                "agent",
-                "long_context",
-                "video_understanding"
-              ],
-              "reason": "保留原套餐标签，按个人版模型表补入视频理解。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "input-modalities-verified-other-labels-inherited"
-            },
-            "contextWindow": {
-              "value": 1024000,
-              "reason": "方舟 Coding Plan 个人版明确公布此短名的独立 1024K 窗口。以 Pi 同名示例的 1024000 作为保守预算，与按量 260628 的 256K 限制分开。",
-              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-plan-overview.md",
-              "verification": "officially-verified-access-contract"
-            },
-            "maxOutputTokens": {
-              "value": 256000,
-              "reason": "以方舟个人套餐表和同名 Pi 示例 256000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
-              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
-              "verification": "local-policy-not-vendor-limit-proof"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "active"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "豆包 Seed 2.1 Pro",
-              "description": "火山方舟 Coding Plan，豆包 Seed 2.1 Pro，生产级 Coding 与 Agent 模型",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/coding-plans/volcengine-coding.json#doubao-seed-2.1-pro"
-          }
-        },
         {
           "apiModelId": "ark-code-latest",
           "modelRef": null,
@@ -35377,9 +34114,9 @@
               "value": [
                 "chat"
               ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/volcengine-coding.json#ark-code-latest",
-              "verification": "inherited-not-reverified"
+              "reason": "个人套餐 Pi 配置使用 OpenAI 对话协议接入 Auto，路由模型由控制台决定。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+              "verification": "officially-verified-access-contract"
             },
             "capabilities": {
               "value": [
@@ -35443,10 +34180,11 @@
                 "vision",
                 "video_understanding",
                 "audio_understanding",
-                "long_context"
+                "long_context",
+                "tool_use"
               ],
-              "reason": "依据个人版套餐支持模型表的输入模态和上下文限制，仅声明可确认的输入类型。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+              "reason": "个人套餐模型表公布输入模态和长上下文，12 月 23 日套餐发布公告明确支持工具调用。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-model-release.md",
               "verification": "officially-verified-access-contract"
             }
           },
@@ -35463,289 +34201,6 @@
             },
             "recordedExtra": {},
             "sourceRecord": "compute/coding-plans/volcengine-coding.json#doubao-seed-2.2-turbo"
-          }
-        },
-        {
-          "apiModelId": "coze-2.2-turbo",
-          "modelRef": "volcengine:coze-2.2-turbo",
-          "binding": {
-            "kind": "exact",
-            "reason": "explicit-ark-coding-plan-model-id"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat"
-              ],
-              "reason": "个人版套餐文本输出",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
-            },
-            "contextWindow": {
-              "value": 1024000,
-              "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
-              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
-              "verification": "local-policy-not-vendor-limit-proof"
-            },
-            "maxOutputTokens": {
-              "value": 256000,
-              "reason": "以方舟个人套餐表和同名 Pi 示例 256000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
-              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
-              "verification": "local-policy-not-vendor-limit-proof"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "vision",
-                "video_understanding",
-                "audio_understanding",
-                "long_context"
-              ],
-              "reason": "依据个人版套餐支持模型表的输入模态和上下文限制，仅声明可确认的输入类型。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "active"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Coze 2.2 Turbo (Coding Plan)",
-              "description": "方舟 Coding Plan 个人版，Coze 2.2 Turbo，按套餐额度抵扣。",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/coding-plans/volcengine-coding.json#coze-2.2-turbo"
-          }
-        },
-        {
-          "apiModelId": "kimi-k3.2-flash",
-          "modelRef": "moonshot:kimi-k3.2-flash",
-          "binding": {
-            "kind": "exact",
-            "reason": "explicit-ark-coding-plan-model-id"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat"
-              ],
-              "reason": "个人版套餐文本输出",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
-            },
-            "contextWindow": {
-              "value": 1048576,
-              "reason": "以方舟个人套餐表和同名 Pi 示例 1049000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
-              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
-              "verification": "local-policy-not-vendor-limit-proof"
-            },
-            "maxOutputTokens": {
-              "value": 1024000,
-              "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
-              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
-              "verification": "local-policy-not-vendor-limit-proof"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "vision",
-                "video_understanding",
-                "long_context"
-              ],
-              "reason": "依据个人版套餐支持模型表的输入模态和上下文限制，仅声明可确认的输入类型。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
-            }
-          },
-          "request": {
-            "constraints": {
-              "thinkingOnly": true,
-              "samplingParametersDeprecated": true
-            }
-          },
-          "billing": [],
-          "lifecycle": {
-            "status": "active"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Kimi K3.2 Flash (Coding Plan)",
-              "description": "方舟 Coding Plan 个人版，Kimi K3.2 Flash，按套餐额度抵扣。",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/coding-plans/volcengine-coding.json#kimi-k3.2-flash"
-          }
-        },
-        {
-          "apiModelId": "doubao-seed-evolving",
-          "modelRef": "volcengine:doubao-seed-evolving",
-          "binding": {
-            "kind": "exact",
-            "reason": "explicit-ark-coding-plan-model-id"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat"
-              ],
-              "reason": "个人版套餐文本输出",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
-            },
-            "contextWindow": {
-              "value": 1024000,
-              "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
-              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
-              "verification": "local-policy-not-vendor-limit-proof"
-            },
-            "maxOutputTokens": {
-              "value": 256000,
-              "reason": "以方舟个人套餐表和同名 Pi 示例 256000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
-              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
-              "verification": "local-policy-not-vendor-limit-proof"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "vision",
-                "video_understanding",
-                "long_context"
-              ],
-              "reason": "依据个人版套餐支持模型表的输入模态和上下文限制，仅声明可确认的输入类型。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "active"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "豆包 Seed Evolving (Coding Plan)",
-              "description": "方舟 Coding Plan 个人版，豆包 Seed Evolving，按套餐额度抵扣。",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/coding-plans/volcengine-coding.json#doubao-seed-evolving"
-          }
-        },
-        {
-          "apiModelId": "doubao-seed-2.1-lite",
-          "modelRef": "volcengine:doubao-seed-2.1-lite",
-          "binding": {
-            "kind": "exact",
-            "reason": "explicit-ark-coding-plan-model-id"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat"
-              ],
-              "reason": "个人版套餐文本输出",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
-            },
-            "contextWindow": {
-              "value": 1024000,
-              "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
-              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
-              "verification": "local-policy-not-vendor-limit-proof"
-            },
-            "maxOutputTokens": {
-              "value": 256000,
-              "reason": "以方舟个人套餐表和同名 Pi 示例 256000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
-              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
-              "verification": "local-policy-not-vendor-limit-proof"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "vision",
-                "video_understanding",
-                "audio_understanding",
-                "long_context"
-              ],
-              "reason": "依据个人版套餐支持模型表的输入模态和上下文限制，仅声明可确认的输入类型。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "active"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "豆包 Seed 2.1 Lite (Coding Plan)",
-              "description": "方舟 Coding Plan 个人版，豆包 Seed 2.1 Lite，按套餐额度抵扣。",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/coding-plans/volcengine-coding.json#doubao-seed-2.1-lite"
-          }
-        },
-        {
-          "apiModelId": "doubao-seed-2.0-mini",
-          "modelRef": "volcengine:doubao-seed-2.0-mini",
-          "binding": {
-            "kind": "exact",
-            "reason": "explicit-ark-coding-plan-model-id"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat"
-              ],
-              "reason": "个人版套餐文本输出",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
-            },
-            "contextWindow": {
-              "value": 262144,
-              "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
-            },
-            "maxOutputTokens": {
-              "value": 131072,
-              "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "vision",
-                "video_understanding",
-                "audio_understanding",
-                "long_context"
-              ],
-              "reason": "依据个人版套餐支持模型表的输入模态和上下文限制，仅声明可确认的输入类型。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "active"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "豆包 Seed 2.0 Mini (Coding Plan)",
-              "description": "方舟 Coding Plan 个人版，豆包 Seed 2.0 Mini，按套餐额度抵扣。",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/coding-plans/volcengine-coding.json#doubao-seed-2.0-mini"
           }
         },
         {
@@ -35860,121 +34315,6 @@
             },
             "recordedExtra": {},
             "sourceRecord": "compute/coding-plans/volcengine-coding.json#deepseek-v4.1-flash-1214"
-          }
-        },
-        {
-          "apiModelId": "deepseek-v4.1-flash-economy",
-          "modelRef": "volcengine:deepseek-v4.1-flash-economy",
-          "binding": {
-            "kind": "exact",
-            "reason": "explicit-ark-coding-plan-model-id"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat"
-              ],
-              "reason": "个人版套餐文本输出",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
-            },
-            "contextWindow": {
-              "value": 1024000,
-              "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
-              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
-              "verification": "local-policy-not-vendor-limit-proof"
-            },
-            "maxOutputTokens": {
-              "value": 384000,
-              "reason": "以方舟个人套餐表和同名 Pi 示例 384000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
-              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
-              "verification": "local-policy-not-vendor-limit-proof"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "vision",
-                "video_understanding",
-                "long_context"
-              ],
-              "reason": "依据个人版套餐支持模型表的输入模态和上下文限制，仅声明可确认的输入类型。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "active"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "DeepSeek V4.1 Flash Economy (Coding Plan)",
-              "description": "方舟 Coding Plan 个人版，DeepSeek V4.1 Flash Economy，按套餐额度抵扣。",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/coding-plans/volcengine-coding.json#deepseek-v4.1-flash-economy"
-          }
-        },
-        {
-          "apiModelId": "kimi-k3.1-pro",
-          "modelRef": "moonshot:kimi-k3.1-pro",
-          "binding": {
-            "kind": "exact",
-            "reason": "explicit-ark-coding-plan-model-id"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat"
-              ],
-              "reason": "个人版套餐文本输出",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
-            },
-            "contextWindow": {
-              "value": 1024000,
-              "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
-              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
-              "verification": "local-policy-not-vendor-limit-proof"
-            },
-            "maxOutputTokens": {
-              "value": 1024000,
-              "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
-              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
-              "verification": "local-policy-not-vendor-limit-proof"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "vision",
-                "video_understanding",
-                "long_context"
-              ],
-              "reason": "依据个人版套餐支持模型表的输入模态和上下文限制，仅声明可确认的输入类型。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
-            }
-          },
-          "request": {
-            "constraints": {
-              "thinkingOnly": true,
-              "samplingParametersDeprecated": true
-            }
-          },
-          "billing": [],
-          "lifecycle": {
-            "status": "active"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Kimi K3.1 Pro (Coding Plan)",
-              "description": "方舟 Coding Plan 个人版，Kimi K3.1 Pro，按套餐额度抵扣。",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/coding-plans/volcengine-coding.json#kimi-k3.1-pro"
           }
         }
       ],
@@ -36215,10 +34555,10 @@
               "verification": "inherited-not-reverified"
             },
             "maxOutputTokens": {
-              "value": 131072,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/zhipu-coding.json#glm-5-turbo",
-              "verification": "inherited-not-reverified"
+              "value": 64000,
+              "reason": "按官方 ZCode 的 GLM-5-Turbo 客户端规则保守规划，不作为套餐硬限制。",
+              "evidence": "https://github.com/zai-org/ZCode/blob/82a618d43999f50b22115cfba5d602ec2c6b9e8b/config/provider/zcode-builtin.json#L1485-L1502",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "capabilities": {
               "value": [
@@ -36246,7 +34586,7 @@
           "metadata": {
             "attributes": {
               "displayName": "GLM-5-Turbo (Coding)",
-              "description": "GLM-5-Turbo (Coding)，国际 Coding Plan 历史配置，当前可用性以账号为准",
+              "description": "国际 Coding Plan 兼容配置。按 ZCode 规划单次输出预算 64000，实际权限和限制以订阅为准。",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -36601,5 +34941,5 @@
     "authority": "catalog/v2/catalog.json",
     "verification": "migration-preserves-existing-evidence"
   },
-  "digest": "9377778fe3d744cef5e3432dc2d20148b1cada1c64158fd6da97aaaf3a6dadd0"
+  "digest": "c6925c5b32a2e360bbc8f9aad4d2eab83d6c56f68204eff8bc86a23a1d5f54ab"
 }

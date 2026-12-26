@@ -19,13 +19,12 @@
       "serviceType": [
         "chat"
       ],
-      "description": "Sonar Pro 兼容接入。仅支持同步和流式转发，窗口与输出数值为本地规划预算。",
+      "description": "Sonar Pro 同步和流式兼容接入。支持联网检索和来源引用，Pro Search 取决于搜索选项。窗口与输出为本地预算。",
       "contextWindow": 200000,
       "maxOutputTokens": 8192,
       "capabilities": [
         "chat",
         "web_search",
-        "reasoning",
         "citation"
       ],
       "extra": {
