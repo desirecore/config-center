@@ -17,6 +17,10 @@ Token Plan 个人版表列出该 ID 和图片生成。套餐独立限额未从�
 - [compute/coding-plans/dashscope-token-plan.json](../access/coding-plans--dashscope-token-plan.md)
 - [compute/model-specs/qwen.json](../access/model-specs--qwen.md)
 
+## 批次 161 客户端接入
+
+原厂的图像能力与计价已分别记录。当前旧版客户端缺少此直连接入的图像适配器，因此从默认用途候选及同入口的旧图像回退中排除。
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -30,13 +34,12 @@ Token Plan 个人版表列出该 ID 和图片生成。套餐独立限额未从�
 <!-- source-details: {"config":"compute/providers/dashscope.json","id":"wan2.7-image"} -->
 ```json
 {
-  "serviceType": [
-    "image_gen"
-  ],
+  "serviceType": [],
   "capabilities": [
     "image_generation",
     "chinese_optimized"
-  ]
+  ],
+  "extra.verified": false
 }
 ```
 <!-- source-details:end -->
@@ -45,7 +48,7 @@ Token Plan 个人版表列出该 ID 和图片生成。套餐独立限额未从�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `wan2.7-image` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[ali-wan2-7-image-20261226](../SOURCES.md#ali-wan2-7-image-20261226)、`serviceType`→[ali-wan2-7-image-20261226](../SOURCES.md#ali-wan2-7-image-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-wan2-7-image-20261226](../SOURCES.md#ali-wan2-7-image-20261226) | partial | `f9f60e10e376176462649edb9b542e14a3bd407cef49ea24dc07f0ca4e928422` |
+| `wan2.7-image` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[ali-wan2-7-image-20261226](../SOURCES.md#ali-wan2-7-image-20261226)、`capabilities.0`→[ali-wan2-7-image-20261226](../SOURCES.md#ali-wan2-7-image-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-wan2-7-image-20261226](../SOURCES.md#ali-wan2-7-image-20261226) | partial | `adf775ede6b743c4a986e1237c93a1fcf7e5af66d9ef445b500355d7ca1a093c` |
 
 ### compute/coding-plans/dashscope-token-plan.json
 

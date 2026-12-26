@@ -17,7 +17,6 @@
     "tts",
     "asr",
     "vision",
-    "image_gen",
     "video_gen",
     "voice_clone",
     "translation"
@@ -57,12 +56,11 @@
         "image_editing",
         "text_rendering"
       ],
-      "serviceType": [
-        "image_gen"
-      ],
+      "serviceType": [],
       "description": "qwen-image-3.0",
       "extra": {
-        "pricingNotes": "按图片计费，北京：输入 0.02 元/张；Pro 输出 1K 0.25 元、2K 0.5 元；普通版输出 0.18 元/张。"
+        "pricingNotes": "按图片计费，北京：输入 0.02 元/张；Pro 输出 1K 0.25 元、2K 0.5 元；普通版输出 0.18 元/张。",
+        "verified": false
       }
     },
     {
@@ -73,12 +71,11 @@
         "image_editing",
         "text_rendering"
       ],
-      "serviceType": [
-        "image_gen"
-      ],
+      "serviceType": [],
       "description": "qwen-image-3.0-pro",
       "extra": {
-        "pricingNotes": "按图片计费，北京：输入 0.02 元/张；Pro 输出 1K 0.25 元、2K 0.5 元；普通版输出 0.18 元/张。"
+        "pricingNotes": "按图片计费，北京：输入 0.02 元/张；Pro 输出 1K 0.25 元、2K 0.5 元；普通版输出 0.18 元/张。",
+        "verified": false
       }
     },
     {
@@ -433,9 +430,7 @@
     {
       "modelName": "wan2.7-image-pro",
       "displayName": "通义万相 2.7 Pro",
-      "serviceType": [
-        "image_gen"
-      ],
+      "serviceType": [],
       "description": "万相最新旗舰文生图模型，支持 4K 分辨率、thinking_mode 智能思考、色彩调色板控制",
       "capabilities": [
         "image_generation",
@@ -462,15 +457,14 @@
         },
         "maxN": 4,
         "supportsThinkingMode": true,
-        "supportsColorPalette": true
+        "supportsColorPalette": true,
+        "verified": false
       }
     },
     {
       "modelName": "wan2.7-image",
       "displayName": "通义万相 2.7",
-      "serviceType": [
-        "image_gen"
-      ],
+      "serviceType": [],
       "description": "万相最新标准文生图模型，高画质，支持 thinking_mode",
       "capabilities": [
         "image_generation",
@@ -488,15 +482,14 @@
           "1792*1024"
         ],
         "maxN": 4,
-        "supportsThinkingMode": true
+        "supportsThinkingMode": true,
+        "verified": false
       }
     },
     {
       "modelName": "wan2.2-t2i-flash",
       "displayName": "通义万相 2.2 Flash",
-      "serviceType": [
-        "image_gen"
-      ],
+      "serviceType": [],
       "description": "万相 2.2 快速版，生成速度极快，适合批量和实时场景",
       "capabilities": [
         "image_generation",
@@ -513,15 +506,14 @@
           "1280*720"
         ],
         "maxN": 4,
-        "supportsNegativePrompt": true
+        "supportsNegativePrompt": true,
+        "verified": false
       }
     },
     {
       "modelName": "qwen-image-2.0-pro",
       "displayName": "千问图像 2.0 Pro",
-      "serviceType": [
-        "image_gen"
-      ],
+      "serviceType": [],
       "description": "千问图像生成 2.0 Pro 旗舰版，高画质多风格",
       "capabilities": [
         "image_generation",
@@ -539,15 +531,14 @@
           "1664*928",
           "928*1664"
         ],
-        "maxN": 4
+        "maxN": 4,
+        "verified": false
       }
     },
     {
       "modelName": "qwen-image-2.0",
       "displayName": "千问图像 2.0",
-      "serviceType": [
-        "image_gen"
-      ],
+      "serviceType": [],
       "description": "千问图像生成 2.0 标准版",
       "capabilities": [
         "image_generation",
@@ -563,7 +554,8 @@
           "1280*1280",
           "2048*2048"
         ],
-        "maxN": 4
+        "maxN": 4,
+        "verified": false
       }
     },
     {

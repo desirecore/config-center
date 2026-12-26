@@ -16,7 +16,7 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/dashscope.json -->
-<!-- source-config-fingerprint: 2050cc6ee6478ec2fd6de5f4e508d8ca0b6822ddfabd85af41986cc572e75d35 -->
+<!-- source-config-fingerprint: 56d3f061c1b35f097bffb18211b6d614efefca64235309c5a609fc5a8087a38e -->
 
 ## 2026-12-26 接入调整
 
@@ -32,6 +32,10 @@
 - [`happyhorse-1.0-t2v`](../models/happyhorse-1.0-t2v.md) · 2027-03-01 · [官方依据](../SOURCES.md#ali-eos-v160)
 - [`happyhorse-1.0-i2v`](../models/happyhorse-1.0-i2v.md) · 2027-03-01 · [官方依据](../SOURCES.md#ali-eos-v160)
 - [`happyhorse-1.0-r2v`](../models/happyhorse-1.0-r2v.md) · 2027-03-01 · [官方依据](../SOURCES.md#ali-eos-v160)
+
+## 批次 161 图像接入兼容
+
+旧客户端的图像适配器未注册这个接入的直连协议。根预设移除 image_gen 服务声明，图像型号保留官方字段并退出旧版用途选择。见[图像回退核查](../../../../source-rechecks/2026-12-26/v161.md)。
 
 ## 关联模型
 
