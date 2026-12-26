@@ -170,7 +170,6 @@ describe('真实数据全量校验', () => {
       'gpt-5.4',
       'gpt-5.4-pro',
       'gpt-5.4-mini',
-      'gpt-5.4-nano',
     ])
     assert.deepEqual(enabled(openaiCodex), [])
 
@@ -694,7 +693,8 @@ describe('真实数据全量校验', () => {
       assert.equal(model.outputPrice, 30)
     }
     const older = specs.find((item) => item.id === 'gpt-image-2')
-    assert.deepEqual(older.match.exact, ['gpt-image-2'])
+    assert.deepEqual(older.match.exact, ['gpt-image-2', 'gpt-image-2-2026-04-21'])
+    assert.ok(older.match.exact.every(id => provider.tombstones.includes(id)))
     assert.equal('patterns' in older.match, false)
   })
 

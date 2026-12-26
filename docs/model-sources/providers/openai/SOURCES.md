@@ -811,6 +811,12 @@ OpenRouter 精确 GPT-5.6 Sol Pro slug、路由及上限。 [官方资料](https
 
 OpenRouter 精确 GPT-5.6 Terra Pro slug、路由及上限。 [官方资料](https://openrouter.ai/api/v1/models/openai/gpt-5.6-terra-pro/endpoints)
 
+## 2026-12-26 批次 160
+
+### openai-eos-v160
+
+[官方原文](https://developers.openai.com/api/docs/deprecations.md) · `fetched`。通知日与停服日分列，精确核对 GPT Image 2、Whisper-1、GPT-5.1、GPT-5.4 Nano 及列明日期版本。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -2478,6 +2484,16 @@ OpenRouter 精确 GPT-5.6 Terra Pro slug、路由及上限。 [官方资料](htt
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "3826e88d8e32e44177a19a2476d66252e907b1a56ed1ba43d2563fca42a32c17"
+    },
+    {
+      "id": "openai-eos-v160",
+      "url": "https://developers.openai.com/api/docs/deprecations.md",
+      "resolvedUrl": "https://developers.openai.com/api/docs/deprecations.md",
+      "kind": "official-announcement",
+      "retrieval": "fetched",
+      "scope": "通知日与停服日分列，精确核对 GPT Image 2、Whisper-1、GPT-5.1、GPT-5.4 Nano 及列明日期版本。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "d9477b42ab042273cd0858d244334b8bbff9ad12f014c39b851a16bd45346573"
     }
   ]
 }

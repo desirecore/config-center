@@ -19,20 +19,26 @@
 
 ## 适用接入面
 
-- [compute/providers/openai.json](../access/providers--openai.md)
+- 历史接入 [compute/providers/openai.json](../access/providers--openai.md)
 - [compute/model-specs/openai.json](../access/model-specs--openai.md)
+
+## 2026-12-26 批次 160
+
+预设按停服公告提前撤下。原厂计划日期为 2027-02-10，产品清退日期为 2026-12-26。原始字段、费率与证明记录供历史回查。 [官方依据](../SOURCES.md#openai-eos-v160)
+
+本仓对应接入已撤下。共享规格仅保留官方日期版本和精确别名，用于历史配置识别。 [官方依据](../SOURCES.md#openai-eos-v160)
 
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
-### compute/providers/openai.json
+### 历史接入 compute/providers/openai.json
 
 [查看配置](../../../../../compute/providers/openai.json) · [接入面说明](../access/providers--openai.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+撤下前参数快照（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/openai.json","id":"gpt-image-2"} -->
+<!-- historical-source-details: {"config":"compute/providers/openai.json","id":"gpt-image-2"} -->
 ```json
 {
   "serviceType": [
@@ -50,13 +56,13 @@
   "description": "OpenAI GPT Image 2 图像生成和编辑模型，支持文本输入、图像输入与图像输出。OpenAI API 将于 2027-02-10 停服"
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/openai.json -->
+<!-- historical-source-config: compute/providers/openai.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-image-2` | 未声明 / 未声明 | USD：5 / 30 | `modelName`→[o-gpt-image-2-v151](../SOURCES.md#o-gpt-image-2-v151)、`inputPrice`→[o-pricing-v151](../SOURCES.md#o-pricing-v151)、`outputPrice`→[o-pricing-v151](../SOURCES.md#o-pricing-v151)、`extra.imageInputPrice`→[o-pricing-v151](../SOURCES.md#o-pricing-v151)、`extra.textCachedInputPrice`→[o-pricing-v151](../SOURCES.md#o-pricing-v151)、`extra.imageCachedInputPrice`→[o-pricing-v151](../SOURCES.md#o-pricing-v151) | [openai-models](../SOURCES.md#openai-models)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-image-2-v150](../SOURCES.md#openai-gpt-image-2-v150)、[o-gpt-image-2-v151](../SOURCES.md#o-gpt-image-2-v151)、[o-pricing-v151](../SOURCES.md#o-pricing-v151)、[o-image-v151](../SOURCES.md#o-image-v151) | partial | `30cfb7e8acc6a56212c63d52c61b66efb8557563e15ed9f4f24e3fa9fbec55cb` |
+| 旧 `gpt-image-2` | 未声明 / 未声明 | USD：5 / 30 | `modelName`→[o-gpt-image-2-v151](../SOURCES.md#o-gpt-image-2-v151)、`inputPrice`→[o-pricing-v151](../SOURCES.md#o-pricing-v151)、`outputPrice`→[o-pricing-v151](../SOURCES.md#o-pricing-v151)、`extra.imageInputPrice`→[o-pricing-v151](../SOURCES.md#o-pricing-v151)、`extra.textCachedInputPrice`→[o-pricing-v151](../SOURCES.md#o-pricing-v151)、`extra.imageCachedInputPrice`→[o-pricing-v151](../SOURCES.md#o-pricing-v151) | [openai-models](../SOURCES.md#openai-models)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-image-2-v150](../SOURCES.md#openai-gpt-image-2-v150)、[o-gpt-image-2-v151](../SOURCES.md#o-gpt-image-2-v151)、[o-pricing-v151](../SOURCES.md#o-pricing-v151)、[o-image-v151](../SOURCES.md#o-image-v151) | partial | `30cfb7e8acc6a56212c63d52c61b66efb8557563e15ed9f4f24e3fa9fbec55cb` |
 
 ### compute/model-specs/openai.json
 
@@ -78,7 +84,8 @@
   "spec.description": "GPT Image 2 图像生成与编辑，支持文本和图像输入、图像输出",
   "match": {
     "exact": [
-      "gpt-image-2"
+      "gpt-image-2",
+      "gpt-image-2-2026-04-21"
     ]
   }
 }
@@ -89,7 +96,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-image-2` | 未声明 / 未声明 | 非计价主数据 | `id`→[o-gpt-image-2-v151](../SOURCES.md#o-gpt-image-2-v151)、`spec.serviceType`→[o-gpt-image-2-v151](../SOURCES.md#o-gpt-image-2-v151) | [openai-models](../SOURCES.md#openai-models)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-image-2-v150](../SOURCES.md#openai-gpt-image-2-v150)、[o-gpt-image-2-v151](../SOURCES.md#o-gpt-image-2-v151)、[o-image-v151](../SOURCES.md#o-image-v151) | partial | `08470b4e3875911e99bc05a5b613b74c71ad5ec3bdc64053e47441c63365995e` |
+| `gpt-image-2` | 未声明 / 未声明 | 非计价主数据 | `id`→[o-gpt-image-2-v151](../SOURCES.md#o-gpt-image-2-v151)、`spec.serviceType`→[o-gpt-image-2-v151](../SOURCES.md#o-gpt-image-2-v151) | [openai-models](../SOURCES.md#openai-models)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-image-2-v150](../SOURCES.md#openai-gpt-image-2-v150)、[o-gpt-image-2-v151](../SOURCES.md#o-gpt-image-2-v151)、[o-image-v151](../SOURCES.md#o-image-v151) | historical | `2b7e877341037c65d9c142877f336dac0c2bf0ae52c75de275b3d92a5be021f7` |
 
 ## 下次更新核查
 

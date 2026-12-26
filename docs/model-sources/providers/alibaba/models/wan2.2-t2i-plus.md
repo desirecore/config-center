@@ -13,20 +13,26 @@
 
 ## 适用接入面
 
-- [compute/providers/dashscope.json](../access/providers--dashscope.md)
+- 历史接入 [compute/providers/dashscope.json](../access/providers--dashscope.md)
 - [compute/model-specs/qwen.json](../access/model-specs--qwen.md)
+
+## 2026-12-26 批次 160
+
+预设按停服公告提前撤下。原厂计划日期为 2027-03-01，产品清退日期为 2026-12-26。原始字段、费率与证明记录供历史回查。 [官方依据](../SOURCES.md#ali-eos-v160)
+
+本仓对应接入已撤下。共享规格仅保留官方日期版本和精确别名，用于历史配置识别。 [官方依据](../SOURCES.md#ali-eos-v160)
 
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
-### compute/providers/dashscope.json
+### 历史接入 compute/providers/dashscope.json
 
 [查看配置](../../../../../compute/providers/dashscope.json) · [接入面说明](../access/providers--dashscope.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+撤下前参数快照（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/dashscope.json","id":"wan2.2-t2i-plus"} -->
+<!-- historical-source-details: {"config":"compute/providers/dashscope.json","id":"wan2.2-t2i-plus"} -->
 ```json
 {
   "serviceType": [
@@ -38,13 +44,13 @@
   ]
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/dashscope.json -->
+<!-- historical-source-config: compute/providers/dashscope.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `wan2.2-t2i-plus` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[ali-wan2-2-t2i-plus-20261226](../SOURCES.md#ali-wan2-2-t2i-plus-20261226)、`serviceType`→[ali-wan2-2-t2i-plus-20261226](../SOURCES.md#ali-wan2-2-t2i-plus-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-wan2-2-t2i-plus-20261226](../SOURCES.md#ali-wan2-2-t2i-plus-20261226) | partial | `9583fcd42f7dfd09cf0fecec1102094afcebc0308aa5780c4790eec545cef538` |
+| 旧 `wan2.2-t2i-plus` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[ali-wan2-2-t2i-plus-20261226](../SOURCES.md#ali-wan2-2-t2i-plus-20261226)、`serviceType`→[ali-wan2-2-t2i-plus-20261226](../SOURCES.md#ali-wan2-2-t2i-plus-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-wan2-2-t2i-plus-20261226](../SOURCES.md#ali-wan2-2-t2i-plus-20261226) | partial | `9583fcd42f7dfd09cf0fecec1102094afcebc0308aa5780c4790eec545cef538` |
 
 ### compute/model-specs/qwen.json
 
@@ -70,7 +76,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `wan2.2-t2i-plus` | 未声明 / 未声明 | 非计价主数据 | `id`→[ali-wan2-2-t2i-plus-20261226](../SOURCES.md#ali-wan2-2-t2i-plus-20261226)、`spec.serviceType`→[ali-wan2-2-t2i-plus-20261226](../SOURCES.md#ali-wan2-2-t2i-plus-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-wan2-2-t2i-plus-20261226](../SOURCES.md#ali-wan2-2-t2i-plus-20261226) | partial | `3d3a4d36f62d602b2640e69d2ccabf19d9d14361cbcc70b891d1e9e8776ce623` |
+| `wan2.2-t2i-plus` | 未声明 / 未声明 | 非计价主数据 | `id`→[ali-wan2-2-t2i-plus-20261226](../SOURCES.md#ali-wan2-2-t2i-plus-20261226)、`spec.serviceType`→[ali-wan2-2-t2i-plus-20261226](../SOURCES.md#ali-wan2-2-t2i-plus-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-wan2-2-t2i-plus-20261226](../SOURCES.md#ali-wan2-2-t2i-plus-20261226) | historical | `cb660172a3ab745a38ab028d8103f8293ee48cb10a64740515c07e868ebec376` |
 
 ## 下次更新核查
 

@@ -1,10 +1,11 @@
+import { archivedModel } from './model-history.mjs'
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 const read = (name) => JSON.parse(readFileSync(new URL(`../${name}`, import.meta.url), 'utf8'))
 test('verified API effort fields are client-readable and Pro defaults remain distinct', () => {
   const rows = read('compute/providers/openai.json').models
-  for (const id of ['gpt-5.5', 'gpt-5.5-pro', 'gpt-5.4', 'gpt-5.4-pro', 'gpt-5.4-mini', 'gpt-5.4-nano']) {
+  for (const id of ['gpt-5.5', 'gpt-5.5-pro', 'gpt-5.4', 'gpt-5.4-pro', 'gpt-5.4-mini']) {
     const row = rows.find((x) => x.modelName === id)
     assert.deepEqual(row.extra.reasoning.supportedEfforts, id.endsWith('-pro')
       ? ['medium', 'high', 'xhigh']
@@ -13,6 +14,8 @@ test('verified API effort fields are client-readable and Pro defaults remain dis
     assert.equal(row.extra.defaultReasoningEffort, undefined)
     if (id.endsWith('-pro')) assert.equal(row.extra.responsesOnly, true)
   }
+  const nano = archivedModel('openai', 'gpt-5.4-nano').fields
+  assert.deepEqual(nano['extra.reasoning'].supportedEfforts, ['none', 'low', 'medium', 'high', 'xhigh'])
   assert.equal(rows.find((x) => x.modelName === 'gpt-5.4-pro').extra.reasoning.defaultEffort, 'medium')
   assert.equal(rows.find((x) => x.modelName === 'gpt-5.5-pro').extra.reasoning.defaultEffort, 'high')
 })

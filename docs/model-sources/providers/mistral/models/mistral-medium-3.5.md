@@ -13,6 +13,10 @@
 
 - [compute/model-specs/mistral.json](../access/model-specs--mistral.md)
 
+## 2026-12-26 批次 160
+
+本仓对应接入已撤下。共享规格仅保留官方日期版本和精确别名，用于历史配置识别。 [官方依据](../SOURCES.md#mistral-medium-eos-v160)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -46,7 +50,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mistral-medium-3.5` | 256000 / 未声明 | 非计价主数据 | `spec.contextWindow`→[m-med-v151](../SOURCES.md#m-med-v151)、`spec.supportsReasoning`→[m-med-v151](../SOURCES.md#m-med-v151)、`match.exact.0`→[mi-med-v159](../SOURCES.md#mi-med-v159)、`match.exact.2`→[mi-med-v159](../SOURCES.md#mi-med-v159) | [mistral-models](../SOURCES.md#mistral-models)、[m-med-v151](../SOURCES.md#m-med-v151)、[m-think-v151](../SOURCES.md#m-think-v151)、[m-chat-api-v157](../SOURCES.md#m-chat-api-v157)、[mistral-m-medium-v158](../SOURCES.md#mistral-m-medium-v158)、[mi-med-v159](../SOURCES.md#mi-med-v159) | partial | `304681819e9392a81b90727e5dd616908373f6084754097ef5e9d0a5167a7a5e` |
+| `mistral-medium-3.5` | 256000 / 未声明 | 非计价主数据 | `spec.contextWindow`→[m-med-v151](../SOURCES.md#m-med-v151)、`spec.supportsReasoning`→[m-med-v151](../SOURCES.md#m-med-v151)、`match.exact.0`→[mi-med-v159](../SOURCES.md#mi-med-v159)、`match.exact.2`→[mi-med-v159](../SOURCES.md#mi-med-v159) | [mistral-models](../SOURCES.md#mistral-models)、[m-med-v151](../SOURCES.md#m-med-v151)、[m-think-v151](../SOURCES.md#m-think-v151)、[m-chat-api-v157](../SOURCES.md#m-chat-api-v157)、[mistral-m-medium-v158](../SOURCES.md#mistral-m-medium-v158)、[mi-med-v159](../SOURCES.md#mi-med-v159) | historical | `63347c844dd56cf964a7ba2c56e7ec3a0ef762a6d171328bf621d88dea7dec84` |
 
 ## 下次更新核查
 

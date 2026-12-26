@@ -13,20 +13,26 @@
 
 ## 适用接入面
 
-- [compute/providers/openai.json](../access/providers--openai.md)
+- 历史接入 [compute/providers/openai.json](../access/providers--openai.md)
 - [compute/model-specs/openai.json](../access/model-specs--openai.md)
+
+## 2026-12-26 批次 160
+
+预设按停服公告提前撤下。原厂计划日期为 2027-04-01，产品清退日期为 2026-12-26。原始字段、费率与证明记录供历史回查。 [官方依据](../SOURCES.md#openai-eos-v160)
+
+本仓对应接入已撤下。共享规格仅保留官方日期版本和精确别名，用于历史配置识别。 [官方依据](../SOURCES.md#openai-eos-v160)
 
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
-### compute/providers/openai.json
+### 历史接入 compute/providers/openai.json
 
 [查看配置](../../../../../compute/providers/openai.json) · [接入面说明](../access/providers--openai.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+撤下前参数快照（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/openai.json","id":"gpt-5.1"} -->
+<!-- historical-source-details: {"config":"compute/providers/openai.json","id":"gpt-5.1"} -->
 ```json
 {
   "contextWindow": 400000,
@@ -56,13 +62,13 @@
   }
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/openai.json -->
+<!-- historical-source-config: compute/providers/openai.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5.1` | 400000 / 128000 | USD：1.25 / 10 | `modelName`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、`contextWindow`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、`maxOutputTokens`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、`inputPrice`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、`outputPrice`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、`extra.cachedInputPrice`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、`extra.reasoning`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、[o-price-v157](../SOURCES.md#o-price-v157) | partial | `b2e6c6efd11294756a6e21dcdbd2cb94b38ce9e4d670dc98036c523679194088` |
+| 旧 `gpt-5.1` | 400000 / 128000 | USD：1.25 / 10 | `modelName`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、`contextWindow`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、`maxOutputTokens`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、`inputPrice`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、`outputPrice`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、`extra.cachedInputPrice`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、`extra.reasoning`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、[o-price-v157](../SOURCES.md#o-price-v157) | partial | `b2e6c6efd11294756a6e21dcdbd2cb94b38ce9e4d670dc98036c523679194088` |
 
 ### compute/model-specs/openai.json
 
@@ -95,7 +101,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5.1` | 400000 / 128000 | 非计价主数据 | `id`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、`spec.contextWindow`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、`spec.maxOutputTokens`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、`spec.supportsReasoning`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、[openai-o-gpt-5.1-v158](../SOURCES.md#openai-o-gpt-5.1-v158)、[openai-o-reason-v158](../SOURCES.md#openai-o-reason-v158)、[openai-o-resp-v158](../SOURCES.md#openai-o-resp-v158) | partial | `fb71c7dfca607af4f1d2d4be5c6ad851e00c4b0a738bac2abadd78748994c7e8` |
+| `gpt-5.1` | 400000 / 128000 | 非计价主数据 | `id`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、`spec.contextWindow`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、`spec.maxOutputTokens`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、`spec.supportsReasoning`→[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-5-1-v150](../SOURCES.md#openai-gpt-5-1-v150)、[openai-o-gpt-5.1-v158](../SOURCES.md#openai-o-gpt-5.1-v158)、[openai-o-reason-v158](../SOURCES.md#openai-o-reason-v158)、[openai-o-resp-v158](../SOURCES.md#openai-o-resp-v158) | historical | `b469777d8d74e26bf14d08bfca2e5dadf749f3dede1372819770dd40dbe0a1d4` |
 
 ## 下次更新核查
 

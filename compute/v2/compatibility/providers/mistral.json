@@ -16,7 +16,11 @@
   "tombstones": [
     "codestral-latest",
     "codestral-2508",
-    "codestral-25-08"
+    "codestral-25-08",
+    "mistral-medium-3-5",
+    "mistral-medium-3-5-26-04",
+    "mistral-medium-3.5",
+    "mistral-medium-latest"
   ],
   "models": [
     {
@@ -49,45 +53,6 @@
         "cachedInputPrice": 0.07,
         "pricingNotes": "Mistral Standard，美元/百万 token。区域推理、Batch 与 Priority 另计。"
       }
-    },
-    {
-      "modelName": "mistral-medium-3-5",
-      "displayName": "Mistral Medium 3.5",
-      "contextWindow": 256000,
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "vision",
-        "tool_use"
-      ],
-      "serviceType": [
-        "chat"
-      ],
-      "description": "Mistral Medium 3.5，官方 API ID mistral-medium-3-5，256K 上下文。Mistral API 将于 2027-04-30 退役",
-      "inputPrice": 1.5,
-      "outputPrice": 7.5
-    },
-    {
-      "modelName": "mistral-medium-latest",
-      "displayName": "Mistral Medium 3.5",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "Mistral 前沿多模态模型，面向 Agentic 和 Coding 场景优化，256K 上下文。Mistral API 将于 2027-04-30 退役",
-      "contextWindow": 256000,
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "vision",
-        "tool_use",
-        "agent",
-        "long_context"
-      ],
-      "inputPrice": 1.5,
-      "outputPrice": 7.5,
-      "extra": {}
     },
     {
       "modelName": "mistral-large-latest",

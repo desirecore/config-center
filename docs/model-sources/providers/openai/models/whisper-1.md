@@ -21,20 +21,26 @@ OpenAI 于 2026-08-26 公告弃用，2027-02-26 停服，推荐替代 `gpt-trans
 
 ## 适用接入面
 
-- [compute/providers/openai.json](../access/providers--openai.md)
+- 历史接入 [compute/providers/openai.json](../access/providers--openai.md)
 - [compute/model-specs/openai.json](../access/model-specs--openai.md)
+
+## 2026-12-26 批次 160
+
+预设按停服公告提前撤下。原厂计划日期为 2027-02-26，产品清退日期为 2026-12-26。原始字段、费率与证明记录供历史回查。 [官方依据](../SOURCES.md#openai-eos-v160)
+
+本仓对应接入已撤下。共享规格仅保留官方日期版本和精确别名，用于历史配置识别。 [官方依据](../SOURCES.md#openai-eos-v160)
 
 ## 字段级来源记录
 
 表中输入、输出两列只记录按 token 的报价。语音的计价单位与金额见上面的批次记录和下方配置详情。partial 仅确认列出的字段，账号调用待验。
 
-### compute/providers/openai.json
+### 历史接入 compute/providers/openai.json
 
 [查看配置](../../../../../compute/providers/openai.json) · [接入面说明](../access/providers--openai.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+撤下前参数快照（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/openai.json","id":"whisper-1"} -->
+<!-- historical-source-details: {"config":"compute/providers/openai.json","id":"whisper-1"} -->
 ```json
 {
   "serviceType": [
@@ -48,13 +54,13 @@ OpenAI 于 2026-08-26 公告弃用，2027-02-26 停服，推荐替代 `gpt-trans
   "extra.pricingNotes": "OpenAI Whisper 按音频时长计费，每分钟 0.006 美元。"
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/openai.json -->
+<!-- historical-source-config: compute/providers/openai.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `whisper-1` | 未声明 / 未声明 | USD：未声明 / 未声明 | `modelName`→[openai-whisper-1-v150](../SOURCES.md#openai-whisper-1-v150)、`extra.pricingNotes`→[openai-whisper-1-v150](../SOURCES.md#openai-whisper-1-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-transcription-deprecations](../SOURCES.md#openai-transcription-deprecations)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-whisper-1-v150](../SOURCES.md#openai-whisper-1-v150) | partial | `efc5e13e53078ea8c4d3716e26976c7e0884d718b73854a228bfe2c2b3c7e479` |
+| 旧 `whisper-1` | 未声明 / 未声明 | USD：未声明 / 未声明 | `modelName`→[openai-whisper-1-v150](../SOURCES.md#openai-whisper-1-v150)、`extra.pricingNotes`→[openai-whisper-1-v150](../SOURCES.md#openai-whisper-1-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-transcription-deprecations](../SOURCES.md#openai-transcription-deprecations)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-whisper-1-v150](../SOURCES.md#openai-whisper-1-v150) | partial | `efc5e13e53078ea8c4d3716e26976c7e0884d718b73854a228bfe2c2b3c7e479` |
 
 ### compute/model-specs/openai.json
 
@@ -80,7 +86,7 @@ OpenAI 于 2026-08-26 公告弃用，2027-02-26 停服，推荐替代 `gpt-trans
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `whisper-1` | 未声明 / 未声明 | 非计价主数据 | `id`→[o-whisper-1-v151](../SOURCES.md#o-whisper-1-v151)、`spec.serviceType`→[o-whisper-1-v151](../SOURCES.md#o-whisper-1-v151) | [openai-models](../SOURCES.md#openai-models)、[openai-transcription-deprecations](../SOURCES.md#openai-transcription-deprecations)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-whisper-1-v150](../SOURCES.md#openai-whisper-1-v150)、[o-whisper-1-v151](../SOURCES.md#o-whisper-1-v151)、[o-deprecations-v151](../SOURCES.md#o-deprecations-v151) | partial | `1dee3ac7f8e5ba204e6d9f570802686666143bd596c6b8a0ddccec1b53f80b85` |
+| `whisper-1` | 未声明 / 未声明 | 非计价主数据 | `id`→[o-whisper-1-v151](../SOURCES.md#o-whisper-1-v151)、`spec.serviceType`→[o-whisper-1-v151](../SOURCES.md#o-whisper-1-v151) | [openai-models](../SOURCES.md#openai-models)、[openai-transcription-deprecations](../SOURCES.md#openai-transcription-deprecations)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-whisper-1-v150](../SOURCES.md#openai-whisper-1-v150)、[o-whisper-1-v151](../SOURCES.md#o-whisper-1-v151)、[o-deprecations-v151](../SOURCES.md#o-deprecations-v151) | historical | `9d27f9d2e365a4d6c84848adcd695ea16d0b2abafa88f5ddfc979b9f2b52dd16` |
 
 ## 下次更新核查
 

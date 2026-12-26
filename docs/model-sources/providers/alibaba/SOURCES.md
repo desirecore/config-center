@@ -630,6 +630,12 @@ Qwen Code 官方扩展固定提交的页面在 `github.com` 返回 HTTP 200，�
 
 [官方来源](https://openrouter.ai/api/v1/models/qwen/qwen3.8-max-prime/endpoints) · 2026-12-26 · `fetched`。聚合平台端点使用 qwen/qwen3.8-max-prime，作用范围限定精确托管匹配。
 
+## 2026-12-26 批次 160
+
+### ali-eos-v160
+
+[官方原文](https://help.aliyun.com/zh/model-studio/model-depreciation) · `fetched`。北京公共池后续公告明确列出 2027-03-01 停服的指定模型。地域限制、停止新购和正式停服各按原文。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -2006,6 +2012,16 @@ Qwen Code 官方扩展固定提交的页面在 `github.com` 返回 HTTP 200，�
       "checkedAt": "2026-12-26",
       "scope": "聚合平台端点使用 qwen/qwen3.8-max-prime，作用范围限定精确托管匹配。",
       "contentSha256": "8e9f185bc6d0758e619d1f9db7c73573ad441ce08d419e64da7ef71ec6887380"
+    },
+    {
+      "id": "ali-eos-v160",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "kind": "official-announcement",
+      "retrieval": "fetched",
+      "scope": "北京公共池后续公告明确列出 2027-03-01 停服的指定模型。地域限制、停止新购和正式停服各按原文。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "8f0bc6425eefd2cdf73d5adae50a030278ede85a39ce382c31dca063da686911"
     }
   ]
 }

@@ -76,6 +76,10 @@ providers/<supplier>/
 
 复核 124 条实际接入和 103 条共享规格，见[逐条结论与剩余字段](../source-rechecks/2026-12-26/v158/README.md)。
 
+## 2026-12-26 批次 160
+
+归档百炼北京按量、OpenAI API、Mistral API 与 OpenRouter 的 15 条接入，见[清退名单与官网证据](../source-rechecks/2026-12-26/v160.md)。
+
 ## 2026-12-26 批次 159
 
 复核 74 条实际接入和 30 条共享规格，见[逐条结论与剩余字段](../source-rechecks/2026-12-26/v159/README.md)。

@@ -2,9 +2,15 @@
 
 默认映射属于本仓产品策略，最新型号不自动替换旧默认。所有本地 providerId/modelName 必须实际存在；云端动态目录例外逐项记录。引用校验不代表新模型质量、成本、延迟或协议实测。
 
+## 2026-12-26 批次 160 极速默认
+
+OpenAI 公告 GPT-5.4 nano 将于 2027-04-01 停服。极速默认迁到同一 API 入口的 GPT-6 Luna，沿用现有凭据。该型号同时支持 Chat Completions 和 Responses。该预设的标准输入和输出价格分别为每百万 token 0.10 和 0.50 美元。
+
+[OpenAI 停服公告](https://developers.openai.com/api/docs/deprecations) · [GPT-6 Luna 参数和费率](../../model-sources/providers/openai/models/gpt-6-luna.md)
+
 ## 2026-12-26 批次 157 OCR
 
-百炼北京 qwen3-vl-plus 将于 2026-12-30 停止新购，停服计划为 2027-03-01。OCR 默认迁到同一北京按量入口的 qwen-vl-ocr，保留存量入口和停服提醒。兼容协议使用文字提示和图片输入，账号默认最大输出 4096。
+百炼北京 qwen3-vl-plus 将于 2026-12-30 停止新购，停服计划为 2027-03-01。OCR 默认迁到同一北京按量入口的 qwen-vl-ocr，当批保留存量入口和停服提醒，批次 160 清退该预设。兼容协议使用文字提示和图片输入，账号默认最大输出 4096。
 
 [下线公告](https://help.aliyun.com/zh/model-studio/model-depreciation) · [OCR 参数和费率](../../model-sources/providers/alibaba/models/qwen-vl-ocr.md)
 
@@ -60,7 +66,7 @@
       "providerId": "provider-deepseek-001"
     },
     "fast": {
-      "modelName": "gpt-5.4-nano",
+      "modelName": "gpt-6-luna",
       "providerId": "provider-openai-001"
     },
     "embedding": {

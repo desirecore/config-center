@@ -16,7 +16,7 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/mistral.json -->
-<!-- source-config-fingerprint: e0a10e12ab16ff1220a393821be081c16cc96ec1ebe769bd12e5f4eb0de8df00 -->
+<!-- source-config-fingerprint: 608cec9563de6a1c2d11105c695d317683a7fda27e200cffab22d8471d9bfc1a -->
 
 ## 2026-12-26 批次 152
 
@@ -30,12 +30,15 @@ Codestral 25.08 已弃用，将于 2026-12-31 退役。同步清退 codestral-la
 
 - [`codestral-latest`](../models/codestral-latest.md)
 
+## 2026-12-26 批次 160 清退预设
+
+- [`mistral-medium-3-5`](../models/mistral-medium-3-5.md) · 2027-04-30 · [官方依据](../SOURCES.md#mistral-medium-eos-v160)
+- [`mistral-medium-latest`](../models/mistral-medium-latest.md) · 2027-04-30 · [官方依据](../SOURCES.md#mistral-medium-eos-v160)
+
 ## 关联模型
 
 - [`mistral-large-4`](../models/mistral-large-4.md)
 
-- [`mistral-medium-3-5`](../models/mistral-medium-3-5.md)
-- [`mistral-medium-latest`](../models/mistral-medium-latest.md)
 - [`mistral-large-latest`](../models/mistral-large-latest.md)
 - [`mistral-small-latest`](../models/mistral-small-latest.md)
 

@@ -304,10 +304,10 @@
     },
     {
       "displayName": "GPT Image 2",
-      "family": "gpt-image",
       "match": {
         "exact": [
-          "gpt-image-2"
+          "gpt-image-2",
+          "gpt-image-2-2026-04-21"
         ]
       },
       "id": "gpt-image-2",
@@ -436,7 +436,12 @@
     },
     {
       "displayName": "GPT-5.1",
-      "family": "gpt-5",
+      "match": {
+        "exact": [
+          "gpt-5.1",
+          "gpt-5.1-2025-11-13"
+        ]
+      },
       "id": "gpt-5.1",
       "spec": {
         "contextWindow": 400000,
@@ -905,7 +910,6 @@
     },
     {
       "displayName": "Whisper",
-      "family": "whisper",
       "match": {
         "exact": [
           "whisper-1"
@@ -1357,7 +1361,6 @@
     },
     {
       "displayName": "GPT-5.4 Nano",
-      "family": "gpt-5.4-nano",
       "match": {
         "exact": [
           "gpt-5.4-nano",

@@ -158,14 +158,16 @@ test('explicit access-local/dynamic contracts stay callable on known adapters bu
   assert.ok(resolveEffectiveModel(spec,m,{...options,connection:{apiFormat:'not-implemented'}}).blockedReasons.includes('unknown-adapter'));
  }
 });
-test('unimplemented native models remain blocked and the retired Stability preset is removed',()=>{
+test('unimplemented native models remain blocked and retired presets are removed',()=>{
  const decisions=JSON.parse(fs.readFileSync(path.join(root,'docs/plans/catalog-contract-migration/ADAPTER-DECISIONS.json'),'utf8')).decisions;
  assert.equal(decisions.length,26);let count=0;
  for(const decision of decisions){
   const access=catalog.accesses.find(a=>a.metadata.sourceFile===decision.file)
   const m=access.models.find(m=>m.apiModelId===decision.apiModelId)
   if ((access.id === 'provider-stability-001' && decision.apiModelId === 'stable-diffusion-3.5-large') ||
-      (access.id === 'provider-kling-001' && ['kling-v2', 'kling-v2-5-turbo-pro'].includes(decision.apiModelId))) {
+      (access.id === 'provider-kling-001' && ['kling-v2', 'kling-v2-5-turbo-pro'].includes(decision.apiModelId)) ||
+      (access.id === 'provider-dashscope-001' && ['wan2.6-t2i', 'wan2.2-t2i-plus'].includes(decision.apiModelId)) ||
+      (access.id === 'provider-openai-001' && decision.apiModelId === 'gpt-image-2')) {
    assert.equal(m, undefined)
    assert.ok(access.connection.tombstones.includes(decision.apiModelId))
    continue
@@ -175,7 +177,7 @@ test('unimplemented native models remain blocked and the retired Stability prese
   assert.equal(m.protocol.state,'unsupported',`${decision.file}:${m.apiModelId}`);assert.ok(m.protocol.reason);assert.equal(m.protocol.requiredClientVersion,undefined);
   const result=resolveEffectiveModel(s,m,{...options,connection:access.connection});assert.equal(result.eligibleForCall,false);assert.equal(result.eligibleForAutoRouting,false);assert.ok(result.blockedReasons.includes('unsupported-adapter'));count++;
  }
- assert.equal(count,23);
+ assert.equal(count,20);
 });
 test('actual outgoing aliases survive canonical transport IDs and V1 projection',()=>{
  const projection=projectV1(catalog);

@@ -1,17 +1,12 @@
 [
   {
-    "kind": "停售",
-    "date": "2026-12-30",
-    "accessId": "provider-dashscope-001",
-    "models": ["qwen3-vl-plus", "qwen-long", "wan2.6-t2i", "wan2.6-t2v", "wan2.2-t2i-plus", "happyhorse-1.0-i2v", "happyhorse-1.0-t2v", "happyhorse-1.0-r2v"],
-    "action": "复核百炼停止新购的范围，检查新账号 OCR 默认入口。保留仍可调用的存量接入，正式停服日期单独跟踪。",
-    "source": "https://help.aliyun.com/zh/model-studio/model-depreciation"
-  },
-  {
     "kind": "计价",
     "date": "2027-01-01",
     "accessId": "provider-google-001",
-    "models": ["gemini-3.6-flash", "gemini-3.8-flash"],
+    "models": [
+      "gemini-3.6-flash",
+      "gemini-3.8-flash"
+    ],
     "action": "复核 Standard 每百万 token 的输入、输出、缓存读 1.50 / 7.50 / 0.15 美元及每小时存储 1 美元，旧版转发价格另核。",
     "source": "https://aistudio.google.com/docs/pricing#gemini-3.8-flash"
   },
@@ -19,8 +14,22 @@
     "kind": "计价",
     "date": "2027-01-12",
     "accessId": "provider-google-001",
-    "models": ["gemini-4-carbon", "gemini-4-hydrogen", "gemini-4-neon"],
+    "models": [
+      "gemini-4-carbon",
+      "gemini-4-hydrogen",
+      "gemini-4-neon"
+    ],
     "action": "核对 Gemini 4 缓存写入按相应服务档输入价的 1.25 倍计费、默认保留时间及客户端是否关闭写入。",
     "source": "https://aistudio.google.com/docs/caching#gemini-4-caching-pricing-changes"
+  },
+  {
+    "kind": "复核",
+    "date": "2027-03-07",
+    "accessId": "provider-google-001",
+    "models": [
+      "gemini-3.1-flash-lite"
+    ],
+    "action": "距 Gemini 3.1 Flash-Lite 公告最早可能停服日两个月。复核发布公告是否给出明确停服日和通知时点。",
+    "source": "https://aistudio.google.com/docs/deprecations.md"
   }
 ]

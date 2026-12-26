@@ -28,10 +28,10 @@ test('OpenAI 已停服的三个原厂 ID 和日期快照退出直连，历史规
     assert.equal(record.metadata.recordedFacts.openaiApiShutdown.date, '2026-10-23')
     assert.deepEqual(record.metadata.recordedFacts.openaiApiShutdown.apiIds, [id, snapshot])
   }
-  assert.ok(model('openai', 'gpt-5.4-nano'))
+  assert.ok(model('openai', 'gpt-6-luna'))
 })
 
-test('历史语音按字符计价，仍可用的转写按分钟计价，均不冒用 token 单价', () => {
+test('历史语音和转写保留原计价单位', () => {
   for (const [id, amount] of [['tts-1', 15], ['tts-1-hd', 30]]) {
     const { fields, record } = archivedModel('openai', id)
     assert.equal(fields['extra.pricePerMillionCharacters'], amount)
@@ -39,52 +39,67 @@ test('历史语音按字符计价，仍可用的转写按分钟计价，均不�
     assert.ok(fields['extra.pricingNotes'].includes(String(amount)))
     assert.equal(entry('openai', id), undefined)
   }
-  const charges = entry('openai', 'whisper-1').billing.filter(b => b.unit !== 'annotation')
-  assert.deepEqual(charges.map(b => [b.currency, b.unit, b.amount]), [['USD', 'minute', 0.006]])
-  const row = model('openai', 'whisper-1')
-  assert.equal(row.inputPrice, undefined)
-  assert.equal(row.outputPrice, undefined)
-  assert.match(row.extra.pricingNotes, /分钟/)
+  const whisper = archivedModel('openai', 'whisper-1')
+  assert.equal(whisper.record.pricing, 'USD：未声明 / 未声明')
+  assert.match(whisper.fields['extra.pricingNotes'], /每分钟 0\.006 美元/)
 })
 
-test('较远的原厂退役日期仍按入口记录，不跨供应商影响托管型号', () => {
-  const hosts = { openai: 'developers.openai.com', mistral: 'docs.mistral.ai', google: 'aistudio.google.com' }
-  for (const [name, date, ids] of [
-    ['openai', '2027-02-10', ['gpt-image-2']],
-    ['openai', '2027-02-26', ['whisper-1']],
-    ['openai', '2027-04-01', ['gpt-5.1', 'gpt-5.4-nano']],
-    ['mistral', '2027-04-30', ['mistral-medium-3-5', 'mistral-medium-latest']],
-    ['google', '2027-05-07', ['gemini-3.1-flash-lite']],
+test('明确公告停服的原厂与聚合入口按精确 ID 清退', () => {
+  const openaiSource = 'https://developers.openai.com/api/docs/deprecations.md'
+  for (const [id, date, snapshot] of [
+    ['gpt-image-2', '2027-02-10', 'gpt-image-2-2026-04-21'],
+    ['whisper-1', '2027-02-26'],
+    ['gpt-5.1', '2027-04-01', 'gpt-5.1-2025-11-13'],
+    ['gpt-5.4-nano', '2027-04-01', 'gpt-5.4-nano-2026-03-17'],
   ]) {
-    for (const id of ids) {
-      const row = entry(name, id)
-      assert.equal(row.metadata.retirementNotice.date, date)
-      assert.equal(new URL(row.metadata.retirementNotice.source).hostname, hosts[name])
-      assert.ok(model(name, id).description.includes(date))
-      assert.ok(!provider(name).tombstones?.includes(id))
+    for (const key of [id, snapshot].filter(Boolean)) {
+      assert.equal(entry('openai', key), undefined)
+      assert.ok(provider('openai').tombstones.includes(key))
     }
+    const record = spec(`openai:${id}`)
+    assert.equal(record.lifecycle.status, 'historical')
+    const withdrawal = record.metadata.recordedFacts.presetWithdrawal
+    assert.equal(withdrawal.serviceEnds, date)
+    assert.equal(withdrawal.source, openaiSource)
   }
-  assert.equal(entry('mistral', 'mistral-large-latest').metadata.retirementNotice, undefined)
-  assert.equal(entry('openrouter', 'mistralai/mistral-medium-3-5').metadata.retirementNotice, undefined)
+  for (const id of ['mistral-medium-3-5', 'mistral-medium-latest', 'mistral-medium-3-5-26-04', 'mistral-medium-3.5']) {
+    assert.equal(entry('mistral', id), undefined)
+    assert.ok(provider('mistral').tombstones.includes(id))
+  }
+  const medium = spec('mistral:mistral-medium-3.5')
+  assert.equal(medium.lifecycle.status, 'historical')
+  assert.equal(medium.metadata.recordedFacts.presetWithdrawal.serviceEnds, '2027-04-30')
+  const hosted = 'mistralai/mistral-medium-3-5'
+  assert.equal(entry('openrouter', hosted), undefined)
+  assert.ok(provider('openrouter').tombstones.includes(hosted))
+  assert.ok(entry('mistral', 'mistral-large-latest'))
+
+  const fast = read('compute/service-map.json').fast
+  assert.deepEqual(fast, { providerId: 'provider-openai-001', modelName: 'gpt-6-luna' })
+  assert.ok(model('openai', fast.modelName).serviceType.includes('fast'))
+  const lite = 'gemini-3.1-flash-lite'
+  assert.equal(entry('google', lite).metadata.retirementNotice, undefined)
+  assert.match(model('google', lite).description, /最早可能.*2027-05-07|2027-05-07.*最早可能/)
 })
 
 test('OpenAI API 保留各型号的缓存读价和可用推理档位，5.2 Pro 限 Responses', () => {
   for (const [id, cached] of [
     ['gpt-4.1', 0.5], ['gpt-4.1-mini', 0.1], ['gpt-4o', 1.25], ['gpt-4o-mini', 0.075],
   ]) assert.equal(archivedModel('openai', id).fields['extra.cachedInputPrice'], cached)
-  for (const [id, cached] of [
-    ['gpt-5.1', 0.125], ['gpt-5.2', 0.175],
-  ]) assert.equal(model('openai', id).extra.cachedInputPrice, cached)
+  const historical = archivedModel('openai', 'gpt-5.1').fields
+  assert.equal(historical['extra.cachedInputPrice'], 0.125)
+  assert.ok(historical['extra.reasoning'].supportedEfforts.includes('none'))
+  assert.equal(historical['extra.reasoning'].defaultEffort, undefined)
+  assert.equal(historical['extra.responsesOnly'], undefined)
+  const gpt52 = model('openai', 'gpt-5.2').extra
+  assert.equal(gpt52.cachedInputPrice, 0.175)
+  assert.ok(gpt52.reasoning.supportedEfforts.includes('none'))
+  assert.equal(gpt52.reasoning.defaultEffort, undefined)
+  assert.equal(gpt52.responsesOnly, undefined)
   const pro = model('openai', 'gpt-5.2-pro')
   assert.equal(pro.extra.responsesOnly, true)
   assert.equal(pro.extra.apiFormatOverride, 'openai-responses')
   assert.deepEqual(pro.extra.reasoning.supportedEfforts, ['medium', 'high', 'xhigh'])
-  for (const id of ['gpt-5.1', 'gpt-5.2']) {
-    const row = model('openai', id)
-    assert.ok(row.extra.reasoning.supportedEfforts.includes('none'))
-    assert.equal(row.extra.reasoning.defaultEffort, undefined)
-    assert.equal(row.extra.responsesOnly, undefined)
-  }
 })
 
 test('Gemini 3.6 Flash 使用独立精确规格，直连价格与兼容转发分开', () => {

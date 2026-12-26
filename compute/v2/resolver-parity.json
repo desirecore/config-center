@@ -443,30 +443,6 @@
     },
     {
       "accessId": "provider-dashscope-001",
-      "apiModelId": "qwen-long",
-      "digest": "95f1a6213b6c97756a9a9158a20cce744b191383af1ee758db736f5f260c67e2",
-      "selectable": true,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "qwen-long",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": false,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-dashscope-001",
-      "apiModelId": "qwen3-vl-plus",
-      "digest": "76f351352f6815a3e7a6c21744c567b6ed8d7c9c7bf6dfdd4df43821c141335a",
-      "selectable": true,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "qwen3-vl-plus",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": false,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-dashscope-001",
       "apiModelId": "text-embedding-v3",
       "digest": "b90703b20a501661fa1f46ba2de95d310f41ce61f153ec473f27840033eb4afd",
       "selectable": true,
@@ -555,34 +531,6 @@
     },
     {
       "accessId": "provider-dashscope-001",
-      "apiModelId": "wan2.6-t2i",
-      "digest": "fb05a84a75a2a7b38081a5d0251f34f980ec3ab69c1c875edbf9342590e4f08c",
-      "selectable": false,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "wan2.6-t2i",
-      "eligibleForCall": false,
-      "eligibleForAutoRouting": false,
-      "manualOnly": false,
-      "blockedReasons": [
-        "unsupported-adapter"
-      ]
-    },
-    {
-      "accessId": "provider-dashscope-001",
-      "apiModelId": "wan2.2-t2i-plus",
-      "digest": "0629cc749b02f53a9e0738a91acffa0072a78cf2d4a012c6951b8cbe8c832138",
-      "selectable": false,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "wan2.2-t2i-plus",
-      "eligibleForCall": false,
-      "eligibleForAutoRouting": false,
-      "manualOnly": false,
-      "blockedReasons": [
-        "unsupported-adapter"
-      ]
-    },
-    {
-      "accessId": "provider-dashscope-001",
       "apiModelId": "wan2.2-t2i-flash",
       "digest": "8f4a7e984a9e65d6ec4aaf36af7c54e5d0513d2aad70053120333b69486d9f5a",
       "selectable": false,
@@ -649,18 +597,6 @@
     },
     {
       "accessId": "provider-dashscope-001",
-      "apiModelId": "wan2.6-t2v",
-      "digest": "f02c051abfb003b4ba58bd7155c5458c146fe64ae4688e29ff9b57d232936633",
-      "selectable": true,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "wan2.6-t2v",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": false,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-dashscope-001",
       "apiModelId": "cosyvoice-clone",
       "digest": "84205bee8195f14e97cdabd01064ca7fcfc0ee71708026d7e7aa998a5d7b7d3c",
       "selectable": true,
@@ -681,42 +617,6 @@
       "eligibleForCall": true,
       "eligibleForAutoRouting": false,
       "manualOnly": true,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-dashscope-001",
-      "apiModelId": "happyhorse-1.0-t2v",
-      "digest": "7288a9fafa41391557829cfbaf36a9d0179a8fde6e2a247f497cdc46193f7b07",
-      "selectable": true,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "happyhorse-1.0-t2v",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": false,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-dashscope-001",
-      "apiModelId": "happyhorse-1.0-i2v",
-      "digest": "2f4c2133d2b385282b7ba345bac623b1827422f7621a941ff5f762df600cc304",
-      "selectable": true,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "happyhorse-1.0-i2v",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": false,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-dashscope-001",
-      "apiModelId": "happyhorse-1.0-r2v",
-      "digest": "4d6bed2d68e779dc6cecf1613610d4b9c1b554ec5b37fe410562181f7507623a",
-      "selectable": true,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "happyhorse-1.0-r2v",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": false,
       "blockedReasons": []
     },
     {
@@ -854,7 +754,7 @@
     {
       "accessId": "provider-google-001",
       "apiModelId": "gemini-3.1-flash-lite",
-      "digest": "75705204539a3752c8e8aa2218131c9ae30e3e044d400263a6a44d0760b0b837",
+      "digest": "b7a8d89c0df220b503eb0daf2f57ec7d86146253f6fbac1af010cf7e25337151",
       "selectable": true,
       "effectiveApiFormat": "google-generative-ai",
       "effectiveApiModelId": "gemini-3.1-flash-lite",
@@ -1231,30 +1131,6 @@
     },
     {
       "accessId": "provider-mistral-001",
-      "apiModelId": "mistral-medium-3-5",
-      "digest": "bef8a2b1f7d27b9d29af0ddc69b53b3f6c09ce2716689de2a687c7737fa0a889",
-      "selectable": true,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "mistral-medium-3-5",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": false,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-mistral-001",
-      "apiModelId": "mistral-medium-latest",
-      "digest": "6f8d862a71c7dbac8b7b9a35ea4755e74b8819d4866f5f99597e9f11116c9524",
-      "selectable": true,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "mistral-medium-latest",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": false,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-mistral-001",
       "apiModelId": "mistral-large-latest",
       "digest": "517fd36cf00b10514f3c220e80b097b1304f568677d6f868e548fa4063610655",
       "selectable": true,
@@ -1595,32 +1471,6 @@
     },
     {
       "accessId": "provider-openai-001",
-      "apiModelId": "gpt-5.4-nano",
-      "digest": "86128c05391ec8e7baae0f6cf96d50240197a347f9525019e1b6a70924680fb3",
-      "selectable": false,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "gpt-5.4-nano",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": false,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-openai-001",
-      "apiModelId": "gpt-image-2",
-      "digest": "5325c8d5280a65885c5458f1efc58525533ad688e863b532d083dc67a3d71379",
-      "selectable": false,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "gpt-image-2",
-      "eligibleForCall": false,
-      "eligibleForAutoRouting": false,
-      "manualOnly": false,
-      "blockedReasons": [
-        "unsupported-adapter"
-      ]
-    },
-    {
-      "accessId": "provider-openai-001",
       "apiModelId": "gpt-realtime-2.1",
       "digest": "e0ac1dcfbec96f410d8a0ba5a13a49881b0580651a256bd691855530f9a70e15",
       "selectable": false,
@@ -1687,18 +1537,6 @@
     },
     {
       "accessId": "provider-openai-001",
-      "apiModelId": "gpt-5.1",
-      "digest": "4d50132947da95941f4dc20131053dc9cb32bd1a95078d7b4d255e24d63fed1f",
-      "selectable": true,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "gpt-5.1",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": false,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-openai-001",
       "apiModelId": "text-embedding-3-small",
       "digest": "5b03c17d3ebbdad75bab260f74dfef85a5efa00d365f1b4edcc40056d0fa716d",
       "selectable": true,
@@ -1728,18 +1566,6 @@
       "selectable": true,
       "effectiveApiFormat": "openai-completions",
       "effectiveApiModelId": "gpt-transcribe",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": false,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-openai-001",
-      "apiModelId": "whisper-1",
-      "digest": "421dd3cffeb8c5f53282ff7b68d0ece9eaeaa1be7d755e8d30d3851cff9ef6df",
-      "selectable": false,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "whisper-1",
       "eligibleForCall": true,
       "eligibleForAutoRouting": false,
       "manualOnly": false,
@@ -1860,18 +1686,6 @@
       "selectable": true,
       "effectiveApiFormat": "openai-completions",
       "effectiveApiModelId": "cohere/command-a-plus",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": true,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-openrouter-001",
-      "apiModelId": "mistralai/mistral-medium-3-5",
-      "digest": "3dc335bdfb3d8f08ccd16293f5f7f1e6bdb0be354b4058eb2cab3dfc7ec9367d",
-      "selectable": true,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "mistralai/mistral-medium-3-5",
       "eligibleForCall": true,
       "eligibleForAutoRouting": false,
       "manualOnly": true,

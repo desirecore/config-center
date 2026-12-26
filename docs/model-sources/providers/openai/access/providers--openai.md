@@ -16,7 +16,7 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/openai.json -->
-<!-- source-config-fingerprint: 2f7cc9e4561ea0ef4dde9258e2641f796ec446fcdcde2ee3d28aacacc1092854 -->
+<!-- source-config-fingerprint: 0cb44b3927feafa86717502250e49be6c68746b2155a3eb2a633eb616ea62df6 -->
 
 ## 2026-12-26 批次 155
 
@@ -30,6 +30,13 @@
 - [`gpt-4.1-mini`](../models/gpt-4.1-mini.md)
 - [`gpt-4o`](../models/gpt-4o.md)
 - [`gpt-4o-mini`](../models/gpt-4o-mini.md)
+
+## 2026-12-26 批次 160 清退预设
+
+- [`gpt-5.4-nano`](../models/gpt-5.4-nano.md) · 2027-04-01 · [官方依据](../SOURCES.md#openai-eos-v160)
+- [`gpt-image-2`](../models/gpt-image-2.md) · 2027-02-10 · [官方依据](../SOURCES.md#openai-eos-v160)
+- [`gpt-5.1`](../models/gpt-5.1.md) · 2027-04-01 · [官方依据](../SOURCES.md#openai-eos-v160)
+- [`whisper-1`](../models/whisper-1.md) · 2027-02-26 · [官方依据](../SOURCES.md#openai-eos-v160)
 
 ## 关联模型
 
@@ -52,18 +59,14 @@
 - [`gpt-5.4`](../models/gpt-5.4.md)
 - [`gpt-5.4-pro`](../models/gpt-5.4-pro.md)
 - [`gpt-5.4-mini`](../models/gpt-5.4-mini.md)
-- [`gpt-5.4-nano`](../models/gpt-5.4-nano.md)
-- [`gpt-image-2`](../models/gpt-image-2.md)
 - [`gpt-realtime-2.1`](../models/gpt-realtime-2.1.md)
 - [`gpt-realtime-2.1-mini`](../models/gpt-realtime-2.1-mini.md)
 - [`gpt-realtime-translate`](../models/gpt-realtime-translate.md)
 - [`gpt-5.2`](../models/gpt-5.2.md)
 - [`gpt-5.2-pro`](../models/gpt-5.2-pro.md)
-- [`gpt-5.1`](../models/gpt-5.1.md)
 - [`text-embedding-3-small`](../models/text-embedding-3-small.md)
 - [`text-embedding-3-large`](../models/text-embedding-3-large.md)
 - [`gpt-transcribe`](../models/gpt-transcribe.md)
-- [`whisper-1`](../models/whisper-1.md)
 
 ## 2026-12-11 API 停服
 
