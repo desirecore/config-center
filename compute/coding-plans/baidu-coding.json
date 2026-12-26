@@ -21,6 +21,17 @@
       "consoleUrl": "https://console.bce.baidu.com/qianfan/codingplan"
     }
   },
+  "tombstones": [
+    "deepseek-v3.2",
+    "deepseek-v4-flash",
+    "ernie-4.5-turbo-20260402",
+    "glm-5",
+    "glm-5.1",
+    "kimi-k2.5",
+    "kimi-k2.6",
+    "minimax-m2.5",
+    "minimax-m2.7"
+  ],
   "models": [
     {
       "modelName": "qianfan-code-latest",
@@ -35,176 +46,6 @@
         "code"
       ],
       "source": "preset"
-    },
-    {
-      "modelName": "deepseek-v3.2",
-      "displayName": "DeepSeek V3.2",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "DeepSeek V3.2，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "tool_use"
-      ],
-      "source": "preset",
-      "extra": {
-        "deprecated": true,
-        "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
-      }
-    },
-    {
-      "modelName": "deepseek-v4-flash",
-      "displayName": "DeepSeek V4 Flash",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "DeepSeek V4 Flash，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "fast"
-      ],
-      "source": "preset",
-      "extra": {
-        "deprecated": true,
-        "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
-      }
-    },
-    {
-      "modelName": "ernie-4.5-turbo-20260402",
-      "displayName": "文心 ERNIE 4.5 Turbo",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "文心 ERNIE 4.5 Turbo，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
-      "capabilities": [
-        "chat",
-        "code",
-        "fast"
-      ],
-      "source": "preset",
-      "extra": {
-        "deprecated": true,
-        "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
-      }
-    },
-    {
-      "modelName": "glm-5",
-      "displayName": "GLM-5",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "GLM-5，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "agent",
-        "tool_use"
-      ],
-      "source": "preset",
-      "extra": {
-        "deprecated": true,
-        "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
-      }
-    },
-    {
-      "modelName": "glm-5.1",
-      "displayName": "GLM-5.1",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "智谱 GLM-5.1（千帆 Coding Plan 渠道），高峰抵扣 ×4 / 低峰 ×3；高峰时段随流量动态调整",
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "agent"
-      ],
-      "source": "preset"
-    },
-    {
-      "modelName": "kimi-k2.5",
-      "displayName": "Kimi K2.5",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "Kimi K2.5，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "agent",
-        "long_context",
-        "tool_use"
-      ],
-      "source": "preset",
-      "extra": {
-        "deprecated": true,
-        "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
-      }
-    },
-    {
-      "modelName": "kimi-k2.6",
-      "displayName": "Kimi K2.6",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "Kimi K2.6，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "agent",
-        "long_context"
-      ],
-      "source": "preset",
-      "extra": {
-        "deprecated": true,
-        "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
-      }
-    },
-    {
-      "modelName": "minimax-m2.5",
-      "displayName": "MiniMax M2.5",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "MiniMax M2.5，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "tool_use"
-      ],
-      "source": "preset",
-      "extra": {
-        "deprecated": true,
-        "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
-      }
-    },
-    {
-      "modelName": "minimax-m2.7",
-      "displayName": "MiniMax M2.7",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "MiniMax M2.7，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "agent"
-      ],
-      "source": "preset",
-      "extra": {
-        "deprecated": true,
-        "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
-      }
     }
   ]
 }
