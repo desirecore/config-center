@@ -16,6 +16,7 @@
 - [2026-12-14 媒体生成 Profile 来源复核](source-rechecks/2026-12-14-media-profiles/README.md)
 
 - [2026-12-26 批次 150 迁移、计价与到期检查](source-rechecks/2026-12-26/v150.md)
+- [2026-12-26 批次 162 清退图像绑定自动回退](source-rechecks/2026-12-26/v162.md)
 - [2026-12-26 批次 161 旧版图像回退与可用接入](source-rechecks/2026-12-26/v161.md)
 - [2026-12-26 批次 160 停服清退与默认路由迁移](source-rechecks/2026-12-26/v160.md)
 - [2026-12-26 批次 159 复核剩余 104 条字段缺口](source-rechecks/2026-12-26/v159/README.md)

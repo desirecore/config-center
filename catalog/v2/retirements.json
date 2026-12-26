@@ -77,5 +77,23 @@
       "preserveCredentials": true,
       "vendorDomainShutdownConfirmed": false
     }
+  ],
+  "imageModelFallbacks": [
+    {
+      "providerId": "provider-openai-001",
+      "baseUrl": "https://api.openai.com/v1",
+      "modelIds": [
+        "gpt-image-2",
+        "gpt-image-2-2026-04-21"
+      ]
+    },
+    {
+      "providerId": "provider-dashscope-001",
+      "baseUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "modelIds": [
+        "wan2.6-t2i",
+        "wan2.2-t2i-plus"
+      ]
+    }
   ]
 }
