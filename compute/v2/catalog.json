@@ -1272,7 +1272,6 @@
           "chat",
           "reasoning"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
         "description": "DeepSeek V4 Pro，1.6T MoE 架构，100 万上下文"
       },
@@ -1440,7 +1439,6 @@
           "reasoning",
           "vision"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
         "description": "DeepSeek V4.1 Flash，支持文本与图像输入，100 万上下文"
       },
@@ -1497,7 +1495,7 @@
       "routing": {
         "tier": "lightweight",
         "routingPriority": 35,
-        "eligibleForAgent": true,
+        "eligibleForAgent": false,
         "defaultReference": false,
         "reasoning": {
           "supportedModes": [
@@ -1510,7 +1508,7 @@
         }
       },
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {
@@ -1620,7 +1618,7 @@
         }
       },
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {
@@ -2925,7 +2923,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
         "description": "MiniMax M3 全模态基础模型，100 万上下文"
       },
@@ -4394,7 +4391,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
         "description": "Mistral Medium 3.5，官方 API ID mistral-medium-3-5，256K 上下文"
       },
@@ -4459,8 +4455,7 @@
         ],
         "serviceType": [
           "fast"
-        ],
-        "defaultTemperature": 0.7
+        ]
       },
       "routing": {},
       "lifecycle": {
@@ -7118,7 +7113,9 @@
         "serviceType": [
           "rerank"
         ],
-        "description": "Qwen3.7 Text Rerank"
+        "description": "Qwen3.7 Text Rerank",
+        "contextWindow": 32768,
+        "maxInputTokens": 32768
       },
       "routing": {},
       "lifecycle": {
@@ -7143,7 +7140,9 @@
         "serviceType": [
           "embedding"
         ],
-        "description": "qwen3.7-text-embedding-flash"
+        "description": "qwen3.7-text-embedding-flash",
+        "contextWindow": 131072,
+        "maxInputTokens": 131072
       },
       "routing": {},
       "lifecycle": {
@@ -7168,7 +7167,9 @@
         "serviceType": [
           "embedding"
         ],
-        "description": "qwen3.7-text-embedding"
+        "description": "qwen3.7-text-embedding",
+        "contextWindow": 131072,
+        "maxInputTokens": 131072
       },
       "routing": {},
       "lifecycle": {
@@ -7842,7 +7843,7 @@
         "canonicalModelId": "qwen3-rerank"
       },
       "facts": {
-        "contextWindow": 120000,
+        "contextWindow": 30000,
         "capabilities": [
           "rerank",
           "semantic_reranking",
@@ -7851,7 +7852,8 @@
         "serviceType": [
           "rerank"
         ],
-        "description": "检索重排序，支持 100+ 语种"
+        "description": "检索重排序，支持 100+ 语种",
+        "maxInputTokens": 30000
       },
       "routing": {},
       "lifecycle": {
@@ -13675,6 +13677,37 @@
         "recordedExtra": {},
         "sourceFile": "compute/model-specs/mistral.json"
       }
+    },
+    {
+      "modelRef": "qwen:qwen-vl-ocr",
+      "identity": {
+        "vendor": "qwen",
+        "canonicalModelId": "qwen-vl-ocr"
+      },
+      "facts": {
+        "contextWindow": 38192,
+        "maxInputTokens": 30000,
+        "maxOutputTokens": 8192,
+        "capabilities": [
+          "vision",
+          "image_understanding",
+          "ocr"
+        ],
+        "serviceType": [
+          "vision"
+        ],
+        "description": "千问 VL-OCR。支持图片文字提取，输出文本。默认 API 输出限制为 4096，获批后最高 8192。"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active",
+        "checkedAt": "2026-12-26",
+        "evidence": "https://help.aliyun.com/zh/model-studio/qwenvl-ocr"
+      },
+      "metadata": {
+        "sourceFile": "compute/model-specs/qwen.json",
+        "recordedExtra": {}
+      }
     }
   ],
   "accesses": [
@@ -16444,7 +16477,14 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {},
+          "overrides": {
+            "contextWindow": {
+              "value": 120000,
+              "reason": "API 单次请求聚合 token 总量用作接入层预算，原厂单模型上下文写在共享规格",
+              "evidence": "https://help.aliyun.com/zh/model-studio/qwen3-rerank",
+              "verification": "officially-verified-access-contract"
+            }
+          },
           "request": {},
           "billing": [
             {
@@ -17668,6 +17708,55 @@
             "recordedExtra": {},
             "sourceRecord": "compute/providers/dashscope.json#qwen4-35b-a3b"
           }
+        },
+        {
+          "apiModelId": "qwen-vl-ocr",
+          "modelRef": "qwen:qwen-vl-ocr",
+          "binding": {
+            "kind": "exact",
+            "reason": "stable Beijing DashScope OCR model"
+          },
+          "overrides": {
+            "maxOutputTokens": {
+              "value": 4096,
+              "reason": "账号无需额外申请时的默认上限",
+              "evidence": "https://help.aliyun.com/zh/model-studio/qwen-vl-ocr",
+              "verification": "officially-verified-access-contract"
+            }
+          },
+          "request": {},
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 0.3,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 0.5,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active",
+            "checkedAt": "2026-12-26",
+            "evidence": "https://help.aliyun.com/zh/model-studio/qwenvl-ocr"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "阿里云 Qwen VL OCR",
+              "description": "千问 VL-OCR，北京按量图文识别。默认输出最多 4096 token。"
+            },
+            "recordedExtra": {},
+            "sourceRecord": "compute/providers/dashscope.json#qwen-vl-ocr",
+            "automaticRouting": false
+          }
         }
       ],
       "metadata": {
@@ -17727,12 +17816,6 @@
                 "multilingual",
                 "tool_use"
               ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/deepseek.json#deepseek-flash",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 1,
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/deepseek.json#deepseek-flash",
               "verification": "inherited-not-reverified"
@@ -17841,12 +17924,6 @@
                 "tool_use",
                 "math"
               ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/deepseek.json#deepseek-v4-pro",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 1,
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/deepseek.json#deepseek-v4-pro",
               "verification": "inherited-not-reverified"
@@ -18238,33 +18315,8 @@
           },
           "billing": [
             {
-              "sourceKey": "inputPrice",
-              "amount": 0.75,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 3.75,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.cachePricing",
-              "amount": {
-                "inputCacheRead": 0.075
-              },
-              "currency": "USD",
-              "unit": "compound-source-units",
-              "verification": "inherited-not-reverified"
-            },
-            {
               "sourceKey": "extra.pricingNotes",
-              "amount": "Google API 已转发至 gemini-3.8-flash。此兼容 ID 的价格为历史快照，转发后的实际结算待核实。",
+              "amount": "Google API 已转发至 gemini-3.8-flash。移除历史快照价格，转发后的结算以渠道账单为准。",
               "currency": "USD",
               "unit": "annotation",
               "verification": "inherited-not-reverified"
@@ -18408,33 +18460,8 @@
           },
           "billing": [
             {
-              "sourceKey": "inputPrice",
-              "amount": 1.5,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 9,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.cachePricing",
-              "amount": {
-                "inputCacheRead": 0.75
-              },
-              "currency": "USD",
-              "unit": "compound-source-units",
-              "verification": "inherited-not-reverified"
-            },
-            {
               "sourceKey": "extra.pricingNotes",
-              "amount": "Google API 已转发至 gemini-3.6-flash。此兼容 ID 的价格为历史快照，转发后的实际结算待核实。",
+              "amount": "Google API 已转发至 gemini-3.6-flash。移除历史快照价格，转发后的结算以渠道账单为准。",
               "currency": "USD",
               "unit": "annotation",
               "verification": "inherited-not-reverified"
@@ -19319,15 +19346,13 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/minimax.json#MiniMax-M3",
               "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 0.95,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/minimax.json#MiniMax-M3",
-              "verification": "inherited-not-reverified"
             }
           },
-          "request": {},
+          "request": {
+            "constraints": {
+              "samplingParametersDeprecated": true
+            }
+          },
           "billing": [
             {
               "sourceKey": "inputPrice",
@@ -20442,18 +20467,6 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/mistral.json#mistral-medium-latest",
               "verification": "inherited-not-reverified"
-            },
-            "defaultTemperature": {
-              "value": 0.7,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/mistral.json#mistral-medium-latest",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/mistral.json#mistral-medium-latest",
-              "verification": "inherited-not-reverified"
             }
           },
           "request": {},
@@ -20575,12 +20588,6 @@
                 "agent",
                 "long_context"
               ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/mistral.json#mistral-small-latest",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 1,
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/mistral.json#mistral-small-latest",
               "verification": "inherited-not-reverified"
@@ -20717,7 +20724,7 @@
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "Kimi 国内 CNY/百万 tokens：输入 26、输出 136、缓存命中 1.30；官网首页缓存写入 26，TTL 的额外档位本次未取得证明，不以此推断其他 TTL 价格。",
+              "amount": "Kimi 中国大陆按量，人民币/百万 token：未命中输入 26，输出 136，缓存读取 1.3，5 分钟写入 26，1 小时写入 52。重复前缀命中按缓存读取计价。",
               "currency": "CNY",
               "unit": "annotation",
               "verification": "officially-verified-access-contract"
@@ -20788,7 +20795,7 @@
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "Kimi 国内 CNY/百万 tokens：输入 13、输出 68、缓存命中 1.30；官网首页缓存写入 13，TTL 的额外档位本次未取得证明，不以此推断其他 TTL 价格。",
+              "amount": "Kimi 中国大陆按量，人民币/百万 token：未命中输入 13，输出 68，缓存读取 1.3，5 分钟写入 13，1 小时写入 26。重复前缀命中按缓存读取计价。",
               "currency": "CNY",
               "unit": "annotation",
               "verification": "officially-verified-access-contract"
@@ -20852,10 +20859,10 @@
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "CNY per 1M tokens: input 20, output 100, cache hit 2. Cache writes: TTL 5min 20, TTL 1h 40; recorded separately from cache-hit billing.",
+              "amount": "Kimi 中国大陆按量，人民币/百万 token：未命中输入 20，输出 100，缓存读取 2，5 分钟写入 20，1 小时写入 40。重复前缀命中按缓存读取计价。",
               "currency": "CNY",
               "unit": "annotation",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.cacheHitPrice",
@@ -24034,10 +24041,16 @@
           },
           "overrides": {
             "maxOutputTokens": {
-              "value": 943718,
-              "reason": "independent-openrouter-hosted-contract",
-              "evidence": "https://openrouter.ai/api/v1/models",
-              "verification": "officially-verified-access-contract"
+              "value": 32768,
+              "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+              "evidence": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.1-pro/endpoints",
+              "verification": "local-policy-not-vendor-limit-proof"
+            },
+            "contextWindow": {
+              "value": 262144,
+              "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+              "evidence": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.1-pro/endpoints",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
           "request": {},
@@ -24094,17 +24107,23 @@
           },
           "overrides": {
             "contextWindow": {
-              "value": 1048576,
-              "reason": "independent-openrouter-hosted-contract",
-              "evidence": "https://openrouter.ai/api/v1/models",
-              "verification": "officially-verified-access-contract"
+              "value": 1000000,
+              "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+              "evidence": "https://openrouter.ai/api/v1/models/minimax/minimax-m3.1-flash/endpoints",
+              "verification": "local-policy-not-vendor-limit-proof"
+            },
+            "maxOutputTokens": {
+              "value": 131072,
+              "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+              "evidence": "https://openrouter.ai/api/v1/models/minimax/minimax-m3.1-flash/endpoints",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
           "request": {},
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 0.075,
+              "amount": 0.15,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
@@ -24112,7 +24131,7 @@
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 0.3,
+              "amount": 0.6,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
@@ -24120,14 +24139,14 @@
             },
             {
               "sourceKey": "extra.cachedInputPrice",
-              "amount": 0.0075,
+              "amount": 0.015,
               "currency": "USD",
               "unit": "million-tokens",
               "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。UTC 15:00 至次日 01:00 输入/输出/缓存读为 0.075/0.3/0.0075，其他时段为 0.15/0.6/0.015。",
+              "amount": "OpenRouter 目录基准价，美元/百万 token。UTC 15:00 至次日 01:00 输入/输出/缓存读为 0.075/0.30/0.0075；其余为 0.15/0.60/0.015。实际取决于调用端点与时段。",
               "currency": "USD",
               "unit": "annotation",
               "verification": "officially-verified-access-contract"
@@ -24512,10 +24531,10 @@
               "verification": "inherited-not-reverified"
             },
             "contextWindow": {
-              "value": 1048576,
-              "reason": "本次OpenRouter官方API原样返回独立context_length和top_provider.max_completion_tokens；接入值保留，不复制到原厂规格。顶层目录窗口与top_provider路由窗口不同，二者不得合并。",
-              "evidence": "https://openrouter.ai/api/v1/models",
-              "verification": "officially-verified-access-contract"
+              "value": 262144,
+              "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+              "evidence": "https://openrouter.ai/api/v1/models/minimax/minimax-m3/endpoints",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "capabilities": {
               "value": [
@@ -24529,10 +24548,10 @@
               "verification": "inherited-not-reverified"
             },
             "maxOutputTokens": {
-              "value": 512000,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openrouter.json#minimax/minimax-m3",
-              "verification": "inherited-not-reverified"
+              "value": 131072,
+              "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+              "evidence": "https://openrouter.ai/api/v1/models/minimax/minimax-m3/endpoints",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
           "request": {},
@@ -24752,10 +24771,10 @@
               "verification": "inherited-not-reverified"
             },
             "contextWindow": {
-              "value": 1048576,
-              "reason": "本次OpenRouter官方API原样返回独立context_length和top_provider.max_completion_tokens；接入值保留，不复制到原厂规格。顶层目录窗口与top_provider路由窗口不同，二者不得合并。",
-              "evidence": "https://openrouter.ai/api/v1/models",
-              "verification": "officially-verified-access-contract"
+              "value": 1000000,
+              "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+              "evidence": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash/endpoints",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "capabilities": {
               "value": [
@@ -24769,17 +24788,17 @@
               "verification": "inherited-not-reverified"
             },
             "maxOutputTokens": {
-              "value": 943718,
-              "reason": "本次OpenRouter官方API原样返回独立context_length和top_provider.max_completion_tokens；接入值保留，不复制到原厂规格。顶层目录窗口与top_provider路由窗口不同，二者不得合并。",
-              "evidence": "https://openrouter.ai/api/v1/models",
-              "verification": "officially-verified-access-contract"
+              "value": 262144,
+              "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+              "evidence": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash/endpoints",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
           "request": {},
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 0.05,
+              "amount": 0.13,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
@@ -24787,7 +24806,7 @@
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 0.24,
+              "amount": 0.59,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
@@ -24795,7 +24814,7 @@
             },
             {
               "sourceKey": "extra.cachedInputPrice",
-              "amount": 0.018,
+              "amount": 0.002,
               "currency": "USD",
               "unit": "million-tokens",
               "verification": "officially-verified-access-contract"
@@ -24848,10 +24867,16 @@
               "verification": "inherited-not-reverified"
             },
             "maxOutputTokens": {
-              "value": 943718,
-              "reason": "OpenRouter Models 的 top_provider 输出上限，实际路由可能更小",
-              "evidence": "https://openrouter.ai/api/v1/models",
-              "verification": "officially-verified-access-contract"
+              "value": 128000,
+              "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+              "evidence": "https://openrouter.ai/api/v1/models/z-ai/glm-5.3-flash/endpoints",
+              "verification": "local-policy-not-vendor-limit-proof"
+            },
+            "contextWindow": {
+              "value": 524288,
+              "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+              "evidence": "https://openrouter.ai/api/v1/models/z-ai/glm-5.3-flash/endpoints",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
           "request": {},
@@ -24916,6 +24941,12 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/openrouter.json#z-ai/glm-5.3",
               "verification": "inherited-not-reverified"
+            },
+            "contextWindow": {
+              "value": 1000000,
+              "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+              "evidence": "https://openrouter.ai/api/v1/models/z-ai/glm-5.3/endpoints",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
           "request": {},
@@ -24991,10 +25022,16 @@
               "verification": "inherited-not-reverified"
             },
             "maxOutputTokens": {
-              "value": 943718,
-              "reason": "本次OpenRouter官方API原样返回独立context_length和top_provider.max_completion_tokens；接入值保留，不复制到原厂规格。顶层目录窗口与top_provider路由窗口不同，二者不得合并。",
-              "evidence": "https://openrouter.ai/api/v1/models",
-              "verification": "officially-verified-access-contract"
+              "value": 65535,
+              "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+              "evidence": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3/endpoints",
+              "verification": "local-policy-not-vendor-limit-proof"
+            },
+            "contextWindow": {
+              "value": 1000000,
+              "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+              "evidence": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3/endpoints",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
           "request": {},
@@ -25299,18 +25336,6 @@
               "reason": "保留原接入标签；2026-10-05 按官网补 tool_use，其余标签未重新核验。",
               "evidence": "https://openrouter.ai/api/v1/models",
               "verification": "tool-use-officially-verified-other-tags-inherited"
-            },
-            "defaultTemperature": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openrouter.json#openrouter/auto",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openrouter.json#openrouter/auto",
-              "verification": "inherited-not-reverified"
             }
           },
           "request": {},
@@ -25537,10 +25562,10 @@
               "verification": "officially-verified-access-contract"
             },
             "maxOutputTokens": {
-              "value": 65536,
-              "reason": "independent-openrouter-hosted-contract",
-              "evidence": "https://openrouter.ai/api/v1/models",
-              "verification": "officially-verified-access-contract"
+              "value": 64000,
+              "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+              "evidence": "https://openrouter.ai/api/v1/models/tencent/hy4/endpoints",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "capabilities": {
               "value": [
@@ -25618,10 +25643,10 @@
           },
           "overrides": {
             "maxOutputTokens": {
-              "value": 943718,
-              "reason": "independent-openrouter-hosted-contract",
-              "evidence": "https://openrouter.ai/api/v1/models",
-              "verification": "officially-verified-access-contract"
+              "value": 65536,
+              "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+              "evidence": "https://openrouter.ai/api/v1/models/google/gemini-4-hydrogen/endpoints",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "capabilities": {
               "value": [
@@ -25705,10 +25730,10 @@
           },
           "overrides": {
             "maxOutputTokens": {
-              "value": 943718,
-              "reason": "independent-openrouter-hosted-contract",
-              "evidence": "https://openrouter.ai/api/v1/models",
-              "verification": "officially-verified-access-contract"
+              "value": 32768,
+              "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+              "evidence": "https://openrouter.ai/api/v1/models/google/gemini-4-carbon/endpoints",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "capabilities": {
               "value": [
@@ -26525,10 +26550,10 @@
           },
           "overrides": {
             "contextWindow": {
-              "value": 1048576,
-              "reason": "openrouter-endpoint-context",
+              "value": 262144,
+              "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
               "evidence": "https://openrouter.ai/api/v1/models/z-ai/glm-5.4/endpoints",
-              "verification": "officially-verified-access-contract"
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "maxOutputTokens": {
               "value": 131072,
@@ -28731,7 +28756,8 @@
                 "none",
                 "low",
                 "medium",
-                "high"
+                "high",
+                "xhigh"
               ],
               "defaultEffort": "low"
             }
@@ -29200,7 +29226,7 @@
           "metadata": {
             "attributes": {
               "displayName": "MiMo-V2.5-ASR",
-              "description": "小米 MiMo 语音识别模型，支持中英文提示与整段 WAV/MP3 识别"
+              "description": "小米 MiMo V2.5 语音转写。中国区实时 API 按输入音频时长计费，人民币 0.5 元/小时。"
             },
             "recordedExtra": {},
             "sourceRecord": "compute/providers/xiaomi.json#mimo-v2.5-asr"
@@ -32489,7 +32515,11 @@
               "verification": "inherited-not-reverified"
             }
           },
-          "request": {},
+          "request": {
+            "constraints": {
+              "samplingParametersDeprecated": true
+            }
+          },
           "billing": [],
           "lifecycle": {
             "status": "unknown"
@@ -33814,7 +33844,11 @@
         "tombstones": [
           "glm-5.1",
           "glm-5",
-          "glm-4.5-air"
+          "glm-4.5-air",
+          "glm-5.2",
+          "glm-5.2[1m]",
+          "glm-5-turbo",
+          "glm-4.7"
         ]
       },
       "models": [
@@ -33921,193 +33955,6 @@
               "thinkingDefault": true
             },
             "sourceRecord": "compute/coding-plans/zhipu-coding.json#glm-5.3-flash"
-          }
-        },
-        {
-          "apiModelId": "glm-5.2",
-          "modelRef": "zhipu:glm-5.2",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat",
-                "reasoning"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/zhipu-coding.json#glm-5.2",
-              "verification": "inherited-not-reverified"
-            },
-            "contextWindow": {
-              "value": 1000000,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/zhipu-coding.json#glm-5.2",
-              "verification": "inherited-not-reverified"
-            },
-            "maxOutputTokens": {
-              "value": 131072,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/zhipu-coding.json#glm-5.2",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "code",
-                "deep_thinking",
-                "long_context",
-                "tool_use",
-                "agent",
-                "math",
-                "multilingual"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/zhipu-coding.json#glm-5.2",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {
-            "reasoning": {
-              "supportedEfforts": [
-                "max",
-                "xhigh",
-                "high",
-                "medium",
-                "low",
-                "minimal",
-                "none"
-              ],
-              "defaultEffort": "max"
-            },
-            "upstreamModelId": "glm-5.2[1m]"
-          },
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "GLM-5.2 (Coding)",
-              "description": "GLM-5.2 (Coding)，国际 Coding Plan 历史配置，当前可用性以账号为准",
-              "source": "preset"
-            },
-            "recordedExtra": {
-              "codingPlanLongContextModelId": "glm-5.2[1m]"
-            },
-            "sourceRecord": "compute/coding-plans/zhipu-coding.json#glm-5.2"
-          }
-        },
-        {
-          "apiModelId": "glm-5-turbo",
-          "modelRef": "zhipu:glm-5-turbo",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat",
-                "reasoning"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/zhipu-coding.json#glm-5-turbo",
-              "verification": "inherited-not-reverified"
-            },
-            "maxOutputTokens": {
-              "value": 64000,
-              "reason": "按官方 ZCode 的 GLM-5-Turbo 客户端规则保守规划，不作为套餐硬限制。",
-              "evidence": "https://github.com/zai-org/ZCode/blob/82a618d43999f50b22115cfba5d602ec2c6b9e8b/config/provider/zcode-builtin.json#L1485-L1502",
-              "verification": "local-policy-not-vendor-limit-proof"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "code",
-                "deep_thinking",
-                "long_context",
-                "tool_use",
-                "agent",
-                "math",
-                "multilingual",
-                "fast"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/zhipu-coding.json#glm-5-turbo",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "GLM-5-Turbo (Coding)",
-              "description": "国际 Coding Plan 兼容配置。按 ZCode 规划单次输出预算 64000，实际权限和限制以订阅为准。",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/coding-plans/zhipu-coding.json#glm-5-turbo"
-          }
-        },
-        {
-          "apiModelId": "glm-4.7",
-          "modelRef": "zhipu:glm-4.7",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat",
-                "reasoning"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/zhipu-coding.json#glm-4.7",
-              "verification": "inherited-not-reverified"
-            },
-            "maxOutputTokens": {
-              "value": 131072,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/zhipu-coding.json#glm-4.7",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "code",
-                "deep_thinking",
-                "long_context",
-                "tool_use",
-                "agent",
-                "multilingual"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/zhipu-coding.json#glm-4.7",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "GLM-4.7 (Coding)",
-              "description": "GLM-4.7 (Coding)，国际 Coding Plan 历史配置，当前可用性以账号为准",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/coding-plans/zhipu-coding.json#glm-4.7"
           }
         },
         {
@@ -34423,5 +34270,5 @@
     "authority": "catalog/v2/catalog.json",
     "verification": "migration-preserves-existing-evidence"
   },
-  "digest": "7d68b161d8071033c74c16d8e8e8cf947d9e048f962e7f240b168591ef5b1df4"
+  "digest": "34f1d6a5711d92318240752374e810772b75ca8446aacdf57304543874bc3ac3"
 }

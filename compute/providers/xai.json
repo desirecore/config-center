@@ -98,7 +98,8 @@
             "none",
             "low",
             "medium",
-            "high"
+            "high",
+            "xhigh"
           ],
           "defaultEffort": "low"
         },

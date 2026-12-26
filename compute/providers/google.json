@@ -136,12 +136,7 @@
         "tool_use",
         "fast"
       ],
-      "inputPrice": 0.75,
-      "outputPrice": 3.75,
       "extra": {
-        "cachePricing": {
-          "inputCacheRead": 0.075
-        },
         "reasoning": {
           "supportedEfforts": [
             "low",
@@ -150,7 +145,7 @@
           ],
           "defaultEffort": "medium"
         },
-        "pricingNotes": "Google API 已转发至 gemini-3.8-flash。此兼容 ID 的价格为历史快照，转发后的实际结算待核实。",
+        "pricingNotes": "Google API 已转发至 gemini-3.8-flash。移除历史快照价格，转发后的结算以渠道账单为准。",
         "thinkingOnly": true,
         "samplingParametersDeprecated": true
       }
@@ -211,13 +206,8 @@
         "tool_use",
         "fast"
       ],
-      "inputPrice": 1.5,
-      "outputPrice": 9,
       "extra": {
-        "cachePricing": {
-          "inputCacheRead": 0.75
-        },
-        "pricingNotes": "Google API 已转发至 gemini-3.6-flash。此兼容 ID 的价格为历史快照，转发后的实际结算待核实。",
+        "pricingNotes": "Google API 已转发至 gemini-3.6-flash。移除历史快照价格，转发后的结算以渠道账单为准。",
         "reasoning": {
           "supportedEfforts": [
             "minimal",

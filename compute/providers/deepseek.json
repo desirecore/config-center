@@ -44,8 +44,6 @@
       ],
       "inputPrice": 1,
       "outputPrice": 4,
-      "defaultTemperature": 1,
-      "defaultTopP": 1,
       "extra": {
         "cacheHitPrice": 0.02,
         "concurrencyLimit": 2500,
@@ -104,8 +102,6 @@
       ],
       "inputPrice": 4.5,
       "outputPrice": 13.5,
-      "defaultTemperature": 1,
-      "defaultTopP": 1,
       "extra": {
         "cacheHitPrice": 0.15,
         "concurrencyLimit": 500,
