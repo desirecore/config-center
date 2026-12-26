@@ -44,6 +44,16 @@
 
 明确列8个模型，套餐与普通API余额不互通；没有UltraSpeed。仅提升实际列出的套餐modelName证明，不把API价格/窗口直接作为套餐合同。
 
+## 2026-12-26 增量核查
+
+### xiaomi-list-20261226
+
+[官网原文](https://mimo.mi.com/docs/en-US/quick-start/summary/model)（`fetched`）。小米官方 API 模型页正文明确 2026-10-21 北京时间 10:00 退役 mimo-v2.5-pro 与 mimo-v2.5，原 ID 失效。2.5 语音识别与合成仍在支持列表中。
+
+### xiaomi-deprecation-20261226
+
+[官网原文](https://mimo.mi.com/docs/updates/deprecate)（`shell`）。退役详情链接只返回页面壳，停服时点使用上述模型页可读正文。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -90,6 +100,26 @@
       "checkedAt": "2026-10-03",
       "contentSha256": "757af8dfd5c3ec8ab8576349e072489fc2bcf2ab436ed9f427e21ca8a44a335c",
       "resolvedUrl": "https://mimo.mi.com/docs/en-US/tokenplan/Token%20Plan/subscription"
+    },
+    {
+      "id": "xiaomi-list-20261226",
+      "url": "https://mimo.mi.com/docs/en-US/quick-start/summary/model",
+      "kind": "official-doc",
+      "scope": "小米官方 API 模型页正文明确 2026-10-21 北京时间 10:00 退役 mimo-v2.5-pro 与 mimo-v2.5，原 ID 失效。2.5 语音识别与合成仍在支持列表中。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "5f0cae198d228243f136058e39ff6e64c2ef09a638a2acae7c4bde2f5594b03e",
+      "resolvedUrl": "https://mimo.mi.com/docs/en-US/quick-start/summary/model"
+    },
+    {
+      "id": "xiaomi-deprecation-20261226",
+      "url": "https://mimo.mi.com/docs/updates/deprecate",
+      "kind": "official-doc",
+      "scope": "退役详情链接只返回页面壳，停服时点使用上述模型页可读正文。",
+      "retrieval": "shell",
+      "checkedAt": "2026-12-26",
+      "contentSha256": null,
+      "resolvedUrl": "https://mimo.mi.com/docs/updates/deprecate"
     }
   ]
 }

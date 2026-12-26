@@ -3,11 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`gpt-5.6-terra`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原记录日期 2026-10-03。2026-12-26 仅复核预置退役范围。
 
 ## 适用接入面
 
-- [compute/providers/openai-codex.json](../access/providers--openai-codex.md)
+- [原预置 compute/providers/openai-codex.json](../access/providers--openai-codex.md)
 - [compute/model-specs/openai.json](../access/model-specs--openai.md)
 
 ## 字段级来源记录
@@ -18,9 +18,11 @@
 
 [查看配置](../../../../../compute/providers/openai-codex.json) · [接入面说明](../access/providers--openai-codex.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+2026-12-26 复核 [Codex 迁移公告](../SOURCES.md#codex-20261226)。自 12 月 23 日起，符合条件的订阅对话自动切换到 GPT-6.1 Terra。本仓移除通用订阅预置，例外账户权限和原厂 API 状态单独判断。
 
-<!-- source-details: {"config":"compute/providers/openai-codex.json","id":"gpt-5.6-terra"} -->
+下方保留原预置参数、核验状态和指纹，供历史核查。
+
+<!-- historical-details: {"config":"compute/providers/openai-codex.json","id":"gpt-5.6-terra"} -->
 ```json
 {
   "contextWindow": 272000,
@@ -49,9 +51,9 @@
   }
 }
 ```
-<!-- source-details:end -->
+<!-- historical-details:end -->
 
-<!-- source-config: compute/providers/openai-codex.json -->
+<!-- historical-config: compute/providers/openai-codex.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -119,7 +121,7 @@
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

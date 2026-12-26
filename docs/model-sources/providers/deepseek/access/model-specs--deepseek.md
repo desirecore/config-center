@@ -17,6 +17,7 @@
 
 ## 关联模型
 
+- [`deepseek-v4.1-flash-1214`](../models/deepseek-v4.1-flash-1214.md)
 - [`deepseek-v4-pro`](../models/deepseek-v4-pro.md)
 - [`deepseek-v4-pro-0813`](../models/deepseek-v4-pro-0813.md)
 - [`deepseek-chat`](../models/deepseek-chat.md)

@@ -3,12 +3,20 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`doubao-seed-evolving`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 核验日期：2026-10-03；该日只迁移旧记录，最新核验范围见下文。
 
 ## 适用接入面
 
 - [compute/providers/volcengine.json](../access/providers--volcengine.md)
 - [compute/model-specs/volcengine.json](../access/model-specs--volcengine.md)
+
+## 2026-12-26 增量核查
+
+滚动 ID 自 12 月 16 日起新增音频输入。默认 high，原厂支持 none、minimal、low、medium、high、xhigh、max、ultra。冻结契约未收录 ultra，预置省略该档。官方建议在工具轮次回传 encrypted_content，该行为未做账号验收。
+
+官网给出 1024K 上下文、1024K 最大输入、256K 最大思维链和 256K 最大输出。参照同平台 [2.2 Turbo 详情](../SOURCES.md#volcengine-turbo-20261226) 的二进制 K 换算。 窗口和最大输入按 1048576 登记，最大输出为 262144。
+
+火山方舟北京按量接口使用常规在线推理价，人民币每百万 token 非音频输入 3、缓存命中 0.15，音频输入 45、缓存命中 2.25，输出 15。缓存存储每百万 token 每小时 0.017 元。音视频输入转换、工具回放和实际账单待验。
 
 ## 字段级来源记录
 
@@ -18,16 +26,16 @@
 
 [查看配置](../../../../../compute/providers/volcengine.json) · [接入面说明](../access/providers--volcengine.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
-
 <!-- source-details: {"config":"compute/providers/volcengine.json","id":"doubao-seed-evolving"} -->
 ```json
 {
-  "contextWindow": 1000000,
   "serviceType": [
     "chat",
     "reasoning"
   ],
+  "description": "Seed 系列滚动模型，2026-12-16 起支持音频输入，可理解图像、视频和音频",
+  "contextWindow": 1048576,
+  "maxOutputTokens": 262144,
   "capabilities": [
     "chat",
     "reasoning",
@@ -35,8 +43,31 @@
     "vision",
     "tool_use",
     "agent",
-    "long_context"
-  ]
+    "long_context",
+    "video_understanding",
+    "audio_understanding"
+  ],
+  "inputPrice": 3,
+  "outputPrice": 15,
+  "extra": {
+    "reasoning": {
+      "supportedEfforts": [
+        "none",
+        "minimal",
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "defaultEffort": "high"
+    },
+    "cacheHitPrice": 0.15,
+    "audioInputPrice": 45,
+    "audioCachedInputPrice": 2.25,
+    "cacheStoragePricePerMillionTokenHour": 0.017,
+    "pricingNotes": "火山方舟在线推理常规价，人民币每百万 token，缓存存储另按每百万 token 每小时计费。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -45,32 +76,36 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-evolving` | 1000000 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `552ecab2f1043f0f0b73c3fa0eae0d0d7b1913e1b6e7c7bac0f0beaa8f9b735e` |
+| `doubao-seed-evolving` | 1048576 / 262144 | CNY：3 / 15 | `modelName`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、`contextWindow`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、`maxOutputTokens`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、`capabilities`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、`extra.reasoning.defaultEffort`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、`inputPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`outputPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.cacheHitPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.audioInputPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.audioCachedInputPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.cacheStoragePricePerMillionTokenHour`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226) | [volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226) | partial | `a3e1da18fd2965207323b1c5f566131c5d0d25a2527d3b6bdd6beed264b99c7c` |
 
 ### compute/model-specs/volcengine.json
 
 [查看配置](../../../../../compute/model-specs/volcengine.json) · [接入面说明](../access/model-specs--volcengine.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
-
 <!-- source-details: {"config":"compute/model-specs/volcengine.json","id":"doubao-seed-evolving"} -->
 ```json
 {
-  "spec.contextWindow": 1000000,
-  "spec.serviceType": [
-    "chat",
-    "reasoning"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "reasoning",
-    "code",
-    "vision",
-    "tool_use",
-    "agent",
-    "long_context"
-  ],
-  "spec.supportsReasoning": true
+  "spec": {
+    "contextWindow": 1048576,
+    "maxOutputTokens": 262144,
+    "capabilities": [
+      "chat",
+      "reasoning",
+      "code",
+      "vision",
+      "tool_use",
+      "agent",
+      "long_context",
+      "video_understanding",
+      "audio_understanding"
+    ],
+    "serviceType": [
+      "chat",
+      "reasoning"
+    ],
+    "supportsReasoning": true,
+    "description": "Seed 系列滚动模型，2026-12-16 起支持音频输入，可理解图像、视频和音频"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -79,7 +114,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-evolving` | 1000000 / 未声明 | 非计价主数据 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `660e020907b69b5702ed349da13fe551507d37e8d30b91ed63ec868612ea3d8b` |
+| `doubao-seed-evolving` | 1048576 / 262144 | 非计价主数据 | `id`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、`spec.contextWindow`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、`spec.maxOutputTokens`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、`spec.capabilities`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、`spec.supportsReasoning`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226) | [volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226) | partial | `6ee7b5a4fce5b95972ea8b7af8eab1d6a56a2c5b4ac3a25d9486bf5df2eb5d8f` |
 
 ## 下次更新核查
 
@@ -94,7 +129,7 @@
 {
   "formatVersion": 1,
   "supplier": "volcengine",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

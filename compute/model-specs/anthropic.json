@@ -515,6 +515,110 @@
           "defaultMode": "high"
         }
       }
+    },
+    {
+      "displayName": "Claude Opus 5.6",
+      "family": "claude-opus-5-6",
+      "match": {
+        "exact": [
+          "claude-opus-5-6",
+          "anthropic/claude-opus-5.6"
+        ]
+      },
+      "id": "claude-opus-5-6",
+      "spec": {
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "tool_use",
+          "long_context"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "Claude Opus 5.6，面向长程编程与知识工作，始终开启自适应思考",
+        "extra": {
+          "adaptiveThinking": true,
+          "thinkingOnly": true,
+          "samplingParametersDeprecated": true,
+          "forcedToolChoiceUnsupported": true
+        },
+        "releasedAt": "2026-12-21"
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultMode": "medium"
+        }
+      }
+    },
+    {
+      "displayName": "Claude Sonnet 5.6",
+      "family": "claude-sonnet-5-6",
+      "match": {
+        "exact": [
+          "claude-sonnet-5-6",
+          "anthropic/claude-sonnet-5.6"
+        ]
+      },
+      "id": "claude-sonnet-5-6",
+      "spec": {
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "tool_use",
+          "long_context"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "Claude Sonnet 5.6，面向编程、分析与工具调用，始终开启自适应思考",
+        "extra": {
+          "adaptiveThinking": true,
+          "thinkingOnly": true,
+          "samplingParametersDeprecated": true,
+          "forcedToolChoiceUnsupported": true
+        },
+        "releasedAt": "2026-12-21"
+      },
+      "routing": {
+        "tier": "balanced",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultMode": "medium"
+        }
+      }
     }
   ]
 }

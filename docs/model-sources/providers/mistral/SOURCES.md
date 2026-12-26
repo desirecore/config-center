@@ -50,6 +50,52 @@ Large 4 为 Public Preview。原厂模型页仅写 1M，精确窗口和输出上
 - 读取日期：2026-10-28；状态：`fetched`；最终地址：https://docs.mistral.ai/studio/conversations/reasoning。
 - 适用范围：Mistral 原生 Chat Completions none/high 行为；high 返回 thinking/text chunk 数组，当前预置暂仅 none。
 
+## 2026-12-26 增量核查
+
+Mistral 5 Flash 和 Nano 于 12 月 17 日进入公开预览。原厂支持图文输入，当前仅登记共享规格及 OpenRouter 的独立接入。原厂思考内容块仍需客户端适配验证。Large 4 直连更新为 low、medium、high，停用不再接受的 none。预告退役但仍在服务的型号本批保留。
+
+### m5-announcement-20261226
+
+[m5-announcement-20261226](https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview) · 2026-12-26 · `fetched`
+
+两款公开预览的名称与别名、图文输入、函数调用、结构化输出和公开费率。
+
+### m5-flash-20261226
+
+[m5-flash-20261226](https://docs.mistral.ai/models/mistral-5-flash) · 2026-12-26 · `fetched`
+
+Mistral 5 Flash 的模型 ID、1M 窗口、1M 输入和 256K 输出。
+
+### m5-nano-20261226
+
+[m5-nano-20261226](https://docs.mistral.ai/models/mistral-5-nano) · 2026-12-26 · `fetched`
+
+Mistral 5 Nano 的模型 ID、1M 窗口、1M 输入和 256K 输出。
+
+### mistral-price-20261226
+
+[mistral-price-20261226](https://docs.mistral.ai/inference/pricing) · 2026-12-26 · `fetched`
+
+原厂全球 Standard 每百万 token 的美元价格。区域推理、优先级和批处理分别定价。
+
+### large4-effort-20261226
+
+[large4-effort-20261226](https://docs.mistral.ai/resources/release-notes/2026-10-29-mistral-large-4-reasoning-effort-update.md) · 2026-12-26 · `fetched`
+
+Large 4 的 2026-10-29 变更。最低 low，默认 high，发送 none 会返回 HTTP 400。
+
+### mistral-think-20261226
+
+[mistral-think-20261226](https://docs.mistral.ai/inference/conversations/reasoning.md) · 2026-12-26 · `fetched`
+
+Large 4 推理档位及流中思考内容块的结构。
+
+### mistral-models-20261226
+
+[mistral-models-20261226](https://docs.mistral.ai/models) · 2026-12-26 · `fetched`
+
+原厂退役日历。Codestral 25.08 的 codestral-latest 将于 2026-12-31 退役，Medium 3.5 将于 2027-04-30 退役。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -126,6 +172,76 @@ Large 4 为 Public Preview。原厂模型页仅写 1M，精确窗口和输出上
       "checkedAt": "2026-10-28",
       "contentSha256": "88d396069aaf8f23c0f6b6bafc80f2c5e4ea72cd4efa21e766f43ccd60f20135",
       "resolvedUrl": "https://docs.mistral.ai/studio/conversations/reasoning"
+    },
+    {
+      "id": "m5-announcement-20261226",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+      "kind": "official-announcement",
+      "scope": "两款公开预览的名称与别名、图文输入、函数调用、结构化输出和公开费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+      "contentSha256": "fd252adc588a2f2c2805220dbf1b6eb3aa1bc0765cedd58de02133929e349c57"
+    },
+    {
+      "id": "m5-flash-20261226",
+      "url": "https://docs.mistral.ai/models/mistral-5-flash",
+      "kind": "official-doc",
+      "scope": "Mistral 5 Flash 的模型 ID、1M 窗口、1M 输入和 256K 输出。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.mistral.ai/models/mistral-5-flash",
+      "contentSha256": "aedd45d38733a9a016590d060267a5f7de57ab59c0b50cbaead4392e0fa44ef5"
+    },
+    {
+      "id": "m5-nano-20261226",
+      "url": "https://docs.mistral.ai/models/mistral-5-nano",
+      "kind": "official-doc",
+      "scope": "Mistral 5 Nano 的模型 ID、1M 窗口、1M 输入和 256K 输出。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.mistral.ai/models/mistral-5-nano",
+      "contentSha256": "35ddae64efcf8de1e7b58e303e97cdbacb6cd7b35a6c9b11b66a9603491a787e"
+    },
+    {
+      "id": "mistral-price-20261226",
+      "url": "https://docs.mistral.ai/inference/pricing",
+      "kind": "official-doc",
+      "scope": "原厂全球 Standard 每百万 token 的美元价格。区域推理、优先级和批处理分别定价。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.mistral.ai/inference/pricing",
+      "contentSha256": "2981906e30295b1d9fcf85a0501a12aad263f096583f7d154639dd5917d827f3"
+    },
+    {
+      "id": "large4-effort-20261226",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-10-29-mistral-large-4-reasoning-effort-update.md",
+      "kind": "official-announcement",
+      "scope": "Large 4 的 2026-10-29 变更。最低 low，默认 high，发送 none 会返回 HTTP 400。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.mistral.ai/resources/release-notes/2026-10-29-mistral-large-4-reasoning-effort-update.md",
+      "contentSha256": "3cb1f05d176fcf96b57d9ef8d076a9efac9e35a20baf9fcb8da363fefc3e0f6d"
+    },
+    {
+      "id": "mistral-think-20261226",
+      "url": "https://docs.mistral.ai/inference/conversations/reasoning.md",
+      "kind": "official-doc",
+      "scope": "Large 4 推理档位及流中思考内容块的结构。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.mistral.ai/inference/conversations/reasoning.md",
+      "contentSha256": "12ad7f21139d5429a883c1a7e4496993e44519b295d4e8e24d6702507637166e"
+    },
+    {
+      "id": "mistral-models-20261226",
+      "url": "https://docs.mistral.ai/models",
+      "kind": "official-doc",
+      "scope": "原厂退役日历。Codestral 25.08 的 codestral-latest 将于 2026-12-31 退役，Medium 3.5 将于 2027-04-30 退役。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.mistral.ai/models",
+      "contentSha256": "2a7418777f5ecde4379d74cb970ec04b3c6357dfd44fc4e61f48fb7c5ed76724"
     }
   ]
 }

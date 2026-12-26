@@ -22,6 +22,30 @@
 
 状态 `partial` 仅表示列出的字段已核实；不能推断整条配置、价格、账号权限或真实模型调用都已验收。`pending` 没有已核字段；`historical` 只作历史兼容参考。路由 tier/priority、产品标签和默认选择属于本仓策略，不伪装成官网数据。
 
+## 2026-12-26 增量核查
+
+2026-12-26 访问 docs.x.ai 后跳转到 docs.grok.com，以下链接均读取到正文。三款现有文本模型的提示词达到 200000 token 时整次请求按长上下文价计费。未做收费调用。
+
+### xai-release-20261226
+
+[官方文档](https://docs.x.ai/developers/release-notes.md) → [最终地址](https://docs.grok.com/developers/release-notes.md)。xAI 公告确认 grok-build-0.1 于 2026-11-19 停止 API 服务。
+
+### xai-grok420-20261226
+
+[官方文档](https://docs.x.ai/developers/models/grok-4.20-0309-reasoning.md) → [最终地址](https://docs.grok.com/developers/models/grok-4.20-0309-reasoning.md)。Grok 4.20 0309 Reasoning 精确 ID、1000000 token 上下文、模态、计价和别名。
+
+### xai-grok43-20261226
+
+[官方文档](https://docs.x.ai/developers/models/grok-4.3.md) → [最终地址](https://docs.grok.com/developers/models/grok-4.3.md)。Grok 4.3 原厂型号页的 Markdown 版本，含上下文、阶梯价及推理档位。
+
+### xai-grok43-html-20261226
+
+[官方文档](https://docs.x.ai/developers/models/grok-4.3) → [最终地址](https://docs.grok.com/developers/models/grok-4.3)。同一型号的网页版本，Capabilities 仍只列 none、low、medium 和 high。与 Markdown 档位表的差异仍待确认。
+
+### xai-grok47-20261226
+
+[官方文档](https://docs.x.ai/developers/models/grok-4.7.md) → [最终地址](https://docs.grok.com/developers/models/grok-4.7.md)。Grok 4.7 原厂模型 ID、窗口、推理档位及标准和长上下文费率。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -48,6 +72,56 @@
       "checkedAt": "2026-10-03",
       "contentSha256": "bd44aac101032c9eb9cc2896d86c19f2f3233301ac86a32c2efa0249239bbf32",
       "resolvedUrl": "https://docs.x.ai/developers/models/grok-4.3"
+    },
+    {
+      "id": "xai-release-20261226",
+      "url": "https://docs.x.ai/developers/release-notes.md",
+      "kind": "official-doc",
+      "scope": "xAI 公告确认 grok-build-0.1 于 2026-11-19 停止 API 服务。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "3e1730795ae8258dc44cfc6d189abd0456e980e37d64db9ada79ff9674d1a221",
+      "resolvedUrl": "https://docs.grok.com/developers/release-notes.md"
+    },
+    {
+      "id": "xai-grok420-20261226",
+      "url": "https://docs.x.ai/developers/models/grok-4.20-0309-reasoning.md",
+      "kind": "official-doc",
+      "scope": "Grok 4.20 0309 Reasoning 精确 ID、1000000 token 上下文、模态、计价和别名。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "99057608aeb1a4e6ace5d87bf6c4b27b3bff4af5248babad475500da31fdc2e3",
+      "resolvedUrl": "https://docs.grok.com/developers/models/grok-4.20-0309-reasoning.md"
+    },
+    {
+      "id": "xai-grok43-20261226",
+      "url": "https://docs.x.ai/developers/models/grok-4.3.md",
+      "kind": "official-doc",
+      "scope": "Grok 4.3 原厂型号页的 Markdown 版本，含上下文、阶梯价及推理档位。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "9bcd456b37a6fa5bb1b1fed6acd53a2d8128e8f1b60d3eea76f44e3badc4ebc2",
+      "resolvedUrl": "https://docs.grok.com/developers/models/grok-4.3.md"
+    },
+    {
+      "id": "xai-grok43-html-20261226",
+      "url": "https://docs.x.ai/developers/models/grok-4.3",
+      "kind": "official-doc",
+      "scope": "同一型号的网页版本，Capabilities 仍只列 none、low、medium 和 high。与 Markdown 档位表的差异仍待确认。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "b7c5f7fb784c7fe5a2373ec8c0c5b411ac22ae063521f624ec591fa3ad172e48",
+      "resolvedUrl": "https://docs.grok.com/developers/models/grok-4.3"
+    },
+    {
+      "id": "xai-grok47-20261226",
+      "url": "https://docs.x.ai/developers/models/grok-4.7.md",
+      "kind": "official-doc",
+      "scope": "Grok 4.7 原厂模型 ID、窗口、推理档位及标准和长上下文费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "d2da2a7c85d8f163c0276d3e1f0939347a2f59e12c93f16b921e3d9ac682978c",
+      "resolvedUrl": "https://docs.grok.com/developers/models/grok-4.7.md"
     }
   ]
 }

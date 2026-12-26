@@ -2,13 +2,22 @@
 
 [总索引](../../README.md) · [官网证据与边界](SOURCES.md) · [数据闭环核查](AUDIT.md)
 
-本目录包含 37 个单模型文件、1 个单接入面文件。各记录的核验日期与状态分别保留。
+本目录包含 45 个单模型文件、1 个单接入面文件。各记录的核验日期与状态分别保留。
 
 ## 接入面
 
 - [compute/providers/openrouter.json](access/providers--openrouter.md)
 
 ## 模型
+
+- [`moonshotai/kimi-k3.2-flash`](models/moonshotai--kimi-k3.2-flash.md)
+- [`tencent/hy4.1-flash`](models/tencent--hy4.1-flash.md)
+- [`anthropic/claude-opus-5.6`](models/anthropic--claude-opus-5.6.md)
+- [`anthropic/claude-sonnet-5.6`](models/anthropic--claude-sonnet-5.6.md)
+- [`google/gemini-helium`](models/google--gemini-helium.md)
+- [`mistralai/mistral-5-flash`](models/mistralai--mistral-5-flash.md)
+- [`mistralai/mistral-5-nano`](models/mistralai--mistral-5-nano.md)
+- [`deepseek/deepseek-v4.1-flash-1214`](models/deepseek--deepseek-v4.1-flash-1214.md)
 
 - [`openai/gpt-6.3-astra`](models/openai--gpt-6.3-astra.md)
 - [`minimax/minimax-m4`](models/minimax--minimax-m4.md)

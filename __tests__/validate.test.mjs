@@ -105,7 +105,7 @@ describe('真实数据全量校验', () => {
         if (spec.routing) routed.push(spec)
       }
     }
-    assert.equal(routed.length, 81)
+    assert.equal(routed.length, 89)
     assert.equal(routed.every((spec) => spec.routing.reasoning.supportedModes.includes(spec.routing.reasoning.defaultMode)), true)
     assert.equal(routed.every((spec) => Array.isArray(spec.spec.capabilities)), true)
   })
@@ -235,10 +235,10 @@ describe('真实数据全量校验', () => {
     )
   })
 
-  it('DeepSeek V4 Pro/Flash 应与官方的 1M/384K reasoning profile 一致', () => {
+  it('DeepSeek V4 Pro 和 V4.1 Flash 应与官方的 1M/384K reasoning profile 一致', () => {
     const provider = JSON.parse(readFileSync(join(ROOT, 'compute', 'providers', 'deepseek.json'), 'utf8'))
     const specFile = JSON.parse(readFileSync(join(ROOT, 'compute', 'model-specs', 'deepseek.json'), 'utf8'))
-    const modelIds = ['deepseek-v4-pro', 'deepseek-v4-flash']
+    const modelIds = ['deepseek-v4-pro', 'deepseek-flash']
 
     for (const modelId of modelIds) {
       const model = provider.models.find((item) => item.modelName === modelId)
@@ -268,20 +268,17 @@ describe('真实数据全量校验', () => {
     }
   })
 
-  it('DeepSeek V4 Flash Vision Exp 应提供独立的视觉规格', () => {
+  it('DeepSeek V4 Flash 旧名称转发后，历史视觉规格仍应独立', () => {
     const provider = JSON.parse(readFileSync(join(ROOT, 'compute', 'providers', 'deepseek.json'), 'utf8'))
     const specFile = JSON.parse(readFileSync(join(ROOT, 'compute', 'model-specs', 'deepseek.json'), 'utf8'))
     const modelId = 'deepseek-v4-flash-vision-exp'
-    const model = provider.models.find((item) => item.modelName === modelId)
 
     assert.ok(provider.services.includes('vision'))
-    assert.ok(model, `provider 缺少 ${modelId}`)
-    assert.equal(model.contextWindow, 1000000)
-    assert.equal(model.maxOutputTokens, 384000)
-    assert.ok(model.capabilities.includes('vision'))
-    assert.ok(model.serviceType.includes('vision'))
-    assert.equal(model.extra.supportsThinking, true)
-    assert.equal(model.extra.thinkingDefault, true)
+    for (const id of [modelId, 'deepseek-v4-flash']) {
+      assert.ok(provider.tombstones.includes(id))
+      assert.equal(provider.models.some(model => model.modelName === id), false)
+    }
+    assert.ok(provider.models.find(model => model.modelName === 'deepseek-flash').capabilities.includes('vision'))
 
     const specs = specFile.specs.filter((item) => item.id === modelId)
     assert.equal(specs.length, 1, `model-specs 中 ${modelId} 应且仅应有一条规格`)
@@ -487,10 +484,10 @@ describe('真实数据全量校验', () => {
       assert.equal(modelSpec.spec.serviceType.includes('vision'), false)
     }
 
-    const pro = provider.models.find((item) => item.modelName === 'mimo-v2.5-pro')
-    assert.ok(pro, 'provider 缺少 mimo-v2.5-pro')
-    assert.equal(pro.capabilities.includes('vision'), false)
-    assert.equal(pro.serviceType.includes('vision'), false)
+    for (const id of ['mimo-v2.5', 'mimo-v2.5-pro']) {
+      assert.equal(provider.models.some(item => item.modelName === id), false)
+      assert.ok(provider.tombstones.includes(id))
+    }
   })
 
   it('MiMo-X 内测模型应声明 1M 上下文与图片识别能力', () => {
@@ -547,9 +544,10 @@ describe('真实数据全量校验', () => {
       assert.equal(modelSpec.routing?.tier ?? null, tier)
     }
 
-    const previous = provider.models.find((item) => item.modelName === 'mimo-v2.5-pro')
-    assert.ok(previous, '尚未到官方下线日，应保留 mimo-v2.5-pro')
-    assert.equal(previous.maxOutputTokens, 131072)
+    for (const id of ['mimo-v2.5-tts', 'mimo-v2.5-asr', 'mimo-v2.5-tts-voiceclone', 'mimo-v2.5-tts-voicedesign']) {
+      assert.ok(provider.models.some(item => item.modelName === id))
+      assert.equal(provider.tombstones.includes(id), false)
+    }
   })
 
   it('Token Plan 应使用 Qwen3.8 正式版 ID 并淘汰 Preview 预置', () => {
@@ -588,7 +586,7 @@ describe('真实数据全量校验', () => {
       ['anthropic', 'anthropic', 'claude-opus-5-5', 1000000, 128000, 4, 20, 'medium'],
       ['google', 'google', 'gemini-3.8-flash', 1048576, 65536, 0.75, 3.75, null],
       ['google', 'google', 'gemini-3.7-flash', 1048576, 65536, 0.75, 3.75, null],
-      ['google', 'google', 'gemini-3.5-flash-lite', 1048576, 65536, 0.3, 2.5, null],
+      ['google', 'google', 'gemini-3.5-flash-lite', 1048576, 65536, 0.3, 2.5, 'minimal'],
       ['dashscope', 'qwen', 'qwen3.8-max', 1000000, 131072, 12, 36, null],
       ['dashscope', 'qwen', 'qwen3.8-flash', 1000000, 131072, 0.8, 2.7, null],
       ['xai', 'xai', 'grok-4.7', 500000, undefined, 2, 6, 'high'],
@@ -797,8 +795,8 @@ describe('真实数据全量校验', () => {
     // docs.z.ai/devpack/latest-model）写明 /api/anthropic 以 thinking.type 与 output_config.effort 控制强度，
     // thinking.type=enabled 一律按默认 max 处理，budget_tokens 不是控制项；不声明 adaptive，客户端发出的
     // 档位在上游全部变成 max，且 max 档无法发出（desirecore 档位协商回退到 max 后在本机拒绝）。
-    const adaptiveGeneration = /^claude-(?:fable|mythos)(?:$|-)|^claude-(?:opus|sonnet)-(?:[5-9]|[1-9]\d)(?:$|-)|^claude-haiku-5-5(?:$|-)|^claude-opus-4-[78](?:$|-)|^minimax-(?:m3-1-flash(?:-preview)?|m4)$|^glm-5-(?:3(?:-flashx?)?|4)$/
-    const thinkingOnlyGeneration = /^claude-(?:fable|mythos)(?:$|-)|^claude-opus-5-5(?:$|-)/
+    const adaptiveGeneration = /^claude-(?:fable|mythos)(?:$|-)|^claude-(?:opus|sonnet)-(?:[5-9]|[1-9]\d)(?:$|-)|^claude-haiku-5-5(?:$|-)|^claude-opus-4-[78](?:$|-)|^minimax-(?:m3-1-flash(?:-preview)?|m4(?:-highspeed)?|internal-model)$|^glm-5-(?:3(?:-flashx?)?|4)$/
+    const thinkingOnlyGeneration = /^claude-(?:fable|mythos)(?:$|-)|^claude-opus-5-5(?:$|-)|^claude-(?:opus|sonnet)-5-6(?:$|-)/
     // 与客户端匹配器同口径：小写、去 vendor 前缀、统一分隔符
     const normalizeId = (id) => id.toLowerCase().trim().split('/').at(-1).replace(/[._:\s]+/g, '-')
     const specsDir = join(ROOT, 'compute', 'model-specs')
@@ -807,7 +805,7 @@ describe('真实数据全量校验', () => {
 
     it('规格按代际声明 adaptiveThinking，并标记始终开启思考的模型', () => {
       const adaptiveSpecIds = allSpecs.map((item) => item.id).filter((id) => adaptiveGeneration.test(normalizeId(id)))
-      for (const id of ['claude-fable-5-1', 'claude-opus-5-5', 'claude-opus-5', 'claude-opus-4-8', 'claude-opus-4-7', 'claude-sonnet-5', 'claude-haiku-5-5', 'MiniMax-M3.1-Flash', 'MiniMax-M4', 'glm-5.4']) {
+      for (const id of ['claude-fable-5-1', 'claude-opus-5-5', 'claude-opus-5', 'claude-opus-4-8', 'claude-opus-4-7', 'claude-sonnet-5', 'claude-haiku-5-5', 'MiniMax-M3.1-Flash', 'MiniMax-M4', 'MiniMax-M4-Highspeed', 'MiniMax-Internal-Model', 'glm-5.4']) {
         assert.ok(adaptiveSpecIds.includes(id), `model-specs 缺少 ${id}`)
       }
       for (const modelSpec of allSpecs) {
@@ -881,7 +879,7 @@ describe('真实数据全量校验', () => {
     // 只做单向断言（已知拒绝的代际必须声明），新代际按官方文档补声明即可，不维护反向代际表。
     // 订阅（claude-oauth）请求由 Claude CLI 自建，客户端 compat 层对这两类参数显式 fail closed，不依赖声明。
     const samplingRemoved = /^claude-(?:fable|mythos)-|^claude-(?:opus|sonnet)-5(?:$|-)|^claude-opus-4-[78](?:$|-)/
-    const forcedToolChoiceRemoved = /^claude-(?:fable|mythos)-5-1(?:$|-)|^claude-(?:opus|sonnet)-5-5(?:$|-)/
+    const forcedToolChoiceRemoved = /^claude-(?:fable|mythos)-5-1(?:$|-)|^claude-(?:opus|sonnet)-5-[56](?:$|-)/
 
     const specFile = JSON.parse(readFileSync(join(ROOT, 'compute', 'model-specs', 'anthropic.json'), 'utf8'))
     for (const id of ['claude-fable-5-1', 'claude-opus-5-5', 'claude-opus-5', 'claude-opus-4-8', 'claude-opus-4-7', 'claude-sonnet-5']) {
@@ -1085,12 +1083,12 @@ describe('真实数据全量校验', () => {
       [2.1, 8.4],
     )
     assert.deepEqual(
-      [model('MiniMax-M2.7').inputPrice, model('MiniMax-M2.7').outputPrice],
-      [2.1, 8.4],
+      [model('MiniMax-M4').inputPrice, model('MiniMax-M4').outputPrice],
+      [5, 20],
     )
     assert.deepEqual(
-      [model('MiniMax-M2.7-highspeed').inputPrice, model('MiniMax-M2.7-highspeed').outputPrice],
-      [4.2, 16.8],
+      [model('MiniMax-M4-Highspeed').inputPrice, model('MiniMax-M4-Highspeed').outputPrice],
+      [10, 40],
     )
     assert.equal(model('image-01').extra.pricePerImage, 0.025)
     assert.equal(model('speech-2.8-hd').extra.pricePerMillionCharacters, 350)

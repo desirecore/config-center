@@ -3,12 +3,18 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`deepseek-v4-pro`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 核验日期：2026-10-03；该日只迁移旧记录，最新核验范围见下文。
 
 ## 适用接入面
 
 - [compute/providers/deepseek.json](../access/providers--deepseek.md)
 - [compute/model-specs/deepseek.json](../access/model-specs--deepseek.md)
+
+## 2026-12-26 增量核查
+
+原厂直连当前版本 DeepSeek-V4-Pro-0813 仅支持文本输入。空闲和高峰输入、输出及缓存命中价分别为 4.5/13.5/0.15 与 9/27/0.30 元每百万 token，替换原来的 3.132/6.264/0.0261 费率。
+
+基础价格采用空闲时段。北京时间周一至周五 09:00–12:00 和 14:00–18:00 为高峰，周末与中国法定节假日全天空闲。1M 和 384K 延续十进制保守换算。Chat Completions 默认 high，可用 thinking.type 关闭思考。思考模式忽略温度，top_p 处理依型号而异，已有采样值不代表上游始终采用。工具回放和实际计费待验。
 
 ## 字段级来源记录
 
@@ -18,17 +24,16 @@
 
 [查看配置](../../../../../compute/providers/deepseek.json) · [接入面说明](../access/providers--deepseek.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
-
 <!-- source-details: {"config":"compute/providers/deepseek.json","id":"deepseek-v4-pro"} -->
 ```json
 {
-  "contextWindow": 1000000,
-  "maxOutputTokens": 384000,
   "serviceType": [
     "chat",
     "reasoning"
   ],
+  "description": "DeepSeek-V4-Pro-0813，文本推理，1M 上下文，最大输出 384K，并发上限 500",
+  "contextWindow": 1000000,
+  "maxOutputTokens": 384000,
   "capabilities": [
     "chat",
     "code",
@@ -39,19 +44,45 @@
     "tool_use",
     "math"
   ],
+  "inputPrice": 4.5,
+  "outputPrice": 13.5,
   "defaultTemperature": 1,
   "defaultTopP": 1,
-  "inputPrice": 3.132,
-  "outputPrice": 6.264,
-  "extra.reasoning": {
-    "supportedEfforts": [
-      "low",
-      "high",
-      "max"
+  "extra": {
+    "cacheHitPrice": 0.15,
+    "concurrencyLimit": 500,
+    "supportsThinking": true,
+    "thinkingDefault": true,
+    "features": {
+      "jsonOutput": true,
+      "toolCalls": true,
+      "chatPrefixCompletion": "beta",
+      "fimCompletion": "non-thinking-only"
+    },
+    "reasoning": {
+      "supportedEfforts": [
+        "low",
+        "high",
+        "max"
+      ],
+      "defaultEffort": "high"
+    },
+    "pricingTiers": [
+      {
+        "condition": "idle",
+        "inputPrice": 4.5,
+        "outputPrice": 13.5,
+        "cacheHitPrice": 0.15
+      },
+      {
+        "condition": "peak",
+        "inputPrice": 9,
+        "outputPrice": 27,
+        "cacheHitPrice": 0.3
+      }
     ],
-    "defaultEffort": "high"
-  },
-  "extra.cacheHitPrice": 0.0261
+    "pricingNotes": "人民币每百万 token，基础价取空闲时段。北京时间周一至周五 09:00–12:00、14:00–18:00 为高峰，周末及中国法定节假日全天按空闲价。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -60,7 +91,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-v4-pro` | 1000000 / 384000 | CNY：3.132 / 6.264 | `contextWindow`→[deepseek-pricing](../SOURCES.md#deepseek-pricing), `extra.cacheHitPrice`→[deepseek-pricing](../SOURCES.md#deepseek-pricing), `extra.reasoning.defaultEffort`→[deepseek-thinking](../SOURCES.md#deepseek-thinking), `extra.reasoning.supportedEfforts`→[deepseek-thinking](../SOURCES.md#deepseek-thinking), `inputPrice`→[deepseek-pricing](../SOURCES.md#deepseek-pricing), `maxOutputTokens`→[deepseek-pricing](../SOURCES.md#deepseek-pricing), `modelName`→[deepseek-pricing](../SOURCES.md#deepseek-pricing), `outputPrice`→[deepseek-pricing](../SOURCES.md#deepseek-pricing) | [deepseek-pricing](../SOURCES.md#deepseek-pricing), [deepseek-thinking](../SOURCES.md#deepseek-thinking) | partial | `fedc0385f9c8a16b31b6b46b09c1239eecfc5abf4270967ea388c1747100a6f2` |
+| `deepseek-v4-pro` | 1000000 / 384000 | CNY：4.5 / 13.5 | `modelName`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`contextWindow`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`maxOutputTokens`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`inputPrice`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`outputPrice`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`extra.cacheHitPrice`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`extra.pricingTiers`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`extra.concurrencyLimit`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`extra.features.toolCalls`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`extra.features.jsonOutput`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`extra.reasoning.defaultEffort`→[deepseek-cn-thinking-20261226](../SOURCES.md#deepseek-cn-thinking-20261226)、`extra.reasoning.supportedEfforts`→[deepseek-cn-thinking-20261226](../SOURCES.md#deepseek-cn-thinking-20261226) | [deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、[deepseek-cn-thinking-20261226](../SOURCES.md#deepseek-cn-thinking-20261226) | partial | `cc63d43fbdcb703ad3ea90eba64d1e6be2f1fe15254544949f8e600dc596c631` |
 
 ### compute/model-specs/deepseek.json
 
@@ -124,7 +155,7 @@
 {
   "formatVersion": 1,
   "supplier": "deepseek",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

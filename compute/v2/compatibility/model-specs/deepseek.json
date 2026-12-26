@@ -349,6 +349,57 @@
           "defaultMode": "high"
         }
       }
+    },
+    {
+      "displayName": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek-v4.1-flash-1214",
+      "match": {
+        "exact": [
+          "deepseek-v4.1-flash-1214",
+          "deepseek/deepseek-v4.1-flash-1214"
+        ]
+      },
+      "id": "deepseek-v4.1-flash-1214",
+      "spec": {
+        "contextWindow": 1000000,
+        "maxOutputTokens": 384000,
+        "capabilities": [
+          "chat",
+          "code",
+          "reasoning",
+          "deep_thinking",
+          "vision",
+          "multilingual",
+          "tool_use"
+        ],
+        "serviceType": [
+          "chat",
+          "reasoning",
+          "vision"
+        ],
+        "supportsReasoning": true,
+        "extra": {
+          "supportsThinking": true,
+          "thinkingDefault": true
+        },
+        "description": "DeepSeek V4.1 Flash 2026-12-14 快照，支持图像理解与工具调用",
+        "releasedAt": "2026-12-14"
+      },
+      "routing": {
+        "tier": "lightweight",
+        "routingPriority": 35,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "high",
+            "max"
+          ],
+          "defaultMode": "high"
+        }
+      }
     }
   ]
 }

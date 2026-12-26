@@ -2,7 +2,7 @@
 
 [总索引](../../README.md) · [官网证据与边界](SOURCES.md) · [数据闭环核查](AUDIT.md)
 
-本目录包含 14 个单模型文件、3 个单接入面文件。核验日期与状态来自迁移前记录。
+本目录包含 20 个单模型文件、3 个单接入面文件。核验日期与状态来自迁移前记录。
 
 ## 接入面
 
@@ -12,6 +12,8 @@
 
 ## 模型
 
+- [`kimi-k3.2-flash`](models/kimi-k3.2-flash.md)
+- [`k3.2-flash`](models/k3.2-flash.md)
 - [`k3.1-pro`](models/k3.1-pro.md)
 
 - [`k3.1-pro-highspeed`](models/k3.1-pro-highspeed.md)

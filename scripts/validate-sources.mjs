@@ -25,7 +25,7 @@ export const OFFICIAL_HOSTS = {
   ollama: ['ollama.com', 'docs.ollama.com'],
   google: ['ai.google.dev', 'aistudio.google.com', 'cloud.google.com'],
   mistral: ['docs.mistral.ai', 'mistral.ai'],
-  xai: ['docs.x.ai', 'x.ai'],
+  xai: ['docs.x.ai', 'x.ai', 'docs.grok.com'],
   cohere: ['docs.cohere.com', 'cohere.com'],
   typesafe: ['docs.typesafe.ai', 'api.typesafe.ai'],
   kling: ['kling.ai', 'app.klingai.com', 'ir.kuaishou.com'],

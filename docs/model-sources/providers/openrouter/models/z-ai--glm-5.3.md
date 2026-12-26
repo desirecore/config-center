@@ -9,6 +9,10 @@
 
 - [compute/providers/openrouter.json](../access/providers--openrouter.md)
 
+## 2026-12-26 更新
+
+OpenRouter 2026-12-26 挂牌价，美元/百万 token。缓存读 0 仅适用于公开目录所列的 Cloudflare 报价，其他端点另计。本次只复核标识和费用，既有窗口与能力按各自证据保留。
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -22,19 +26,22 @@
 <!-- source-details: {"config":"compute/providers/openrouter.json","id":"z-ai/glm-5.3"} -->
 ```json
 {
-  "contextWindow": 1048576,
-  "maxOutputTokens": 131072,
   "serviceType": [
     "chat"
   ],
+  "contextWindow": 1048576,
   "capabilities": [
     "chat",
     "tool_use",
     "reasoning"
   ],
-  "inputPrice": 1.4,
-  "outputPrice": 4.4,
-  "extra.pricingNotes": "USD per 1M tokens; OpenRouter access-specific pricing."
+  "inputPrice": 0.45,
+  "outputPrice": 2,
+  "extra": {
+    "cachedInputPrice": 0,
+    "pricingNotes": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。缓存读 0 仅适用于公开目录所列的 Cloudflare 报价，其他端点另计。"
+  },
+  "maxOutputTokens": 131072
 }
 ```
 <!-- source-details:end -->
@@ -43,7 +50,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `z-ai/glm-5.3` | 1048576 / 131072 | USD：1.4 / 4.4 | `contextWindow`→[openrouter-api](../SOURCES.md#openrouter-api), `inputPrice`→[openrouter-api](../SOURCES.md#openrouter-api), `maxOutputTokens`→[openrouter-api](../SOURCES.md#openrouter-api), `modelName`→[openrouter-api](../SOURCES.md#openrouter-api), `outputPrice`→[openrouter-api](../SOURCES.md#openrouter-api) | [openrouter-api](../SOURCES.md#openrouter-api) | partial | `c22cb9071ec3d17853a56fce91fb9db617072749d860c73ad78d2f7818ebc30d` |
+| `z-ai/glm-5.3` | 1048576 / 131072 | USD：0.45 / 2 | `contextWindow`→[openrouter-api](../SOURCES.md#openrouter-api)、`inputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`maxOutputTokens`→[openrouter-api](../SOURCES.md#openrouter-api)、`modelName`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`outputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.cachedInputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226) | [openrouter-api](../SOURCES.md#openrouter-api)、[or-models-20261226](../SOURCES.md#or-models-20261226)、[or-z-ai-glm-5-3-20261226](../SOURCES.md#or-z-ai-glm-5-3-20261226) | partial | `cc51d23c69acaa0970c87daec38c60f46557b3b69687e605ef05a5f38ae6dcf8` |
 
 ## 下次更新核查
 
@@ -58,7 +65,7 @@
 {
   "formatVersion": 1,
   "supplier": "openrouter",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

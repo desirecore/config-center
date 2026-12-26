@@ -3,11 +3,15 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`deepseek-v4-flash-vision-exp`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 核验日期：2026-10-03；该日只迁移旧记录，最新核验范围见下文。
+
+## 2026-12-26 接入变更
+
+原厂已下线旧模型，原名称转发到 `deepseek-flash`（目前为 V4.1-Flash-1214），按新 Flash 分时价格结算。移除直连预置并记入 tombstones，保留共享规格供其他平台解析。[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)
 
 ## 适用接入面
 
-- [compute/providers/deepseek.json](../access/providers--deepseek.md)
+- [compute/providers/deepseek.json（历史）](../access/providers--deepseek.md)
 - [compute/model-specs/deepseek.json](../access/model-specs--deepseek.md)
 
 ## 字段级来源记录
@@ -18,9 +22,8 @@
 
 [查看配置](../../../../../compute/providers/deepseek.json) · [接入面说明](../access/providers--deepseek.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+以下为已移除预置的历史参数和核验记录。
 
-<!-- source-details: {"config":"compute/providers/deepseek.json","id":"deepseek-v4-flash-vision-exp"} -->
 ```json
 {
   "contextWindow": 1000000,
@@ -55,9 +58,7 @@
   "extra.cacheHitPrice": 0.02016
 }
 ```
-<!-- source-details:end -->
 
-<!-- source-config: compute/providers/deepseek.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -126,7 +127,7 @@
 {
   "formatVersion": 1,
   "supplier": "deepseek",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

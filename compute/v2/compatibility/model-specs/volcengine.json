@@ -11,7 +11,8 @@
       },
       "id": "doubao-seed-evolving",
       "spec": {
-        "contextWindow": 1000000,
+        "contextWindow": 1048576,
+        "maxOutputTokens": 262144,
         "capabilities": [
           "chat",
           "reasoning",
@@ -19,14 +20,16 @@
           "vision",
           "tool_use",
           "agent",
-          "long_context"
+          "long_context",
+          "video_understanding",
+          "audio_understanding"
         ],
         "serviceType": [
           "chat",
           "reasoning"
         ],
         "supportsReasoning": true,
-        "description": "Seed 系列持续迭代模型，通过固定 ID 获取最新版本，2026-09-09 更新"
+        "description": "Seed 系列滚动模型，2026-12-16 起支持音频输入，可理解图像、视频和音频"
       }
     },
     {
@@ -801,6 +804,102 @@
             "xhigh"
           ],
           "defaultMode": "medium"
+        }
+      }
+    },
+    {
+      "displayName": "豆包 Seed 2.2 Turbo",
+      "family": "doubao-seed-2-2-turbo-261215",
+      "match": {
+        "exact": [
+          "doubao-seed-2-2-turbo-261215"
+        ]
+      },
+      "id": "doubao-seed-2-2-turbo-261215",
+      "spec": {
+        "contextWindow": 1048576,
+        "maxOutputTokens": 262144,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "tool_use",
+          "agent",
+          "long_context",
+          "video_understanding",
+          "audio_understanding"
+        ],
+        "serviceType": [
+          "chat",
+          "reasoning",
+          "vision"
+        ],
+        "supportsReasoning": true,
+        "description": "豆包 Seed 2.2 Turbo，火山方舟多模态推理与工具调用模型，支持图像、视频和音频输入"
+      },
+      "routing": {
+        "tier": "balanced",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "off",
+            "low",
+            "high",
+            "max"
+          ],
+          "defaultMode": "high"
+        }
+      }
+    },
+    {
+      "displayName": "Coze 2.2 Turbo",
+      "family": "coze-2-2-turbo-261215",
+      "match": {
+        "exact": [
+          "coze-2-2-turbo-261215"
+        ]
+      },
+      "id": "coze-2-2-turbo-261215",
+      "spec": {
+        "contextWindow": 1048576,
+        "maxOutputTokens": 262144,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "tool_use",
+          "agent",
+          "long_context",
+          "video_understanding",
+          "audio_understanding"
+        ],
+        "serviceType": [
+          "chat",
+          "reasoning",
+          "vision"
+        ],
+        "supportsReasoning": true,
+        "description": "Coze 2.2 Turbo，火山方舟多模态推理与工具调用模型，支持图像、视频和音频输入"
+      },
+      "routing": {
+        "tier": "balanced",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "off",
+            "low",
+            "high",
+            "max"
+          ],
+          "defaultMode": "high"
         }
       }
     }

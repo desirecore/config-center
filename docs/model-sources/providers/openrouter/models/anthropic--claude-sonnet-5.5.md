@@ -9,6 +9,10 @@
 
 - [compute/providers/openrouter.json](../access/providers--openrouter.md)
 
+## 2026-12-26 更新
+
+OpenRouter 2026-12-26 挂牌价，美元/百万 token。缓存写入按 5 分钟计，1 小时为 4。本次只复核标识和费用，既有窗口与能力按各自证据保留。
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -22,11 +26,10 @@
 <!-- source-details: {"config":"compute/providers/openrouter.json","id":"anthropic/claude-sonnet-5.5"} -->
 ```json
 {
-  "contextWindow": 1000000,
-  "maxOutputTokens": 128000,
   "serviceType": [
     "chat"
   ],
+  "contextWindow": 1000000,
   "capabilities": [
     "chat",
     "vision",
@@ -35,7 +38,12 @@
   ],
   "inputPrice": 2,
   "outputPrice": 10,
-  "extra.pricingNotes": "USD per 1M tokens; OpenRouter access-specific pricing."
+  "extra": {
+    "cachedInputPrice": 0.1,
+    "cacheWritePrice": 2.5,
+    "pricingNotes": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。缓存写入按 5 分钟计，1 小时为 4。"
+  },
+  "maxOutputTokens": 128000
 }
 ```
 <!-- source-details:end -->
@@ -44,7 +52,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `anthropic/claude-sonnet-5.5` | 1000000 / 128000 | USD：2 / 10 | `contextWindow`→[openrouter-api](../SOURCES.md#openrouter-api), `inputPrice`→[openrouter-api](../SOURCES.md#openrouter-api), `maxOutputTokens`→[openrouter-api](../SOURCES.md#openrouter-api), `modelName`→[openrouter-api](../SOURCES.md#openrouter-api), `outputPrice`→[openrouter-api](../SOURCES.md#openrouter-api) | [openrouter-api](../SOURCES.md#openrouter-api) | partial | `0f87a0008e8b5bade79b7f768e57be0352c4e24566c8c5ddacbce5924efee397` |
+| `anthropic/claude-sonnet-5.5` | 1000000 / 128000 | USD：2 / 10 | `contextWindow`→[openrouter-api](../SOURCES.md#openrouter-api)、`inputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`maxOutputTokens`→[openrouter-api](../SOURCES.md#openrouter-api)、`modelName`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`outputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.cachedInputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.cacheWritePrice`→[or-models-20261226](../SOURCES.md#or-models-20261226) | [openrouter-api](../SOURCES.md#openrouter-api)、[or-models-20261226](../SOURCES.md#or-models-20261226) | partial | `34bd23c4c5fa0ed6489848665497cf477d01f3328fed5f9d1301b0f72bee1a04` |
 
 ## 下次更新核查
 
@@ -59,7 +67,7 @@
 {
   "formatVersion": 1,
   "supplier": "openrouter",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

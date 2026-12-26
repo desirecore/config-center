@@ -281,6 +281,30 @@ Work/Codex 独立记录：Sol 默认上下文 500000，Astra 默认 272000；官
 - 读取日期：2026-12-12，状态：`fetched`，最终地址：https://developers.openai.com/api/docs/deprecations.md。
 - 适用范围：OpenAI API 六个基础 ID 与六个日期快照的 2026-12-11 停服表。
 
+## 2026-12-26 增量核查
+
+下列官方文档均于 2026-12-26 读取到正文。订阅预置的调整不改变 API 模型状态。[OpenAI 模型发布说明](https://help.openai.com/en/articles/9624314-model-release-notes) 的 12 月 23 日条目进一步说明，GPT-5.6 Luna 仍可用，Daybreak Blue 保留两款的既有权限，UAE 推理驻留工作区暂时保留 Terra。未测试付费账号。
+
+### codex-20261226
+
+[官方文档](https://learn.chatgpt.com/docs/models.md)。ChatGPT 登录的 Codex 自 12 月 23 日起为符合条件的对话自动切换 GPT-5.6 Sol、Terra，分别迁往 GPT-6.2 Sol 和 GPT-6.1 Terra。
+
+### openai-api-20261226
+
+[官方文档](https://developers.openai.com/api/docs/changelog.md)。OpenAI API 于 12 月 18 日发布 GPT-Live-1.2，12 月 21 日发布需单独审批的 GPT-6.2 Cyber。
+
+### openai-cyber62
+
+[官方文档](https://developers.openai.com/api/docs/models/gpt-6.2-cyber.md)。GPT-6.2 Cyber 的文本输入输出、上下文、独立输入限制、权限条件、Responses 接口与两档美元费率。
+
+### openai-live12
+
+[官方文档](https://developers.openai.com/api/docs/models/gpt-live-1.2.md)。GPT-Live-1.2 的视频、音频与文本输入，音频及文本输出，Live 会话端点及每分钟费用。
+
+### openai-deprecations-20261226
+
+[官方文档](https://developers.openai.com/api/docs/deprecations.md)。API 已停服表与未来计划分列。tts-1、tts-1-hd 的 2027-01-06 及 GPT-4.1、GPT-4o 系列的 2027-01-14 仍是未来日期，本轮保留。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -716,6 +740,56 @@ Work/Codex 独立记录：Sol 默认上下文 500000，Astra 默认 272000；官
       "retrieval": "fetched",
       "checkedAt": "2026-12-12",
       "contentSha256": "bd6a30aac0a8baed79aaeebe4d941fc73c938455a6a3008614e1de47fd322541",
+      "resolvedUrl": "https://developers.openai.com/api/docs/deprecations.md"
+    },
+    {
+      "id": "codex-20261226",
+      "url": "https://learn.chatgpt.com/docs/models.md",
+      "kind": "official-doc",
+      "scope": "ChatGPT 登录的 Codex 自 12 月 23 日起为符合条件的对话自动切换 GPT-5.6 Sol、Terra，分别迁往 GPT-6.2 Sol 和 GPT-6.1 Terra。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "56d3b7ae1dac1e8545cc143a48ccb1422c38939953afd160f6adec44e0e81aab",
+      "resolvedUrl": "https://learn.chatgpt.com/docs/models.md"
+    },
+    {
+      "id": "openai-api-20261226",
+      "url": "https://developers.openai.com/api/docs/changelog.md",
+      "kind": "official-doc",
+      "scope": "OpenAI API 于 12 月 18 日发布 GPT-Live-1.2，12 月 21 日发布需单独审批的 GPT-6.2 Cyber。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "5762a5c37a4f7bded701db606318d7e7c09b123712aeb728a3c5a265e3747af3",
+      "resolvedUrl": "https://developers.openai.com/api/docs/changelog.md"
+    },
+    {
+      "id": "openai-cyber62",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.2-cyber.md",
+      "kind": "official-doc",
+      "scope": "GPT-6.2 Cyber 的文本输入输出、上下文、独立输入限制、权限条件、Responses 接口与两档美元费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "5685b4b1a1671160d56354cfbae9afd0fb05e4baa12dd7b19fcf499685c7ab1c",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-6.2-cyber.md"
+    },
+    {
+      "id": "openai-live12",
+      "url": "https://developers.openai.com/api/docs/models/gpt-live-1.2.md",
+      "kind": "official-doc",
+      "scope": "GPT-Live-1.2 的视频、音频与文本输入，音频及文本输出，Live 会话端点及每分钟费用。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "5e97c7865cbabc05abfdb27eac595db243a73bcb771b7c37b083e9478f826de0",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-live-1.2.md"
+    },
+    {
+      "id": "openai-deprecations-20261226",
+      "url": "https://developers.openai.com/api/docs/deprecations.md",
+      "kind": "official-doc",
+      "scope": "API 已停服表与未来计划分列。tts-1、tts-1-hd 的 2027-01-06 及 GPT-4.1、GPT-4o 系列的 2027-01-14 仍是未来日期，本轮保留。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "d9477b42ab042273cd0858d244334b8bbff9ad12f014c39b851a16bd45346573",
       "resolvedUrl": "https://developers.openai.com/api/docs/deprecations.md"
     }
   ]

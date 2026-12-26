@@ -46,6 +46,24 @@
 
 状态 `partial` 仅表示列出的字段已核实；不能推断整条配置、价格、账号权限或真实模型调用都已验收。`pending` 没有已核字段；`historical` 只作历史兼容参考。路由 tier/priority、产品标签和默认选择属于本仓策略，不伪装成官网数据。
 
+## 2026-12-26 增量核查
+
+### volcengine-turbo-20261226
+
+[官网原文](https://docs.volcengine.com/docs/ark/coze-seed-2-2-turbo?lang=zh)（`fetched`）。方舟 Coze 和 Seed 2.2 Turbo 详情正文列明两个完整日期 ID、模态、工具、窗口、最大输入、思考预算和 Chat API 的推理与采样控制。
+
+### volcengine-news-20261226
+
+[官网原文](https://docs.volcengine.com/docs/ark/latest-model?lang=zh)（`fetched`）。Seed Evolving 型号详情正文列出 2026-12-16 音频升级、最大输入输出、思考档位及加密原文回传建议。
+
+### volcengine-price-20261226
+
+[官网原文](https://docs.volcengine.com/docs/ark/model-pricing?lang=zh)（`fetched`）。方舟大语言模型在线推理（常规）表，0–1024K 区间，人民币每百万 token。区分音频、非音频、缓存命中及每小时的缓存存储，排除低优和批量费率。
+
+### volcengine-list-20261226
+
+[官网原文](https://docs.volcengine.com/docs/ark/model-list?lang=zh)（`shell`）。通用模型列表正文缺少动态参数表。本轮证据来自上述三个可读取型号与定价页。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -121,6 +139,46 @@
       "retrieval": "fetched",
       "checkedAt": "2026-10-05",
       "contentSha256": "5092413aad51eb2271bef9dfff5e756bd0d28e492efb0569a5311300a43616ba",
+      "resolvedUrl": "https://docs.volcengine.com/docs/ark/model-list?lang=zh"
+    },
+    {
+      "id": "volcengine-turbo-20261226",
+      "url": "https://docs.volcengine.com/docs/ark/coze-seed-2-2-turbo?lang=zh",
+      "kind": "official-doc",
+      "scope": "方舟 Coze 和 Seed 2.2 Turbo 详情正文列明两个完整日期 ID、模态、工具、窗口、最大输入、思考预算和 Chat API 的推理与采样控制。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "17d20ab9c21f511da988c09b8def69f462ca7e80de284d08abcc2c6e7b4dd7da",
+      "resolvedUrl": "https://docs.volcengine.com/docs/ark/coze-seed-2-2-turbo?lang=zh"
+    },
+    {
+      "id": "volcengine-news-20261226",
+      "url": "https://docs.volcengine.com/docs/ark/latest-model?lang=zh",
+      "kind": "official-doc",
+      "scope": "Seed Evolving 型号详情正文列出 2026-12-16 音频升级、最大输入输出、思考档位及加密原文回传建议。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "11cf56382000d798068558ea35b4f5e1330b160fd7bf34ba8e2d3309c075888a",
+      "resolvedUrl": "https://docs.volcengine.com/docs/ark/latest-model?lang=zh"
+    },
+    {
+      "id": "volcengine-price-20261226",
+      "url": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh",
+      "kind": "official-doc",
+      "scope": "方舟大语言模型在线推理（常规）表，0–1024K 区间，人民币每百万 token。区分音频、非音频、缓存命中及每小时的缓存存储，排除低优和批量费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "8f62b38662c4edc7af21cf264d7b00cd65d1ab8ea344190de2493ce1070de4d9",
+      "resolvedUrl": "https://docs.volcengine.com/docs/ark/model-pricing?lang=zh"
+    },
+    {
+      "id": "volcengine-list-20261226",
+      "url": "https://docs.volcengine.com/docs/ark/model-list?lang=zh",
+      "kind": "official-doc",
+      "scope": "通用模型列表正文缺少动态参数表。本轮证据来自上述三个可读取型号与定价页。",
+      "retrieval": "shell",
+      "checkedAt": "2026-12-26",
+      "contentSha256": null,
       "resolvedUrl": "https://docs.volcengine.com/docs/ark/model-list?lang=zh"
     }
   ]

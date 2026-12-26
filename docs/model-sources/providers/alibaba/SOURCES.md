@@ -156,6 +156,20 @@ Qwen3.7 Max 官网给出 1000000 上下文、131072 最大输出和北京 12/36 
 - 读取日期：2026-12-12，状态：`fetched`，最终地址：https://help.aliyun.com/zh/model-studio/token-plan-product-updates。
 - 适用范围：百炼 Token Plan 产品更新记录，2026-11-25 10:00（UTC+8）结束预览、旧 ID 转发与正式计价。
 
+## 2026-12-26 增量核查
+
+### qwen-terms-20261226
+
+[官网原文](https://help.aliyun.com/zh/model-studio/token-plan-product-updates)（`fetched`）。百炼 Token Plan 个人版及团队版上线记录。12 月 4 日增加 GLM-5.4，12 月 15 日增加 DeepSeek-V4.1-Flash-1214，12 月 17 日增加 Qwen4-35B-A3B。
+
+### qwen-plan-20261226
+
+[官网原文](https://help.aliyun.com/zh/model-studio/token-plan-personal-overview)（`fetched`）。北京个人版订阅权益表分别列出三款模型的精确 ID、推理、视觉理解和文本生成。个人版权益按 Credits 抵扣，DeepSeek 另有限时空闲折扣。
+
+### qwen-ds-20261226
+
+[官网原文](https://help.aliyun.com/zh/model-studio/deepseek-v4-1-flash-1214)（`unreadable`）。尝试查找 DeepSeek 1214 规格的入口返回 404 错误正文，不用作参数依据。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -412,6 +426,36 @@ Qwen3.7 Max 官网给出 1000000 上下文、131072 最大输出和北京 12/36 
       "checkedAt": "2026-12-12",
       "contentSha256": "a4fdce6538085b57c71b078085b100df70edf082401ddc4ff6add28d9f30b386",
       "resolvedUrl": "https://help.aliyun.com/zh/model-studio/token-plan-product-updates"
+    },
+    {
+      "id": "qwen-terms-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-product-updates",
+      "kind": "official-doc",
+      "scope": "百炼 Token Plan 个人版及团队版上线记录。12 月 4 日增加 GLM-5.4，12 月 15 日增加 DeepSeek-V4.1-Flash-1214，12 月 17 日增加 Qwen4-35B-A3B。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "2bf15405a6df9db1fab6d4110fc5e5dcb78f9ed7a377f4da3c5b6adb138dc87d",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/token-plan-product-updates"
+    },
+    {
+      "id": "qwen-plan-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
+      "kind": "official-doc",
+      "scope": "北京个人版订阅权益表分别列出三款模型的精确 ID、推理、视觉理解和文本生成。个人版权益按 Credits 抵扣，DeepSeek 另有限时空闲折扣。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "81827f713f0db2fb99b074834048103e3b71948e1ce0e1b2c0bc03236164bf6a",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview"
+    },
+    {
+      "id": "qwen-ds-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/deepseek-v4-1-flash-1214",
+      "kind": "official-doc",
+      "scope": "尝试查找 DeepSeek 1214 规格的入口返回 404 错误正文，不用作参数依据。",
+      "retrieval": "unreadable",
+      "checkedAt": "2026-12-26",
+      "contentSha256": null,
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/deepseek-v4-1-flash-1214"
     }
   ]
 }

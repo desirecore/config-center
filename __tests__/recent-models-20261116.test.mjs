@@ -24,7 +24,7 @@ const effective = (file, id) => {
 test('新增条目不改变仅指定供应商时首个对话模型的兜底选择', () => {
   for (const [file, expected] of [
     ['compute/providers/dashscope.json', 'qwen3.8-omni-flash'],
-    ['compute/providers/google.json', 'gemini-4-argon'],
+    ['compute/providers/google.json', 'gemini-4-carbon'],
     ['compute/providers/openrouter.json', 'mistralai/mistral-large-4-0'],
     ['compute/coding-plans/dashscope-token-plan.json', 'deepseek-v4.1-flash'],
   ]) {
@@ -66,7 +66,7 @@ test('Qwen 正式版的模式上限与 API、套餐、聚合价格分开', () =>
   assert.equal(plan.outputPrice, undefined)
   assert.deepEqual(plan.extra.reasoning.supportedEfforts, ['none', 'high'])
   const hosted = providerModel('openrouter', 'qwen/qwen4-max')
-  assert.deepEqual([hosted.inputPrice, hosted.outputPrice, hosted.extra.cachedInputPrice], [1.5, 4.5, 0.075])
+  assert.deepEqual([hosted.inputPrice, hosted.outputPrice, hosted.extra.cachedInputPrice], [1.425, 4.275, 0.07125])
 })
 
 test('Preview 精确规格阻止旧客户端剥离后继承正式版合同', () => {
@@ -102,11 +102,12 @@ test('Gemini 原生单次输出、平台长输出及默认思考档位不串用'
 })
 
 test('未适配型号不写入原厂接入，媒体输入输出不冒充总窗口', () => {
-  for (const id of ['claude-fable-5-2', 'hy4-flash', 'gpt-image-2.6-flare', 'gpt-image-2.6-sunburst', 'gemini-omni-1.1-flash', 'gemini-omni-1.2-flash', 'gemini-nano-banana-2.1']) {
+  for (const id of ['claude-fable-5-2', 'gpt-image-2.6-flare', 'gpt-image-2.6-sunburst', 'gemini-omni-1.1-flash', 'gemini-omni-1.2-flash', 'gemini-nano-banana-2.1']) {
     const ref = findSpec(id).modelRef
     assert.equal(catalog.accesses.some(a => a.models.some(m => m.modelRef === ref)), false, id)
   }
   assert.equal(providerModel('tencent', 'hy4'), undefined)
+  assert.equal(providerModel('tencent', 'hy4-flash'), undefined)
   assert.equal(providerModel('zhipu', 'glm-5.3-flashx-legal'), undefined)
   for (const id of ['gemini-omni-1.1-flash', 'gemini-omni-1.2-flash', 'gemini-nano-banana-2.1']) {
     assert.equal(findSpec(id).facts.contextWindow, undefined)
@@ -114,17 +115,17 @@ test('未适配型号不写入原厂接入，媒体输入输出不冒充总窗�
   }
 })
 
-test('百度托管国际与免费 ID 保持平台局部合同，不继承国内规格', () => {
-  for (const id of ['baidu/ernie-5.5-flash-preview:free', 'baidu/ernie-light-dt-1.0-intl']) {
-    const result = effective('compute/providers/openrouter.json', id)
-    assert.equal(result.identity, null)
-    assert.equal(result.manualOnly, true)
-    assert.equal(result.eligibleForCall, true)
-    assert.equal(result.eligibleForAutoRouting, false)
-    assert.equal(result.facts.contextWindow, 1024000)
-  }
-  const free = providerModel('openrouter', 'baidu/ernie-5.5-flash-preview:free')
-  assert.deepEqual([free.inputPrice, free.outputPrice], [0, 0])
-  const paid = providerModel('openrouter', 'baidu/ernie-light-dt-1.0-intl')
+test('百度托管国际 ID 不继承国内规格，已撤下的免费预览不再参与选择', () => {
+  const id = 'baidu/ernie-light-dt-1.0-intl'
+  const result = effective('compute/providers/openrouter.json', id)
+  assert.equal(result.identity, null)
+  assert.equal(result.manualOnly, true)
+  assert.equal(result.eligibleForCall, true)
+  assert.equal(result.eligibleForAutoRouting, false)
+  assert.equal(result.facts.contextWindow, 1024000)
+  const free = 'baidu/ernie-5.5-flash-preview:free'
+  assert.equal(providerModel('openrouter', free), undefined)
+  assert.ok(read('compute/providers/openrouter.json').tombstones.includes(free))
+  const paid = providerModel('openrouter', id)
   assert.deepEqual([paid.inputPrice, paid.outputPrice, paid.extra.cachedInputPrice], [1.13, 3.94, 0.113])
 })

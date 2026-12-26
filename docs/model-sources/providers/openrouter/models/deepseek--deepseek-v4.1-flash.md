@@ -9,6 +9,10 @@
 
 - [compute/providers/openrouter.json](../access/providers--openrouter.md)
 
+## 2026-12-26 更新
+
+OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。本次只复核标识和费用，既有窗口与能力按各自证据保留。
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -22,20 +26,23 @@
 <!-- source-details: {"config":"compute/providers/openrouter.json","id":"deepseek/deepseek-v4.1-flash"} -->
 ```json
 {
-  "contextWindow": 1048576,
-  "maxOutputTokens": 943718,
   "serviceType": [
     "chat"
   ],
+  "contextWindow": 1048576,
   "capabilities": [
     "chat",
     "vision",
     "tool_use",
     "reasoning"
   ],
-  "inputPrice": 0.3,
-  "outputPrice": 1.2,
-  "extra.pricingNotes": "USD per 1M tokens; OpenRouter access-specific pricing."
+  "inputPrice": 0.05,
+  "outputPrice": 0.24,
+  "extra": {
+    "cachedInputPrice": 0.018,
+    "pricingNotes": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。"
+  },
+  "maxOutputTokens": 943718
 }
 ```
 <!-- source-details:end -->
@@ -44,7 +51,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek/deepseek-v4.1-flash` | 1048576 / 943718 | USD：0.3 / 1.2 | `contextWindow`→[openrouter-api](../SOURCES.md#openrouter-api), `inputPrice`→[openrouter-api](../SOURCES.md#openrouter-api), `maxOutputTokens`→[openrouter-api](../SOURCES.md#openrouter-api), `modelName`→[openrouter-api](../SOURCES.md#openrouter-api), `outputPrice`→[openrouter-api](../SOURCES.md#openrouter-api) | [openrouter-api](../SOURCES.md#openrouter-api) | partial | `5277c7958a94564f43f5262a9621b0e4bd278ad4d920d0503d0c35c43d71af6b` |
+| `deepseek/deepseek-v4.1-flash` | 1048576 / 943718 | USD：0.05 / 0.24 | `contextWindow`→[openrouter-api](../SOURCES.md#openrouter-api)、`inputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`maxOutputTokens`→[openrouter-api](../SOURCES.md#openrouter-api)、`modelName`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`outputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.cachedInputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226) | [openrouter-api](../SOURCES.md#openrouter-api)、[or-models-20261226](../SOURCES.md#or-models-20261226) | partial | `bf13b5bc8893f009f98d73cd978b283fd2ad0fc254d5f8f12399ced93e26ba49` |
 
 ## 下次更新核查
 
@@ -59,7 +66,7 @@
 {
   "formatVersion": 1,
   "supplier": "openrouter",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

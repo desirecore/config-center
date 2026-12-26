@@ -17,6 +17,8 @@
 
 ## 关联模型
 
+- [`MiniMax-M4-Highspeed`](../models/minimax-m4-highspeed.md)
+- [`MiniMax-Internal-Model`](../models/minimax-internal-model.md)
 - [`MiniMax-M4`](../models/minimax-m4.md)
 
 - [`MiniMax-M3.1-Flash`](../models/minimax-m3.1-flash.md)

@@ -21,8 +21,8 @@ test('Kimi domestic token prices remain distinct from write TTL and subscription
 })
 test('Xiaomi normal API prices do not use batch rates or ASR duration as token prices', () => {
   const provider = read('compute/providers/xiaomi.json')
-  const old = provider.models.find(item => item.modelName === 'mimo-v2.5-pro')
-  assert.deepEqual([old.inputPrice, old.outputPrice, old.extra.cachedInputPrice], [3, 6, 0.025])
+  const pro = provider.models.find(item => item.modelName === 'mimo-v2.6-pro')
+  assert.deepEqual([pro.inputPrice, pro.outputPrice, pro.extra.cachedInputPrice], [3, 6, 0.025])
   const asr = provider.models.find(item => item.modelName === 'mimo-v2.5-asr')
   assert.equal(asr.inputPrice, undefined)
   assert.equal(asr.outputPrice, undefined)
@@ -38,11 +38,20 @@ test('Baidu Coding Plan does not inherit native ERNIE vision or obsolete quota m
 })
 test('JavaScript shell pages cannot silently become verified Volcengine parameters', () => {
   const directory = join(root, 'docs/model-sources/providers/volcengine/models')
+  const verifiedModels = new Set(['doubao-seed-evolving', 'coze-2-2-turbo-261215', 'doubao-seed-2-2-turbo-261215'])
   for (const file of readdirSync(directory)) {
     const page = parseSourcePage(readFileSync(join(directory, file), 'utf8'))
     for (const record of page.records) {
-      assert.equal(record.status, 'pending')
-      assert.deepEqual(record.fieldSources, [])
+      if (verifiedModels.has(record.id)) {
+        assert.equal(record.status, 'partial')
+        assert.ok(record.fieldSources.length > 0)
+        for (const field of record.fieldSources) {
+          assert.match(field.source, /^volcengine-(?:turbo|news|price)-20261226$/)
+        }
+      } else {
+        assert.equal(record.status, 'pending')
+        assert.deepEqual(record.fieldSources, [])
+      }
     }
   }
 })
@@ -127,7 +136,8 @@ test('MiniMax GA replaces the retired preview without mixing the native and host
   const native = read('compute/providers/minimax.json').models.find(item => item.modelName === 'MiniMax-M3.1-Flash')
   const hosted = read('compute/providers/openrouter.json').models.find(item => item.modelName === 'minimax/minimax-m3.1-flash')
   assert.deepEqual([native.inputPrice, native.outputPrice, native.extra.cacheReadPrice], [1, 4, 0.1])
-  assert.deepEqual([hosted.inputPrice, hosted.outputPrice, hosted.extra.cachedInputPrice], [0.15, 0.6, 0.015])
+  assert.deepEqual([hosted.inputPrice, hosted.outputPrice, hosted.extra.cachedInputPrice], [0.075, 0.3, 0.0075])
+  assert.match(hosted.extra.pricingNotes, /UTC 15:00.*01:00.*0\.15\/0\.6\/0\.015/)
   assert.equal(effective('compute/providers/openrouter.json', hosted.modelName).facts.contextWindow, 1048576)
   assert.equal(effective('compute/providers/openrouter.json', hosted.modelName).request.adaptiveThinking, undefined)
 })
@@ -154,7 +164,7 @@ test('Kimi API and Code retain distinct request IDs, defaults, tier caps and unk
   }
 })
 test('Gemini synchronous access cannot claim long decode while the hosted output contract remains independent', () => {
-  const native = effective('compute/providers/google.json', 'gemini-4-argon')
+  const native = effective('compute/providers/google.json', 'gemini-4-carbon')
   assert.equal(native.apiFormat, 'google-generative-ai')
   assert.equal(native.facts.contextWindow, 1048576)
   assert.equal(native.facts.maxOutputTokens, 32768)
@@ -163,15 +173,18 @@ test('Gemini synchronous access cannot claim long decode while the hosted output
   assert.equal(hosted.facts.maxOutputTokens, 943718)
   assert.deepEqual(hosted.pendingOverrides, [])
   assert.equal(catalog.specs.find(item => item.modelRef === 'google:gemini-4-argon').facts.maxOutputTokens, 65536)
-  const row = read('compute/providers/google.json').models.find(item => item.modelName === 'gemini-4-argon')
+  const row = read('compute/providers/google.json').models.find(item => item.modelName === 'gemini-4-carbon')
   assert.match(row.extra.pricingNotes, /2026-12-01/)
-  assert.match(row.extra.pricingNotes, /2026-12-15/)
+  const argon = catalog.specs.find(item => item.modelRef === 'google:gemini-4-argon')
+  assert.equal(argon.metadata.recordedFacts.googleApiRedirect.date, '2026-12-15')
 })
 test('Mistral original unknown budgets stay unknown rather than inheriting the gateway limits', () => {
   const native = effective('compute/providers/mistral.json', 'mistral-large-4')
   assert.equal(native.facts.contextWindow, undefined)
   assert.equal(native.facts.maxOutputTokens, undefined)
-  assert.deepEqual(native.request.reasoning.supportedEfforts, ['none'])
+  assert.deepEqual(native.request.reasoning.supportedEfforts, ['low', 'medium', 'high'])
+  assert.equal(native.request.reasoning.defaultEffort, 'high')
+  assert.equal(native.facts.constraints.thinkingOnly, true)
   const hosted = effective('compute/providers/openrouter.json', 'mistralai/mistral-large-4-0')
   assert.equal(hosted.facts.contextWindow, 1048576)
   assert.equal(hosted.facts.maxOutputTokens, 262144)

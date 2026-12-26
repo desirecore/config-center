@@ -114,6 +114,42 @@
         "vision"
       ],
       "source": "preset"
+    },
+    {
+      "modelName": "k3.2-flash",
+      "displayName": "Kimi K3.2 Flash",
+      "serviceType": [
+        "reasoning"
+      ],
+      "description": "Kimi Code K3.2 Flash，Plus 或旧版 Andante 及以上，最多 1048576 上下文，默认 high，输出上限未公布",
+      "contextWindow": 1048576,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "code",
+        "vision",
+        "tool_use",
+        "long_context",
+        "video_understanding"
+      ],
+      "extra": {
+        "thinking": {
+          "default": "enabled",
+          "disableSupported": false,
+          "preserveReasoningContent": true
+        },
+        "reasoning": {
+          "supportedEfforts": [
+            "low",
+            "high",
+            "max"
+          ],
+          "defaultEffort": "high"
+        },
+        "thinkingOnly": true,
+        "samplingParametersDeprecated": true
+      },
+      "source": "preset"
     }
   ]
 }

@@ -111,6 +111,38 @@ Fable 5.2 的 1M/128K 仍是官网简写，沿本仓十进制记录为 1000000/1
 - 读取日期：2026-11-16；状态：`fetched`；最终地址：https://platform.claude.com/docs/en/build-with-claude/effort.md。
 - 适用范围：Claude API Fable 5.2；low/medium/high/xhigh/max五档及默认high；不证明订阅权限。
 
+## 2026-12-26 增量核查
+
+2026-12-26 读取到下列官方正文。两款 5.6 在原厂侧仅登记共享规格，完整对话回放、历史压缩和账号权限待验。标准 API 按量费率仅用于原厂接入。
+
+### claude-opus56
+
+[官方文档](https://platform.claude.com/docs/en/models/opus-5-6/overview.md)。Claude Opus 5.6 原厂 ID、发布日期、状态、输入输出、上下文、始终开启的自适应思考及数据保留条件。
+
+### claude-opus56-guide
+
+[官方文档](https://platform.claude.com/docs/en/models/opus-5-6/migration-guide.md)。Claude Opus 5.6 回放校验、思考、采样和强制工具选择的迁移限制。
+
+### claude-sonnet56
+
+[官方文档](https://platform.claude.com/docs/en/models/sonnet-5-6/overview.md)。Claude Sonnet 5.6 原厂 ID、发布日期、状态、输入输出、上下文及始终开启的自适应思考。
+
+### claude-sonnet56-guide
+
+[官方文档](https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide.md)。Claude Sonnet 5.6 历史前缀校验、采样与强制工具选择限制。
+
+### claude-effort-20261226
+
+[官方文档](https://platform.claude.com/docs/en/build-with-claude/effort.md)。两款 5.6 均支持 low、medium、high、xhigh 和 max，默认 medium。
+
+### claude-pricing-20261226
+
+[官方文档](https://platform.claude.com/docs/en/about-claude/pricing.md)。Claude API 标准费率及缓存费率。Sonnet 5.5、5.6 的缓存读均为 0.10 美元/百万 token。
+
+### claude-code-model-20261226
+
+[官方文档](https://code.claude.com/docs/en/model-config.md)。Claude Code 对 5.6 的版本建议和组织限制，不能据此保证本客户端订阅调用。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -287,6 +319,76 @@ Fable 5.2 的 1M/128K 仍是官网简写，沿本仓十进制记录为 1000000/1
       "checkedAt": "2026-11-16",
       "contentSha256": "ed97da9bd61afde31998c4f3e5885c620c6992b8e39fd10d01f1d81baf7efd9b",
       "resolvedUrl": "https://platform.claude.com/docs/en/build-with-claude/effort.md"
+    },
+    {
+      "id": "claude-opus56",
+      "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview.md",
+      "kind": "official-doc",
+      "scope": "Claude Opus 5.6 原厂 ID、发布日期、状态、输入输出、上下文、始终开启的自适应思考及数据保留条件。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "76acdbbd91bc87ec704cdba392267d2806073eed8c437a8fade1d7b2d773bfec",
+      "resolvedUrl": "https://platform.claude.com/docs/en/models/opus-5-6/overview.md"
+    },
+    {
+      "id": "claude-opus56-guide",
+      "url": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide.md",
+      "kind": "official-doc",
+      "scope": "Claude Opus 5.6 回放校验、思考、采样和强制工具选择的迁移限制。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "2dd70e220fdeaf52a6c800e8e0e6e5590f81140e81c7c0a577429e950c626818",
+      "resolvedUrl": "https://platform.claude.com/docs/en/models/opus-5-6/migration-guide.md"
+    },
+    {
+      "id": "claude-sonnet56",
+      "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview.md",
+      "kind": "official-doc",
+      "scope": "Claude Sonnet 5.6 原厂 ID、发布日期、状态、输入输出、上下文及始终开启的自适应思考。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "5a1f37fe6344862cdd1f6f95e363fe399aa0cacedbfcdcad0fd9164c56841995",
+      "resolvedUrl": "https://platform.claude.com/docs/en/models/sonnet-5-6/overview.md"
+    },
+    {
+      "id": "claude-sonnet56-guide",
+      "url": "https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide.md",
+      "kind": "official-doc",
+      "scope": "Claude Sonnet 5.6 历史前缀校验、采样与强制工具选择限制。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "ace4ef6666f98f1c0e001fc962505e2b252dacc7c59e320bc75216cc5109898d",
+      "resolvedUrl": "https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide.md"
+    },
+    {
+      "id": "claude-effort-20261226",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/effort.md",
+      "kind": "official-doc",
+      "scope": "两款 5.6 均支持 low、medium、high、xhigh 和 max，默认 medium。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "e26fd27126cd8d93f82949d991bc7ff6ae5a84983332cc127affe37e43a9dc09",
+      "resolvedUrl": "https://platform.claude.com/docs/en/build-with-claude/effort.md"
+    },
+    {
+      "id": "claude-pricing-20261226",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing.md",
+      "kind": "official-doc",
+      "scope": "Claude API 标准费率及缓存费率。Sonnet 5.5、5.6 的缓存读均为 0.10 美元/百万 token。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "04f664dbf11c8bcafb8317f951666f3b4d736c542b754cb82b47c92933d7d5c2",
+      "resolvedUrl": "https://platform.claude.com/docs/en/about-claude/pricing.md"
+    },
+    {
+      "id": "claude-code-model-20261226",
+      "url": "https://code.claude.com/docs/en/model-config.md",
+      "kind": "official-doc",
+      "scope": "Claude Code 对 5.6 的版本建议和组织限制，不能据此保证本客户端订阅调用。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "98edd75bbee36199df565ef3368bd9ff7a6fff6c1e658252e2d61026a74ee6c3",
+      "resolvedUrl": "https://code.claude.com/docs/en/model-config.md"
     }
   ]
 }

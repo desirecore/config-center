@@ -2,7 +2,7 @@
 
 [总索引](../../README.md) · [官网证据与边界](SOURCES.md) · [数据闭环核查](AUDIT.md)
 
-本目录包含 57 个单模型文件、4 个单接入面文件。各记录的核验日期与状态分别保留。
+本目录包含 59 个单模型文件、4 个单接入面文件。各记录的核验日期与状态分别保留。
 
 ## 接入面
 
@@ -13,6 +13,8 @@
 
 ## 模型
 
+- [`gpt-6.2-cyber`](models/gpt-6.2-cyber.md)
+- [`gpt-live-1.2`](models/gpt-live-1.2.md)
 - [`gpt-6.3-astra`](models/gpt-6.3-astra.md)
 
 - [`gpt-6.2-astra`](models/gpt-6.2-astra.md)

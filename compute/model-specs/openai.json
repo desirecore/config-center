@@ -1637,6 +1637,54 @@
           "defaultMode": "auto"
         }
       }
+    },
+    {
+      "displayName": "GPT-6.2 Cyber",
+      "family": "gpt-6.2-cyber",
+      "match": {
+        "exact": [
+          "gpt-6.2-cyber",
+          "openai/gpt-6.2-cyber"
+        ]
+      },
+      "id": "gpt-6.2-cyber",
+      "spec": {
+        "contextWindow": 1050000,
+        "maxOutputTokens": 128000,
+        "capabilities": [
+          "reasoning",
+          "structured_output",
+          "long_context"
+        ],
+        "serviceType": [
+          "reasoning"
+        ],
+        "supportsReasoning": true,
+        "description": "GPT-6.2 Cyber，面向获批组织的文本推理模型，需专属访问权限",
+        "releasedAt": "2026-12-21"
+      }
+    },
+    {
+      "displayName": "GPT-Live-1.2",
+      "family": "gpt-live-1.2",
+      "match": {
+        "exact": [
+          "gpt-live-1.2"
+        ]
+      },
+      "id": "gpt-live-1.2",
+      "spec": {
+        "capabilities": [
+          "omni",
+          "audio_understanding",
+          "video_understanding"
+        ],
+        "serviceType": [
+          "omni"
+        ],
+        "description": "GPT-Live-1.2，通过 Live API 支持实时双向语音、文本和视频输入",
+        "releasedAt": "2026-12-18"
+      }
     }
   ]
 }

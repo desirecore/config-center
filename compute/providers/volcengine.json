@@ -25,7 +25,13 @@
     {
       "modelName": "doubao-seed-evolving",
       "displayName": "Doubao Seed Evolving",
-      "contextWindow": 1000000,
+      "serviceType": [
+        "chat",
+        "reasoning"
+      ],
+      "description": "Seed 系列滚动模型，2026-12-16 起支持音频输入，可理解图像、视频和音频",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 262144,
       "capabilities": [
         "chat",
         "reasoning",
@@ -33,13 +39,31 @@
         "vision",
         "tool_use",
         "agent",
-        "long_context"
+        "long_context",
+        "video_understanding",
+        "audio_understanding"
       ],
-      "serviceType": [
-        "chat",
-        "reasoning"
-      ],
-      "description": "Seed 系列持续迭代模型，通过固定 ID 获取最新版本，2026-09-09 更新"
+      "inputPrice": 3,
+      "outputPrice": 15,
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "none",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultEffort": "high"
+        },
+        "cacheHitPrice": 0.15,
+        "audioInputPrice": 45,
+        "audioCachedInputPrice": 2.25,
+        "cacheStoragePricePerMillionTokenHour": 0.017,
+        "pricingNotes": "火山方舟在线推理常规价，人民币每百万 token，缓存存储另按每百万 token 每小时计费。"
+      }
     },
     {
       "modelName": "doubao-seed-2.1-pro",
@@ -706,6 +730,90 @@
         ],
         "maxReferenceImages": 9,
         "asyncMode": true
+      }
+    },
+    {
+      "modelName": "doubao-seed-2-2-turbo-261215",
+      "displayName": "豆包 Seed 2.2 Turbo",
+      "serviceType": [
+        "chat",
+        "reasoning",
+        "vision"
+      ],
+      "description": "豆包 Seed 2.2 Turbo，火山方舟多模态推理与工具调用模型，支持图像、视频和音频输入",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 262144,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "code",
+        "vision",
+        "tool_use",
+        "agent",
+        "long_context",
+        "video_understanding",
+        "audio_understanding"
+      ],
+      "inputPrice": 3,
+      "outputPrice": 15,
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "defaultEffort": "high"
+        },
+        "samplingParametersDeprecated": true,
+        "cacheHitPrice": 0.15,
+        "audioInputPrice": 45,
+        "audioCachedInputPrice": 2.25,
+        "cacheStoragePricePerMillionTokenHour": 0.017,
+        "pricingNotes": "火山方舟在线推理常规价，人民币每百万 token，缓存存储另按每百万 token 每小时计费。"
+      }
+    },
+    {
+      "modelName": "coze-2-2-turbo-261215",
+      "displayName": "Coze 2.2 Turbo",
+      "serviceType": [
+        "chat",
+        "reasoning",
+        "vision"
+      ],
+      "description": "Coze 2.2 Turbo，火山方舟多模态推理与工具调用模型，支持图像、视频和音频输入",
+      "contextWindow": 1048576,
+      "maxOutputTokens": 262144,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "code",
+        "vision",
+        "tool_use",
+        "agent",
+        "long_context",
+        "video_understanding",
+        "audio_understanding"
+      ],
+      "inputPrice": 3,
+      "outputPrice": 15,
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "defaultEffort": "high"
+        },
+        "samplingParametersDeprecated": true,
+        "cacheHitPrice": 0.15,
+        "audioInputPrice": 45,
+        "audioCachedInputPrice": 2.25,
+        "cacheStoragePricePerMillionTokenHour": 0.017,
+        "pricingNotes": "火山方舟在线推理常规价，人民币每百万 token，缓存存储另按每百万 token 每小时计费。"
       }
     }
   ]

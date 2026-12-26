@@ -17,6 +17,11 @@
 
 ## 关联模型
 
+- [`gemini-helium`](../models/gemini-helium.md)
+- [`gemini-live-1`](../models/gemini-live-1.md)
+- [`gemini-live-duplex-1`](../models/gemini-live-duplex-1.md)
+- [`gemini-decision-2`](../models/gemini-decision-2.md)
+- [`lyria-4`](../models/lyria-4.md)
 - [`gemini-4-neon`](../models/gemini-4-neon.md)
 - [`gemini-nano-banana-3`](../models/gemini-nano-banana-3.md)
 - [`gemini-transcribe-1`](../models/gemini-transcribe-1.md)

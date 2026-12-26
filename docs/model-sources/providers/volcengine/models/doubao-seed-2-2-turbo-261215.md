@@ -1,0 +1,134 @@
+# doubao-seed-2-2-turbo-261215 模型来源与接入记录
+
+[供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
+
+核验日期 2026-12-26。仅核对表中所列字段，未使用付费账号实测。路由与默认选择由本仓配置决定。
+
+使用官网明列的完整日期 ID，未推断其他日期或短别名。Chat API 支持 low、high、max，默认 high，none 关闭思考。temperature 固定 1，top_p 固定 0.95，预置不发送采样默认值。支持结构化输出和函数调用。
+
+官网给出 1024K 上下文、1024K 最大输入、256K 最大思维链和 256K 最大输出。官网明确 256K 为 262144，默认输出同为 262144，回答和思维链共用额度。 窗口和最大输入按 1048576 登记，最大输出为 262144。
+
+火山方舟北京按量接口使用常规在线推理价，人民币每百万 token 非音频输入 3、缓存命中 0.15，音频输入 45、缓存命中 2.25，输出 15。缓存存储每百万 token 每小时 0.017 元。音视频输入转换、工具回放和实际账单待验。
+
+## 字段级来源记录
+
+### compute/model-specs/volcengine.json
+
+[查看配置](../../../../../compute/model-specs/volcengine.json) · [接入面说明](../access/model-specs--volcengine.md)
+
+<!-- source-details: {"config":"compute/model-specs/volcengine.json","id":"doubao-seed-2-2-turbo-261215"} -->
+```json
+{
+  "spec": {
+    "contextWindow": 1048576,
+    "maxOutputTokens": 262144,
+    "capabilities": [
+      "chat",
+      "reasoning",
+      "code",
+      "vision",
+      "tool_use",
+      "agent",
+      "long_context",
+      "video_understanding",
+      "audio_understanding"
+    ],
+    "serviceType": [
+      "chat",
+      "reasoning",
+      "vision"
+    ],
+    "supportsReasoning": true,
+    "description": "豆包 Seed 2.2 Turbo，火山方舟多模态推理与工具调用模型，支持图像、视频和音频输入"
+  },
+  "routing": {
+    "tier": "balanced",
+    "routingPriority": 50,
+    "eligibleForAgent": false,
+    "defaultReference": false,
+    "reasoning": {
+      "supportedModes": [
+        "auto",
+        "off",
+        "low",
+        "high",
+        "max"
+      ],
+      "defaultMode": "high"
+    }
+  }
+}
+```
+<!-- source-details:end -->
+
+<!-- source-config: compute/model-specs/volcengine.json -->
+
+| 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
+| --- | --- | --- | --- | --- | --- | --- |
+| `doubao-seed-2-2-turbo-261215` | 1048576 / 262144 | 非计价主数据 | `id`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`spec.contextWindow`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`spec.maxOutputTokens`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`spec.capabilities`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`spec.supportsReasoning`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226) | [volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226) | partial | `dbfaa94e2605fefa09a9d61b97f8c002206290f8dd40c53dbcd5317f920f6a61` |
+
+### compute/providers/volcengine.json
+
+[查看配置](../../../../../compute/providers/volcengine.json) · [接入面说明](../access/providers--volcengine.md)
+
+<!-- source-details: {"config":"compute/providers/volcengine.json","id":"doubao-seed-2-2-turbo-261215"} -->
+```json
+{
+  "serviceType": [
+    "chat",
+    "reasoning",
+    "vision"
+  ],
+  "description": "豆包 Seed 2.2 Turbo，火山方舟多模态推理与工具调用模型，支持图像、视频和音频输入",
+  "contextWindow": 1048576,
+  "maxOutputTokens": 262144,
+  "capabilities": [
+    "chat",
+    "reasoning",
+    "code",
+    "vision",
+    "tool_use",
+    "agent",
+    "long_context",
+    "video_understanding",
+    "audio_understanding"
+  ],
+  "inputPrice": 3,
+  "outputPrice": 15,
+  "extra": {
+    "reasoning": {
+      "supportedEfforts": [
+        "none",
+        "low",
+        "high",
+        "max"
+      ],
+      "defaultEffort": "high"
+    },
+    "samplingParametersDeprecated": true,
+    "cacheHitPrice": 0.15,
+    "audioInputPrice": 45,
+    "audioCachedInputPrice": 2.25,
+    "cacheStoragePricePerMillionTokenHour": 0.017,
+    "pricingNotes": "火山方舟在线推理常规价，人民币每百万 token，缓存存储另按每百万 token 每小时计费。"
+  }
+}
+```
+<!-- source-details:end -->
+
+<!-- source-config: compute/providers/volcengine.json -->
+
+| 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
+| --- | --- | --- | --- | --- | --- | --- |
+| `doubao-seed-2-2-turbo-261215` | 1048576 / 262144 | CNY：3 / 15 | `modelName`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`contextWindow`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`maxOutputTokens`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`capabilities`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`extra.reasoning.defaultEffort`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`extra.reasoning.supportedEfforts`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`extra.samplingParametersDeprecated`→[volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、`inputPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`outputPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.cacheHitPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.audioInputPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.audioCachedInputPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.cacheStoragePricePerMillionTokenHour`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226) | [volcengine-turbo-20261226](../SOURCES.md#volcengine-turbo-20261226)、[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226) | partial | `ac08e1d032d627460b8f0f39b20b9e9a24a38670895c6484d7d4124978e09623` |
+
+<!-- source-metadata:start -->
+```json
+{
+  "formatVersion": 1,
+  "supplier": "volcengine",
+  "checkedAt": "2026-12-26",
+  "sourceCatalog": "../SOURCES.md"
+}
+```
+<!-- source-metadata:end -->

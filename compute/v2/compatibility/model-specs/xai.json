@@ -132,9 +132,14 @@
     {
       "displayName": "Grok 4.20",
       "family": "grok-4",
+      "match": {
+        "exact": [
+          "grok-4.20-0309-reasoning"
+        ]
+      },
       "id": "grok-4.20-0309-reasoning",
       "spec": {
-        "contextWindow": 2000000,
+        "contextWindow": 1000000,
         "maxOutputTokens": 16384,
         "capabilities": [
           "chat",

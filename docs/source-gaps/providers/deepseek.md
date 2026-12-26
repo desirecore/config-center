@@ -20,24 +20,23 @@
 | [`deepseek-reasoner`](../../model-sources/providers/deepseek/models/deepseek-reasoner.md) | [`compute/model-specs/deepseek.json`](../../../compute/model-specs/deepseek.json) | `id`、`spec.contextWindow`、`spec.defaultTemperature`、`spec.maxOutputTokens`、`spec.supportsReasoning` | [deepseek-pricing](../../model-sources/providers/deepseek/SOURCES.md#deepseek-pricing)：fetched |
 | [`deepseek-v4-flash-0731`](../../model-sources/providers/deepseek/models/deepseek-v4-flash-0731.md) | [`compute/model-specs/deepseek.json`](../../../compute/model-specs/deepseek.json) | `id`、`spec.contextWindow`、`spec.defaultTemperature`、`spec.maxOutputTokens`、`spec.supportsReasoning` | [deepseek-pricing](../../model-sources/providers/deepseek/SOURCES.md#deepseek-pricing)：fetched |
 
-## 仅确认 ID，参数来源未登记（5 条）
+## 仅确认 ID，参数来源未登记（3 条）
 
 | 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
 | --- | --- | --- | --- |
-| [`deepseek-v4-flash-vision-exp`](../../model-sources/providers/deepseek/models/deepseek-v4-flash-vision-exp.md) | [`compute/providers/deepseek.json`](../../../compute/providers/deepseek.json) | `contextWindow`、`defaultTemperature`、`defaultTopP`、`extra.cacheHitPrice`、`extra.reasoning.defaultEffort`、`extra.reasoning.supportedEfforts`、`inputPrice`、`maxOutputTokens`、`outputPrice` | [deepseek-pricing](../../model-sources/providers/deepseek/SOURCES.md#deepseek-pricing)：fetched |
 | [`deepseek-v4-flash-vision-exp`](../../model-sources/providers/deepseek/models/deepseek-v4-flash-vision-exp.md) | [`compute/model-specs/deepseek.json`](../../../compute/model-specs/deepseek.json) | `spec.contextWindow`、`spec.defaultTemperature`、`spec.maxOutputTokens`、`spec.supportsReasoning` | [deepseek-pricing](../../model-sources/providers/deepseek/SOURCES.md#deepseek-pricing)：fetched |
-| [`deepseek-v4-flash`](../../model-sources/providers/deepseek/models/deepseek-v4-flash.md) | [`compute/providers/deepseek.json`](../../../compute/providers/deepseek.json) | `contextWindow`、`defaultTemperature`、`defaultTopP`、`extra.cacheHitPrice`、`extra.reasoning.defaultEffort`、`extra.reasoning.supportedEfforts`、`inputPrice`、`maxOutputTokens`、`outputPrice` | [deepseek-pricing](../../model-sources/providers/deepseek/SOURCES.md#deepseek-pricing)：fetched |
 | [`deepseek-v4-flash`](../../model-sources/providers/deepseek/models/deepseek-v4-flash.md) | [`compute/model-specs/deepseek.json`](../../../compute/model-specs/deepseek.json) | `spec.contextWindow`、`spec.defaultTemperature`、`spec.maxOutputTokens`、`spec.supportsReasoning` | [deepseek-pricing](../../model-sources/providers/deepseek/SOURCES.md#deepseek-pricing)：fetched |
 | [`deepseek-v4-pro-0813`](../../model-sources/providers/deepseek/models/deepseek-v4-pro-0813.md) | [`compute/model-specs/deepseek.json`](../../../compute/model-specs/deepseek.json) | `spec.contextWindow`、`spec.defaultTemperature`、`spec.maxOutputTokens`、`spec.supportsReasoning` | [deepseek-pricing](../../model-sources/providers/deepseek/SOURCES.md#deepseek-pricing)：fetched |
 
-## 已有部分参数证明，仍需区分未证明字段（4 条）
+## 已有部分参数证明，仍需区分未证明字段（5 条）
 
 | 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
 | --- | --- | --- | --- |
-| [`deepseek-flash`](../../model-sources/providers/deepseek/models/deepseek-flash.md) | [`compute/providers/deepseek.json`](../../../compute/providers/deepseek.json) | `defaultTemperature`、`defaultTopP`、`extra.pricingTiers` | [deepseek-pricing](../../model-sources/providers/deepseek/SOURCES.md#deepseek-pricing)：fetched；[deepseek-thinking](../../model-sources/providers/deepseek/SOURCES.md#deepseek-thinking)：fetched |
+| [`deepseek-flash`](../../model-sources/providers/deepseek/models/deepseek-flash.md) | [`compute/providers/deepseek.json`](../../../compute/providers/deepseek.json) | `defaultTemperature`、`defaultTopP` | [deepseek-price-20261226](../../model-sources/providers/deepseek/SOURCES.md#deepseek-price-20261226)：fetched；[deepseek-cn-thinking-20261226](../../model-sources/providers/deepseek/SOURCES.md#deepseek-cn-thinking-20261226)：fetched |
 | [`deepseek-flash`](../../model-sources/providers/deepseek/models/deepseek-flash.md) | [`compute/model-specs/deepseek.json`](../../../compute/model-specs/deepseek.json) | `spec.defaultTemperature`、`spec.supportsReasoning` | [deepseek-pricing](../../model-sources/providers/deepseek/SOURCES.md#deepseek-pricing)：fetched |
-| [`deepseek-v4-pro`](../../model-sources/providers/deepseek/models/deepseek-v4-pro.md) | [`compute/providers/deepseek.json`](../../../compute/providers/deepseek.json) | `defaultTemperature`、`defaultTopP` | [deepseek-pricing](../../model-sources/providers/deepseek/SOURCES.md#deepseek-pricing)：fetched；[deepseek-thinking](../../model-sources/providers/deepseek/SOURCES.md#deepseek-thinking)：fetched |
+| [`deepseek-v4-pro`](../../model-sources/providers/deepseek/models/deepseek-v4-pro.md) | [`compute/providers/deepseek.json`](../../../compute/providers/deepseek.json) | `defaultTemperature`、`defaultTopP` | [deepseek-price-20261226](../../model-sources/providers/deepseek/SOURCES.md#deepseek-price-20261226)：fetched；[deepseek-cn-thinking-20261226](../../model-sources/providers/deepseek/SOURCES.md#deepseek-cn-thinking-20261226)：fetched |
 | [`deepseek-v4-pro`](../../model-sources/providers/deepseek/models/deepseek-v4-pro.md) | [`compute/model-specs/deepseek.json`](../../../compute/model-specs/deepseek.json) | `spec.defaultTemperature`、`spec.supportsReasoning` | [deepseek-pricing](../../model-sources/providers/deepseek/SOURCES.md#deepseek-pricing)：fetched |
+| [`deepseek-v4.1-flash-1214`](../../model-sources/providers/deepseek/models/deepseek-v4.1-flash-1214.md) | [`compute/model-specs/deepseek.json`](../../../compute/model-specs/deepseek.json) | `id` | [deepseek-news-20261226](../../model-sources/providers/deepseek/SOURCES.md#deepseek-news-20261226)：fetched；[deepseek-price-20261226](../../model-sources/providers/deepseek/SOURCES.md#deepseek-price-20261226)：fetched |
 
 ## 历史身份/参数不证明当前可用性（0 条）
 

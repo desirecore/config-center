@@ -11,7 +11,11 @@
 
 本条为平台本地精确身份（access-local），没有原厂 ModelSpec，不通过别名或家族推断关联；百度官方新品公告可确认产品名称，尚未证明相同字符串是国内千帆请求 ID。
 
-## 字段级来源记录
+## 2026-12-26 移出预设
+
+[平台目录](../SOURCES.md#or-models-20261226) 未列出该 ID，[端点查询](../SOURCES.md#or-baidu-ernie-5-5-flash-preview-free-20261226) 返回 404。已写入 OpenRouter 的 tombstones。下表仅为历史记录，不能据此判断原厂可用性。
+
+## 历史字段级来源记录
 
 ### compute/providers/openrouter.json
 
@@ -19,7 +23,7 @@
 
 当前参数详情；路由和默认选择属于本仓策略：
 
-<!-- source-details: {"config":"compute/providers/openrouter.json","id":"baidu/ernie-5.5-flash-preview:free"} -->
+<!-- historical-source-details: {"config":"compute/providers/openrouter.json","id":"baidu/ernie-5.5-flash-preview:free"} -->
 ```json
 {
   "serviceType": [
@@ -48,9 +52,9 @@
   }
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/openrouter.json -->
+<!-- historical-source-config: compute/providers/openrouter.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |

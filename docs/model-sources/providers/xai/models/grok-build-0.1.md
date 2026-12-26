@@ -3,11 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`grok-build-0.1`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原记录日期 2026-10-03。2026-12-26 仅复核预置退役范围。
 
-## 适用接入面
+## 历史接入面
 
-- [compute/providers/xai.json](../access/providers--xai.md)
+- [原预置 compute/providers/xai.json](../access/providers--xai.md)
 
 ## 字段级来源记录
 
@@ -17,9 +17,11 @@
 
 [查看配置](../../../../../compute/providers/xai.json) · [接入面说明](../access/providers--xai.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+[官方公告](../SOURCES.md#xai-release-20261226) 确认 2026-11-19 停服。2026-12-26 移除直连预置并登记原 ID，原条目为接入面独有，未关联共享规格。
 
-<!-- source-details: {"config":"compute/providers/xai.json","id":"grok-build-0.1"} -->
+下方保留原预置参数、核验状态和指纹，供历史核查。
+
+<!-- historical-details: {"config":"compute/providers/xai.json","id":"grok-build-0.1"} -->
 ```json
 {
   "contextWindow": 256000,
@@ -40,9 +42,9 @@
   "extra.cachedInputPrice": 0.2
 }
 ```
-<!-- source-details:end -->
+<!-- historical-details:end -->
 
-<!-- source-config: compute/providers/xai.json -->
+<!-- historical-config: compute/providers/xai.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -61,7 +63,7 @@
 {
   "formatVersion": 1,
   "supplier": "xai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

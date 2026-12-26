@@ -11,6 +11,10 @@
 
 这条共享规格没有声明旧 Hunyuan API 或旧 Token Plan 端点可用。新 TokenHub 套餐列表与接入地址已读取，但未迁移现有整组 Provider。原厂价格和限时折扣只保存在来源目录，不能写入共享规格，也不套用为 OpenRouter 价格；OpenRouter 精确接入若列出，以平台记录独立核实。
 
+## 2026-12-26 更新
+
+12 月 24 日更新后的 TokenHub 列表将 `hy4-flash` 标为 Hy4.1 flash。沿用共享 ID 及十进制预算。仅把 [OpenRouter 精确 ID](../../openrouter/models/tencent--hy4.1-flash.md) 加入匹配，托管价格与输出限制单独维护。
+
 ## 字段级来源记录
 
 ### compute/model-specs/tencent.json
@@ -36,7 +40,7 @@
       "chat"
     ],
     "supportsReasoning": true,
-    "description": "腾讯混元 HY4 Flash，面向高效多模态理解与长上下文任务"
+    "description": "腾讯混元 Hy4.1 Flash，TokenHub 继续使用 hy4-flash，支持图像理解和工具调用"
   }
 }
 ```
@@ -46,7 +50,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `hy4-flash` | 1000000 / 64000 | 非计价主数据 | `id`→[tokenhub-models-20261116](../SOURCES.md#tokenhub-models-20261116)、`spec.contextWindow`→[tokenhub-models-20261116](../SOURCES.md#tokenhub-models-20261116)、`spec.maxOutputTokens`→[tokenhub-models-20261116](../SOURCES.md#tokenhub-models-20261116)、`spec.supportsReasoning`→[tokenhub-models-20261116](../SOURCES.md#tokenhub-models-20261116) | [tokenhub-models-20261116](../SOURCES.md#tokenhub-models-20261116) | partial | `9962ec556203e493885f18b261634e1652c29850f7b695ba7a8de48ffc6b6fa0` |
+| `hy4-flash` | 1000000 / 64000 | 非计价主数据 | `id`→[tokenhub-models-20261226](../SOURCES.md#tokenhub-models-20261226)、`spec.contextWindow`→[tokenhub-models-20261226](../SOURCES.md#tokenhub-models-20261226)、`spec.maxOutputTokens`→[tokenhub-models-20261226](../SOURCES.md#tokenhub-models-20261226)、`spec.supportsReasoning`→[tokenhub-models-20261226](../SOURCES.md#tokenhub-models-20261226) | [tokenhub-models-20261116](../SOURCES.md#tokenhub-models-20261116)、[tokenhub-models-20261226](../SOURCES.md#tokenhub-models-20261226) | partial | `94b2e2e511a4e5fb5ffa080c91b381a19aae82ef832b6706f82db1331c9cd708` |
 
 ## 待核实项
 
@@ -57,7 +61,7 @@
 {
   "formatVersion": 1,
   "supplier": "tencent",
-  "checkedAt": "2026-11-16",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

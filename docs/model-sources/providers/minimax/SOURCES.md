@@ -125,6 +125,28 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
 - 读取日期：2026-12-12，状态：`fetched`，最终地址：https://platform.minimax.cn/docs/m-plan/other-tools.md。
 - 适用范围：国内 M Plan 明列 M4、Anthropic 兼容端点及工具配置示例。
 
+## 2026-12-26 增量核查
+
+### minimax-faq-20261226
+
+[官网原文](https://platform.minimax.cn/docs/faq/models.md)（`fetched`）。国内 M4 高速版仅限按量付费。M2.5、M2.7 系列于 11 月 18 日停止按量服务，套餐旧 ID 自 10 月 19 日起转发至 M3.1 Flash。Music-2.5 和 Music-2.5+ 已下线，music-2.6 和 music-cover 仍向历史付费用户提供服务。
+
+### minimax-table-20261226
+
+[官网原文](https://platform.minimax.cn/docs/guides/text-models-matrix.md)（`fetched`）。国内模型对比表列出 M4 高速版及 Internal 的输入模态、1M 窗口、默认 128K 和最大 256K 输出、强制思考和采样限制。
+
+### minimax-anthropic-20261226
+
+[官网原文](https://platform.minimax.cn/docs/api-reference/text-anthropic-api.md)（`fetched`）。国内 Anthropic SDK 支持表明列 1000000 窗口、adaptive 思考、五档 effort 和工具选择限制。Internal 多轮必须原样回传加密签名。
+
+### minimax-messages-20261226
+
+[官网原文](https://platform.minimaxi.com/docs/api-reference/text-chat-anthropic.md)（`fetched`）。国内 Messages 接口请求枚举、思考计入输出预算、工具定义和 tool_choice 仅支持 auto。
+
+### minimax-price-20261226
+
+[官网原文](https://platform.minimax.cn/docs/pricing/overview.md)（`fetched`）。国内官方按量价格。M4 高速版每百万 token 输入 10 元、输出 40 元、缓存读 0.60 元。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -311,6 +333,56 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
       "checkedAt": "2026-12-12",
       "contentSha256": "817eafd48c96eb6c731eadf6cea49f28907c9e8985a6bf4d1ab00115cd702468",
       "resolvedUrl": "https://platform.minimax.cn/docs/m-plan/other-tools.md"
+    },
+    {
+      "id": "minimax-faq-20261226",
+      "url": "https://platform.minimax.cn/docs/faq/models.md",
+      "kind": "official-doc",
+      "scope": "国内 M4 高速版仅限按量付费。M2.5、M2.7 系列于 11 月 18 日停止按量服务，套餐旧 ID 自 10 月 19 日起转发至 M3.1 Flash。Music-2.5 和 Music-2.5+ 已下线，music-2.6 和 music-cover 仍向历史付费用户提供服务。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "3b2f92a2be0c9d758acfcd5df2c399d5d1eb3debfbe80a5917a1de0ad2e80f04",
+      "resolvedUrl": "https://platform.minimax.cn/docs/faq/models.md"
+    },
+    {
+      "id": "minimax-table-20261226",
+      "url": "https://platform.minimax.cn/docs/guides/text-models-matrix.md",
+      "kind": "official-doc",
+      "scope": "国内模型对比表列出 M4 高速版及 Internal 的输入模态、1M 窗口、默认 128K 和最大 256K 输出、强制思考和采样限制。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "507c9c71e2f3326ee738a30c4c4a33fb908b0608aa3d83a3dad7c3601f1315a5",
+      "resolvedUrl": "https://platform.minimax.cn/docs/guides/text-models-matrix.md"
+    },
+    {
+      "id": "minimax-anthropic-20261226",
+      "url": "https://platform.minimax.cn/docs/api-reference/text-anthropic-api.md",
+      "kind": "official-doc",
+      "scope": "国内 Anthropic SDK 支持表明列 1000000 窗口、adaptive 思考、五档 effort 和工具选择限制。Internal 多轮必须原样回传加密签名。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "0ef9c3fa71aa29eebed969f69c0019de36f6e23952b989427adff207029f83c0",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/text-anthropic-api.md"
+    },
+    {
+      "id": "minimax-messages-20261226",
+      "url": "https://platform.minimaxi.com/docs/api-reference/text-chat-anthropic.md",
+      "kind": "official-doc",
+      "scope": "国内 Messages 接口请求枚举、思考计入输出预算、工具定义和 tool_choice 仅支持 auto。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "ec12e348b7f8df213cf403f70cc684b0a6124077d10e18fbee390ce9a70735d4",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/text-chat-anthropic.md"
+    },
+    {
+      "id": "minimax-price-20261226",
+      "url": "https://platform.minimax.cn/docs/pricing/overview.md",
+      "kind": "official-doc",
+      "scope": "国内官方按量价格。M4 高速版每百万 token 输入 10 元、输出 40 元、缓存读 0.60 元。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "a3c45572fee4accfb7d24a0a919a30a498215c1f97195a6f7bc8a13aa1ef6f71",
+      "resolvedUrl": "https://platform.minimax.cn/docs/pricing/overview.md"
     }
   ]
 }

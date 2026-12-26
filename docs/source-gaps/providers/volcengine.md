@@ -8,7 +8,7 @@
 
 无该类记录。
 
-## 未取得可读官网证据（65 条）
+## 未取得可读官网证据（63 条）
 
 | 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
 | --- | --- | --- | --- |
@@ -53,8 +53,6 @@
 | [`doubao-seed-code`](../../model-sources/providers/volcengine/models/doubao-seed-code.md) | [`compute/providers/volcengine.json`](../../../compute/providers/volcengine.json) | `contextWindow`、`defaultTemperature`、`defaultTopP`、`inputPrice`、`maxOutputTokens`、`modelName`、`outputPrice` | [volcengine-models](../../model-sources/providers/volcengine/SOURCES.md#volcengine-models)：shell |
 | [`doubao-seed-code`](../../model-sources/providers/volcengine/models/doubao-seed-code.md) | [`compute/coding-plans/volcengine-coding.json`](../../../compute/coding-plans/volcengine-coding.json) | `modelName` | [volcengine-models](../../model-sources/providers/volcengine/SOURCES.md#volcengine-models)：shell |
 | [`doubao-seed-code`](../../model-sources/providers/volcengine/models/doubao-seed-code.md) | [`compute/model-specs/volcengine.json`](../../../compute/model-specs/volcengine.json) | `id`、`spec.contextWindow`、`spec.defaultTemperature`、`spec.maxOutputTokens` | [volcengine-models](../../model-sources/providers/volcengine/SOURCES.md#volcengine-models)：shell |
-| [`doubao-seed-evolving`](../../model-sources/providers/volcengine/models/doubao-seed-evolving.md) | [`compute/providers/volcengine.json`](../../../compute/providers/volcengine.json) | `contextWindow`、`modelName` | [volcengine-models](../../model-sources/providers/volcengine/SOURCES.md#volcengine-models)：shell |
-| [`doubao-seed-evolving`](../../model-sources/providers/volcengine/models/doubao-seed-evolving.md) | [`compute/model-specs/volcengine.json`](../../../compute/model-specs/volcengine.json) | `id`、`spec.contextWindow`、`spec.supportsReasoning` | [volcengine-models](../../model-sources/providers/volcengine/SOURCES.md#volcengine-models)：shell |
 | [`doubao-seedance-1.0-pro-fast`](../../model-sources/providers/volcengine/models/doubao-seedance-1.0-pro-fast.md) | [`compute/model-specs/volcengine.json`](../../../compute/model-specs/volcengine.json) | `id` | [volcengine-models](../../model-sources/providers/volcengine/SOURCES.md#volcengine-models)：shell |
 | [`doubao-seedance-1.0-pro`](../../model-sources/providers/volcengine/models/doubao-seedance-1.0-pro.md) | [`compute/model-specs/volcengine.json`](../../../compute/model-specs/volcengine.json) | `id` | [volcengine-models](../../model-sources/providers/volcengine/SOURCES.md#volcengine-models)：shell |
 | [`doubao-seedance-1.5-pro`](../../model-sources/providers/volcengine/models/doubao-seedance-1.5-pro.md) | [`compute/model-specs/volcengine.json`](../../../compute/model-specs/volcengine.json) | `id` | [volcengine-models](../../model-sources/providers/volcengine/SOURCES.md#volcengine-models)：shell |
@@ -88,9 +86,16 @@
 
 无该类记录。
 
-## 已有部分参数证明，仍需区分未证明字段（0 条）
+## 已有部分参数证明，仍需区分未证明字段（6 条）
 
-无该类记录。
+| 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
+| --- | --- | --- | --- |
+| [`coze-2-2-turbo-261215`](../../model-sources/providers/volcengine/models/coze-2-2-turbo-261215.md) | [`compute/model-specs/volcengine.json`](../../../compute/model-specs/volcengine.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [volcengine-turbo-20261226](../../model-sources/providers/volcengine/SOURCES.md#volcengine-turbo-20261226)：fetched |
+| [`coze-2-2-turbo-261215`](../../model-sources/providers/volcengine/models/coze-2-2-turbo-261215.md) | [`compute/providers/volcengine.json`](../../../compute/providers/volcengine.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [volcengine-turbo-20261226](../../model-sources/providers/volcengine/SOURCES.md#volcengine-turbo-20261226)：fetched；[volcengine-price-20261226](../../model-sources/providers/volcengine/SOURCES.md#volcengine-price-20261226)：fetched |
+| [`doubao-seed-2-2-turbo-261215`](../../model-sources/providers/volcengine/models/doubao-seed-2-2-turbo-261215.md) | [`compute/model-specs/volcengine.json`](../../../compute/model-specs/volcengine.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [volcengine-turbo-20261226](../../model-sources/providers/volcengine/SOURCES.md#volcengine-turbo-20261226)：fetched |
+| [`doubao-seed-2-2-turbo-261215`](../../model-sources/providers/volcengine/models/doubao-seed-2-2-turbo-261215.md) | [`compute/providers/volcengine.json`](../../../compute/providers/volcengine.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [volcengine-turbo-20261226](../../model-sources/providers/volcengine/SOURCES.md#volcengine-turbo-20261226)：fetched；[volcengine-price-20261226](../../model-sources/providers/volcengine/SOURCES.md#volcengine-price-20261226)：fetched |
+| [`doubao-seed-evolving`](../../model-sources/providers/volcengine/models/doubao-seed-evolving.md) | [`compute/providers/volcengine.json`](../../../compute/providers/volcengine.json) | `extra.reasoning.supportedEfforts` | [volcengine-news-20261226](../../model-sources/providers/volcengine/SOURCES.md#volcengine-news-20261226)：fetched；[volcengine-price-20261226](../../model-sources/providers/volcengine/SOURCES.md#volcengine-price-20261226)：fetched |
+| [`doubao-seed-evolving`](../../model-sources/providers/volcengine/models/doubao-seed-evolving.md) | [`compute/model-specs/volcengine.json`](../../../compute/model-specs/volcengine.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [volcengine-news-20261226](../../model-sources/providers/volcengine/SOURCES.md#volcengine-news-20261226)：fetched |
 
 ## 历史身份/参数不证明当前可用性（0 条）
 

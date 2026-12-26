@@ -73,6 +73,12 @@ test('Google 新文档入口仅接受精确 AI Studio 官方域名', () => {
   assert.ok(sourceUrlError('openai', 'https://aistudio.google.com/docs/models'))
 })
 
+test('xAI 文档迁移后只认官方文档域名', () => {
+  assert.equal(sourceUrlError('xai', 'https://docs.grok.com/developers/release-notes'), null)
+  assert.ok(sourceUrlError('xai', 'https://docs.grok.com.example.org/developers/release-notes'))
+  assert.ok(sourceUrlError('openai', 'https://docs.grok.com/developers/release-notes'))
+})
+
 test('端点变化也必须复核来源，即使模型参数完全未变', () => fixture(({ root, provider, dataPath }) => {
   assert.equal(validateSources(root).errors.length, 0)
   provider.baseUrl = 'https://api.openai.com/v1'

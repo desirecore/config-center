@@ -20,6 +20,9 @@
 
 ## 关联模型
 
+- [`deepseek-v4.1-flash-1214`](../models/deepseek-v4.1-flash-1214.md)
+- [`glm-5.4`](../models/glm-5.4.md)
+- [`qwen4-35b-a3b`](../models/qwen4-35b-a3b.md)
 - [`qwen4-max`](../models/qwen4-max.md)
 
 - [`deepseek-v4.1-flash`](../models/deepseek-v4.1-flash.md)

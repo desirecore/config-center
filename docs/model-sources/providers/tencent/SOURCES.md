@@ -53,6 +53,16 @@ TokenHub 官方模型列表明确 `hy4`、`hy4-flash`，均为 1M 总窗口、96
 - 读取日期：2026-11-16；状态：`fetched`；最终地址：https://cloud.tencent.com/document/product/1823/130060。
 - 适用范围：腾讯当前 Token Plan 支持 Hy4/Flash 和新接入地址；旧套餐端点兼容性未核实。
 
+## 2026-12-26 增量核查
+
+官方模型表于 12 月 24 日更新。命令行直接读取返回验证页面，网页读取器可见完整表格及该行正文。Hy4.1 flash 仍用 hy4-flash，保留 1M/960k/64k 的十进制预算。新增 OpenRouter 精确标识，不改变旧混元 API 和套餐的端点或名单。
+
+### tokenhub-models-20261226
+
+[tokenhub-models-20261226](https://cloud.tencent.com/document/product/1823/130051) · 2026-12-26 · `fetched`
+
+TokenHub 的 Hy4.1 flash 行，沿用 hy4-flash 调用名。摘要为网页读取器提取的该行 UTF-8 文本，去掉行号和末尾换行。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -119,6 +129,16 @@ TokenHub 官方模型列表明确 `hy4`、`hy4-flash`，均为 1M 总窗口、96
       "checkedAt": "2026-11-16",
       "contentSha256": "eba2987c922e98ffa80f79605c0a088ffc8e6079230ccd1bd665b78d19217f09",
       "resolvedUrl": "https://cloud.tencent.com/document/product/1823/130060"
+    },
+    {
+      "id": "tokenhub-models-20261226",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "kind": "official-doc",
+      "scope": "TokenHub 的 Hy4.1 flash 行，沿用 hy4-flash 调用名。摘要为网页读取器提取的该行 UTF-8 文本，去掉行号和末尾换行。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://cloud.tencent.com/document/product/1823/130051",
+      "contentSha256": "36b9114cb7c74c0bf40dccb03237b0bc50f66d048c2781c0441d60bc6813d63f"
     }
   ]
 }

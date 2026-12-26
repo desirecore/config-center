@@ -9,6 +9,10 @@
 
 只新增 gpt-6.1-terra、claude-haiku-5.5、minimax-m3.1-flash、kimi-k3.1-pro、gemini-4-argon 和 mistral-large-4-0 六个托管条目，不添加 batch 变体、Terra Pro 或本次未取得原厂精确身份证明的其他目录项。价格以 Decimal 等价十进制换算 USD/token × 1000000；不得把媒体、search 单位视为 token 费。MiniMax 平台窗口 1048576 与原厂 1000000 不同，Kimi/Argon 输出 943718 均为独立平台合同；无账号调用验收。
 
+## 2026-12-26 更新
+
+OpenRouter 2026-12-26 挂牌价，美元/百万 token。UTC 15:00 至次日 01:00 输入/输出/缓存读为 0.075/0.3/0.0075，其他时段为 0.15/0.6/0.015。本次只复核标识和费用，既有窗口与能力按各自证据保留。
+
 ## 字段级来源记录
 
 ### compute/providers/openrouter.json
@@ -37,11 +41,11 @@
     "long_context",
     "video_understanding"
   ],
-  "inputPrice": 0.15,
-  "outputPrice": 0.6,
+  "inputPrice": 0.075,
+  "outputPrice": 0.3,
   "extra": {
-    "cachedInputPrice": 0.015,
-    "pricingNotes": "OpenRouter 官方 Models API 2026-10-28 快照；USD/token 乘 1000000；窗口与输出是该平台独立托管合同，不反写原厂或订阅接入。"
+    "cachedInputPrice": 0.0075,
+    "pricingNotes": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。UTC 15:00 至次日 01:00 输入/输出/缓存读为 0.075/0.3/0.0075，其他时段为 0.15/0.6/0.015。"
   }
 }
 ```
@@ -51,7 +55,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `minimax/minimax-m3.1-flash` | 1048576 / 524288 | USD：0.15 / 0.6 | `modelName`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`contextWindow`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`maxOutputTokens`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`capabilities`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`inputPrice`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`outputPrice`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`extra.cachedInputPrice`→[openrouter-20261028](../SOURCES.md#openrouter-20261028) | [openrouter-20261028](../SOURCES.md#openrouter-20261028) | partial | `5b0aa5a80959577a518f3952de08fec5f7ad184aa089b1779e4231a4e190d4e9` |
+| `minimax/minimax-m3.1-flash` | 1048576 / 524288 | USD：0.075 / 0.3 | `modelName`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`contextWindow`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`maxOutputTokens`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`capabilities`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`inputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`outputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.cachedInputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226) | [openrouter-20261028](../SOURCES.md#openrouter-20261028)、[or-models-20261226](../SOURCES.md#or-models-20261226)、[or-minimax-minimax-m3-1-flash-20261226](../SOURCES.md#or-minimax-minimax-m3-1-flash-20261226) | partial | `0a9e61d7c0ca4ca7fa2ea58d06031e5a9886b122e9c8052c630c7c84f8754555` |
 
 ## 待核实项
 
@@ -63,7 +67,7 @@
 {
   "formatVersion": 1,
   "supplier": "openrouter",
-  "checkedAt": "2026-10-28",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

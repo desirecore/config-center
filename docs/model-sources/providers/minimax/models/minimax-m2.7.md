@@ -6,10 +6,14 @@
 - 核验日期：2026-10-03；本轮增量复核仅覆盖明确列出的字段，其余接入面和参数保持各自状态。
 - 2026-10-18 补核：三个接入面的单次输出上限与上下文窗口，以及官网下线通知，见下方「2026-10-18 输出上限与下线通知复核」；其余字段未重新核验。
 
+## 2026-12-26 接入变更
+
+国内按量 API 于 11 月 18 日停止该系列服务。M Plan 和 Token Plan 自 10 月 19 日起将旧名称转到 M3.1 Flash 正式版。清除重复选择并登记两类接入的 tombstones，转发入口仍由上游维护。其他平台及共享规格保留。[minimax-faq-20261226](../SOURCES.md#minimax-faq-20261226)
+
 ## 适用接入面
 
-- [compute/providers/minimax.json](../access/providers--minimax.md)
-- [compute/coding-plans/minimax-coding.json](../access/coding-plans--minimax-coding.md)
+- [compute/providers/minimax.json（历史）](../access/providers--minimax.md)
+- [compute/coding-plans/minimax-coding.json（历史）](../access/coding-plans--minimax-coding.md)
 - [compute/model-specs/minimax.json](../access/model-specs--minimax.md)
 
 ## 字段级来源记录
@@ -20,9 +24,8 @@
 
 [查看配置](../../../../../compute/providers/minimax.json) · [接入面说明](../access/providers--minimax.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+以下为已移除预置的历史参数和核验记录。
 
-<!-- source-details: {"config":"compute/providers/minimax.json","id":"MiniMax-M2.7"} -->
 ```json
 {
   "contextWindow": 204800,
@@ -43,9 +46,7 @@
   "outputPrice": 8.4
 }
 ```
-<!-- source-details:end -->
 
-<!-- source-config: compute/providers/minimax.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -55,9 +56,8 @@
 
 [查看配置](../../../../../compute/coding-plans/minimax-coding.json) · [接入面说明](../access/coding-plans--minimax-coding.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+以下为已移除预置的历史参数和核验记录。
 
-<!-- source-details: {"config":"compute/coding-plans/minimax-coding.json","id":"MiniMax-M2.7"} -->
 ```json
 {
   "contextWindow": 204800,
@@ -74,9 +74,7 @@
   ]
 }
 ```
-<!-- source-details:end -->
 
-<!-- source-config: compute/coding-plans/minimax-coding.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -144,7 +142,7 @@
 {
   "formatVersion": 1,
   "supplier": "minimax",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

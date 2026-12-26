@@ -6,6 +6,10 @@
 - 核验日期：2026-10-03。
 - 接入类别：`providers`。
 
+## 2026-12-26 预置变更
+
+移除已停服的 mimo-v2.5-pro，登记 mimo-v2.5-pro 与 mimo-v2.5 两个语言模型的 tombstones。2.5 语音合成与识别预置保留。[xiaomi-list-20261226](../SOURCES.md#xiaomi-list-20261226)
+
 ## 平台配置快照
 
 - API 协议：`openai-completions`。
@@ -16,7 +20,7 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/xiaomi.json -->
-<!-- source-config-fingerprint: 0da21c8140becb6f59e5beed5bd93d8a8957846129eb6c2044a3f25c30738686 -->
+<!-- source-config-fingerprint: 8dfd5d6caf656b4ad0267a407ef64d3905ab2998c8ccba1dc5a5e2021ea8d4f6 -->
 
 ## 关联模型
 
@@ -25,7 +29,6 @@
 - [`mimo-v2.6-pro-ultraspeed`](../models/mimo-v2.6-pro-ultraspeed.md)
 - [`mimo-x-flash-preview`](../models/mimo-x-flash-preview.md)
 - [`mimo-x-pro-preview`](../models/mimo-x-pro-preview.md)
-- [`mimo-v2.5-pro`](../models/mimo-v2.5-pro.md)
 - [`mimo-v2.5-tts`](../models/mimo-v2.5-tts.md)
 - [`mimo-v2.5-asr`](../models/mimo-v2.5-asr.md)
 - [`mimo-v2.5-tts-voicedesign`](../models/mimo-v2.5-tts-voicedesign.md)
@@ -42,7 +45,7 @@
 {
   "formatVersion": 1,
   "supplier": "xiaomi",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```
