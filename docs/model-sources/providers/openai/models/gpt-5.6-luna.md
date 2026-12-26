@@ -62,7 +62,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5.6-luna` | 272000 / 128000 | USD：未声明 / 未声明 | `modelName`→[o-git-v151](../SOURCES.md#o-git-v151)、`contextWindow`→[o-git-v151](../SOURCES.md#o-git-v151)、`extra.reasoning.defaultEffort`→[o-git-v151](../SOURCES.md#o-git-v151)、`extra.reasoning.supportedEfforts`→[o-git-v151](../SOURCES.md#o-git-v151) | [openai-models](../SOURCES.md#openai-models)、[o-git-v151](../SOURCES.md#o-git-v151)、[o-code-v151](../SOURCES.md#o-code-v151) | partial | `88952d8d1eaa47cf7987330a798d3f6e49239437a7e9073c8a785db4641d7b2a` |
+| `gpt-5.6-luna` | 272000 / 128000 | USD：未声明 / 未声明 | `modelName`→[o-git-v151](../SOURCES.md#o-git-v151)、`contextWindow`→[o-git-v151](../SOURCES.md#o-git-v151)、`extra.reasoning.defaultEffort`→[o-git-v151](../SOURCES.md#o-git-v151)、`extra.reasoning.supportedEfforts`→[o-git-v151](../SOURCES.md#o-git-v151) | [openai-models](../SOURCES.md#openai-models)、[o-git-v151](../SOURCES.md#o-git-v151)、[o-code-v151](../SOURCES.md#o-code-v151)、[codex-models-v159](../SOURCES.md#codex-models-v159)、[codex-request-v159](../SOURCES.md#codex-request-v159)、[codex-model-info-v159](../SOURCES.md#codex-model-info-v159)、[o-codex-v159](../SOURCES.md#o-codex-v159) | partial | `88952d8d1eaa47cf7987330a798d3f6e49239437a7e9073c8a785db4641d7b2a` |
 
 ### compute/model-specs/openai.json
 
@@ -120,6 +120,10 @@
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 159 复核
+
+- `compute/providers/openai-codex.json`。固定提交的模型目录与协议结构公开上下文、可配置上限和截断策略。Codex ResponsesApiRequest 字段未列独立 max_output_tokens。128000 继续作为本仓请求规划值，订阅上限和额度依账号与实际路由。型号目录仍可选，升级条目没有停服日期。 [codex-models-v159](../SOURCES.md#codex-models-v159) · [codex-request-v159](../SOURCES.md#codex-request-v159) · [codex-model-info-v159](../SOURCES.md#codex-model-info-v159) · [o-codex-v159](../SOURCES.md#o-codex-v159)
 
 <!-- source-metadata:start -->
 ```json

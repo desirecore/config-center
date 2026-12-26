@@ -24,6 +24,10 @@
 
 **`compute/model-specs/moonshot.json`** 原厂按量已停止 K2.5，当前另有第三方套餐绑定。开源权重参数不能证明第三方限额，本批移除默认温度固定值，原窗口与输出仍作为兼容预算。 [km-api-lifecycle-v158](../SOURCES.md#km-api-lifecycle-v158)、[km-k25-weights-v157](../SOURCES.md#km-k25-weights-v157)、[kimi-k25-config-v151](../SOURCES.md#kimi-k25-config-v151)
 
+## 2026-12-26 批次 159 复核
+
+**共享规格** 官方权重列 262144 个位置，共享窗口修为 262144。样例输出属调用配置；移去共享固定输出，两个百炼套餐各保留原 32768 本地预算。 [kimi-k25-positions-v159](../SOURCES.md#kimi-k25-positions-v159)、[kimi-k25-card-v159](../SOURCES.md#kimi-k25-card-v159)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -80,8 +84,7 @@
 ```json
 {
   "spec": {
-    "contextWindow": 256000,
-    "maxOutputTokens": 32768,
+    "contextWindow": 262144,
     "capabilities": [
       "chat",
       "reasoning",
@@ -104,7 +107,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kimi-k2.5` | 256000 / 32768 | 非计价主数据 | `id`→[kimi-state-v151](../SOURCES.md#kimi-state-v151)、`spec.supportsReasoning`→[kimi-k25-model-v151](../SOURCES.md#kimi-k25-model-v151) | [kimi-k3](../SOURCES.md#kimi-k3)、[kimi-k25-model-v151](../SOURCES.md#kimi-k25-model-v151)、[kimi-k25-config-v151](../SOURCES.md#kimi-k25-config-v151)、[kimi-state-v151](../SOURCES.md#kimi-state-v151)、[kimi-cost-v151](../SOURCES.md#kimi-cost-v151)、[km-k25-weights-v157](../SOURCES.md#km-k25-weights-v157)、[km-models-v157](../SOURCES.md#km-models-v157)、[km-api-lifecycle-v158](../SOURCES.md#km-api-lifecycle-v158) | partial | `2cf87acf4ea35b0d62a13f0cdd721750afa33e608fa2f50166628dfe7feab0ef` |
+| `kimi-k2.5` | 262144 / 未声明 | 非计价主数据 | `id`→[kimi-state-v151](../SOURCES.md#kimi-state-v151)、`spec.supportsReasoning`→[kimi-k25-model-v151](../SOURCES.md#kimi-k25-model-v151)、`spec.contextWindow`→[kimi-k25-positions-v159](../SOURCES.md#kimi-k25-positions-v159) | [kimi-k3](../SOURCES.md#kimi-k3)、[kimi-k25-model-v151](../SOURCES.md#kimi-k25-model-v151)、[kimi-k25-config-v151](../SOURCES.md#kimi-k25-config-v151)、[kimi-state-v151](../SOURCES.md#kimi-state-v151)、[kimi-cost-v151](../SOURCES.md#kimi-cost-v151)、[km-k25-weights-v157](../SOURCES.md#km-k25-weights-v157)、[km-models-v157](../SOURCES.md#km-models-v157)、[km-api-lifecycle-v158](../SOURCES.md#km-api-lifecycle-v158)、[kimi-k25-positions-v159](../SOURCES.md#kimi-k25-positions-v159)、[kimi-k25-card-v159](../SOURCES.md#kimi-k25-card-v159) | partial | `70dd8a6485331e863748408bc983d7fd54cbfaca646d15fc8525df94bfac3b04` |
 
 ## 下次更新核查
 

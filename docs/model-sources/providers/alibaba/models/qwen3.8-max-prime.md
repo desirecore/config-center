@@ -17,6 +17,10 @@
 
 - [compute/model-specs/qwen.json](../access/model-specs--qwen.md)
 
+## 2026-12-26 批次 159 复核
+
+**compute/model-specs/qwen.json** OpenRouter 原生托管路径为 qwen/qwen3.8-max-prime。共享短键用于兼容，国内按量或百炼套餐同名请求仍无证据。 [ali-prime-route-v159](../SOURCES.md#ali-prime-route-v159)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -51,7 +55,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.8-max-prime` | 1000000 / 未声明 | 非计价主数据 | `spec.contextWindow`→[v152-openr-prime](../SOURCES.md#v152-openr-prime)、`spec.supportsReasoning`→[v152-openr-prime](../SOURCES.md#v152-openr-prime) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen3-8-max-prime-review-20261226](../SOURCES.md#ali-qwen3-8-max-prime-review-20261226)、[ali-newly-released-models-review-20261226](../SOURCES.md#ali-newly-released-models-review-20261226)、[v152-openr-prime](../SOURCES.md#v152-openr-prime)、[v152-ali-qwen3-8-max](../SOURCES.md#v152-ali-qwen3-8-max) | partial | `e93017da4e52835bd99919c56c10ceabbcf9afd0b3c93ba57f3e67d783d0af7f` |
+| `qwen3.8-max-prime` | 1000000 / 未声明 | 非计价主数据 | `spec.contextWindow`→[v152-openr-prime](../SOURCES.md#v152-openr-prime)、`spec.supportsReasoning`→[v152-openr-prime](../SOURCES.md#v152-openr-prime)、`match.exact.1`→[ali-prime-route-v159](../SOURCES.md#ali-prime-route-v159) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen3-8-max-prime-review-20261226](../SOURCES.md#ali-qwen3-8-max-prime-review-20261226)、[ali-newly-released-models-review-20261226](../SOURCES.md#ali-newly-released-models-review-20261226)、[v152-openr-prime](../SOURCES.md#v152-openr-prime)、[v152-ali-qwen3-8-max](../SOURCES.md#v152-ali-qwen3-8-max)、[ali-prime-route-v159](../SOURCES.md#ali-prime-route-v159) | partial | `e93017da4e52835bd99919c56c10ceabbcf9afd0b3c93ba57f3e67d783d0af7f` |
 
 ## 下次更新核查
 

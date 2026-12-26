@@ -98,6 +98,16 @@ Grok 4.3 原厂详情档位与标准和阶梯价。 [官方资料](https://docs.
 
 Grok 4.5 型号卡列出四档，无关闭档。 [官方资料](https://docs.grok.com/developers/models/grok-4.5.md)
 
+## 2026-12-26 批次 159 复核
+
+### x43-v159
+
+Grok 4.3 官方卡的原厂请求名使用点号。 [官方资料](https://docs.grok.com/developers/models/grok-4.3.md)
+
+### x420-v159
+
+精确 Grok 4.20 0309 Reasoning 正式型号、上下文与 200k 阶梯计价。 [官方资料](https://docs.grok.com/developers/models/grok-4.20-0309-reasoning.md)
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -283,6 +293,26 @@ Grok 4.5 型号卡列出四档，无关闭档。 [官方资料](https://docs.gro
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "e42169ea8e7393e69666b59a2a3f7fd7b83d218362f72bbe161f26b4c5362a1d"
+    },
+    {
+      "id": "x43-v159",
+      "url": "https://docs.grok.com/developers/models/grok-4.3.md",
+      "resolvedUrl": "https://docs.grok.com/developers/models/grok-4.3.md",
+      "kind": "official-doc",
+      "scope": "Grok 4.3 官方卡的原厂请求名使用点号。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "9bcd456b37a6fa5bb1b1fed6acd53a2d8128e8f1b60d3eea76f44e3badc4ebc2"
+    },
+    {
+      "id": "x420-v159",
+      "url": "https://docs.grok.com/developers/models/grok-4.20-0309-reasoning.md",
+      "resolvedUrl": "https://docs.grok.com/developers/models/grok-4.20-0309-reasoning.md",
+      "kind": "official-doc",
+      "scope": "精确 Grok 4.20 0309 Reasoning 正式型号、上下文与 200k 阶梯计价。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "99057608aeb1a4e6ace5d87bf6c4b27b3bff4af5248babad475500da31fdc2e3"
     }
   ]
 }

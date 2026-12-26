@@ -7074,8 +7074,7 @@
         "canonicalModelId": "kimi-k2.5"
       },
       "facts": {
-        "contextWindow": 256000,
-        "maxOutputTokens": 32768,
+        "contextWindow": 262144,
         "capabilities": [
           "chat",
           "reasoning",
@@ -7099,7 +7098,6 @@
         "projection": {
           "specKeys": [
             "contextWindow",
-            "maxOutputTokens",
             "capabilities",
             "serviceType",
             "supportsReasoning"
@@ -11121,8 +11119,7 @@
         ],
         "serviceType": [
           "chat"
-        ],
-        "defaultTemperature": 0.7
+        ]
       },
       "routing": {},
       "lifecycle": {
@@ -11135,8 +11132,7 @@
             "contextWindow",
             "maxOutputTokens",
             "capabilities",
-            "serviceType",
-            "defaultTemperature"
+            "serviceType"
           ],
           "extraKeys": []
         },
@@ -12891,8 +12887,6 @@
         "canonicalModelId": "hy3"
       },
       "facts": {
-        "contextWindow": 262144,
-        "maxOutputTokens": 128000,
         "capabilities": [
           "chat",
           "reasoning",
@@ -12904,23 +12898,19 @@
           "chat",
           "reasoning"
         ],
-        "defaultTemperature": 0.9,
         "supportsReasoning": true,
         "description": "腾讯混元 Hy3，TokenHub 公告于北京时间 2026-12-30 零点下线，符合条件的请求将转发至 hy4-flash"
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
         "projection": {
           "specKeys": [
-            "contextWindow",
-            "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning",
             "description",
             "releasedAt"
@@ -12930,7 +12920,6 @@
         "sourceFile": "compute/model-specs/tencent.json",
         "legacyIdentity": {
           "displayName": "混元 Hy3",
-          "family": "hy3",
           "match": {
             "exact": [
               "hy3"
@@ -13266,7 +13255,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "description": "混元 TurboS Vision，腾讯 WeKnora 的旧版文本和图片配置，不继承 Vision Video 版本。",
         "supportsReasoning": false
       },
@@ -13282,7 +13270,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "description",
             "supportsReasoning"
           ],
@@ -14374,7 +14361,7 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "Seedance 2.0 豆包最强视频生成模型，4-15秒 2K 视频，原生同步音频，支持最多9张图片+3个视频+3个音频参考输入，~$0.14/秒"
+        "description": "Seedance 2.0 视频生成模型，支持参考视频、视频编辑、接续及音画同生。计费按方舟对应日期版本、分辨率和生成模式查询。"
       },
       "routing": {
         "tier": "flagship",
@@ -14768,7 +14755,13 @@
         },
         "sourceFile": "compute/model-specs/volcengine.json",
         "legacyIdentity": {
-          "displayName": "Doubao Seed 2.1 Turbo"
+          "displayName": "Doubao Seed 2.1 Turbo",
+          "match": {
+            "exact": [
+              "doubao-seed-2-1-turbo-260628",
+              "doubao-seed-2.1-turbo"
+            ]
+          }
         }
       }
     },
@@ -15176,7 +15169,6 @@
       },
       "facts": {
         "contextWindow": 1000000,
-        "maxOutputTokens": 16384,
         "capabilities": [
           "chat",
           "reasoning",
@@ -15199,7 +15191,6 @@
         "projection": {
           "specKeys": [
             "contextWindow",
-            "maxOutputTokens",
             "capabilities",
             "serviceType",
             "supportsReasoning"
@@ -16296,7 +16287,7 @@
       },
       "facts": {
         "contextWindow": 1000000,
-        "maxOutputTokens": 128000,
+        "maxOutputTokens": 131072,
         "capabilities": [
           "chat",
           "reasoning",
@@ -16364,6 +16355,14 @@
               "z-ai/glm-5.3-flashx"
             ]
           }
+        },
+        "recordedFacts": {
+          "maxOutputTokens": 128000
+        },
+        "standardOutputEvidence": {
+          "source": "https://docs.bigmodel.cn/cn/guide/start/concept-param.md#max_tokens",
+          "scope": "智谱国内标准模型和 Chat Completions；Anthropic、套餐和聚合的接入预算另行声明。",
+          "checkedAt": "2026-12-26"
         }
       },
       "protocolProfiles": [
@@ -16385,7 +16384,7 @@
       },
       "facts": {
         "contextWindow": 1000000,
-        "maxOutputTokens": 128000,
+        "maxOutputTokens": 131072,
         "capabilities": [
           "chat",
           "reasoning",
@@ -16457,7 +16456,13 @@
           }
         },
         "recordedFacts": {
-          "releasedAt": "2026-08-16"
+          "releasedAt": "2026-08-16",
+          "maxOutputTokens": 128000
+        },
+        "standardOutputEvidence": {
+          "source": "https://docs.bigmodel.cn/cn/guide/start/concept-param.md#max_tokens",
+          "scope": "智谱国内标准模型和 Chat Completions；Anthropic、套餐和聚合的接入预算另行声明。",
+          "checkedAt": "2026-12-26"
         }
       },
       "protocolProfiles": [
@@ -16479,7 +16484,7 @@
       },
       "facts": {
         "contextWindow": 1000000,
-        "maxOutputTokens": 128000,
+        "maxOutputTokens": 131072,
         "capabilities": [
           "chat",
           "reasoning",
@@ -16554,7 +16559,13 @@
           }
         },
         "recordedFacts": {
-          "releasedAt": "2026-08-26"
+          "releasedAt": "2026-08-26",
+          "maxOutputTokens": 128000
+        },
+        "standardOutputEvidence": {
+          "source": "https://docs.bigmodel.cn/cn/guide/start/concept-param.md#max_tokens",
+          "scope": "智谱国内标准模型和 Chat Completions；Anthropic、套餐和聚合的接入预算另行声明。",
+          "checkedAt": "2026-12-26"
         }
       },
       "protocolProfiles": [
@@ -16576,7 +16587,7 @@
       },
       "facts": {
         "contextWindow": 1000000,
-        "maxOutputTokens": 128000,
+        "maxOutputTokens": 131072,
         "capabilities": [
           "reasoning",
           "deep_thinking",
@@ -16637,6 +16648,14 @@
               "glm-5.2*"
             ]
           }
+        },
+        "recordedFacts": {
+          "maxOutputTokens": 128000
+        },
+        "standardOutputEvidence": {
+          "source": "https://docs.bigmodel.cn/cn/guide/start/concept-param.md#max_tokens",
+          "scope": "智谱国内标准模型和 Chat Completions；Anthropic、套餐和聚合的接入预算另行声明。",
+          "checkedAt": "2026-12-26"
         }
       }
     },
@@ -16648,7 +16667,7 @@
       },
       "facts": {
         "contextWindow": 200000,
-        "maxOutputTokens": 128000,
+        "maxOutputTokens": 131072,
         "capabilities": [
           "chat",
           "reasoning",
@@ -16702,6 +16721,14 @@
         "legacyIdentity": {
           "displayName": "GLM-5.1",
           "family": "glm-5.1"
+        },
+        "recordedFacts": {
+          "maxOutputTokens": 128000
+        },
+        "standardOutputEvidence": {
+          "source": "https://docs.bigmodel.cn/cn/guide/start/concept-param.md#max_tokens",
+          "scope": "智谱国内标准模型和 Chat Completions；Anthropic、套餐和聚合的接入预算另行声明。",
+          "checkedAt": "2026-12-26"
         }
       }
     },
@@ -16713,7 +16740,7 @@
       },
       "facts": {
         "contextWindow": 200000,
-        "maxOutputTokens": 128000,
+        "maxOutputTokens": 131072,
         "capabilities": [
           "chat",
           "reasoning",
@@ -16750,6 +16777,14 @@
         "legacyIdentity": {
           "displayName": "GLM-5",
           "family": "glm-5"
+        },
+        "recordedFacts": {
+          "maxOutputTokens": 128000
+        },
+        "standardOutputEvidence": {
+          "source": "https://docs.bigmodel.cn/cn/guide/start/concept-param.md#max_tokens",
+          "scope": "智谱国内标准模型和 Chat Completions；Anthropic、套餐和聚合的接入预算另行声明。",
+          "checkedAt": "2026-12-26"
         }
       }
     },
@@ -16761,7 +16796,7 @@
       },
       "facts": {
         "contextWindow": 200000,
-        "maxOutputTokens": 128000,
+        "maxOutputTokens": 131072,
         "capabilities": [
           "chat",
           "reasoning",
@@ -16796,6 +16831,14 @@
         "legacyIdentity": {
           "displayName": "GLM-5 Turbo",
           "family": "glm-5-turbo"
+        },
+        "recordedFacts": {
+          "maxOutputTokens": 128000
+        },
+        "standardOutputEvidence": {
+          "source": "https://docs.bigmodel.cn/cn/guide/start/concept-param.md#max_tokens",
+          "scope": "智谱国内标准模型和 Chat Completions；Anthropic、套餐和聚合的接入预算另行声明。",
+          "checkedAt": "2026-12-26"
         }
       }
     },
@@ -16807,7 +16850,7 @@
       },
       "facts": {
         "contextWindow": 200000,
-        "maxOutputTokens": 128000,
+        "maxOutputTokens": 131072,
         "capabilities": [
           "chat",
           "reasoning",
@@ -16842,6 +16885,14 @@
         "legacyIdentity": {
           "displayName": "GLM-4.7",
           "family": "glm-4.7"
+        },
+        "recordedFacts": {
+          "maxOutputTokens": 128000
+        },
+        "standardOutputEvidence": {
+          "source": "https://docs.bigmodel.cn/cn/guide/start/concept-param.md#max_tokens",
+          "scope": "智谱国内标准模型和 Chat Completions；Anthropic、套餐和聚合的接入预算另行声明。",
+          "checkedAt": "2026-12-26"
         }
       }
     },
@@ -16853,7 +16904,7 @@
       },
       "facts": {
         "contextWindow": 200000,
-        "maxOutputTokens": 128000,
+        "maxOutputTokens": 131072,
         "capabilities": [
           "chat",
           "reasoning",
@@ -16887,6 +16938,14 @@
         "legacyIdentity": {
           "displayName": "GLM-4.6",
           "family": "glm-4.6"
+        },
+        "recordedFacts": {
+          "maxOutputTokens": 128000
+        },
+        "standardOutputEvidence": {
+          "source": "https://docs.bigmodel.cn/cn/guide/start/concept-param.md#max_tokens",
+          "scope": "智谱国内标准模型和 Chat Completions；Anthropic、套餐和聚合的接入预算另行声明。",
+          "checkedAt": "2026-12-26"
         }
       }
     },
@@ -16930,7 +16989,7 @@
       },
       "facts": {
         "contextWindow": 200000,
-        "maxOutputTokens": 128000,
+        "maxOutputTokens": 131072,
         "capabilities": [
           "chat",
           "vision",
@@ -16976,6 +17035,14 @@
               "glm-5v-turbo"
             ]
           }
+        },
+        "recordedFacts": {
+          "maxOutputTokens": 128000
+        },
+        "standardOutputEvidence": {
+          "source": "https://docs.bigmodel.cn/cn/guide/start/concept-param.md#max_tokens",
+          "scope": "智谱国内标准模型和 Chat Completions；Anthropic、套餐和聚合的接入预算另行声明。",
+          "checkedAt": "2026-12-26"
         }
       }
     },
@@ -18252,7 +18319,7 @@
       },
       "facts": {
         "contextWindow": 1000000,
-        "maxOutputTokens": 128000,
+        "maxOutputTokens": 131072,
         "capabilities": [
           "chat",
           "reasoning",
@@ -18316,6 +18383,14 @@
               "z-ai/glm-5.4"
             ]
           }
+        },
+        "recordedFacts": {
+          "maxOutputTokens": 128000
+        },
+        "standardOutputEvidence": {
+          "source": "https://docs.bigmodel.cn/cn/guide/start/concept-param.md#max_tokens",
+          "scope": "智谱国内标准模型和 Chat Completions；Anthropic、套餐和聚合的接入预算另行声明。",
+          "checkedAt": "2026-12-26"
         }
       },
       "protocolProfiles": [
@@ -29407,12 +29482,6 @@
               "evidence": "https://ollama.com/library/llama3.1:70b/blobs/de20d2cf2dc4",
               "verification": "officially-verified-access-contract"
             },
-            "maxOutputTokens": {
-              "value": 8192,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/ollama.json#llama3.1:70b",
-              "verification": "inherited-not-reverified"
-            },
             "capabilities": {
               "value": [
                 "chat",
@@ -29455,7 +29524,6 @@
                 "serviceType",
                 "description",
                 "contextWindow",
-                "maxOutputTokens",
                 "capabilities",
                 "defaultTemperature",
                 "defaultTopP",
@@ -31028,8 +31096,7 @@
                 "high",
                 "xhigh",
                 "max"
-              ],
-              "defaultEffort": "medium"
+              ]
             }
           },
           "billing": [
@@ -39001,6 +39068,12 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/xai.json#grok-4.20-0309-reasoning",
               "verification": "inherited-not-reverified"
+            },
+            "maxOutputTokens": {
+              "value": 16384,
+              "reason": "本仓原有按量请求预算。型号卡公布总窗口，未公布独立输出上限。",
+              "evidence": "https://docs.grok.com/developers/models/grok-4.20-0309-reasoning.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
           "request": {},
@@ -39997,7 +40070,14 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {},
+          "overrides": {
+            "maxOutputTokens": {
+              "value": 128000,
+              "reason": "保留该 Anthropic 或套餐接入的原有保守预算；智谱标准模型上限不等于此端点硬限。",
+              "evidence": "compute/providers/zhipu.json#glm-5.3-flashx",
+              "verification": "local-policy-not-vendor-limit-proof"
+            }
+          },
           "request": {
             "adaptiveThinking": true,
             "constraints": {
@@ -40089,6 +40169,12 @@
               "value": 1000000,
               "reason": "模型卡 1M，国内 Anthropic 接入使用保守的客户端预算",
               "evidence": "https://docs.bigmodel.cn/cn/guide/models/vlm/glm-5.3-flash.md",
+              "verification": "local-policy-not-vendor-limit-proof"
+            },
+            "maxOutputTokens": {
+              "value": 128000,
+              "reason": "保留该 Anthropic 或套餐接入的原有保守预算；智谱标准模型上限不等于此端点硬限。",
+              "evidence": "compute/providers/zhipu.json#glm-5.3-flash",
               "verification": "local-policy-not-vendor-limit-proof"
             }
           },
@@ -40186,6 +40272,12 @@
               "value": 1000000,
               "reason": "模型卡 1M，国内 Anthropic 接入使用保守的客户端预算",
               "evidence": "https://docs.bigmodel.cn/cn/guide/models/text/glm-5.3.md",
+              "verification": "local-policy-not-vendor-limit-proof"
+            },
+            "maxOutputTokens": {
+              "value": 128000,
+              "reason": "保留该 Anthropic 或套餐接入的原有保守预算；智谱标准模型上限不等于此端点硬限。",
+              "evidence": "compute/providers/zhipu.json#glm-5.3",
               "verification": "local-policy-not-vendor-limit-proof"
             }
           },
@@ -40452,13 +40544,6 @@
               "verification": "inherited-not-reverified"
             },
             {
-              "sourceKey": "extra.cacheStoragePrice",
-              "amount": 0,
-              "currency": "CNY",
-              "unit": "source-unit-unresolved",
-              "verification": "inherited-not-reverified"
-            },
-            {
               "sourceKey": "extra.pricingTiers",
               "amount": [
                 {
@@ -40477,6 +40562,13 @@
               "currency": "CNY",
               "unit": "tiered-source-unit",
               "verification": "inherited-not-reverified"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "智谱国内按量 API，输入、输出与缓存命中为元/百万 token。缓存存储当前限时免费，常规费率待公布。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -40503,12 +40595,13 @@
               ],
               "extraKeys": [
                 "cacheHitPrice",
-                "cacheStoragePrice",
                 "thinking",
-                "pricingTiers"
+                "pricingTiers",
+                "pricingNotes"
               ]
             },
-            "sourceRecord": "compute/providers/zhipu.json#glm-5.1"
+            "sourceRecord": "compute/providers/zhipu.json#glm-5.1",
+            "billingSource": "https://docs.bigmodel.cn/cn/guide/start/pricing.md"
           }
         },
         {
@@ -40580,13 +40673,6 @@
               "verification": "inherited-not-reverified"
             },
             {
-              "sourceKey": "extra.cacheStoragePrice",
-              "amount": 0,
-              "currency": "CNY",
-              "unit": "source-unit-unresolved",
-              "verification": "inherited-not-reverified"
-            },
-            {
               "sourceKey": "extra.pricingTiers",
               "amount": [
                 {
@@ -40605,6 +40691,13 @@
               "currency": "CNY",
               "unit": "tiered-source-unit",
               "verification": "inherited-not-reverified"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "智谱国内按量 API，输入、输出与缓存命中为元/百万 token。缓存存储当前限时免费，常规费率待公布。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -40633,13 +40726,14 @@
               ],
               "extraKeys": [
                 "cacheHitPrice",
-                "cacheStoragePrice",
                 "decodeSpeed",
                 "thinking",
-                "pricingTiers"
+                "pricingTiers",
+                "pricingNotes"
               ]
             },
-            "sourceRecord": "compute/providers/zhipu.json#glm-5-turbo"
+            "sourceRecord": "compute/providers/zhipu.json#glm-5-turbo",
+            "billingSource": "https://docs.bigmodel.cn/cn/guide/start/pricing.md"
           }
         },
         {
@@ -40696,13 +40790,6 @@
               "verification": "inherited-not-reverified"
             },
             {
-              "sourceKey": "extra.cacheStoragePrice",
-              "amount": 0,
-              "currency": "CNY",
-              "unit": "source-unit-unresolved",
-              "verification": "inherited-not-reverified"
-            },
-            {
               "sourceKey": "extra.pricingTiers",
               "amount": [
                 {
@@ -40721,6 +40808,13 @@
               "currency": "CNY",
               "unit": "tiered-source-unit",
               "verification": "inherited-not-reverified"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "智谱国内按量 API，输入、输出与缓存命中为元/百万 token。缓存存储当前限时免费，常规费率待公布。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -40749,13 +40843,14 @@
               ],
               "extraKeys": [
                 "cacheHitPrice",
-                "cacheStoragePrice",
                 "decodeSpeed",
                 "thinking",
-                "pricingTiers"
+                "pricingTiers",
+                "pricingNotes"
               ]
             },
-            "sourceRecord": "compute/providers/zhipu.json#glm-5"
+            "sourceRecord": "compute/providers/zhipu.json#glm-5",
+            "billingSource": "https://docs.bigmodel.cn/cn/guide/start/pricing.md"
           }
         },
         {
@@ -40828,13 +40923,6 @@
               "verification": "inherited-not-reverified"
             },
             {
-              "sourceKey": "extra.cacheStoragePrice",
-              "amount": 0,
-              "currency": "CNY",
-              "unit": "source-unit-unresolved",
-              "verification": "inherited-not-reverified"
-            },
-            {
               "sourceKey": "extra.pricingTiers",
               "amount": [
                 {
@@ -40859,6 +40947,13 @@
               "currency": "CNY",
               "unit": "tiered-source-unit",
               "verification": "inherited-not-reverified"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "智谱国内按量 API，输入、输出与缓存命中为元/百万 token。缓存存储当前限时免费，常规费率待公布。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -40887,13 +40982,14 @@
               ],
               "extraKeys": [
                 "cacheHitPrice",
-                "cacheStoragePrice",
                 "decodeSpeed",
                 "thinking",
-                "pricingTiers"
+                "pricingTiers",
+                "pricingNotes"
               ]
             },
-            "sourceRecord": "compute/providers/zhipu.json#glm-4.7"
+            "sourceRecord": "compute/providers/zhipu.json#glm-4.7",
+            "billingSource": "https://docs.bigmodel.cn/cn/guide/start/pricing.md"
           }
         },
         {
@@ -40964,11 +41060,11 @@
               "verification": "inherited-not-reverified"
             },
             {
-              "sourceKey": "extra.cacheStoragePrice",
-              "amount": 0,
+              "sourceKey": "extra.pricingNotes",
+              "amount": "智谱国内按量 API，输入、输出与缓存命中为元/百万 token。缓存存储当前限时免费，常规费率待公布。",
               "currency": "CNY",
-              "unit": "source-unit-unresolved",
-              "verification": "inherited-not-reverified"
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -40997,12 +41093,13 @@
               ],
               "extraKeys": [
                 "cacheHitPrice",
-                "cacheStoragePrice",
-                "decodeSpeed"
+                "decodeSpeed",
+                "pricingNotes"
               ]
             },
             "sourceRecord": "compute/providers/zhipu.json#glm-4.7-flashx",
-            "automaticRouting": false
+            "automaticRouting": false,
+            "billingSource": "https://docs.bigmodel.cn/cn/guide/start/pricing.md"
           }
         },
         {
@@ -41050,13 +41147,6 @@
               "verification": "inherited-not-reverified"
             },
             {
-              "sourceKey": "extra.cacheStoragePrice",
-              "amount": 0,
-              "currency": "CNY",
-              "unit": "source-unit-unresolved",
-              "verification": "inherited-not-reverified"
-            },
-            {
               "sourceKey": "extra.pricingTiers",
               "amount": [
                 {
@@ -41075,6 +41165,13 @@
               "currency": "CNY",
               "unit": "tiered-source-unit",
               "verification": "inherited-not-reverified"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "智谱国内按量 API，输入、输出与缓存命中为元/百万 token。缓存存储当前限时免费，常规费率待公布。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -41109,14 +41206,15 @@
               ],
               "extraKeys": [
                 "cacheHitPrice",
-                "cacheStoragePrice",
                 "decodeSpeed",
                 "thinking",
                 "inputModalities",
-                "pricingTiers"
+                "pricingTiers",
+                "pricingNotes"
               ]
             },
-            "sourceRecord": "compute/providers/zhipu.json#glm-5v-turbo"
+            "sourceRecord": "compute/providers/zhipu.json#glm-5v-turbo",
+            "billingSource": "https://docs.bigmodel.cn/cn/guide/start/pricing.md"
           }
         },
         {
@@ -41173,13 +41271,6 @@
               "verification": "inherited-not-reverified"
             },
             {
-              "sourceKey": "extra.cacheStoragePrice",
-              "amount": 0,
-              "currency": "CNY",
-              "unit": "source-unit-unresolved",
-              "verification": "inherited-not-reverified"
-            },
-            {
               "sourceKey": "extra.pricingTiers",
               "amount": [
                 {
@@ -41198,6 +41289,13 @@
               "currency": "CNY",
               "unit": "tiered-source-unit",
               "verification": "inherited-not-reverified"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "智谱国内按量 API，输入、输出与缓存命中为元/百万 token。缓存存储当前限时免费，常规费率待公布。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -41232,14 +41330,15 @@
               ],
               "extraKeys": [
                 "cacheHitPrice",
-                "cacheStoragePrice",
                 "decodeSpeed",
                 "thinking",
                 "inputModalities",
-                "pricingTiers"
+                "pricingTiers",
+                "pricingNotes"
               ]
             },
-            "sourceRecord": "compute/providers/zhipu.json#glm-4.6v"
+            "sourceRecord": "compute/providers/zhipu.json#glm-4.6v",
+            "billingSource": "https://docs.bigmodel.cn/cn/guide/start/pricing.md"
           }
         },
         {
@@ -41329,7 +41428,14 @@
             "kind": "exact",
             "reason": "official-exact-model-identity"
           },
-          "overrides": {},
+          "overrides": {
+            "maxOutputTokens": {
+              "value": 128000,
+              "reason": "保留该 Anthropic 或套餐接入的原有保守预算；智谱标准模型上限不等于此端点硬限。",
+              "evidence": "compute/providers/zhipu.json#glm-5.4",
+              "verification": "local-policy-not-vendor-limit-proof"
+            }
+          },
           "request": {
             "reasoning": {
               "supportedEfforts": [
@@ -41745,6 +41851,12 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/coding-plans/dashscope-coding.json#kimi-k2.5",
               "verification": "inherited-not-reverified"
+            },
+            "maxOutputTokens": {
+              "value": 32768,
+              "reason": "旧百炼套餐客户端预算。原厂开放权重的上下文规格不定义该套餐单次输出硬上限。",
+              "evidence": "compute/coding-plans/dashscope-coding.json#kimi-k2.5",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
           "request": {},
@@ -41939,7 +42051,14 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {},
+          "overrides": {
+            "contextWindow": {
+              "value": 1000000,
+              "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+              "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+              "verification": "local-policy-not-vendor-limit-proof"
+            }
+          },
           "request": {
             "reasoning": {
               "supportedEfforts": [
@@ -42264,18 +42383,23 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {},
+          "overrides": {
+            "contextWindow": {
+              "value": 1000000,
+              "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+              "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+              "verification": "local-policy-not-vendor-limit-proof"
+            },
+            "maxOutputTokens": {
+              "value": 128000,
+              "reason": "保留该 Anthropic 或套餐接入的原有保守预算；智谱标准模型上限不等于此端点硬限。",
+              "evidence": "compute/coding-plans/dashscope-token-plan.json#glm-5.3",
+              "verification": "local-policy-not-vendor-limit-proof"
+            }
+          },
           "request": {
             "constraints": {
               "thinkingOnly": true
-            },
-            "reasoning": {
-              "supportedEfforts": [
-                "low",
-                "high",
-                "max"
-              ],
-              "defaultEffort": "max"
             }
           },
           "billing": [],
@@ -42305,8 +42429,7 @@
               ],
               "extraKeys": [
                 "thinkingDefault",
-                "thinkingOnly",
-                "reasoning"
+                "thinkingOnly"
               ]
             },
             "sourceRecord": "compute/coding-plans/dashscope-token-plan.json#glm-5.3"
@@ -42325,20 +42448,15 @@
               "reason": "保留百炼套餐既有输出预算，套餐独立上限待核",
               "evidence": "compute/coding-plans/dashscope-token-plan.json#glm-5.2",
               "verification": "local-policy-not-vendor-limit-proof"
+            },
+            "contextWindow": {
+              "value": 1000000,
+              "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+              "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
-          "request": {
-            "reasoning": {
-              "supportedEfforts": [
-                "minimal",
-                "low",
-                "medium",
-                "high",
-                "xhigh"
-              ],
-              "defaultEffort": "high"
-            }
-          },
+          "request": {},
           "billing": [],
           "lifecycle": {
             "status": "unknown"
@@ -42362,9 +42480,7 @@
                 "source",
                 "extra"
               ],
-              "extraKeys": [
-                "reasoning"
-              ]
+              "extraKeys": []
             },
             "sourceRecord": "compute/coding-plans/dashscope-token-plan.json#glm-5.2"
           }
@@ -42376,7 +42492,14 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {},
+          "overrides": {
+            "contextWindow": {
+              "value": 1000000,
+              "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+              "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+              "verification": "local-policy-not-vendor-limit-proof"
+            }
+          },
           "request": {
             "reasoning": {
               "supportedEfforts": [
@@ -42429,11 +42552,17 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {},
+          "overrides": {
+            "contextWindow": {
+              "value": 1000000,
+              "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+              "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+              "verification": "local-policy-not-vendor-limit-proof"
+            }
+          },
           "request": {
             "reasoning": {
               "supportedEfforts": [
-                "low",
                 "high",
                 "max"
               ],
@@ -42485,8 +42614,8 @@
           "overrides": {
             "contextWindow": {
               "value": 1000000,
-              "reason": "沿用百炼 Token Plan 客户端预算。公开工具的不同协议设置不定义本入口硬上限。",
-              "evidence": "compute/coding-plans/dashscope-token-plan.json#deepseek-v4-flash-0731",
+              "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+              "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
               "verification": "local-policy-not-vendor-limit-proof"
             },
             "maxOutputTokens": {
@@ -42499,6 +42628,7 @@
           "request": {
             "reasoning": {
               "supportedEfforts": [
+                "low",
                 "high",
                 "max"
               ],
@@ -42572,11 +42702,18 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/coding-plans/dashscope-token-plan.json#qwen3.8-max",
               "verification": "inherited-not-reverified"
+            },
+            "contextWindow": {
+              "value": 1000000,
+              "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+              "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
           "request": {
             "reasoning": {
               "supportedEfforts": [
+                "none",
                 "low",
                 "medium",
                 "xhigh"
@@ -42648,11 +42785,18 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/coding-plans/dashscope-token-plan.json#qwen3.8-flash",
               "verification": "inherited-not-reverified"
+            },
+            "contextWindow": {
+              "value": 1000000,
+              "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+              "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
           "request": {
             "reasoning": {
               "supportedEfforts": [
+                "none",
                 "low",
                 "medium",
                 "xhigh"
@@ -42778,6 +42922,12 @@
               "reason": "保留既有套餐的单次输出预算，不从北京按量 API 推定套餐上限",
               "evidence": "compute/coding-plans/dashscope-token-plan.json#qwen3.7-plus",
               "verification": "local-policy-not-vendor-limit-proof"
+            },
+            "contextWindow": {
+              "value": 1000000,
+              "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+              "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
           "request": {},
@@ -42837,6 +42987,12 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/coding-plans/dashscope-token-plan.json#qwen3.6-plus",
               "verification": "inherited-not-reverified"
+            },
+            "contextWindow": {
+              "value": 1000000,
+              "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+              "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
           "request": {},
@@ -42896,6 +43052,12 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/coding-plans/dashscope-token-plan.json#qwen3.6-flash",
               "verification": "inherited-not-reverified"
+            },
+            "contextWindow": {
+              "value": 1000000,
+              "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+              "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
           "request": {},
@@ -42936,9 +43098,9 @@
           "overrides": {
             "contextWindow": {
               "value": 262144,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/dashscope-token-plan.json#kimi-k2.5",
-              "verification": "inherited-not-reverified"
+              "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+              "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "capabilities": {
               "value": [
@@ -42953,6 +43115,12 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/coding-plans/dashscope-token-plan.json#kimi-k2.5",
               "verification": "inherited-not-reverified"
+            },
+            "maxOutputTokens": {
+              "value": 32768,
+              "reason": "旧百炼套餐客户端预算。原厂开放权重的上下文规格不定义该套餐单次输出硬上限。",
+              "evidence": "compute/coding-plans/dashscope-token-plan.json#kimi-k2.5",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
           "request": {},
@@ -42993,9 +43161,9 @@
           "overrides": {
             "contextWindow": {
               "value": 202752,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/dashscope-token-plan.json#glm-5",
-              "verification": "inherited-not-reverified"
+              "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+              "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "maxOutputTokens": {
               "value": 131072,
@@ -43062,9 +43230,9 @@
             },
             "contextWindow": {
               "value": 196608,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/dashscope-token-plan.json#MiniMax-M2.5",
-              "verification": "inherited-not-reverified"
+              "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+              "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "maxOutputTokens": {
               "value": 8192,
@@ -44590,7 +44758,15 @@
               "defaultEffort": "high"
             }
           },
-          "billing": [],
+          "billing": [
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "个人版积分刊例：每百万 token 未命中输入 120 积分、输出 360 积分、缓存命中输入 6 积分。活动积分优惠按当期规则，缓存写入未单列。",
+              "unit": "annotation",
+              "currency": "unknown",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
           "lifecycle": {
             "status": "active"
           },
@@ -44614,7 +44790,8 @@
                 "extra"
               ],
               "extraKeys": [
-                "reasoning"
+                "reasoning",
+                "pricingNotes"
               ]
             },
             "sourceRecord": "compute/coding-plans/tencent-tokenhub-plan.json#hy4"
@@ -44647,7 +44824,15 @@
               "defaultEffort": "high"
             }
           },
-          "billing": [],
+          "billing": [
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "个人版积分刊例：每百万 token 未命中输入 10 积分、输出 40 积分、缓存命中输入 0.4 积分。活动积分优惠按当期规则，缓存写入未单列。",
+              "unit": "annotation",
+              "currency": "unknown",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
           "lifecycle": {
             "status": "active"
           },
@@ -44671,7 +44856,8 @@
                 "extra"
               ],
               "extraKeys": [
-                "reasoning"
+                "reasoning",
+                "pricingNotes"
               ]
             },
             "sourceRecord": "compute/coding-plans/tencent-tokenhub-plan.json#hy4-flash"
@@ -45197,7 +45383,7 @@
           "billing": [
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "国际 Coding Plan 使用套餐额度，国内按量价表不适用。",
+              "amount": "国际 Coding Plan 按输入、缓存输入、输出 token 加权后除以 10000 扣积分。发布的标准倍率为 6.9 / 1.7 / 24。非高峰模型用量按标准积分的 50% 抵扣，峰时为工作日 14:00–18:00（UTC+8）。",
               "currency": "unknown",
               "unit": "annotation",
               "verification": "officially-verified-access-contract"
@@ -45235,7 +45421,8 @@
                 "pricingNotes"
               ]
             },
-            "sourceRecord": "compute/coding-plans/zhipu-coding.json#glm-5.3"
+            "sourceRecord": "compute/coding-plans/zhipu-coding.json#glm-5.3",
+            "billingSource": "https://docs.z.ai/devpack/overview.md"
           }
         },
         {
@@ -45292,7 +45479,15 @@
               "defaultEffort": "max"
             }
           },
-          "billing": [],
+          "billing": [
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "国际 Coding Plan 按输入、缓存输入、输出 token 加权后除以 10000 扣积分。发布的标准倍率为 2.3 / 0.56 / 8。2026-11-24 至 2027-01-31 活动期间分别为 1.15 / 0.28 / 4。非高峰模型用量按标准积分的 50% 抵扣，峰时为工作日 14:00–18:00（UTC+8）。",
+              "currency": "unknown",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
           "lifecycle": {
             "status": "unknown"
           },
@@ -45323,10 +45518,12 @@
                 "supportsThinking",
                 "thinkingDefault",
                 "thinkingOnly",
-                "reasoning"
+                "reasoning",
+                "pricingNotes"
               ]
             },
-            "sourceRecord": "compute/coding-plans/zhipu-coding.json#glm-5.3-flash"
+            "sourceRecord": "compute/coding-plans/zhipu-coding.json#glm-5.3-flash",
+            "billingSource": "https://docs.z.ai/devpack/overview.md"
           }
         },
         {
@@ -45364,7 +45561,15 @@
               "thinkingOnly": true
             }
           },
-          "billing": [],
+          "billing": [
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "国际 Coding Plan 按输入、缓存输入、输出 token 加权后除以 10000 扣积分。发布的标准倍率为 4.6 / 1.1 / 16。非高峰模型用量按标准积分的 50% 抵扣，峰时为工作日 14:00–18:00（UTC+8）。",
+              "currency": "unknown",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
           "lifecycle": {
             "status": "active"
           },
@@ -45390,10 +45595,12 @@
               "extraKeys": [
                 "reasoning",
                 "adaptiveThinking",
-                "thinkingOnly"
+                "thinkingOnly",
+                "pricingNotes"
               ]
             },
-            "sourceRecord": "compute/coding-plans/zhipu-coding.json#glm-5.4"
+            "sourceRecord": "compute/coding-plans/zhipu-coding.json#glm-5.4",
+            "billingSource": "https://docs.z.ai/devpack/overview.md"
           }
         }
       ],

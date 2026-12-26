@@ -62,7 +62,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `claude-sonnet-5` | 1000000 / 128000 | USD：未声明 / 未声明 | `modelName`→[claude-sonnet5](../SOURCES.md#claude-sonnet5)、`contextWindow`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.adaptiveThinking`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.reasoning.defaultEffort`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.reasoning.supportedEfforts`→[a-code-models-v151](../SOURCES.md#a-code-models-v151) | [claude-models](../SOURCES.md#claude-models)、[claude-sonnet5](../SOURCES.md#claude-sonnet5)、[a-code-models-v151](../SOURCES.md#a-code-models-v151)、[a-sonnet-5-v151](../SOURCES.md#a-sonnet-5-v151)、[claude-code-model-20261226](../SOURCES.md#claude-code-model-20261226) | partial | `daaa7c192cdaa2865f9d20fb67a4ea0310fd1eeb127f1c2aa95c3e125aebf91a` |
+| `claude-sonnet-5` | 1000000 / 128000 | USD：未声明 / 未声明 | `modelName`→[claude-sonnet5](../SOURCES.md#claude-sonnet5)、`contextWindow`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.adaptiveThinking`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.reasoning.defaultEffort`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.reasoning.supportedEfforts`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`maxOutputTokens`→[a-env-v159](../SOURCES.md#a-env-v159) | [claude-models](../SOURCES.md#claude-models)、[claude-sonnet5](../SOURCES.md#claude-sonnet5)、[a-code-models-v151](../SOURCES.md#a-code-models-v151)、[a-sonnet-5-v151](../SOURCES.md#a-sonnet-5-v151)、[claude-code-model-20261226](../SOURCES.md#claude-code-model-20261226)、[a-env-v159](../SOURCES.md#a-env-v159)、[a-limits-v159](../SOURCES.md#a-limits-v159)、[a-sonnet5-v159](../SOURCES.md#a-sonnet5-v159)、[a-life-v159](../SOURCES.md#a-life-v159) | partial | `daaa7c192cdaa2865f9d20fb67a4ea0310fd1eeb127f1c2aa95c3e125aebf91a` |
 
 ### compute/providers/anthropic.json
 
@@ -191,6 +191,10 @@
 - `compute/providers/anthropic-claude.json`。官方 Claude Code 模型配置描述订阅渠道可配置名称，原厂 Messages 独立合同不能证明桥接套餐输出上限与费用。 [claude-code-model-20261226](../SOURCES.md#claude-code-model-20261226) · [claude-sonnet5](../SOURCES.md#claude-sonnet5)
 - `compute/providers/anthropic.json`。现行型号表支持自适应思考，批量 Beta 扩展输出单独计。型号文档要求省略采样参数。原厂计价表核对标准或首档输入 2、输出 10 美元/百万 token，以及 5 分钟、1 小时缓存写入与命中。 [a-adaptive-v157](../SOURCES.md#a-adaptive-v157) · [claude-sonnet5](../SOURCES.md#claude-sonnet5) · [a-price-v157](../SOURCES.md#a-price-v157)
 - `compute/model-specs/anthropic.json`。现行型号表支持自适应思考，批量 Beta 扩展输出单独计。型号文档要求省略采样参数。 [a-adaptive-v157](../SOURCES.md#a-adaptive-v157) · [claude-sonnet5](../SOURCES.md#claude-sonnet5)
+
+## 2026-12-26 批次 159 复核
+
+- `compute/providers/anthropic-claude.json`。Claude Code 环境变量说明将请求的输出上限封顶到对应模型上限，并链接 Messages 模型表。该型号同步表为 128K，本仓采用十进制 128000 作为客户端请求上限。账号是否可用及订阅额度按授权。 [a-env-v159](../SOURCES.md#a-env-v159) · [a-limits-v159](../SOURCES.md#a-limits-v159) · [a-sonnet5-v159](../SOURCES.md#a-sonnet5-v159) · [a-life-v159](../SOURCES.md#a-life-v159)
 
 <!-- source-metadata:start -->
 ```json

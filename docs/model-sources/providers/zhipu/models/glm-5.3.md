@@ -20,6 +20,12 @@
 
 **compute/model-specs/zhipu.json** 型号页明确总窗口 1M、输出 128K，保守十进制记作 1000000 / 128000。官方推荐采样不作为所有兼容端点的默认值，撤掉原固定采样。共享推理能力以型号文档为准。 [glm53](../SOURCES.md#glm53)
 
+## 2026-12-26 批次 159 复核
+
+**compute/providers/zhipu.json** 官方标准模型最大输出是 131072、默认请求输出预算是 65536。国内 Anthropic 接入保留原 128000 保守客户端输出预算，兼容指南未公开精确硬限。 [glm-cn-messages-v159](../SOURCES.md#glm-cn-messages-v159)、[glm-cn-overview-v159](../SOURCES.md#glm-cn-overview-v159)、[glm-cn-output-matrix-v159](../SOURCES.md#glm-cn-output-matrix-v159)
+
+**compute/coding-plans/zhipu-coding.json** 国际 Coding Plan 公开精确型号及积分系数：输入 / 缓存输入 / 输出 6.9 / 1.7 / 24。积分按加权 token 除 10000，非高峰按标准积分一半。保留 1048576 / 131072 客户端预算；普通短名在该兼容端点的单次硬限未公开。 [glm-intl-credits-v159](../SOURCES.md#glm-intl-credits-v159)、[glm-intl-messages-v159](../SOURCES.md#glm-intl-messages-v159)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -73,7 +79,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5.3` | 1000000 / 128000 | CNY：8 / 28 | `extra.cacheHitPrice`→[glm-pricing](../SOURCES.md#glm-pricing)、`extra.reasoning.defaultEffort`→[glm53](../SOURCES.md#glm53)、`extra.reasoning.supportedEfforts`→[glm53](../SOURCES.md#glm53)、`extra.thinkingOnly`→[glm53](../SOURCES.md#glm53)、`inputPrice`→[glm-pricing](../SOURCES.md#glm-pricing)、`modelName`→[glm53](../SOURCES.md#glm53)、`outputPrice`→[glm-pricing](../SOURCES.md#glm-pricing) | [glm-pricing](../SOURCES.md#glm-pricing)、[glm53](../SOURCES.md#glm53)、[zhipu-cn-api-review-20261226](../SOURCES.md#zhipu-cn-api-review-20261226)、[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226) | partial | `ba076239af31ce56d8ba0eb66d7987238b571e590cb88d7d77a653ecc9bccaac` |
+| `glm-5.3` | 1000000 / 128000 | CNY：8 / 28 | `extra.cacheHitPrice`→[glm-pricing](../SOURCES.md#glm-pricing)、`extra.reasoning.defaultEffort`→[glm53](../SOURCES.md#glm53)、`extra.reasoning.supportedEfforts`→[glm53](../SOURCES.md#glm53)、`extra.thinkingOnly`→[glm53](../SOURCES.md#glm53)、`inputPrice`→[glm-pricing](../SOURCES.md#glm-pricing)、`modelName`→[glm53](../SOURCES.md#glm53)、`outputPrice`→[glm-pricing](../SOURCES.md#glm-pricing) | [glm-pricing](../SOURCES.md#glm-pricing)、[glm53](../SOURCES.md#glm53)、[zhipu-cn-api-review-20261226](../SOURCES.md#zhipu-cn-api-review-20261226)、[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、[glm-cn-messages-v159](../SOURCES.md#glm-cn-messages-v159)、[glm-cn-overview-v159](../SOURCES.md#glm-cn-overview-v159)、[glm-cn-output-matrix-v159](../SOURCES.md#glm-cn-output-matrix-v159) | partial | `ba076239af31ce56d8ba0eb66d7987238b571e590cb88d7d77a653ecc9bccaac` |
 
 ### compute/coding-plans/zhipu-coding.json
 
@@ -110,7 +116,7 @@
   },
   "extra.adaptiveThinking": true,
   "extra.thinkingOnly": true,
-  "extra.pricingNotes": "国际 Coding Plan 使用套餐额度，国内按量价表不适用。"
+  "extra.pricingNotes": "国际 Coding Plan 按输入、缓存输入、输出 token 加权后除以 10000 扣积分。发布的标准倍率为 6.9 / 1.7 / 24。非高峰模型用量按标准积分的 50% 抵扣，峰时为工作日 14:00–18:00（UTC+8）。"
 }
 ```
 <!-- source-details:end -->
@@ -119,7 +125,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5.3` | 1048576 / 131072 | 套餐：未声明 / 未声明 | `extra.adaptiveThinking`→[glm-plan-intl](../SOURCES.md#glm-plan-intl)、`extra.reasoning.defaultEffort`→[glm53](../SOURCES.md#glm53)、`extra.reasoning.supportedEfforts`→[glm53](../SOURCES.md#glm53)、`extra.thinkingOnly`→[glm53](../SOURCES.md#glm53)、`modelName`→[glm53](../SOURCES.md#glm53) | [glm-plan-intl](../SOURCES.md#glm-plan-intl)、[glm53](../SOURCES.md#glm53)、[glm54-coding-model-switch-v158](../SOURCES.md#glm54-coding-model-switch-v158)、[zhipu-context-review-20261226](../SOURCES.md#zhipu-context-review-20261226)、[zhipu-coding-review-20261226](../SOURCES.md#zhipu-coding-review-20261226) | partial | `efd1d66a3d265c0282d5139c856a5acdcc19a0953a1f7fbd90c8f3f99c46c7cd` |
+| `glm-5.3` | 1048576 / 131072 | 套餐：未声明 / 未声明 | `extra.adaptiveThinking`→[glm-plan-intl](../SOURCES.md#glm-plan-intl)、`extra.reasoning.defaultEffort`→[glm53](../SOURCES.md#glm53)、`extra.reasoning.supportedEfforts`→[glm53](../SOURCES.md#glm53)、`extra.thinkingOnly`→[glm53](../SOURCES.md#glm53)、`modelName`→[glm53](../SOURCES.md#glm53)、`extra.pricingNotes`→[glm-intl-credits-v159](../SOURCES.md#glm-intl-credits-v159) | [glm-plan-intl](../SOURCES.md#glm-plan-intl)、[glm53](../SOURCES.md#glm53)、[glm54-coding-model-switch-v158](../SOURCES.md#glm54-coding-model-switch-v158)、[zhipu-context-review-20261226](../SOURCES.md#zhipu-context-review-20261226)、[zhipu-coding-review-20261226](../SOURCES.md#zhipu-coding-review-20261226)、[glm-intl-credits-v159](../SOURCES.md#glm-intl-credits-v159)、[glm-intl-messages-v159](../SOURCES.md#glm-intl-messages-v159) | partial | `d313ecac7833b98900b368de467c9694a7fd47b39806b77ebf6b3993929354b7` |
 
 ### compute/model-specs/zhipu.json
 

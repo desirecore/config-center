@@ -386,6 +386,32 @@
 
 [官方正文](https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md) · 2026-12-26 · `fetched`。同 Coding Plan OpenAI 兼容接入的 Pi 手工客户端样例，区分示例预算与服务端硬上限。
 
+## 2026-12-26 批次 159 来源复核
+
+### ark-catalog-id-v159
+
+[官方来源](https://docs.volcengine.com/docs/zh/ark/model-list.md) · 2026-12-26 · `fetched`。北京按量模型表，区别 Seed 260428/260628 和 Seedance 260128/260615 精确日期版。
+
+### ark-chat-defaults-v159
+
+[官方来源](https://docs.volcengine.com/docs/zh/ark/chat-api.md) · 2026-12-26 · `fetched`。北京按量 Chat API 对 temperature 的 1.0 默认值、固定参数和指定型号例外分开列示。
+
+### ark-pi-client-v159
+
+[官方来源](https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md) · 2026-12-26 · `fetched`。北京个人 Coding Plan OpenAI 兼容 Pi 配置。GLM-5.4 和 DeepSeek V4.1 Flash 1214 的 contextWindow 1024000 是示例，不证明精确服务端上限。
+
+### ark-personal-scope-v159
+
+[官方来源](https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-plan-overview.md) · 2026-12-26 · `fetched`。个人版模型范围、公开窗口和输出长度及控制台默认思考说明。
+
+### ark-personal-eos-v159
+
+[官方来源](https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-model-deprecation.md) · 2026-12-26 · `fetched`。个人 Coding Plan 停服公告，区别 Seed 2.1 Turbo 订阅退场和同名按量日期版。
+
+### ark-video-bill-v159
+
+[官方来源](https://docs.volcengine.com/docs/zh/ark/model-pricing.md) · 2026-12-26 · `fetched`。北京按量视频计价表，Seedance 按具体日期版、分辨率、输入模式和生成时长或相应 token 计费。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1200,6 +1226,66 @@
       "checkedAt": "2026-12-26",
       "scope": "同 Coding Plan OpenAI 兼容接入的 Pi 手工客户端样例，区分示例预算与服务端硬上限。",
       "contentSha256": "49adb51984785fecb7eb56f2434f34433839a8fe60f542b3720d292d29e9843d"
+    },
+    {
+      "id": "ark-catalog-id-v159",
+      "url": "https://docs.volcengine.com/docs/zh/ark/model-list.md",
+      "resolvedUrl": "https://docs.volcengine.com/docs/zh/ark/model-list.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "北京按量模型表，区别 Seed 260428/260628 和 Seedance 260128/260615 精确日期版。",
+      "contentSha256": "4092cca1fa4df515bbfe149b09c2ac049f640508f637e8a5ff4c90ce845eae7e"
+    },
+    {
+      "id": "ark-chat-defaults-v159",
+      "url": "https://docs.volcengine.com/docs/zh/ark/chat-api.md",
+      "resolvedUrl": "https://docs.volcengine.com/docs/zh/ark/chat-api.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "北京按量 Chat API 对 temperature 的 1.0 默认值、固定参数和指定型号例外分开列示。",
+      "contentSha256": "20c5ffb1ff77f67daeb1e95e102b4db3c5ee329893ccc0635903fcb6fbde4120"
+    },
+    {
+      "id": "ark-pi-client-v159",
+      "url": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+      "resolvedUrl": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "北京个人 Coding Plan OpenAI 兼容 Pi 配置。GLM-5.4 和 DeepSeek V4.1 Flash 1214 的 contextWindow 1024000 是示例，不证明精确服务端上限。",
+      "contentSha256": "49adb51984785fecb7eb56f2434f34433839a8fe60f542b3720d292d29e9843d"
+    },
+    {
+      "id": "ark-personal-scope-v159",
+      "url": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-plan-overview.md",
+      "resolvedUrl": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-plan-overview.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "个人版模型范围、公开窗口和输出长度及控制台默认思考说明。",
+      "contentSha256": "0108cb0078627463eac18f5cb7bc7aca861d795b8231f82cc1c4fa8bcbb208fb"
+    },
+    {
+      "id": "ark-personal-eos-v159",
+      "url": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-model-deprecation.md",
+      "resolvedUrl": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-model-deprecation.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "个人 Coding Plan 停服公告，区别 Seed 2.1 Turbo 订阅退场和同名按量日期版。",
+      "contentSha256": "42dc6f86a911026ecc484ea911571e83af99a5995de24e035dc14c44e497e66b"
+    },
+    {
+      "id": "ark-video-bill-v159",
+      "url": "https://docs.volcengine.com/docs/zh/ark/model-pricing.md",
+      "resolvedUrl": "https://docs.volcengine.com/docs/zh/ark/model-pricing.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "北京按量视频计价表，Seedance 按具体日期版、分辨率、输入模式和生成时长或相应 token 计费。",
+      "contentSha256": "8044ffcf5df0405c0946ad02ae8e427e05564b497d9a4611590afaed3b072e1a"
     }
   ]
 }

@@ -74,7 +74,7 @@ test('TokenHub 两条接入独立启用，套餐与按量不共享密钥、计�
       assert.equal(result.eligibleForCall, true)
       assert.equal(result.eligibleForAutoRouting, false)
       if (p === plan) {
-        assert.deepEqual(m.billing, [])
+        assert.ok(m.billing.every(item => item.sourceKey === 'extra.pricingNotes' && item.unit === 'annotation'))
         assert.equal(row.inputPrice, undefined)
         assert.equal(row.outputPrice, undefined)
         assert.equal(row.extra?.cachedInputPrice, undefined)
@@ -93,6 +93,7 @@ test('TokenHub 两条接入独立启用，套餐与按量不共享密钥、计�
   for (const [id, input, output, cached] of [['hy4', 6, 18, 0.3], ['hy4-flash', 0.5, 2, 0.02]]) {
     const row = api.models.find(m => m.modelName === id)
     assert.deepEqual([row.inputPrice, row.outputPrice, row.extra.cachedInputPrice], [input, output, cached])
-    assert.ok(plan.models.some(m => m.modelName === id))
+    const subscribed = plan.models.find(m => m.modelName === id)
+    assert.match(subscribed.extra.pricingNotes, id === 'hy4' ? /120 积分.+360 积分.+6 积分/ : /10 积分.+40 积分.+0\.4 积分/)
   }
 })

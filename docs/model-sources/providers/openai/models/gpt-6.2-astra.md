@@ -173,7 +173,7 @@ Ultra是上层subagents编排，Ultrafast是速度层级；二者都不作为新
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6.2-astra` | 272000 / 128000 | USD：未声明 / 未声明 | `modelName`→[openai-work-models-20261118](../SOURCES.md#openai-work-models-20261118)、`contextWindow`→[openai-work-models-20261118](../SOURCES.md#openai-work-models-20261118)、`extra.reasoning.supportedEfforts`→[o-git-v151](../SOURCES.md#o-git-v151) | [openai-work-models-20261118](../SOURCES.md#openai-work-models-20261118)、[o-git-v151](../SOURCES.md#o-git-v151) | partial | `c83f16734afe4ea850befe577bed32d520fe06ebf3da91f0d5a399fe236a728a` |
+| `gpt-6.2-astra` | 272000 / 128000 | USD：未声明 / 未声明 | `modelName`→[openai-work-models-20261118](../SOURCES.md#openai-work-models-20261118)、`contextWindow`→[openai-work-models-20261118](../SOURCES.md#openai-work-models-20261118)、`extra.reasoning.supportedEfforts`→[o-git-v151](../SOURCES.md#o-git-v151) | [openai-work-models-20261118](../SOURCES.md#openai-work-models-20261118)、[o-git-v151](../SOURCES.md#o-git-v151)、[codex-models-v159](../SOURCES.md#codex-models-v159)、[codex-request-v159](../SOURCES.md#codex-request-v159)、[codex-model-info-v159](../SOURCES.md#codex-model-info-v159)、[o-codex-v159](../SOURCES.md#o-codex-v159) | partial | `c83f16734afe4ea850befe577bed32d520fe06ebf3da91f0d5a399fe236a728a` |
 
 ## 待核实项
 
@@ -188,6 +188,10 @@ Ultra是上层subagents编排，Ultrafast是速度层级；二者都不作为新
 ## 2026-12-26 批次 158 复核
 
 - `compute/providers/openai.json`。部署指南逐项确认原厂 Responses 的 low、medium、high、xhigh、max；推理指南确认拒绝 none。 [openai-o-deploy-v158](../SOURCES.md#openai-o-deploy-v158)
+
+## 2026-12-26 批次 159 复核
+
+- `compute/providers/openai-codex.json`。固定提交的模型目录与协议结构公开上下文、可配置上限和截断策略。Codex ResponsesApiRequest 字段未列独立 max_output_tokens。128000 继续作为本仓请求规划值，订阅上限和额度依账号与实际路由。 [codex-models-v159](../SOURCES.md#codex-models-v159) · [codex-request-v159](../SOURCES.md#codex-request-v159) · [codex-model-info-v159](../SOURCES.md#codex-model-info-v159) · [o-codex-v159](../SOURCES.md#o-codex-v159)
 
 <!-- source-metadata:start -->
 ```json

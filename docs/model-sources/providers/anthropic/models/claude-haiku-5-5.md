@@ -123,7 +123,7 @@ Haiku 5.5 的 1M/128K 沿用本仓 Anthropic 十进制换算为 1000000/128000�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `claude-haiku-5-5` | 1000000 / 128000 | USD：未声明 / 未声明 | `modelName`→[claude-haiku55-code](../SOURCES.md#claude-haiku55-code)、`extra.reasoning`→[claude-haiku55-effort](../SOURCES.md#claude-haiku55-effort)、`extra.adaptiveThinking`→[claude-haiku55](../SOURCES.md#claude-haiku55)、`extra.samplingParametersDeprecated`→[claude-haiku55-changes](../SOURCES.md#claude-haiku55-changes)、`extra.thinkingRoundTrip.enabled`→[claude-haiku55-migration](../SOURCES.md#claude-haiku55-migration)、`extra.thinkingRoundTrip.protocol`→[claude-haiku55-migration](../SOURCES.md#claude-haiku55-migration)、`extra.thinkingToolTurnValidation`→[claude-haiku55-migration](../SOURCES.md#claude-haiku55-migration)、`contextWindow`→[anthropic-a-cli-v158](../SOURCES.md#anthropic-a-cli-v158) | [claude-haiku55-code](../SOURCES.md#claude-haiku55-code)、[claude-haiku55-effort](../SOURCES.md#claude-haiku55-effort)、[claude-haiku55](../SOURCES.md#claude-haiku55)、[claude-haiku55-changes](../SOURCES.md#claude-haiku55-changes)、[claude-haiku55-migration](../SOURCES.md#claude-haiku55-migration)、[claude-code-model-20261226](../SOURCES.md#claude-code-model-20261226)、[anthropic-a-cli-v158](../SOURCES.md#anthropic-a-cli-v158) | partial | `5cddfc5df4bb998bf11f91f64626eda8434357e87d7389e8c6f59b7f22299f28` |
+| `claude-haiku-5-5` | 1000000 / 128000 | USD：未声明 / 未声明 | `modelName`→[claude-haiku55-code](../SOURCES.md#claude-haiku55-code)、`extra.reasoning`→[claude-haiku55-effort](../SOURCES.md#claude-haiku55-effort)、`extra.adaptiveThinking`→[claude-haiku55](../SOURCES.md#claude-haiku55)、`extra.samplingParametersDeprecated`→[claude-haiku55-changes](../SOURCES.md#claude-haiku55-changes)、`extra.thinkingRoundTrip.enabled`→[claude-haiku55-migration](../SOURCES.md#claude-haiku55-migration)、`extra.thinkingRoundTrip.protocol`→[claude-haiku55-migration](../SOURCES.md#claude-haiku55-migration)、`extra.thinkingToolTurnValidation`→[claude-haiku55-migration](../SOURCES.md#claude-haiku55-migration)、`contextWindow`→[anthropic-a-cli-v158](../SOURCES.md#anthropic-a-cli-v158)、`maxOutputTokens`→[a-env-v159](../SOURCES.md#a-env-v159) | [claude-haiku55-code](../SOURCES.md#claude-haiku55-code)、[claude-haiku55-effort](../SOURCES.md#claude-haiku55-effort)、[claude-haiku55](../SOURCES.md#claude-haiku55)、[claude-haiku55-changes](../SOURCES.md#claude-haiku55-changes)、[claude-haiku55-migration](../SOURCES.md#claude-haiku55-migration)、[claude-code-model-20261226](../SOURCES.md#claude-code-model-20261226)、[anthropic-a-cli-v158](../SOURCES.md#anthropic-a-cli-v158)、[a-env-v159](../SOURCES.md#a-env-v159)、[a-limits-v159](../SOURCES.md#a-limits-v159)、[a-haiku55-v159](../SOURCES.md#a-haiku55-v159)、[a-life-v159](../SOURCES.md#a-life-v159) | partial | `5cddfc5df4bb998bf11f91f64626eda8434357e87d7389e8c6f59b7f22299f28` |
 
 ### compute/providers/anthropic.json
 
@@ -213,6 +213,10 @@ Haiku 5.5 的 1M/128K 沿用本仓 Anthropic 十进制换算为 1000000/128000�
 ## 2026-12-26 批次 158 复核
 
 - `compute/providers/anthropic-claude.json`。Claude Code 明示 Haiku 5.5 默认 1M，可配置更小窗口及提前整理历史。独立单次输出预算缺少订阅合同证明。 [anthropic-a-cli-v158](../SOURCES.md#anthropic-a-cli-v158)
+
+## 2026-12-26 批次 159 复核
+
+- `compute/providers/anthropic-claude.json`。Claude Code 环境变量说明将请求的输出上限封顶到对应模型上限，并链接 Messages 模型表。该型号同步表为 128K，本仓采用十进制 128000 作为客户端请求上限。账号是否可用及订阅额度按授权。 [a-env-v159](../SOURCES.md#a-env-v159) · [a-limits-v159](../SOURCES.md#a-limits-v159) · [a-haiku55-v159](../SOURCES.md#a-haiku55-v159) · [a-life-v159](../SOURCES.md#a-life-v159)
 
 <!-- source-metadata:start -->
 ```json

@@ -249,6 +249,24 @@ Hy4 与 Hy4.1 Flash 的默认思考和推理档位，以及工具调用轮回填
 
 [官方正文](https://cloud.tencent.com/document/product/1823/131208) · 2026-12-26 · `fetched`。原厂网页正文列按量 hy4 与 hy4-flash 默认 high，可传 high 或 no_think。本仓仅映射已支持的 high，未把 no_think 当作 none。
 
+## 2026-12-26 批次 159 来源复核
+
+### tx-plan-credits-v159
+
+[官方来源](https://cloud.tencent.com/document/product/1823/133811) · 2026-12-26 · `fetched`。腾讯原厂页面通过网页读取器核对正文。个人版 Hy4.1 flash 与 Hy4 的积分刊例价、优惠栏目和 API 调用 ID，区别按量 API 费率。
+
+### tx-language-wire-v159
+
+[官方来源](https://cloud.tencent.com/document/product/1823/130079) · 2026-12-26 · `fetched`。腾讯原厂页面通过网页读取器核对正文。TokenHub 支持 OpenAI Chat、Responses 与 Anthropic，Hy4.1 flash 继续使用 hy4-flash。
+
+### tx-catalog-v159
+
+[官方来源](https://cloud.tencent.com/document/product/1823/130051) · 2026-12-26 · `fetched`。腾讯原厂页面通过网页读取器核对 1M/960k/64k 的模型目录；未据此确认个人版的独立硬限。
+
+### tx-hy3-retire-v159
+
+[官方来源](https://cloud.tencent.com/announce/detail/2602) · 2026-12-26 · `fetched`。腾讯原厂公告通过网页读取器核对，2026-12-30 北京时间零点下线 Hy3，仅对符合条件的用户自动切换至 hy4-flash。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -691,6 +709,42 @@ Hy4 与 Hy4.1 Flash 的默认思考和推理档位，以及工具调用轮回填
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "scope": "原厂网页正文列按量 hy4 与 hy4-flash 默认 high，可传 high 或 no_think。本仓仅映射已支持的 high，未把 no_think 当作 none。"
+    },
+    {
+      "id": "tx-plan-credits-v159",
+      "url": "https://cloud.tencent.com/document/product/1823/133811",
+      "resolvedUrl": "https://cloud.tencent.com/document/product/1823/133811",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "腾讯原厂页面通过网页读取器核对正文。个人版 Hy4.1 flash 与 Hy4 的积分刊例价、优惠栏目和 API 调用 ID，区别按量 API 费率。"
+    },
+    {
+      "id": "tx-language-wire-v159",
+      "url": "https://cloud.tencent.com/document/product/1823/130079",
+      "resolvedUrl": "https://cloud.tencent.com/document/product/1823/130079",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "腾讯原厂页面通过网页读取器核对正文。TokenHub 支持 OpenAI Chat、Responses 与 Anthropic，Hy4.1 flash 继续使用 hy4-flash。"
+    },
+    {
+      "id": "tx-catalog-v159",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "resolvedUrl": "https://cloud.tencent.com/document/product/1823/130051",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "腾讯原厂页面通过网页读取器核对 1M/960k/64k 的模型目录；未据此确认个人版的独立硬限。"
+    },
+    {
+      "id": "tx-hy3-retire-v159",
+      "url": "https://cloud.tencent.com/announce/detail/2602",
+      "resolvedUrl": "https://cloud.tencent.com/announce/detail/2602",
+      "kind": "official-announcement",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "腾讯原厂公告通过网页读取器核对，2026-12-30 北京时间零点下线 Hy3，仅对符合条件的用户自动切换至 hy4-flash。"
     }
   ]
 }

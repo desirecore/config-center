@@ -765,6 +765,52 @@ Codex 官方模型与账号可用范围。独立输出限额按实际路由。 [
 
 直接 Responses 的 GPT-6.2 Astra 和 Sol 支持 low、medium、high、xhigh、max。 [官方资料](https://developers.openai.com/api/docs/guides/deployment-checklist.md)
 
+## 2026-12-26 批次 159 复核
+
+### codex-models-v159
+
+固定提交中的 Codex 模型目录，分别核对基础上下文、可配置上限、显示状态、退场日期和客户端支持档位。 [官方资料](https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/models-manager/models.json)
+
+### codex-request-v159
+
+Codex ResponsesApiRequest 原厂请求结构，公开序列化字段没有 max_output_tokens。 [官方资料](https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/codex-api/src/common.rs#L419-L449)
+
+### codex-model-info-v159
+
+Codex ModelInfo 把默认上下文、最大上下文、自动压缩阈值和截断策略分列。 [官方资料](https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/protocol/src/openai_models.rs#L441-L517)
+
+### o-codex-v159
+
+Codex 官方选型和退役安排，区分订阅路由与按量 API。 [官方资料](https://learn.chatgpt.com/docs/models)
+
+### o-astra-v159
+
+GPT-6 Astra 官方模型卡列出五档请求 effort 与原厂输出上限。 [官方资料](https://developers.openai.com/api/docs/models/gpt-6-astra.md)
+
+### o-astra63-v159
+
+GPT-6.3 Astra 原厂 Responses 固定推理档位及 persistent 的请求区别。 [官方资料](https://developers.openai.com/api/docs/models/gpt-6.3-astra.md)
+
+### o-deploy-v159
+
+OpenAI 部署清单列出 GPT-6.3 Astra Responses 档位并给出推理启用时省略采样参数的合同。 [官方资料](https://developers.openai.com/api/docs/guides/deployment-checklist.md)
+
+### o-whisper-v159
+
+OpenAI 发布的 whisper-large-v3 权重仓库，仓库名称适用于权重识别。 [官方资料](https://huggingface.co/openai/whisper-large-v3)
+
+### or56luna-v159
+
+OpenRouter 精确 GPT-5.6 Luna Pro slug、路由及上限。 [官方资料](https://openrouter.ai/api/v1/models/openai/gpt-5.6-luna-pro/endpoints)
+
+### or56sol-v159
+
+OpenRouter 精确 GPT-5.6 Sol Pro slug、路由及上限。 [官方资料](https://openrouter.ai/api/v1/models/openai/gpt-5.6-sol-pro/endpoints)
+
+### or56terra-v159
+
+OpenRouter 精确 GPT-5.6 Terra Pro slug、路由及上限。 [官方资料](https://openrouter.ai/api/v1/models/openai/gpt-5.6-terra-pro/endpoints)
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -2322,6 +2368,116 @@ Codex 官方模型与账号可用范围。独立输出限额按实际路由。 [
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "308abe27453cfec8730ae2a2a5dfa8ac011a41c3faf7b3f1322e06bf77c6f063"
+    },
+    {
+      "id": "codex-models-v159",
+      "url": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/models-manager/models.json",
+      "resolvedUrl": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/models-manager/models.json",
+      "kind": "official-repository",
+      "scope": "固定提交中的 Codex 模型目录，分别核对基础上下文、可配置上限、显示状态、退场日期和客户端支持档位。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "46a084eb29fd60c0c70794695f30cf0a427f02622e5c5888001bd010de64d8cb"
+    },
+    {
+      "id": "codex-request-v159",
+      "url": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/codex-api/src/common.rs#L419-L449",
+      "resolvedUrl": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/codex-api/src/common.rs#L419-L449",
+      "kind": "official-repository",
+      "scope": "Codex ResponsesApiRequest 原厂请求结构，公开序列化字段没有 max_output_tokens。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "744cb58a36b249c8533e623cb9e26be5438f6af4d3f6498f5ab69a4f7a92f273"
+    },
+    {
+      "id": "codex-model-info-v159",
+      "url": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/protocol/src/openai_models.rs#L441-L517",
+      "resolvedUrl": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/protocol/src/openai_models.rs#L441-L517",
+      "kind": "official-repository",
+      "scope": "Codex ModelInfo 把默认上下文、最大上下文、自动压缩阈值和截断策略分列。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "94a682051e5c5050d1f00055e88edaacf4374e5829aad69cf2c8ba7d734d8131"
+    },
+    {
+      "id": "o-codex-v159",
+      "url": "https://learn.chatgpt.com/docs/models",
+      "resolvedUrl": "https://learn.chatgpt.com/docs/models",
+      "kind": "official-doc",
+      "scope": "Codex 官方选型和退役安排，区分订阅路由与按量 API。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "ece7253cd5042ef0894f4de2f655dd82aee8e8557c2eae6cdb844daca7a5a2c4"
+    },
+    {
+      "id": "o-astra-v159",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6-astra.md",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-6-astra.md",
+      "kind": "official-doc",
+      "scope": "GPT-6 Astra 官方模型卡列出五档请求 effort 与原厂输出上限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "00102d1e23258124cc870f5215d85335c54b5f62ce90f26d9c2d598489f9bac3"
+    },
+    {
+      "id": "o-astra63-v159",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
+      "kind": "official-doc",
+      "scope": "GPT-6.3 Astra 原厂 Responses 固定推理档位及 persistent 的请求区别。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "80500627f25b9deb1b49d732b50323a97fa3f43eb8969d459e8037ec4d20c45a"
+    },
+    {
+      "id": "o-deploy-v159",
+      "url": "https://developers.openai.com/api/docs/guides/deployment-checklist.md",
+      "resolvedUrl": "https://developers.openai.com/api/docs/guides/deployment-checklist.md",
+      "kind": "official-doc",
+      "scope": "OpenAI 部署清单列出 GPT-6.3 Astra Responses 档位并给出推理启用时省略采样参数的合同。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "308abe27453cfec8730ae2a2a5dfa8ac011a41c3faf7b3f1322e06bf77c6f063"
+    },
+    {
+      "id": "o-whisper-v159",
+      "url": "https://huggingface.co/openai/whisper-large-v3",
+      "resolvedUrl": "https://huggingface.co/openai/whisper-large-v3",
+      "kind": "official-doc",
+      "scope": "OpenAI 发布的 whisper-large-v3 权重仓库，仓库名称适用于权重识别。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "cf65d8e400cb065bc8e84dabc52b437707c312429b746dd07a6cbb4d77f3cccb"
+    },
+    {
+      "id": "or56luna-v159",
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-5.6-luna-pro/endpoints",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/openai/gpt-5.6-luna-pro/endpoints",
+      "kind": "official-api",
+      "scope": "OpenRouter 精确 GPT-5.6 Luna Pro slug、路由及上限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "d3ae70b1d1fb44a7a8f17078028fc08676f3dd59b9c6d914559935ed0c958bbc"
+    },
+    {
+      "id": "or56sol-v159",
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-5.6-sol-pro/endpoints",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/openai/gpt-5.6-sol-pro/endpoints",
+      "kind": "official-api",
+      "scope": "OpenRouter 精确 GPT-5.6 Sol Pro slug、路由及上限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "230bbfa20e166e75cfae35871ba5791a3e005aeece7065c8e8d5dd8351f5d8a2"
+    },
+    {
+      "id": "or56terra-v159",
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-5.6-terra-pro/endpoints",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/openai/gpt-5.6-terra-pro/endpoints",
+      "kind": "official-api",
+      "scope": "OpenRouter 精确 GPT-5.6 Terra Pro slug、路由及上限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "3826e88d8e32e44177a19a2476d66252e907b1a56ed1ba43d2563fca42a32c17"
     }
   ]
 }

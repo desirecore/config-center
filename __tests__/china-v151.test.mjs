@@ -93,7 +93,8 @@ test('星火 Ultra 与独立思考端点分开，GLM-5.2 共享上限不扩大�
   assert.ok(ultra.capabilities.includes('tool_use'))
   assert.equal(ultra.maxOutputTokens, 32768)
   assert.equal(row('providers/xunfei-x2', 'spark-x').maxOutputTokens, 131072)
-  assert.equal(spec('zhipu:glm-5.2').facts.maxOutputTokens, 128000)
+  assert.equal(spec('zhipu:glm-5.2').facts.maxOutputTokens, 131072)
+  assert.equal(row('providers/zhipu', 'glm-5.2').maxOutputTokens, 128000)
   assert.equal(row('coding-plans/dashscope-token-plan', 'glm-5.2').maxOutputTokens, 32768)
   for (const id of ['qwen3-235b', 'qwen3-coder-480b']) {
     const proofs = source('alibaba', id).records.find(r => r.config === 'compute/model-specs/qwen.json').fieldSources

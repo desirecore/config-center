@@ -68,7 +68,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5.6-luna-pro` | 1050000 / 128000 | 非计价主数据 | `spec.contextWindow`→[or-56-luna-pro-v152](../SOURCES.md#or-56-luna-pro-v152)、`spec.maxOutputTokens`→[or-56-luna-pro-v152](../SOURCES.md#or-56-luna-pro-v152)、`spec.supportsReasoning`→[or-56-luna-pro-v152](../SOURCES.md#or-56-luna-pro-v152) | [openai-models](../SOURCES.md#openai-models)、[o-56pro-v151](../SOURCES.md#o-56pro-v151)、[o-56-v151](../SOURCES.md#o-56-v151)、[o-gpt-5-6-luna-pro-v151](../SOURCES.md#o-gpt-5-6-luna-pro-v151)、[or-56-luna-pro-v152](../SOURCES.md#or-56-luna-pro-v152)、[o-56-mode-v152](../SOURCES.md#o-56-mode-v152)、[o-56-regions-v152](../SOURCES.md#o-56-regions-v152) | partial | `bb7feaaaef73fdcefc90189d3793bfcb988a4cce56d7d60f940e067dcfaefadf` |
+| `gpt-5.6-luna-pro` | 1050000 / 128000 | 非计价主数据 | `spec.contextWindow`→[or-56-luna-pro-v152](../SOURCES.md#or-56-luna-pro-v152)、`spec.maxOutputTokens`→[or-56-luna-pro-v152](../SOURCES.md#or-56-luna-pro-v152)、`spec.supportsReasoning`→[or-56-luna-pro-v152](../SOURCES.md#or-56-luna-pro-v152)、`match.exact.1`→[or56luna-v159](../SOURCES.md#or56luna-v159) | [openai-models](../SOURCES.md#openai-models)、[o-56pro-v151](../SOURCES.md#o-56pro-v151)、[o-56-v151](../SOURCES.md#o-56-v151)、[o-gpt-5-6-luna-pro-v151](../SOURCES.md#o-gpt-5-6-luna-pro-v151)、[or-56-luna-pro-v152](../SOURCES.md#or-56-luna-pro-v152)、[o-56-mode-v152](../SOURCES.md#o-56-mode-v152)、[o-56-regions-v152](../SOURCES.md#o-56-regions-v152)、[or56luna-v159](../SOURCES.md#or56luna-v159) | partial | `bb7feaaaef73fdcefc90189d3793bfcb988a4cce56d7d60f940e067dcfaefadf` |
 
 ## 下次更新核查
 
@@ -77,6 +77,10 @@
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 159 复核
+
+- `compute/model-specs/openai.json`。OpenRouter 路由端点文件确认带 openai/ 前缀的精确模型名。不带前缀的共享键用于本地匹配。 [or56luna-v159](../SOURCES.md#or56luna-v159)
 
 <!-- source-metadata:start -->
 ```json

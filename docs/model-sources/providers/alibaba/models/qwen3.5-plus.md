@@ -20,6 +20,10 @@
 
 **compute/model-specs/qwen.json** 官方兼容接口按思考模式和载荷分别取采样默认值，撤掉单一温度与 top_p 配置，由服务端按当前模式处理。原已核模型尺寸与按量费率保留。 [ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158)、[ali-qwen3-5-plus-20261226](../SOURCES.md#ali-qwen3-5-plus-20261226)
 
+## 2026-12-26 批次 159 复核
+
+**compute/coding-plans/dashscope-coding.json** 旧 Coding Plan 公开枚举包含该精确 ID；同入口 Qwen Code 预设公开窗口，另有 OpenCode Anthropic 配置供对照。保留 65536 token 客户端输出预算，Chat 套餐硬限待核。 2027-01-19 停服公告覆盖按量，当前旧套餐入口仍公开列此型号。 [ali-coding-retain-v159](../SOURCES.md#ali-coding-retain-v159)、[ali-qc-coding-openai-v159](../SOURCES.md#ali-qc-coding-openai-v159)、[ali-plan-examples-v159](../SOURCES.md#ali-plan-examples-v159)、[ali-retirement-v159](../SOURCES.md#ali-retirement-v159)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -54,7 +58,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.5-plus` | 1000000 / 65536 | 套餐：未声明 / 未声明 | `modelName`→[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226)、`contextWindow`→[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226) | partial | `4afffb7ff798559948a916a9874265048a1ac2a5f612eee9b0acf599dba52f69` |
+| `qwen3.5-plus` | 1000000 / 65536 | 套餐：未声明 / 未声明 | `modelName`→[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226)、`contextWindow`→[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226)、[ali-coding-retain-v159](../SOURCES.md#ali-coding-retain-v159)、[ali-qc-coding-openai-v159](../SOURCES.md#ali-qc-coding-openai-v159)、[ali-plan-examples-v159](../SOURCES.md#ali-plan-examples-v159)、[ali-retirement-v159](../SOURCES.md#ali-retirement-v159) | partial | `4afffb7ff798559948a916a9874265048a1ac2a5f612eee9b0acf599dba52f69` |
 
 ### compute/model-specs/qwen.json
 

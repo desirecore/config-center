@@ -13,6 +13,10 @@ Token Plan 个人版表列出该 ID 和推理模型、视觉理解、文本生�
 
 - [compute/coding-plans/dashscope-token-plan.json](../access/coding-plans--dashscope-token-plan.md)
 
+## 2026-12-26 批次 159 复核
+
+**compute/coding-plans/dashscope-token-plan.json** 北京 Token Plan OpenAI 兼容的 Qwen Code 官方客户端配置 1000000 token 窗口。 套餐 Anthropic 示例与当前 Chat 的硬输出上限分开，保留 384000 token 的客户端预算。 精确 ID 的客户端档位 low、high、max，客户端默认 high。 公开活动仅在列明的空闲时段折扣 Credits，继续按套餐额度展示。 [ali-plan-contract-v159](../SOURCES.md#ali-plan-contract-v159)、[ali-plan-team-v159](../SOURCES.md#ali-plan-team-v159)、[ali-qc-token-openai-v159](../SOURCES.md#ali-qc-token-openai-v159)、[ali-plan-examples-v159](../SOURCES.md#ali-plan-examples-v159)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -58,7 +62,7 @@ Token Plan 个人版表列出该 ID 和推理模型、视觉理解、文本生�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-v4.1-flash` | 1000000 / 384000 | 套餐：未声明 / 未声明 | `modelName`→[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226)、`serviceType`→[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226) | partial | `a5f2ce1443618ddacd5108626a93ccd173c147b797101ebbdc8ca3e5d83f2001` |
+| `deepseek-v4.1-flash` | 1000000 / 384000 | 套餐：未声明 / 未声明 | `modelName`→[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226)、`serviceType`→[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226)、`contextWindow`→[ali-qc-token-openai-v159](../SOURCES.md#ali-qc-token-openai-v159)、`extra.reasoning.supportedEfforts`→[ali-qc-token-openai-v159](../SOURCES.md#ali-qc-token-openai-v159)、`extra.reasoning.defaultEffort`→[ali-qc-token-openai-v159](../SOURCES.md#ali-qc-token-openai-v159) | [qwen-models](../SOURCES.md#qwen-models)、[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226)、[ali-plan-contract-v159](../SOURCES.md#ali-plan-contract-v159)、[ali-plan-team-v159](../SOURCES.md#ali-plan-team-v159)、[ali-qc-token-openai-v159](../SOURCES.md#ali-qc-token-openai-v159)、[ali-plan-examples-v159](../SOURCES.md#ali-plan-examples-v159) | partial | `a5f2ce1443618ddacd5108626a93ccd173c147b797101ebbdc8ca3e5d83f2001` |
 
 ## 下次更新核查
 

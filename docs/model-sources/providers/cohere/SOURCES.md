@@ -135,6 +135,20 @@ Command R7B 正式卡列 Chat Completions 接入及公开美元费率。 [官方
 
 Embed 4 及其他原生嵌入型号目录，列窗口和维度。 [官方资料](https://docs.cohere.com/docs/cohere-embed.md)
 
+## 2026-12-26 批次 159 复核
+
+### co-mini-v159
+
+North Mini Code 的精确原厂 ID 使用点号 1.0。 [官方资料](https://docs.cohere.com/v1/docs/north-mini-code-1.0)
+
+### co-small-v159
+
+North Small Translate 发布公告的精确原厂 ID 使用点号 1.0。 [官方资料](https://docs.cohere.com/changelog/north-small-translate-1-0)
+
+### co-models-v159
+
+Cohere North 系列原厂请求 ID、Live 状态、窗口和评测权限。 [官方资料](https://docs.cohere.com/docs/models)
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -421,6 +435,36 @@ Embed 4 及其他原生嵌入型号目录，列窗口和维度。 [官方资料]
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "aaef56dac811c725cc74c1118d88b9e3315a83a463e1a9d9c70d6bc9e7594a5a"
+    },
+    {
+      "id": "co-mini-v159",
+      "url": "https://docs.cohere.com/v1/docs/north-mini-code-1.0",
+      "resolvedUrl": "https://docs.cohere.com/v1/docs/north-mini-code-1.0",
+      "kind": "official-doc",
+      "scope": "North Mini Code 的精确原厂 ID 使用点号 1.0。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "40d4981243998bd7e5f31396c49767bfb41898accb7b0227e81f51657a8fd3fa"
+    },
+    {
+      "id": "co-small-v159",
+      "url": "https://docs.cohere.com/changelog/north-small-translate-1-0",
+      "resolvedUrl": "https://docs.cohere.com/changelog/north-small-translate-1-0",
+      "kind": "official-doc",
+      "scope": "North Small Translate 发布公告的精确原厂 ID 使用点号 1.0。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "f64057cfc2d3c4a0c9f6bcadd7187d93f38249a1d514410c5391d761a3a1254b"
+    },
+    {
+      "id": "co-models-v159",
+      "url": "https://docs.cohere.com/docs/models",
+      "resolvedUrl": "https://docs.cohere.com/docs/models",
+      "kind": "official-doc",
+      "scope": "Cohere North 系列原厂请求 ID、Live 状态、窗口和评测权限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "45d9b65d40df049e1269e22dc1dd4db0effb8f3ed5717ba2f5c097fa03142042"
     }
   ]
 }

@@ -19,6 +19,13 @@ test('Kimi 原厂下线范围不跨套餐，K2.8 Preview 使用独立订阅窗�
   }
   assert.notEqual(spec('moonshot:kimi-k2.5').lifecycle.status, 'historical')
   assert.equal(access('provider-dashscope-token-plan-001', 'kimi-k2.5').modelRef, 'moonshot:kimi-k2.5')
+  assert.equal(spec('moonshot:kimi-k2.5').facts.contextWindow, 262144)
+  assert.equal(spec('moonshot:kimi-k2.5').facts.maxOutputTokens, undefined)
+  for (const plan of ['dashscope-coding', 'dashscope-token-plan']) {
+    const m = access(`provider-${plan}-001`, 'kimi-k2.5')
+    assert.equal(m.overrides.maxOutputTokens.value, 32768)
+    assert.equal(m.overrides.maxOutputTokens.verification, 'local-policy-not-vendor-limit-proof')
+  }
   const code = access('provider-moonshot-coding-001', 'kimi-for-coding')
   assert.equal(code.binding.kind, 'dynamic')
   assert.equal(code.modelRef, null)

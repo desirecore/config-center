@@ -16,6 +16,10 @@
 
 **共享规格** 同一请求名在 /x2 与 /v2 对应不同型号。保留推理能力，移除共享窗口和输出，由接入提供限制。 [xf-x2-limits-v158](../SOURCES.md#xf-x2-limits-v158)
 
+## 2026-12-26 批次 159 复核
+
+**实际接入** 官方仅公布输入、输出各自的上限。V1 字段保留客户端输入预算；V2 使用独立最大输入。总上下文窗口未获证据。 [xf-x2-v159](../SOURCES.md#xf-x2-v159)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -53,7 +57,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `spark-x` | 65536 / 131072 | CNY：未声明 / 未声明 | `modelName`→[xunfei](../SOURCES.md#xunfei)、`maxOutputTokens`→[xunfei](../SOURCES.md#xunfei)、`defaultTemperature`→[xunfei](../SOURCES.md#xunfei)、`defaultTopP`→[xunfei](../SOURCES.md#xunfei) | [xunfei](../SOURCES.md#xunfei)、[xf-x2-limits-v158](../SOURCES.md#xf-x2-limits-v158) | partial | `3915d411151bb2d2a39e4c79ae8ced199358eda45ad3df7de9237ff713012c84` |
+| `spark-x` | 65536 / 131072 | CNY：未声明 / 未声明 | `modelName`→[xunfei](../SOURCES.md#xunfei)、`maxOutputTokens`→[xunfei](../SOURCES.md#xunfei)、`defaultTemperature`→[xunfei](../SOURCES.md#xunfei)、`defaultTopP`→[xunfei](../SOURCES.md#xunfei) | [xunfei](../SOURCES.md#xunfei)、[xf-x2-limits-v158](../SOURCES.md#xf-x2-limits-v158)、[xf-x2-v159](../SOURCES.md#xf-x2-v159) | partial | `3915d411151bb2d2a39e4c79ae8ced199358eda45ad3df7de9237ff713012c84` |
 
 ### compute/model-specs/xunfei.json
 

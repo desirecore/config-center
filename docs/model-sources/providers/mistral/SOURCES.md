@@ -204,6 +204,12 @@ Medium 3.5 原厂 ID、latest 别名、256K 窗口及 2027-04-30 退役。 [官�
 
 Small 4 原厂别名和 256K 上下文。 [官方资料](https://docs.mistral.ai/models/mistral-small-4-0-26-03.md)
 
+## 2026-12-26 批次 159 复核
+
+### mi-med-v159
+
+Medium 3.5 的原厂 API 请求 ID、latest 别名与 2027-04-30 退役日期。 [官方资料](https://docs.mistral.ai/models/mistral-medium-3-5-26-04.md)
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -579,6 +585,16 @@ Small 4 原厂别名和 256K 上下文。 [官方资料](https://docs.mistral.ai
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "495a49da8d29e78671a95085e32a9677611a88738ab4ee21144c18d770874dd0"
+    },
+    {
+      "id": "mi-med-v159",
+      "url": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04.md",
+      "resolvedUrl": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04.md",
+      "kind": "official-doc",
+      "scope": "Medium 3.5 的原厂 API 请求 ID、latest 别名与 2027-04-30 退役日期。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "f37c4563e8972ad7612a54ee0c021a29a1fc9c607a9beea7df1d3892a08ff8d3"
     }
   ]
 }

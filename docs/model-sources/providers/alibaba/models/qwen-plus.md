@@ -13,6 +13,10 @@
 
 - [compute/model-specs/qwen.json](../access/model-specs--qwen.md)
 
+## 2026-12-26 批次 159 复核
+
+**compute/model-specs/qwen.json** 共享标识覆盖多个模式，官方采样按模式区分，去除单一默认温度。已公布按量停服日为 2027-03-01。 [ali-chat-effort-v159](../SOURCES.md#ali-chat-effort-v159)、[ali-retirement-v159](../SOURCES.md#ali-retirement-v159)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -37,8 +41,7 @@
     "code",
     "thinking_mode",
     "tool_use"
-  ],
-  "spec.defaultTemperature": 0.7
+  ]
 }
 ```
 <!-- source-details:end -->
@@ -47,7 +50,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen-plus` | 1000000 / 32768 | 非计价主数据 | `id`→[ali-qwen-plus-20261226](../SOURCES.md#ali-qwen-plus-20261226)、`spec.contextWindow`→[ali-qwen-plus-20261226](../SOURCES.md#ali-qwen-plus-20261226)、`spec.maxOutputTokens`→[ali-qwen-plus-20261226](../SOURCES.md#ali-qwen-plus-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing), [bailian-qwen-plus-caps](../SOURCES.md#bailian-qwen-plus-caps), [bailian-function-calling](../SOURCES.md#bailian-function-calling)、[ali-qwen-plus-20261226](../SOURCES.md#ali-qwen-plus-20261226) | partial | `a5fd883a10c7cb9e174dc802c0aac9fb050380ef064e235738cd6332e88f451d` |
+| `qwen-plus` | 1000000 / 32768 | 非计价主数据 | `id`→[ali-qwen-plus-20261226](../SOURCES.md#ali-qwen-plus-20261226)、`spec.contextWindow`→[ali-qwen-plus-20261226](../SOURCES.md#ali-qwen-plus-20261226)、`spec.maxOutputTokens`→[ali-qwen-plus-20261226](../SOURCES.md#ali-qwen-plus-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[bailian-qwen-plus-caps](../SOURCES.md#bailian-qwen-plus-caps)、[bailian-function-calling](../SOURCES.md#bailian-function-calling)、[ali-qwen-plus-20261226](../SOURCES.md#ali-qwen-plus-20261226)、[ali-chat-effort-v159](../SOURCES.md#ali-chat-effort-v159)、[ali-retirement-v159](../SOURCES.md#ali-retirement-v159) | partial | `527e1ae084d5be94da09e726bda9edb4aebfd8b947b9eae729959aaa2b38650c` |
 
 - 2026-10-05 工具调用核对：`spec.capabilities` 增加 `tool_use`。百炼型号页模型能力表：华北 2（北京）Function Calling 支持，新加坡、法兰克福、弗吉尼亚、中国香港不支持；Function Calling 指南的支持清单列有 Qwen-Plus 系列。标签按北京地域记，其他地域接入不适用。依据：[bailian-qwen-plus-caps](../SOURCES.md#bailian-qwen-plus-caps)、[bailian-function-calling](../SOURCES.md#bailian-function-calling)。本次只核对工具调用一项，其余标签仍是本仓产品标签，核验状态不变。
 

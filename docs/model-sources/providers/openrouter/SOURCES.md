@@ -478,6 +478,24 @@ tencent/hy4-preview 本次未在 Models 目录列出。对应的 Endpoints API �
 
 [官方来源](https://openrouter.ai/api/v1/models/z-ai/glm-5.3/endpoints)。GLM 5.3 精确托管 ID 的 48 个公开端点均列输出上限，最小为 131072。作为保守路由预算，和智谱原厂数值分别保存。
 
+## 2026-12-26 批次 159
+
+### or-kimi-card-v159
+
+[官方原文](https://openrouter.ai/moonshotai/kimi-k3.2-flash) · `fetched`。精确托管模型卡明确自定义 temperature 与 top_p 不接受。
+
+### or-neon-route-v159
+
+[官方原文](https://openrouter.ai/api/v1/models/google/gemini-4-neon/endpoints) · `fetched`。精确 Neon 端点。兼容请求参数名单尚无实际采样应用规则。
+
+### or-helium-route-v159
+
+[官方原文](https://openrouter.ai/api/v1/models/google/gemini-helium/endpoints) · `fetched`。精确 Helium 端点。列表中的采样参数未给逐路由生效说明。
+
+### or-large-route-v159
+
+[官方原文](https://openrouter.ai/api/v1/models/mistralai/mistral-large-4-0/endpoints) · `fetched`。Large 4 公开路由归 Mistral，提供 reasoning 字段；未披露 off 的转发语义。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1412,6 +1430,46 @@ tencent/hy4-preview 本次未在 Models 目录列出。对应的 Endpoints API �
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "315aa1d1be033af61767960c8fd6989e1f3328c90e45178fb050fbbdc913086a"
+    },
+    {
+      "id": "or-kimi-card-v159",
+      "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+      "resolvedUrl": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "精确托管模型卡明确自定义 temperature 与 top_p 不接受。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "64f84c44ca1dd717a32beefa290b7a93ea998c8a8dc50e215561503e61031bf4"
+    },
+    {
+      "id": "or-neon-route-v159",
+      "url": "https://openrouter.ai/api/v1/models/google/gemini-4-neon/endpoints",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/google/gemini-4-neon/endpoints",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "精确 Neon 端点。兼容请求参数名单尚无实际采样应用规则。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "94bf71217cd6669178f53e446d7720f0d5a16233930b6ea1c528258e332e7f33"
+    },
+    {
+      "id": "or-helium-route-v159",
+      "url": "https://openrouter.ai/api/v1/models/google/gemini-helium/endpoints",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/google/gemini-helium/endpoints",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "精确 Helium 端点。列表中的采样参数未给逐路由生效说明。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "a22619fd90698f116faa206ca945581e033708f7f7b43803e9fb8950b5beef81"
+    },
+    {
+      "id": "or-large-route-v159",
+      "url": "https://openrouter.ai/api/v1/models/mistralai/mistral-large-4-0/endpoints",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/mistralai/mistral-large-4-0/endpoints",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "Large 4 公开路由归 Mistral，提供 reasoning 字段；未披露 off 的转发语义。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "ebfec646b1d194432a8ec074d3b61b14f6a90167df026fa0480a3eeec76838c9"
     }
   ]
 }

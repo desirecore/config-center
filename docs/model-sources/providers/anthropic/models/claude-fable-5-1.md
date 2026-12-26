@@ -63,7 +63,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `claude-fable-5-1` | 1000000 / 128000 | USD：未声明 / 未声明 | `modelName`→[claude-fable51](../SOURCES.md#claude-fable51)、`contextWindow`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.adaptiveThinking`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.reasoning.defaultEffort`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.reasoning.supportedEfforts`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.thinkingOnly`→[a-fable-5-1-v151](../SOURCES.md#a-fable-5-1-v151) | [claude-models](../SOURCES.md#claude-models)、[claude-fable51](../SOURCES.md#claude-fable51)、[a-code-models-v151](../SOURCES.md#a-code-models-v151)、[a-fable-5-1-v151](../SOURCES.md#a-fable-5-1-v151)、[claude-code-model-20261226](../SOURCES.md#claude-code-model-20261226) | partial | `8676a78498c4b22fa8d9a383970c53c8a20da7a335a507290c4e5513c29d0e99` |
+| `claude-fable-5-1` | 1000000 / 128000 | USD：未声明 / 未声明 | `modelName`→[claude-fable51](../SOURCES.md#claude-fable51)、`contextWindow`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.adaptiveThinking`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.reasoning.defaultEffort`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.reasoning.supportedEfforts`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.thinkingOnly`→[a-fable-5-1-v151](../SOURCES.md#a-fable-5-1-v151)、`maxOutputTokens`→[a-env-v159](../SOURCES.md#a-env-v159) | [claude-models](../SOURCES.md#claude-models)、[claude-fable51](../SOURCES.md#claude-fable51)、[a-code-models-v151](../SOURCES.md#a-code-models-v151)、[a-fable-5-1-v151](../SOURCES.md#a-fable-5-1-v151)、[claude-code-model-20261226](../SOURCES.md#claude-code-model-20261226)、[a-env-v159](../SOURCES.md#a-env-v159)、[a-limits-v159](../SOURCES.md#a-limits-v159)、[a-fable51-v159](../SOURCES.md#a-fable51-v159)、[a-life-v159](../SOURCES.md#a-life-v159) | partial | `8676a78498c4b22fa8d9a383970c53c8a20da7a335a507290c4e5513c29d0e99` |
 
 ### compute/providers/anthropic.json
 
@@ -200,6 +200,10 @@
 
 - `compute/providers/anthropic.json`。Messages 2026-10-21 不接受 temperature、top_p、top_k。较早版本只允许窄范围中性值且不能同时传前两者。预设省略采样。原厂对 any 或 tool 强制调用返回 400。 [anthropic-a-thinking-v158](../SOURCES.md#anthropic-a-thinking-v158) · [anthropic-a-tools-v158](../SOURCES.md#anthropic-a-tools-v158)
 - `compute/model-specs/anthropic.json`。Messages 2026-10-21 不接受 temperature、top_p、top_k。较早版本只允许窄范围中性值且不能同时传前两者。预设省略采样。原厂对 any 或 tool 强制调用返回 400。 [anthropic-a-thinking-v158](../SOURCES.md#anthropic-a-thinking-v158) · [anthropic-a-tools-v158](../SOURCES.md#anthropic-a-tools-v158)
+
+## 2026-12-26 批次 159 复核
+
+- `compute/providers/anthropic-claude.json`。Claude Code 环境变量说明将请求的输出上限封顶到对应模型上限，并链接 Messages 模型表。该型号同步表为 128K，本仓采用十进制 128000 作为客户端请求上限。账号是否可用及订阅额度按授权。 [a-env-v159](../SOURCES.md#a-env-v159) · [a-limits-v159](../SOURCES.md#a-limits-v159) · [a-fable51-v159](../SOURCES.md#a-fable51-v159) · [a-life-v159](../SOURCES.md#a-life-v159)
 
 <!-- source-metadata:start -->
 ```json

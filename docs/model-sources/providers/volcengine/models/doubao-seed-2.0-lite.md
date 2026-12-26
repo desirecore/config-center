@@ -33,6 +33,10 @@
 
 **北京按量** 本仓精简按量预设。当前按量目录仍有对应版本，不表示上游停服。移出按量预设，仅在此入口登记清退。 [ark-registry-v152](../SOURCES.md#ark-registry-v152)、[ark-eos-v154](../SOURCES.md#ark-eos-v154)
 
+## 2026-12-26 批次 159 复核
+
+**compute/model-specs/volcengine.json** 方舟北京按量模型表列 260428 日期版，Chat API 默认 temperature 为 1.0。共享短键继续精确对应日期版本。 [ark-chat-defaults-v159](../SOURCES.md#ark-chat-defaults-v159)、[ark-catalog-id-v159](../SOURCES.md#ark-catalog-id-v159)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -164,7 +168,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-2.0-lite` | 262144 / 131072 | 非计价主数据 | `match.exact.1`→[ark-registry-v152](../SOURCES.md#ark-registry-v152)、`spec.contextWindow`→[ark-registry-v152](../SOURCES.md#ark-registry-v152)、`spec.maxOutputTokens`→[ark-registry-v152](../SOURCES.md#ark-registry-v152)、`spec.supportsReasoning`→[ark-launch26-v152](../SOURCES.md#ark-launch26-v152) | [ark-registry-v152](../SOURCES.md#ark-registry-v152)、[ark-launch26-v152](../SOURCES.md#ark-launch26-v152)、[ark-chat-params-v152](../SOURCES.md#ark-chat-params-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-sdk-mini-v152](../SOURCES.md#ark-sdk-mini-v152)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | partial | `52740570306a786dabd31f391cd1b01e9b7cb84242635161ca2e15bea853472b` |
+| `doubao-seed-2.0-lite` | 262144 / 131072 | 非计价主数据 | `match.exact.1`→[ark-catalog-id-v159](../SOURCES.md#ark-catalog-id-v159)、`spec.contextWindow`→[ark-registry-v152](../SOURCES.md#ark-registry-v152)、`spec.maxOutputTokens`→[ark-registry-v152](../SOURCES.md#ark-registry-v152)、`spec.supportsReasoning`→[ark-launch26-v152](../SOURCES.md#ark-launch26-v152)、`spec.defaultTemperature`→[ark-chat-defaults-v159](../SOURCES.md#ark-chat-defaults-v159) | [ark-registry-v152](../SOURCES.md#ark-registry-v152)、[ark-launch26-v152](../SOURCES.md#ark-launch26-v152)、[ark-chat-params-v152](../SOURCES.md#ark-chat-params-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-sdk-mini-v152](../SOURCES.md#ark-sdk-mini-v152)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-chat-defaults-v159](../SOURCES.md#ark-chat-defaults-v159)、[ark-catalog-id-v159](../SOURCES.md#ark-catalog-id-v159) | partial | `52740570306a786dabd31f391cd1b01e9b7cb84242635161ca2e15bea853472b` |
 
 ## 下次更新核查
 

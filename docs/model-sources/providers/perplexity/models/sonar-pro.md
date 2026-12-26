@@ -42,6 +42,10 @@
 
 **`compute/providers/perplexity.json`** 官方说明旧 Chat 同步或流式请求仍由兼容层改写为 Agent API。迁移表里的 effort 是新接口选项，无法为该旧 ID 证明硬窗口、输出或固定费率。保留本地规划预算。 [p-compat-route-v158](../SOURCES.md#p-compat-route-v158)、[p-chat-compatible-v157](../SOURCES.md#p-chat-compatible-v157)、[p-current-prices-v157](../SOURCES.md#p-current-prices-v157)
 
+## 2026-12-26 批次 159 复核
+
+**实际接入** 官方确认旧同步与流式请求继续转发，旧异步停止。现有本地输入与输出预算保留，兼容入口的逐型号上限及账单仍待核。 [p-sonar-edge-v159](../SOURCES.md#p-sonar-edge-v159)、[p-sonar-mapping-v159](../SOURCES.md#p-sonar-mapping-v159)、[p-prices-v159](../SOURCES.md#p-prices-v159)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -78,7 +82,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `sonar-pro` | 200000 / 8192 | USD：未声明 / 未声明 | `modelName`→[p-chat-compatible-v157](../SOURCES.md#p-chat-compatible-v157)、`capabilities.1`→[p-chat-ids-v154](../SOURCES.md#p-chat-ids-v154)、`capabilities.2`→[p-release-v152](../SOURCES.md#p-release-v152) | [perplexity](../SOURCES.md#perplexity)、[p-mark-v151](../SOURCES.md#p-mark-v151)、[p-how-v151](../SOURCES.md#p-how-v151)、[p-price-v151](../SOURCES.md#p-price-v151)、[p-openapi-v152](../SOURCES.md#p-openapi-v152)、[p-python-v152](../SOURCES.md#p-python-v152)、[p-node-v152](../SOURCES.md#p-node-v152)、[p-mapping-v152](../SOURCES.md#p-mapping-v152)、[p-migration-v152](../SOURCES.md#p-migration-v152)、[p-release-v152](../SOURCES.md#p-release-v152)、[p-account-v152](../SOURCES.md#p-account-v152)、[p-chat-ids-v154](../SOURCES.md#p-chat-ids-v154)、[p-price-v154](../SOURCES.md#p-price-v154)、[p-redispatch-v157](../SOURCES.md#p-redispatch-v157)、[p-current-prices-v157](../SOURCES.md#p-current-prices-v157)、[p-chat-compatible-v157](../SOURCES.md#p-chat-compatible-v157)、[p-compat-route-v158](../SOURCES.md#p-compat-route-v158) | partial | `a99c9bc9fd7bc9f8fa890edd2579039630ff26d131196dae0280a2c6d6d14b6c` |
+| `sonar-pro` | 200000 / 8192 | USD：未声明 / 未声明 | `modelName`→[p-chat-compatible-v157](../SOURCES.md#p-chat-compatible-v157)、`capabilities.1`→[p-chat-ids-v154](../SOURCES.md#p-chat-ids-v154)、`capabilities.2`→[p-release-v152](../SOURCES.md#p-release-v152) | [perplexity](../SOURCES.md#perplexity)、[p-mark-v151](../SOURCES.md#p-mark-v151)、[p-how-v151](../SOURCES.md#p-how-v151)、[p-price-v151](../SOURCES.md#p-price-v151)、[p-openapi-v152](../SOURCES.md#p-openapi-v152)、[p-python-v152](../SOURCES.md#p-python-v152)、[p-node-v152](../SOURCES.md#p-node-v152)、[p-mapping-v152](../SOURCES.md#p-mapping-v152)、[p-migration-v152](../SOURCES.md#p-migration-v152)、[p-release-v152](../SOURCES.md#p-release-v152)、[p-account-v152](../SOURCES.md#p-account-v152)、[p-chat-ids-v154](../SOURCES.md#p-chat-ids-v154)、[p-price-v154](../SOURCES.md#p-price-v154)、[p-redispatch-v157](../SOURCES.md#p-redispatch-v157)、[p-current-prices-v157](../SOURCES.md#p-current-prices-v157)、[p-chat-compatible-v157](../SOURCES.md#p-chat-compatible-v157)、[p-compat-route-v158](../SOURCES.md#p-compat-route-v158)、[p-sonar-edge-v159](../SOURCES.md#p-sonar-edge-v159)、[p-sonar-mapping-v159](../SOURCES.md#p-sonar-mapping-v159)、[p-prices-v159](../SOURCES.md#p-prices-v159) | partial | `a99c9bc9fd7bc9f8fa890edd2579039630ff26d131196dae0280a2c6d6d14b6c` |
 
 ### compute/model-specs/perplexity.json
 

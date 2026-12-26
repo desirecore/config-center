@@ -56,7 +56,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `claude-opus` | 未声明 / 未声明 | 非计价主数据 | `spec.serviceType.0`→[a-family-chat-v155](../SOURCES.md#a-family-chat-v155)、`spec.capabilities.0`→[a-family-overview-v155](../SOURCES.md#a-family-overview-v155) | [claude-models](../SOURCES.md#claude-models)、[a-overview-v151](../SOURCES.md#a-overview-v151)、[a-code-models-v151](../SOURCES.md#a-code-models-v151)、[claude-line-v152](../SOURCES.md#claude-line-v152)、[claude-id-v152](../SOURCES.md#claude-id-v152)、[claude-info-v152](../SOURCES.md#claude-info-v152)、[claude-retrieve-v152](../SOURCES.md#claude-retrieve-v152)、[claude-catalog-v152](../SOURCES.md#claude-catalog-v152)、[a-retirement-v151](../SOURCES.md#a-retirement-v151)、[a-family-lines-v155](../SOURCES.md#a-family-lines-v155)、[a-family-overview-v155](../SOURCES.md#a-family-overview-v155)、[a-family-chat-v155](../SOURCES.md#a-family-chat-v155) | partial | `71f438ceb97147a76031a4a12b03d3c648b3fe4b712484033ab40e11f800b3bc` |
+| `claude-opus` | 未声明 / 未声明 | 非计价主数据 | `spec.serviceType.0`→[a-family-chat-v155](../SOURCES.md#a-family-chat-v155)、`spec.capabilities.0`→[a-family-overview-v155](../SOURCES.md#a-family-overview-v155) | [claude-models](../SOURCES.md#claude-models)、[a-overview-v151](../SOURCES.md#a-overview-v151)、[a-code-models-v151](../SOURCES.md#a-code-models-v151)、[claude-line-v152](../SOURCES.md#claude-line-v152)、[claude-id-v152](../SOURCES.md#claude-id-v152)、[claude-info-v152](../SOURCES.md#claude-info-v152)、[claude-retrieve-v152](../SOURCES.md#claude-retrieve-v152)、[claude-catalog-v152](../SOURCES.md#claude-catalog-v152)、[a-retirement-v151](../SOURCES.md#a-retirement-v151)、[a-family-lines-v155](../SOURCES.md#a-family-lines-v155)、[a-family-overview-v155](../SOURCES.md#a-family-overview-v155)、[a-family-chat-v155](../SOURCES.md#a-family-chat-v155)、[a-family-v159](../SOURCES.md#a-family-v159) | partial | `71f438ceb97147a76031a4a12b03d3c648b3fe4b712484033ab40e11f800b3bc` |
 
 ## 下次更新核查
 
@@ -65,6 +65,10 @@
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 159 复核
+
+- `compute/model-specs/anthropic.json`。官方型号目录按家族呈现多个现行版本。本地无版本键用于归类，具体请求用所选版本的原厂 ID。 [a-family-v159](../SOURCES.md#a-family-v159) · [a-family-lines-v155](../SOURCES.md#a-family-lines-v155)
 
 <!-- source-metadata:start -->
 ```json

@@ -13,6 +13,10 @@
 
 **共享规格**  核实型号、7 月 6 日上线及推理能力。官方限制为 256k 窗口、192k 输入、128k 输出，精确整数及默认温度待核。12 月 30 日起 TokenHub 将有条件转发到 hy4-flash。 [temodels-v151](../SOURCES.md#temodels-v151)、[tereleases-v151](../SOURCES.md#tereleases-v151)、[te3ret-v151](../SOURCES.md#te3ret-v151)
 
+## 2026-12-26 批次 159 复核
+
+**compute/model-specs/tencent.json** 官方公告北京时间 2026-12-30 零点服务退场，满足条件的用户按 hy4-flash 转发；本目录无现行接入。保留精确历史识别和条件转发，移除未证实的旧预算、温度及家族回退。 [tx-hy3-retire-v159](../SOURCES.md#tx-hy3-retire-v159)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -27,8 +31,6 @@
 ```json
 {
   "spec": {
-    "contextWindow": 262144,
-    "maxOutputTokens": 128000,
     "capabilities": [
       "chat",
       "reasoning",
@@ -40,7 +42,6 @@
       "chat",
       "reasoning"
     ],
-    "defaultTemperature": 0.9,
     "supportsReasoning": true,
     "description": "腾讯混元 Hy3，TokenHub 公告于北京时间 2026-12-30 零点下线，符合条件的请求将转发至 hy4-flash",
     "releasedAt": "2026-07-06"
@@ -53,7 +54,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `hy3` | 262144 / 128000 | 非计价主数据 | `id`→[temodels-v151](../SOURCES.md#temodels-v151)、`spec.supportsReasoning`→[temodels-v151](../SOURCES.md#temodels-v151)、`spec.releasedAt`→[tereleases-v151](../SOURCES.md#tereleases-v151) | [temodels-v151](../SOURCES.md#temodels-v151)、[tereleases-v151](../SOURCES.md#tereleases-v151)、[te3ret-v151](../SOURCES.md#te3ret-v151)、[tencent](../SOURCES.md#tencent) | partial | `536c1b7c82f2f6b467550b3f480e243a29f723b9db181b04a492465c2488ce4e` |
+| `hy3` | 未声明 / 未声明 | 非计价主数据 | `id`→[temodels-v151](../SOURCES.md#temodels-v151)、`spec.supportsReasoning`→[temodels-v151](../SOURCES.md#temodels-v151)、`spec.releasedAt`→[tereleases-v151](../SOURCES.md#tereleases-v151) | [temodels-v151](../SOURCES.md#temodels-v151)、[tereleases-v151](../SOURCES.md#tereleases-v151)、[te3ret-v151](../SOURCES.md#te3ret-v151)、[tencent](../SOURCES.md#tencent)、[tx-hy3-retire-v159](../SOURCES.md#tx-hy3-retire-v159) | historical | `f94764d35c17cac2e9116c14153a6353363de6aa7b9dc6b12b89a896b10462d8` |
 
 ## 下次更新核查
 

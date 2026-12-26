@@ -20,6 +20,12 @@
 
 **compute/model-specs/zhipu.json** 型号页明确总窗口 1M、输出 128K，保守十进制记作 1000000 / 128000。官方推荐采样不作为所有兼容端点的默认值，撤掉原固定采样。共享推理能力以型号文档为准。 [glm53-flash](../SOURCES.md#glm53-flash)
 
+## 2026-12-26 批次 159 复核
+
+**compute/providers/zhipu.json** 官方标准模型最大输出是 131072、默认请求输出预算是 65536。国内 Anthropic 接入保留原 128000 保守客户端输出预算，兼容指南未公开精确硬限。 [glm-cn-messages-v159](../SOURCES.md#glm-cn-messages-v159)、[glm-cn-overview-v159](../SOURCES.md#glm-cn-overview-v159)、[glm-cn-output-matrix-v159](../SOURCES.md#glm-cn-output-matrix-v159)
+
+**compute/coding-plans/zhipu-coding.json** 国际 Coding Plan 公开精确型号及积分系数：输入 / 缓存输入 / 输出 2.3 / 0.56 / 8（限 2026-11-24 至 2027-01-31 为 1.15 / 0.28 / 4）。积分按加权 token 除 10000，非高峰按标准积分一半。保留 1048576 / 131072 客户端预算；普通短名在该兼容端点的单次硬限未公开。 [glm-intl-credits-v159](../SOURCES.md#glm-intl-credits-v159)、[glm-intl-messages-v159](../SOURCES.md#glm-intl-messages-v159)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -76,7 +82,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5.3-flash` | 1000000 / 128000 | CNY：0.8 / 2.8 | `extra.cacheHitPrice`→[glm-pricing](../SOURCES.md#glm-pricing)、`extra.reasoning.defaultEffort`→[glm53-flash](../SOURCES.md#glm53-flash)、`extra.reasoning.supportedEfforts`→[glm53-flash](../SOURCES.md#glm53-flash)、`extra.thinkingOnly`→[glm53-flash](../SOURCES.md#glm53-flash)、`inputPrice`→[glm-pricing](../SOURCES.md#glm-pricing)、`modelName`→[glm53-flash](../SOURCES.md#glm53-flash)、`outputPrice`→[glm-pricing](../SOURCES.md#glm-pricing) | [glm-pricing](../SOURCES.md#glm-pricing)、[glm53-flash](../SOURCES.md#glm53-flash)、[zhipu-cn-api-review-20261226](../SOURCES.md#zhipu-cn-api-review-20261226)、[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226) | partial | `8b18c63a84317146c81ad54a539eeff0d62ae3ef03e8ee0467f7afa92e484092` |
+| `glm-5.3-flash` | 1000000 / 128000 | CNY：0.8 / 2.8 | `extra.cacheHitPrice`→[glm-pricing](../SOURCES.md#glm-pricing)、`extra.reasoning.defaultEffort`→[glm53-flash](../SOURCES.md#glm53-flash)、`extra.reasoning.supportedEfforts`→[glm53-flash](../SOURCES.md#glm53-flash)、`extra.thinkingOnly`→[glm53-flash](../SOURCES.md#glm53-flash)、`inputPrice`→[glm-pricing](../SOURCES.md#glm-pricing)、`modelName`→[glm53-flash](../SOURCES.md#glm53-flash)、`outputPrice`→[glm-pricing](../SOURCES.md#glm-pricing) | [glm-pricing](../SOURCES.md#glm-pricing)、[glm53-flash](../SOURCES.md#glm53-flash)、[zhipu-cn-api-review-20261226](../SOURCES.md#zhipu-cn-api-review-20261226)、[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、[glm-cn-messages-v159](../SOURCES.md#glm-cn-messages-v159)、[glm-cn-overview-v159](../SOURCES.md#glm-cn-overview-v159)、[glm-cn-output-matrix-v159](../SOURCES.md#glm-cn-output-matrix-v159) | partial | `8b18c63a84317146c81ad54a539eeff0d62ae3ef03e8ee0467f7afa92e484092` |
 
 ### compute/coding-plans/zhipu-coding.json
 
@@ -117,7 +123,8 @@
     "defaultEffort": "max"
   },
   "extra.adaptiveThinking": true,
-  "extra.thinkingOnly": true
+  "extra.thinkingOnly": true,
+  "extra.pricingNotes": "国际 Coding Plan 按输入、缓存输入、输出 token 加权后除以 10000 扣积分。发布的标准倍率为 2.3 / 0.56 / 8。2026-11-24 至 2027-01-31 活动期间分别为 1.15 / 0.28 / 4。非高峰模型用量按标准积分的 50% 抵扣，峰时为工作日 14:00–18:00（UTC+8）。"
 }
 ```
 <!-- source-details:end -->
@@ -126,7 +133,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5.3-flash` | 1048576 / 131072 | 套餐：未声明 / 未声明 | `extra.adaptiveThinking`→[glm-plan-intl](../SOURCES.md#glm-plan-intl)、`extra.reasoning.defaultEffort`→[glm53-flash](../SOURCES.md#glm53-flash)、`extra.reasoning.supportedEfforts`→[glm53-flash](../SOURCES.md#glm53-flash)、`extra.thinkingOnly`→[glm53-flash](../SOURCES.md#glm53-flash)、`modelName`→[glm53-flash](../SOURCES.md#glm53-flash) | [glm-plan-intl](../SOURCES.md#glm-plan-intl)、[glm53-flash](../SOURCES.md#glm53-flash)、[glm54-coding-model-switch-v158](../SOURCES.md#glm54-coding-model-switch-v158)、[zhipu-context-review-20261226](../SOURCES.md#zhipu-context-review-20261226)、[zhipu-coding-review-20261226](../SOURCES.md#zhipu-coding-review-20261226) | partial | `89794787c0b95d924f7b89312f87d11c720b659714f5588319d8817634f7cc30` |
+| `glm-5.3-flash` | 1048576 / 131072 | 套餐：未声明 / 未声明 | `extra.adaptiveThinking`→[glm-plan-intl](../SOURCES.md#glm-plan-intl)、`extra.reasoning.defaultEffort`→[glm53-flash](../SOURCES.md#glm53-flash)、`extra.reasoning.supportedEfforts`→[glm53-flash](../SOURCES.md#glm53-flash)、`extra.thinkingOnly`→[glm53-flash](../SOURCES.md#glm53-flash)、`modelName`→[glm53-flash](../SOURCES.md#glm53-flash)、`extra.pricingNotes`→[glm-intl-credits-v159](../SOURCES.md#glm-intl-credits-v159) | [glm-plan-intl](../SOURCES.md#glm-plan-intl)、[glm53-flash](../SOURCES.md#glm53-flash)、[glm54-coding-model-switch-v158](../SOURCES.md#glm54-coding-model-switch-v158)、[zhipu-context-review-20261226](../SOURCES.md#zhipu-context-review-20261226)、[zhipu-coding-review-20261226](../SOURCES.md#zhipu-coding-review-20261226)、[glm-intl-credits-v159](../SOURCES.md#glm-intl-credits-v159)、[glm-intl-messages-v159](../SOURCES.md#glm-intl-messages-v159) | partial | `bda1280d37bf67beb1403df66060e9ade63ad8e50ef4d2aacd403848d9c6a871` |
 
 ### compute/model-specs/zhipu.json
 

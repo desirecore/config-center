@@ -173,15 +173,7 @@
       "description": "智谱 GLM-5.3 大推理模型，面向复杂软件工程与长程 Agent 任务，100 万上下文；强制思考，无法关闭",
       "extra": {
         "thinkingDefault": true,
-        "thinkingOnly": true,
-        "reasoning": {
-          "supportedEfforts": [
-            "low",
-            "high",
-            "max"
-          ],
-          "defaultEffort": "max"
-        }
+        "thinkingOnly": true
       },
       "source": "preset"
     },
@@ -203,18 +195,7 @@
       ],
       "description": "智谱 GLM-5.2 大推理模型，100 万上下文",
       "source": "preset",
-      "extra": {
-        "reasoning": {
-          "supportedEfforts": [
-            "minimal",
-            "low",
-            "medium",
-            "high",
-            "xhigh"
-          ],
-          "defaultEffort": "high"
-        }
-      }
+      "extra": {}
     },
     {
       "modelName": "deepseek-v4-pro-0813",
@@ -274,7 +255,6 @@
         "thinkingDefault": true,
         "reasoning": {
           "supportedEfforts": [
-            "low",
             "high",
             "max"
           ],
@@ -306,6 +286,7 @@
         "thinkingDefault": true,
         "reasoning": {
           "supportedEfforts": [
+            "low",
             "high",
             "max"
           ],
@@ -339,6 +320,7 @@
       "extra": {
         "reasoning": {
           "supportedEfforts": [
+            "none",
             "low",
             "medium",
             "xhigh"
@@ -378,6 +360,7 @@
       "extra": {
         "reasoning": {
           "supportedEfforts": [
+            "none",
             "low",
             "medium",
             "xhigh"

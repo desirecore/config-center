@@ -185,6 +185,24 @@ K3 国内端点和 low/high/max（默认 max）、始终思考、固定采样参
 
 [官方来源](https://platform.kimi.com/docs/models.md)。K3 与两款 K3.1 为当前按量模型。K2.5 原厂按量已停止服务，第三方套餐不受此公告直接约束。
 
+## 2026-12-26 批次 159
+
+### kimi-k25-positions-v159
+
+[官方原文](https://huggingface.co/moonshotai/Kimi-K2.5/raw/main/config.json) · `fetched`。K2.5 官方权重明文 max_position_embeddings 为 262144。
+
+### kimi-k25-card-v159
+
+[官方原文](https://huggingface.co/moonshotai/Kimi-K2.5/raw/main/README.md) · `fetched`。模型卡列 256K 上下文，推理示例的 max_tokens 4096、8192 是演示值。
+
+### kimi-code-edge-v159
+
+[官方原文](https://www.kimi.com/code/docs/en/kimi-code/models) · `fetched`。Edge 核对套餐三个短名的思考和额度。表列 low、high、max，默认 high，无法关闭思考。
+
+### kimi-cli-config-v159
+
+[官方原文](https://www.kimi.com/code/docs/en/kimi-code-cli/configuration/config-files.html) · `fetched`。官方 CLI 每请求采样覆盖属于客户端配置。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -531,6 +549,46 @@ K3 国内端点和 low/high/max（默认 max）、始终思考、固定采样参
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "eae49f5ad27b4c791e67224aeae752541b655e534c7802064dcc5d098d4f7001"
+    },
+    {
+      "id": "kimi-k25-positions-v159",
+      "url": "https://huggingface.co/moonshotai/Kimi-K2.5/raw/main/config.json",
+      "resolvedUrl": "https://huggingface.co/moonshotai/Kimi-K2.5/raw/main/config.json",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "K2.5 官方权重明文 max_position_embeddings 为 262144。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "acd5bb01a16f64b309599cd6ed196be056f613c99d6bc9300692b82cd10882f6"
+    },
+    {
+      "id": "kimi-k25-card-v159",
+      "url": "https://huggingface.co/moonshotai/Kimi-K2.5/raw/main/README.md",
+      "resolvedUrl": "https://huggingface.co/moonshotai/Kimi-K2.5/raw/main/README.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "模型卡列 256K 上下文，推理示例的 max_tokens 4096、8192 是演示值。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "0d28c75f7fc749bb0179a4b78ebf41c10e6f4fdec6f810cd055ec361dd8654d0"
+    },
+    {
+      "id": "kimi-code-edge-v159",
+      "url": "https://www.kimi.com/code/docs/en/kimi-code/models",
+      "resolvedUrl": "https://www.kimi.com/code/docs/en/kimi-code/models",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "Edge 核对套餐三个短名的思考和额度。表列 low、high、max，默认 high，无法关闭思考。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "4911394251be1cfe6d1363f3c06f88ae8f02045a2c37b52842ef7f32682eebe4"
+    },
+    {
+      "id": "kimi-cli-config-v159",
+      "url": "https://www.kimi.com/code/docs/en/kimi-code-cli/configuration/config-files.html",
+      "resolvedUrl": "https://www.kimi.com/code/docs/en/kimi-code-cli/configuration/config-files.html",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "官方 CLI 每请求采样覆盖属于客户端配置。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "960d3e89978b68682c30dc547262adf52fe186365fbe1f9c2556c2f58ea685da"
     }
   ]
 }

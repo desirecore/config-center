@@ -17,6 +17,10 @@
 
 **compute/model-specs/qwen.json** 原厂模型卡提供 262144 原生总窗口，生成长度 16384 仅作本地部署建议。撤下把总窗口当输出上限的 262144，保留同卡片的本地采样建议 0.7。 [ali-model-235-review-20261226](../SOURCES.md#ali-model-235-review-20261226)
 
+## 2026-12-26 批次 159 复核
+
+**compute/model-specs/qwen.json** 官方模型卡确认完整仓库 ID。保留本仓短键并与精确权重仓对应，百炼按量同名快照下线公告独立处理。 [ali-235-card-v159](../SOURCES.md#ali-235-card-v159)、[ali-retirement-v159](../SOURCES.md#ali-retirement-v159)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -51,7 +55,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3-235b` | 262144 / 未声明 | 非计价主数据 | `spec.contextWindow`→[ali-model-235-review-20261226](../SOURCES.md#ali-model-235-review-20261226)、`spec.defaultTemperature`→[ali-model-235-review-20261226](../SOURCES.md#ali-model-235-review-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-model-235-review-20261226](../SOURCES.md#ali-model-235-review-20261226) | partial | `8c1f9a3242c2cb185ff2b32448e91e15f0cb13fa55f533b0576d08095291df48` |
+| `qwen3-235b` | 262144 / 未声明 | 非计价主数据 | `spec.contextWindow`→[ali-model-235-review-20261226](../SOURCES.md#ali-model-235-review-20261226)、`spec.defaultTemperature`→[ali-model-235-review-20261226](../SOURCES.md#ali-model-235-review-20261226)、`match.exact.1`→[ali-235-card-v159](../SOURCES.md#ali-235-card-v159) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-model-235-review-20261226](../SOURCES.md#ali-model-235-review-20261226)、[ali-235-card-v159](../SOURCES.md#ali-235-card-v159)、[ali-retirement-v159](../SOURCES.md#ali-retirement-v159) | partial | `8c1f9a3242c2cb185ff2b32448e91e15f0cb13fa55f533b0576d08095291df48` |
 
 ## 下次更新核查
 

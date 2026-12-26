@@ -66,7 +66,7 @@ Codex 使用官方默认 272000 窗口。独立输入和输出限额待核，128
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6.3-astra` | 1050000 / 128000 | 非计价主数据 | `id`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`spec.contextWindow`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`spec.maxOutputTokens`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`spec.capabilities`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`spec.supportsReasoning`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`spec.extra.thinkingOnly`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212) | [openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、[openai-astra63-migration-20261212](../SOURCES.md#openai-astra63-migration-20261212) | partial | `8644b06b618dbe2fe9e208c6b8e7c450384e45fbb7e69ffe8eb8a9e80927fd8a` |
+| `gpt-6.3-astra` | 1050000 / 128000 | 非计价主数据 | `id`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`spec.contextWindow`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`spec.maxOutputTokens`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`spec.capabilities`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`spec.supportsReasoning`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`spec.extra.thinkingOnly`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`spec.extra.samplingParametersDeprecated`→[o-deploy-v159](../SOURCES.md#o-deploy-v159) | [openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、[openai-astra63-migration-20261212](../SOURCES.md#openai-astra63-migration-20261212)、[o-astra63-v159](../SOURCES.md#o-astra63-v159)、[o-deploy-v159](../SOURCES.md#o-deploy-v159) | partial | `8644b06b618dbe2fe9e208c6b8e7c450384e45fbb7e69ffe8eb8a9e80927fd8a` |
 
 ### compute/providers/openai.json
 
@@ -117,7 +117,7 @@ Codex 使用官方默认 272000 窗口。独立输入和输出限额待核，128
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6.3-astra` | 1050000 / 128000 | USD：8 / 40 | `modelName`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`contextWindow`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`maxOutputTokens`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`capabilities`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`extra.apiFormatOverride`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`extra.reasoning.supportedEfforts`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`inputPrice`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`outputPrice`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`extra.cachedInputPrice`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212) | [openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、[openai-astra63-migration-20261212](../SOURCES.md#openai-astra63-migration-20261212)、[o-price-v157](../SOURCES.md#o-price-v157) | partial | `20aadfbe6645a07dff2bcf6746da05b4d19ad5170bc5523d45ec9b2f5bb0cde5` |
+| `gpt-6.3-astra` | 1050000 / 128000 | USD：8 / 40 | `modelName`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`contextWindow`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`maxOutputTokens`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`capabilities`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`extra.apiFormatOverride`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`extra.reasoning.supportedEfforts`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`inputPrice`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`outputPrice`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`extra.cachedInputPrice`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`extra.samplingParametersDeprecated`→[o-deploy-v159](../SOURCES.md#o-deploy-v159)、`extra.thinkingOnly`→[o-astra63-v159](../SOURCES.md#o-astra63-v159) | [openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、[openai-astra63-migration-20261212](../SOURCES.md#openai-astra63-migration-20261212)、[o-price-v157](../SOURCES.md#o-price-v157)、[o-astra63-v159](../SOURCES.md#o-astra63-v159)、[o-deploy-v159](../SOURCES.md#o-deploy-v159) | partial | `20aadfbe6645a07dff2bcf6746da05b4d19ad5170bc5523d45ec9b2f5bb0cde5` |
 
 ### compute/providers/openai-codex.json
 
@@ -162,13 +162,19 @@ Codex 使用官方默认 272000 窗口。独立输入和输出限额待核，128
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6.3-astra` | 272000 / 128000 | USD：未声明 / 未声明 | `modelName`→[openai-codex63-20261212](../SOURCES.md#openai-codex63-20261212)、`contextWindow`→[openai-codex63-20261212](../SOURCES.md#openai-codex63-20261212)、`extra.reasoning.supportedEfforts`→[o-git-v151](../SOURCES.md#o-git-v151) | [openai-codex63-20261212](../SOURCES.md#openai-codex63-20261212)、[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、[o-git-v151](../SOURCES.md#o-git-v151) | partial | `559baa3f0ee98f6e0d771089f72b3fa171451d89389277e740aa6c86d11ff806` |
+| `gpt-6.3-astra` | 272000 / 128000 | USD：未声明 / 未声明 | `modelName`→[openai-codex63-20261212](../SOURCES.md#openai-codex63-20261212)、`contextWindow`→[openai-codex63-20261212](../SOURCES.md#openai-codex63-20261212)、`extra.reasoning.supportedEfforts`→[o-git-v151](../SOURCES.md#o-git-v151)、`extra.thinkingOnly`→[codex-models-v159](../SOURCES.md#codex-models-v159) | [openai-codex63-20261212](../SOURCES.md#openai-codex63-20261212)、[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、[o-git-v151](../SOURCES.md#o-git-v151)、[codex-models-v159](../SOURCES.md#codex-models-v159)、[codex-request-v159](../SOURCES.md#codex-request-v159)、[codex-model-info-v159](../SOURCES.md#codex-model-info-v159)、[o-codex-v159](../SOURCES.md#o-codex-v159) | partial | `559baa3f0ee98f6e0d771089f72b3fa171451d89389277e740aa6c86d11ff806` |
 
 ## 2026-12-26 批次 157 复核
 
 - `compute/providers/openai.json`。原厂同名 Standard 文本短档按百万 token 核对，长上下文、持久缓存、批处理和加速档单独计量。官方页列出固定推理档 low、medium、high、xhigh、max，持久推理另走独立合同。 [o-price-v157](../SOURCES.md#o-price-v157) · [openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)
 - `compute/providers/openai-codex.json`。固定提交 Codex 表列默认窗口 272000、可选大窗口 872000、默认档 low。当前只登记客户端可表达的档位。表未列固定输出，现有输出为兼容预算。 [o-git-v151](../SOURCES.md#o-git-v151) · [openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)
 - `compute/model-specs/openai.json`。官方型号页可比对输入或窗口 1050000、输出 128000。对话、批量及付费平台合同按来源页所列字段边界处理。 [openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)
+
+## 2026-12-26 批次 159 复核
+
+- `compute/model-specs/openai.json`。原厂 Responses 的固定档位仅列 low、medium、high、xhigh、max。部署清单要求推理开启时省略采样参数。Persistent 工作流由调用方省略固定 effort。 [o-astra63-v159](../SOURCES.md#o-astra63-v159) · [o-deploy-v159](../SOURCES.md#o-deploy-v159)
+- `compute/providers/openai.json`。原厂 Responses 的固定档位仅列 low、medium、high、xhigh、max。部署清单要求推理开启时省略采样参数。Persistent 工作流由调用方省略固定 effort。 [o-astra63-v159](../SOURCES.md#o-astra63-v159) · [o-deploy-v159](../SOURCES.md#o-deploy-v159)
+- `compute/providers/openai-codex.json`。固定提交的模型目录与协议结构公开上下文、可配置上限和截断策略。Codex ResponsesApiRequest 字段未列独立 max_output_tokens。128000 继续作为本仓请求规划值，订阅上限和额度依账号与实际路由。此 Codex 型号目录仅列开启推理的档位。本仓保留已支持的固定档位集合。 [codex-models-v159](../SOURCES.md#codex-models-v159) · [codex-request-v159](../SOURCES.md#codex-request-v159) · [codex-model-info-v159](../SOURCES.md#codex-model-info-v159) · [o-codex-v159](../SOURCES.md#o-codex-v159)
 
 <!-- source-metadata:start -->
 ```json
