@@ -2,7 +2,89 @@
   "description": "通义万相（Wan）多模态生成模型规格。Wan 3.0 视频模型通过阿里云百炼提供，统一支持文生视频、首帧/首尾帧图生视频和多类型参考生视频。",
   "specs": [
     {
-      "id": "wan3.0-video-prime",
+      "displayName": "HappyWan 标准版",
+      "family": "happywan",
+      "match": {
+        "exact": [
+          "happywan"
+        ]
+      },
+      "id": "happywan",
+      "spec": {
+        "capabilities": [
+          "video_generation",
+          "text_to_video",
+          "image_to_video",
+          "first_last_frame",
+          "reference_to_video",
+          "multi_image",
+          "reference_video",
+          "reference_audio",
+          "audio_generation",
+          "video_editing",
+          "video_extension"
+        ],
+        "serviceType": [
+          "video_gen"
+        ],
+        "description": "支持文生视频、首尾帧、多模态参考、视频编辑与延长。时长 2 至 45 秒或自动，最高 1080P。",
+        "extra": {
+          "maxVideoDuration": 45,
+          "fps": 24,
+          "supportedResolutions": [
+            "480P",
+            "720P",
+            "1080P"
+          ],
+          "maxReferenceImages": 50,
+          "maxReferenceVideos": 10,
+          "maxReferenceAudios": 10
+        }
+      }
+    },
+    {
+      "displayName": "HappyWan 优速版",
+      "family": "happywan",
+      "match": {
+        "exact": [
+          "happywan-prime"
+        ]
+      },
+      "id": "happywan-prime",
+      "spec": {
+        "capabilities": [
+          "video_generation",
+          "text_to_video",
+          "image_to_video",
+          "first_last_frame",
+          "reference_to_video",
+          "multi_image",
+          "reference_video",
+          "reference_audio",
+          "audio_generation",
+          "video_editing",
+          "video_extension"
+        ],
+        "serviceType": [
+          "video_gen"
+        ],
+        "description": "支持文生视频、首尾帧、多模态参考、视频编辑与延长。时长 2 至 45 秒或自动，最高 4K，可选 HDR。",
+        "extra": {
+          "maxVideoDuration": 45,
+          "fps": 24,
+          "supportedResolutions": [
+            "480P",
+            "720P",
+            "1080P",
+            "4K"
+          ],
+          "maxReferenceImages": 50,
+          "maxReferenceVideos": 10,
+          "maxReferenceAudios": 10
+        }
+      }
+    },
+    {
       "displayName": "通义万相 3.0 视频生成高速版",
       "family": "wan3-video",
       "match": {
@@ -10,6 +92,7 @@
           "wan3.0-video-prime"
         ]
       },
+      "id": "wan3.0-video-prime",
       "spec": {
         "capabilities": [
           "video_generation",
@@ -53,7 +136,6 @@
       }
     },
     {
-      "id": "wan3.0-video",
       "displayName": "通义万相 3.0 视频生成",
       "family": "wan3-video",
       "match": {
@@ -61,6 +143,7 @@
           "wan3.0-video"
         ]
       },
+      "id": "wan3.0-video",
       "spec": {
         "capabilities": [
           "video_generation",
@@ -92,6 +175,45 @@
       "routing": {
         "tier": "flagship",
         "routingPriority": 110,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto"
+          ],
+          "defaultMode": "auto"
+        }
+      }
+    },
+    {
+      "displayName": "通义万相 2.7 文生视频",
+      "family": "wan2.7-video",
+      "match": {
+        "exact": [
+          "wan2.7-t2v"
+        ]
+      },
+      "id": "wan2.7-t2v",
+      "spec": {
+        "capabilities": [
+          "video_generation",
+          "text_to_video"
+        ],
+        "serviceType": [
+          "video_gen"
+        ],
+        "description": "万相 2.7 文生视频支持 720P 和 1080P，时长 2 至 15 秒。可选音频输入，不接受图片作为首帧。",
+        "extra": {
+          "maxVideoDuration": 15,
+          "supportedResolutions": [
+            "720P",
+            "1080P"
+          ]
+        }
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 108,
         "eligibleForAgent": false,
         "defaultReference": false,
         "reasoning": {

@@ -2867,6 +2867,80 @@
       }
     },
     {
+      "modelRef": "minimax:MiniMax-H3-Highspeed",
+      "identity": {
+        "vendor": "minimax",
+        "canonicalModelId": "MiniMax-H3-Highspeed"
+      },
+      "facts": {
+        "capabilities": [
+          "video_generation",
+          "text_to_video",
+          "image_to_video",
+          "first_last_frame",
+          "reference_to_video",
+          "multi_image",
+          "reference_video",
+          "reference_audio"
+        ],
+        "serviceType": [
+          "video_gen"
+        ],
+        "description": "视频 V2 模型，支持文本、首尾帧及多模态参考，480P 或 768P，4 至 15 秒。"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "unknown"
+      },
+      "metadata": {
+        "recordedExtra": {
+          "maxVideoDuration": 15,
+          "supportedResolutions": [
+            "480P",
+            "768P"
+          ]
+        },
+        "sourceFile": "compute/model-specs/minimax.json"
+      }
+    },
+    {
+      "modelRef": "minimax:MiniMax-H3-Lite",
+      "identity": {
+        "vendor": "minimax",
+        "canonicalModelId": "MiniMax-H3-Lite"
+      },
+      "facts": {
+        "capabilities": [
+          "video_generation",
+          "text_to_video",
+          "image_to_video",
+          "first_last_frame",
+          "reference_to_video",
+          "multi_image",
+          "reference_video",
+          "reference_audio"
+        ],
+        "serviceType": [
+          "video_gen"
+        ],
+        "description": "视频 V2 模型，支持文本、首尾帧及多模态参考，480P 或 768P，4 至 15 秒。"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "unknown"
+      },
+      "metadata": {
+        "recordedExtra": {
+          "maxVideoDuration": 15,
+          "supportedResolutions": [
+            "480P",
+            "768P"
+          ]
+        },
+        "sourceFile": "compute/model-specs/minimax.json"
+      }
+    },
+    {
       "modelRef": "minimax:MiniMax-M3.1-Flash-Preview",
       "identity": {
         "vendor": "minimax",
@@ -9598,6 +9672,230 @@
       }
     },
     {
+      "modelRef": "volcengine:doubao-seedance-2-6-261215",
+      "identity": {
+        "vendor": "volcengine",
+        "canonicalModelId": "doubao-seedance-2-6-261215"
+      },
+      "facts": {
+        "capabilities": [
+          "video_generation",
+          "text_to_video",
+          "image_to_video",
+          "first_last_frame",
+          "reference_to_video",
+          "multi_image",
+          "reference_video",
+          "reference_audio",
+          "audio_generation",
+          "video_editing",
+          "video_extension"
+        ],
+        "serviceType": [
+          "video_gen"
+        ],
+        "description": "豆包 Seedance 2.6 支持文生视频、首尾帧、多模态参考、编辑及延长，可生成有声视频。时长 4 至 30 秒或自动，最高 4K。"
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 124,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto"
+          ],
+          "defaultMode": "auto"
+        }
+      },
+      "lifecycle": {
+        "status": "unknown"
+      },
+      "metadata": {
+        "recordedExtra": {
+          "maxVideoDuration": 30,
+          "fps": 24,
+          "supportedResolutions": [
+            "720p",
+            "1080p",
+            "4K"
+          ],
+          "maxReferenceImages": 30,
+          "maxReferenceVideos": 10,
+          "maxReferenceAudios": 10
+        },
+        "sourceFile": "compute/model-specs/volcengine.json"
+      }
+    },
+    {
+      "modelRef": "volcengine:doubao-seedance-2-6-flash-261215",
+      "identity": {
+        "vendor": "volcengine",
+        "canonicalModelId": "doubao-seedance-2-6-flash-261215"
+      },
+      "facts": {
+        "capabilities": [
+          "video_generation",
+          "text_to_video",
+          "image_to_video",
+          "first_last_frame",
+          "reference_to_video",
+          "multi_image",
+          "reference_video",
+          "reference_audio",
+          "audio_generation",
+          "video_editing",
+          "video_extension"
+        ],
+        "serviceType": [
+          "video_gen"
+        ],
+        "description": "豆包 Seedance 2.6 Flash 支持文生视频、首尾帧、多模态参考、编辑及延长，可生成有声视频。时长 4 至 30 秒或自动，最高 1080p。"
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 123,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto"
+          ],
+          "defaultMode": "auto"
+        }
+      },
+      "lifecycle": {
+        "status": "unknown"
+      },
+      "metadata": {
+        "recordedExtra": {
+          "maxVideoDuration": 30,
+          "fps": 24,
+          "supportedResolutions": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "maxReferenceImages": 10,
+          "maxReferenceVideos": 5,
+          "maxReferenceAudios": 5
+        },
+        "sourceFile": "compute/model-specs/volcengine.json"
+      }
+    },
+    {
+      "modelRef": "volcengine:doubao-seedance-2-5-260628",
+      "identity": {
+        "vendor": "volcengine",
+        "canonicalModelId": "doubao-seedance-2-5-260628"
+      },
+      "facts": {
+        "capabilities": [
+          "video_generation",
+          "text_to_video",
+          "image_to_video",
+          "first_last_frame",
+          "reference_to_video",
+          "multi_image",
+          "reference_video",
+          "reference_audio",
+          "audio_generation",
+          "video_editing",
+          "video_extension"
+        ],
+        "serviceType": [
+          "video_gen"
+        ],
+        "description": "豆包 Seedance 2.5 支持文生视频、首尾帧、多模态参考、编辑及延长，可生成有声视频。时长 4 至 30 秒或自动，最高 4K。"
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 122,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto"
+          ],
+          "defaultMode": "auto"
+        }
+      },
+      "lifecycle": {
+        "status": "unknown"
+      },
+      "metadata": {
+        "recordedExtra": {
+          "maxVideoDuration": 30,
+          "fps": 24,
+          "supportedResolutions": [
+            "480p",
+            "720p",
+            "1080p",
+            "4K"
+          ],
+          "maxReferenceImages": 30,
+          "maxReferenceVideos": 10,
+          "maxReferenceAudios": 10
+        },
+        "sourceFile": "compute/model-specs/volcengine.json"
+      }
+    },
+    {
+      "modelRef": "volcengine:doubao-seedance-2-5-flash-261115",
+      "identity": {
+        "vendor": "volcengine",
+        "canonicalModelId": "doubao-seedance-2-5-flash-261115"
+      },
+      "facts": {
+        "capabilities": [
+          "video_generation",
+          "text_to_video",
+          "image_to_video",
+          "first_last_frame",
+          "reference_to_video",
+          "multi_image",
+          "reference_video",
+          "reference_audio",
+          "audio_generation",
+          "video_editing",
+          "video_extension"
+        ],
+        "serviceType": [
+          "video_gen"
+        ],
+        "description": "豆包 Seedance 2.5 Flash 支持文生视频、首尾帧、多模态参考、编辑及延长，可生成有声视频。时长 4 至 30 秒或自动，最高 720p。"
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 121,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto"
+          ],
+          "defaultMode": "auto"
+        }
+      },
+      "lifecycle": {
+        "status": "unknown"
+      },
+      "metadata": {
+        "recordedExtra": {
+          "maxVideoDuration": 30,
+          "fps": 24,
+          "supportedResolutions": [
+            "480p",
+            "720p"
+          ],
+          "maxReferenceImages": 10,
+          "maxReferenceVideos": 5,
+          "maxReferenceAudios": 5
+        },
+        "sourceFile": "compute/model-specs/volcengine.json"
+      }
+    },
+    {
       "modelRef": "volcengine:doubao-seedance-2.0",
       "identity": {
         "vendor": "volcengine",
@@ -9876,6 +10174,97 @@
       }
     },
     {
+      "modelRef": "wan:happywan",
+      "identity": {
+        "vendor": "wan",
+        "canonicalModelId": "happywan"
+      },
+      "facts": {
+        "capabilities": [
+          "video_generation",
+          "text_to_video",
+          "image_to_video",
+          "first_last_frame",
+          "reference_to_video",
+          "multi_image",
+          "reference_video",
+          "reference_audio",
+          "audio_generation",
+          "video_editing",
+          "video_extension"
+        ],
+        "serviceType": [
+          "video_gen"
+        ],
+        "description": "支持文生视频、首尾帧、多模态参考、视频编辑与延长。时长 2 至 45 秒或自动，最高 1080P。"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "unknown"
+      },
+      "metadata": {
+        "recordedExtra": {
+          "maxVideoDuration": 45,
+          "fps": 24,
+          "supportedResolutions": [
+            "480P",
+            "720P",
+            "1080P"
+          ],
+          "maxReferenceImages": 50,
+          "maxReferenceVideos": 10,
+          "maxReferenceAudios": 10
+        },
+        "sourceFile": "compute/model-specs/wan.json"
+      }
+    },
+    {
+      "modelRef": "wan:happywan-prime",
+      "identity": {
+        "vendor": "wan",
+        "canonicalModelId": "happywan-prime"
+      },
+      "facts": {
+        "capabilities": [
+          "video_generation",
+          "text_to_video",
+          "image_to_video",
+          "first_last_frame",
+          "reference_to_video",
+          "multi_image",
+          "reference_video",
+          "reference_audio",
+          "audio_generation",
+          "video_editing",
+          "video_extension"
+        ],
+        "serviceType": [
+          "video_gen"
+        ],
+        "description": "支持文生视频、首尾帧、多模态参考、视频编辑与延长。时长 2 至 45 秒或自动，最高 4K，可选 HDR。"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "unknown"
+      },
+      "metadata": {
+        "recordedExtra": {
+          "maxVideoDuration": 45,
+          "fps": 24,
+          "supportedResolutions": [
+            "480P",
+            "720P",
+            "1080P",
+            "4K"
+          ],
+          "maxReferenceImages": 50,
+          "maxReferenceVideos": 10,
+          "maxReferenceAudios": 10
+        },
+        "sourceFile": "compute/model-specs/wan.json"
+      }
+    },
+    {
       "modelRef": "wan:wan3.0-video-prime",
       "identity": {
         "vendor": "wan",
@@ -9984,6 +10373,48 @@
         "recordedFacts": {
           "releasedAt": "2026-08-06"
         }
+      }
+    },
+    {
+      "modelRef": "wan:wan2.7-t2v",
+      "identity": {
+        "vendor": "wan",
+        "canonicalModelId": "wan2.7-t2v"
+      },
+      "facts": {
+        "capabilities": [
+          "video_generation",
+          "text_to_video"
+        ],
+        "serviceType": [
+          "video_gen"
+        ],
+        "description": "万相 2.7 文生视频支持 720P 和 1080P，时长 2 至 15 秒。可选音频输入，不接受图片作为首帧。"
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 108,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto"
+          ],
+          "defaultMode": "auto"
+        }
+      },
+      "lifecycle": {
+        "status": "unknown"
+      },
+      "metadata": {
+        "recordedExtra": {
+          "maxVideoDuration": 15,
+          "supportedResolutions": [
+            "720P",
+            "1080P"
+          ]
+        },
+        "sourceFile": "compute/model-specs/wan.json"
       }
     },
     {
@@ -17105,6 +17536,40 @@
               "supportsWatermark": true
             },
             "sourceRecord": "compute/providers/dashscope.json#wan3.0-video"
+          }
+        },
+        {
+          "apiModelId": "wan2.7-t2v",
+          "modelRef": "wan:wan2.7-t2v",
+          "binding": {
+            "kind": "exact",
+            "reason": "exact-id-or-declared-alias"
+          },
+          "overrides": {},
+          "request": {},
+          "billing": [],
+          "lifecycle": {
+            "status": "unknown"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "通义万相 2.7 文生视频",
+              "description": "万相 2.7 文生视频支持 720P 和 1080P，时长 2 至 15 秒。可选音频输入，不接受图片作为首帧。"
+            },
+            "recordedExtra": {
+              "endpoint": "/services/aigc/video-generation/video-synthesis",
+              "asyncHeader": "X-DashScope-Async",
+              "taskQueryEndpoint": "/tasks",
+              "maxVideoDuration": 15,
+              "supportedResolutions": [
+                "720P",
+                "1080P"
+              ],
+              "supportsSeed": true,
+              "supportsPromptExtend": true,
+              "supportsWatermark": true
+            },
+            "sourceRecord": "compute/providers/dashscope.json#wan2.7-t2v"
           }
         },
         {
@@ -27527,6 +27992,146 @@
           }
         },
         {
+          "apiModelId": "doubao-seedance-2-6-261215",
+          "modelRef": "volcengine:doubao-seedance-2-6-261215",
+          "binding": {
+            "kind": "exact",
+            "reason": "exact-id-or-declared-alias"
+          },
+          "overrides": {},
+          "request": {},
+          "billing": [],
+          "lifecycle": {
+            "status": "unknown"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "豆包 Seedance 2.6",
+              "description": "豆包 Seedance 2.6 支持文生视频、首尾帧、多模态参考、编辑及延长，可生成有声视频。时长 4 至 30 秒或自动，最高 4K。"
+            },
+            "recordedExtra": {
+              "endpoint": "/contents/generations/tasks",
+              "maxVideoDuration": 30,
+              "fps": 24,
+              "supportedResolutions": [
+                "720p",
+                "1080p",
+                "4K"
+              ],
+              "maxReferenceImages": 30,
+              "maxReferenceVideos": 10,
+              "maxReferenceAudios": 10,
+              "asyncMode": true
+            },
+            "sourceRecord": "compute/providers/volcengine.json#doubao-seedance-2-6-261215"
+          }
+        },
+        {
+          "apiModelId": "doubao-seedance-2-6-flash-261215",
+          "modelRef": "volcengine:doubao-seedance-2-6-flash-261215",
+          "binding": {
+            "kind": "exact",
+            "reason": "exact-id-or-declared-alias"
+          },
+          "overrides": {},
+          "request": {},
+          "billing": [],
+          "lifecycle": {
+            "status": "unknown"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "豆包 Seedance 2.6 Flash",
+              "description": "豆包 Seedance 2.6 Flash 支持文生视频、首尾帧、多模态参考、编辑及延长，可生成有声视频。时长 4 至 30 秒或自动，最高 1080p。"
+            },
+            "recordedExtra": {
+              "endpoint": "/contents/generations/tasks",
+              "maxVideoDuration": 30,
+              "fps": 24,
+              "supportedResolutions": [
+                "480p",
+                "720p",
+                "1080p"
+              ],
+              "maxReferenceImages": 10,
+              "maxReferenceVideos": 5,
+              "maxReferenceAudios": 5,
+              "asyncMode": true
+            },
+            "sourceRecord": "compute/providers/volcengine.json#doubao-seedance-2-6-flash-261215"
+          }
+        },
+        {
+          "apiModelId": "doubao-seedance-2-5-260628",
+          "modelRef": "volcengine:doubao-seedance-2-5-260628",
+          "binding": {
+            "kind": "exact",
+            "reason": "exact-id-or-declared-alias"
+          },
+          "overrides": {},
+          "request": {},
+          "billing": [],
+          "lifecycle": {
+            "status": "unknown"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "豆包 Seedance 2.5",
+              "description": "豆包 Seedance 2.5 支持文生视频、首尾帧、多模态参考、编辑及延长，可生成有声视频。时长 4 至 30 秒或自动，最高 4K。"
+            },
+            "recordedExtra": {
+              "endpoint": "/contents/generations/tasks",
+              "maxVideoDuration": 30,
+              "fps": 24,
+              "supportedResolutions": [
+                "480p",
+                "720p",
+                "1080p",
+                "4K"
+              ],
+              "maxReferenceImages": 30,
+              "maxReferenceVideos": 10,
+              "maxReferenceAudios": 10,
+              "asyncMode": true
+            },
+            "sourceRecord": "compute/providers/volcengine.json#doubao-seedance-2-5-260628"
+          }
+        },
+        {
+          "apiModelId": "doubao-seedance-2-5-flash-261115",
+          "modelRef": "volcengine:doubao-seedance-2-5-flash-261115",
+          "binding": {
+            "kind": "exact",
+            "reason": "exact-id-or-declared-alias"
+          },
+          "overrides": {},
+          "request": {},
+          "billing": [],
+          "lifecycle": {
+            "status": "unknown"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "豆包 Seedance 2.5 Flash",
+              "description": "豆包 Seedance 2.5 Flash 支持文生视频、首尾帧、多模态参考、编辑及延长，可生成有声视频。时长 4 至 30 秒或自动，最高 720p。"
+            },
+            "recordedExtra": {
+              "endpoint": "/contents/generations/tasks",
+              "maxVideoDuration": 30,
+              "fps": 24,
+              "supportedResolutions": [
+                "480p",
+                "720p"
+              ],
+              "maxReferenceImages": 10,
+              "maxReferenceVideos": 5,
+              "maxReferenceAudios": 5,
+              "asyncMode": true
+            },
+            "sourceRecord": "compute/providers/volcengine.json#doubao-seedance-2-5-flash-261115"
+          }
+        },
+        {
           "apiModelId": "doubao-seedance-2-0-260128",
           "modelRef": "volcengine:doubao-seedance-2.0",
           "binding": {
@@ -33488,5 +34093,5 @@
     "authority": "catalog/v2/catalog.json",
     "verification": "migration-preserves-existing-evidence"
   },
-  "digest": "6488472d8b22cc00690f955239975edb8f13fdba5d63cf82eeb7aeabc59d916a"
+  "digest": "366507e75ce6a8c9e7c3a154eba27c04ff936bea2f0062f304d5206cedf2e68b"
 }
