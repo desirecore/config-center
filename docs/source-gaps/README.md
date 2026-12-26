@@ -6,14 +6,14 @@
 
 - 未登记官方入口：**0 条**。
 - 未取得可读官网证据：**0 条**。
-- 入口有读取记录，但本条模型无字段证明：**2 条**。
+- 入口有读取记录，但本条模型无字段证明：**0 条**。
 - 仅确认 ID，参数来源未登记：**0 条**。
 - 已有部分参数证明，仍需区分未证明字段：**554 条**。
 - 历史身份/参数不证明当前可用性：**88 条**。
 
-总计 644 条：前四类需要补证；partial 类逐条列出已有数据中尚未登记证明的关键字段，不能全部当作数据已核；historical 另列。
+总计 642 条：前四类需要补证；partial 类逐条列出已有数据中尚未登记证明的关键字段，不能全部当作数据已核；historical 另列。
 
-其中 2 条尚无 ID 以外的参数证明，涉及 1 条接入和 1 条共享规格。仅凭缺证不能认定参数错误。
+其中 0 条尚无 ID 以外的参数证明，涉及 0 条接入和 0 条共享规格。仅凭缺证不能认定参数错误。
 
 ## 默认用途优先复核
 
@@ -48,7 +48,7 @@
 | [baidu](providers/baidu.md) | 0 | 0 | 0 | 0 | 7 | 5 |
 | [cohere](providers/cohere.md) | 0 | 0 | 0 | 0 | 17 | 0 |
 | [deepseek](providers/deepseek.md) | 0 | 0 | 0 | 0 | 9 | 2 |
-| [desirecore](providers/desirecore.md) | 0 | 0 | 1 | 0 | 0 | 0 |
+| [desirecore](providers/desirecore.md) | 0 | 0 | 0 | 0 | 0 | 0 |
 | [github-copilot](providers/github-copilot.md) | 0 | 0 | 0 | 0 | 0 | 0 |
 | [google](providers/google.md) | 0 | 0 | 0 | 0 | 50 | 1 |
 | [infini](providers/infini.md) | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -57,7 +57,7 @@
 | [minimax](providers/minimax.md) | 0 | 0 | 0 | 0 | 60 | 3 |
 | [mistral](providers/mistral.md) | 0 | 0 | 0 | 0 | 12 | 1 |
 | [moonshot](providers/moonshot.md) | 0 | 0 | 0 | 0 | 12 | 7 |
-| [moorethread](providers/moorethread.md) | 0 | 0 | 1 | 0 | 1 | 0 |
+| [moorethread](providers/moorethread.md) | 0 | 0 | 0 | 0 | 1 | 0 |
 | [ollama](providers/ollama.md) | 0 | 0 | 0 | 0 | 1 | 0 |
 | [openai](providers/openai.md) | 0 | 0 | 0 | 0 | 80 | 16 |
 | [openrouter](providers/openrouter.md) | 0 | 0 | 0 | 0 | 43 | 0 |

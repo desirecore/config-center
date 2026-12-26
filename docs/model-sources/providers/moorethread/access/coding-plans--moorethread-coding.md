@@ -16,13 +16,17 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/coding-plans/moorethread-coding.json -->
-<!-- source-config-fingerprint: 783a999beca4dcf732e910bda6a7410453ff8fac5b24fbc15e2b5935d35b22bb -->
+<!-- source-config-fingerprint: 574c418fc8c3570934e6f9bd84ddba874d2f97e136398120b29023d6c99ed454 -->
 
 ## 2026-12-26 批次 155
 
 旧地址 `https://api.mthreads.com/v1` 与 [夸娥云独立入口](coding-plans--moorethread-kuae-coding.md)分开。既有 `mt-coder` 仅保留兼容，V1 用弃用提示隐藏，V2 不参与常规选择和自动路由。两端均不新增固定预算或价格，未向其他主机转移密钥。显式指定这一旧标识仍可能发出请求。 [mt-offers-v155](../SOURCES.md#mt-offers-v155)、[mt-portal-v155](../SOURCES.md#mt-portal-v155)、[mt-svc-v152](../SOURCES.md#mt-svc-v152)、[mt-legacy-console-v155](../SOURCES.md#mt-legacy-console-v155)、[mt-public-models-v152](../SOURCES.md#mt-public-models-v152)
 
-## 关联模型
+## 2026-12-26 批次 156
+
+旧套餐已无预设型号或服务。仅在该入口登记 `mt-coder` 清退标识，不停用自定义连接，不迁移密钥。[夸娥云 GLM-4.7](../models/glm-4.7.md)保持独立。尚无原厂停服公告，记录为本仓移除。
+
+## 历史模型
 
 - [`mt-coder`](../models/mt-coder.md)
 
@@ -37,7 +41,7 @@
 {
   "formatVersion": 1,
   "supplier": "moorethread",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```
