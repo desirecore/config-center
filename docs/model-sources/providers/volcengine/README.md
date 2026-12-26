@@ -2,7 +2,7 @@
 
 [总索引](../../README.md) · [官网证据与边界](SOURCES.md) · [数据闭环核查](AUDIT.md)
 
-本目录包含 37 个单模型文件、3 个单接入面文件。核验日期与状态来自迁移前记录。
+本目录包含 39 个单模型文件、3 个单接入面文件。核验日期与状态来自迁移前记录。
 
 ## 接入面
 
@@ -12,6 +12,8 @@
 
 ## 模型
 
+- [`doubao-seed-2-2-turbo-261215`](models/doubao-seed-2-2-turbo-261215.md)
+- [`coze-2-2-turbo-261215`](models/coze-2-2-turbo-261215.md)
 - [`ark-code-latest`](models/ark-code-latest.md)
 - [`deepseek-r1`](models/deepseek-r1.md)
 - [`deepseek-v3.2`](models/deepseek-v3.2.md)

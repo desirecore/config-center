@@ -17,6 +17,8 @@
 
 ## 关联模型
 
+- [`gpt-6.2-cyber`](../models/gpt-6.2-cyber.md)
+- [`gpt-live-1.2`](../models/gpt-live-1.2.md)
 - [`gpt-6.3-astra`](../models/gpt-6.3-astra.md)
 
 - [`gpt-6.2-astra`](../models/gpt-6.2-astra.md)

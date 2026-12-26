@@ -9,6 +9,10 @@
 
 - [compute/providers/openrouter.json](../access/providers--openrouter.md)
 
+## 2026-12-26 更新
+
+OpenRouter 2026-12-26 挂牌价，美元/百万 token。长上下文分界 min_prompt_tokens=272000，输入/输出/缓存读/写为 4/15/0.2/5。本次只复核标识和费用，既有窗口与能力按各自证据保留。
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -22,11 +26,10 @@
 <!-- source-details: {"config":"compute/providers/openrouter.json","id":"openai/gpt-6.1-sol"} -->
 ```json
 {
-  "contextWindow": 1050000,
-  "maxOutputTokens": 128000,
   "serviceType": [
     "chat"
   ],
+  "contextWindow": 1050000,
   "capabilities": [
     "chat",
     "vision",
@@ -35,7 +38,12 @@
   ],
   "inputPrice": 2,
   "outputPrice": 10,
-  "extra.pricingNotes": "USD per 1M tokens; OpenRouter access-specific pricing."
+  "extra": {
+    "cachedInputPrice": 0.1,
+    "cacheWritePrice": 2.5,
+    "pricingNotes": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。长上下文分界 min_prompt_tokens=272000，输入/输出/缓存读/写为 4/15/0.2/5。"
+  },
+  "maxOutputTokens": 128000
 }
 ```
 <!-- source-details:end -->
@@ -44,7 +52,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `openai/gpt-6.1-sol` | 1050000 / 128000 | USD：2 / 10 | `contextWindow`→[openrouter-api](../SOURCES.md#openrouter-api), `inputPrice`→[openrouter-api](../SOURCES.md#openrouter-api), `maxOutputTokens`→[openrouter-api](../SOURCES.md#openrouter-api), `modelName`→[openrouter-api](../SOURCES.md#openrouter-api), `outputPrice`→[openrouter-api](../SOURCES.md#openrouter-api) | [openrouter-api](../SOURCES.md#openrouter-api) | partial | `ce08d474c9407339330f5f9312e79167414d1ab024083e01809801d008a61db7` |
+| `openai/gpt-6.1-sol` | 1050000 / 128000 | USD：2 / 10 | `contextWindow`→[openrouter-api](../SOURCES.md#openrouter-api)、`inputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`maxOutputTokens`→[openrouter-api](../SOURCES.md#openrouter-api)、`modelName`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`outputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.cachedInputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.cacheWritePrice`→[or-models-20261226](../SOURCES.md#or-models-20261226) | [openrouter-api](../SOURCES.md#openrouter-api)、[or-models-20261226](../SOURCES.md#or-models-20261226) | partial | `1bdce21669aa9f8be028caa80847e5559df2a1a51e5ab8145e743307d64a0611` |
 
 ## 下次更新核查
 
@@ -59,7 +67,7 @@
 {
   "formatVersion": 1,
   "supplier": "openrouter",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

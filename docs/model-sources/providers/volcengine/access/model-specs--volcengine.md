@@ -17,6 +17,8 @@
 
 ## 关联模型
 
+- [`doubao-seed-2-2-turbo-261215`](../models/doubao-seed-2-2-turbo-261215.md)
+- [`coze-2-2-turbo-261215`](../models/coze-2-2-turbo-261215.md)
 - [`doubao-seed-evolving`](../models/doubao-seed-evolving.md)
 - [`doubao-seed-2.1-pro`](../models/doubao-seed-2.1-pro.md)
 - [`doubao-seed-2.0-pro`](../models/doubao-seed-2.0-pro.md)

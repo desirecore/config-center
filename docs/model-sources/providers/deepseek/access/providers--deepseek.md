@@ -6,6 +6,10 @@
 - 核验日期：2026-10-03。
 - 接入类别：`providers`。
 
+## 2026-12-26 预置变更
+
+V4 Flash 与 Vision Exp 两个旧 ID 现转发至 deepseek-flash，直连旧预置已移除并登记 tombstones。滚动 ID 与原厂 API 端点保持不变。[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)
+
 ## 平台配置快照
 
 - API 协议：`openai-completions`。
@@ -16,13 +20,11 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/deepseek.json -->
-<!-- source-config-fingerprint: a2aed3a448e8daa4f1c6e71da7a1e850d91f6f2a8de84be9394df5bd4a44bceb -->
+<!-- source-config-fingerprint: c0e9cf828fc7ee7685f69c49c400c61cb415bd7ef27d99a3f71168f30b781543 -->
 
 ## 关联模型
 
 - [`deepseek-flash`](../models/deepseek-flash.md)
-- [`deepseek-v4-flash-vision-exp`](../models/deepseek-v4-flash-vision-exp.md)
-- [`deepseek-v4-flash`](../models/deepseek-v4-flash.md)
 - [`deepseek-v4-pro`](../models/deepseek-v4-pro.md)
 
 ## 更新前检查
@@ -36,7 +38,7 @@
 {
   "formatVersion": 1,
   "supplier": "deepseek",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

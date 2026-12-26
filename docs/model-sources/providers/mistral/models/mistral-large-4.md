@@ -5,11 +5,15 @@
 - 精确模型 ID：`mistral-large-4`。
 - 核验日期：2026-10-28；仅下表列出的字段取得官网证明，未进行收费 API 或订阅账号调用。
 
-## 接入合同与核验边界
+## 2026-10-28 历史记录
 
 Large 4 为 Public Preview。原厂模型页仅写 1M，精确窗口和输出上限保持 unknown，不把 OpenRouter 的 1048576/262144 复制成原厂硬上限。标准 USD/M 1.36/4.18/0.14，发布后两周五折已结束。本仓原生接入只暴露 none，以使用普通字符串响应；high 的 thinking/text chunk 数组尚未做客户端账号验收，不能凭通用 Chat Completions 名称宣布适配完成。OpenRouter 由平台正规化响应，独立记录其托管限额。
 
 新型号的 tier、routingPriority、eligibleForAgent=false 与 defaultReference=false 是本仓策略；保持手动选择，未扩大默认自动路由。
+
+## 2026-12-26 更新
+
+10 月 29 日起 Large 4 直连不再接受 none。支持 low、medium、high，默认 high。下方按新费率记录全球 Standard 价格，原厂精确窗口与输出保持未知。流式响应在思考阶段返回数组，最终答案为字符串，客户端思考块显示仍需实测。OpenRouter 的两档列表与原厂有差异，仅向用户提供共同的 high。
 
 ## 字段级来源记录
 
@@ -35,7 +39,10 @@ Large 4 为 Public Preview。原厂模型页仅写 1M，精确窗口和输出上
       "chat"
     ],
     "supportsReasoning": true,
-    "description": "Mistral Large 4（Public Preview），原厂文档窗口为 1M 简写、精确整数及输出上限未取得证明；原厂高强度思考返回 chunk 数组，本接入暂使用 none"
+    "description": "Mistral Large 4，始终推理，支持图像理解与工具调用",
+    "extra": {
+      "thinkingOnly": true
+    }
   },
   "routing": {
     "tier": "flagship",
@@ -45,10 +52,11 @@ Large 4 为 Public Preview。原厂模型页仅写 1M，精确窗口和输出上
     "reasoning": {
       "supportedModes": [
         "auto",
-        "off",
+        "low",
+        "medium",
         "high"
       ],
-      "defaultMode": "off"
+      "defaultMode": "high"
     }
   }
 }
@@ -59,7 +67,7 @@ Large 4 为 Public Preview。原厂模型页仅写 1M，精确窗口和输出上
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mistral-large-4` | 未声明 / 未声明 | 非计价主数据 | `id`→[mistral-large4](../SOURCES.md#mistral-large4)、`spec.capabilities`→[mistral-large4](../SOURCES.md#mistral-large4)、`spec.supportsReasoning`→[mistral-large4-reasoning](../SOURCES.md#mistral-large4-reasoning) | [mistral-large4](../SOURCES.md#mistral-large4)、[mistral-large4-reasoning](../SOURCES.md#mistral-large4-reasoning) | partial | `823d7c7157522a606ab50c8d2439298f78e78781e0bc2ae04df0ef0263c4c588` |
+| `mistral-large-4` | 未声明 / 未声明 | 非计价主数据 | `id`→[mistral-large4](../SOURCES.md#mistral-large4)、`spec.capabilities`→[mistral-large4](../SOURCES.md#mistral-large4)、`spec.supportsReasoning`→[large4-effort-20261226](../SOURCES.md#large4-effort-20261226)、`spec.extra.thinkingOnly`→[large4-effort-20261226](../SOURCES.md#large4-effort-20261226) | [mistral-large4](../SOURCES.md#mistral-large4)、[mistral-large4-reasoning](../SOURCES.md#mistral-large4-reasoning)、[large4-effort-20261226](../SOURCES.md#large4-effort-20261226)、[mistral-think-20261226](../SOURCES.md#mistral-think-20261226) | partial | `9e8ed573857a38ac263157362e99cbe5de7c20f764b7f95142b22c66e1966224` |
 
 ### compute/providers/mistral.json
 
@@ -73,7 +81,7 @@ Large 4 为 Public Preview。原厂模型页仅写 1M，精确窗口和输出上
   "serviceType": [
     "chat"
   ],
-  "description": "Mistral Large 4（Public Preview），原厂文档窗口为 1M 简写、精确整数及输出上限未取得证明；原厂高强度思考返回 chunk 数组，本接入暂使用 none",
+  "description": "Mistral Large 4，默认 high，最低 low，原厂流式思考块的显示待验",
   "capabilities": [
     "chat",
     "reasoning",
@@ -82,16 +90,20 @@ Large 4 为 Public Preview。原厂模型页仅写 1M，精确窗口和输出上
     "tool_use",
     "long_context"
   ],
-  "inputPrice": 1.36,
-  "outputPrice": 4.18,
+  "inputPrice": 0.7,
+  "outputPrice": 2.1,
   "extra": {
     "reasoning": {
       "supportedEfforts": [
-        "none"
-      ]
+        "low",
+        "medium",
+        "high"
+      ],
+      "defaultEffort": "high"
     },
-    "cachedInputPrice": 0.14,
-    "pricingNotes": "USD/百万 tokens 标准原价；发布后两周五折活动已结束。原厂窗口只取得 1M 简写，精确整数与输出上限保持未知；高强度思考返回 thinking/text chunk 数组，当前直连接入暂只暴露 none，未进行账号调用验收。"
+    "thinkingOnly": true,
+    "cachedInputPrice": 0.07,
+    "pricingNotes": "Mistral Standard，美元/百万 token。区域推理、Batch 与 Priority 另计。"
   }
 }
 ```
@@ -101,7 +113,7 @@ Large 4 为 Public Preview。原厂模型页仅写 1M，精确窗口和输出上
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mistral-large-4` | 未声明 / 未声明 | USD：1.36 / 4.18 | `modelName`→[mistral-large4](../SOURCES.md#mistral-large4)、`capabilities`→[mistral-large4](../SOURCES.md#mistral-large4)、`inputPrice`→[mistral-large4](../SOURCES.md#mistral-large4)、`outputPrice`→[mistral-large4](../SOURCES.md#mistral-large4)、`extra.cachedInputPrice`→[mistral-large4](../SOURCES.md#mistral-large4) | [mistral-large4](../SOURCES.md#mistral-large4)、[mistral-large4-reasoning](../SOURCES.md#mistral-large4-reasoning) | partial | `477753bfba7fee9e64cce8d640b0baaea6830f1ccecfc28e6f893021253a02ff` |
+| `mistral-large-4` | 未声明 / 未声明 | USD：0.7 / 2.1 | `modelName`→[mistral-large4](../SOURCES.md#mistral-large4)、`capabilities`→[mistral-large4](../SOURCES.md#mistral-large4)、`inputPrice`→[mistral-price-20261226](../SOURCES.md#mistral-price-20261226)、`outputPrice`→[mistral-price-20261226](../SOURCES.md#mistral-price-20261226)、`extra.cachedInputPrice`→[mistral-price-20261226](../SOURCES.md#mistral-price-20261226)、`extra.thinkingOnly`→[large4-effort-20261226](../SOURCES.md#large4-effort-20261226)、`extra.reasoning`→[large4-effort-20261226](../SOURCES.md#large4-effort-20261226) | [mistral-large4](../SOURCES.md#mistral-large4)、[mistral-large4-reasoning](../SOURCES.md#mistral-large4-reasoning)、[mistral-price-20261226](../SOURCES.md#mistral-price-20261226)、[large4-effort-20261226](../SOURCES.md#large4-effort-20261226) | partial | `bd6a83f56e78b995bfb88c7093911f50114a694ba283122394235034117800e4` |
 
 ## 待核实项
 
@@ -113,7 +125,7 @@ Large 4 为 Public Preview。原厂模型页仅写 1M，精确窗口和输出上
 {
   "formatVersion": 1,
   "supplier": "mistral",
-  "checkedAt": "2026-10-28",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -222,6 +222,76 @@ Carbon 与 Hydrogen 的上下文是统一 1048576（输入、思考与输出共�
 - 读取日期：2026-12-12，状态：`fetched`，最终地址：https://aistudio.google.com/docs/models/gemini-4-live-translate.md。
 - 适用范围：Gemini Live API 实时语音翻译模型、输入输出与计价独立于转写。
 
+## 2026-12-26 增量核查
+
+### google-flash-params-20261226
+
+[官方文档](https://aistudio.google.com/docs/whats-new-gemini-3.6.md?generate-content=true)，2026-12-26 已读取正文，无跳转。GenerateContent 明确弃用 3.5 Flash、3.5 Flash-Lite、3.6、3.7 和 3.8 Flash 的采样参数，区分 3.6 和 3.5 Flash-Lite 的思考默认档。
+
+### google-flash35-guide-20261226
+
+[官方文档](https://aistudio.google.com/docs/whats-new-gemini-3.5.md?generate-content=true)，2026-12-26 已读取正文，无跳转。3.5 Flash 旧 ID 的四档思考级别和原生 medium 默认档。
+
+### google-flash35-20261226
+
+[官方文档](https://aistudio.google.com/docs/models/gemini-3.5-flash.md)，2026-12-26 已读取正文，无跳转。3.5 Flash 旧 ID 转发至 3.6 Flash，原始输入和输出分别受限。
+
+### google-flash35-lite-20261226
+
+[官方文档](https://aistudio.google.com/docs/models/gemini-3.5-flash-lite.md)，2026-12-26 已读取正文，无跳转。3.5 Flash-Lite 仍为稳定版，独立输入输出限制、模态和当前 Standard 费率。
+
+### google-flash37-20261226
+
+[官方文档](https://aistudio.google.com/docs/models/gemini-3.7-flash.md)，2026-12-26 已读取正文，无跳转。3.7 Flash 旧 ID 转发至 3.8 Flash，minimal 不可用。
+
+### google-flash38-20261226
+
+[官方文档](https://aistudio.google.com/docs/models/gemini-3.8-flash.md)，2026-12-26 已读取正文，无跳转。3.8 Flash 独立输入输出限制、模态及 2026 年 12 月 31 日前的 Standard 费率。
+
+### google-changelog-20261226
+
+[官方文档](https://aistudio.google.com/docs/changelog.md)，2026-12-26 已读取正文，无跳转。12 月 15 日至 18 日的模型发布及 Argon 转发条件。10 月 8 日的两个 Flash 兼容转发和 2027 年 1 月 12 日起的缓存调整分别记录。
+
+### google-deprecations-20261226
+
+[官方文档](https://aistudio.google.com/docs/deprecations.md)，2026-12-26 已读取正文，无跳转。Google API 旧 ID 与后继型号的关系。Argon 已停止接受新项目，老项目转发到 Carbon。
+
+### google-helium-20261226
+
+[官方文档](https://aistudio.google.com/docs/models/gemini-helium.md)，2026-12-26 已读取正文，无跳转。稳定版 ID、统一窗口、单次输出、输入模态、函数调用、结构化输出和 Google Search。
+
+### google-helium-guide-20261226
+
+[官方文档](https://aistudio.google.com/docs/whats-new-gemini-helium.md?generate-content=true)，2026-12-26 已读取正文，无跳转。GenerateContent 单次流式及非流式上限、续传条件、思考档位、采样参数与思考签名。
+
+### google-thinking-20261226
+
+[官方文档](https://aistudio.google.com/docs/thinking.md?generate-content=true)，2026-12-26 已读取正文，无跳转。GenerateContent 的思考档位及默认值、关闭限制和旧版 thinkingBudget 兼容行为。
+
+### google-long-decode-20261226
+
+[官方文档](https://aistudio.google.com/docs/long-decode.md?generate-content=true)，2026-12-26 已读取正文，无跳转。对照 Helium 与 Carbon 的单次请求上限、长输出续传和统一窗口。
+
+### google-pricing-20261226
+
+[官方文档](https://aistudio.google.com/docs/pricing.md)，2026-12-26 已读取正文，无跳转。Google Gemini API 的 Standard 付费层输入、输出及缓存定价，区分其他服务层级和未来生效的费用。
+
+### google-live-1-20261226
+
+[官方文档](https://aistudio.google.com/docs/models/gemini-live-1.md)，2026-12-26 已读取正文，无跳转。实时音视频会话的独立输入输出限制、推理选项及支持的两种 API。
+
+### google-live-duplex-1-20261226
+
+[官方文档](https://aistudio.google.com/docs/models/gemini-live-duplex-1.md)，2026-12-26 已读取正文，无跳转。全双工连续音视频、自动压缩上下文、Live Interactions 连接限制及按时长计费。
+
+### google-decision-2-20261226
+
+[官方文档](https://aistudio.google.com/docs/models/gemini-decision-2.md)，2026-12-26 已读取正文，无跳转。Decisions API 的多模态输入、问题数量、零输出 token、结果类型和单价。
+
+### google-lyria-4-20261226
+
+[官方文档](https://aistudio.google.com/docs/models/lyria-4.md)，2026-12-26 已读取正文，无跳转。Lyria 4 的输入类型、独立输入输出上限、音频格式、编辑和按次计费。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -588,6 +658,176 @@ Carbon 与 Hydrogen 的上下文是统一 1048576（输入、思考与输出共�
       "checkedAt": "2026-12-12",
       "contentSha256": "1c0097b80504eb96cbcf5f50026ce56448c0efa59fa9fb0f64a7c2498717cfd0",
       "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-4-live-translate.md"
+    },
+    {
+      "id": "google-flash-params-20261226",
+      "url": "https://aistudio.google.com/docs/whats-new-gemini-3.6.md?generate-content=true",
+      "kind": "official-doc",
+      "scope": "GenerateContent 明确弃用 3.5 Flash、3.5 Flash-Lite、3.6、3.7 和 3.8 Flash 的采样参数，区分 3.6 和 3.5 Flash-Lite 的思考默认档。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "10fd288f5bd9c1a25139128b3ce1fde6e67bddf28c456d76c4c9a7561294b445",
+      "resolvedUrl": "https://aistudio.google.com/docs/whats-new-gemini-3.6.md?generate-content=true"
+    },
+    {
+      "id": "google-flash35-guide-20261226",
+      "url": "https://aistudio.google.com/docs/whats-new-gemini-3.5.md?generate-content=true",
+      "kind": "official-doc",
+      "scope": "3.5 Flash 旧 ID 的四档思考级别和原生 medium 默认档。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "c05969d168ae57639d1e5e184261f7f49f775c871e558eaad2787801deaebdd7",
+      "resolvedUrl": "https://aistudio.google.com/docs/whats-new-gemini-3.5.md?generate-content=true"
+    },
+    {
+      "id": "google-flash35-20261226",
+      "url": "https://aistudio.google.com/docs/models/gemini-3.5-flash.md",
+      "kind": "official-doc",
+      "scope": "3.5 Flash 旧 ID 转发至 3.6 Flash，原始输入和输出分别受限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "91172dc64cc6387713ee360c3dc797aaed6ffa6af6d828317219c7c061156189",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-3.5-flash.md"
+    },
+    {
+      "id": "google-flash35-lite-20261226",
+      "url": "https://aistudio.google.com/docs/models/gemini-3.5-flash-lite.md",
+      "kind": "official-doc",
+      "scope": "3.5 Flash-Lite 仍为稳定版，独立输入输出限制、模态和当前 Standard 费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "76f9f2276f152ba71d6de6ee514158c9eb45067e91e912c7b273ba17c38550b8",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-3.5-flash-lite.md"
+    },
+    {
+      "id": "google-flash37-20261226",
+      "url": "https://aistudio.google.com/docs/models/gemini-3.7-flash.md",
+      "kind": "official-doc",
+      "scope": "3.7 Flash 旧 ID 转发至 3.8 Flash，minimal 不可用。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "5c05214932246a8d3a08613d17b34463c90ce4861b4b250ea3226a3748f107b1",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-3.7-flash.md"
+    },
+    {
+      "id": "google-flash38-20261226",
+      "url": "https://aistudio.google.com/docs/models/gemini-3.8-flash.md",
+      "kind": "official-doc",
+      "scope": "3.8 Flash 独立输入输出限制、模态及 2026 年 12 月 31 日前的 Standard 费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "5253493950ce00fde05e32b9e231dcba5aae9c31386c9ebee345828370a5714a",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-3.8-flash.md"
+    },
+    {
+      "id": "google-changelog-20261226",
+      "url": "https://aistudio.google.com/docs/changelog.md",
+      "kind": "official-doc",
+      "scope": "12 月 15 日至 18 日的模型发布及 Argon 转发条件。10 月 8 日的两个 Flash 兼容转发和 2027 年 1 月 12 日起的缓存调整分别记录。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "5c9741ca240d1b8fac160afef57e94edf4342760cbb11f14fd23e26d283d7d6c",
+      "resolvedUrl": "https://aistudio.google.com/docs/changelog.md"
+    },
+    {
+      "id": "google-deprecations-20261226",
+      "url": "https://aistudio.google.com/docs/deprecations.md",
+      "kind": "official-doc",
+      "scope": "Google API 旧 ID 与后继型号的关系。Argon 已停止接受新项目，老项目转发到 Carbon。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "0732d1dec76fa5ab8d81f130d71249c8fe61ac6932c09becc1700a19944f1d17",
+      "resolvedUrl": "https://aistudio.google.com/docs/deprecations.md"
+    },
+    {
+      "id": "google-helium-20261226",
+      "url": "https://aistudio.google.com/docs/models/gemini-helium.md",
+      "kind": "official-doc",
+      "scope": "稳定版 ID、统一窗口、单次输出、输入模态、函数调用、结构化输出和 Google Search。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "c06109707b5ccd3b556a6a8fb660c8afd6259cb9e96c37b5df78c4cdc91393b1",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-helium.md"
+    },
+    {
+      "id": "google-helium-guide-20261226",
+      "url": "https://aistudio.google.com/docs/whats-new-gemini-helium.md?generate-content=true",
+      "kind": "official-doc",
+      "scope": "GenerateContent 单次流式及非流式上限、续传条件、思考档位、采样参数与思考签名。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "ceaf7b4db13f7622efeea685fe4b84b1044e1c2b50105ef136539d3789360254",
+      "resolvedUrl": "https://aistudio.google.com/docs/whats-new-gemini-helium.md?generate-content=true"
+    },
+    {
+      "id": "google-thinking-20261226",
+      "url": "https://aistudio.google.com/docs/thinking.md?generate-content=true",
+      "kind": "official-doc",
+      "scope": "GenerateContent 的思考档位及默认值、关闭限制和旧版 thinkingBudget 兼容行为。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "ede535d7351d9e834fabae015b22ed7f2e3cf562fc0b5242d6db256f5a3f835f",
+      "resolvedUrl": "https://aistudio.google.com/docs/thinking.md?generate-content=true"
+    },
+    {
+      "id": "google-long-decode-20261226",
+      "url": "https://aistudio.google.com/docs/long-decode.md?generate-content=true",
+      "kind": "official-doc",
+      "scope": "对照 Helium 与 Carbon 的单次请求上限、长输出续传和统一窗口。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "492605d432d9708e8986c9349bf2f61f711098fdc28921abdd2fffd2b20b0ee1",
+      "resolvedUrl": "https://aistudio.google.com/docs/long-decode.md?generate-content=true"
+    },
+    {
+      "id": "google-pricing-20261226",
+      "url": "https://aistudio.google.com/docs/pricing.md",
+      "kind": "official-doc",
+      "scope": "Google Gemini API 的 Standard 付费层输入、输出及缓存定价，区分其他服务层级和未来生效的费用。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "7891643b0be922474a262954e1d09eea1a5877abe03d2c0a234c77f482255de3",
+      "resolvedUrl": "https://aistudio.google.com/docs/pricing.md"
+    },
+    {
+      "id": "google-live-1-20261226",
+      "url": "https://aistudio.google.com/docs/models/gemini-live-1.md",
+      "kind": "official-doc",
+      "scope": "实时音视频会话的独立输入输出限制、推理选项及支持的两种 API。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "b83e8ff28d262226b8be5d9fb9ffc21473c377b8e6390c9eeccde25ababd2cd9",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-live-1.md"
+    },
+    {
+      "id": "google-live-duplex-1-20261226",
+      "url": "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md",
+      "kind": "official-doc",
+      "scope": "全双工连续音视频、自动压缩上下文、Live Interactions 连接限制及按时长计费。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "bd0c264cba4515d803a7bd6fd9b2d5176e85f6def5c6aac670bf75a54796c3c4",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-live-duplex-1.md"
+    },
+    {
+      "id": "google-decision-2-20261226",
+      "url": "https://aistudio.google.com/docs/models/gemini-decision-2.md",
+      "kind": "official-doc",
+      "scope": "Decisions API 的多模态输入、问题数量、零输出 token、结果类型和单价。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "7152e52c1ba042d7e4a48755dd051a31a2782460974dbfd337e69323ecefa1eb",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-decision-2.md"
+    },
+    {
+      "id": "google-lyria-4-20261226",
+      "url": "https://aistudio.google.com/docs/models/lyria-4.md",
+      "kind": "official-doc",
+      "scope": "Lyria 4 的输入类型、独立输入输出上限、音频格式、编辑和按次计费。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "f1e4b7ef29ce18d7f05ad30d3f1587ba0ee0e52fa62cd1400209f5298feedaaa",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/lyria-4.md"
     }
   ]
 }

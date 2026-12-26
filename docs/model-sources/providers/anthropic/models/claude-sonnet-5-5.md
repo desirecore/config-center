@@ -5,6 +5,8 @@
 - 精确模型 ID：`claude-sonnet-5-5`。
 - 核验日期：2026-10-03；本轮复核仅限下表已核字段，其余仍待核实。
 
+2026-12-26 按 [Claude API 费率表](../SOURCES.md#claude-pricing-20261226) 核对每百万 token 的标准价格。输入、输出分别仍为 2、10 美元，5 分钟和 1 小时缓存写分别为 2.50、4 美元，缓存读从 0.20 更正为 0.10 美元。订阅预置不写按量价。
+
 ## 适用接入面
 
 - [compute/providers/anthropic-claude.json](../access/providers--anthropic-claude.md)
@@ -106,7 +108,7 @@
   "extra.cachePricing": {
     "write5m": 2.5,
     "write1h": 4,
-    "read": 0.2
+    "read": 0.1
   },
   "extra.reasoning.defaultEffort": "high",
   "modelName": "claude-sonnet-5-5",
@@ -125,7 +127,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `claude-sonnet-5-5` | 1000000 / 128000 | USD：2 / 10 | `contextWindow`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `extra.adaptiveThinking`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `extra.forcedToolChoiceUnsupported`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `extra.reasoning.defaultEffort`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `inputPrice`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `maxOutputTokens`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `modelName`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `outputPrice`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `extra.reasoning.supportedEfforts`→[claude-effort](../SOURCES.md#claude-effort) | [claude-models](../SOURCES.md#claude-models), [claude-sonnet55](../SOURCES.md#claude-sonnet55), [claude-effort](../SOURCES.md#claude-effort) | partial | `9f9e6e077d1cffb9a2618b56c95bc82d9e1730a627538e08fba3b032e9ba6955` |
+| `claude-sonnet-5-5` | 1000000 / 128000 | USD：2 / 10 | `contextWindow`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `extra.adaptiveThinking`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `extra.forcedToolChoiceUnsupported`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `extra.reasoning.defaultEffort`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `inputPrice`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `maxOutputTokens`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `modelName`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `outputPrice`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `extra.reasoning.supportedEfforts`→[claude-effort](../SOURCES.md#claude-effort)、`extra.cachePricing`→[claude-pricing-20261226](../SOURCES.md#claude-pricing-20261226) | [claude-models](../SOURCES.md#claude-models), [claude-sonnet55](../SOURCES.md#claude-sonnet55), [claude-effort](../SOURCES.md#claude-effort)、[claude-pricing-20261226](../SOURCES.md#claude-pricing-20261226) | partial | `6c4b54b7117f67710f8f6dd4ed7d15b121980e96e81e2b30ad08defacdde1a62` |
 
 ### compute/model-specs/anthropic.json
 
@@ -193,7 +195,7 @@
 {
   "formatVersion": 1,
   "supplier": "anthropic",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

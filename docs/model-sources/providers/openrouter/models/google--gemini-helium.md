@@ -1,0 +1,72 @@
+# google/gemini-helium 模型来源与接入记录
+
+[供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
+
+2026-12-26 按公开文档核对以下字段。账号调用待验。
+
+OpenRouter 2026-12-26 挂牌价，美元/百万 token。按普通端点估算，Flex 和 Priority 费率不同。
+
+核对 5 条公开端点记录，窗口和输出分别采用端点所列上限的最小值。未单列独立输入上限。手动选择，不参与默认自动路由。平台默认 medium，与原厂 high 分开。
+
+## 字段级来源记录
+
+### compute/providers/openrouter.json
+
+[查看配置](../../../../../compute/providers/openrouter.json) · [接入面说明](../access/providers--openrouter.md)
+
+<!-- source-details: {"config":"compute/providers/openrouter.json","id":"google/gemini-helium"} -->
+```json
+{
+  "serviceType": [
+    "chat"
+  ],
+  "description": "Gemini Helium，通过 OpenRouter 调用，限额与费用随端点变化",
+  "contextWindow": 1048576,
+  "maxOutputTokens": 65536,
+  "capabilities": [
+    "chat",
+    "reasoning",
+    "vision",
+    "tool_use",
+    "long_context",
+    "video_understanding",
+    "audio_understanding"
+  ],
+  "inputPrice": 1.5,
+  "outputPrice": 7.5,
+  "extra": {
+    "reasoning": {
+      "supportedEfforts": [
+        "xhigh",
+        "high",
+        "medium",
+        "low",
+        "minimal"
+      ],
+      "defaultEffort": "medium"
+    },
+    "thinkingOnly": true,
+    "samplingParametersDeprecated": true,
+    "cachedInputPrice": 0.075,
+    "pricingNotes": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。按普通端点估算，Flex 和 Priority 费率不同。"
+  }
+}
+```
+<!-- source-details:end -->
+
+<!-- source-config: compute/providers/openrouter.json -->
+
+| 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
+| --- | --- | --- | --- | --- | --- | --- |
+| `google/gemini-helium` | 1048576 / 65536 | USD：1.5 / 7.5 | `modelName`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`inputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`outputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.cachedInputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`contextWindow`→[or-google-gemini-helium-20261226](../SOURCES.md#or-google-gemini-helium-20261226)、`maxOutputTokens`→[or-google-gemini-helium-20261226](../SOURCES.md#or-google-gemini-helium-20261226)、`extra.reasoning`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.thinkingOnly`→[or-models-20261226](../SOURCES.md#or-models-20261226) | [or-models-20261226](../SOURCES.md#or-models-20261226)、[or-google-gemini-helium-20261226](../SOURCES.md#or-google-gemini-helium-20261226) | partial | `b33847c4f0672d5cb278530565f8c57faf3b08c1c33b6be75f20192b47ad511a` |
+
+<!-- source-metadata:start -->
+```json
+{
+  "formatVersion": 1,
+  "supplier": "openrouter",
+  "checkedAt": "2026-12-26",
+  "sourceCatalog": "../SOURCES.md"
+}
+```
+<!-- source-metadata:end -->

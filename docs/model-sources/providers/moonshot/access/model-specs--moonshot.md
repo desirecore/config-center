@@ -17,6 +17,7 @@
 
 ## 关联模型
 
+- [`kimi-k3.2-flash`](../models/kimi-k3.2-flash.md)
 - [`kimi-k3.1-pro-highspeed`](../models/kimi-k3.1-pro-highspeed.md)
 
 - [`kimi-k3.1-pro`](../models/kimi-k3.1-pro.md)

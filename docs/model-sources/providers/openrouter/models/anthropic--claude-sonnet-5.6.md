@@ -1,0 +1,72 @@
+# anthropic/claude-sonnet-5.6 模型来源与接入记录
+
+[供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
+
+2026-12-26 按公开文档核对以下字段。账号调用待验。
+
+OpenRouter 2026-12-26 挂牌价，美元/百万 token。缓存写入按 5 分钟计，1 小时为 4。
+
+核对 5 条公开端点记录，窗口和输出分别采用端点所列上限的最小值。未单列独立输入上限。手动选择，不参与默认自动路由。通过 Chat Completions 调用，保留完整 reasoning_details。已离线检查同一模型的工具消息转换，前缀改写和真实签名未实测。
+
+## 字段级来源记录
+
+### compute/providers/openrouter.json
+
+[查看配置](../../../../../compute/providers/openrouter.json) · [接入面说明](../access/providers--openrouter.md)
+
+<!-- source-details: {"config":"compute/providers/openrouter.json","id":"anthropic/claude-sonnet-5.6"} -->
+```json
+{
+  "serviceType": [
+    "chat"
+  ],
+  "description": "Claude Sonnet 5.6，通过 OpenRouter 调用，限额与费用随端点变化",
+  "contextWindow": 1000000,
+  "maxOutputTokens": 128000,
+  "capabilities": [
+    "chat",
+    "reasoning",
+    "vision",
+    "tool_use",
+    "long_context"
+  ],
+  "inputPrice": 2,
+  "outputPrice": 10,
+  "extra": {
+    "reasoning": {
+      "supportedEfforts": [
+        "max",
+        "xhigh",
+        "high",
+        "medium",
+        "low"
+      ],
+      "defaultEffort": "medium"
+    },
+    "thinkingOnly": true,
+    "samplingParametersDeprecated": true,
+    "forcedToolChoiceUnsupported": true,
+    "cachedInputPrice": 0.1,
+    "cacheWritePrice": 2.5,
+    "pricingNotes": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。缓存写入按 5 分钟计，1 小时为 4。"
+  }
+}
+```
+<!-- source-details:end -->
+
+<!-- source-config: compute/providers/openrouter.json -->
+
+| 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
+| --- | --- | --- | --- | --- | --- | --- |
+| `anthropic/claude-sonnet-5.6` | 1000000 / 128000 | USD：2 / 10 | `modelName`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`inputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`outputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.cachedInputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.cacheWritePrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`contextWindow`→[or-anthropic-claude-sonnet-5-6-20261226](../SOURCES.md#or-anthropic-claude-sonnet-5-6-20261226)、`maxOutputTokens`→[or-anthropic-claude-sonnet-5-6-20261226](../SOURCES.md#or-anthropic-claude-sonnet-5-6-20261226)、`extra.reasoning`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.thinkingOnly`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.forcedToolChoiceUnsupported`→[or-anthropic-claude-sonnet-5-6-20261226](../SOURCES.md#or-anthropic-claude-sonnet-5-6-20261226) | [or-models-20261226](../SOURCES.md#or-models-20261226)、[or-anthropic-claude-sonnet-5-6-20261226](../SOURCES.md#or-anthropic-claude-sonnet-5-6-20261226)、[or-replay-20261226](../SOURCES.md#or-replay-20261226) | partial | `5f894a315a64c657b29763352d0bdcf7f7841c642572fa71ac6ce6132578723c` |
+
+<!-- source-metadata:start -->
+```json
+{
+  "formatVersion": 1,
+  "supplier": "openrouter",
+  "checkedAt": "2026-12-26",
+  "sourceCatalog": "../SOURCES.md"
+}
+```
+<!-- source-metadata:end -->

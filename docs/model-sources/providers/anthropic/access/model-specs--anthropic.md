@@ -17,6 +17,8 @@
 
 ## 关联模型
 
+- [`claude-opus-5-6`](../models/claude-opus-5-6.md)
+- [`claude-sonnet-5-6`](../models/claude-sonnet-5-6.md)
 - [`claude-fable-5-2`](../models/claude-fable-5-2.md)
 
 - [`claude-haiku-5-5`](../models/claude-haiku-5-5.md)

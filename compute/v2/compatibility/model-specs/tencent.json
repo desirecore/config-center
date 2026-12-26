@@ -262,12 +262,13 @@
       }
     },
     {
-      "displayName": "Tencent Hy4 Flash",
+      "displayName": "Tencent Hy4.1 Flash",
       "family": "hy4-flash",
       "match": {
         "exact": [
           "hy4-flash",
-          "tencent/hy4-flash"
+          "tencent/hy4-flash",
+          "tencent/hy4.1-flash"
         ]
       },
       "id": "hy4-flash",
@@ -285,7 +286,7 @@
           "chat"
         ],
         "supportsReasoning": true,
-        "description": "腾讯混元 HY4 Flash，面向高效多模态理解与长上下文任务"
+        "description": "腾讯混元 Hy4.1 Flash，TokenHub 继续使用 hy4-flash，支持图像理解和工具调用"
       }
     },
     {

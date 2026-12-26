@@ -25,7 +25,10 @@
           "chat"
         ],
         "supportsReasoning": true,
-        "description": "Mistral Large 4（Public Preview），原厂文档窗口为 1M 简写、精确整数及输出上限未取得证明；原厂高强度思考返回 chunk 数组，本接入暂使用 none"
+        "description": "Mistral Large 4，始终推理，支持图像理解与工具调用",
+        "extra": {
+          "thinkingOnly": true
+        }
       },
       "routing": {
         "tier": "flagship",
@@ -35,10 +38,11 @@
         "reasoning": {
           "supportedModes": [
             "auto",
-            "off",
+            "low",
+            "medium",
             "high"
           ],
-          "defaultMode": "off"
+          "defaultMode": "high"
         }
       }
     },
@@ -142,6 +146,62 @@
           "chat"
         ],
         "defaultTemperature": 0.7
+      }
+    },
+    {
+      "displayName": "Mistral 5 Flash",
+      "family": "mistral-5-flash",
+      "match": {
+        "exact": [
+          "mistral-5-flash",
+          "mistral-5-0-flash",
+          "mistralai/mistral-5-flash"
+        ]
+      },
+      "id": "mistral-5-flash",
+      "spec": {
+        "contextWindow": 1000000,
+        "maxOutputTokens": 256000,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "vision",
+          "tool_use",
+          "long_context"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "Mistral 5 Flash 公开预览版，支持图文输入、结构化输出和函数调用"
+      }
+    },
+    {
+      "displayName": "Mistral 5 Nano",
+      "family": "mistral-5-nano",
+      "match": {
+        "exact": [
+          "mistral-5-nano",
+          "mistral-5-0-nano",
+          "mistralai/mistral-5-nano"
+        ]
+      },
+      "id": "mistral-5-nano",
+      "spec": {
+        "contextWindow": 1000000,
+        "maxOutputTokens": 256000,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "vision",
+          "tool_use",
+          "long_context"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "Mistral 5 Nano 公开预览版，支持图文输入、结构化输出和函数调用"
       }
     }
   ]

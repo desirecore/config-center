@@ -5,9 +5,13 @@
 - 精确模型 ID：`mimo-v2.5-pro`。
 - 核验日期：2026-10-03；本轮重新读取官网，逐接入面只确认下表列出的字段；其余仍待核实。
 
+## 2026-12-26 接入变更
+
+小米在 2026 年 10 月 21 日北京时间 10:00 退役 V2.5 和 V2.5 Pro 两个语言模型，原 ID 已失效。登记两个 tombstones，保留历史规格。2.5 ASR 与 TTS 仍在官方目录中。[xiaomi-list-20261226](../SOURCES.md#xiaomi-list-20261226)
+
 ## 适用接入面
 
-- [compute/providers/xiaomi.json](../access/providers--xiaomi.md)
+- [compute/providers/xiaomi.json（历史）](../access/providers--xiaomi.md)
 - [compute/model-specs/xiaomi.json](../access/model-specs--xiaomi.md)
 
 ## 字段级来源记录
@@ -18,9 +22,8 @@
 
 [查看配置](../../../../../compute/providers/xiaomi.json) · [接入面说明](../access/providers--xiaomi.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+以下为已移除预置的历史参数和核验记录。
 
-<!-- source-details: {"config":"compute/providers/xiaomi.json","id":"mimo-v2.5-pro"} -->
 ```json
 {
   "contextWindow": 1000000,
@@ -40,9 +43,7 @@
   "extra.cachedInputPrice": 0.025
 }
 ```
-<!-- source-details:end -->
 
-<!-- source-config: compute/providers/xiaomi.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -109,7 +110,7 @@
 {
   "formatVersion": 1,
   "supplier": "xiaomi",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

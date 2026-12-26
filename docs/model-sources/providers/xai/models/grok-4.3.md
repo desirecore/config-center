@@ -5,6 +5,8 @@
 - 精确模型 ID：`grok-4.3`。
 - 核验日期：2026-10-03；本轮增量核验下列字段；未列字段及其他接入面的状态保持独立。
 
+2026-12-26 复核 [原厂型号页](../SOURCES.md#xai-grok43-20261226)。按每百万 token 的美元价，提示词达到 200000 token 时整次请求的输入、缓存读与输出费用均翻倍。阶梯上界包含端点，末档上界以窗口为界，独立最大输入待核。Batch 另有 20% 折扣。[网页正文](../SOURCES.md#xai-grok43-html-20261226) 和 Markdown 的推理档位仍有差异，维持共同的四档，默认 low。
+
 ## 适用接入面
 
 - [compute/providers/xai.json](../access/providers--xai.md)
@@ -48,7 +50,22 @@
       "high"
     ],
     "defaultEffort": "low"
-  }
+  },
+  "extra.pricingTiers": [
+    {
+      "maxInputTokens": 199999,
+      "inputPrice": 1.25,
+      "outputPrice": 2.5,
+      "cacheReadPrice": 0.2
+    },
+    {
+      "maxInputTokens": 1000000,
+      "inputPrice": 2.5,
+      "outputPrice": 5,
+      "cacheReadPrice": 0.4
+    }
+  ],
+  "extra.pricingNotes": "每百万 token 以美元计价。提示词达到 200000 token 时，整次请求的输入、缓存读和输出均按基础费率的两倍计费。Batch 另享 20% 折扣。"
 }
 ```
 <!-- source-details:end -->
@@ -57,7 +74,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `grok-4.3` | 1000000 / 未声明 | USD：1.25 / 2.5 | `modelName`→[grok43-model](../SOURCES.md#grok43-model)；`contextWindow`→[grok43-model](../SOURCES.md#grok43-model)；`inputPrice`→[grok43-model](../SOURCES.md#grok43-model)；`outputPrice`→[grok43-model](../SOURCES.md#grok43-model)；`extra.cachedInputPrice`→[grok43-model](../SOURCES.md#grok43-model)；`extra.reasoning.supportedEfforts`→[grok43-model](../SOURCES.md#grok43-model)；`extra.reasoning.defaultEffort`→[grok43-model](../SOURCES.md#grok43-model) | [grok43-model](../SOURCES.md#grok43-model) | partial | `cd5e64db1ae28c111960f2e47fe82fdefceb06079261396a214ad89578a02ee1` |
+| `grok-4.3` | 1000000 / 未声明 | USD：1.25 / 2.5 | `modelName`→[grok43-model](../SOURCES.md#grok43-model)；`contextWindow`→[grok43-model](../SOURCES.md#grok43-model)；`inputPrice`→[grok43-model](../SOURCES.md#grok43-model)；`outputPrice`→[grok43-model](../SOURCES.md#grok43-model)；`extra.cachedInputPrice`→[grok43-model](../SOURCES.md#grok43-model)；`extra.reasoning.supportedEfforts`→[grok43-model](../SOURCES.md#grok43-model)；`extra.reasoning.defaultEffort`→[grok43-model](../SOURCES.md#grok43-model)、`extra.pricingTiers`→[xai-grok43-20261226](../SOURCES.md#xai-grok43-20261226)、`extra.pricingNotes`→[xai-grok43-20261226](../SOURCES.md#xai-grok43-20261226) | [grok43-model](../SOURCES.md#grok43-model)、[xai-grok43-20261226](../SOURCES.md#xai-grok43-20261226) | partial | `a0ebe9ba194e692db0d49eb58e02dab1ed0e17813d8a50122f9cc44e0a3f9c1b` |
 
 官方同页 Capabilities 列 none/low/medium/high，Details 额外列 xhigh，存在口径差异；保留四个无争议档位，默认 low。不能据此扩张 xhigh。
 
@@ -74,7 +91,7 @@
 {
   "formatVersion": 1,
   "supplier": "xai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

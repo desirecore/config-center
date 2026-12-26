@@ -71,6 +71,20 @@ K3 国内端点和 low/high/max（默认 max）、始终思考、固定采样参
 - 读取日期：2026-10-28；状态：`fetched`；最终地址：https://www.kimi.com/code/docs/en/kimi-code/models。
 - 适用范围：Kimi Code 独立订阅合同；短 ID、Plus/Pro 权限、262144/1048576 窗口和默认 high；没有输出上限字段。
 
+## 2026-12-26 增量核查
+
+### kimi-flash-20261226
+
+[官网原文](https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart.md)（`fetched`）。K3.2 Flash 的长 ID、图像和视频输入、工具调用、推理档位、采样、回放和最大输出。官网注明仍未上线公开 API。
+
+### kimi-price-20261226
+
+[官网原文](https://platform.kimi.com/docs/pricing/chat.md)（`fetched`）。国内开放平台的全部 K3 型号窗口为 1048576。K3.2 Flash 尚未上线该平台，网页中的空价格表不作为定价依据。
+
+### kimi-code-20261226
+
+[官网原文](https://www.kimi.com/code/docs/en/kimi-code/models)（`fetched`）。Kimi Code 模型配置表明确 k3.2-flash 的账户档位、最大窗口、模态与强制思考三档。该订阅未列明独立输出上限。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -156,6 +170,36 @@ K3 国内端点和 low/high/max（默认 max）、始终思考、固定采样参
       "retrieval": "fetched",
       "checkedAt": "2026-10-28",
       "contentSha256": "74c22fd9407079293a9aac93af8627f7d4683f1a99ac91e82b6a273eed56a549",
+      "resolvedUrl": "https://www.kimi.com/code/docs/en/kimi-code/models"
+    },
+    {
+      "id": "kimi-flash-20261226",
+      "url": "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart.md",
+      "kind": "official-doc",
+      "scope": "K3.2 Flash 的长 ID、图像和视频输入、工具调用、推理档位、采样、回放和最大输出。官网注明仍未上线公开 API。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "a08363cc9ebba6cf26c277855f10f61c937706a33917d7a01b12a819e0b7455b",
+      "resolvedUrl": "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart.md"
+    },
+    {
+      "id": "kimi-price-20261226",
+      "url": "https://platform.kimi.com/docs/pricing/chat.md",
+      "kind": "official-doc",
+      "scope": "国内开放平台的全部 K3 型号窗口为 1048576。K3.2 Flash 尚未上线该平台，网页中的空价格表不作为定价依据。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "e8b974967eb10e074a9cd1a7a863cef12b99685a90d5b12bbec765005a218f39",
+      "resolvedUrl": "https://platform.kimi.com/docs/pricing/chat.md"
+    },
+    {
+      "id": "kimi-code-20261226",
+      "url": "https://www.kimi.com/code/docs/en/kimi-code/models",
+      "kind": "official-doc",
+      "scope": "Kimi Code 模型配置表明确 k3.2-flash 的账户档位、最大窗口、模态与强制思考三档。该订阅未列明独立输出上限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "4911394251be1cfe6d1363f3c06f88ae8f02045a2c37b52842ef7f32682eebe4",
       "resolvedUrl": "https://www.kimi.com/code/docs/en/kimi-code/models"
     }
   ]

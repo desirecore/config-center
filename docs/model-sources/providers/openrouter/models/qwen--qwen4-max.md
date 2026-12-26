@@ -9,6 +9,10 @@
 
 本条窗口、最大输出、effort、模态和价格仅描述 OpenRouter 官方目录本次快照；不同原厂或套餐限制分别记录。USD/token 价格按精确十进制乘以 1000000，web_search、音视频及缓存写入等不同计量项不并入 token 单价。新型号保持手动选择。
 
+## 2026-12-26 更新
+
+OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。本次只复核标识和费用，既有窗口与能力按各自证据保留。
+
 ## 字段级来源记录
 
 ### compute/providers/openrouter.json
@@ -34,8 +38,8 @@
     "vision",
     "video_understanding"
   ],
-  "inputPrice": 1.5,
-  "outputPrice": 4.5,
+  "inputPrice": 1.425,
+  "outputPrice": 4.275,
   "extra": {
     "reasoning": {
       "supportedEfforts": [
@@ -46,8 +50,8 @@
       ],
       "defaultEffort": "high"
     },
-    "cachedInputPrice": 0.075,
-    "pricingNotes": "OpenRouter 官方 Models API 2026-11-16 快照；USD/token × 1000000；窗口、输出、effort 与计价属于独立托管合同，不反写原厂或订阅。"
+    "cachedInputPrice": 0.07125,
+    "pricingNotes": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。"
   }
 }
 ```
@@ -57,7 +61,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen/qwen4-max` | 1000000 / 131072 | USD：1.5 / 4.5 | `modelName`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`contextWindow`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`maxOutputTokens`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`capabilities`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`inputPrice`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`outputPrice`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`extra.reasoning`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`extra.cachedInputPrice`→[openrouter-20261116](../SOURCES.md#openrouter-20261116) | [openrouter-20261116](../SOURCES.md#openrouter-20261116) | partial | `7d6e287c90b7c69a441444c04f3745136b93b20184b8205b6ba38542044fc93c` |
+| `qwen/qwen4-max` | 1000000 / 131072 | USD：1.425 / 4.275 | `modelName`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`contextWindow`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`maxOutputTokens`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`capabilities`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`inputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`outputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.reasoning`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`extra.cachedInputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226) | [openrouter-20261116](../SOURCES.md#openrouter-20261116)、[or-models-20261226](../SOURCES.md#or-models-20261226) | partial | `738b52c6cf2131abd257dee9eb341f2f9b7fcb21629f110dcefe6df9339f6220` |
 
 ## 待核实项
 
@@ -68,7 +72,7 @@
 {
   "formatVersion": 1,
   "supplier": "openrouter",
-  "checkedAt": "2026-11-16",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

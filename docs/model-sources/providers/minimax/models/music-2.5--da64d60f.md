@@ -3,11 +3,15 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`music-2.5+`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 核验日期：2026-10-03；该日只迁移旧记录，最新核验范围见下文。
+
+## 2026-12-26 接入变更
+
+国内官方模型表已将此版本标记为下线。按量预置登记历史小写 ID 与官方列表中大写首字母的 ID，原规格保留。music-2.6 与 music-cover 仍允许历史付费用户调用。[minimax-faq-20261226](../SOURCES.md#minimax-faq-20261226)
 
 ## 适用接入面
 
-- [compute/providers/minimax.json](../access/providers--minimax.md)
+- [compute/providers/minimax.json（历史）](../access/providers--minimax.md)
 - [compute/model-specs/minimax.json](../access/model-specs--minimax.md)
 
 ## 字段级来源记录
@@ -18,9 +22,8 @@
 
 [查看配置](../../../../../compute/providers/minimax.json) · [接入面说明](../access/providers--minimax.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+以下为已移除预置的历史参数和核验记录。
 
-<!-- source-details: {"config":"compute/providers/minimax.json","id":"music-2.5+"} -->
 ```json
 {
   "serviceType": [
@@ -34,9 +37,7 @@
   ]
 }
 ```
-<!-- source-details:end -->
 
-<!-- source-config: compute/providers/minimax.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -83,7 +84,7 @@
 {
   "formatVersion": 1,
   "supplier": "minimax",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

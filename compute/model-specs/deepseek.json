@@ -2,7 +2,6 @@
   "description": "DeepSeek 系列模型规格。参数来源：config-center compute/providers/deepseek.json。",
   "specs": [
     {
-      "id": "deepseek-v4-pro",
       "displayName": "DeepSeek V4 Pro",
       "family": "deepseek-v4-pro",
       "match": {
@@ -10,6 +9,7 @@
           "deepseek-v4-pro"
         ]
       },
+      "id": "deepseek-v4-pro",
       "spec": {
         "contextWindow": 1000000,
         "maxOutputTokens": 384000,
@@ -52,7 +52,6 @@
       }
     },
     {
-      "id": "deepseek-v4-pro-0813",
       "displayName": "DeepSeek V4 Pro 0813",
       "family": "deepseek-v4-pro-0813",
       "match": {
@@ -60,6 +59,7 @@
           "deepseek-v4-pro-0813"
         ]
       },
+      "id": "deepseek-v4-pro-0813",
       "spec": {
         "contextWindow": 1000000,
         "maxOutputTokens": 384000,
@@ -102,7 +102,6 @@
       }
     },
     {
-      "id": "deepseek-chat",
       "displayName": "DeepSeek Chat",
       "family": "deepseek-chat",
       "match": {
@@ -110,6 +109,7 @@
           "deepseek-chat*"
         ]
       },
+      "id": "deepseek-chat",
       "spec": {
         "contextWindow": 1000000,
         "maxOutputTokens": 384000,
@@ -127,7 +127,6 @@
       }
     },
     {
-      "id": "deepseek-reasoner",
       "displayName": "DeepSeek Reasoner",
       "family": "deepseek-reasoner",
       "match": {
@@ -135,6 +134,7 @@
           "deepseek-reasoner*"
         ]
       },
+      "id": "deepseek-reasoner",
       "spec": {
         "contextWindow": 1000000,
         "maxOutputTokens": 384000,
@@ -154,7 +154,6 @@
       }
     },
     {
-      "id": "deepseek-flash",
       "displayName": "DeepSeek V4.1 Flash",
       "family": "deepseek-flash",
       "match": {
@@ -164,6 +163,7 @@
           "deepseek/deepseek-v4.1-flash"
         ]
       },
+      "id": "deepseek-flash",
       "spec": {
         "contextWindow": 1000000,
         "maxOutputTokens": 384000,
@@ -206,7 +206,6 @@
       }
     },
     {
-      "id": "deepseek-v4-flash",
       "displayName": "DeepSeek V4 Flash",
       "family": "deepseek-v4-flash",
       "match": {
@@ -214,6 +213,7 @@
           "deepseek-v4-flash"
         ]
       },
+      "id": "deepseek-v4-flash",
       "spec": {
         "contextWindow": 1000000,
         "maxOutputTokens": 384000,
@@ -253,7 +253,6 @@
       }
     },
     {
-      "id": "deepseek-v4-flash-0731",
       "displayName": "DeepSeek V4 Flash 0731",
       "family": "deepseek-v4-flash-0731",
       "match": {
@@ -261,6 +260,7 @@
           "deepseek-v4-flash-0731"
         ]
       },
+      "id": "deepseek-v4-flash-0731",
       "spec": {
         "contextWindow": 1000000,
         "maxOutputTokens": 384000,
@@ -300,7 +300,6 @@
       }
     },
     {
-      "id": "deepseek-v4-flash-vision-exp",
       "displayName": "DeepSeek V4 Flash Vision Exp",
       "family": "deepseek-v4-flash-vision-exp",
       "match": {
@@ -308,6 +307,7 @@
           "deepseek-v4-flash-vision-exp"
         ]
       },
+      "id": "deepseek-v4-flash-vision-exp",
       "spec": {
         "contextWindow": 1000000,
         "maxOutputTokens": 384000,
@@ -338,6 +338,57 @@
         "tier": "lightweight",
         "routingPriority": 35,
         "eligibleForAgent": true,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "high",
+            "max"
+          ],
+          "defaultMode": "high"
+        }
+      }
+    },
+    {
+      "displayName": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek-v4.1-flash-1214",
+      "match": {
+        "exact": [
+          "deepseek-v4.1-flash-1214",
+          "deepseek/deepseek-v4.1-flash-1214"
+        ]
+      },
+      "id": "deepseek-v4.1-flash-1214",
+      "spec": {
+        "contextWindow": 1000000,
+        "maxOutputTokens": 384000,
+        "capabilities": [
+          "chat",
+          "code",
+          "reasoning",
+          "deep_thinking",
+          "vision",
+          "multilingual",
+          "tool_use"
+        ],
+        "serviceType": [
+          "chat",
+          "reasoning",
+          "vision"
+        ],
+        "supportsReasoning": true,
+        "extra": {
+          "supportsThinking": true,
+          "thinkingDefault": true
+        },
+        "description": "DeepSeek V4.1 Flash 2026-12-14 快照，支持图像理解与工具调用",
+        "releasedAt": "2026-12-14"
+      },
+      "routing": {
+        "tier": "lightweight",
+        "routingPriority": 35,
+        "eligibleForAgent": false,
         "defaultReference": false,
         "reasoning": {
           "supportedModes": [

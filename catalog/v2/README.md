@@ -32,6 +32,8 @@
 
 ## 日常修改顺序
 
+2026-12-26 数据批次 149 含 342 条规格、376 条接入。新增 16 条手动接入，17 条旧预设按各入口分别移除。Kimi Code 短名仅在套餐内绑定。详见[本轮核查](../../docs/source-rechecks/2026-12-26/README.md)。
+
 2026-12-12 数据批次 146：新增 10 条共享规格、13 条接入，共 322 条规格和 374 条接入。移除到期的六款 OpenAI API 预置和已转发的两个 Gemini 2.5 预置，更新 Gemini 4 Carbon、Argon 的直连价格。五款 Google 媒体型号仅登记规格。详见 [来源核查](../../docs/source-rechecks/2026-12-12/README.md)。
 
 2026-11-18 数据批次 141：新增 GPT-6.2 Sol/Astra 两条精确规格及八条接入，当前共 311 条规格、373 条接入。原厂 API 显式投影 Responses 协议；订阅默认窗口为 Sol 500000 / Astra 272000，独立输入/输出限制与硬默认未被官方单列的部分保留未知，128000 输出仅作本仓规划策略。OpenRouter Pro 使用平台直接 listing 合约、access-local 且不造原厂 Pro 身份。所有新条目追加、不改变默认首匹配，V2 继续 candidate；不扩展 Ultra/Ultrafast 枚举或冒称可选长缓存已适配。

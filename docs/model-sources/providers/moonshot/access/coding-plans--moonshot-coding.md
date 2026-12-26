@@ -20,6 +20,7 @@
 
 ## 关联模型
 
+- [`k3.2-flash`](../models/k3.2-flash.md)
 - [`k3.1-pro`](../models/k3.1-pro.md)
 
 - [`k3.1-pro-highspeed`](../models/k3.1-pro-highspeed.md)

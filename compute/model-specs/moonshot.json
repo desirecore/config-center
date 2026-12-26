@@ -345,6 +345,56 @@
         ],
         "defaultTemperature": 0
       }
+    },
+    {
+      "displayName": "Kimi K3.2 Flash",
+      "family": "kimi-k3.2-flash",
+      "match": {
+        "exact": [
+          "kimi-k3.2-flash",
+          "moonshotai/kimi-k3.2-flash"
+        ]
+      },
+      "id": "kimi-k3.2-flash",
+      "spec": {
+        "contextWindow": 1048576,
+        "maxOutputTokens": 1048576,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "tool_use",
+          "long_context",
+          "video_understanding"
+        ],
+        "serviceType": [
+          "reasoning"
+        ],
+        "supportsReasoning": true,
+        "description": "Kimi K3.2 Flash，强制思考，支持图片、视频与工具调用",
+        "extra": {
+          "thinkingOnly": true,
+          "samplingParametersDeprecated": true
+        }
+      },
+      "routing": {
+        "tier": "balanced",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultMode": "max"
+        }
+      }
     }
   ]
 }

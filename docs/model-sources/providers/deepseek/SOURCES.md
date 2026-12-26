@@ -23,6 +23,20 @@
 
 官网窗口/输出使用 1M/384K 简写，本仓保留十进制 1000000/384000 的保守解释；不是官网返回的逐 token 精确整数。若未来 API 返回明文上限，应以对应接入面的明文值复核。
 
+## 2026-12-26 增量核查
+
+### deepseek-news-20261226
+
+[官网原文](https://api-docs.deepseek.com/zh-cn/updates/)（`fetched`）。原厂 12 月 14 日更新 DeepSeek-V4.1-Flash-1214，仍使用 deepseek-flash。9 月 10 日起旧 V4 Flash 与 Vision Exp 请求转发。
+
+### deepseek-price-20261226
+
+[官网原文](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/)（`fetched`）。原厂国内 Chat Completions 端点、当前版本、视觉和工具、1M 窗口及 384K 最大输出、峰谷时段、缓存命中和并发数。计价单位为人民币每百万 token。
+
+### deepseek-cn-thinking-20261226
+
+[官网原文](https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/)（`fetched`）。中文原厂思考指南列出 low、high 和 max 三档及默认值，说明关闭方式、不同型号的采样限制和工具轮次思考回传要求。英文入口重试超时，使用此页正文。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -49,6 +63,36 @@
       "checkedAt": "2026-10-03",
       "contentSha256": "35350389e59872d3733f7b7f99f5485c6cbc95f1bc2a71a47ba3ecf30bd7a060",
       "resolvedUrl": "https://api-docs.deepseek.com/guides/thinking_mode/"
+    },
+    {
+      "id": "deepseek-news-20261226",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "kind": "official-doc",
+      "scope": "原厂 12 月 14 日更新 DeepSeek-V4.1-Flash-1214，仍使用 deepseek-flash。9 月 10 日起旧 V4 Flash 与 Vision Exp 请求转发。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "dcbc1471d1ef15c754aa5d4920ab24b093760c6d4110db3cf4d2f1848a5c5cf2",
+      "resolvedUrl": "https://api-docs.deepseek.com/zh-cn/updates/"
+    },
+    {
+      "id": "deepseek-price-20261226",
+      "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+      "kind": "official-doc",
+      "scope": "原厂国内 Chat Completions 端点、当前版本、视觉和工具、1M 窗口及 384K 最大输出、峰谷时段、缓存命中和并发数。计价单位为人民币每百万 token。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "ee96605e4f544e39919083e282456a783cc99786a68b505fb8c3442bc7892b39",
+      "resolvedUrl": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/"
+    },
+    {
+      "id": "deepseek-cn-thinking-20261226",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/",
+      "kind": "official-doc",
+      "scope": "中文原厂思考指南列出 low、high 和 max 三档及默认值，说明关闭方式、不同型号的采样限制和工具轮次思考回传要求。英文入口重试超时，使用此页正文。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "2bef8f1baa83d3031a0aa9797a849818ffcea113554f7b1e89eeca9a9e7baab7",
+      "resolvedUrl": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/"
     }
   ]
 }

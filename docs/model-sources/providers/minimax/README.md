@@ -2,7 +2,7 @@
 
 [总索引](../../README.md) · [官网证据与边界](SOURCES.md) · [数据闭环核查](AUDIT.md)
 
-本目录包含 32 个单模型文件、3 个单接入面文件。核验日期与状态来自迁移前记录。
+本目录包含 34 个单模型文件、3 个单接入面文件。核验日期与状态来自迁移前记录。
 
 ## 接入面
 
@@ -12,6 +12,8 @@
 
 ## 模型
 
+- [`MiniMax-M4-Highspeed`](models/minimax-m4-highspeed.md)
+- [`MiniMax-Internal-Model`](models/minimax-internal-model.md)
 - [`MiniMax-M4`](models/minimax-m4.md)
 
 - [`MiniMax-M3.1-Flash`](models/minimax-m3.1-flash.md)

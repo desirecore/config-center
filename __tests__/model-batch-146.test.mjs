@@ -67,11 +67,13 @@ test('新增接入默认手动选择，保留原厂、订阅与托管端点限�
 
 test('Google 已生效费率与原生媒体接入边界', () => {
   const google = read('compute/providers/google.json')
-  for (const id of ['gemini-4-carbon', 'gemini-4-argon']) {
-    const model = google.models.find(row => row.modelName === id)
-    assert.deepEqual([model.inputPrice, model.outputPrice, model.extra.cachedInputPrice], [4, 20, 0.2])
-  }
-  for (const [id, target] of [['gemini-2.5-pro', 'gemini-3.8-flash'], ['gemini-2.5-flash', 'gemini-3.5-flash-lite']]) {
+  const carbon = google.models.find(row => row.modelName === 'gemini-4-carbon')
+  assert.deepEqual([carbon.inputPrice, carbon.outputPrice, carbon.extra.cachedInputPrice], [4, 20, 0.2])
+  for (const [id, target] of [
+    ['gemini-2.5-pro', 'gemini-3.8-flash'],
+    ['gemini-2.5-flash', 'gemini-3.5-flash-lite'],
+    ['gemini-4-argon', 'gemini-4-carbon'],
+  ]) {
     assert.ok(google.tombstones.includes(id), id)
     assert.ok(google.models.every(row => row.modelName !== id), id)
     assert.ok(google.models.some(row => row.modelName === target), target)

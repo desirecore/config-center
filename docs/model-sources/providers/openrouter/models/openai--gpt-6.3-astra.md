@@ -6,6 +6,10 @@
 
 各公开端点为 1050000 窗口、922000 最大输入及 128000 最大输出。模型列表的 Standard 价按每百万 token 为 USD 8/40，缓存读 0.40、写 10。长输入阶及 Fast 各自收费。平台不公开默认固定 effort，预设使用常规对话接口。 本页费率均为每百万 token。平台动态选路与实际账单待验。使用对应 slug 与原厂精确绑定，权限、默认参数和价格均以 OpenRouter 合同为准。
 
+## 2026-12-26 更新
+
+OpenRouter 2026-12-26 挂牌价，美元/百万 token。长上下文分界 min_prompt_tokens=272000，输入/输出/缓存读/写为 16/60/0.8/20。本次只复核标识和费用，既有窗口与能力按各自证据保留。
+
 ## 字段级来源记录
 
 ### compute/providers/openrouter.json
@@ -45,7 +49,8 @@
     "thinkingOnly": true,
     "samplingParametersDeprecated": true,
     "cachedInputPrice": 0.4,
-    "pricingNotes": "OpenRouter Standard USD/百万 tokens。缓存写10；长输入阶从目录 min_prompt_tokens=272000 记录，输入16、输出60、缓存读0.80、缓存写20；Fast 使用独立端点费率。"
+    "cacheWritePrice": 10,
+    "pricingNotes": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。长上下文分界 min_prompt_tokens=272000，输入/输出/缓存读/写为 16/60/0.8/20。"
   }
 }
 ```
@@ -55,14 +60,14 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `openai/gpt-6.3-astra` | 1050000 / 128000 | USD：8 / 40 | `modelName`→[or-models-20261212](../SOURCES.md#or-models-20261212)、`inputPrice`→[or-models-20261212](../SOURCES.md#or-models-20261212)、`outputPrice`→[or-models-20261212](../SOURCES.md#or-models-20261212)、`extra.cachedInputPrice`→[or-models-20261212](../SOURCES.md#or-models-20261212)、`contextWindow`→[or-astra-endpoints-20261212](../SOURCES.md#or-astra-endpoints-20261212)、`maxOutputTokens`→[or-astra-endpoints-20261212](../SOURCES.md#or-astra-endpoints-20261212) | [or-models-20261212](../SOURCES.md#or-models-20261212)、[or-astra-endpoints-20261212](../SOURCES.md#or-astra-endpoints-20261212) | partial | `d8a1817af95e03ab2f47c7d0fcd2e872714f4744d0f604e358097bb0f7a61527` |
+| `openai/gpt-6.3-astra` | 1050000 / 128000 | USD：8 / 40 | `modelName`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`inputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`outputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.cachedInputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`contextWindow`→[or-astra-endpoints-20261212](../SOURCES.md#or-astra-endpoints-20261212)、`maxOutputTokens`→[or-astra-endpoints-20261212](../SOURCES.md#or-astra-endpoints-20261212)、`extra.cacheWritePrice`→[or-models-20261226](../SOURCES.md#or-models-20261226) | [or-models-20261212](../SOURCES.md#or-models-20261212)、[or-astra-endpoints-20261212](../SOURCES.md#or-astra-endpoints-20261212)、[or-models-20261226](../SOURCES.md#or-models-20261226) | partial | `4ceef1f88c337684e48a83e91bc0c4c0ce2bc78de5bce9a2c4ccd1d23794a4e4` |
 
 <!-- source-metadata:start -->
 ```json
 {
   "formatVersion": 1,
   "supplier": "openrouter",
-  "checkedAt": "2026-12-12",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

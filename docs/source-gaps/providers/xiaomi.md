@@ -37,13 +37,12 @@
 | [`mimo-v2.5-tts`](../../model-sources/providers/xiaomi/models/mimo-v2.5-tts.md) | [`compute/model-specs/xiaomi.json`](../../../compute/model-specs/xiaomi.json) | `spec.contextWindow`、`spec.maxOutputTokens` | [xiaomi-models](../../model-sources/providers/xiaomi/SOURCES.md#xiaomi-models)：fetched |
 | [`mimo-v2.5`](../../model-sources/providers/xiaomi/models/mimo-v2.5.md) | [`compute/model-specs/xiaomi.json`](../../../compute/model-specs/xiaomi.json) | `spec.contextWindow`、`spec.defaultTemperature`、`spec.maxOutputTokens`、`spec.supportsReasoning` | [xiaomi](../../model-sources/providers/xiaomi/SOURCES.md#xiaomi)：fetched |
 
-## 已有部分参数证明，仍需区分未证明字段（10 条）
+## 已有部分参数证明，仍需区分未证明字段（9 条）
 
 | 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
 | --- | --- | --- | --- |
 | [`mimo-v2.5-asr`](../../model-sources/providers/xiaomi/models/mimo-v2.5-asr.md) | [`compute/providers/xiaomi.json`](../../../compute/providers/xiaomi.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [xiaomi-models](../../model-sources/providers/xiaomi/SOURCES.md#xiaomi-models)：fetched |
 | [`mimo-v2.5-asr`](../../model-sources/providers/xiaomi/models/mimo-v2.5-asr.md) | [`compute/model-specs/xiaomi.json`](../../../compute/model-specs/xiaomi.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [xiaomi-models](../../model-sources/providers/xiaomi/SOURCES.md#xiaomi-models)：fetched |
-| [`mimo-v2.5-pro`](../../model-sources/providers/xiaomi/models/mimo-v2.5-pro.md) | [`compute/providers/xiaomi.json`](../../../compute/providers/xiaomi.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [xiaomi-models](../../model-sources/providers/xiaomi/SOURCES.md#xiaomi-models)：fetched；[xiaomi-price](../../model-sources/providers/xiaomi/SOURCES.md#xiaomi-price)：fetched |
 | [`mimo-v2.5-pro`](../../model-sources/providers/xiaomi/models/mimo-v2.5-pro.md) | [`compute/model-specs/xiaomi.json`](../../../compute/model-specs/xiaomi.json) | `spec.defaultTemperature`、`spec.supportsReasoning` | [xiaomi-models](../../model-sources/providers/xiaomi/SOURCES.md#xiaomi-models)：fetched |
 | [`mimo-v2.6-flash`](../../model-sources/providers/xiaomi/models/mimo-v2.6-flash.md) | [`compute/providers/xiaomi.json`](../../../compute/providers/xiaomi.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [xiaomi-models](../../model-sources/providers/xiaomi/SOURCES.md#xiaomi-models)：fetched；[xiaomi-price](../../model-sources/providers/xiaomi/SOURCES.md#xiaomi-price)：fetched |
 | [`mimo-v2.6-flash`](../../model-sources/providers/xiaomi/models/mimo-v2.6-flash.md) | [`compute/model-specs/xiaomi.json`](../../../compute/model-specs/xiaomi.json) | `spec.supportsReasoning` | [xiaomi-models](../../model-sources/providers/xiaomi/SOURCES.md#xiaomi-models)：fetched |

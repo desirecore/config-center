@@ -6,6 +6,10 @@
 
 端点窗口最低 262144、输出上限最低 32768，预设采用两项保守共同值。平台独立最大输入待核。USD 0.024/0.144/0.0012 为当日挂牌价，托管商和量化选择会影响报价。部分端点不接受强制工具。 本页费率均为每百万 token。平台动态选路与实际账单待验。使用对应 slug 与原厂精确绑定，权限、默认参数和价格均以 OpenRouter 合同为准。
 
+## 2026-12-26 更新
+
+OpenRouter 2026-12-26 挂牌价，美元/百万 token。当前报价对应 Venice FP8，未单列缓存读，其他端点价格不混用。本次只复核标识和费用，既有窗口与能力按各自证据保留。
+
 ## 字段级来源记录
 
 ### compute/providers/openrouter.json
@@ -30,12 +34,11 @@
     "code",
     "video_understanding"
   ],
-  "inputPrice": 0.024,
-  "outputPrice": 0.144,
+  "inputPrice": 0.02,
+  "outputPrice": 0.15,
   "extra": {
     "forcedToolChoiceUnsupported": true,
-    "cachedInputPrice": 0.0012,
-    "pricingNotes": "OpenRouter Models 挂牌价，USD/百万 tokens；价格随端点和量化选择变化。"
+    "pricingNotes": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。当前报价对应 Venice FP8，未单列缓存读，其他端点价格不混用。"
   }
 }
 ```
@@ -45,14 +48,14 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen/qwen4-35b-a3b` | 262144 / 32768 | USD：0.024 / 0.144 | `modelName`→[or-models-20261212](../SOURCES.md#or-models-20261212)、`inputPrice`→[or-models-20261212](../SOURCES.md#or-models-20261212)、`outputPrice`→[or-models-20261212](../SOURCES.md#or-models-20261212)、`extra.cachedInputPrice`→[or-models-20261212](../SOURCES.md#or-models-20261212)、`contextWindow`→[or-qwen-a3b-endpoints-20261212](../SOURCES.md#or-qwen-a3b-endpoints-20261212)、`maxOutputTokens`→[or-qwen-a3b-endpoints-20261212](../SOURCES.md#or-qwen-a3b-endpoints-20261212)、`extra.forcedToolChoiceUnsupported`→[or-qwen-a3b-endpoints-20261212](../SOURCES.md#or-qwen-a3b-endpoints-20261212) | [or-models-20261212](../SOURCES.md#or-models-20261212)、[or-qwen-a3b-endpoints-20261212](../SOURCES.md#or-qwen-a3b-endpoints-20261212) | partial | `1d74a951792fc419330deccb05b8abf64dd60d2e912411dc187ca4bda0e0052f` |
+| `qwen/qwen4-35b-a3b` | 262144 / 32768 | USD：0.02 / 0.15 | `modelName`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`inputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`outputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`contextWindow`→[or-qwen-a3b-endpoints-20261212](../SOURCES.md#or-qwen-a3b-endpoints-20261212)、`maxOutputTokens`→[or-qwen-a3b-endpoints-20261212](../SOURCES.md#or-qwen-a3b-endpoints-20261212)、`extra.forcedToolChoiceUnsupported`→[or-qwen-a3b-endpoints-20261212](../SOURCES.md#or-qwen-a3b-endpoints-20261212) | [or-models-20261212](../SOURCES.md#or-models-20261212)、[or-qwen-a3b-endpoints-20261212](../SOURCES.md#or-qwen-a3b-endpoints-20261212)、[or-models-20261226](../SOURCES.md#or-models-20261226)、[or-qwen-qwen4-35b-a3b-20261226](../SOURCES.md#or-qwen-qwen4-35b-a3b-20261226) | partial | `7b0bf32dc84dd899979d79a4a97084d4104cbebd0293f75f09df220e9fd0c98c` |
 
 <!-- source-metadata:start -->
 ```json
 {
   "formatVersion": 1,
   "supplier": "openrouter",
-  "checkedAt": "2026-12-12",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

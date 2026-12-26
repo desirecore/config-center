@@ -3,7 +3,9 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`grok-4.20-0309-reasoning`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原记录日期 2026-10-03。
+
+2026-12-26 复核 [原厂型号页](../SOURCES.md#xai-grok420-20261226)。按每百万 token 的美元价，提示词达到 200000 token 时整次请求的输入、缓存读与输出费用均翻倍。阶梯上界包含端点，末档上界以窗口为界，独立最大输入待核。Batch 另有 20% 折扣。官网明确窗口 1000000。原共享规格 2000000 已更正，直连取相同窗口。原 16384 输出预算、采样设置待核。
 
 ## 适用接入面
 
@@ -41,7 +43,22 @@
   "defaultTopP": 1,
   "inputPrice": 1.25,
   "outputPrice": 2.5,
-  "extra.cachedInputPrice": 0.2
+  "extra.cachedInputPrice": 0.2,
+  "extra.pricingTiers": [
+    {
+      "maxInputTokens": 199999,
+      "inputPrice": 1.25,
+      "outputPrice": 2.5,
+      "cacheReadPrice": 0.2
+    },
+    {
+      "maxInputTokens": 1000000,
+      "inputPrice": 2.5,
+      "outputPrice": 5,
+      "cacheReadPrice": 0.4
+    }
+  ],
+  "extra.pricingNotes": "每百万 token 以美元计价。提示词达到 200000 token 时，整次请求的输入、缓存读和输出均按基础费率的两倍计费。Batch 另享 20% 折扣。"
 }
 ```
 <!-- source-details:end -->
@@ -50,7 +67,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `grok-4.20-0309-reasoning` | 1000000 / 16384 | USD：1.25 / 2.5 | 待核实 | [xai](../SOURCES.md#xai) | pending | `851263210eebad330fe7ca416787515facad734fb78327e18e7bda7c343b209e` |
+| `grok-4.20-0309-reasoning` | 1000000 / 16384 | USD：1.25 / 2.5 | `modelName`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`contextWindow`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`inputPrice`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`outputPrice`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`extra.cachedInputPrice`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`extra.pricingTiers`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`extra.pricingNotes`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226) | [xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226) | partial | `68f08359a590cfc51bf502bab0cf28ce3712ac3acd7a20b6aaaeecc6b82881c5` |
 
 ### compute/model-specs/xai.json
 
@@ -61,7 +78,7 @@
 <!-- source-details: {"config":"compute/model-specs/xai.json","id":"grok-4.20-0309-reasoning"} -->
 ```json
 {
-  "spec.contextWindow": 2000000,
+  "spec.contextWindow": 1000000,
   "spec.maxOutputTokens": 16384,
   "spec.serviceType": [
     "chat",
@@ -84,7 +101,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `grok-4.20-0309-reasoning` | 2000000 / 16384 | 非计价主数据 | 待核实 | [xai](../SOURCES.md#xai) | pending | `f08001fea5c3b53121767acc43c4563df1abac7cb4320affc28ec6e2806d9d28` |
+| `grok-4.20-0309-reasoning` | 1000000 / 16384 | 非计价主数据 | `id`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`spec.contextWindow`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`spec.supportsReasoning`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226) | [xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226) | partial | `5896ff394d233ec8e47ab96f1b26f395579286dcc33e59f711fc77e55fc2c35d` |
 
 ## 下次更新核查
 
@@ -99,7 +116,7 @@
 {
   "formatVersion": 1,
   "supplier": "xai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

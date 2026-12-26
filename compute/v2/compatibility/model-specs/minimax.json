@@ -1434,6 +1434,87 @@
           "defaultMode": "max"
         }
       }
+    },
+    {
+      "displayName": "MiniMax M4 Highspeed",
+      "family": "minimax-m4-highspeed",
+      "match": {
+        "exact": [
+          "MiniMax-M4-Highspeed"
+        ]
+      },
+      "id": "MiniMax-M4-Highspeed",
+      "spec": {
+        "contextWindow": 1000000,
+        "maxOutputTokens": 262144,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "vision",
+          "tool_use",
+          "long_context",
+          "code",
+          "video_understanding"
+        ],
+        "serviceType": [
+          "fast"
+        ],
+        "supportsReasoning": true,
+        "description": "MiniMax M4 高速版，支持图像和视频输入，仅开放按量 API",
+        "extra": {
+          "adaptiveThinking": true,
+          "thinkingOnly": true
+        }
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultMode": "max"
+        }
+      }
+    },
+    {
+      "displayName": "MiniMax Internal Model",
+      "family": "minimax-internal-model",
+      "match": {
+        "exact": [
+          "MiniMax-Internal-Model"
+        ]
+      },
+      "id": "MiniMax-Internal-Model",
+      "spec": {
+        "contextWindow": 1000000,
+        "maxOutputTokens": 262144,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "vision",
+          "tool_use",
+          "long_context",
+          "code",
+          "video_understanding"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "MiniMax 内部模型，支持文本、图片和视频输入，多轮会话须保留思考签名",
+        "extra": {
+          "adaptiveThinking": true,
+          "thinkingOnly": true
+        }
+      }
     }
   ]
 }

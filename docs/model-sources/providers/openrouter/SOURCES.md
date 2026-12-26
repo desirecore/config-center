@@ -126,6 +126,106 @@ Standard 单价按 USD/token 乘 1000000：Sol 及其 Pro 输入/输出/缓存�
 - 读取日期：2026-12-12，状态：`fetched`，最终地址：https://openrouter.ai/api/v1/models/google/gemini-4-neon/endpoints。
 - 适用范围：google/gemini-4-neon 的公开 Endpoints 参数范围、限额和费率快照。不同路由可能返回不同合同。
 
+## 2026-12-26 增量核查
+
+对照 37 个既有预设，新加 8 个手动选择的托管 ID。下架两条已查无公开端点的旧预设，原厂规格不受影响。价格按美元每百万 token 记录，转换时乘以 1000000。目录显示的折扣已经计入报价，不再次打折。动态路由的 -1 仍然只表示未定价。调用、路由与结算未做账号实测。
+
+### or-models-20261226
+
+[or-models-20261226](https://openrouter.ai/api/v1/models) · 2026-12-26 · `fetched`
+
+OpenRouter Models 公共目录。精确 ID、推理参数、模态、工具和每 token 挂牌价。各端点另有独立费率。
+
+### or-replay-20261226
+
+[or-replay-20261226](https://openrouter.ai/docs/guides/best-practices/reasoning-tokens.md) · 2026-12-26 · `fetched`
+
+OpenRouter Chat Completions 的多轮推理和工具调用历史须完整保留 reasoning_details。
+
+### or-moonshotai-kimi-k3-2-flash-20261226
+
+[or-moonshotai-kimi-k3-2-flash-20261226](https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.2-flash/endpoints) · 2026-12-26 · `fetched`
+
+moonshotai/kimi-k3.2-flash 的公开端点。逐路核对输入、输出、工具限制及价格，实际分配随供给变化。
+
+### or-tencent-hy4-1-flash-20261226
+
+[or-tencent-hy4-1-flash-20261226](https://openrouter.ai/api/v1/models/tencent/hy4.1-flash/endpoints) · 2026-12-26 · `fetched`
+
+tencent/hy4.1-flash 的公开端点。逐路核对输入、输出、工具限制及价格，实际分配随供给变化。
+
+### or-anthropic-claude-opus-5-6-20261226
+
+[or-anthropic-claude-opus-5-6-20261226](https://openrouter.ai/api/v1/models/anthropic/claude-opus-5.6/endpoints) · 2026-12-26 · `fetched`
+
+anthropic/claude-opus-5.6 的公开端点。逐路核对输入、输出、工具限制及价格，实际分配随供给变化。
+
+### or-anthropic-claude-sonnet-5-6-20261226
+
+[or-anthropic-claude-sonnet-5-6-20261226](https://openrouter.ai/api/v1/models/anthropic/claude-sonnet-5.6/endpoints) · 2026-12-26 · `fetched`
+
+anthropic/claude-sonnet-5.6 的公开端点。逐路核对输入、输出、工具限制及价格，实际分配随供给变化。
+
+### or-google-gemini-helium-20261226
+
+[or-google-gemini-helium-20261226](https://openrouter.ai/api/v1/models/google/gemini-helium/endpoints) · 2026-12-26 · `fetched`
+
+google/gemini-helium 的公开端点。逐路核对输入、输出、工具限制及价格，实际分配随供给变化。
+
+### or-mistralai-mistral-5-flash-20261226
+
+[or-mistralai-mistral-5-flash-20261226](https://openrouter.ai/api/v1/models/mistralai/mistral-5-flash/endpoints) · 2026-12-26 · `fetched`
+
+mistralai/mistral-5-flash 的公开端点。逐路核对输入、输出、工具限制及价格，实际分配随供给变化。
+
+### or-mistralai-mistral-5-nano-20261226
+
+[or-mistralai-mistral-5-nano-20261226](https://openrouter.ai/api/v1/models/mistralai/mistral-5-nano/endpoints) · 2026-12-26 · `fetched`
+
+mistralai/mistral-5-nano 的公开端点。逐路核对输入、输出、工具限制及价格，实际分配随供给变化。
+
+### or-deepseek-deepseek-v4-1-flash-1214-20261226
+
+[or-deepseek-deepseek-v4-1-flash-1214-20261226](https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints) · 2026-12-26 · `fetched`
+
+deepseek/deepseek-v4.1-flash-1214 的公开端点。逐路核对输入、输出、工具限制及价格，实际分配随供给变化。
+
+### or-google-gemini-4-argon-20261226
+
+[or-google-gemini-4-argon-20261226](https://openrouter.ai/api/v1/models/google/gemini-4-argon/endpoints) · 2026-12-26 · `fetched`
+
+google/gemini-4-argon 的公开端点。逐路核对输入、输出、工具限制及价格，实际分配随供给变化。
+
+### or-qwen-qwen4-35b-a3b-20261226
+
+[or-qwen-qwen4-35b-a3b-20261226](https://openrouter.ai/api/v1/models/qwen/qwen4-35b-a3b/endpoints) · 2026-12-26 · `fetched`
+
+qwen/qwen4-35b-a3b 的公开端点。逐路核对输入、输出、工具限制及价格，实际分配随供给变化。
+
+### or-z-ai-glm-5-3-20261226
+
+[or-z-ai-glm-5-3-20261226](https://openrouter.ai/api/v1/models/z-ai/glm-5.3/endpoints) · 2026-12-26 · `fetched`
+
+z-ai/glm-5.3 的公开端点。逐路核对输入、输出、工具限制及价格，实际分配随供给变化。
+
+### or-minimax-minimax-m3-1-flash-20261226
+
+[or-minimax-minimax-m3-1-flash-20261226](https://openrouter.ai/api/v1/models/minimax/minimax-m3.1-flash/endpoints) · 2026-12-26 · `fetched`
+
+minimax/minimax-m3.1-flash 的公开端点。逐路核对输入、输出、工具限制及价格，实际分配随供给变化。
+
+### or-baidu-ernie-5-5-flash-preview-free-20261226
+
+[or-baidu-ernie-5-5-flash-preview-free-20261226](https://openrouter.ai/api/v1/models/baidu/ernie-5.5-flash-preview:free/endpoints) · 2026-12-26 · `unreadable`
+
+baidu/ernie-5.5-flash-preview:free 本次未在 Models 目录列出。对应的 Endpoints API 返回 HTTP 404，仅用于移除该平台预设。
+
+### or-tencent-hy4-preview-20261226
+
+[or-tencent-hy4-preview-20261226](https://openrouter.ai/api/v1/models/tencent/hy4-preview/endpoints) · 2026-12-26 · `unreadable`
+
+tencent/hy4-preview 本次未在 Models 目录列出。对应的 Endpoints API 返回 HTTP 404，仅用于移除该平台预设。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -292,6 +392,164 @@ Standard 单价按 USD/token 乘 1000000：Sol 及其 Pro 输入/输出/缓存�
       "checkedAt": "2026-12-12",
       "contentSha256": "f558bc2d8707fb5061df1f1cc02b850ec8f749819026890917be8a7c2d5901fa",
       "resolvedUrl": "https://openrouter.ai/api/v1/models/google/gemini-4-neon/endpoints"
+    },
+    {
+      "id": "or-models-20261226",
+      "url": "https://openrouter.ai/api/v1/models",
+      "kind": "official-api",
+      "scope": "OpenRouter Models 公共目录。精确 ID、推理参数、模态、工具和每 token 挂牌价。各端点另有独立费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models",
+      "contentSha256": "0e2d0c3deda8da9dddf91ae987144b21bb6c8ed4b3a5e7d733f529e979f3f6db"
+    },
+    {
+      "id": "or-replay-20261226",
+      "url": "https://openrouter.ai/docs/guides/best-practices/reasoning-tokens.md",
+      "kind": "official-doc",
+      "scope": "OpenRouter Chat Completions 的多轮推理和工具调用历史须完整保留 reasoning_details。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/docs/guides/best-practices/reasoning-tokens.md",
+      "contentSha256": "0a099663c36399467bc67d59c30b68dff086716eb9c68255f47b03cbb2d41396"
+    },
+    {
+      "id": "or-moonshotai-kimi-k3-2-flash-20261226",
+      "url": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.2-flash/endpoints",
+      "kind": "official-api",
+      "scope": "moonshotai/kimi-k3.2-flash 的公开端点。逐路核对输入、输出、工具限制及价格，实际分配随供给变化。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.2-flash/endpoints",
+      "contentSha256": "49438d5c0afda5a50c5d9866601a93bcde59a67a0eff055dca07609059b2f3ec"
+    },
+    {
+      "id": "or-tencent-hy4-1-flash-20261226",
+      "url": "https://openrouter.ai/api/v1/models/tencent/hy4.1-flash/endpoints",
+      "kind": "official-api",
+      "scope": "tencent/hy4.1-flash 的公开端点。逐路核对输入、输出、工具限制及价格，实际分配随供给变化。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/tencent/hy4.1-flash/endpoints",
+      "contentSha256": "925c4ac670fd57b14c9c54887cfe0e0a5a16e946c126878158f9cd766f01fde5"
+    },
+    {
+      "id": "or-anthropic-claude-opus-5-6-20261226",
+      "url": "https://openrouter.ai/api/v1/models/anthropic/claude-opus-5.6/endpoints",
+      "kind": "official-api",
+      "scope": "anthropic/claude-opus-5.6 的公开端点。逐路核对输入、输出、工具限制及价格，实际分配随供给变化。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/anthropic/claude-opus-5.6/endpoints",
+      "contentSha256": "74c48126ea8c6280e6a6dc78a7e2403af5ce26bdcbda22f538985d375256944d"
+    },
+    {
+      "id": "or-anthropic-claude-sonnet-5-6-20261226",
+      "url": "https://openrouter.ai/api/v1/models/anthropic/claude-sonnet-5.6/endpoints",
+      "kind": "official-api",
+      "scope": "anthropic/claude-sonnet-5.6 的公开端点。逐路核对输入、输出、工具限制及价格，实际分配随供给变化。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/anthropic/claude-sonnet-5.6/endpoints",
+      "contentSha256": "c657fb168c92e4b6faca40077fb701b44dfcaa4fbd82e75b568a380cce0d006a"
+    },
+    {
+      "id": "or-google-gemini-helium-20261226",
+      "url": "https://openrouter.ai/api/v1/models/google/gemini-helium/endpoints",
+      "kind": "official-api",
+      "scope": "google/gemini-helium 的公开端点。逐路核对输入、输出、工具限制及价格，实际分配随供给变化。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/google/gemini-helium/endpoints",
+      "contentSha256": "5d3aece5cf429ffef9c6d8202743bbbdf6e31e62fd24a1dc3c1d80bfb4faee98"
+    },
+    {
+      "id": "or-mistralai-mistral-5-flash-20261226",
+      "url": "https://openrouter.ai/api/v1/models/mistralai/mistral-5-flash/endpoints",
+      "kind": "official-api",
+      "scope": "mistralai/mistral-5-flash 的公开端点。逐路核对输入、输出、工具限制及价格，实际分配随供给变化。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/mistralai/mistral-5-flash/endpoints",
+      "contentSha256": "9cf78f334e3f8eb07c459ba9f63ae33b60b431be11685c6d611cc22963f85297"
+    },
+    {
+      "id": "or-mistralai-mistral-5-nano-20261226",
+      "url": "https://openrouter.ai/api/v1/models/mistralai/mistral-5-nano/endpoints",
+      "kind": "official-api",
+      "scope": "mistralai/mistral-5-nano 的公开端点。逐路核对输入、输出、工具限制及价格，实际分配随供给变化。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/mistralai/mistral-5-nano/endpoints",
+      "contentSha256": "7e25a5d85118e240d9a998a467a25a8eb3f95933906f2cf99eb4d14c9f144bfc"
+    },
+    {
+      "id": "or-deepseek-deepseek-v4-1-flash-1214-20261226",
+      "url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints",
+      "kind": "official-api",
+      "scope": "deepseek/deepseek-v4.1-flash-1214 的公开端点。逐路核对输入、输出、工具限制及价格，实际分配随供给变化。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints",
+      "contentSha256": "7dca42e8d91240d0b8b2be81a6036911c82c2ddd37646cb239e790c843c476a7"
+    },
+    {
+      "id": "or-google-gemini-4-argon-20261226",
+      "url": "https://openrouter.ai/api/v1/models/google/gemini-4-argon/endpoints",
+      "kind": "official-api",
+      "scope": "google/gemini-4-argon 的公开端点。逐路核对输入、输出、工具限制及价格，实际分配随供给变化。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/google/gemini-4-argon/endpoints",
+      "contentSha256": "15506cdeb6ea6b5193b6893546a96e3be0fc4ec8dc8bad4b6d91df4beeeb6215"
+    },
+    {
+      "id": "or-qwen-qwen4-35b-a3b-20261226",
+      "url": "https://openrouter.ai/api/v1/models/qwen/qwen4-35b-a3b/endpoints",
+      "kind": "official-api",
+      "scope": "qwen/qwen4-35b-a3b 的公开端点。逐路核对输入、输出、工具限制及价格，实际分配随供给变化。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/qwen/qwen4-35b-a3b/endpoints",
+      "contentSha256": "076d41688a8c6f5fcf9565353c82ba55cf1d6000b593662b28ff0174d02e55cf"
+    },
+    {
+      "id": "or-z-ai-glm-5-3-20261226",
+      "url": "https://openrouter.ai/api/v1/models/z-ai/glm-5.3/endpoints",
+      "kind": "official-api",
+      "scope": "z-ai/glm-5.3 的公开端点。逐路核对输入、输出、工具限制及价格，实际分配随供给变化。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/z-ai/glm-5.3/endpoints",
+      "contentSha256": "5ddb94e767d75793ffc74c448c004758c4bf4603c1d94a27ba11ba2c1e80c2f0"
+    },
+    {
+      "id": "or-minimax-minimax-m3-1-flash-20261226",
+      "url": "https://openrouter.ai/api/v1/models/minimax/minimax-m3.1-flash/endpoints",
+      "kind": "official-api",
+      "scope": "minimax/minimax-m3.1-flash 的公开端点。逐路核对输入、输出、工具限制及价格，实际分配随供给变化。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/minimax/minimax-m3.1-flash/endpoints",
+      "contentSha256": "5dbee26f863540a0d8f02b8bc06355535bb711ba689ba4ff8c85cdaa329e68b0"
+    },
+    {
+      "id": "or-baidu-ernie-5-5-flash-preview-free-20261226",
+      "url": "https://openrouter.ai/api/v1/models/baidu/ernie-5.5-flash-preview:free/endpoints",
+      "kind": "official-api",
+      "scope": "baidu/ernie-5.5-flash-preview:free 本次未在 Models 目录列出。对应的 Endpoints API 返回 HTTP 404，仅用于移除该平台预设。",
+      "retrieval": "unreadable",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/baidu/ernie-5.5-flash-preview:free/endpoints"
+    },
+    {
+      "id": "or-tencent-hy4-preview-20261226",
+      "url": "https://openrouter.ai/api/v1/models/tencent/hy4-preview/endpoints",
+      "kind": "official-api",
+      "scope": "tencent/hy4-preview 本次未在 Models 目录列出。对应的 Endpoints API 返回 HTTP 404，仅用于移除该平台预设。",
+      "retrieval": "unreadable",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/tencent/hy4-preview/endpoints"
     }
   ]
 }

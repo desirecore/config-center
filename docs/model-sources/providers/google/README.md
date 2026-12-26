@@ -2,7 +2,7 @@
 
 [总索引](../../README.md) · [官网证据与边界](SOURCES.md) · [数据闭环核查](AUDIT.md)
 
-本目录包含 32 个单模型文件、2 个单接入面文件。各记录的核验日期与状态分别保留，新增条目见 2026-11-16 批次。
+本目录包含 37 个单模型文件、2 个单接入面文件。各记录的核验日期与状态分别保留，最新核查见 [2026-12-26 批次](SOURCES.md#2026-12-26-增量核查)。
 
 ## 接入面
 
@@ -11,6 +11,11 @@
 
 ## 模型
 
+- [`gemini-helium`](models/gemini-helium.md)
+- [`gemini-live-1`](models/gemini-live-1.md)
+- [`gemini-live-duplex-1`](models/gemini-live-duplex-1.md)
+- [`gemini-decision-2`](models/gemini-decision-2.md)
+- [`lyria-4`](models/lyria-4.md)
 - [`gemini-4-neon`](models/gemini-4-neon.md)
 - [`gemini-nano-banana-3`](models/gemini-nano-banana-3.md)
 - [`gemini-transcribe-1`](models/gemini-transcribe-1.md)

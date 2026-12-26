@@ -17,6 +17,9 @@
 
 ## 关联模型
 
+- [`mistral-5-flash`](../models/mistral-5-flash.md)
+- [`mistral-5-nano`](../models/mistral-5-nano.md)
+
 - [`mistral-large-4`](../models/mistral-large-4.md)
 
 - [`mistral-medium-3.5`](../models/mistral-medium-3.5.md)

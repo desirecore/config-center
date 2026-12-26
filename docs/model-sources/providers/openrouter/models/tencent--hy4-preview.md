@@ -9,7 +9,11 @@
 
 - [compute/providers/openrouter.json](../access/providers--openrouter.md)
 
-## 字段级来源记录
+## 2026-12-26 移出预设
+
+[平台目录](../SOURCES.md#or-models-20261226) 未列出该 ID，[端点查询](../SOURCES.md#or-tencent-hy4-preview-20261226) 返回 404。已写入 OpenRouter 的 tombstones。下表仅为历史记录，不能据此判断原厂可用性。
+
+## 历史字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
@@ -19,7 +23,7 @@
 
 当前配置详情（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/openrouter.json","id":"tencent/hy4-preview"} -->
+<!-- historical-source-details: {"config":"compute/providers/openrouter.json","id":"tencent/hy4-preview"} -->
 ```json
 {
   "contextWindow": 1048576,
@@ -37,9 +41,9 @@
   "extra.pricingNotes": "USD per 1M tokens; OpenRouter access-specific pricing."
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/openrouter.json -->
+<!-- historical-source-config: compute/providers/openrouter.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |

@@ -290,7 +290,7 @@
         "cachePricing": {
           "write5m": 2.5,
           "write1h": 4,
-          "read": 0.2
+          "read": 0.1
         },
         "adaptiveThinking": true,
         "reasoning": {

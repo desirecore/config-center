@@ -228,9 +228,12 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
-        "description": "Gemini 3.8 Flash，稳定版，支持多模态输入和 1M 上下文"
+        "description": "Gemini 3.8 Flash，稳定版，支持多模态输入和 1M 上下文",
+        "extra": {
+          "thinkingOnly": true,
+          "samplingParametersDeprecated": true
+        }
       },
       "routing": {
         "tier": "balanced",
@@ -274,9 +277,12 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
-        "description": "Gemini 3.7 Flash，稳定版，支持多模态输入和 1M 上下文"
+        "description": "Gemini 3.7 Flash 兼容标识，Google API 自动转发至 gemini-3.8-flash",
+        "extra": {
+          "thinkingOnly": true,
+          "samplingParametersDeprecated": true
+        }
       },
       "routing": {
         "tier": "balanced",
@@ -320,9 +326,12 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
-        "description": "Gemini 3.5 Flash-Lite，稳定版，支持多模态输入和 1M 上下文"
+        "description": "Gemini 3.5 Flash-Lite，稳定版，支持多模态输入和 1M 上下文",
+        "extra": {
+          "thinkingOnly": true,
+          "samplingParametersDeprecated": true
+        }
       },
       "routing": {
         "tier": "lightweight",
@@ -332,11 +341,12 @@
         "reasoning": {
           "supportedModes": [
             "auto",
+            "minimal",
             "low",
             "medium",
             "high"
           ],
-          "defaultMode": "medium"
+          "defaultMode": "minimal"
         }
       }
     },
@@ -396,9 +406,12 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
-        "description": "Google Gemini 3.5 Flash，全模态高性价比模型，100 万上下文"
+        "description": "Gemini 3.5 Flash 兼容标识，Google API 自动转发至 gemini-3.6-flash",
+        "extra": {
+          "thinkingOnly": true,
+          "samplingParametersDeprecated": true
+        }
       }
     },
     {
@@ -899,6 +912,151 @@
           "translation"
         ],
         "description": "Gemini Live API 的实时语音翻译，输出译音及转写文本"
+      }
+    },
+    {
+      "displayName": "Gemini Helium",
+      "family": "gemini-helium",
+      "match": {
+        "exact": [
+          "gemini-helium",
+          "google/gemini-helium"
+        ]
+      },
+      "id": "gemini-helium",
+      "spec": {
+        "contextWindow": 1048576,
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "vision",
+          "tool_use",
+          "long_context",
+          "code",
+          "video_understanding",
+          "audio_understanding"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "Gemini Helium，支持多模态输入、编程和工具调用，输入、思考与输出共享 1048576 token 窗口",
+        "extra": {
+          "thinkingOnly": true,
+          "samplingParametersDeprecated": true
+        }
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "defaultMode": "high"
+        }
+      }
+    },
+    {
+      "displayName": "Gemini Live 1",
+      "family": "gemini-live-1",
+      "match": {
+        "exact": [
+          "gemini-live-1"
+        ]
+      },
+      "id": "gemini-live-1",
+      "spec": {
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "omni",
+          "vision",
+          "audio_understanding",
+          "video_understanding",
+          "tool_use"
+        ],
+        "serviceType": [
+          "omni"
+        ],
+        "description": "Gemini Live 1，支持文本、图像、音频及视频输入，实时输出语音及转写文本",
+        "supportsReasoning": true
+      }
+    },
+    {
+      "displayName": "Gemini Live Duplex 1",
+      "family": "gemini-live-duplex-1",
+      "match": {
+        "exact": [
+          "gemini-live-duplex-1"
+        ]
+      },
+      "id": "gemini-live-duplex-1",
+      "spec": {
+        "capabilities": [
+          "omni",
+          "audio_understanding",
+          "video_understanding",
+          "tool_use"
+        ],
+        "serviceType": [
+          "omni"
+        ],
+        "description": "Gemini Live Duplex 1，通过 Live Interactions API 处理连续音视频，支持全双工语音和实时转写",
+        "supportsReasoning": true
+      }
+    },
+    {
+      "displayName": "Gemini Decision 2",
+      "family": "gemini-decision-2",
+      "match": {
+        "exact": [
+          "gemini-decision-2"
+        ]
+      },
+      "id": "gemini-decision-2",
+      "spec": {
+        "maxOutputTokens": 0,
+        "capabilities": [
+          "decision",
+          "vision",
+          "audio_understanding",
+          "video_understanding"
+        ],
+        "serviceType": [
+          "decision"
+        ],
+        "description": "Gemini Decision 2，通过 Decisions API 对多模态输入执行判断、选择或评分，返回概率及置信度",
+        "supportsReasoning": false
+      }
+    },
+    {
+      "displayName": "Lyria 4",
+      "family": "lyria-4",
+      "match": {
+        "exact": [
+          "lyria-4"
+        ]
+      },
+      "id": "lyria-4",
+      "spec": {
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "music_generation",
+          "instrumental"
+        ],
+        "serviceType": [
+          "music_gen"
+        ],
+        "description": "Lyria 4，根据文本和纯器乐参考音频生成或编辑 48 kHz 立体声音乐",
+        "supportsReasoning": false
       }
     }
   ]

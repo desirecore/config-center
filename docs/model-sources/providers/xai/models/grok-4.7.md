@@ -3,7 +3,9 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`grok-4.7`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原记录日期 2026-10-03。
+
+2026-12-26 复核 [原厂型号页](../SOURCES.md#xai-grok47-20261226)。按每百万 token 的美元价，提示词达到 200000 token 时整次请求的输入、缓存读与输出费用均翻倍。阶梯上界包含端点，末档上界以窗口为界，独立最大输入待核。Batch 另有 20% 折扣。
 
 ## 适用接入面
 
@@ -49,7 +51,21 @@
     "defaultEffort": "high"
   },
   "extra.cachedInputPrice": 0.5,
-  "extra.pricingNotes": "Prices are per 1M tokens below 200K prompt tokens; above 200K, input and cache rates are 2x and output rates are 2x. No text output limit is documented."
+  "extra.pricingNotes": "每百万 token 以美元计价。提示词达到 200000 token 时，整次请求的输入、缓存读和输出均按基础费率的两倍计费。Batch 另享 20% 折扣。",
+  "extra.pricingTiers": [
+    {
+      "maxInputTokens": 199999,
+      "inputPrice": 2,
+      "outputPrice": 6,
+      "cacheReadPrice": 0.5
+    },
+    {
+      "maxInputTokens": 500000,
+      "inputPrice": 4,
+      "outputPrice": 12,
+      "cacheReadPrice": 1
+    }
+  ]
 }
 ```
 <!-- source-details:end -->
@@ -58,7 +74,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `grok-4.7` | 500000 / 未声明 | USD：2 / 6 | `modelName`→[xai](../SOURCES.md#xai) | [xai](../SOURCES.md#xai) | partial | `5fd96154879e4600be87236cf9a12b2c3026dd6286d4288afcb70edd7e9e6661` |
+| `grok-4.7` | 500000 / 未声明 | USD：2 / 6 | `modelName`→[xai-grok47-20261226](../SOURCES.md#xai-grok47-20261226)、`contextWindow`→[xai-grok47-20261226](../SOURCES.md#xai-grok47-20261226)、`inputPrice`→[xai-grok47-20261226](../SOURCES.md#xai-grok47-20261226)、`outputPrice`→[xai-grok47-20261226](../SOURCES.md#xai-grok47-20261226)、`extra.cachedInputPrice`→[xai-grok47-20261226](../SOURCES.md#xai-grok47-20261226)、`extra.pricingTiers`→[xai-grok47-20261226](../SOURCES.md#xai-grok47-20261226)、`extra.pricingNotes`→[xai-grok47-20261226](../SOURCES.md#xai-grok47-20261226)、`extra.reasoning.supportedEfforts`→[xai-grok47-20261226](../SOURCES.md#xai-grok47-20261226)、`extra.reasoning.defaultEffort`→[xai-grok47-20261226](../SOURCES.md#xai-grok47-20261226) | [xai-grok47-20261226](../SOURCES.md#xai-grok47-20261226) | partial | `4e9d39a03c488fe676c17b36718e841e7084ea922c5d0649af0f720c5be13ae8` |
 
 ### compute/model-specs/xai.json
 
@@ -119,7 +135,7 @@
 {
   "formatVersion": 1,
   "supplier": "xai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```
