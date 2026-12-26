@@ -12,6 +12,10 @@
   "services": [
     "video_gen"
   ],
+  "tombstones": [
+    "kling-v2",
+    "kling-v2-5-turbo-pro"
+  ],
   "models": [
     {
       "modelName": "kling-v3",
@@ -21,11 +25,17 @@
       ],
       "capabilities": [
         "video_generation",
+        "text_to_video",
         "image_to_video"
       ],
       "description": "可灵 3.0，支持文生视频、图生视频，最长 15 秒",
       "extra": {
-        "maxVideoDuration": 15
+        "maxVideoDuration": 15,
+        "supportedResolutions": [
+          "720p",
+          "1080p",
+          "4k"
+        ]
       }
     },
     {
@@ -37,9 +47,8 @@
       "description": "可灵 2.5 Turbo，最长 10 秒，最高 1080p",
       "capabilities": [
         "video_generation",
-        "chinese_optimized",
-        "high_quality",
-        "fast"
+        "text_to_video",
+        "image_to_video"
       ],
       "extra": {
         "maxVideoDuration": 10,
@@ -50,32 +59,6 @@
       }
     },
     {
-      "modelName": "kling-v2-5-turbo-pro",
-      "displayName": "可灵 V2.5 Turbo Pro",
-      "serviceType": [
-        "video_gen"
-      ],
-      "description": "可灵 2.5 Turbo Pro 历史配置，独立视频模型 ID 待核实",
-      "capabilities": [
-        "video_generation",
-        "chinese_optimized",
-        "ultra_quality"
-      ]
-    },
-    {
-      "modelName": "kling-v2",
-      "displayName": "可灵 V2",
-      "serviceType": [
-        "video_gen"
-      ],
-      "description": "可灵 V2 历史配置，视频接口的独立 ID 待核实",
-      "capabilities": [
-        "video_generation",
-        "chinese_optimized",
-        "high_quality"
-      ]
-    },
-    {
       "modelName": "kling-v2-master",
       "displayName": "可灵 V2 Master",
       "serviceType": [
@@ -84,8 +67,8 @@
       "description": "可灵 2.0 Master，文生视频和图生视频，最长 10 秒，最高 1080p",
       "capabilities": [
         "video_generation",
-        "chinese_optimized",
-        "ultra_quality"
+        "text_to_video",
+        "image_to_video"
       ],
       "extra": {
         "maxVideoDuration": 10,

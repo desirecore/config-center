@@ -187,6 +187,30 @@ Fable 5.2 的 1M/128K 仍是官网简写，沿本仓十进制记录为 1000000/1
 
 [官方入口](https://platform.claude.com/docs/en/models/sonnet-5/overview.md) · `fetched`。claude-sonnet-5 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
 
+## 批次 152 复核
+
+2026-12-26 逐条复核。系列与具体模型版本分开。短名仅用于客户端回退。 GitHub 链接固定到本次读取的提交，摘要对文件原文计算。未进行付费调用。
+
+### claude-line-v152
+
+[官方源码](https://github.com/anthropics/anthropic-sdk-python/blob/d95e7cfb36b3e0096bb969283ec6e069e849c8b1/src/anthropic/types/model_line.py) · `fetched`。官方 Python SDK 将 opus、sonnet 列为模型系列，与可请求的具体版本分开。
+
+### claude-id-v152
+
+[官方源码](https://github.com/anthropics/anthropic-sdk-python/blob/d95e7cfb36b3e0096bb969283ec6e069e849c8b1/src/anthropic/types/model.py) · `fetched`。SDK 的已知模型枚举为代际标识。类型还接受通用字符串，不能由枚举缺失推定服务端拒绝。
+
+### claude-info-v152
+
+[官方源码](https://github.com/anthropics/anthropic-sdk-python/blob/d95e7cfb36b3e0096bb969283ec6e069e849c8b1/src/anthropic/types/model_info.py) · `fetched`。SDK 用独立字段表示系列、具体 ID、输入上限、输出上限和服务生命周期。
+
+### claude-retrieve-v152
+
+[官方入口](https://platform.claude.com/docs/en/api/models/retrieve.md) · `fetched`。官方 Models API 按具体模型或别名取得独立 ID、参数和功能清单。
+
+### claude-catalog-v152
+
+[官方入口](https://api.anthropic.com/v1/models) · `unreadable`。无凭据访问返回 HTTP 401。未取得账号模型清单，不用作字段证明。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -533,6 +557,55 @@ Fable 5.2 的 1M/128K 仍是官网简写，沿本仓十进制记录为 1000000/1
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://platform.claude.com/docs/en/models/sonnet-5/overview.md",
       "contentSha256": "6a43e2b62b6f8b7f6858661bdce5c2bd39384b4e5c8ac31f8a00c7eda2750add"
+    },
+    {
+      "id": "claude-line-v152",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/blob/d95e7cfb36b3e0096bb969283ec6e069e849c8b1/src/anthropic/types/model_line.py",
+      "kind": "official-repository",
+      "scope": "官方 Python SDK 将 opus、sonnet 列为模型系列，与可请求的具体版本分开。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "3bae99f730d8b1e32285c2ebfad1f9bfe2082699b8d5e5b9e29ab6662c1de95d",
+      "resolvedUrl": "https://github.com/anthropics/anthropic-sdk-python/blob/d95e7cfb36b3e0096bb969283ec6e069e849c8b1/src/anthropic/types/model_line.py"
+    },
+    {
+      "id": "claude-id-v152",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/blob/d95e7cfb36b3e0096bb969283ec6e069e849c8b1/src/anthropic/types/model.py",
+      "kind": "official-repository",
+      "scope": "SDK 的已知模型枚举为代际标识。类型还接受通用字符串，不能由枚举缺失推定服务端拒绝。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "3bd53311c796490b8cf4a293551b541c52826078381bb69a8dee0e3c60288cd6",
+      "resolvedUrl": "https://github.com/anthropics/anthropic-sdk-python/blob/d95e7cfb36b3e0096bb969283ec6e069e849c8b1/src/anthropic/types/model.py"
+    },
+    {
+      "id": "claude-info-v152",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/blob/d95e7cfb36b3e0096bb969283ec6e069e849c8b1/src/anthropic/types/model_info.py",
+      "kind": "official-repository",
+      "scope": "SDK 用独立字段表示系列、具体 ID、输入上限、输出上限和服务生命周期。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "8ae60e57e20ae9e32a497745ae7cb0260ff469a75c88ed93d8d52f6c35bbedd5",
+      "resolvedUrl": "https://github.com/anthropics/anthropic-sdk-python/blob/d95e7cfb36b3e0096bb969283ec6e069e849c8b1/src/anthropic/types/model_info.py"
+    },
+    {
+      "id": "claude-retrieve-v152",
+      "url": "https://platform.claude.com/docs/en/api/models/retrieve.md",
+      "kind": "official-doc",
+      "scope": "官方 Models API 按具体模型或别名取得独立 ID、参数和功能清单。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.claude.com/docs/en/api/models/retrieve.md",
+      "contentSha256": "eebb73fd1e1f5a78706890b7484fac3c568688114f5240fad3b217b1bf381647"
+    },
+    {
+      "id": "claude-catalog-v152",
+      "url": "https://api.anthropic.com/v1/models",
+      "kind": "official-api",
+      "scope": "无凭据访问返回 HTTP 401。未取得账号模型清单，不用作字段证明。",
+      "retrieval": "unreadable",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://api.anthropic.com/v1/models"
     }
   ]
 }

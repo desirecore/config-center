@@ -164,7 +164,8 @@ test('unimplemented native models remain blocked and the retired Stability prese
  for(const decision of decisions){
   const access=catalog.accesses.find(a=>a.metadata.sourceFile===decision.file)
   const m=access.models.find(m=>m.apiModelId===decision.apiModelId)
-  if (access.id === 'provider-stability-001' && decision.apiModelId === 'stable-diffusion-3.5-large') {
+  if ((access.id === 'provider-stability-001' && decision.apiModelId === 'stable-diffusion-3.5-large') ||
+      (access.id === 'provider-kling-001' && ['kling-v2', 'kling-v2-5-turbo-pro'].includes(decision.apiModelId))) {
    assert.equal(m, undefined)
    assert.ok(access.connection.tombstones.includes(decision.apiModelId))
    continue
@@ -174,7 +175,7 @@ test('unimplemented native models remain blocked and the retired Stability prese
   assert.equal(m.protocol.state,'unsupported',`${decision.file}:${m.apiModelId}`);assert.ok(m.protocol.reason);assert.equal(m.protocol.requiredClientVersion,undefined);
   const result=resolveEffectiveModel(s,m,{...options,connection:access.connection});assert.equal(result.eligibleForCall,false);assert.equal(result.eligibleForAutoRouting,false);assert.ok(result.blockedReasons.includes('unsupported-adapter'));count++;
  }
- assert.equal(count,25);
+ assert.equal(count,23);
 });
 test('actual outgoing aliases survive canonical transport IDs and V1 projection',()=>{
  const expected={ 'glm-5.2':'glm-5.2[1m]','doubao-seed-2.1-pro':'doubao-seed-2-1-pro-260628','doubao-seed-2.1-turbo':'doubao-seed-2-1-turbo-260628'};
@@ -189,9 +190,23 @@ test('search unit price ownership is billing at the leaf, while protocol group r
  assert.equal(classifyExtra('serverSideWebSearch',['consumer.ts']),'request');
  const decisions=JSON.parse(fs.readFileSync(path.join(root,'catalog/v2/field-decisions.json'),'utf8'));assert.equal(decisions.find(x=>x.path==='extra.serverSideWebSearch.searchRequestPriceUsd').owner,'billing');
 });
-test('six product-deprecated Seed choices retain explicit calls without reentering selectors or automatic routing',()=>{
- const access=catalog.accesses.find(a=>a.id==='provider-volcengine-001'),models=access.models.filter(m=>m.lifecycle.deprecated===true);assert.equal(models.length,6);
- for(const model of models){const spec=catalog.specs.find(s=>s.modelRef===model.modelRef);const result=resolveEffectiveModel(spec,model,{...options,connection:access.connection});assert.equal(result.eligibleForCall,true);assert.equal(result.selectable,false);assert.equal(result.eligibleForAutoRouting,false);assert.ok(!result.blockedReasons.includes('retired-model'));}
+test('deprecated Seed aliases retain explicit calls but unadapted service protocols stay blocked',()=>{
+ const access=catalog.accesses.find(a=>a.id==='provider-volcengine-001');
+ const models=access.models.filter(m=>m.lifecycle.deprecated===true);
+ const legacy=models.filter(m=>m.apiModelId.startsWith('doubao-seed-1.'));
+ const unadapted=models.filter(m=>m.protocol?.state==='unsupported');
+ assert.equal(legacy.length,6);
+ assert.equal(unadapted.length,4);
+ assert.equal(models.length,legacy.length+unadapted.length);
+ for(const model of models){
+  const spec=catalog.specs.find(s=>s.modelRef===model.modelRef);
+  const result=resolveEffectiveModel(spec,model,{...options,connection:access.connection});
+  assert.equal(result.eligibleForCall,legacy.includes(model),model.apiModelId);
+  assert.equal(result.selectable,false);
+  assert.equal(result.eligibleForAutoRouting,false);
+  assert.equal(result.blockedReasons.includes('unsupported-adapter'),unadapted.includes(model));
+  assert.ok(!result.blockedReasons.includes('retired-model'));
+ }
 });
 test('implemented Responses format handles explicit override and mandatory Responses-only without accepting arbitrary adapters',()=>{
  const direct={...model,request:{apiFormatOverride:'openai-responses'}};assert.equal(resolveEffectiveModel(spec,direct,options).eligibleForCall,true);

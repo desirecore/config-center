@@ -2,12 +2,16 @@
 
 [总索引](../../README.md) · [官网证据与边界](SOURCES.md) · [数据闭环核查](AUDIT.md)
 
-本目录包含 1 个单模型文件、1 个单接入面文件。核验日期与状态来自迁移前记录。
+本目录包含 2 个单模型文件、2 个单接入面文件。旧入口与夸娥云分开登记。
 
 ## 接入面
+
+- [夸娥云 Coding Plan](access/coding-plans--moorethread-kuae-coding.md)
 
 - [compute/coding-plans/moorethread-coding.json](access/coding-plans--moorethread-coding.md)
 
 ## 模型
+
+- [`GLM-4.7`](models/glm-4.7.md)
 
 - [`mt-coder`](models/mt-coder.md)

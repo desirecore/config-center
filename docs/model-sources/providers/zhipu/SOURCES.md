@@ -187,6 +187,50 @@
 
 [官方原文](https://docs.bigmodel.cn/cn/guide/models/text/glm-5-turbo.md)（`fetched`）。GLM-5-TURBO 的原厂型号说明、输入模态和窗口。未将型号页上限视为套餐限额。
 
+## 2026-12-26 目录与源码复核（批次 152）
+
+ZCode 的普通 API、国际套餐和 Start Plan 模板分别核查。内置选择与账号的实际许可分开记录。
+
+### v152-glm-builtin
+
+[官方来源](https://github.com/zai-org/ZCode/blob/82a618d43999f50b22115cfba5d602ec2c6b9e8b/config/provider/zcode-builtin.json)（`fetched`）。ZCode 官方配置 revision 53。按同一端点和认证模板核查 Z.AI Coding Plan 的内置模型目录及旧选项开关。
+
+### v152-glm-evidence
+
+[官方来源](https://github.com/zai-org/ZCode/blob/82a618d43999f50b22115cfba5d602ec2c6b9e8b/docs/working-memory/provider-refactor/research/builtin-provider-model-evidence-2026-08.md)（`fetched`）。ZCode 2026-08 的历史套餐配置和模型能力边界，不作为当前可用性证明。
+
+### v152-glm-faq
+
+[官方来源](https://docs.z.ai/devpack/faq.md)（`fetched`）。国际 GLM Coding Plan FAQ 给出所有订阅均支持的模型，未说明其他旧 ID 的存量权益。
+
+### v152-glm-feedback
+
+[官方来源](https://docs.bigmodel.cn/cn/guide/models/text/glm-4.7.md)（`fetched`）。GLM-4.7 和 FlashX 型号说明，不授权派生的独立别名。
+
+### v152-glm-mode
+
+[官方来源](https://docs.bigmodel.cn/cn/guide/capabilities/thinking-mode.md)（`fetched`）。智谱思考模式文档。GLM-4.7 支持默认思考和按轮控制，未单独证明带 thinking 后缀的调用名。
+
+### v152-glm-official
+
+[官方来源](https://github.com/zai-org/ZCode/blob/82a618d43999f50b22115cfba5d602ec2c6b9e8b/packages/shared/src/official-glm-model-id.ts)（`fetched`）。ZCode 官方型号规范表，按完整名称匹配，不能把模型思考模式当作独立型号。
+
+### v152-glm-presets
+
+[官方来源](https://github.com/zai-org/ZCode/blob/82a618d43999f50b22115cfba5d602ec2c6b9e8b/docs/model-provider-presets.md)（`fetched`）。ZCode 的供应商配置说明包含旧静态名单，并说明手动添加不改变服务端权益。
+
+### v152-z-anthropic
+
+[官方来源](https://api.z.ai/api/anthropic/v1/models)（`unreadable`）。国际 Anthropic 兼容端点返回 HTTP 200，但业务响应 success=false、code=1001，未获授权。
+
+### v152-z-api-list
+
+[官方来源](https://open.bigmodel.cn/api/paas/v4/models)（`unreadable`）。国内模型目录请求返回 HTTP 401，未取得可用名称清单。
+
+### v152-z-plan-list
+
+[官方来源](https://api.z.ai/api/coding/paas/v4/models)（`unreadable`）。国际 Coding Plan 的兼容目录查询返回 HTTP 401，未取得账号可选模型。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -533,6 +577,106 @@
       "checkedAt": "2026-12-26",
       "retrieval": "fetched",
       "contentSha256": "8a283efa4a7873c58bd4cd52a513b1b3a887fa84433a6390d1f719edaaa0d2b0"
+    },
+    {
+      "id": "v152-glm-builtin",
+      "url": "https://github.com/zai-org/ZCode/blob/82a618d43999f50b22115cfba5d602ec2c6b9e8b/config/provider/zcode-builtin.json",
+      "resolvedUrl": "https://github.com/zai-org/ZCode/blob/82a618d43999f50b22115cfba5d602ec2c6b9e8b/config/provider/zcode-builtin.json",
+      "kind": "official-repository",
+      "scope": "ZCode 官方配置 revision 53。按同一端点和认证模板核查 Z.AI Coding Plan 的内置模型目录及旧选项开关。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "a62f7b29069bf9911eff5c326ccbe603c1679f0be9358cb5cf9ad7cc8448326b"
+    },
+    {
+      "id": "v152-glm-evidence",
+      "url": "https://github.com/zai-org/ZCode/blob/82a618d43999f50b22115cfba5d602ec2c6b9e8b/docs/working-memory/provider-refactor/research/builtin-provider-model-evidence-2026-08.md",
+      "resolvedUrl": "https://github.com/zai-org/ZCode/blob/82a618d43999f50b22115cfba5d602ec2c6b9e8b/docs/working-memory/provider-refactor/research/builtin-provider-model-evidence-2026-08.md",
+      "kind": "official-repository",
+      "scope": "ZCode 2026-08 的历史套餐配置和模型能力边界，不作为当前可用性证明。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "94fe297b2e12d9cca3c141967737f38345d7121be026c0c869ff5aa7589e1240"
+    },
+    {
+      "id": "v152-glm-faq",
+      "url": "https://docs.z.ai/devpack/faq.md",
+      "resolvedUrl": "https://docs.z.ai/devpack/faq.md",
+      "kind": "official-doc",
+      "scope": "国际 GLM Coding Plan FAQ 给出所有订阅均支持的模型，未说明其他旧 ID 的存量权益。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "5f0ad34cc3ba47c493be31b4dc1c7e7fd851162ea90825e3d0d10ad823aa2570"
+    },
+    {
+      "id": "v152-glm-feedback",
+      "url": "https://docs.bigmodel.cn/cn/guide/models/text/glm-4.7.md",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/models/text/glm-4.7.md",
+      "kind": "official-doc",
+      "scope": "GLM-4.7 和 FlashX 型号说明，不授权派生的独立别名。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "8a7fdf93263f176e9eb0569571772f5c6931abb5afbb4e9a620b9bb5c4c17aae"
+    },
+    {
+      "id": "v152-glm-mode",
+      "url": "https://docs.bigmodel.cn/cn/guide/capabilities/thinking-mode.md",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/capabilities/thinking-mode.md",
+      "kind": "official-doc",
+      "scope": "智谱思考模式文档。GLM-4.7 支持默认思考和按轮控制，未单独证明带 thinking 后缀的调用名。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "755a8b2e7ee1ca397062a01ed48063835adcde756a675d1429ac7fc099d09117"
+    },
+    {
+      "id": "v152-glm-official",
+      "url": "https://github.com/zai-org/ZCode/blob/82a618d43999f50b22115cfba5d602ec2c6b9e8b/packages/shared/src/official-glm-model-id.ts",
+      "resolvedUrl": "https://github.com/zai-org/ZCode/blob/82a618d43999f50b22115cfba5d602ec2c6b9e8b/packages/shared/src/official-glm-model-id.ts",
+      "kind": "official-repository",
+      "scope": "ZCode 官方型号规范表，按完整名称匹配，不能把模型思考模式当作独立型号。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "1cd1c586336a919fc953dd03ffe65cd90b34723003cb147b3e45748811f4bdd0"
+    },
+    {
+      "id": "v152-glm-presets",
+      "url": "https://github.com/zai-org/ZCode/blob/82a618d43999f50b22115cfba5d602ec2c6b9e8b/docs/model-provider-presets.md",
+      "resolvedUrl": "https://github.com/zai-org/ZCode/blob/82a618d43999f50b22115cfba5d602ec2c6b9e8b/docs/model-provider-presets.md",
+      "kind": "official-repository",
+      "scope": "ZCode 的供应商配置说明包含旧静态名单，并说明手动添加不改变服务端权益。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "eab851abfe158a73de47a1b46f90a1bd1ddbe0060ed7ad3cb543bd9ea88b8b98"
+    },
+    {
+      "id": "v152-z-anthropic",
+      "url": "https://api.z.ai/api/anthropic/v1/models",
+      "resolvedUrl": "https://api.z.ai/api/anthropic/v1/models",
+      "kind": "official-api",
+      "scope": "国际 Anthropic 兼容端点返回 HTTP 200，但业务响应 success=false、code=1001，未获授权。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "unreadable",
+      "contentSha256": null
+    },
+    {
+      "id": "v152-z-api-list",
+      "url": "https://open.bigmodel.cn/api/paas/v4/models",
+      "resolvedUrl": "https://open.bigmodel.cn/api/paas/v4/models",
+      "kind": "official-api",
+      "scope": "国内模型目录请求返回 HTTP 401，未取得可用名称清单。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "unreadable",
+      "contentSha256": null
+    },
+    {
+      "id": "v152-z-plan-list",
+      "url": "https://api.z.ai/api/coding/paas/v4/models",
+      "resolvedUrl": "https://api.z.ai/api/coding/paas/v4/models",
+      "kind": "official-api",
+      "scope": "国际 Coding Plan 的兼容目录查询返回 HTTP 401，未取得账号可选模型。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "unreadable",
+      "contentSha256": null
     }
   ]
 }

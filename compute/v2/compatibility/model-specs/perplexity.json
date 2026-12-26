@@ -11,8 +11,6 @@
       },
       "id": "sonar-pro",
       "spec": {
-        "contextWindow": 200000,
-        "maxOutputTokens": 8192,
         "capabilities": [
           "chat",
           "web_search",
@@ -22,7 +20,7 @@
         "serviceType": [
           "chat"
         ],
-        "description": "Perplexity 旗舰搜索增强模型，内置实时联网搜索和引用，200K 上下文"
+        "description": "Sonar Pro 兼容标识，具体窗口与输出上限取决于接入端。"
       }
     },
     {
@@ -38,8 +36,6 @@
       },
       "id": "sonar-reasoning-pro",
       "spec": {
-        "contextWindow": 128000,
-        "maxOutputTokens": 8192,
         "capabilities": [
           "chat",
           "web_search",
@@ -49,9 +45,8 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": null,
         "supportsReasoning": true,
-        "description": "Perplexity 深度推理模型，内置联网搜索和深度思考"
+        "description": "Sonar Reasoning Pro 兼容标识，具体窗口与输出上限取决于接入端。"
       }
     },
     {
@@ -67,8 +62,6 @@
       },
       "id": "sonar",
       "spec": {
-        "contextWindow": 128000,
-        "maxOutputTokens": 4096,
         "capabilities": [
           "chat",
           "web_search",
@@ -78,7 +71,7 @@
         "serviceType": [
           "chat"
         ],
-        "description": "Perplexity 轻量搜索模型，低成本联网搜索"
+        "description": "Sonar 兼容标识，具体窗口与输出上限取决于接入端。"
       }
     }
   ]

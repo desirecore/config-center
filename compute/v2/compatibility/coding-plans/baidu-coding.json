@@ -49,7 +49,11 @@
         "code",
         "tool_use"
       ],
-      "source": "preset"
+      "source": "preset",
+      "extra": {
+        "deprecated": true,
+        "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
+      }
     },
     {
       "modelName": "deepseek-v4-flash",
@@ -64,7 +68,11 @@
         "code",
         "fast"
       ],
-      "source": "preset"
+      "source": "preset",
+      "extra": {
+        "deprecated": true,
+        "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
+      }
     },
     {
       "modelName": "ernie-4.5-turbo-20260402",
@@ -78,7 +86,11 @@
         "code",
         "fast"
       ],
-      "source": "preset"
+      "source": "preset",
+      "extra": {
+        "deprecated": true,
+        "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
+      }
     },
     {
       "modelName": "glm-5",
@@ -94,7 +106,11 @@
         "agent",
         "tool_use"
       ],
-      "source": "preset"
+      "source": "preset",
+      "extra": {
+        "deprecated": true,
+        "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
+      }
     },
     {
       "modelName": "glm-5.1",
@@ -126,7 +142,11 @@
         "long_context",
         "tool_use"
       ],
-      "source": "preset"
+      "source": "preset",
+      "extra": {
+        "deprecated": true,
+        "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
+      }
     },
     {
       "modelName": "kimi-k2.6",
@@ -142,7 +162,11 @@
         "agent",
         "long_context"
       ],
-      "source": "preset"
+      "source": "preset",
+      "extra": {
+        "deprecated": true,
+        "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
+      }
     },
     {
       "modelName": "minimax-m2.5",
@@ -157,7 +181,11 @@
         "code",
         "tool_use"
       ],
-      "source": "preset"
+      "source": "preset",
+      "extra": {
+        "deprecated": true,
+        "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
+      }
     },
     {
       "modelName": "minimax-m2.7",
@@ -172,7 +200,11 @@
         "code",
         "agent"
       ],
-      "source": "preset"
+      "source": "preset",
+      "extra": {
+        "deprecated": true,
+        "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
+      }
     }
   ]
 }

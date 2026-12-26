@@ -5,7 +5,13 @@
 - 精确模型 ID：`glm-4.7`。
 - 原始记录于 2026-10-03 迁移。此次补证范围见下文，尚未实测账号。
 
-## 2026-12-26 字段复核
+## 2026-12-26 目录与源码复核（批次 152）
+
+**旧 Coding Plan** Qwen Code 旧预设曾登记 202752 的客户端窗口。北京套餐两次完整目录均仅返回六款，与当前套餐表完全一致。仅撤下此接入并登记 tombstone，不推断其他渠道停服。 [v152-ali-c-list](../SOURCES.md#v152-ali-c-list)、[v152-ali-coding-plan](../SOURCES.md#v152-ali-coding-plan)、[v152-ali-preset](../SOURCES.md#v152-ali-preset)
+
+**Token Plan** 个人与团队版清单、更新记录和 FAQ 均未给出该 ID 的窗口与输出。目录查询返回 401。保留 Token Plan 兼容入口，标明权限和预算待核，不套用旧 Coding Plan 的窗口。 [v152-ali-token-plan-product-updates](../SOURCES.md#v152-ali-token-plan-product-updates)、[v152-ali-token-plan-faq](../SOURCES.md#v152-ali-token-plan-faq)、[v152-ali-token-plan-personal-overview](../SOURCES.md#v152-ali-token-plan-personal-overview)、[v152-ali-token-plan-team-overview](../SOURCES.md#v152-ali-token-plan-team-overview)、[v152-ali-p-list](../SOURCES.md#v152-ali-p-list)
+
+## 2026-12-26 首轮核查（批次 151）
 
 **旧 Coding Plan** 旧 Coding Plan 当前套餐表与上下文 FAQ 都不列该型号。按量 API 的退役表未明确覆盖此套餐，窗口和输出保持未核。 [ali-coding-plan-review-20261226](../SOURCES.md#ali-coding-plan-review-20261226)、[ali-coding-plan-faq-review-20261226](../SOURCES.md#ali-coding-plan-faq-review-20261226)、[ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226)
 
@@ -13,20 +19,20 @@
 
 ## 适用接入面
 
-- [compute/coding-plans/dashscope-coding.json](../access/coding-plans--dashscope-coding.md)
+- 历史接入 [compute/coding-plans/dashscope-coding.json](../access/coding-plans--dashscope-coding.md)
 - [compute/coding-plans/dashscope-token-plan.json](../access/coding-plans--dashscope-token-plan.md)
 
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
-### compute/coding-plans/dashscope-coding.json
+### 历史接入 compute/coding-plans/dashscope-coding.json
 
 [查看配置](../../../../../compute/coding-plans/dashscope-coding.json) · [接入面说明](../access/coding-plans--dashscope-coding.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+撤下前配置详情（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/coding-plans/dashscope-coding.json","id":"glm-4.7"} -->
+<!-- historical-source-details: {"config":"compute/coding-plans/dashscope-coding.json","id":"glm-4.7"} -->
 ```json
 {
   "contextWindow": 202752,
@@ -42,9 +48,9 @@
   ]
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/coding-plans/dashscope-coding.json -->
+<!-- historical-source-config: compute/coding-plans/dashscope-coding.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -71,7 +77,8 @@
     "reasoning",
     "code",
     "tool_use"
-  ]
+  ],
+  "description": "GLM-4.7，百炼 Token Plan 兼容预设，当前权限与限额需按账号确认"
 }
 ```
 <!-- source-details:end -->
@@ -80,7 +87,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-4.7` | 200000 / 131072 | 套餐：未声明 / 未声明 | `modelName`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-token-plan-personal-overview-review-20261226](../SOURCES.md#ali-token-plan-personal-overview-review-20261226)、[ali-token-plan-team-overview-review-20261226](../SOURCES.md#ali-token-plan-team-overview-review-20261226)、[ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226) | partial | `edb6d1644b051d34288744e827e6cfce1fa61fa49f23844a64e8cd6decc41e23` |
+| `glm-4.7` | 200000 / 131072 | 套餐：未声明 / 未声明 | `modelName`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-token-plan-personal-overview-review-20261226](../SOURCES.md#ali-token-plan-personal-overview-review-20261226)、[ali-token-plan-team-overview-review-20261226](../SOURCES.md#ali-token-plan-team-overview-review-20261226)、[ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226)、[v152-ali-token-plan-product-updates](../SOURCES.md#v152-ali-token-plan-product-updates)、[v152-ali-token-plan-faq](../SOURCES.md#v152-ali-token-plan-faq)、[v152-ali-token-plan-personal-overview](../SOURCES.md#v152-ali-token-plan-personal-overview)、[v152-ali-token-plan-team-overview](../SOURCES.md#v152-ali-token-plan-team-overview)、[v152-ali-p-list](../SOURCES.md#v152-ali-p-list) | partial | `9ae6d22fec26502bf82bbc67c721890ba3114f7b76f3772ac6093c74c35b3372` |
 
 ## 下次更新核查
 

@@ -226,6 +226,14 @@ baidu/ernie-5.5-flash-preview:free 本次未在 Models 目录列出。对应的 
 
 tencent/hy4-preview 本次未在 Models 目录列出。对应的 Endpoints API 返回 HTTP 404，仅用于移除该平台预设。
 
+## 2026-12-26 目录与源码复核（批次 152）
+
+以下端点仅对应 Qwen3.8 Max Prime 的平台合同，不用于其他同名入口。
+
+### v152-openr-prime
+
+[官方来源](https://openrouter.ai/api/v1/models/qwen/qwen3.8-max-prime/endpoints)（`fetched`）。OpenRouter 唯一公开的 Alibaba 托管端点，核对完整 slug、推理能力、窗口、独立输入输出和工具选择规则。不得外推到百炼直连。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -550,6 +558,16 @@ tencent/hy4-preview 本次未在 Models 目录列出。对应的 Endpoints API �
       "retrieval": "unreadable",
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://openrouter.ai/api/v1/models/tencent/hy4-preview/endpoints"
+    },
+    {
+      "id": "v152-openr-prime",
+      "url": "https://openrouter.ai/api/v1/models/qwen/qwen3.8-max-prime/endpoints",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/qwen/qwen3.8-max-prime/endpoints",
+      "kind": "official-api",
+      "scope": "OpenRouter 唯一公开的 Alibaba 托管端点，核对完整 slug、推理能力、窗口、独立输入输出和工具选择规则。不得外推到百炼直连。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "47c1019faa2f18bfe1146b35a3d29f7c41034fb0de30bfb0a3f85a0590aca32b"
     }
   ]
 }

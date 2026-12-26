@@ -21,6 +21,10 @@
 
 **共享规格**　文生图接口列出精确 ID，提示词最多 1500 字符。Live 版支持画风控制。不把按量价格写入原厂规格。 [mm-t2i-v151](../SOURCES.md#mm-t2i-v151) [mm-i2i-v151](../SOURCES.md#mm-i2i-v151) [mm-list-v151](../SOURCES.md#mm-list-v151)
 
+## 2026-12-26 批次 152 复核
+
+**套餐**　CLI 将该 ID 发送至旧 image_generation 接口。原厂接口限定提示词最多 1500 字符，画风选项仅适用于 Live。旧套餐提示按接口区分，不能推断具体账号授权。 [cli-img-v152](../SOURCES.md#cli-img-v152) [mm-img-v152](../SOURCES.md#mm-img-v152) [mm-errors-v152](../SOURCES.md#mm-errors-v152) [mm-legacy-v152](../SOURCES.md#mm-legacy-v152) [mm-sub-v152](../SOURCES.md#mm-sub-v152) [mm-public-models-v152](../SOURCES.md#mm-public-models-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -91,13 +95,16 @@
   "serviceType": [
     "image_gen"
   ],
-  "description": "image-01-live，存量订阅的可用性和额度以账号权益为准。",
+  "description": "image-01-live，提示词最多 1500 字符。存量套餐授权另核。",
   "capabilities": [
     "image_generation",
     "style_control",
     "subject_reference"
   ],
-  "source": "preset"
+  "source": "preset",
+  "extra": {
+    "maxPromptLength": 1500
+  }
 }
 ```
 <!-- source-details:end -->
@@ -106,7 +113,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `image-01-live` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[minimax-models](../SOURCES.md#minimax-models) | [minimax-models](../SOURCES.md#minimax-models)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151)、[mm-faq-v151](../SOURCES.md#mm-faq-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151) | partial | `54064d97f3cdb7830fd12110a048857dcd9613b28df96dfaf1b2c8c001f71576` |
+| `image-01-live` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[mm-img-v152](../SOURCES.md#mm-img-v152)、`extra.maxPromptLength`→[mm-img-v152](../SOURCES.md#mm-img-v152) | [minimax-models](../SOURCES.md#minimax-models)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151)、[mm-faq-v151](../SOURCES.md#mm-faq-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151)、[cli-img-v152](../SOURCES.md#cli-img-v152)、[mm-img-v152](../SOURCES.md#mm-img-v152)、[mm-errors-v152](../SOURCES.md#mm-errors-v152)、[mm-legacy-v152](../SOURCES.md#mm-legacy-v152)、[mm-sub-v152](../SOURCES.md#mm-sub-v152)、[mm-public-models-v152](../SOURCES.md#mm-public-models-v152) | partial | `d1dac00559e3f7a9d1d92a97dd0a3a34aaf798b32930a8469b6971401014560a` |
 
 ### compute/model-specs/minimax.json
 

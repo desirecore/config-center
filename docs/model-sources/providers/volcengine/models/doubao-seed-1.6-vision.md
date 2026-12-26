@@ -20,6 +20,12 @@
 
 **共享规格**  方舟下线表列出 1-6-vision-250815。未证实该短名固定映射到公告快照，不能据替换型号回填共享窗口与输出。 [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)
 
+## 2026-12-26 批次 152 复核
+
+**北京按量 API**  对象存储 SDK 测试使用相同短名，方舟历史文档列出 250815。不能跨产品确认映射。更新已知日期版本的停服提示，保留兼容短名，未确认当前重定向与计费。 [ark-sdk-vision-v152](../SOURCES.md#ark-sdk-vision-v152)、[ark-launch25-v152](../SOURCES.md#ark-launch25-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-api-models-v152](../SOURCES.md#ark-api-models-v152)
+
+**共享规格**  对象存储 SDK 测试使用相同短名，方舟历史文档列出 250815。不能跨产品确认映射。仅用作本地历史名称，旧参数未获版本级证明。 [ark-sdk-vision-v152](../SOURCES.md#ark-sdk-vision-v152)、[ark-launch25-v152](../SOURCES.md#ark-launch25-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-api-models-v152](../SOURCES.md#ark-api-models-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -33,11 +39,12 @@
 <!-- source-details: {"config":"compute/providers/volcengine.json","id":"doubao-seed-1.6-vision"} -->
 ```json
 {
-  "contextWindow": 256000,
-  "maxOutputTokens": 32000,
   "serviceType": [
     "vision"
   ],
+  "description": "火山引擎豆包1.6视觉模型，256K上下文，支持视频理解",
+  "contextWindow": 256000,
+  "maxOutputTokens": 32000,
   "capabilities": [
     "chat",
     "vision",
@@ -45,10 +52,15 @@
     "gui_agent",
     "long_context"
   ],
+  "inputPrice": 0.8,
+  "outputPrice": 8,
   "defaultTemperature": 1,
   "defaultTopP": 0.7,
-  "inputPrice": 0.8,
-  "outputPrice": 8
+  "extra": {
+    "deprecated": true,
+    "deprecationNotice": "方舟对应日期版本 250815 已停止服务，原短名仅供兼容。请手动选择当前可用模型。",
+    "replacedBy": "doubao-seed-2.1-turbo"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -57,7 +69,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-1.6-vision` | 256000 / 32000 | CNY：0.8 / 8 | 待核实 | [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `b5b2ec2be7a4328941fc7e953226aedff548cc43f866d5828fb8e9bfb4f1640c` |
+| `doubao-seed-1.6-vision` | 256000 / 32000 | CNY：0.8 / 8 | 待核实 | [ark-sdk-vision-v152](../SOURCES.md#ark-sdk-vision-v152)、[ark-launch25-v152](../SOURCES.md#ark-launch25-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-api-models-v152](../SOURCES.md#ark-api-models-v152)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `6b349e696783946032a61a05cd9a72a5fd0be07c22709b17c77113436053d667` |
 
 ### compute/model-specs/volcengine.json
 
@@ -89,7 +101,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-1.6-vision` | 256000 / 32000 | 非计价主数据 | 待核实 | [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `054ec057c328f16fdd6789c4cf9646cae56814281312a325687fadfb2802ea47` |
+| `doubao-seed-1.6-vision` | 256000 / 32000 | 非计价主数据 | 待核实 | [ark-sdk-vision-v152](../SOURCES.md#ark-sdk-vision-v152)、[ark-launch25-v152](../SOURCES.md#ark-launch25-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-api-models-v152](../SOURCES.md#ark-api-models-v152)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `054ec057c328f16fdd6789c4cf9646cae56814281312a325687fadfb2802ea47` |
 
 ## 下次更新核查
 

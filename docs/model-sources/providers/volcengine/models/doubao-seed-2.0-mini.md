@@ -21,6 +21,14 @@
 
 **共享规格**  个人套餐确认该短名，按量另有 260428 版本。没有证据证明共享 32000 输出适用于所有版本，不以套餐上限覆盖。 [ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-cp-v151](../SOURCES.md#ark-cp-v151)
 
+## 2026-12-26 批次 152 复核
+
+**共享规格**  明确绑定 doubao-seed-2-0-mini-260428，共享窗口和输出按 256K、128K 更正为 262144、131072。260215 版本单独保留历史身份。 [ark-registry-v152](../SOURCES.md#ark-registry-v152)、[ark-launch26-v152](../SOURCES.md#ark-launch26-v152)、[ark-chat-params-v152](../SOURCES.md#ark-chat-params-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-sdk-mini-v152](../SOURCES.md#ark-sdk-mini-v152)
+
+**北京按量 API**  直连保留菜单短名，实际请求 doubao-seed-2-0-mini-260428。最大输入 224K 单列，常规在线非音频、音频和缓存费用分别记录。 [ark-registry-v152](../SOURCES.md#ark-registry-v152)、[ark-launch26-v152](../SOURCES.md#ark-launch26-v152)、[ark-chat-params-v152](../SOURCES.md#ark-chat-params-v152)、[ark-fees-v152](../SOURCES.md#ark-fees-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)
+
+按量实际版本为 260428。官方按 256K、224K、128K 分列总窗口、最大输入、最大输出，采用方舟 Chat 文档中的二进制 K 口径，分别为 262144、229376、131072。共享规格不填独立输入限制。旧 260215 版独立精确匹配，不将当前限制套给已停止的版本。
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -32,12 +40,13 @@
 <!-- source-details: {"config":"compute/providers/volcengine.json","id":"doubao-seed-2.0-mini"} -->
 ```json
 {
+  "apiModelId": "doubao-seed-2-0-mini-260428",
   "serviceType": [
     "chat"
   ],
-  "description": "火山引擎豆包 Seed 2.0 全模态轻量模型，256K上下文，低延迟高并发，支持全模态理解",
-  "contextWindow": 256000,
-  "maxOutputTokens": 128000,
+  "description": "豆包 Seed 2.0 Mini，按量请求使用 260428 长期支持版，支持文本、图像、音频和视频。",
+  "contextWindow": 262144,
+  "maxOutputTokens": 131072,
   "capabilities": [
     "chat",
     "reasoning",
@@ -71,7 +80,8 @@
         "inputPrice": 0.8,
         "outputPrice": 8
       }
-    ]
+    ],
+    "pricingNotes": "北京方舟常规在线推理，人民币每百万 token。按 ≤32K、>32K 至 128K、>128K 至 256K 区分，音频输入 3/6/12，非音频缓存命中 0.04/0.08/0.16，音频缓存命中 0.6/1.2/2.4。缓存存储每百万 token 每小时 0.017 元。"
   }
 }
 ```
@@ -81,7 +91,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-2.0-mini` | 256000 / 128000 | CNY：0.2 / 2 | `inputPrice`→[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)、`outputPrice`→[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226) | [ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)、[ark-api-list-20261226](../SOURCES.md#ark-api-list-20261226)、[volcengine-models](../SOURCES.md#volcengine-models) | partial | `d23c0d95874871e1df52a7127488107dfbb7e6823434ab4906fe1429ae720e9d` |
+| `doubao-seed-2.0-mini` | 262144 / 131072 | CNY：0.2 / 2 | `inputPrice`→[ark-fees-v152](../SOURCES.md#ark-fees-v152)、`outputPrice`→[ark-fees-v152](../SOURCES.md#ark-fees-v152)、`apiModelId`→[ark-registry-v152](../SOURCES.md#ark-registry-v152)、`contextWindow`→[ark-registry-v152](../SOURCES.md#ark-registry-v152)、`maxOutputTokens`→[ark-registry-v152](../SOURCES.md#ark-registry-v152) | [ark-registry-v152](../SOURCES.md#ark-registry-v152)、[ark-launch26-v152](../SOURCES.md#ark-launch26-v152)、[ark-chat-params-v152](../SOURCES.md#ark-chat-params-v152)、[ark-fees-v152](../SOURCES.md#ark-fees-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)、[ark-api-list-20261226](../SOURCES.md#ark-api-list-20261226)、[volcengine-models](../SOURCES.md#volcengine-models) | partial | `79cded4387d68410e7afaaff6e3bcd255610e4c282e909bc86b1bcfa180a0ce3` |
 
 ### compute/model-specs/volcengine.json
 
@@ -92,24 +102,29 @@
 <!-- source-details: {"config":"compute/model-specs/volcengine.json","id":"doubao-seed-2.0-mini"} -->
 ```json
 {
-  "spec.contextWindow": 256000,
-  "spec.maxOutputTokens": 32000,
-  "spec.serviceType": [
-    "chat"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "reasoning",
-    "code",
-    "multilingual",
-    "long_context",
-    "tool_use",
-    "vision",
-    "audio_understanding",
-    "video_understanding",
-    "fast"
-  ],
-  "spec.defaultTemperature": 1
+  "spec": {
+    "contextWindow": 262144,
+    "maxOutputTokens": 131072,
+    "capabilities": [
+      "chat",
+      "reasoning",
+      "code",
+      "multilingual",
+      "long_context",
+      "tool_use",
+      "vision",
+      "audio_understanding",
+      "video_understanding",
+      "fast"
+    ],
+    "serviceType": [
+      "chat"
+    ],
+    "defaultTemperature": 1,
+    "description": "豆包 Seed 2.0 全模态轻量模型，低延迟高并发，支持全模态理解",
+    "supportsReasoning": true
+  },
+  "match.exact.1": "doubao-seed-2-0-mini-260428"
 }
 ```
 <!-- source-details:end -->
@@ -118,7 +133,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-2.0-mini` | 256000 / 32000 | 非计价主数据 | `id`→[ark-cp-v151](../SOURCES.md#ark-cp-v151) | [ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-cp-v151](../SOURCES.md#ark-cp-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | partial | `ed4e6b530891073e23b5a274d02fea972188c593ff3c951b1ae43d872c05b732` |
+| `doubao-seed-2.0-mini` | 262144 / 131072 | 非计价主数据 | `id`→[ark-cp-v151](../SOURCES.md#ark-cp-v151)、`match.exact.1`→[ark-registry-v152](../SOURCES.md#ark-registry-v152)、`spec.contextWindow`→[ark-registry-v152](../SOURCES.md#ark-registry-v152)、`spec.maxOutputTokens`→[ark-registry-v152](../SOURCES.md#ark-registry-v152)、`spec.supportsReasoning`→[ark-launch26-v152](../SOURCES.md#ark-launch26-v152) | [ark-registry-v152](../SOURCES.md#ark-registry-v152)、[ark-launch26-v152](../SOURCES.md#ark-launch26-v152)、[ark-chat-params-v152](../SOURCES.md#ark-chat-params-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-sdk-mini-v152](../SOURCES.md#ark-sdk-mini-v152)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-cp-v151](../SOURCES.md#ark-cp-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | partial | `f5de0dc569921df991795edb6c1efdba44510f0c56261a2848cf3a38b4167873` |
 
 ### compute/coding-plans/volcengine-coding.json
 

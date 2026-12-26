@@ -19,6 +19,10 @@
 
 **共享规格**　仅图生视频，768P 最长 10 秒、1080P 最长 6 秒。各模式分别遵守官方任务接口限制。 [mm-i2v-v151](../SOURCES.md#mm-i2v-v151) [mm-t2v-v151](../SOURCES.md#mm-t2v-v151)
 
+## 2026-12-26 批次 152 复核
+
+**套餐**　旧版 CLI 权限错误将此型号列在 Max 档。Fast 只接受图生视频。768P 可用 6 或 10 秒，1080P 仅 6 秒。仅确认请求约束，新旧套餐权益和用量需分别核对。 [mm-errors-v152](../SOURCES.md#mm-errors-v152) [cli-vcmd-v152](../SOURCES.md#cli-vcmd-v152) [mm-i2v-v152](../SOURCES.md#mm-i2v-v152) [mm-t2v-v152](../SOURCES.md#mm-t2v-v152) [mm-sub-v152](../SOURCES.md#mm-sub-v152) [mm-legacy-v152](../SOURCES.md#mm-legacy-v152) [mm-public-models-v152](../SOURCES.md#mm-public-models-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -74,13 +78,20 @@
   "serviceType": [
     "video_gen"
   ],
-  "description": "MiniMax-Hailuo-2.3-Fast，存量订阅的可用性和额度以账号权益为准。",
+  "description": "仅图生视频，768P 支持 6 或 10 秒，1080P 仅 6 秒。可用性以套餐为准。",
   "capabilities": [
     "video_generation",
     "image_to_video",
     "fast"
   ],
-  "source": "preset"
+  "source": "preset",
+  "extra": {
+    "maxVideoDuration": 10,
+    "supportedResolutions": [
+      "768p",
+      "1080p"
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -89,7 +100,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-Hailuo-2.3-Fast` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [minimax-models](../SOURCES.md#minimax-models)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151)、[mm-faq-v151](../SOURCES.md#mm-faq-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151) | pending | `e061d25082bcc8b8b0fdd280ca6cee802c9cf61317b0dcc325df364d8f878b70` |
+| `MiniMax-Hailuo-2.3-Fast` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[mm-i2v-v152](../SOURCES.md#mm-i2v-v152)、`extra.maxVideoDuration`→[mm-i2v-v152](../SOURCES.md#mm-i2v-v152)、`extra.supportedResolutions`→[mm-i2v-v152](../SOURCES.md#mm-i2v-v152) | [minimax-models](../SOURCES.md#minimax-models)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151)、[mm-faq-v151](../SOURCES.md#mm-faq-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151)、[mm-errors-v152](../SOURCES.md#mm-errors-v152)、[cli-vcmd-v152](../SOURCES.md#cli-vcmd-v152)、[mm-i2v-v152](../SOURCES.md#mm-i2v-v152)、[mm-t2v-v152](../SOURCES.md#mm-t2v-v152)、[mm-sub-v152](../SOURCES.md#mm-sub-v152)、[mm-legacy-v152](../SOURCES.md#mm-legacy-v152)、[mm-public-models-v152](../SOURCES.md#mm-public-models-v152) | partial | `5c948893e1f50cd0f1f92d5e4312788d6e3837c77526dd6c4a286d8f36e80905` |
 
 ### compute/model-specs/minimax.json
 

@@ -20,6 +20,12 @@
 
 **共享规格**  方舟下线表列出 1-6-flash-250615、250715、250828。未证实该短名固定映射到公告快照，不能据替换型号回填共享窗口与输出。 [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)
 
+## 2026-12-26 批次 152 复核
+
+**北京按量 API**  MineContext 设置页明确区分 1.6 Flash 显示短名和 250828 请求值。更新已知日期版本的停服提示，保留兼容短名，未确认当前重定向与计费。 [ark-sdk-app-v152](../SOURCES.md#ark-sdk-app-v152)、[ark-history25-v152](../SOURCES.md#ark-history25-v152)、[ark-launch25-v152](../SOURCES.md#ark-launch25-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-api-models-v152](../SOURCES.md#ark-api-models-v152)
+
+**共享规格**  MineContext 设置页明确区分 1.6 Flash 显示短名和 250828 请求值。仅用作本地历史名称，旧参数未获版本级证明。 [ark-sdk-app-v152](../SOURCES.md#ark-sdk-app-v152)、[ark-history25-v152](../SOURCES.md#ark-history25-v152)、[ark-launch25-v152](../SOURCES.md#ark-launch25-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-api-models-v152](../SOURCES.md#ark-api-models-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -33,11 +39,12 @@
 <!-- source-details: {"config":"compute/providers/volcengine.json","id":"doubao-seed-1.6-flash"} -->
 ```json
 {
-  "contextWindow": 256000,
-  "maxOutputTokens": 16000,
   "serviceType": [
     "chat"
   ],
+  "description": "火山引擎豆包1.6快速版，成本较前代下降63%",
+  "contextWindow": 256000,
+  "maxOutputTokens": 16000,
   "capabilities": [
     "chat",
     "code",
@@ -45,10 +52,15 @@
     "long_context",
     "vision"
   ],
+  "inputPrice": 0.15,
+  "outputPrice": 1.5,
   "defaultTemperature": 1,
   "defaultTopP": 0.7,
-  "inputPrice": 0.15,
-  "outputPrice": 1.5
+  "extra": {
+    "deprecated": true,
+    "deprecationNotice": "方舟对应日期版本 250615、250715、250828 已停止服务，原短名仅供兼容。请手动选择当前可用模型。",
+    "replacedBy": "doubao-seed-2.1-turbo"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -57,7 +69,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-1.6-flash` | 256000 / 16000 | CNY：0.15 / 1.5 | 待核实 | [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `0149131b7325ed471f4a78e5514ff387f042ce5a48414c7f68558dc946abe43e` |
+| `doubao-seed-1.6-flash` | 256000 / 16000 | CNY：0.15 / 1.5 | 待核实 | [ark-sdk-app-v152](../SOURCES.md#ark-sdk-app-v152)、[ark-history25-v152](../SOURCES.md#ark-history25-v152)、[ark-launch25-v152](../SOURCES.md#ark-launch25-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-api-models-v152](../SOURCES.md#ark-api-models-v152)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `d8aa8280543d0e7698f96e0580dd273589c90c05bf756a22d5e8f8465eee11e7` |
 
 ### compute/model-specs/volcengine.json
 
@@ -89,7 +101,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-1.6-flash` | 256000 / 16000 | 非计价主数据 | 待核实 | [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `741e3d542cb1c65f18dc55e7501f9c01857cfa66ed59c231634baddd8a25c327` |
+| `doubao-seed-1.6-flash` | 256000 / 16000 | 非计价主数据 | `id`→[ark-sdk-app-v152](../SOURCES.md#ark-sdk-app-v152) | [ark-sdk-app-v152](../SOURCES.md#ark-sdk-app-v152)、[ark-history25-v152](../SOURCES.md#ark-history25-v152)、[ark-launch25-v152](../SOURCES.md#ark-launch25-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-api-models-v152](../SOURCES.md#ark-api-models-v152)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | partial | `741e3d542cb1c65f18dc55e7501f9c01857cfa66ed59c231634baddd8a25c327` |
 
 ## 下次更新核查
 

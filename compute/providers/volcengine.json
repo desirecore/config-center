@@ -142,7 +142,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "火山引擎豆包 Seed 2.0 旗舰模型，256K上下文，支持复杂推理、Agent 和多模态理解",
+      "description": "豆包 Seed 2.0 Pro。260215 版本计划于北京时间 2027-01-22 14:00 停服，具体接入点请核实版本。",
       "contextWindow": 256000,
       "maxOutputTokens": 128000,
       "capabilities": [
@@ -180,13 +180,14 @@
     },
     {
       "modelName": "doubao-seed-2.0-lite",
+      "apiModelId": "doubao-seed-2-0-lite-260428",
       "displayName": "豆包 2.0 Lite",
       "serviceType": [
         "chat"
       ],
-      "description": "火山引擎豆包 Seed 2.0 全模态均衡模型，256K上下文，支持视频/图像/音频/文本统一理解",
-      "contextWindow": 256000,
-      "maxOutputTokens": 128000,
+      "description": "豆包 Seed 2.0 Lite，按量请求使用 260428 长期支持版，支持文本、图像、音频和视频。",
+      "contextWindow": 262144,
+      "maxOutputTokens": 131072,
       "capabilities": [
         "chat",
         "reasoning",
@@ -219,18 +220,20 @@
             "inputPrice": 1.8,
             "outputPrice": 10.8
           }
-        ]
+        ],
+        "pricingNotes": "北京方舟常规在线推理，人民币每百万 token。按 ≤32K、>32K 至 128K、>128K 至 256K 区分，音频输入 9/13.5/27，非音频缓存命中 0.12/0.18/0.36，音频缓存命中 1.8/2.7/5.4。缓存存储每百万 token 每小时 0.017 元。"
       }
     },
     {
       "modelName": "doubao-seed-2.0-mini",
+      "apiModelId": "doubao-seed-2-0-mini-260428",
       "displayName": "豆包 2.0 Mini",
       "serviceType": [
         "chat"
       ],
-      "description": "火山引擎豆包 Seed 2.0 全模态轻量模型，256K上下文，低延迟高并发，支持全模态理解",
-      "contextWindow": 256000,
-      "maxOutputTokens": 128000,
+      "description": "豆包 Seed 2.0 Mini，按量请求使用 260428 长期支持版，支持文本、图像、音频和视频。",
+      "contextWindow": 262144,
+      "maxOutputTokens": 131072,
       "capabilities": [
         "chat",
         "reasoning",
@@ -264,7 +267,8 @@
             "inputPrice": 0.8,
             "outputPrice": 8
           }
-        ]
+        ],
+        "pricingNotes": "北京方舟常规在线推理，人民币每百万 token。按 ≤32K、>32K 至 128K、>128K 至 256K 区分，音频输入 3/6/12，非音频缓存命中 0.04/0.08/0.16，音频缓存命中 0.6/1.2/2.4。缓存存储每百万 token 每小时 0.017 元。"
       }
     },
     {
@@ -351,7 +355,7 @@
           }
         ],
         "deprecated": true,
-        "deprecationNotice": "火山方舟 2026-07-06 模型列表中标记为即将下线，建议迁移到 Seed 2.1 或 Seed 2.0 系列。",
+        "deprecationNotice": "方舟对应日期版本 251215、251228 已停止服务，原短名仅供兼容。请手动选择当前可用模型。",
         "replacedBy": "doubao-seed-2.1-turbo"
       }
     },
@@ -397,7 +401,7 @@
           }
         ],
         "deprecated": true,
-        "deprecationNotice": "火山方舟 2026-07-06 模型列表中标记为即将下线，建议迁移到 Seed 2.1 或 Seed 2.0 系列。",
+        "deprecationNotice": "方舟对应日期版本 250615、251015 已停止服务，原短名仅供兼容。请手动选择当前可用模型。",
         "replacedBy": "doubao-seed-2.1-turbo"
       }
     },
@@ -423,7 +427,7 @@
       "defaultTopP": 0.7,
       "extra": {
         "deprecated": true,
-        "deprecationNotice": "火山方舟 2026-07-06 模型列表中标记为即将下线，建议迁移到 Seed 2.1 或 Seed 2.0 系列。",
+        "deprecationNotice": "方舟对应日期版本 250615、250715 已停止服务，原短名仅供兼容。请手动选择当前可用模型。",
         "replacedBy": "doubao-seed-2.1-turbo"
       }
     },
@@ -449,7 +453,7 @@
       "defaultTopP": 0.7,
       "extra": {
         "deprecated": true,
-        "deprecationNotice": "火山方舟 2026-07-06 模型列表中标记为即将下线，建议迁移到 Seed 2.1 或 Seed 2.0 系列。",
+        "deprecationNotice": "方舟对应日期版本 250615、250715、250828 已停止服务，原短名仅供兼容。请手动选择当前可用模型。",
         "replacedBy": "doubao-seed-2.1-turbo"
       }
     },
@@ -490,7 +494,7 @@
           }
         ],
         "deprecated": true,
-        "deprecationNotice": "火山方舟 2026-07-06 模型列表中标记为即将下线，建议迁移到 Seed 2.1 或 Seed 2.0 系列。",
+        "deprecationNotice": "方舟对应日期版本 251015 已停止服务，原短名仅供兼容。请手动选择当前可用模型。",
         "replacedBy": "doubao-seed-2.1-turbo"
       }
     },
@@ -516,7 +520,7 @@
       "defaultTopP": 0.7,
       "extra": {
         "deprecated": true,
-        "deprecationNotice": "火山方舟 2026-07-06 模型列表中标记为即将下线，建议迁移到 Seed 2.1 或 Seed 2.0 系列。",
+        "deprecationNotice": "方舟对应日期版本 250815 已停止服务，原短名仅供兼容。请手动选择当前可用模型。",
         "replacedBy": "doubao-seed-2.1-turbo"
       }
     },
@@ -630,7 +634,9 @@
       ],
       "extra": {
         "maxCloneSamples": 3,
-        "minCloneDuration": 5
+        "minCloneDuration": 5,
+        "deprecated": true,
+        "deprecationNotice": "声音复刻需要专用音色训练接口及音色资源，当前接入未适配。"
       }
     },
     {
@@ -650,7 +656,9 @@
         "supportedModes": [
           "speech-to-speech"
         ],
-        "latencyMs": 200
+        "latencyMs": 200,
+        "deprecated": true,
+        "deprecationNotice": "实时语音对话需要独立的 WebSocket 会话，当前接入未适配。"
       }
     },
     {
@@ -666,7 +674,9 @@
         "low_latency"
       ],
       "extra": {
-        "streamingSupported": true
+        "streamingSupported": true,
+        "deprecated": true,
+        "deprecationNotice": "实时同传需要独立的同传 WebSocket 会话，当前接入未适配。"
       }
     },
     {
@@ -681,7 +691,10 @@
         "multilingual",
         "chinese_optimized"
       ],
-      "extra": {}
+      "extra": {
+        "deprecated": true,
+        "deprecationNotice": "机器翻译需要独立的 TranslateText 签名接口，当前接入未适配。"
+      }
     },
     {
       "modelName": "doubao-seedream-4-0-260415",

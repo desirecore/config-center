@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
-import { modelFingerprint, configFingerprint, sourceUrlError, validateSources } from '../scripts/validate-sources.mjs'
+import { modelFingerprint, configFingerprint, hostedSourceMatches, sourceUrlError, validateSources } from '../scripts/validate-sources.mjs'
 
 function fixture(callback) {
   const root = mkdtempSync(join(tmpdir(), 'model-sources-'))
@@ -146,4 +146,40 @@ test('共享托管域名只允许登记的原厂证据文件，拒绝其他组�
   assert.equal(sourceUrlError('google', 'https://docs.cloud.google.com/gemini/platform/models/model-versions'), null)
   assert.ok(sourceUrlError('google', 'https://docs.cloud.google.com/example'))
   assert.ok(sourceUrlError('stability', 'https://docs.stability.ai.example.com'))
+})
+
+test('公开目录精确限定供应商和路径，官方开源文件必须锁定完整提交', () => {
+  const commit = 'a'.repeat(40)
+  const file = `https://github.com/Tencent/WeKnora/blob/${commit}/README.md`
+  const api = 'https://tokenhub.tencentmaas.com/plan/v3/models'
+  assert.equal(sourceUrlError('tencent', file), null)
+  assert.equal(sourceUrlError('tencent', api), null)
+  assert.equal(sourceUrlError('minimax', file.replace('Tencent/WeKnora', 'MiniMax-AI/cli')), null)
+  for (const url of [
+    file.replace(commit, 'main'), file.replace(commit, 'abcdef0'), file.replace('WeKnora', 'other'),
+    file.replace('github.com', 'github.com.evil.example'), file.replace('https://', 'https://user@'),
+    file.replace('github.com', 'github.com:8443'), file + '?download=1',
+    api + '?limit=5', api + '/hy4', api.replace('/plan/', '/other/'),
+  ]) assert.ok(sourceUrlError('tencent', url), url)
+  assert.ok(sourceUrlError('openai', file))
+  assert.ok(sourceUrlError('openai', api))
+})
+
+test('托管端点只证明同一条托管规格，跳转地址同样受限', () => {
+  for (const [supplier, slug, ids] of [
+    ['openai', 'openai', ['gpt-5.6-sol-pro', 'gpt-5.6-terra-pro', 'gpt-5.6-luna-pro']],
+    ['alibaba', 'qwen', ['qwen3.8-max-prime']],
+  ]) {
+    for (const id of ids) {
+      const url = `https://openrouter.ai/api/v1/models/${slug}/${id}/endpoints`
+      const path = `compute/model-specs/${slug}.json`
+      assert.equal(sourceUrlError(supplier, url), null)
+      assert.ok(sourceUrlError(supplier, url.replace(id, 'unlisted')))
+      assert.ok(sourceUrlError(supplier, url + '?key=example'))
+      assert.ok(hostedSourceMatches(supplier, { url }, path, id))
+      assert.equal(hostedSourceMatches(supplier, { url }, path, 'other'), false)
+      assert.equal(hostedSourceMatches(supplier, { url }, path.replace('model-specs', 'providers'), id), false)
+      assert.equal(hostedSourceMatches(supplier, { url, resolvedUrl: url.replace(id, 'other') }, path, id), false)
+    }
+  }
 })

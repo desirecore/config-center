@@ -5,6 +5,12 @@
 - 精确模型 ID：`gpt-5.6-sol-pro`。
 - 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
 
+## 2026-12-26 批次 152 核查
+
+**共享规格**　OpenRouter 的 openai/gpt-5.6-sol-pro 四路均列 1050000 窗口、922000 独立输入、128000 输出并接受推理参数。原厂以基础 ID 配合 Pro 模式调用，地域和账号政策另核。 [or-56-sol-pro-v152](../SOURCES.md#or-56-sol-pro-v152) [o-56-mode-v152](../SOURCES.md#o-56-mode-v152) [o-56-regions-v152](../SOURCES.md#o-56-regions-v152)
+
+四条路由为 OpenAI Flex、Azure、OpenAI 和 OpenAI Fast。V2 单独保留最大输入，完整托管 ID 仅作精确匹配，不创建原厂接入。原厂 Responses 需使用 `gpt-5.6-sol` 和 `reasoning.mode=pro`。在原厂数据驻留表中，该基础型号列于美国和欧洲的区域处理清单。阿联酋的 GPT-5.6 例外仅列 Luna。该表不保证特定区域支持 Pro，也不证明 OpenRouter 的实际处理地点。
+
 ## 2026-12-26 批次 151 核查
 
 **共享规格**　原厂说明 Pro 是支持型号上的 reasoning.mode，独立 Pro ID 页返回 404。保留精确平台历史标识作为兼容预算，无法把基础型号的窗口、输出、可用性直接认定为该标识的合同。 [o-56pro-v151](../SOURCES.md#o-56pro-v151) [o-56-v151](../SOURCES.md#o-56-v151) [o-gpt-5-6-sol-pro-v151](../SOURCES.md#o-gpt-5-6-sol-pro-v151)
@@ -26,27 +32,32 @@
 <!-- source-details: {"config":"compute/model-specs/openai.json","id":"gpt-5.6-sol-pro"} -->
 ```json
 {
-  "spec.contextWindow": 1050000,
-  "spec.maxOutputTokens": 128000,
-  "spec.serviceType": [
-    "chat"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "reasoning",
-    "code",
-    "vision",
-    "long_context",
-    "tool_use",
-    "agent"
-  ],
-  "spec.supportsReasoning": true,
-  "spec.releasedAt": "2026-07-09",
-  "spec.description": "GPT-5.6 Sol Pro 为历史平台标识，未证实可直接作为原厂模型 ID。保留本仓兼容预算。",
+  "displayName": "GPT-5.6 Sol Pro",
+  "family": "gpt-5.6-sol-pro",
   "match": {
     "exact": [
-      "gpt-5.6-sol-pro"
+      "gpt-5.6-sol-pro",
+      "openai/gpt-5.6-sol-pro"
     ]
+  },
+  "spec": {
+    "contextWindow": 1050000,
+    "maxOutputTokens": 128000,
+    "capabilities": [
+      "chat",
+      "reasoning",
+      "code",
+      "vision",
+      "long_context",
+      "tool_use",
+      "agent"
+    ],
+    "serviceType": [
+      "chat"
+    ],
+    "supportsReasoning": true,
+    "description": "GPT-5.6 Sol Pro 是 OpenRouter 的 Pro 模式托管标识，窗口和输出仅适用于该平台。原厂 Responses 使用基础 ID 配合 reasoning.mode。",
+    "releasedAt": "2026-07-09"
   }
 }
 ```
@@ -56,7 +67,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5.6-sol-pro` | 1050000 / 128000 | 非计价主数据 | 待核实 | [openai-models](../SOURCES.md#openai-models)、[o-56pro-v151](../SOURCES.md#o-56pro-v151)、[o-56-v151](../SOURCES.md#o-56-v151)、[o-gpt-5-6-sol-pro-v151](../SOURCES.md#o-gpt-5-6-sol-pro-v151) | pending | `d1eaf596f97e636d0da73c498e985e4632d45e1f611e861eb63410062d80b62f` |
+| `gpt-5.6-sol-pro` | 1050000 / 128000 | 非计价主数据 | `spec.contextWindow`→[or-56-sol-pro-v152](../SOURCES.md#or-56-sol-pro-v152)、`spec.maxOutputTokens`→[or-56-sol-pro-v152](../SOURCES.md#or-56-sol-pro-v152)、`spec.supportsReasoning`→[or-56-sol-pro-v152](../SOURCES.md#or-56-sol-pro-v152) | [openai-models](../SOURCES.md#openai-models)、[o-56pro-v151](../SOURCES.md#o-56pro-v151)、[o-56-v151](../SOURCES.md#o-56-v151)、[o-gpt-5-6-sol-pro-v151](../SOURCES.md#o-gpt-5-6-sol-pro-v151)、[or-56-sol-pro-v152](../SOURCES.md#or-56-sol-pro-v152)、[o-56-mode-v152](../SOURCES.md#o-56-mode-v152)、[o-56-regions-v152](../SOURCES.md#o-56-regions-v152) | partial | `59ed6b6c1ee0809053fbdd0eea3e1d36d0263a56a9defb7f810645c86c79c8c3` |
 
 ## 下次更新核查
 

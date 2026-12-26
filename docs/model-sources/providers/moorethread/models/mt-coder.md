@@ -13,6 +13,10 @@
 
 **套餐接入**  现行夸娥云套餐使用 coding-plan-endpoint.kuaecloud.net/v1 和 GLM-4.7 示例。未证实 mt-coder 别名与旧地址的去向，保留原有凭据边界。 [mt-plan-v151](../SOURCES.md#mt-plan-v151)、[mt-tools-v151](../SOURCES.md#mt-tools-v151)
 
+## 2026-12-26 批次 152 复核
+
+**套餐**　旧域名 TLS 握手未成功。夸娥云官网另列新网关与 GLM-4.7，未证明 mt-coder 是其别名。单独增加默认关闭的入口，旧账号与凭据不跨域迁移。 [mt-public-models-v152](../SOURCES.md#mt-public-models-v152) [mt-new-public-models-v152](../SOURCES.md#mt-new-public-models-v152) [mt-plan-v152](../SOURCES.md#mt-plan-v152) [mt-guide-v152](../SOURCES.md#mt-guide-v152) [mt-svc-v152](../SOURCES.md#mt-svc-v152) [mt-faq-v152](../SOURCES.md#mt-faq-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -29,10 +33,12 @@
   "serviceType": [
     "chat"
   ],
+  "description": "摩尔线程历史套餐标识。当前夸娥云接入地址和凭据不同，需单独核对。",
   "capabilities": [
     "chat",
     "code"
-  ]
+  ],
+  "source": "preset"
 }
 ```
 <!-- source-details:end -->
@@ -41,7 +47,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mt-coder` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [mt-plan-v151](../SOURCES.md#mt-plan-v151)、[mt-tools-v151](../SOURCES.md#mt-tools-v151)、[moorethread](../SOURCES.md#moorethread) | pending | `62161081d412a0f1212c68ded49b74bbd8ef15277807b7a71cee948a244a0a66` |
+| `mt-coder` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [mt-plan-v151](../SOURCES.md#mt-plan-v151)、[mt-tools-v151](../SOURCES.md#mt-tools-v151)、[moorethread](../SOURCES.md#moorethread)、[mt-public-models-v152](../SOURCES.md#mt-public-models-v152)、[mt-new-public-models-v152](../SOURCES.md#mt-new-public-models-v152)、[mt-plan-v152](../SOURCES.md#mt-plan-v152)、[mt-guide-v152](../SOURCES.md#mt-guide-v152)、[mt-svc-v152](../SOURCES.md#mt-svc-v152)、[mt-faq-v152](../SOURCES.md#mt-faq-v152) | pending | `bce55e33099d3fed71a1cfce6fb86e03d3d1a84159cc5d484e6432e6a0e882ee` |
 
 ## 下次更新核查
 

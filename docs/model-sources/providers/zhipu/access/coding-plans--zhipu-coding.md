@@ -18,6 +18,10 @@
 <!-- source-config: compute/coding-plans/zhipu-coding.json -->
 <!-- source-config-fingerprint: 216545d9735d82aa449095af877d4bb8a714615e74771238553b32765dce2201 -->
 
+## 2026-12-26 目录与源码复核（批次 152）
+
+[ZCode 官方配置](../SOURCES.md#v152-glm-builtin)的 zai-api 模板使用同一 Anthropic 端点和 Coding Plan 凭据，内置 5.4、5.3、5.3 Flash。旧模板、Start Plan 和用户自定义列表都不能证明当前账号权限。没有取得 GLM-4.7 或 GLM-5-Turbo 的正式停服公告，未改入口与默认策略。
+
 ## 关联模型
 
 - [`glm-5.4`](../models/glm-5.4.md)
@@ -39,7 +43,7 @@
 {
   "formatVersion": 1,
   "supplier": "zhipu",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

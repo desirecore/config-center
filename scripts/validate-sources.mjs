@@ -57,14 +57,90 @@ const modelCards = {
   ],
 }
 
+// Only public, credential-free model directories are eligible as API sources.
+// An authentication error is an audit result, never evidence for a model field.
+const publicCatalogs = {
+  openai: ['api.openai.com/v1/models/gpt-4o-realtime'],
+  anthropic: ['api.anthropic.com/v1/models'],
+  mistral: ['api.mistral.ai/v1/models/mistral-large-latest'],
+  perplexity: ['api.perplexity.ai/v1/models'],
+  alibaba: ['coding.dashscope.aliyuncs.com/v1/models', 'dashscope.aliyuncs.com/compatible-mode/v1/models', 'token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/models'],
+  baidu: ['qianfan.baidubce.com/v2/coding/models', 'qianfan.baidubce.com/v2/models'],
+  xiaomi: ['api.xiaomimimo.com/v1/models'],
+  zhipu: ['api.z.ai/api/coding/paas/v4/models', 'api.z.ai/api/anthropic/v1/models', 'open.bigmodel.cn/api/paas/v4/models'],
+  volcengine: ['ark.cn-beijing.volces.com/api/v3/models', 'ark.cn-beijing.volces.com/api/coding/v3/models'],
+  tencent: ['tokenhub.tencentmaas.com/plan/v3/models', 'api.lkeap.cloud.tencent.com/plan/v3/models'],
+  kwai: ['wanqing.streamlakeapi.com/api/gateway/coding/v1/models'],
+  moorethread: ['api.mthreads.com/v1/models', 'coding-plan-endpoint.kuaecloud.net/v1/models'],
+  infini: ['cloud.infini-ai.com/maas/coding/v1/models', 'cloud.infini-ai.com/maas/v1/models'],
+  minimax: ['api.minimaxi.com/v1/models', 'api.minimax.cn/v1/models'],
+}
+const catalogHosts = new Set(Object.values(publicCatalogs).flat().map(path => path.split('/')[0]))
+
+// Use an immutable file in a supplier-owned project, not search results, branches or issues.
+const repositories = {
+  openai: ['openai/codex', 'openai/whisper', 'openai/openai-python'],
+  alibaba: ['QwenLM/qwen-code'],
+  anthropic: ['anthropics/anthropic-sdk-python'],
+  baidu: ['baidubce/qianfan-cli'],
+  xiaomi: ['XiaomiMiMo/MiMo-Code'],
+  zhipu: ['zai-org/ZCode'],
+  desirecore: ['desirecore/docs', 'desirecore/new-api'],
+  mistral: ['mistralai/client-python'],
+  perplexity: ['perplexityai/perplexity-py', 'perplexityai/perplexity-node', 'perplexityai/api-platform-developers'],
+  minimax: ['MiniMax-AI/cli'],
+  tencent: ['Tencent/WeKnora', 'Tencent-Hunyuan/HunyuanVision', 'Tencent/campus-tokenhub', 'TencentCloud/Octop', 'TencentCloud/octop-harness',
+    'TencentCloud/octop-memory', 'TencentCloud/THCLI'],
+  volcengine: ['MineContext', 'OpenViking', 'agentkit-sdk-python', 'ai-app-lab', 'ark-cli', 'ark-runtime-python',
+    'onesdk', 've-tos-golang-sdk', 'veadk-python', 'volc-sdk-python', 'volcengine-nodejs-sdk'].map(repo => 'volcengine/' + repo),
+}
+
+// These are platform-specific legacy specs. A matching slug cannot establish a
+// direct vendor API contract, a different version, or a subscription entitlement.
+const hostedSpecs = {
+  openai: {
+    config: 'compute/model-specs/openai.json',
+    path: /^\/api\/v1\/models\/openai\/(gpt-5\.6-(?:sol|terra|luna)-pro)\/endpoints$/,
+  },
+  alibaba: {
+    config: 'compute/model-specs/qwen.json',
+    path: /^\/api\/v1\/models\/qwen\/(qwen3\.8-max-prime)\/endpoints$/,
+  },
+}
+
+export function hostedSourceMatches(supplier, source, config, id) {
+  const scope = hostedSpecs[supplier]
+  if (!scope) return true
+  for (const url of [source.url, source.resolvedUrl].filter(Boolean)) {
+    let parsed
+    try { parsed = new URL(url) } catch { return false }
+    if (parsed.hostname !== 'openrouter.ai') continue
+    if (config !== scope.config || scope.path.exec(parsed.pathname)?.[1] !== id) return false
+  }
+  return true
+}
+
 export function sourceUrlError(supplier, value) {
   let u
   try { u = new URL(value) } catch { return '不是合法 URL' }
   if (u.protocol !== 'https:' || u.username || u.password) return '必须是无凭据的 HTTPS URL'
+  if (u.port) return '不允许非标准端口'
+  if (catalogHosts.has(u.hostname)) {
+    return publicCatalogs[supplier]?.includes(u.hostname + u.pathname) && !u.search && !u.hash
+      ? null : '模型目录必须匹配官方接入地址且不含查询参数'
+  }
+  if (u.hostname === 'github.com') {
+    if (supplier === 'openai' && u.pathname === '/openai/whisper' && !u.search) return null
+    const file = u.pathname.match(/^\/([^/]+\/[^/]+)\/blob\/[0-9a-f]{40}\/[^/].*$/)
+    return file && repositories[supplier]?.includes(file[1]) && !u.search
+      ? null : '源码须来自已登记的官方仓库并锁定完整提交'
+  }
+  if (hostedSpecs[supplier] && u.hostname === 'openrouter.ai') {
+    return hostedSpecs[supplier].path.test(u.pathname) && !u.search && !u.hash ? null : '仅允许登记的精确托管型号端点'
+  }
   if (!OFFICIAL_HOSTS[supplier]?.includes(u.hostname)) return `未登记为 ${supplier} 的官方域名`
   if (u.hostname === 'huggingface.co' && !modelCards[supplier]?.includes(u.pathname)) return '模型仓库必须匹配已登记的原厂与文件'
   if (u.hostname === 'docs.cloud.google.com' && !u.pathname.startsWith('/gemini/')) return '仅接受 Gemini 平台文档'
-  if (u.hostname === 'github.com' && supplier === 'openai' && !u.pathname.startsWith('/openai/')) return 'GitHub 来源必须属于 openai 官方组织'
   if (/\/(?:article|articles|ask|community)\//i.test(u.pathname)) return '社区/用户文章不能作为官网主证据'
   if ([...u.searchParams.keys()].some((k) => /^(?:api[_-]?key|token|password|secret|access_token)$/i.test(k))) return '来源 URL 不得包含凭据参数'
   return null
@@ -80,7 +156,7 @@ const get = (row, path) => path.split('.').reduce((value, key) => value?.[key], 
 const dateValid = (value) => /^\d{4}-\d{2}-\d{2}$/.test(value ?? '') && !Number.isNaN(Date.parse(value)) && new Date(value).toISOString().slice(0, 10) === value
 const configSupplier = (config) => {
   const name = config.split('/').at(-1).replace(/\.json$/, '')
-  const aliases = { 'openai-codex': 'openai', 'local-whisper': 'openai', 'anthropic-claude': 'anthropic', dashscope: 'alibaba', qwen: 'alibaba', wan: 'alibaba', happyhorse: 'alibaba', 'dashscope-coding': 'alibaba', 'dashscope-token-plan': 'alibaba', 'zhipu-embedding': 'zhipu', 'tencent-token': 'tencent', 'tencent-tokenhub': 'tencent', 'tencent-tokenhub-plan': 'tencent', 'xunfei-x2': 'xunfei', 'moorethread-coding': 'moorethread' }
+  const aliases = { 'openai-codex': 'openai', 'local-whisper': 'openai', 'anthropic-claude': 'anthropic', dashscope: 'alibaba', qwen: 'alibaba', wan: 'alibaba', happyhorse: 'alibaba', 'dashscope-coding': 'alibaba', 'dashscope-token-plan': 'alibaba', 'zhipu-embedding': 'zhipu', 'tencent-token': 'tencent', 'tencent-tokenhub': 'tencent', 'tencent-tokenhub-plan': 'tencent', 'xunfei-x2': 'xunfei', 'moorethread-coding': 'moorethread', 'moorethread-kuae-coding': 'moorethread' }
   return aliases[name] ?? name.replace(/-coding$/, '')
 }
 
@@ -208,6 +284,8 @@ export function validateSources(root = ROOT) {
         if (!sources.has(ref.source) || ref.anchor !== ref.source || ref.target !== (metadata.sourceCatalog ?? '')) errors.push(`${address}: 无效来源引用 ${ref.source}`)
       }
       for (const proof of rec.fieldSources) {
+        const source = sources.get(proof.source)
+        if (source && !hostedSourceMatches(metadata.supplier, source, rec.config, rec.id)) errors.push(`${address}: 托管证据不能跨型号或接入面使用`)
         if (get(current.row, proof.field) === undefined) errors.push(`${address}: 已核字段不存在 ${proof.field}`)
         if (sources.get(proof.source)?.retrieval !== 'fetched') errors.push(`${address}: ${proof.field} 不能以页面壳/读取失败作为证据`)
       }

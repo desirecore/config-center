@@ -5,7 +5,11 @@
 - 精确模型 ID：`qwen3-max-trans`。
 - 原始记录于 2026-10-03 迁移。此次补证范围见下文，尚未实测账号。
 
-## 2026-12-26 字段复核
+## 2026-12-26 目录与源码复核（批次 152）
+
+当前文本目录和两款专用翻译接口均未证明这个完整标识。公开 API 查询需鉴权，暂时只保留历史兼容说明，不继承 MT 的窗口或价格。 [v152-ali-model-list-text-generation](../SOURCES.md#v152-ali-model-list-text-generation)、[v152-ali-qwen-mt-plus](../SOURCES.md#v152-ali-qwen-mt-plus)、[v152-ali-qwen-mt-uni](../SOURCES.md#v152-ali-qwen-mt-uni)、[v152-ali-general](../SOURCES.md#v152-ali-general)
+
+## 2026-12-26 首轮核查（批次 151）
 
 百炼价目表与历史发布清单未找到完整调用名。Qwen-MT 翻译系列和 Qwen3 Max 主线都不能证明这个独立条目。 [ali-newly-released-models-review-20261226](../SOURCES.md#ali-newly-released-models-review-20261226)、[ali-model-pricing-review-20261226](../SOURCES.md#ali-model-pricing-review-20261226)
 
@@ -36,7 +40,8 @@
     "multilingual",
     "chinese_optimized"
   ],
-  "spec.defaultTemperature": 0.65
+  "spec.defaultTemperature": 0.65,
+  "spec.description": "历史翻译兼容名，原厂型号与参数待核"
 }
 ```
 <!-- source-details:end -->
@@ -45,7 +50,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3-max-trans` | 131072 / 8192 | 非计价主数据 | 待核实 | [qwen-models](../SOURCES.md#qwen-models)、[ali-newly-released-models-review-20261226](../SOURCES.md#ali-newly-released-models-review-20261226)、[ali-model-pricing-review-20261226](../SOURCES.md#ali-model-pricing-review-20261226) | pending | `4e7eb4c5a4698bfde2f7ba190688e589e772a8909fbb90e57fabaed1af34f022` |
+| `qwen3-max-trans` | 131072 / 8192 | 非计价主数据 | 待核实 | [qwen-models](../SOURCES.md#qwen-models)、[ali-newly-released-models-review-20261226](../SOURCES.md#ali-newly-released-models-review-20261226)、[ali-model-pricing-review-20261226](../SOURCES.md#ali-model-pricing-review-20261226)、[v152-ali-model-list-text-generation](../SOURCES.md#v152-ali-model-list-text-generation)、[v152-ali-qwen-mt-plus](../SOURCES.md#v152-ali-qwen-mt-plus)、[v152-ali-qwen-mt-uni](../SOURCES.md#v152-ali-qwen-mt-uni)、[v152-ali-general](../SOURCES.md#v152-ali-general) | pending | `7b4d9b44853ba51b09461dce3700f4ace8dd28e19c6a3e4725477fb5a318d185` |
 
 ## 下次更新核查
 

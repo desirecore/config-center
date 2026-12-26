@@ -17,6 +17,9 @@
 
 ## 关联模型
 
+- [`doubao-seed-2-0-lite-260215`](../models/doubao-seed-2-0-lite-260215.md)
+- [`doubao-seed-2-0-mini-260215`](../models/doubao-seed-2-0-mini-260215.md)
+
 - [`doubao-seed-2.2-turbo`](../models/doubao-seed-2.2-turbo.md)
 - [`coze-2.2-turbo`](../models/coze-2.2-turbo.md)
 - [`doubao-seed-2.1-lite`](../models/doubao-seed-2.1-lite.md)

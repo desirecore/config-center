@@ -2,6 +2,12 @@
 
 默认映射属于本仓产品策略，最新型号不自动替换旧默认。所有本地 providerId/modelName 必须实际存在；云端动态目录例外逐项记录。引用校验不代表新模型质量、成本、延迟或协议实测。
 
+## 2026-12-26 批次 152 同传入口
+
+取消新装配置中的 `simultaneous_interpret` 默认映射。[火山同传](../../model-sources/providers/volcengine/models/volc-simultaneous.md)需要独立 WebSocket 会话和真实 CLASI 型号，现有对话适配器无法承载。其他供应商也需要专用会话，不自动替用户切换凭据或供应商。
+
+客户端合并预设时只遍历新映射，已安装客户端的原默认或自选同传映射可能保留。V1 将旧入口标为弃用，显式指定仍可能发出请求，找不到映射时也可能回退至聊天型号。V2 按缺失适配器阻止调用。待确认有效上游 ID、客户端协议和可用账号后再设默认。
+
 ## 2026-12-26 语音合成迁移
 
 [OpenAI 公告](https://developers.openai.com/api/docs/deprecations#upcoming-deprecations)中两款 TTS 将于 2027-01-06 下线，替代型号需 Realtime 协议。现有适配器只接受 `tts-1`、`tts-1-hd` 并请求 `/audio/speech`。为保留逐字朗读能力，本批将默认 `tts` 切换为 [MiniMax Speech 2.8 Turbo](../../model-sources/providers/minimax/models/speech-2.8-turbo.md)。保留原厂在售的两款 OpenAI 语音预设供用户手动选择。
@@ -90,10 +96,6 @@
     "realtime_voice": {
       "modelName": "gpt-realtime-2.1",
       "providerId": "provider-openai-001"
-    },
-    "simultaneous_interpret": {
-      "modelName": "volc-simultaneous",
-      "providerId": "provider-volcengine-001"
     },
     "translation": {
       "modelName": "qwen-mt-plus",

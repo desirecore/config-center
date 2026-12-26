@@ -49,8 +49,8 @@
         "chat"
       ],
       "description": "火山方舟 Coding Plan，豆包 Seed 2.1 Pro，生产级 Coding 与 Agent 模型",
-      "contextWindow": 1048576,
-      "maxOutputTokens": 262144,
+      "contextWindow": 1024000,
+      "maxOutputTokens": 256000,
       "capabilities": [
         "chat",
         "reasoning",
@@ -85,8 +85,8 @@
         "chat"
       ],
       "description": "方舟 Coding Plan 个人版，豆包 Seed 2.2 Turbo，按套餐额度抵扣。",
-      "contextWindow": 1048576,
-      "maxOutputTokens": 262144,
+      "contextWindow": 1024000,
+      "maxOutputTokens": 256000,
       "capabilities": [
         "chat",
         "vision",
@@ -103,8 +103,8 @@
         "chat"
       ],
       "description": "方舟 Coding Plan 个人版，Coze 2.2 Turbo，按套餐额度抵扣。",
-      "contextWindow": 1048576,
-      "maxOutputTokens": 262144,
+      "contextWindow": 1024000,
+      "maxOutputTokens": 256000,
       "capabilities": [
         "chat",
         "vision",
@@ -122,7 +122,7 @@
       ],
       "description": "方舟 Coding Plan 个人版，Kimi K3.2 Flash，按套餐额度抵扣。",
       "contextWindow": 1048576,
-      "maxOutputTokens": 1048576,
+      "maxOutputTokens": 1024000,
       "capabilities": [
         "chat",
         "vision",
@@ -142,8 +142,8 @@
         "chat"
       ],
       "description": "方舟 Coding Plan 个人版，豆包 Seed Evolving，按套餐额度抵扣。",
-      "contextWindow": 1048576,
-      "maxOutputTokens": 262144,
+      "contextWindow": 1024000,
+      "maxOutputTokens": 256000,
       "capabilities": [
         "chat",
         "vision",
@@ -159,8 +159,8 @@
         "chat"
       ],
       "description": "方舟 Coding Plan 个人版，豆包 Seed 2.1 Lite，按套餐额度抵扣。",
-      "contextWindow": 1048576,
-      "maxOutputTokens": 262144,
+      "contextWindow": 1024000,
+      "maxOutputTokens": 256000,
       "capabilities": [
         "chat",
         "vision",
@@ -232,8 +232,8 @@
         "chat"
       ],
       "description": "方舟 Coding Plan 个人版，DeepSeek V4.1 Flash Economy，按套餐额度抵扣。",
-      "contextWindow": 1048576,
-      "maxOutputTokens": 393216,
+      "contextWindow": 1024000,
+      "maxOutputTokens": 384000,
       "capabilities": [
         "chat",
         "vision",
@@ -249,8 +249,8 @@
         "chat"
       ],
       "description": "方舟 Coding Plan 个人版，Kimi K3.1 Pro，按套餐额度抵扣。",
-      "contextWindow": 1048576,
-      "maxOutputTokens": 1048576,
+      "contextWindow": 1024000,
+      "maxOutputTokens": 1024000,
       "capabilities": [
         "chat",
         "vision",

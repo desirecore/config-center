@@ -15,6 +15,12 @@
 
 **TokenHub 套餐**  当前通用个人套餐明确 Auto ID，额度按套餐档位抵扣。实际路由、输入输出限制与工具回放依赖账号。 [teplan-v151](../SOURCES.md#teplan-v151)、[teprice-v151](../SOURCES.md#teprice-v151)
 
+## 2026-12-26 批次 152 复核
+
+**套餐**　旧域名的官方模板给出 Auto 最大输入参考 196608，不能作为总窗口。腾讯云 Octop 对 tc-code-latest 显式处理思考开关。仅核对客户端的推理适配，动态路由没有固定上限。匿名清单返回 401。 [octop-preset-v152](../SOURCES.md#octop-preset-v152) [octop-thinking-v152](../SOURCES.md#octop-thinking-v152) [tx-harness-v152](../SOURCES.md#tx-harness-v152) [thcli-tests-v152](../SOURCES.md#thcli-tests-v152) [th-map-v152](../SOURCES.md#th-map-v152) [tx-legacy-public-models-v152](../SOURCES.md#tx-legacy-public-models-v152)
+
+**套餐**　THCLI 测试确认个人版新域名，但不能把企业版 auto 或旧地址的模板预算用于个人版。腾讯云 Octop 对 tc-code-latest 显式处理思考开关。仅核对客户端的推理适配，动态路由没有固定上限。匿名清单返回 401。 [octop-preset-v152](../SOURCES.md#octop-preset-v152) [octop-thinking-v152](../SOURCES.md#octop-thinking-v152) [tx-harness-v152](../SOURCES.md#tx-harness-v152) [thcli-tests-v152](../SOURCES.md#thcli-tests-v152) [th-map-v152](../SOURCES.md#th-map-v152) [tx-public-models-v152](../SOURCES.md#tx-public-models-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -31,12 +37,14 @@
   "serviceType": [
     "chat"
   ],
+  "description": "腾讯 Token Plan 自动路由模型，后端自动选择最优模型",
   "capabilities": [
     "chat",
     "reasoning",
     "code",
     "tool_use"
-  ]
+  ],
+  "source": "preset"
 }
 ```
 <!-- source-details:end -->
@@ -45,7 +53,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `tc-code-latest` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[old-auto-v151](../SOURCES.md#old-auto-v151) | [old-auto-v151](../SOURCES.md#old-auto-v151)、[teprice-v151](../SOURCES.md#teprice-v151)、[tencent](../SOURCES.md#tencent)、[tencent-token-plan-doc](../SOURCES.md#tencent-token-plan-doc)、[tokenhub-model-list](../SOURCES.md#tokenhub-model-list) | partial | `2d1b66426d85dad1936fac50182749e2858aa17d2d7acbb371ebe16ff6e8ce4f` |
+| `tc-code-latest` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[old-auto-v151](../SOURCES.md#old-auto-v151)、`capabilities.1`→[octop-preset-v152](../SOURCES.md#octop-preset-v152) | [old-auto-v151](../SOURCES.md#old-auto-v151)、[teprice-v151](../SOURCES.md#teprice-v151)、[tencent](../SOURCES.md#tencent)、[tencent-token-plan-doc](../SOURCES.md#tencent-token-plan-doc)、[tokenhub-model-list](../SOURCES.md#tokenhub-model-list)、[octop-preset-v152](../SOURCES.md#octop-preset-v152)、[octop-thinking-v152](../SOURCES.md#octop-thinking-v152)、[tx-harness-v152](../SOURCES.md#tx-harness-v152)、[thcli-tests-v152](../SOURCES.md#thcli-tests-v152)、[th-map-v152](../SOURCES.md#th-map-v152)、[tx-legacy-public-models-v152](../SOURCES.md#tx-legacy-public-models-v152) | partial | `2d1b66426d85dad1936fac50182749e2858aa17d2d7acbb371ebe16ff6e8ce4f` |
 
 - 2026-10-05 工具调用核对：`capabilities` 增加 `tool_use`。Token Plan 文档把 tc-code-latest 列为 Auto 智能路由的 Model ID，套餐适配 Claude Code、OpenCode 等编程工具；TokenHub 模型列表里套餐当前可用型号的能力支持均含 Function Calling。别名本身没有单独的能力表，依据是套餐文档。依据：[tencent-token-plan-doc](../SOURCES.md#tencent-token-plan-doc)、[tokenhub-model-list](../SOURCES.md#tokenhub-model-list)。本次只核对工具调用一项，其余标签仍是本仓产品标签，核验状态不变。
 
@@ -79,7 +87,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `tc-code-latest` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[teplan-v151](../SOURCES.md#teplan-v151) | [teplan-v151](../SOURCES.md#teplan-v151)、[teprice-v151](../SOURCES.md#teprice-v151)、[tx-plan-20261226](../SOURCES.md#tx-plan-20261226) | partial | `1edcba4d69a5258fac6e75870776783aec87a7f66922119b555dde5587b47797` |
+| `tc-code-latest` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[teplan-v151](../SOURCES.md#teplan-v151)、`capabilities.1`→[octop-preset-v152](../SOURCES.md#octop-preset-v152) | [teplan-v151](../SOURCES.md#teplan-v151)、[teprice-v151](../SOURCES.md#teprice-v151)、[tx-plan-20261226](../SOURCES.md#tx-plan-20261226)、[octop-preset-v152](../SOURCES.md#octop-preset-v152)、[octop-thinking-v152](../SOURCES.md#octop-thinking-v152)、[tx-harness-v152](../SOURCES.md#tx-harness-v152)、[thcli-tests-v152](../SOURCES.md#thcli-tests-v152)、[th-map-v152](../SOURCES.md#th-map-v152)、[tx-public-models-v152](../SOURCES.md#tx-public-models-v152) | partial | `1edcba4d69a5258fac6e75870776783aec87a7f66922119b555dde5587b47797` |
 
 ## 下次更新核查
 

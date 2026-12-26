@@ -20,6 +20,10 @@
 
 **套餐**　M Plan 公布语音权益，但没有把这个旧 ID 的逐日配额与当前档位逐项对应。旧 Token Plan 的自动续费权益保留，撤去未证实的固定额度或等级承诺，账号权限待核。 [mm-sub-v151](../SOURCES.md#mm-sub-v151) [mm-legacy-v151](../SOURCES.md#mm-legacy-v151) [mm-faq-v151](../SOURCES.md#mm-faq-v151) [mm-speech-v151](../SOURCES.md#mm-speech-v151)
 
+## 2026-12-26 批次 152 复核
+
+**套餐**　官方 CLI 对旧语音套餐列出 Plus 档提示。若账号可用，T2A 的该型号请求必须少于 10000 字符，预设上限 9999。格式取本客户端可处理的子集。未推断当前订阅是否有权限或可用次数。 [mm-speech-v152](../SOURCES.md#mm-speech-v152) [mm-errors-v152](../SOURCES.md#mm-errors-v152) [cli-scmd-v152](../SOURCES.md#cli-scmd-v152) [mm-legacy-v152](../SOURCES.md#mm-legacy-v152) [mm-sub-v152](../SOURCES.md#mm-sub-v152) [mm-public-models-v152](../SOURCES.md#mm-public-models-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -77,14 +81,23 @@
   "serviceType": [
     "tts"
   ],
-  "description": "speech-2.8-hd，存量订阅的可用性和额度以账号权益为准。",
+  "description": "speech-2.8-hd，同步合成每次少于 10000 字符。可用性和额度以账号权益为准。",
   "capabilities": [
     "tts",
     "multilingual",
     "emotion_control",
     "voice_clone"
   ],
-  "source": "preset"
+  "source": "preset",
+  "extra": {
+    "maxTextLength": 9999,
+    "supportedFormats": [
+      "mp3",
+      "wav",
+      "pcm",
+      "flac"
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -93,7 +106,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `speech-2.8-hd` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[minimax-models](../SOURCES.md#minimax-models) | [minimax-models](../SOURCES.md#minimax-models)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151)、[mm-faq-v151](../SOURCES.md#mm-faq-v151)、[mm-speech-v151](../SOURCES.md#mm-speech-v151) | partial | `a47ade047a29ff33b507b67723d29a6323082ae90c8e2153a03987f4d117d6be` |
+| `speech-2.8-hd` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[mm-speech-v152](../SOURCES.md#mm-speech-v152)、`extra.maxTextLength`→[mm-speech-v152](../SOURCES.md#mm-speech-v152) | [minimax-models](../SOURCES.md#minimax-models)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151)、[mm-faq-v151](../SOURCES.md#mm-faq-v151)、[mm-speech-v151](../SOURCES.md#mm-speech-v151)、[mm-speech-v152](../SOURCES.md#mm-speech-v152)、[mm-errors-v152](../SOURCES.md#mm-errors-v152)、[cli-scmd-v152](../SOURCES.md#cli-scmd-v152)、[mm-legacy-v152](../SOURCES.md#mm-legacy-v152)、[mm-sub-v152](../SOURCES.md#mm-sub-v152)、[mm-public-models-v152](../SOURCES.md#mm-public-models-v152) | partial | `31fa69817d488888c3f294be663ea7395c5d6f25e238871eb097de5e4861b631` |
 
 ### compute/model-specs/minimax.json
 

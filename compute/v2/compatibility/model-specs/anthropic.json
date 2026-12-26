@@ -269,20 +269,13 @@
       "family": "claude-opus",
       "id": "claude-opus",
       "spec": {
-        "contextWindow": 1000000,
-        "maxOutputTokens": 128000,
         "capabilities": [
-          "chat",
-          "reasoning",
-          "code",
-          "vision",
-          "tool_use",
-          "long_context"
+          "chat"
         ],
         "serviceType": [
           "chat"
         ],
-        "supportsReasoning": true
+        "description": "Claude Opus 家族匹配项。上下文、输出和可用能力以实际版本为准。"
       }
     },
     {
@@ -446,21 +439,13 @@
       "family": "claude-sonnet",
       "id": "claude-sonnet",
       "spec": {
-        "contextWindow": 1000000,
-        "maxOutputTokens": 128000,
         "capabilities": [
-          "chat",
-          "reasoning",
-          "code",
-          "vision",
-          "tool_use",
-          "computer_use",
-          "long_context"
+          "chat"
         ],
         "serviceType": [
           "chat"
         ],
-        "supportsReasoning": true
+        "description": "Claude Sonnet 家族匹配项。上下文、输出和可用能力以实际版本为准。"
       }
     },
     {

@@ -97,6 +97,50 @@
 
 [官方原文](https://cloud.baidu.com/doc/qianfan/s/Fmrexuejc)（`fetched`）。千帆 Coding Plan 自 2026-07-13 停止新购，存量账户在有效期内继续使用。
 
+## 2026-12-26 目录与源码复核（批次 152）
+
+普通模型列表需要账号权限。迁移公告确认旧套餐权益的承接机制，但没有给出每个账号的可选 ID 和模型上限。
+
+### v152-bd-api-list
+
+[官方来源](https://qianfan.baidubce.com/v2/models)（`unreadable`）。千帆普通 v2 目录查询返回 HTTP 403，不证明模型生命周期或套餐状态。
+
+### v152-bd-deepseek
+
+[官方来源](https://cloud.baidu.com/doc/qianfan/s/Imj11954v)（`fetched`）。千帆 DeepSeek-V3.2 服务升级记录，仅用于识别旧主线别名与版本变更。
+
+### v152-bd-list
+
+[官方来源](https://qianfan.baidubce.com/v2/coding/models)（`unreadable`）。千帆 Coding Plan 接入面的目录查询返回 HTTP 401，未取得可调用名单。
+
+### v152-bd-model
+
+[官方来源](https://github.com/baidubce/qianfan-cli/blob/0349d6ec8306c04e304ad549824b6e5e538b2ad7/skills/qianfan-models/SKILL.md)（`fetched`）。千帆 CLI 可绑定服务列表按账号可见范围生成，普通 API 服务目录不能作为编程套餐的权限清单。
+
+### v152-bd-models-api
+
+[官方来源](https://cloud.baidu.com/doc/qianfan/s/1mh4sueis)（`fetched`）。当前账号可用模型列表的查询契约，未列出已退役快照的历史上下文或输出。
+
+### v152-bd-newplan
+
+[官方来源](https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6)（`fetched`）。Token Plan 个人版的使用说明与计价，仅用于区分旧套餐和迁移后服务。
+
+### v152-bd-oldplan
+
+[官方来源](https://cloud.baidu.com/doc/qianfan/s/imlg0beiu)（`fetched`）。旧版千帆 Coding Plan 固定可选项、控制台选型和订阅用量。实际订阅权限可能不同。
+
+### v152-bd-renewal
+
+[官方来源](https://cloud.baidu.com/doc/qianfan/s/amradgluf)（`fetched`）。千帆官方迁移授权协议。用户迁移后适用新套餐条款，不能混用两个产品的权益表。
+
+### v152-bd-report
+
+[官方来源](https://cloud.baidu.com/doc/qianfan/s/Tmraddql4)（`fetched`）。千帆 Coding Plan 升级与权益承接说明。有效期内旧订阅按原规则承接，迁移后改按 Token Plan 扣费。
+
+### v152-bd-retired
+
+[官方来源](https://cloud.baidu.com/doc/qianfan/s/zmh4stou3)（`fetched`）。千帆预置服务退役台账。仅据此确认按量服务的精确退役日期，不推断订阅存量策略。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -263,6 +307,106 @@
       "checkedAt": "2026-12-26",
       "retrieval": "fetched",
       "contentSha256": "f192780f65c51320e7927ec15eab2f6221aa20787947f2e7941725d2d48f21ad"
+    },
+    {
+      "id": "v152-bd-api-list",
+      "url": "https://qianfan.baidubce.com/v2/models",
+      "resolvedUrl": "https://qianfan.baidubce.com/v2/models",
+      "kind": "official-api",
+      "scope": "千帆普通 v2 目录查询返回 HTTP 403，不证明模型生命周期或套餐状态。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "unreadable",
+      "contentSha256": null
+    },
+    {
+      "id": "v152-bd-deepseek",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/Imj11954v",
+      "resolvedUrl": "https://cloud.baidu.com/doc/qianfan/s/Imj11954v",
+      "kind": "official-doc",
+      "scope": "千帆 DeepSeek-V3.2 服务升级记录，仅用于识别旧主线别名与版本变更。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "663c7805810dd7b40dea0a2c3a585495a0eab9ca4993241b01724a0c17aaa119"
+    },
+    {
+      "id": "v152-bd-list",
+      "url": "https://qianfan.baidubce.com/v2/coding/models",
+      "resolvedUrl": "https://qianfan.baidubce.com/v2/coding/models",
+      "kind": "official-api",
+      "scope": "千帆 Coding Plan 接入面的目录查询返回 HTTP 401，未取得可调用名单。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "unreadable",
+      "contentSha256": null
+    },
+    {
+      "id": "v152-bd-model",
+      "url": "https://github.com/baidubce/qianfan-cli/blob/0349d6ec8306c04e304ad549824b6e5e538b2ad7/skills/qianfan-models/SKILL.md",
+      "resolvedUrl": "https://github.com/baidubce/qianfan-cli/blob/0349d6ec8306c04e304ad549824b6e5e538b2ad7/skills/qianfan-models/SKILL.md",
+      "kind": "official-repository",
+      "scope": "千帆 CLI 可绑定服务列表按账号可见范围生成，普通 API 服务目录不能作为编程套餐的权限清单。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "117295639ebb169ce89f424b3e1098509ec09e88a73092cead22b4ac4a06203a"
+    },
+    {
+      "id": "v152-bd-models-api",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/1mh4sueis",
+      "resolvedUrl": "https://cloud.baidu.com/doc/qianfan/s/1mh4sueis",
+      "kind": "official-doc",
+      "scope": "当前账号可用模型列表的查询契约，未列出已退役快照的历史上下文或输出。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "6a58634d52e193a3c6212156bdc15b430d6289bc5163a4651b425797b12b4425"
+    },
+    {
+      "id": "v152-bd-newplan",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6",
+      "resolvedUrl": "https://cloud.baidu.com/doc/qianfan/s/Dmrabu8b6",
+      "kind": "official-doc",
+      "scope": "Token Plan 个人版的使用说明与计价，仅用于区分旧套餐和迁移后服务。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "f902c2d50c4fd18ded17bf04773441ffd0a4fc68854184153b3b35d536912fab"
+    },
+    {
+      "id": "v152-bd-oldplan",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/imlg0beiu",
+      "resolvedUrl": "https://cloud.baidu.com/doc/qianfan/s/imlg0beiu",
+      "kind": "official-doc",
+      "scope": "旧版千帆 Coding Plan 固定可选项、控制台选型和订阅用量。实际订阅权限可能不同。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "c179afde723bc81f3278b46697c149dafdd70574c9e1cfd1b6271d4e6da72dfd"
+    },
+    {
+      "id": "v152-bd-renewal",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/amradgluf",
+      "resolvedUrl": "https://cloud.baidu.com/doc/qianfan/s/amradgluf",
+      "kind": "official-doc",
+      "scope": "千帆官方迁移授权协议。用户迁移后适用新套餐条款，不能混用两个产品的权益表。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "a2535e4212171da188b466f8b3e2a8b9645a5bf851e598d171734e7fb29b289f"
+    },
+    {
+      "id": "v152-bd-report",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/Tmraddql4",
+      "resolvedUrl": "https://cloud.baidu.com/doc/qianfan/s/Tmraddql4",
+      "kind": "official-doc",
+      "scope": "千帆 Coding Plan 升级与权益承接说明。有效期内旧订阅按原规则承接，迁移后改按 Token Plan 扣费。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "eb84cd3ccfb38e40f0c67e48b91ccf58e54c6a9461409b75264f831bc22d66e8"
+    },
+    {
+      "id": "v152-bd-retired",
+      "url": "https://cloud.baidu.com/doc/qianfan/s/zmh4stou3",
+      "resolvedUrl": "https://cloud.baidu.com/doc/qianfan/s/zmh4stou3",
+      "kind": "official-doc",
+      "scope": "千帆预置服务退役台账。仅据此确认按量服务的精确退役日期，不推断订阅存量策略。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "73a280bd1dcc81f404d689ba7cc324671e2eeae6b083aa5174c451b27503b388"
     }
   ]
 }

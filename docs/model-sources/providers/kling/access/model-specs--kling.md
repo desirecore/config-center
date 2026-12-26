@@ -13,7 +13,11 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/model-specs/kling.json -->
-<!-- source-config-fingerprint: 020e15818cf36fbd41fa1f00b4694fb76e036d540b10241a1429f32b7e81f73a -->
+<!-- source-config-fingerprint: 9279b6f0a7e127c60938487426329d8d0762092f431f2dbfc6fa917e02ec0949 -->
+
+## 2026-12-26 批次 152
+
+视频 2.0 采用 Master 标识。旧的图像短名与拼接的 PRO 模式键只作历史识别，清退对应的视频预置。剩余视频调用仍需独立适配。
 
 ## 关联模型
 
@@ -35,7 +39,7 @@
 {
   "formatVersion": 1,
   "supplier": "kling",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

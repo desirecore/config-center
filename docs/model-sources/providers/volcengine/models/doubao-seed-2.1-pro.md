@@ -23,6 +23,10 @@
 
 **按量接入**  直连接入明确请求 260628 日期版本。按官方 256K 记 262144 窗口、输入与输出，输入上限仅进 V2 按量接入。 [ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-chat-v151](../SOURCES.md#ark-chat-v151)
 
+## 2026-12-26 批次 152 复核
+
+**北京个人套餐**  个人套餐预算取 1024000 / 256000。独立套餐表公布 1024K / 256K，按量的 260628 不适用于个人套餐。字段按官方套餐 K 表与 Pi 同名示例均可支持的预算登记，不声称示例就是上游硬上限。 [ark-cp-v152](../SOURCES.md#ark-cp-v152)、[ark-cp-pi-v152](../SOURCES.md#ark-cp-pi-v152)、[ark-cp-oc-v152](../SOURCES.md#ark-cp-oc-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -85,8 +89,8 @@
     "chat"
   ],
   "description": "火山方舟 Coding Plan，豆包 Seed 2.1 Pro，生产级 Coding 与 Agent 模型",
-  "contextWindow": 1048576,
-  "maxOutputTokens": 262144,
+  "contextWindow": 1024000,
+  "maxOutputTokens": 256000,
   "capabilities": [
     "chat",
     "reasoning",
@@ -106,7 +110,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-2.1-pro` | 1048576 / 262144 | 套餐：未声明 / 未声明 | `modelName`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、`contextWindow`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、`maxOutputTokens`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | [ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226) | partial | `ab2d038ab3fa8d7d10c9a0dda9fd4f79edf2abaa260c9db85cccec428ebcf3ff` |
+| `doubao-seed-2.1-pro` | 1024000 / 256000 | 套餐：未声明 / 未声明 | `modelName`→[ark-cp-v152](../SOURCES.md#ark-cp-v152)、`maxOutputTokens`→[ark-cp-v152](../SOURCES.md#ark-cp-v152)、`contextWindow`→[ark-cp-v152](../SOURCES.md#ark-cp-v152) | [ark-cp-v152](../SOURCES.md#ark-cp-v152)、[ark-cp-pi-v152](../SOURCES.md#ark-cp-pi-v152)、[ark-cp-oc-v152](../SOURCES.md#ark-cp-oc-v152)、[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226) | partial | `1ea7447ae286bc6aaf07189c7246fc5c0259685c991ee276bc4c64da10412ddf` |
 
 ### compute/model-specs/volcengine.json
 

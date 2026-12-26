@@ -20,6 +20,12 @@
 
 **共享规格**  方舟下线表列出 deepseek-r1-250528。未证实该短名固定映射到公告快照，不能据替换型号回填共享窗口与输出。 [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)
 
+## 2026-12-26 批次 152 复核
+
+**北京按量 API**  官方应用代码分别展示 deepseek-r1-250120 与 250528，二者不构成稳定短名映射。按量短名的当前指向与费率仍待账号核对。 [ark-sdk-r1-v152](../SOURCES.md#ark-sdk-r1-v152)、[ark-sdk-old-v152](../SOURCES.md#ark-sdk-old-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-api-models-v152](../SOURCES.md#ark-api-models-v152)
+
+**共享规格**  官方应用代码分别展示 deepseek-r1-250120 与 250528，二者不构成稳定短名映射。未从历史日期版本推导共享窗口、输出及推理上限。 [ark-sdk-r1-v152](../SOURCES.md#ark-sdk-r1-v152)、[ark-sdk-old-v152](../SOURCES.md#ark-sdk-old-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-api-models-v152](../SOURCES.md#ark-api-models-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -55,7 +61,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-r1` | 128000 / 65536 | CNY：4 / 16 | 待核实 | [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `0bd20f829484a6bd4b3fa03c566ed4866c498607dab6824375a23830abebc3bb` |
+| `deepseek-r1` | 128000 / 65536 | CNY：4 / 16 | 待核实 | [ark-sdk-r1-v152](../SOURCES.md#ark-sdk-r1-v152)、[ark-sdk-old-v152](../SOURCES.md#ark-sdk-old-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-api-models-v152](../SOURCES.md#ark-api-models-v152)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `0bd20f829484a6bd4b3fa03c566ed4866c498607dab6824375a23830abebc3bb` |
 
 ### compute/model-specs/volcengine.json
 
@@ -88,7 +94,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-r1` | 128000 / 65536 | 非计价主数据 | 待核实 | [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `4fbfe540953f4dd270e4d915057560a1a54396ab2d2ac34166b35d5ec39e3a50` |
+| `deepseek-r1` | 128000 / 65536 | 非计价主数据 | 待核实 | [ark-sdk-r1-v152](../SOURCES.md#ark-sdk-r1-v152)、[ark-sdk-old-v152](../SOURCES.md#ark-sdk-old-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-api-models-v152](../SOURCES.md#ark-api-models-v152)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `4fbfe540953f4dd270e4d915057560a1a54396ab2d2ac34166b35d5ec39e3a50` |
 
 ## 下次更新核查
 

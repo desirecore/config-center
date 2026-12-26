@@ -507,20 +507,13 @@
         "canonicalModelId": "claude-opus"
       },
       "facts": {
-        "contextWindow": 1000000,
-        "maxOutputTokens": 128000,
         "capabilities": [
-          "chat",
-          "reasoning",
-          "code",
-          "vision",
-          "tool_use",
-          "long_context"
+          "chat"
         ],
         "serviceType": [
           "chat"
         ],
-        "supportsReasoning": true
+        "description": "Claude Opus 家族匹配项。上下文、输出和可用能力以实际版本为准。"
       },
       "routing": {},
       "lifecycle": {
@@ -530,11 +523,9 @@
         "recordedExtra": {},
         "projection": {
           "specKeys": [
-            "contextWindow",
-            "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "supportsReasoning"
+            "description"
           ],
           "extraKeys": []
         },
@@ -846,21 +837,13 @@
         "canonicalModelId": "claude-sonnet"
       },
       "facts": {
-        "contextWindow": 1000000,
-        "maxOutputTokens": 128000,
         "capabilities": [
-          "chat",
-          "reasoning",
-          "code",
-          "vision",
-          "tool_use",
-          "computer_use",
-          "long_context"
+          "chat"
         ],
         "serviceType": [
           "chat"
         ],
-        "supportsReasoning": true
+        "description": "Claude Sonnet 家族匹配项。上下文、输出和可用能力以实际版本为准。"
       },
       "routing": {},
       "lifecycle": {
@@ -870,11 +853,9 @@
         "recordedExtra": {},
         "projection": {
           "specKeys": [
-            "contextWindow",
-            "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "supportsReasoning"
+            "description"
           ],
           "extraKeys": []
         },
@@ -4002,28 +3983,38 @@
         ],
         "capabilities": [
           "video_generation",
+          "text_to_video",
           "image_to_video"
         ],
-        "description": "可灵 3.0 Turbo，新版 /image-to-video/kling-3.0-turbo API，需独立协议适配"
+        "description": "可灵视频 3.0 Turbo，文生或图生视频，3 至 15 秒，需新版接口。"
       },
       "routing": {},
       "lifecycle": {
         "status": "unknown"
       },
       "metadata": {
-        "recordedExtra": {},
+        "recordedExtra": {
+          "maxVideoDuration": 15,
+          "supportedResolutions": [
+            "720p",
+            "1080p"
+          ]
+        },
         "projection": {
           "specKeys": [
             "serviceType",
             "capabilities",
-            "description"
+            "description",
+            "extra"
           ],
-          "extraKeys": []
+          "extraKeys": [
+            "maxVideoDuration",
+            "supportedResolutions"
+          ]
         },
         "sourceFile": "compute/model-specs/kling.json",
         "legacyIdentity": {
           "displayName": "可灵 3.0 Turbo",
-          "family": "kling-3.0-turbo",
           "match": {
             "exact": [
               "kling-3.0-turbo"
@@ -4044,6 +4035,7 @@
         ],
         "capabilities": [
           "video_generation",
+          "text_to_video",
           "image_to_video"
         ],
         "description": "可灵 3.0，支持文生视频、图生视频，最长 15 秒"
@@ -4053,19 +4045,29 @@
         "status": "unknown"
       },
       "metadata": {
-        "recordedExtra": {},
+        "recordedExtra": {
+          "maxVideoDuration": 15,
+          "supportedResolutions": [
+            "720p",
+            "1080p",
+            "4k"
+          ]
+        },
         "projection": {
           "specKeys": [
             "serviceType",
             "capabilities",
-            "description"
+            "description",
+            "extra"
           ],
-          "extraKeys": []
+          "extraKeys": [
+            "maxVideoDuration",
+            "supportedResolutions"
+          ]
         },
         "sourceFile": "compute/model-specs/kling.json",
         "legacyIdentity": {
           "displayName": "可灵 3.0",
-          "family": "kling-v3",
           "match": {
             "exact": [
               "kling-v3"
@@ -4083,9 +4085,8 @@
       "facts": {
         "capabilities": [
           "video_generation",
-          "chinese_optimized",
-          "high_quality",
-          "fast"
+          "text_to_video",
+          "image_to_video"
         ],
         "serviceType": [
           "video_gen"
@@ -4097,25 +4098,31 @@
         "status": "unknown"
       },
       "metadata": {
-        "recordedExtra": {},
+        "recordedExtra": {
+          "maxVideoDuration": 10,
+          "supportedResolutions": [
+            "720p",
+            "1080p"
+          ]
+        },
         "projection": {
           "specKeys": [
             "capabilities",
             "serviceType",
-            "description"
+            "description",
+            "extra"
           ],
-          "extraKeys": []
+          "extraKeys": [
+            "maxVideoDuration",
+            "supportedResolutions"
+          ]
         },
         "sourceFile": "compute/model-specs/kling.json",
         "legacyIdentity": {
           "displayName": "可灵 V2.5 Turbo",
-          "family": "kling-v2-5",
           "match": {
             "exact": [
               "kling-v2-5-turbo"
-            ],
-            "patterns": [
-              "kling-v2-5-turbo*"
             ]
           }
         }
@@ -4128,26 +4135,16 @@
         "canonicalModelId": "kling-v2-5-turbo-pro"
       },
       "facts": {
-        "capabilities": [
-          "video_generation",
-          "chinese_optimized",
-          "ultra_quality"
-        ],
-        "serviceType": [
-          "video_gen"
-        ],
-        "description": "可灵 2.5 Turbo Pro 历史配置，独立视频模型 ID 待核实"
+        "description": "旧配置用名。PRO 是 2.5 Turbo 生成模式，未证实存在独立的拼接 ID。"
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
         "projection": {
           "specKeys": [
-            "capabilities",
-            "serviceType",
             "description"
           ],
           "extraKeys": []
@@ -4155,7 +4152,6 @@
         "sourceFile": "compute/model-specs/kling.json",
         "legacyIdentity": {
           "displayName": "可灵 V2.5 Turbo Pro",
-          "family": "kling-v2-5",
           "match": {
             "exact": [
               "kling-v2-5-turbo-pro"
@@ -4172,18 +4168,16 @@
       },
       "facts": {
         "capabilities": [
-          "video_generation",
-          "chinese_optimized",
-          "high_quality"
+          "image_generation"
         ],
         "serviceType": [
-          "video_gen"
+          "image_gen"
         ],
-        "description": "可灵 V2 历史配置，视频接口的独立 ID 待核实"
+        "description": "可灵图像 2.0 历史标识，不用于视频。视频 2.0 的标识为 kling-v2-master。"
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -4197,8 +4191,7 @@
         },
         "sourceFile": "compute/model-specs/kling.json",
         "legacyIdentity": {
-          "displayName": "可灵 V2",
-          "family": "kling-v2",
+          "displayName": "可灵图像 2.0（历史标识）",
           "match": {
             "exact": [
               "kling-v2"
@@ -4216,8 +4209,8 @@
       "facts": {
         "capabilities": [
           "video_generation",
-          "chinese_optimized",
-          "ultra_quality"
+          "text_to_video",
+          "image_to_video"
         ],
         "serviceType": [
           "video_gen"
@@ -4229,19 +4222,27 @@
         "status": "unknown"
       },
       "metadata": {
-        "recordedExtra": {},
+        "recordedExtra": {
+          "maxVideoDuration": 10,
+          "supportedResolutions": [
+            "1080p"
+          ]
+        },
         "projection": {
           "specKeys": [
             "capabilities",
             "serviceType",
-            "description"
+            "description",
+            "extra"
           ],
-          "extraKeys": []
+          "extraKeys": [
+            "maxVideoDuration",
+            "supportedResolutions"
+          ]
         },
         "sourceFile": "compute/model-specs/kling.json",
         "legacyIdentity": {
           "displayName": "可灵 V2 Master",
-          "family": "kling-v2",
           "match": {
             "exact": [
               "kling-v2-master"
@@ -6563,7 +6564,7 @@
         "canonicalModelId": "mistral-large-latest"
       },
       "facts": {
-        "contextWindow": 256000,
+        "contextWindow": 1000000,
         "capabilities": [
           "chat",
           "reasoning",
@@ -6575,7 +6576,11 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 0.7
+        "supportsReasoning": true,
+        "description": "Mistral Large 的浮动别名，当前指向 Large 4，原厂 1M 窗口，始终推理。",
+        "constraints": {
+          "thinkingOnly": true
+        }
       },
       "routing": {},
       "lifecycle": {
@@ -6588,18 +6593,20 @@
             "contextWindow",
             "capabilities",
             "serviceType",
-            "defaultTemperature"
+            "supportsReasoning",
+            "description",
+            "extra"
           ],
-          "extraKeys": []
+          "extraKeys": [
+            "thinkingOnly"
+          ]
         },
         "sourceFile": "compute/model-specs/mistral.json",
         "legacyIdentity": {
-          "displayName": "Mistral Large",
-          "family": "mistral-large-2512",
+          "displayName": "Mistral Large 4 (latest)",
           "match": {
             "exact": [
-              "mistral-large-latest",
-              "mistral-large-2512"
+              "mistral-large-latest"
             ]
           }
         }
@@ -7801,22 +7808,13 @@
         "canonicalModelId": "gpt-reserve"
       },
       "facts": {
-        "contextWindow": 1050000,
-        "maxOutputTokens": 128000,
         "capabilities": [
-          "chat",
-          "reasoning",
-          "code",
-          "vision",
-          "long_context",
-          "tool_use",
-          "fast"
+          "chat"
         ],
         "serviceType": [
           "chat"
         ],
-        "supportsReasoning": true,
-        "description": "参数暂按 GPT-5.6 Luna 配置，待官方规格确认；保留手动选择，未经官方规格核验前不参与 Agent 自动选型"
+        "description": "Luna Reserve，仅在符合条件的账号常规额度用尽时临时使用，不应固定为默认模型。可用性和推理档位由当前会话决定。"
       },
       "routing": {
         "tier": "lightweight",
@@ -7825,15 +7823,9 @@
         "defaultReference": false,
         "reasoning": {
           "supportedModes": [
-            "auto",
-            "off",
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-            "max"
+            "auto"
           ],
-          "defaultMode": "medium"
+          "defaultMode": "auto"
         }
       },
       "lifecycle": {
@@ -7843,18 +7835,20 @@
         "recordedExtra": {},
         "projection": {
           "specKeys": [
-            "contextWindow",
-            "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "supportsReasoning",
             "description"
           ],
           "extraKeys": []
         },
         "sourceFile": "compute/model-specs/openai.json",
         "legacyIdentity": {
-          "displayName": "GPT-Reserve"
+          "displayName": "Luna Reserve",
+          "match": {
+            "exact": [
+              "gpt-reserve"
+            ]
+          }
         }
       }
     },
@@ -9332,20 +9326,13 @@
         "canonicalModelId": "gpt-4o-realtime"
       },
       "facts": {
-        "contextWindow": 32000,
-        "maxOutputTokens": 4096,
         "capabilities": [
-          "chat",
-          "vision",
-          "tts",
-          "asr",
           "realtime"
         ],
         "serviceType": [
           "omni"
         ],
-        "defaultTemperature": 0.7,
-        "description": "GPT-4o Realtime 旧标识，原厂公告 2027-01-20 停服，当前未预设直连"
+        "description": "GPT-4o Realtime 旧标识，原厂公告 2027-01-20 停服。独立窗口与输出未公布，不继承 Preview 的数值。"
       },
       "routing": {},
       "lifecycle": {
@@ -9355,11 +9342,8 @@
         "recordedExtra": {},
         "projection": {
           "specKeys": [
-            "contextWindow",
-            "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "description"
           ],
           "extraKeys": []
@@ -9571,7 +9555,8 @@
           "chat"
         ],
         "supportsReasoning": true,
-        "description": "GPT-5.6 Sol Pro 为历史平台标识，未证实可直接作为原厂模型 ID。保留本仓兼容预算。"
+        "description": "GPT-5.6 Sol Pro 是 OpenRouter 的 Pro 模式托管标识，窗口和输出仅适用于该平台。原厂 Responses 使用基础 ID 配合 reasoning.mode。",
+        "maxInputTokens": 922000
       },
       "routing": {},
       "lifecycle": {
@@ -9597,12 +9582,18 @@
           "family": "gpt-5.6-sol-pro",
           "match": {
             "exact": [
-              "gpt-5.6-sol-pro"
+              "gpt-5.6-sol-pro",
+              "openai/gpt-5.6-sol-pro"
             ]
           }
         },
         "recordedFacts": {
-          "releasedAt": "2026-07-09"
+          "releasedAt": "2026-07-09",
+          "openrouterListing": {
+            "id": "openai/gpt-5.6-sol-pro",
+            "source": "https://openrouter.ai/api/v1/models/openai/gpt-5.6-sol-pro/endpoints",
+            "checkedAt": "2026-12-26"
+          }
         }
       }
     },
@@ -9691,7 +9682,8 @@
           "chat"
         ],
         "supportsReasoning": true,
-        "description": "GPT-5.6 Terra Pro 为历史平台标识，未证实可直接作为原厂模型 ID。保留本仓兼容预算。"
+        "description": "GPT-5.6 Terra Pro 是 OpenRouter 的 Pro 模式托管标识，窗口和输出仅适用于该平台。原厂 Responses 使用基础 ID 配合 reasoning.mode。",
+        "maxInputTokens": 922000
       },
       "routing": {},
       "lifecycle": {
@@ -9717,12 +9709,18 @@
           "family": "gpt-5.6-terra-pro",
           "match": {
             "exact": [
-              "gpt-5.6-terra-pro"
+              "gpt-5.6-terra-pro",
+              "openai/gpt-5.6-terra-pro"
             ]
           }
         },
         "recordedFacts": {
-          "releasedAt": "2026-07-09"
+          "releasedAt": "2026-07-09",
+          "openrouterListing": {
+            "id": "openai/gpt-5.6-terra-pro",
+            "source": "https://openrouter.ai/api/v1/models/openai/gpt-5.6-terra-pro/endpoints",
+            "checkedAt": "2026-12-26"
+          }
         }
       }
     },
@@ -9812,7 +9810,8 @@
           "chat"
         ],
         "supportsReasoning": true,
-        "description": "GPT-5.6 Luna Pro 为历史平台标识，未证实可直接作为原厂模型 ID。保留本仓兼容预算。"
+        "description": "GPT-5.6 Luna Pro 是 OpenRouter 的 Pro 模式托管标识，窗口和输出仅适用于该平台。原厂 Responses 使用基础 ID 配合 reasoning.mode。",
+        "maxInputTokens": 922000
       },
       "routing": {},
       "lifecycle": {
@@ -9838,12 +9837,18 @@
           "family": "gpt-5.6-luna-pro",
           "match": {
             "exact": [
-              "gpt-5.6-luna-pro"
+              "gpt-5.6-luna-pro",
+              "openai/gpt-5.6-luna-pro"
             ]
           }
         },
         "recordedFacts": {
-          "releasedAt": "2026-07-09"
+          "releasedAt": "2026-07-09",
+          "openrouterListing": {
+            "id": "openai/gpt-5.6-luna-pro",
+            "source": "https://openrouter.ai/api/v1/models/openai/gpt-5.6-luna-pro/endpoints",
+            "checkedAt": "2026-12-26"
+          }
         }
       }
     },
@@ -10161,8 +10166,6 @@
         "canonicalModelId": "sonar-pro"
       },
       "facts": {
-        "contextWindow": 200000,
-        "maxOutputTokens": 8192,
         "capabilities": [
           "chat",
           "web_search",
@@ -10172,7 +10175,7 @@
         "serviceType": [
           "chat"
         ],
-        "description": "Perplexity 旗舰搜索增强模型，内置实时联网搜索和引用，200K 上下文"
+        "description": "Sonar Pro 兼容标识，具体窗口与输出上限取决于接入端。"
       },
       "routing": {},
       "lifecycle": {
@@ -10182,8 +10185,6 @@
         "recordedExtra": {},
         "projection": {
           "specKeys": [
-            "contextWindow",
-            "maxOutputTokens",
             "capabilities",
             "serviceType",
             "description"
@@ -10209,8 +10210,6 @@
         "canonicalModelId": "sonar-reasoning-pro"
       },
       "facts": {
-        "contextWindow": 128000,
-        "maxOutputTokens": 8192,
         "capabilities": [
           "chat",
           "web_search",
@@ -10220,9 +10219,8 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": null,
         "supportsReasoning": true,
-        "description": "Perplexity 深度推理模型，内置联网搜索和深度思考"
+        "description": "Sonar Reasoning Pro 兼容标识，具体窗口与输出上限取决于接入端。"
       },
       "routing": {},
       "lifecycle": {
@@ -10232,11 +10230,8 @@
         "recordedExtra": {},
         "projection": {
           "specKeys": [
-            "contextWindow",
-            "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning",
             "description"
           ],
@@ -10264,8 +10259,6 @@
         "canonicalModelId": "sonar"
       },
       "facts": {
-        "contextWindow": 128000,
-        "maxOutputTokens": 4096,
         "capabilities": [
           "chat",
           "web_search",
@@ -10275,7 +10268,7 @@
         "serviceType": [
           "chat"
         ],
-        "description": "Perplexity 轻量搜索模型，低成本联网搜索"
+        "description": "Sonar 兼容标识，具体窗口与输出上限取决于接入端。"
       },
       "routing": {},
       "lifecycle": {
@@ -10285,8 +10278,6 @@
         "recordedExtra": {},
         "projection": {
           "specKeys": [
-            "contextWindow",
-            "maxOutputTokens",
             "capabilities",
             "serviceType",
             "description"
@@ -12218,7 +12209,7 @@
           "translation"
         ],
         "defaultTemperature": 0.65,
-        "description": "通义千问翻译，中英日韩等多语种互译"
+        "description": "历史翻译兼容名，原厂型号与参数待核"
       },
       "routing": {},
       "lifecycle": {
@@ -12269,7 +12260,7 @@
           "chat"
         ],
         "defaultTemperature": 0.7,
-        "description": "通义千问3 Coder 编程模型（通过 OpenRouter 提供，:free 层）"
+        "description": "Qwen3 Coder 旧免费路由兼容名，原厂型号与参数待核"
       },
       "routing": {},
       "lifecycle": {
@@ -12603,11 +12594,11 @@
         "canonicalModelId": "qwen3-coder-plus"
       },
       "facts": {
-        "description": "精确绑定已有接入型号，参数未核实；identity-only规格不继承旧family能力、窗口、协议或自动路由资格。"
+        "description": "百炼历史编程型号，仅保留精确名称，不从相邻型号继承能力或限额"
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -12626,6 +12617,12 @@
               "qwen3-coder-plus"
             ]
           }
+        },
+        "recordedFacts": {
+          "originRetirement": {
+            "date": "2026-10-10",
+            "source": "https://help.aliyun.com/zh/model-studio/model-depreciation.md"
+          }
         }
       }
     },
@@ -12636,11 +12633,11 @@
         "canonicalModelId": "qwen3-coder-next"
       },
       "facts": {
-        "description": "精确绑定已有接入型号，参数未核实；identity-only规格不继承旧family能力、窗口、协议或自动路由资格。"
+        "description": "百炼历史编程型号，仅保留精确名称，不从相邻型号继承能力或限额"
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -12658,6 +12655,12 @@
             "exact": [
               "qwen3-coder-next"
             ]
+          }
+        },
+        "recordedFacts": {
+          "originRetirement": {
+            "date": "2026-10-10",
+            "source": "https://help.aliyun.com/zh/model-studio/model-depreciation.md"
           }
         }
       }
@@ -13013,8 +13016,6 @@
         "canonicalModelId": "hunyuan-2.0-thinking-20251109"
       },
       "facts": {
-        "contextWindow": 196608,
-        "maxOutputTokens": 65536,
         "capabilities": [
           "chat",
           "reasoning",
@@ -13026,18 +13027,16 @@
         ],
         "defaultTemperature": null,
         "supportsReasoning": true,
-        "description": "腾讯混元最新推理模型，MoE架构406B总参数，深度思考"
+        "description": "腾讯混元 2.0 Thinking 旧版文本模型，仅保留日期版本的精确匹配。"
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
         "projection": {
           "specKeys": [
-            "contextWindow",
-            "maxOutputTokens",
             "capabilities",
             "serviceType",
             "defaultTemperature",
@@ -13049,13 +13048,9 @@
         "sourceFile": "compute/model-specs/tencent.json",
         "legacyIdentity": {
           "displayName": "混元 2.0 Think",
-          "family": "hunyuan-2",
           "match": {
             "exact": [
               "hunyuan-2.0-thinking-20251109"
-            ],
-            "patterns": [
-              "hunyuan-2.0-thinking*"
             ]
           }
         }
@@ -13068,8 +13063,6 @@
         "canonicalModelId": "hunyuan-2.0-instruct-20251111"
       },
       "facts": {
-        "contextWindow": 147456,
-        "maxOutputTokens": 16384,
         "capabilities": [
           "chat",
           "code",
@@ -13080,35 +13073,31 @@
           "chat"
         ],
         "defaultTemperature": 1,
-        "description": "腾讯混元 2.0 指令模型，支持联网搜索和 Function Calling"
+        "description": "腾讯混元 2.0 Instruct 旧版文本模型，仅保留日期版本的精确匹配。",
+        "supportsReasoning": false
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
         "projection": {
           "specKeys": [
-            "contextWindow",
-            "maxOutputTokens",
             "capabilities",
             "serviceType",
             "defaultTemperature",
-            "description"
+            "description",
+            "supportsReasoning"
           ],
           "extraKeys": []
         },
         "sourceFile": "compute/model-specs/tencent.json",
         "legacyIdentity": {
           "displayName": "混元 2.0 Instruct",
-          "family": "hunyuan-2",
           "match": {
             "exact": [
               "hunyuan-2.0-instruct-20251111"
-            ],
-            "patterns": [
-              "hunyuan-2.0-instruct*"
             ]
           }
         }
@@ -13233,8 +13222,6 @@
         "canonicalModelId": "hunyuan-t1-vision"
       },
       "facts": {
-        "contextWindow": 131072,
-        "maxOutputTokens": 32768,
         "capabilities": [
           "chat",
           "reasoning",
@@ -13249,7 +13236,7 @@
         ],
         "defaultTemperature": null,
         "supportsReasoning": true,
-        "description": "腾讯混元 T1 视觉推理模型，支持图片理解 + 深度推理"
+        "description": "混元 T1 Vision 兼容短名。具体限额需按版本和入口确认。"
       },
       "routing": {},
       "lifecycle": {
@@ -13259,8 +13246,6 @@
         "recordedExtra": {},
         "projection": {
           "specKeys": [
-            "contextWindow",
-            "maxOutputTokens",
             "capabilities",
             "serviceType",
             "defaultTemperature",
@@ -13272,7 +13257,6 @@
         "sourceFile": "compute/model-specs/tencent.json",
         "legacyIdentity": {
           "displayName": "混元 T1 Vision",
-          "family": "hunyuan-t1",
           "match": {
             "exact": [
               "hunyuan-t1-vision"
@@ -13288,11 +13272,10 @@
         "canonicalModelId": "hunyuan-turbos-vision"
       },
       "facts": {
-        "contextWindow": 32768,
-        "maxOutputTokens": 16384,
+        "contextWindow": 32000,
+        "maxOutputTokens": 8000,
         "capabilities": [
           "chat",
-          "reasoning",
           "code",
           "vision",
           "image_understanding",
@@ -13303,7 +13286,8 @@
           "chat"
         ],
         "defaultTemperature": 1,
-        "description": "腾讯混元 Turbo S 视觉模型，支持图片理解，高速推理"
+        "description": "混元 TurboS Vision，腾讯 WeKnora 的旧版文本和图片配置，不继承 Vision Video 版本。",
+        "supportsReasoning": false
       },
       "routing": {},
       "lifecycle": {
@@ -13318,14 +13302,14 @@
             "capabilities",
             "serviceType",
             "defaultTemperature",
-            "description"
+            "description",
+            "supportsReasoning"
           ],
           "extraKeys": []
         },
         "sourceFile": "compute/model-specs/tencent.json",
         "legacyIdentity": {
           "displayName": "混元 Turbo S Vision",
-          "family": "hunyuan-turbo",
           "match": {
             "exact": [
               "hunyuan-turbos-vision"
@@ -13504,6 +13488,13 @@
               "doubao-seed-2.0-pro*"
             ]
           }
+        },
+        "recordedFacts": {
+          "arkSnapshotShutdown": {
+            "apiModelId": "doubao-seed-2-0-pro-260215",
+            "effectiveAt": "2027-01-22T06:00:00Z",
+            "source": "https://docs.volcengine.com/docs/zh/ark/model-deprecation-notice.md"
+          }
         }
       }
     },
@@ -13514,8 +13505,8 @@
         "canonicalModelId": "doubao-seed-2.0-lite"
       },
       "facts": {
-        "contextWindow": 256000,
-        "maxOutputTokens": 32000,
+        "contextWindow": 262144,
+        "maxOutputTokens": 131072,
         "capabilities": [
           "chat",
           "reasoning",
@@ -13531,11 +13522,12 @@
           "chat"
         ],
         "defaultTemperature": 1,
-        "description": "豆包 Seed 2.0 全模态均衡模型，支持视频/图像/音频/文本统一理解"
+        "description": "豆包 Seed 2.0 全模态均衡模型，支持视频/图像/音频/文本统一理解",
+        "supportsReasoning": true
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "active"
       },
       "metadata": {
         "recordedExtra": {},
@@ -13546,20 +13538,18 @@
             "capabilities",
             "serviceType",
             "defaultTemperature",
-            "description"
+            "description",
+            "supportsReasoning"
           ],
           "extraKeys": []
         },
         "sourceFile": "compute/model-specs/volcengine.json",
         "legacyIdentity": {
           "displayName": "豆包 2.0 Lite",
-          "family": "doubao-seed-2",
           "match": {
             "exact": [
-              "doubao-seed-2.0-lite"
-            ],
-            "patterns": [
-              "doubao-seed-2.0-lite*"
+              "doubao-seed-2.0-lite",
+              "doubao-seed-2-0-lite-260428"
             ]
           }
         }
@@ -13572,8 +13562,8 @@
         "canonicalModelId": "doubao-seed-2.0-mini"
       },
       "facts": {
-        "contextWindow": 256000,
-        "maxOutputTokens": 32000,
+        "contextWindow": 262144,
+        "maxOutputTokens": 131072,
         "capabilities": [
           "chat",
           "reasoning",
@@ -13590,11 +13580,12 @@
           "chat"
         ],
         "defaultTemperature": 1,
-        "description": "豆包 Seed 2.0 全模态轻量模型，低延迟高并发，支持全模态理解"
+        "description": "豆包 Seed 2.0 全模态轻量模型，低延迟高并发，支持全模态理解",
+        "supportsReasoning": true
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "active"
       },
       "metadata": {
         "recordedExtra": {},
@@ -13605,20 +13596,18 @@
             "capabilities",
             "serviceType",
             "defaultTemperature",
-            "description"
+            "description",
+            "supportsReasoning"
           ],
           "extraKeys": []
         },
         "sourceFile": "compute/model-specs/volcengine.json",
         "legacyIdentity": {
           "displayName": "豆包 2.0 Mini",
-          "family": "doubao-seed-2",
           "match": {
             "exact": [
-              "doubao-seed-2.0-mini"
-            ],
-            "patterns": [
-              "doubao-seed-2.0-mini*"
+              "doubao-seed-2.0-mini",
+              "doubao-seed-2-0-mini-260428"
             ]
           }
         }
@@ -15516,7 +15505,7 @@
           "chat",
           "vision"
         ],
-        "description": "小米 MiMo-X Flash 内测模型，1M 上下文，支持图片识别"
+        "description": "MiMo-X-Flash Preview，桌面邀测型号，开放平台调用权限、窗口与图像支持待核"
       },
       "routing": {},
       "lifecycle": {
@@ -15561,7 +15550,7 @@
           "chat",
           "vision"
         ],
-        "description": "小米 MiMo-X Pro 内测模型，1M 上下文，支持图片识别"
+        "description": "MiMo-X-Pro Preview，桌面邀测型号，开放平台调用权限、窗口与图像支持待核"
       },
       "routing": {},
       "lifecycle": {
@@ -17022,7 +17011,7 @@
         ],
         "defaultTemperature": null,
         "supportsReasoning": true,
-        "description": "智谱GLM-4.7深度思考模式，交错式/保留式/轮级思考"
+        "description": "GLM-4.7 思考模式的历史兼容名，未确认独立 API 型号"
       },
       "routing": {},
       "lifecycle": {
@@ -20651,6 +20640,132 @@
           "match": {
             "exact": [
               "gemini-3.1-flash-lite"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "modelRef": "volcengine:doubao-seed-2-0-lite-260215",
+      "identity": {
+        "vendor": "volcengine",
+        "canonicalModelId": "doubao-seed-2-0-lite-260215"
+      },
+      "facts": {
+        "description": "豆包 Seed 2.0 Lite，260215 旧版本已于 2026-10-22 停止服务，仅作历史精确匹配。"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "historical"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "projection": {
+          "specKeys": [
+            "description"
+          ],
+          "extraKeys": []
+        },
+        "sourceFile": "compute/model-specs/volcengine.json",
+        "legacyIdentity": {
+          "displayName": "豆包 Seed 2.0 Lite 260215",
+          "match": {
+            "exact": [
+              "doubao-seed-2-0-lite-260215"
+            ]
+          }
+        },
+        "recordedFacts": {
+          "arkSnapshotShutdown": {
+            "apiModelId": "doubao-seed-2-0-lite-260215",
+            "effectiveAt": "2026-10-22T06:00:00Z",
+            "source": "https://docs.volcengine.com/docs/zh/ark/model-deprecation-notice.md"
+          }
+        }
+      }
+    },
+    {
+      "modelRef": "volcengine:doubao-seed-2-0-mini-260215",
+      "identity": {
+        "vendor": "volcengine",
+        "canonicalModelId": "doubao-seed-2-0-mini-260215"
+      },
+      "facts": {
+        "description": "豆包 Seed 2.0 Mini，260215 旧版本已于 2026-10-22 停止服务，仅作历史精确匹配。"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "historical"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "projection": {
+          "specKeys": [
+            "description"
+          ],
+          "extraKeys": []
+        },
+        "sourceFile": "compute/model-specs/volcengine.json",
+        "legacyIdentity": {
+          "displayName": "豆包 Seed 2.0 Mini 260215",
+          "match": {
+            "exact": [
+              "doubao-seed-2-0-mini-260215"
+            ]
+          }
+        },
+        "recordedFacts": {
+          "arkSnapshotShutdown": {
+            "apiModelId": "doubao-seed-2-0-mini-260215",
+            "effectiveAt": "2026-10-22T06:00:00Z",
+            "source": "https://docs.volcengine.com/docs/zh/ark/model-deprecation-notice.md"
+          }
+        }
+      }
+    },
+    {
+      "modelRef": "mistral:mistral-large-2512",
+      "identity": {
+        "vendor": "mistral",
+        "canonicalModelId": "mistral-large-2512"
+      },
+      "facts": {
+        "contextWindow": 256000,
+        "capabilities": [
+          "chat",
+          "code",
+          "vision",
+          "tool_use",
+          "long_context"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "description": "Mistral Large 3 固定版本，原厂 256K 窗口，官方公告将于 2027-04-30 退役。"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "unknown"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "projection": {
+          "specKeys": [
+            "contextWindow",
+            "capabilities",
+            "serviceType",
+            "description"
+          ],
+          "extraKeys": []
+        },
+        "sourceFile": "compute/model-specs/mistral.json",
+        "legacyIdentity": {
+          "displayName": "Mistral Large 3",
+          "family": "mistral-large-2512",
+          "match": {
+            "exact": [
+              "mistral-large-2512",
+              "mistral-large-3-25-12"
             ]
           }
         }
@@ -27199,6 +27314,10 @@
         "priceCurrency": "CNY",
         "services": [
           "video_gen"
+        ],
+        "tombstones": [
+          "kling-v2",
+          "kling-v2-5-turbo-pro"
         ]
       },
       "models": [
@@ -27221,7 +27340,12 @@
               "description": "可灵 3.0，支持文生视频、图生视频，最长 15 秒"
             },
             "recordedExtra": {
-              "maxVideoDuration": 15
+              "maxVideoDuration": 15,
+              "supportedResolutions": [
+                "720p",
+                "1080p",
+                "4k"
+              ]
             },
             "projection": {
               "modelKeys": [
@@ -27233,7 +27357,8 @@
                 "extra"
               ],
               "extraKeys": [
-                "maxVideoDuration"
+                "maxVideoDuration",
+                "supportedResolutions"
               ]
             },
             "sourceRecord": "compute/providers/kling.json#kling-v3",
@@ -27300,112 +27425,6 @@
               ]
             },
             "sourceRecord": "compute/providers/kling.json#kling-v2-5-turbo",
-            "adapterReadiness": {
-              "checkedAt": "2026-10-03",
-              "evidence": [
-                {
-                  "path": "packages/agent-service/src/media/adapters/registry.ts",
-                  "sha256": "1140465675400f18de1eda59f12406c4c798db71da13c5db204a3f2970165829",
-                  "assertion": "getImageAdapter/getVideoAdapter仅返回对应provider slug的映射，无通用fallback；SUPPORTED列表由该映射的Object.keys生成。"
-                },
-                {
-                  "path": "packages/agent-service/src/builtin-tools/generate-video.ts",
-                  "assertion": "execute实际findProvider后以found.provider.provider取getAdapter；undefined立即return失败，不进入buildSubmit/proxy。"
-                }
-              ],
-              "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
-            }
-          },
-          "protocol": {
-            "state": "unsupported",
-            "reason": "no-registered-video_gen-provider-adapter",
-            "apiFormat": "kling-task-api",
-            "adapterId": "required-adapter:video_gen:kling"
-          }
-        },
-        {
-          "apiModelId": "kling-v2-5-turbo-pro",
-          "modelRef": "kling:kling-v2-5-turbo-pro",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "可灵 V2.5 Turbo Pro",
-              "description": "可灵 2.5 Turbo Pro 历史配置，独立视频模型 ID 待核实"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "capabilities"
-              ],
-              "extraKeys": []
-            },
-            "sourceRecord": "compute/providers/kling.json#kling-v2-5-turbo-pro",
-            "adapterReadiness": {
-              "checkedAt": "2026-10-03",
-              "evidence": [
-                {
-                  "path": "packages/agent-service/src/media/adapters/registry.ts",
-                  "sha256": "1140465675400f18de1eda59f12406c4c798db71da13c5db204a3f2970165829",
-                  "assertion": "getImageAdapter/getVideoAdapter仅返回对应provider slug的映射，无通用fallback；SUPPORTED列表由该映射的Object.keys生成。"
-                },
-                {
-                  "path": "packages/agent-service/src/builtin-tools/generate-video.ts",
-                  "assertion": "execute实际findProvider后以found.provider.provider取getAdapter；undefined立即return失败，不进入buildSubmit/proxy。"
-                }
-              ],
-              "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
-            }
-          },
-          "protocol": {
-            "state": "unsupported",
-            "reason": "no-registered-video_gen-provider-adapter",
-            "apiFormat": "kling-task-api",
-            "adapterId": "required-adapter:video_gen:kling"
-          }
-        },
-        {
-          "apiModelId": "kling-v2",
-          "modelRef": "kling:kling-v2",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "可灵 V2",
-              "description": "可灵 V2 历史配置，视频接口的独立 ID 待核实"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "capabilities"
-              ],
-              "extraKeys": []
-            },
-            "sourceRecord": "compute/providers/kling.json#kling-v2",
             "adapterReadiness": {
               "checkedAt": "2026-10-03",
               "evidence": [
@@ -29180,31 +29199,50 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {
-            "defaultTopP": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/mistral.json#mistral-large-latest",
-              "verification": "inherited-not-reverified"
+          "overrides": {},
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "low",
+                "medium",
+                "high"
+              ],
+              "defaultEffort": "high"
+            },
+            "constraints": {
+              "thinkingOnly": true
             }
           },
-          "request": {},
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 0.5,
+              "amount": 0.7,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 1.5,
+              "amount": 2.1,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.07,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "Mistral Standard，美元/百万 token。区域推理、Batch 与 Priority 另计。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -29212,8 +29250,8 @@
           },
           "metadata": {
             "attributes": {
-              "displayName": "Mistral Large 3",
-              "description": "Mistral 旗舰模型，256K 上下文，支持视觉和工具调用"
+              "displayName": "Mistral Large 4 (latest)",
+              "description": "mistral-large-latest 当前指向 Large 4，默认 high，原厂窗口 1M，精确版本可选 mistral-large-4。"
             },
             "recordedExtra": {},
             "projection": {
@@ -29226,11 +29264,14 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "reasoning",
+                "thinkingOnly",
+                "cachedInputPrice",
+                "pricingNotes"
+              ]
             },
             "sourceRecord": "compute/providers/mistral.json#mistral-large-latest"
           }
@@ -30652,34 +30693,16 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {
-            "contextWindow": {
-              "value": 272000,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openai-codex.json#gpt-reserve",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {
-            "reasoning": {
-              "supportedEfforts": [
-                "low",
-                "medium",
-                "high",
-                "xhigh",
-                "max"
-              ],
-              "defaultEffort": "medium"
-            }
-          },
+          "overrides": {},
+          "request": {},
           "billing": [],
           "lifecycle": {
             "status": "unknown"
           },
           "metadata": {
             "attributes": {
-              "displayName": "GPT-Reserve",
-              "description": "ChatGPT 订阅额度计费，参数暂按 GPT-5.6 Luna 配置，待官方规格确认，272K 上下文",
+              "displayName": "Luna Reserve",
+              "description": "Luna Reserve，仅在符合条件的账号常规额度用尽时临时使用，不应固定为默认模型。可用性和推理档位由当前会话决定。",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -30689,15 +30712,10 @@
                 "displayName",
                 "serviceType",
                 "description",
-                "contextWindow",
-                "maxOutputTokens",
                 "capabilities",
-                "extra",
                 "source"
               ],
-              "extraKeys": [
-                "reasoning"
-              ]
+              "extraKeys": []
             },
             "sourceRecord": "compute/providers/openai-codex.json#gpt-reserve"
           }
@@ -35262,12 +35280,22 @@
             },
             "maxOutputTokens": {
               "value": 131072,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openrouter.json#qwen/qwen3.8-max-prime",
-              "verification": "inherited-not-reverified"
+              "reason": "OpenRouter 唯一 Alibaba 托管端点的独立上限",
+              "evidence": "https://openrouter.ai/api/v1/models/qwen/qwen3.8-max-prime/endpoints",
+              "verification": "officially-verified-access-contract"
+            },
+            "maxInputTokens": {
+              "value": 983616,
+              "reason": "OpenRouter 唯一 Alibaba 托管端点的独立上限",
+              "evidence": "https://openrouter.ai/api/v1/models/qwen/qwen3.8-max-prime/endpoints",
+              "verification": "officially-verified-access-contract"
             }
           },
-          "request": {},
+          "request": {
+            "constraints": {
+              "forcedToolChoiceUnsupported": true
+            }
+          },
           "billing": [
             {
               "sourceKey": "inputPrice",
@@ -35323,6 +35351,7 @@
                 "extra"
               ],
               "extraKeys": [
+                "forcedToolChoiceUnsupported",
                 "cachedInputPrice",
                 "pricingNotes"
               ]
@@ -38801,7 +38830,20 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {},
+          "overrides": {
+            "contextWindow": {
+              "value": 200000,
+              "reason": "兼容客户端保留的本地规划预算，Perplexity 未按型号确认转发后的硬上限",
+              "evidence": "https://docs.perplexity.ai/openapi.json",
+              "verification": "local-policy-not-vendor-limit-proof"
+            },
+            "maxOutputTokens": {
+              "value": 8192,
+              "reason": "兼容客户端保留的本地规划预算，Perplexity 未按型号确认转发后的硬上限",
+              "evidence": "https://docs.perplexity.ai/openapi.json",
+              "verification": "local-policy-not-vendor-limit-proof"
+            }
+          },
           "request": {},
           "billing": [
             {
@@ -38818,7 +38860,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Sonar Pro",
-              "description": "Sonar Pro 兼容入口，原厂同步和流式请求按型号逐步转交 Agent API，异步请求已停止。"
+              "description": "Sonar Pro 兼容接入。仅支持同步和流式转发，窗口与输出数值为本地规划预算。"
             },
             "recordedExtra": {},
             "projection": {
@@ -38846,7 +38888,20 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {},
+          "overrides": {
+            "contextWindow": {
+              "value": 128000,
+              "reason": "兼容客户端保留的本地规划预算，Perplexity 未按型号确认转发后的硬上限",
+              "evidence": "https://docs.perplexity.ai/openapi.json",
+              "verification": "local-policy-not-vendor-limit-proof"
+            },
+            "maxOutputTokens": {
+              "value": 8192,
+              "reason": "兼容客户端保留的本地规划预算，Perplexity 未按型号确认转发后的硬上限",
+              "evidence": "https://docs.perplexity.ai/openapi.json",
+              "verification": "local-policy-not-vendor-limit-proof"
+            }
+          },
           "request": {},
           "billing": [
             {
@@ -38863,7 +38918,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Sonar Reasoning Pro",
-              "description": "Sonar Reasoning Pro 兼容入口，原厂同步和流式请求按型号逐步转交 Agent API，异步请求已停止。"
+              "description": "Sonar Reasoning Pro 兼容接入。仅支持同步和流式转发，窗口与输出数值为本地规划预算。"
             },
             "recordedExtra": {},
             "projection": {
@@ -38891,7 +38946,20 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {},
+          "overrides": {
+            "contextWindow": {
+              "value": 128000,
+              "reason": "兼容客户端保留的本地规划预算，Perplexity 未按型号确认转发后的硬上限",
+              "evidence": "https://docs.perplexity.ai/openapi.json",
+              "verification": "local-policy-not-vendor-limit-proof"
+            },
+            "maxOutputTokens": {
+              "value": 4096,
+              "reason": "兼容客户端保留的本地规划预算，Perplexity 未按型号确认转发后的硬上限",
+              "evidence": "https://docs.perplexity.ai/openapi.json",
+              "verification": "local-policy-not-vendor-limit-proof"
+            }
+          },
           "request": {},
           "billing": [
             {
@@ -38908,7 +38976,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Sonar",
-              "description": "Sonar 兼容入口，原厂同步和流式请求按型号逐步转交 Agent API，异步请求已停止。"
+              "description": "Sonar 兼容接入。仅支持同步和流式转发，窗口与输出数值为本地规划预算。"
             },
             "recordedExtra": {},
             "projection": {
@@ -39840,7 +39908,7 @@
           "metadata": {
             "attributes": {
               "displayName": "豆包 2.0 Pro",
-              "description": "火山引擎豆包 Seed 2.0 旗舰模型，256K上下文，支持复杂推理、Agent 和多模态理解"
+              "description": "豆包 Seed 2.0 Pro。260215 版本计划于北京时间 2027-01-22 14:00 停服，具体接入点请核实版本。"
             },
             "recordedExtra": {},
             "projection": {
@@ -39873,20 +39941,22 @@
             "reason": "exact-id-or-declared-alias"
           },
           "overrides": {
-            "maxOutputTokens": {
-              "value": 128000,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/volcengine.json#doubao-seed-2.0-lite",
-              "verification": "inherited-not-reverified"
-            },
             "defaultTopP": {
               "value": 0.7,
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/volcengine.json#doubao-seed-2.0-lite",
               "verification": "inherited-not-reverified"
+            },
+            "maxInputTokens": {
+              "value": 229376,
+              "reason": "方舟按量 260428 LTS 版本独立输入上限 224K，按每 K 1024 token 换算。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/model-list.md",
+              "verification": "officially-verified-access-contract"
             }
           },
-          "request": {},
+          "request": {
+            "upstreamModelId": "doubao-seed-2-0-lite-260428"
+          },
           "billing": [
             {
               "sourceKey": "inputPrice",
@@ -39894,7 +39964,7 @@
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -39902,7 +39972,7 @@
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingTiers",
@@ -39926,20 +39996,28 @@
               "currency": "CNY",
               "unit": "tiered-source-unit",
               "verification": "inherited-not-reverified"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "北京方舟常规在线推理，人民币每百万 token。按 ≤32K、>32K 至 128K、>128K 至 256K 区分，音频输入 9/13.5/27，非音频缓存命中 0.12/0.18/0.36，音频缓存命中 1.8/2.7/5.4。缓存存储每百万 token 每小时 0.017 元。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
-            "status": "unknown"
+            "status": "active"
           },
           "metadata": {
             "attributes": {
               "displayName": "豆包 2.0 Lite",
-              "description": "火山引擎豆包 Seed 2.0 全模态均衡模型，256K上下文，支持视频/图像/音频/文本统一理解"
+              "description": "豆包 Seed 2.0 Lite，按量请求使用 260428 长期支持版，支持文本、图像、音频和视频。"
             },
             "recordedExtra": {},
             "projection": {
               "modelKeys": [
                 "modelName",
+                "apiModelId",
                 "displayName",
                 "serviceType",
                 "description",
@@ -39953,7 +40031,8 @@
                 "extra"
               ],
               "extraKeys": [
-                "pricingTiers"
+                "pricingTiers",
+                "pricingNotes"
               ]
             },
             "sourceRecord": "compute/providers/volcengine.json#doubao-seed-2.0-lite"
@@ -39967,20 +40046,22 @@
             "reason": "exact-id-or-declared-alias"
           },
           "overrides": {
-            "maxOutputTokens": {
-              "value": 128000,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/volcengine.json#doubao-seed-2.0-mini",
-              "verification": "inherited-not-reverified"
-            },
             "defaultTopP": {
               "value": 0.7,
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/volcengine.json#doubao-seed-2.0-mini",
               "verification": "inherited-not-reverified"
+            },
+            "maxInputTokens": {
+              "value": 229376,
+              "reason": "方舟按量 260428 LTS 版本独立输入上限 224K，按每 K 1024 token 换算。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/model-list.md",
+              "verification": "officially-verified-access-contract"
             }
           },
-          "request": {},
+          "request": {
+            "upstreamModelId": "doubao-seed-2-0-mini-260428"
+          },
           "billing": [
             {
               "sourceKey": "inputPrice",
@@ -39988,7 +40069,7 @@
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -39996,7 +40077,7 @@
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingTiers",
@@ -40020,20 +40101,28 @@
               "currency": "CNY",
               "unit": "tiered-source-unit",
               "verification": "inherited-not-reverified"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "北京方舟常规在线推理，人民币每百万 token。按 ≤32K、>32K 至 128K、>128K 至 256K 区分，音频输入 3/6/12，非音频缓存命中 0.04/0.08/0.16，音频缓存命中 0.6/1.2/2.4。缓存存储每百万 token 每小时 0.017 元。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
-            "status": "unknown"
+            "status": "active"
           },
           "metadata": {
             "attributes": {
               "displayName": "豆包 2.0 Mini",
-              "description": "火山引擎豆包 Seed 2.0 全模态轻量模型，256K上下文，低延迟高并发，支持全模态理解"
+              "description": "豆包 Seed 2.0 Mini，按量请求使用 260428 长期支持版，支持文本、图像、音频和视频。"
             },
             "recordedExtra": {},
             "projection": {
               "modelKeys": [
                 "modelName",
+                "apiModelId",
                 "displayName",
                 "serviceType",
                 "description",
@@ -40047,7 +40136,8 @@
                 "extra"
               ],
               "extraKeys": [
-                "pricingTiers"
+                "pricingTiers",
+                "pricingNotes"
               ]
             },
             "sourceRecord": "compute/providers/volcengine.json#doubao-seed-2.0-mini"
@@ -40202,7 +40292,7 @@
           "lifecycle": {
             "status": "unknown",
             "deprecated": true,
-            "deprecationNotice": "火山方舟 2026-07-06 模型列表中标记为即将下线，建议迁移到 Seed 2.1 或 Seed 2.0 系列。",
+            "deprecationNotice": "方舟对应日期版本 251215、251228 已停止服务，原短名仅供兼容。请手动选择当前可用模型。",
             "replacedBy": "doubao-seed-2.1-turbo"
           },
           "metadata": {
@@ -40297,7 +40387,7 @@
           "lifecycle": {
             "status": "unknown",
             "deprecated": true,
-            "deprecationNotice": "火山方舟 2026-07-06 模型列表中标记为即将下线，建议迁移到 Seed 2.1 或 Seed 2.0 系列。",
+            "deprecationNotice": "方舟对应日期版本 250615、251015 已停止服务，原短名仅供兼容。请手动选择当前可用模型。",
             "replacedBy": "doubao-seed-2.1-turbo"
           },
           "metadata": {
@@ -40374,7 +40464,7 @@
           "lifecycle": {
             "status": "unknown",
             "deprecated": true,
-            "deprecationNotice": "火山方舟 2026-07-06 模型列表中标记为即将下线，建议迁移到 Seed 2.1 或 Seed 2.0 系列。",
+            "deprecationNotice": "方舟对应日期版本 250615、250715 已停止服务，原短名仅供兼容。请手动选择当前可用模型。",
             "replacedBy": "doubao-seed-2.1-turbo"
           },
           "metadata": {
@@ -40444,7 +40534,7 @@
           "lifecycle": {
             "status": "unknown",
             "deprecated": true,
-            "deprecationNotice": "火山方舟 2026-07-06 模型列表中标记为即将下线，建议迁移到 Seed 2.1 或 Seed 2.0 系列。",
+            "deprecationNotice": "方舟对应日期版本 250615、250715、250828 已停止服务，原短名仅供兼容。请手动选择当前可用模型。",
             "replacedBy": "doubao-seed-2.1-turbo"
           },
           "metadata": {
@@ -40537,7 +40627,7 @@
           "lifecycle": {
             "status": "unknown",
             "deprecated": true,
-            "deprecationNotice": "火山方舟 2026-07-06 模型列表中标记为即将下线，建议迁移到 Seed 2.1 或 Seed 2.0 系列。",
+            "deprecationNotice": "方舟对应日期版本 251015 已停止服务，原短名仅供兼容。请手动选择当前可用模型。",
             "replacedBy": "doubao-seed-2.1-turbo"
           },
           "metadata": {
@@ -40608,7 +40698,7 @@
           "lifecycle": {
             "status": "unknown",
             "deprecated": true,
-            "deprecationNotice": "火山方舟 2026-07-06 模型列表中标记为即将下线，建议迁移到 Seed 2.1 或 Seed 2.0 系列。",
+            "deprecationNotice": "方舟对应日期版本 250815 已停止服务，原短名仅供兼容。请手动选择当前可用模型。",
             "replacedBy": "doubao-seed-2.1-turbo"
           },
           "metadata": {
@@ -40920,7 +41010,9 @@
           "request": {},
           "billing": [],
           "lifecycle": {
-            "status": "unknown"
+            "status": "unknown",
+            "deprecated": true,
+            "deprecationNotice": "声音复刻需要专用音色训练接口及音色资源，当前接入未适配。"
           },
           "metadata": {
             "attributes": {
@@ -40942,10 +41034,17 @@
               ],
               "extraKeys": [
                 "maxCloneSamples",
-                "minCloneDuration"
+                "minCloneDuration",
+                "deprecated",
+                "deprecationNotice"
               ]
             },
             "sourceRecord": "compute/providers/volcengine.json#volc-mega-tts-clone"
+          },
+          "protocol": {
+            "state": "unsupported",
+            "adapterId": "required-adapter:volc-voice-clone",
+            "reason": "声音复刻需要专用音色训练接口及音色资源，当前方舟对话协议未实现。"
           }
         },
         {
@@ -40959,7 +41058,9 @@
           "request": {},
           "billing": [],
           "lifecycle": {
-            "status": "unknown"
+            "status": "unknown",
+            "deprecated": true,
+            "deprecationNotice": "实时语音对话需要独立的 WebSocket 会话，当前接入未适配。"
           },
           "metadata": {
             "attributes": {
@@ -40983,10 +41084,17 @@
               ],
               "extraKeys": [
                 "supportedModes",
-                "latencyMs"
+                "latencyMs",
+                "deprecated",
+                "deprecationNotice"
               ]
             },
             "sourceRecord": "compute/providers/volcengine.json#volc-realtime-voice"
+          },
+          "protocol": {
+            "state": "unsupported",
+            "adapterId": "required-adapter:volc-realtime-dialogue",
+            "reason": "实时语音对话需要独立的 WebSocket 会话，当前方舟对话协议未实现。"
           }
         },
         {
@@ -41000,7 +41108,9 @@
           "request": {},
           "billing": [],
           "lifecycle": {
-            "status": "unknown"
+            "status": "unknown",
+            "deprecated": true,
+            "deprecationNotice": "实时同传需要独立的同传 WebSocket 会话，当前接入未适配。"
           },
           "metadata": {
             "attributes": {
@@ -41020,10 +41130,17 @@
                 "extra"
               ],
               "extraKeys": [
-                "streamingSupported"
+                "streamingSupported",
+                "deprecated",
+                "deprecationNotice"
               ]
             },
             "sourceRecord": "compute/providers/volcengine.json#volc-simultaneous"
+          },
+          "protocol": {
+            "state": "unsupported",
+            "adapterId": "required-adapter:volc-interpretation",
+            "reason": "实时同传需要独立的同传 WebSocket 会话，当前方舟对话协议未实现。"
           }
         },
         {
@@ -41037,7 +41154,9 @@
           "request": {},
           "billing": [],
           "lifecycle": {
-            "status": "unknown"
+            "status": "unknown",
+            "deprecated": true,
+            "deprecationNotice": "机器翻译需要独立的 TranslateText 签名接口，当前接入未适配。"
           },
           "metadata": {
             "attributes": {
@@ -41054,9 +41173,17 @@
                 "capabilities",
                 "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "deprecated",
+                "deprecationNotice"
+              ]
             },
             "sourceRecord": "compute/providers/volcengine.json#volc-translation"
+          },
+          "protocol": {
+            "state": "unsupported",
+            "adapterId": "required-adapter:volc-translate-text",
+            "reason": "机器翻译需要独立的 TranslateText 签名接口，当前方舟对话协议未实现。"
           }
         },
         {
@@ -42082,12 +42209,15 @@
           "request": {},
           "billing": [],
           "lifecycle": {
-            "status": "unknown"
+            "status": "unknown",
+            "selectable": false,
+            "deprecated": true,
+            "deprecationNotice": "MiMo-X 预览型号仅限获邀内测。请确认账号具有相应接口权限，桌面邀测资格不保证开放平台可用。"
           },
           "metadata": {
             "attributes": {
               "displayName": "MiMo-X-Flash Preview",
-              "description": "小米 MiMo-X Flash 内测模型，1M 上下文，支持图片识别"
+              "description": "MiMo-X-Flash Preview，桌面邀测型号，开放平台调用权限、窗口与图像支持待核"
             },
             "recordedExtra": {},
             "projection": {
@@ -42100,7 +42230,10 @@
                 "capabilities",
                 "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "deprecated",
+                "deprecationNotice"
+              ]
             },
             "sourceRecord": "compute/providers/xiaomi.json#mimo-x-flash-preview"
           }
@@ -42116,12 +42249,15 @@
           "request": {},
           "billing": [],
           "lifecycle": {
-            "status": "unknown"
+            "status": "unknown",
+            "selectable": false,
+            "deprecated": true,
+            "deprecationNotice": "MiMo-X 预览型号仅限获邀内测。请确认账号具有相应接口权限，桌面邀测资格不保证开放平台可用。"
           },
           "metadata": {
             "attributes": {
               "displayName": "MiMo-X-Pro Preview",
-              "description": "小米 MiMo-X Pro 内测模型，1M 上下文，支持图片识别"
+              "description": "MiMo-X-Pro Preview，桌面邀测型号，开放平台调用权限、窗口与图像支持待核"
             },
             "recordedExtra": {},
             "projection": {
@@ -42134,7 +42270,10 @@
                 "capabilities",
                 "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "deprecated",
+                "deprecationNotice"
+              ]
             },
             "sourceRecord": "compute/providers/xiaomi.json#mimo-x-pro-preview"
           }
@@ -44396,7 +44535,10 @@
           "request": {},
           "billing": [],
           "lifecycle": {
-            "status": "unknown"
+            "status": "unknown",
+            "selectable": false,
+            "deprecated": true,
+            "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
           },
           "metadata": {
             "attributes": {
@@ -44412,9 +44554,13 @@
                 "serviceType",
                 "description",
                 "capabilities",
-                "source"
+                "source",
+                "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "deprecated",
+                "deprecationNotice"
+              ]
             },
             "sourceRecord": "compute/coding-plans/baidu-coding.json#deepseek-v3.2"
           }
@@ -44450,7 +44596,10 @@
           "request": {},
           "billing": [],
           "lifecycle": {
-            "status": "unknown"
+            "status": "unknown",
+            "selectable": false,
+            "deprecated": true,
+            "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
           },
           "metadata": {
             "attributes": {
@@ -44466,9 +44615,13 @@
                 "serviceType",
                 "description",
                 "capabilities",
-                "source"
+                "source",
+                "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "deprecated",
+                "deprecationNotice"
+              ]
             },
             "sourceRecord": "compute/coding-plans/baidu-coding.json#deepseek-v4-flash"
           }
@@ -44495,7 +44648,10 @@
           "request": {},
           "billing": [],
           "lifecycle": {
-            "status": "unknown"
+            "status": "unknown",
+            "selectable": false,
+            "deprecated": true,
+            "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
           },
           "metadata": {
             "attributes": {
@@ -44511,9 +44667,13 @@
                 "serviceType",
                 "description",
                 "capabilities",
-                "source"
+                "source",
+                "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "deprecated",
+                "deprecationNotice"
+              ]
             },
             "sourceRecord": "compute/coding-plans/baidu-coding.json#ernie-4.5-turbo-20260402"
           }
@@ -44542,7 +44702,10 @@
           "request": {},
           "billing": [],
           "lifecycle": {
-            "status": "unknown"
+            "status": "unknown",
+            "selectable": false,
+            "deprecated": true,
+            "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
           },
           "metadata": {
             "attributes": {
@@ -44558,9 +44721,13 @@
                 "serviceType",
                 "description",
                 "capabilities",
-                "source"
+                "source",
+                "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "deprecated",
+                "deprecationNotice"
+              ]
             },
             "sourceRecord": "compute/coding-plans/baidu-coding.json#glm-5"
           }
@@ -44636,7 +44803,10 @@
           "request": {},
           "billing": [],
           "lifecycle": {
-            "status": "unknown"
+            "status": "unknown",
+            "selectable": false,
+            "deprecated": true,
+            "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
           },
           "metadata": {
             "attributes": {
@@ -44652,9 +44822,13 @@
                 "serviceType",
                 "description",
                 "capabilities",
-                "source"
+                "source",
+                "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "deprecated",
+                "deprecationNotice"
+              ]
             },
             "sourceRecord": "compute/coding-plans/baidu-coding.json#kimi-k2.5"
           }
@@ -44683,7 +44857,10 @@
           "request": {},
           "billing": [],
           "lifecycle": {
-            "status": "unknown"
+            "status": "unknown",
+            "selectable": false,
+            "deprecated": true,
+            "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
           },
           "metadata": {
             "attributes": {
@@ -44699,9 +44876,13 @@
                 "serviceType",
                 "description",
                 "capabilities",
-                "source"
+                "source",
+                "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "deprecated",
+                "deprecationNotice"
+              ]
             },
             "sourceRecord": "compute/coding-plans/baidu-coding.json#kimi-k2.6"
           }
@@ -44737,7 +44918,10 @@
           "request": {},
           "billing": [],
           "lifecycle": {
-            "status": "unknown"
+            "status": "unknown",
+            "selectable": false,
+            "deprecated": true,
+            "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
           },
           "metadata": {
             "attributes": {
@@ -44753,9 +44937,13 @@
                 "serviceType",
                 "description",
                 "capabilities",
-                "source"
+                "source",
+                "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "deprecated",
+                "deprecationNotice"
+              ]
             },
             "sourceRecord": "compute/coding-plans/baidu-coding.json#minimax-m2.5",
             "automaticRouting": false
@@ -44792,7 +44980,10 @@
           "request": {},
           "billing": [],
           "lifecycle": {
-            "status": "unknown"
+            "status": "unknown",
+            "selectable": false,
+            "deprecated": true,
+            "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
           },
           "metadata": {
             "attributes": {
@@ -44808,9 +44999,13 @@
                 "serviceType",
                 "description",
                 "capabilities",
-                "source"
+                "source",
+                "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "deprecated",
+                "deprecationNotice"
+              ]
             },
             "sourceRecord": "compute/coding-plans/baidu-coding.json#minimax-m2.7",
             "automaticRouting": false
@@ -44846,7 +45041,13 @@
             "method": "none",
             "consoleUrl": "https://bailian.console.aliyun.com/"
           }
-        }
+        },
+        "tombstones": [
+          "glm-4.7",
+          "qwen3-coder-plus",
+          "qwen3-coder-next",
+          "qwen3-max-2026-01-23"
+        ]
       },
       "models": [
         {
@@ -45016,212 +45217,6 @@
           }
         },
         {
-          "apiModelId": "qwen3-coder-plus",
-          "modelRef": "qwen:qwen3-coder-plus",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/dashscope-coding.json#qwen3-coder-plus",
-              "verification": "inherited-not-reverified"
-            },
-            "contextWindow": {
-              "value": 1000000,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/dashscope-coding.json#qwen3-coder-plus",
-              "verification": "inherited-not-reverified"
-            },
-            "maxOutputTokens": {
-              "value": 65536,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/dashscope-coding.json#qwen3-coder-plus",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "code",
-                "tool_use"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/dashscope-coding.json#qwen3-coder-plus",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Qwen3 Coder Plus (Coding)",
-              "description": "百炼 Coding Plan，Qwen3 编程增强版，1M 上下文",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "source"
-              ],
-              "extraKeys": []
-            },
-            "sourceRecord": "compute/coding-plans/dashscope-coding.json#qwen3-coder-plus"
-          }
-        },
-        {
-          "apiModelId": "qwen3-coder-next",
-          "modelRef": "qwen:qwen3-coder-next",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/dashscope-coding.json#qwen3-coder-next",
-              "verification": "inherited-not-reverified"
-            },
-            "contextWindow": {
-              "value": 262144,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/dashscope-coding.json#qwen3-coder-next",
-              "verification": "inherited-not-reverified"
-            },
-            "maxOutputTokens": {
-              "value": 65536,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/dashscope-coding.json#qwen3-coder-next",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "code",
-                "tool_use"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/dashscope-coding.json#qwen3-coder-next",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Qwen3 Coder Next (Coding)",
-              "description": "百炼 Coding Plan，Qwen3 编程下一代实验模型，262K 上下文",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "source"
-              ],
-              "extraKeys": []
-            },
-            "sourceRecord": "compute/coding-plans/dashscope-coding.json#qwen3-coder-next"
-          }
-        },
-        {
-          "apiModelId": "qwen3-max-2026-01-23",
-          "modelRef": null,
-          "binding": {
-            "kind": "access-local",
-            "reason": "精确身份未证实；保留接入本地字段，禁止normalized/stripped/family制造原厂绑定。"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/dashscope-coding.json#qwen3-max-2026-01-23",
-              "verification": "inherited-not-reverified"
-            },
-            "contextWindow": {
-              "value": 262144,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/dashscope-coding.json#qwen3-max-2026-01-23",
-              "verification": "inherited-not-reverified"
-            },
-            "maxOutputTokens": {
-              "value": 65536,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/dashscope-coding.json#qwen3-max-2026-01-23",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "code",
-                "multilingual",
-                "tool_use",
-                "long_context",
-                "vision"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/dashscope-coding.json#qwen3-max-2026-01-23",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Qwen3 Max (Coding)",
-              "description": "百炼 Coding Plan，Qwen3 Max 旗舰模型，262K 上下文",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "source"
-              ],
-              "extraKeys": []
-            },
-            "sourceRecord": "compute/coding-plans/dashscope-coding.json#qwen3-max-2026-01-23",
-            "automaticRouting": false
-          }
-        },
-        {
           "apiModelId": "kimi-k2.5",
           "modelRef": "moonshot:kimi-k2.5",
           "binding": {
@@ -45337,66 +45332,6 @@
               "extraKeys": []
             },
             "sourceRecord": "compute/coding-plans/dashscope-coding.json#glm-5"
-          }
-        },
-        {
-          "apiModelId": "glm-4.7",
-          "modelRef": "zhipu:glm-4.7",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "contextWindow": {
-              "value": 202752,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/dashscope-coding.json#glm-4.7",
-              "verification": "inherited-not-reverified"
-            },
-            "maxOutputTokens": {
-              "value": 131072,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/dashscope-coding.json#glm-4.7",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "code",
-                "tool_use"
-              ],
-              "reason": "保留原接入标签；2026-10-05 按官网补 tool_use，其余标签未重新核验。",
-              "evidence": "https://help.aliyun.com/zh/model-studio/glm-4-7",
-              "verification": "tool-use-officially-verified-other-tags-inherited"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "GLM-4.7 (Coding)",
-              "description": "百炼 Coding Plan，智谱 GLM-4.7，200K 上下文",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "source"
-              ],
-              "extraKeys": []
-            },
-            "sourceRecord": "compute/coding-plans/dashscope-coding.json#glm-4.7"
           }
         },
         {
@@ -46686,7 +46621,7 @@
           "metadata": {
             "attributes": {
               "displayName": "GLM-4.7 (Token Plan)",
-              "description": "百炼 Token Plan，智谱 GLM-4.7，200K 上下文",
+              "description": "GLM-4.7，百炼 Token Plan 兼容预设，当前权限与限额需按账号确认",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -46993,18 +46928,6 @@
               "evidence": "compute/coding-plans/infini-coding.json#deepseek-v3",
               "verification": "inherited-not-reverified"
             },
-            "contextWindow": {
-              "value": 128000,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/infini-coding.json#deepseek-v3",
-              "verification": "inherited-not-reverified"
-            },
-            "maxOutputTokens": {
-              "value": 8192,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/infini-coding.json#deepseek-v3",
-              "verification": "inherited-not-reverified"
-            },
             "capabilities": {
               "value": [
                 "chat",
@@ -47025,7 +46948,7 @@
           "metadata": {
             "attributes": {
               "displayName": "DeepSeek V3 (芯穹 Coding)",
-              "description": "无问芯穹 Coding Plan，DeepSeek V3 编程优化",
+              "description": "无问芯穹旧套餐兼容标识，调用前请在服务列表核对实际模型 ID 与限额。",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -47035,8 +46958,6 @@
                 "displayName",
                 "serviceType",
                 "description",
-                "contextWindow",
-                "maxOutputTokens",
                 "capabilities",
                 "source"
               ],
@@ -47112,7 +47033,7 @@
           "metadata": {
             "attributes": {
               "displayName": "KwaiKAT Coder (Coding)",
-              "description": "快手 KwaiKAT Coding Plan，编程辅助模型",
+              "description": "快手万擎套餐兼容标识，实际 Model ID 需在已订阅的推理点确认。",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -47323,10 +47244,18 @@
           "metadata": {
             "attributes": {
               "displayName": "Speech 2.8 HD (Token Plan)",
-              "description": "speech-2.8-hd，存量订阅的可用性和额度以账号权益为准。",
+              "description": "speech-2.8-hd，同步合成每次少于 10000 字符。可用性和额度以账号权益为准。",
               "source": "preset"
             },
-            "recordedExtra": {},
+            "recordedExtra": {
+              "maxTextLength": 9999,
+              "supportedFormats": [
+                "mp3",
+                "wav",
+                "pcm",
+                "flac"
+              ]
+            },
             "projection": {
               "modelKeys": [
                 "modelName",
@@ -47334,9 +47263,13 @@
                 "serviceType",
                 "description",
                 "capabilities",
-                "source"
+                "source",
+                "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "maxTextLength",
+                "supportedFormats"
+              ]
             },
             "sourceRecord": "compute/coding-plans/minimax-coding.json#speech-2.8-hd"
           }
@@ -47369,10 +47302,18 @@
           "metadata": {
             "attributes": {
               "displayName": "Speech 2.8 Turbo (Token Plan)",
-              "description": "speech-2.8-turbo，存量订阅的可用性和额度以账号权益为准。",
+              "description": "speech-2.8-turbo，同步合成每次少于 10000 字符。可用性和额度以账号权益为准。",
               "source": "preset"
             },
-            "recordedExtra": {},
+            "recordedExtra": {
+              "maxTextLength": 9999,
+              "supportedFormats": [
+                "mp3",
+                "wav",
+                "pcm",
+                "flac"
+              ]
+            },
             "projection": {
               "modelKeys": [
                 "modelName",
@@ -47380,9 +47321,13 @@
                 "serviceType",
                 "description",
                 "capabilities",
-                "source"
+                "source",
+                "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "maxTextLength",
+                "supportedFormats"
+              ]
             },
             "sourceRecord": "compute/coding-plans/minimax-coding.json#speech-2.8-turbo"
           }
@@ -47413,10 +47358,12 @@
           "metadata": {
             "attributes": {
               "displayName": "Image 01 (Token Plan)",
-              "description": "image-01，存量订阅的可用性和额度以账号权益为准。",
+              "description": "image-01，提示词最多 1500 字符。存量套餐授权另核。",
               "source": "preset"
             },
-            "recordedExtra": {},
+            "recordedExtra": {
+              "maxPromptLength": 1500
+            },
             "projection": {
               "modelKeys": [
                 "modelName",
@@ -47424,9 +47371,12 @@
                 "serviceType",
                 "description",
                 "capabilities",
-                "source"
+                "source",
+                "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "maxPromptLength"
+              ]
             },
             "sourceRecord": "compute/coding-plans/minimax-coding.json#image-01"
           }
@@ -47458,10 +47408,12 @@
           "metadata": {
             "attributes": {
               "displayName": "Image 01 Live (Token Plan)",
-              "description": "image-01-live，存量订阅的可用性和额度以账号权益为准。",
+              "description": "image-01-live，提示词最多 1500 字符。存量套餐授权另核。",
               "source": "preset"
             },
-            "recordedExtra": {},
+            "recordedExtra": {
+              "maxPromptLength": 1500
+            },
             "projection": {
               "modelKeys": [
                 "modelName",
@@ -47469,9 +47421,12 @@
                 "serviceType",
                 "description",
                 "capabilities",
-                "source"
+                "source",
+                "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "maxPromptLength"
+              ]
             },
             "sourceRecord": "compute/coding-plans/minimax-coding.json#image-01-live"
           }
@@ -47504,10 +47459,16 @@
           "metadata": {
             "attributes": {
               "displayName": "海螺视频 2.3 (Token Plan)",
-              "description": "MiniMax-Hailuo-2.3，存量订阅的可用性和额度以账号权益为准。",
+              "description": "文生或图生视频，768P 支持 6 或 10 秒，1080P 仅 6 秒。可用性以套餐为准。",
               "source": "preset"
             },
-            "recordedExtra": {},
+            "recordedExtra": {
+              "maxVideoDuration": 10,
+              "supportedResolutions": [
+                "768p",
+                "1080p"
+              ]
+            },
             "projection": {
               "modelKeys": [
                 "modelName",
@@ -47515,9 +47476,13 @@
                 "serviceType",
                 "description",
                 "capabilities",
-                "source"
+                "source",
+                "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "maxVideoDuration",
+                "supportedResolutions"
+              ]
             },
             "sourceRecord": "compute/coding-plans/minimax-coding.json#MiniMax-Hailuo-2.3"
           }
@@ -47549,10 +47514,16 @@
           "metadata": {
             "attributes": {
               "displayName": "海螺视频 2.3 快速版 (Token Plan)",
-              "description": "MiniMax-Hailuo-2.3-Fast，存量订阅的可用性和额度以账号权益为准。",
+              "description": "仅图生视频，768P 支持 6 或 10 秒，1080P 仅 6 秒。可用性以套餐为准。",
               "source": "preset"
             },
-            "recordedExtra": {},
+            "recordedExtra": {
+              "maxVideoDuration": 10,
+              "supportedResolutions": [
+                "768p",
+                "1080p"
+              ]
+            },
             "projection": {
               "modelKeys": [
                 "modelName",
@@ -47560,9 +47531,13 @@
                 "serviceType",
                 "description",
                 "capabilities",
-                "source"
+                "source",
+                "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "maxVideoDuration",
+                "supportedResolutions"
+              ]
             },
             "sourceRecord": "compute/coding-plans/minimax-coding.json#MiniMax-Hailuo-2.3-Fast"
           }
@@ -47594,7 +47569,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Music 2.6 (Token Plan)",
-              "description": "MiniMax 歌曲生成，原厂音乐服务已停止向新用户开放。存量套餐的可用性和额度以账号为准。",
+              "description": "存量音乐入口。新用户无法开通，套餐是否包含该型号及额度需按账号确认。",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -48017,6 +47992,91 @@
       }
     },
     {
+      "id": "provider-moorethread-kuae-coding-001",
+      "category": "coding-plans",
+      "connection": {
+        "id": "provider-moorethread-kuae-coding-001",
+        "provider": "moorethread-kuae-coding",
+        "brandGroup": "moorethread-kuae",
+        "label": "摩尔线程夸娥云 Coding Plan",
+        "baseUrl": "https://coding-plan-endpoint.kuaecloud.net/v1",
+        "apiFormat": "openai-completions",
+        "apiKeyRef": "moorethread-kuae-coding",
+        "apiKeyVerified": false,
+        "enabled": false,
+        "status": "unconfigured",
+        "accessMode": "coding-plan",
+        "services": [
+          "chat"
+        ],
+        "codingPlan": {
+          "quotas": {},
+          "usageTracking": {
+            "method": "none"
+          }
+        }
+      },
+      "models": [
+        {
+          "apiModelId": "GLM-4.7",
+          "modelRef": null,
+          "binding": {
+            "kind": "access-local",
+            "reason": "夸娥云文档的套餐调用名。平台额度与上下文单独核对，不继承原厂按量合同。"
+          },
+          "overrides": {
+            "serviceType": {
+              "value": [
+                "chat"
+              ],
+              "reason": "夸娥云套餐明确列出的 GLM-4.7 编程和工具能力",
+              "evidence": "https://docs.mthreads.com/kuaecloud/kuaecloud-doc-online/coding_plan/plan_overview/",
+              "verification": "officially-verified-access-contract"
+            },
+            "capabilities": {
+              "value": [
+                "chat",
+                "code",
+                "tool_use"
+              ],
+              "reason": "夸娥云套餐明确列出的 GLM-4.7 编程和工具能力",
+              "evidence": "https://docs.mthreads.com/kuaecloud/kuaecloud-doc-online/coding_plan/plan_overview/",
+              "verification": "officially-verified-access-contract"
+            }
+          },
+          "request": {},
+          "billing": [],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "GLM-4.7（夸娥云）",
+              "description": "夸娥云 Coding Plan，使用独立套餐密钥。实际可用性和额度取决于订阅。",
+              "source": "preset"
+            },
+            "recordedExtra": {},
+            "projection": {
+              "modelKeys": [
+                "modelName",
+                "displayName",
+                "serviceType",
+                "description",
+                "capabilities",
+                "source"
+              ],
+              "extraKeys": []
+            },
+            "sourceRecord": "compute/coding-plans/moorethread-kuae-coding.json#GLM-4.7",
+            "automaticRouting": false
+          }
+        }
+      ],
+      "metadata": {
+        "sourceFile": "compute/coding-plans/moorethread-kuae-coding.json"
+      }
+    },
+    {
       "id": "provider-moorethread-coding-001",
       "category": "coding-plans",
       "connection": {
@@ -48077,7 +48137,7 @@
           "metadata": {
             "attributes": {
               "displayName": "MT Coder (Coding)",
-              "description": "摩尔线程 Coding Plan，国产 GPU 推理",
+              "description": "摩尔线程历史套餐标识。当前夸娥云接入地址和凭据不同，需单独核对。",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -48486,16 +48546,16 @@
               "verification": "input-modalities-verified-other-labels-inherited"
             },
             "contextWindow": {
-              "value": 1048576,
-              "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+              "value": 1024000,
+              "reason": "方舟 Coding Plan 个人版明确公布此短名的独立 1024K 窗口。以 Pi 同名示例的 1024000 作为保守预算，与按量 260628 的 256K 限制分开。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-plan-overview.md",
               "verification": "officially-verified-access-contract"
             },
             "maxOutputTokens": {
-              "value": 262144,
-              "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
+              "value": 256000,
+              "reason": "以方舟个人套餐表和同名 Pi 示例 256000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
           "request": {},
@@ -48598,16 +48658,16 @@
               "verification": "officially-verified-access-contract"
             },
             "contextWindow": {
-              "value": 1048576,
-              "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
+              "value": 1024000,
+              "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "maxOutputTokens": {
-              "value": 262144,
-              "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
+              "value": 256000,
+              "reason": "以方舟个人套餐表和同名 Pi 示例 256000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "capabilities": {
               "value": [
@@ -48667,16 +48727,16 @@
               "verification": "officially-verified-access-contract"
             },
             "contextWindow": {
-              "value": 1048576,
-              "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
+              "value": 1024000,
+              "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "maxOutputTokens": {
-              "value": 262144,
-              "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
+              "value": 256000,
+              "reason": "以方舟个人套餐表和同名 Pi 示例 256000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "capabilities": {
               "value": [
@@ -48737,15 +48797,15 @@
             },
             "contextWindow": {
               "value": 1048576,
-              "reason": "保守选取套餐标称预算与共享限制中较小值，未扩大原厂限制。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+              "reason": "以方舟个人套餐表和同名 Pi 示例 1049000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
               "verification": "local-policy-not-vendor-limit-proof"
             },
             "maxOutputTokens": {
-              "value": 1048576,
-              "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
+              "value": 1024000,
+              "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "capabilities": {
               "value": [
@@ -48813,16 +48873,16 @@
               "verification": "officially-verified-access-contract"
             },
             "contextWindow": {
-              "value": 1048576,
-              "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
+              "value": 1024000,
+              "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "maxOutputTokens": {
-              "value": 262144,
-              "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
+              "value": 256000,
+              "reason": "以方舟个人套餐表和同名 Pi 示例 256000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "capabilities": {
               "value": [
@@ -48881,16 +48941,16 @@
               "verification": "officially-verified-access-contract"
             },
             "contextWindow": {
-              "value": 1048576,
-              "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
+              "value": 1024000,
+              "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "maxOutputTokens": {
-              "value": 262144,
-              "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
+              "value": 256000,
+              "reason": "以方舟个人套餐表和同名 Pi 示例 256000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "capabilities": {
               "value": [
@@ -49020,14 +49080,14 @@
             },
             "contextWindow": {
               "value": 1000000,
-              "reason": "保守选取套餐标称预算与共享限制中较小值，未扩大原厂限制。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+              "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
               "verification": "local-policy-not-vendor-limit-proof"
             },
             "maxOutputTokens": {
               "value": 128000,
-              "reason": "保守选取套餐标称预算与共享限制中较小值，未扩大原厂限制。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+              "reason": "以方舟个人套餐表和同名 Pi 示例 128000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
               "verification": "local-policy-not-vendor-limit-proof"
             },
             "capabilities": {
@@ -49095,14 +49155,14 @@
             },
             "contextWindow": {
               "value": 1000000,
-              "reason": "保守选取套餐标称预算与共享限制中较小值，未扩大原厂限制。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+              "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
               "verification": "local-policy-not-vendor-limit-proof"
             },
             "maxOutputTokens": {
               "value": 384000,
-              "reason": "保守选取套餐标称预算与共享限制中较小值，未扩大原厂限制。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+              "reason": "以方舟个人套餐表和同名 Pi 示例 384000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
               "verification": "local-policy-not-vendor-limit-proof"
             },
             "capabilities": {
@@ -49162,16 +49222,16 @@
               "verification": "officially-verified-access-contract"
             },
             "contextWindow": {
-              "value": 1048576,
-              "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
+              "value": 1024000,
+              "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "maxOutputTokens": {
-              "value": 393216,
-              "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
+              "value": 384000,
+              "reason": "以方舟个人套餐表和同名 Pi 示例 384000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "capabilities": {
               "value": [
@@ -49230,16 +49290,16 @@
               "verification": "officially-verified-access-contract"
             },
             "contextWindow": {
-              "value": 1048576,
-              "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
+              "value": 1024000,
+              "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "maxOutputTokens": {
-              "value": 1048576,
-              "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-              "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-              "verification": "officially-verified-access-contract"
+              "value": 1024000,
+              "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "capabilities": {
               "value": [
@@ -50036,7 +50096,7 @@
         "description": "HappyHorse（快乐马）视频生成系列模型规格。通过阿里云百炼平台提供推理服务。官网：https://happyhorse.com。所有模型均为视频生成（video_gen），无上下文窗口概念。"
       },
       "kling.json": {
-        "description": "快手可灵视频生成系列模型规格。参数来源：config-center compute/providers/kling.json。所有模型均为视频生成（video_gen），无上下文窗口概念。"
+        "description": "可灵媒体规格。视频按精确版本记录，历史图像 ID 与旧模式名称不继承视频参数。"
       },
       "minimax.json": {
         "description": "MiniMax 系列模型规格。参数来源：config-center compute/providers/minimax.json。id 保留上游 model_name 原始写法（含大小写与点号），匹配时由匹配器归一化处理。"

@@ -27,7 +27,7 @@ test('方舟个人版只清退已过正式下线日的套餐预设，保留首�
   }
   assert.ok(direct.models.some(m => m.modelName === 'doubao-seed-2.1-turbo'))
   assert.equal(direct.models.find(m => m.modelName === 'doubao-seed-2.1-pro').contextWindow, 262144)
-  assert.equal(row('doubao-seed-2.1-pro').contextWindow, 1048576)
+  assert.equal(row('doubao-seed-2.1-pro').contextWindow, 1024000)
 })
 
 test('套餐短名不能命中旧 Seed 家族，跨渠道预算、音频及自动路由各自独立', () => {

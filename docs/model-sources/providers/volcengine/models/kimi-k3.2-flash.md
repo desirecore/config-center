@@ -6,6 +6,10 @@
 
 个人版套餐列明 1049K 窗口、1024K 最大输出，支持文本、图片、视频输入。K 参照同平台 256K 对应 262144 的口径换算。本仓预算按套餐标称上限和已有共享规格取较小值。套餐不继承按量费率，独立工具、采样、思考回放与账号权益待验。
 
+## 2026-12-26 批次 152 复核
+
+**北京个人套餐**  个人套餐预算取 1048576 / 1024000。参考 Pi 与 OpenCode 的同名示例，原有更低值不扩大。字段按官方套餐 K 表与 Pi 同名示例均可支持的预算登记，不声称示例就是上游硬上限。 [ark-cp-v152](../SOURCES.md#ark-cp-v152)、[ark-cp-pi-v152](../SOURCES.md#ark-cp-pi-v152)、[ark-cp-oc-v152](../SOURCES.md#ark-cp-oc-v152)
+
 ## 字段级来源记录
 
 ### compute/coding-plans/volcengine-coding.json
@@ -20,7 +24,7 @@
   ],
   "description": "方舟 Coding Plan 个人版，Kimi K3.2 Flash，按套餐额度抵扣。",
   "contextWindow": 1048576,
-  "maxOutputTokens": 1048576,
+  "maxOutputTokens": 1024000,
   "capabilities": [
     "chat",
     "vision",
@@ -40,7 +44,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kimi-k3.2-flash` | 1048576 / 1048576 | 套餐：未声明 / 未声明 | `modelName`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、`maxOutputTokens`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | [ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226) | partial | `185dd5a4d1a456293bdb411d65e84b25c82a46fb9a0d48bc47a3bf993f9eebd1` |
+| `kimi-k3.2-flash` | 1048576 / 1024000 | 套餐：未声明 / 未声明 | `modelName`→[ark-cp-v152](../SOURCES.md#ark-cp-v152)、`maxOutputTokens`→[ark-cp-v152](../SOURCES.md#ark-cp-v152) | [ark-cp-v152](../SOURCES.md#ark-cp-v152)、[ark-cp-pi-v152](../SOURCES.md#ark-cp-pi-v152)、[ark-cp-oc-v152](../SOURCES.md#ark-cp-oc-v152)、[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226) | partial | `7c6ac9c25622a01348934696185b9ceba439b81bf108af557610ffbbc08b2442` |
 
 <!-- source-metadata:start -->
 ```json

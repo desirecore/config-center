@@ -22,6 +22,10 @@
 
 [官方迁移文档](../SOURCES.md#p-mark-v151) 说明同步和流式 Chat Completions 仍可提交，按型号逐步改写到 Agent API。保留旧地址，不向 Agent API 发送 Sonar ID。移除三项预设的旧 token 和请求报价，未确认的费用不视为零。
 
+## 2026-12-26 批次 152
+
+[公开 OpenAPI](../SOURCES.md#p-openapi-v152) 定义了三条 Chat 标识和请求字段的校验范围。三条旧接入各自保留本仓既有预算，不再从共享规格给其他入口补全这些数字。实际账号限额仍需确认。
+
 ## 关联模型
 
 - [`sonar-pro`](../models/sonar-pro.md)

@@ -251,6 +251,66 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
 
 [官方入口](https://huggingface.co/MiniMaxAI/MiniMax-Text-01) · `fetched`。原厂权重卡区分训练上下文 100 万和权重推理最长 400 万，未确认旧 API 实际输出上限。
 
+## 2026-12-26 批次 152 深入核查
+
+对照原厂 CLI 固定提交中旧 Token Plan 权限错误提示、命令支持的 ID 与媒体 OpenAPI。下列上限约束已获权限时发出的请求，不证明任何个人账号拥有模型权限。M Plan 的现行档位、旧订阅特权与按量计价保持分离。
+
+### mm-errors-v152
+
+[官方源码](https://github.com/MiniMax-AI/cli/blob/95de8fee916b1f1ae1d96069b31b9d7be05ed391/src/errors/api.ts) · `fetched`。官方 CLI 在配额错误及 2061 模型权限错误下显示按请求路径区分的旧套餐提示。语音及 image-01 为 Plus 起，Hailuo 2.3 系列为 Max 起。此处没有每日额度。
+
+### cli-img-v152
+
+[官方源码](https://github.com/MiniMax-AI/cli/blob/95de8fee916b1f1ae1d96069b31b9d7be05ed391/src/commands/image/generate.ts) · `fetched`。旧图片命令将 image-01 和 image-01-live 送到同一接口，并将 H3 分开处理。
+
+### cli-vcmd-v152
+
+[官方源码](https://github.com/MiniMax-AI/cli/blob/95de8fee916b1f1ae1d96069b31b9d7be05ed391/src/commands/video/generate.ts) · `fetched`。视频命令区分标准版和 Fast，后者需要输入图像，不能直接文生视频。
+
+### cli-scmd-v152
+
+[官方源码](https://github.com/MiniMax-AI/cli/blob/95de8fee916b1f1ae1d96069b31b9d7be05ed391/src/commands/speech/synthesize.ts) · `fetched`。语音合成命令使用 speech-2.8-hd 为默认值并处理 T2A 格式，单次长度以 OpenAPI 的严格上限为准。
+
+### cli-quota-v152
+
+[官方源码](https://github.com/MiniMax-AI/cli/blob/95de8fee916b1f1ae1d96069b31b9d7be05ed391/src/output/quota-table.ts) · `fetched`。额度面板会区分某个模型在当前订阅不可用的情况，不能由 SDK 接受型号推定额度。
+
+### mm-speech-v152
+
+[官方入口](https://platform.minimax.cn/docs/api-reference/speech-t2a-http.md) · `fetched`。国内同步 T2A 的枚举包含两款 2.8 型号，文本必须少于 10000 字符，按本地支持范围收窄格式。
+
+### mm-img-v152
+
+[官方入口](https://platform.minimax.cn/docs/api-reference/image-generation-t2i.md) · `fetched`。旧图像生成接口接受两个 01 标识，提示词最多 1500 字符。Live 专属风格与普通版本分开。
+
+### mm-i2v-v152
+
+[官方入口](https://platform.minimax.cn/docs/api-reference/video-generation-i2v.md) · `fetched`。两款 Hailuo 2.3 的图生视频请求参数。时长与分辨率有组合限制。
+
+### mm-t2v-v152
+
+[官方入口](https://platform.minimax.cn/docs/api-reference/video-generation-t2v.md) · `fetched`。文生视频支持 Hailuo 2.3，未列 Fast。
+
+### mm-legacy-v152
+
+[官方入口](https://platform.minimax.cn/docs/m-plan/token-plan-notice.md) · `fetched`。旧 Token Plan 续费权益保留规则与升级到新 M Plan 后的权益区别。
+
+### mm-sub-v152
+
+[官方入口](https://platform.minimax.cn/docs/m-plan/intro.md) · `fetched`。当前 M Plan 列出的语音、H3 图片和视频权益。不能凭此认定原来的音乐或视频型号对新用户开放。
+
+### mm-music-v152
+
+[官方入口](https://platform.minimax.cn/docs/api-reference/music-generation.md) · `fetched`。音乐生成的原厂付费用户限制和请求结构，不提供现行订阅权益表。
+
+### mm-public-models-v152
+
+[官方入口](https://api.minimaxi.com/v1/models) · `unreadable`。旧媒体域名的 /v1/models 未认证返回 HTTP 401。
+
+### mm-cloud-models-v152
+
+[官方入口](https://api.minimax.cn/v1/models) · `unreadable`。新域名的 /v1/models 未认证返回 HTTP 401，未读取实际订阅名单。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -717,6 +777,144 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "a8b735fbc0545b042e4e676c79a5bc4aa98cbd06ea0ef55d93e41370c8290f12"
+    },
+    {
+      "id": "mm-errors-v152",
+      "url": "https://github.com/MiniMax-AI/cli/blob/95de8fee916b1f1ae1d96069b31b9d7be05ed391/src/errors/api.ts",
+      "kind": "official-repository",
+      "retrieval": "fetched",
+      "scope": "官方 CLI 在配额错误及 2061 模型权限错误下显示按请求路径区分的旧套餐提示。语音及 image-01 为 Plus 起，Hailuo 2.3 系列为 Max 起。此处没有每日额度。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://github.com/MiniMax-AI/cli/blob/95de8fee916b1f1ae1d96069b31b9d7be05ed391/src/errors/api.ts",
+      "contentSha256": "3063074c20c7fabf5b338d17031013f2251b9a55494e590becfc4e5e80dbfa8c"
+    },
+    {
+      "id": "cli-img-v152",
+      "url": "https://github.com/MiniMax-AI/cli/blob/95de8fee916b1f1ae1d96069b31b9d7be05ed391/src/commands/image/generate.ts",
+      "kind": "official-repository",
+      "retrieval": "fetched",
+      "scope": "旧图片命令将 image-01 和 image-01-live 送到同一接口，并将 H3 分开处理。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://github.com/MiniMax-AI/cli/blob/95de8fee916b1f1ae1d96069b31b9d7be05ed391/src/commands/image/generate.ts",
+      "contentSha256": "00e75331390aff1c7adc3d8e7f070a7275466d8e6b369052fa35e1b1cd2486e7"
+    },
+    {
+      "id": "cli-vcmd-v152",
+      "url": "https://github.com/MiniMax-AI/cli/blob/95de8fee916b1f1ae1d96069b31b9d7be05ed391/src/commands/video/generate.ts",
+      "kind": "official-repository",
+      "retrieval": "fetched",
+      "scope": "视频命令区分标准版和 Fast，后者需要输入图像，不能直接文生视频。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://github.com/MiniMax-AI/cli/blob/95de8fee916b1f1ae1d96069b31b9d7be05ed391/src/commands/video/generate.ts",
+      "contentSha256": "1f0dd114446604854c25736ac93a72ae220c3852798345d3b7ae5564c7725277"
+    },
+    {
+      "id": "cli-scmd-v152",
+      "url": "https://github.com/MiniMax-AI/cli/blob/95de8fee916b1f1ae1d96069b31b9d7be05ed391/src/commands/speech/synthesize.ts",
+      "kind": "official-repository",
+      "retrieval": "fetched",
+      "scope": "语音合成命令使用 speech-2.8-hd 为默认值并处理 T2A 格式，单次长度以 OpenAPI 的严格上限为准。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://github.com/MiniMax-AI/cli/blob/95de8fee916b1f1ae1d96069b31b9d7be05ed391/src/commands/speech/synthesize.ts",
+      "contentSha256": "a62e475ca2e6a97b6bf3f897c853eb317c0be06e62166e6fc504177cabbfe1ef"
+    },
+    {
+      "id": "cli-quota-v152",
+      "url": "https://github.com/MiniMax-AI/cli/blob/95de8fee916b1f1ae1d96069b31b9d7be05ed391/src/output/quota-table.ts",
+      "kind": "official-repository",
+      "retrieval": "fetched",
+      "scope": "额度面板会区分某个模型在当前订阅不可用的情况，不能由 SDK 接受型号推定额度。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://github.com/MiniMax-AI/cli/blob/95de8fee916b1f1ae1d96069b31b9d7be05ed391/src/output/quota-table.ts",
+      "contentSha256": "0d15cf07ffe5cabe6b8661e681ee54c92ba551b3dadef57589e461abfd2f2fa2"
+    },
+    {
+      "id": "mm-speech-v152",
+      "url": "https://platform.minimax.cn/docs/api-reference/speech-t2a-http.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "国内同步 T2A 的枚举包含两款 2.8 型号，文本必须少于 10000 字符，按本地支持范围收窄格式。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/speech-t2a-http.md",
+      "contentSha256": "cb1f1b87a855a3295873d231cca207e2e565f0b7ffdd587acf921cd9cb31b1b4"
+    },
+    {
+      "id": "mm-img-v152",
+      "url": "https://platform.minimax.cn/docs/api-reference/image-generation-t2i.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "旧图像生成接口接受两个 01 标识，提示词最多 1500 字符。Live 专属风格与普通版本分开。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/image-generation-t2i.md",
+      "contentSha256": "7cec01bd1cae63cf9b5aedc18308691e11ef7f54f22b09b0c7d4d1209ca0c2e3"
+    },
+    {
+      "id": "mm-i2v-v152",
+      "url": "https://platform.minimax.cn/docs/api-reference/video-generation-i2v.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "两款 Hailuo 2.3 的图生视频请求参数。时长与分辨率有组合限制。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/video-generation-i2v.md",
+      "contentSha256": "a91bc090b661aba81d178d9a15a3207326813a89c94cfe2a8b0f564ab791cc8c"
+    },
+    {
+      "id": "mm-t2v-v152",
+      "url": "https://platform.minimax.cn/docs/api-reference/video-generation-t2v.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "文生视频支持 Hailuo 2.3，未列 Fast。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/video-generation-t2v.md",
+      "contentSha256": "8cd5db8ef7e6020b15d4e226c35fe434cdb263417423e847293296b731d65419"
+    },
+    {
+      "id": "mm-legacy-v152",
+      "url": "https://platform.minimax.cn/docs/m-plan/token-plan-notice.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "旧 Token Plan 续费权益保留规则与升级到新 M Plan 后的权益区别。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.minimax.cn/docs/m-plan/token-plan-notice.md",
+      "contentSha256": "bd75fd8162dc582faa6aee464fa030f3e26f1bdc96b9940650192e70940dec28"
+    },
+    {
+      "id": "mm-sub-v152",
+      "url": "https://platform.minimax.cn/docs/m-plan/intro.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "当前 M Plan 列出的语音、H3 图片和视频权益。不能凭此认定原来的音乐或视频型号对新用户开放。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.minimax.cn/docs/m-plan/intro.md",
+      "contentSha256": "bd25accc3180a1e146c12b1a5cfb71c9dd76fc852076604220a8d143537c1bd9"
+    },
+    {
+      "id": "mm-music-v152",
+      "url": "https://platform.minimax.cn/docs/api-reference/music-generation.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "音乐生成的原厂付费用户限制和请求结构，不提供现行订阅权益表。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/music-generation.md",
+      "contentSha256": "8a26666efc10d1573b66c3614f7b741af4e02f856790beddb66fbb1855182177"
+    },
+    {
+      "id": "mm-public-models-v152",
+      "url": "https://api.minimaxi.com/v1/models",
+      "kind": "official-api",
+      "retrieval": "unreadable",
+      "scope": "旧媒体域名的 /v1/models 未认证返回 HTTP 401。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://api.minimaxi.com/v1/models"
+    },
+    {
+      "id": "mm-cloud-models-v152",
+      "url": "https://api.minimax.cn/v1/models",
+      "kind": "official-api",
+      "retrieval": "unreadable",
+      "scope": "新域名的 /v1/models 未认证返回 HTTP 401，未读取实际订阅名单。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://api.minimax.cn/v1/models"
     }
   ]
 }

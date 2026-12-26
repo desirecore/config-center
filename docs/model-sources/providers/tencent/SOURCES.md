@@ -187,6 +187,58 @@ Hy4 与 Hy4.1 Flash 的默认思考和推理档位，以及工具调用轮回填
 
 [官方入口](https://cloud.tencent.com/announce/detail/2328) · `fetched`。腾讯云智能体开发平台的视觉模型迁移。仅核对历史名称，不能证明按量接口参数。
 
+## 2026-12-26 批次 152 深入核查
+
+腾讯官方开源项目分别记录了旧平台的型号、SDK 参数转换与套餐示例。源码摘要取自固定提交的 UTF-8 源文件。模型库存储值只用于对应入口，历史示例不证明新套餐额度。两条套餐目录在未登录时均要求认证。
+
+### we-data-v152
+
+[官方源码](https://github.com/Tencent/WeKnora/blob/97f5362a8b4ab3fa6dbe0856c5fd9cce91311b05/internal/models/catalog/data/seed.json) · `fetched`。腾讯 WeKnora 的模型种子表。两个混元 2.0 精确日期版的推理开关、输入类型和 TurboS Vision 短名的窗口与最大输出。
+
+### we-api-v152
+
+[官方源码](https://github.com/Tencent/WeKnora/blob/97f5362a8b4ab3fa6dbe0856c5fd9cce91311b05/internal/models/providers/hunyuan.go) · `fetched`。WeKnora 供应商实现说明了旧 OpenAI 兼容端点与 Anthropic 路径的区别，2.0 两个日期 ID 只在后者有证明。
+
+### tvision-v152
+
+[官方源码](https://github.com/Tencent-Hunyuan/HunyuanVision/blob/61895cecc18a2ede2c8f8c921b9bec26130625f8/README.md) · `fetched`。腾讯混元视觉模型仓库采用 hunyuan-t1-vision-20250916，未声明无日期短名是等价请求。
+
+### t-campus-v152
+
+[官方源码](https://github.com/Tencent/campus-tokenhub/blob/ceb3585199249b1287c28ab674d3739b9a9b5df6/campus-tokenhub-assign/src/lib/onboarding/model-catalog.ts) · `fetched`。腾讯 campus-tokenhub 列出正式的视觉日期版和两款 Hy4。日期版的限额与 WeKnora 存档不同，不能套在旧短名上。
+
+### tx-harness-v152
+
+[官方源码](https://github.com/TencentCloud/octop-harness/blob/d4004a9e1a7173bdea1894b54fc7341cee5df5d4/src/octop_harness/providers/provider_template.json) · `fetched`。腾讯云 Octop Harness 的个人版旧地址模板中，Auto 只给输入预算，Hy4 另有 1024000 窗口和 64000 输出。企业版的 auto 为另一标识。
+
+### octop-thinking-v152
+
+[官方源码](https://github.com/TencentCloud/Octop/blob/ba107b303fd5e539f0a7fadb72e378f5bde28f13/src/octop/infra/agents/providers/reasoning.py) · `fetched`。腾讯云 Octop 保留了新旧 Token Plan 主机和 Auto 推理参数的转换路径。
+
+### octop-preset-v152
+
+[官方源码](https://github.com/TencentCloud/Octop/blob/ba107b303fd5e539f0a7fadb72e378f5bde28f13/src/octop/infra/agents/providers/presets.py) · `fetched`。腾讯云 Octop 的 Token Plan 推理适配规则。tc-code-latest、hy4 可切换 thinking，其他 hy4 前缀仅记录状态。
+
+### tx-memory-v152
+
+[官方源码](https://github.com/TencentCloud/octop-memory/blob/6d3ac2d881ab7642ad694b17ad4c2951549fd6e2/src/octop_memory/ports/llm/reasoning.py) · `fetched`。腾讯云 Octop Memory 对 hy4 和 hy4-flash 的 high、off 输入映射到 thinking 开关。不能单凭客户端代码扩充本仓的可选强度。
+
+### th-map-v152
+
+[官方源码](https://github.com/TencentCloud/THCLI/blob/c07c929873539cdf4867b262e9ae2cd93c225f50/src/core/agent/catalog.ts) · `fetched`。THCLI 按个人版通用套餐表的 tc-code-latest 识别目录，并按模型广场标签映射能力。该映射不约定固定路由。
+
+### thcli-tests-v152
+
+[官方源码](https://github.com/TencentCloud/THCLI/blob/c07c929873539cdf4867b262e9ae2cd93c225f50/test/agent-config.test.ts) · `fetched`。腾讯云 THCLI 对中国区个人套餐 OpenAI 协议地址的测试，佐证个人与企业虽共用地址，模型授权仍需区分。
+
+### tx-public-models-v152
+
+[官方入口](https://tokenhub.tencentmaas.com/plan/v3/models) · `unreadable`。国内 TokenHub 套餐模型目录匿名读取返回 HTTP 401，未取得账号动态授权或配额。
+
+### tx-legacy-public-models-v152
+
+[官方入口](https://api.lkeap.cloud.tencent.com/plan/v3/models) · `unreadable`。旧套餐模型目录匿名读取返回 HTTP 401，仅记录认证边界。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -493,6 +545,124 @@ Hy4 与 Hy4.1 Flash 的默认思考和推理档位，以及工具调用轮回填
       "checkedAt": "2026-12-26",
       "retrieval": "fetched",
       "contentSha256": "d99af2972e098d38b28fd1c6e7f5bd9b3b839578847a4b93f7c53fffff2e044b"
+    },
+    {
+      "id": "we-data-v152",
+      "url": "https://github.com/Tencent/WeKnora/blob/97f5362a8b4ab3fa6dbe0856c5fd9cce91311b05/internal/models/catalog/data/seed.json",
+      "kind": "official-repository",
+      "retrieval": "fetched",
+      "scope": "腾讯 WeKnora 的模型种子表。两个混元 2.0 精确日期版的推理开关、输入类型和 TurboS Vision 短名的窗口与最大输出。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://github.com/Tencent/WeKnora/blob/97f5362a8b4ab3fa6dbe0856c5fd9cce91311b05/internal/models/catalog/data/seed.json",
+      "contentSha256": "6c177e768e4f45d4893a1dc0fe518685f2c8d41e229a81a968c7dc84f19f55b9"
+    },
+    {
+      "id": "we-api-v152",
+      "url": "https://github.com/Tencent/WeKnora/blob/97f5362a8b4ab3fa6dbe0856c5fd9cce91311b05/internal/models/providers/hunyuan.go",
+      "kind": "official-repository",
+      "retrieval": "fetched",
+      "scope": "WeKnora 供应商实现说明了旧 OpenAI 兼容端点与 Anthropic 路径的区别，2.0 两个日期 ID 只在后者有证明。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://github.com/Tencent/WeKnora/blob/97f5362a8b4ab3fa6dbe0856c5fd9cce91311b05/internal/models/providers/hunyuan.go",
+      "contentSha256": "37ffd02de8bba407143d74ba7d6026680feb1fdee8e73e246ff30252439bf9ee"
+    },
+    {
+      "id": "tvision-v152",
+      "url": "https://github.com/Tencent-Hunyuan/HunyuanVision/blob/61895cecc18a2ede2c8f8c921b9bec26130625f8/README.md",
+      "kind": "official-repository",
+      "retrieval": "fetched",
+      "scope": "腾讯混元视觉模型仓库采用 hunyuan-t1-vision-20250916，未声明无日期短名是等价请求。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://github.com/Tencent-Hunyuan/HunyuanVision/blob/61895cecc18a2ede2c8f8c921b9bec26130625f8/README.md",
+      "contentSha256": "45685e0bddadc298fca43aadfc674ce2d4cb1b2437027bb5ca70d3777f082266"
+    },
+    {
+      "id": "t-campus-v152",
+      "url": "https://github.com/Tencent/campus-tokenhub/blob/ceb3585199249b1287c28ab674d3739b9a9b5df6/campus-tokenhub-assign/src/lib/onboarding/model-catalog.ts",
+      "kind": "official-repository",
+      "retrieval": "fetched",
+      "scope": "腾讯 campus-tokenhub 列出正式的视觉日期版和两款 Hy4。日期版的限额与 WeKnora 存档不同，不能套在旧短名上。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://github.com/Tencent/campus-tokenhub/blob/ceb3585199249b1287c28ab674d3739b9a9b5df6/campus-tokenhub-assign/src/lib/onboarding/model-catalog.ts",
+      "contentSha256": "0f80d51fc65575431bae58c43a77b3cae414458df4728f37008f0bc8e46cfbd2"
+    },
+    {
+      "id": "tx-harness-v152",
+      "url": "https://github.com/TencentCloud/octop-harness/blob/d4004a9e1a7173bdea1894b54fc7341cee5df5d4/src/octop_harness/providers/provider_template.json",
+      "kind": "official-repository",
+      "retrieval": "fetched",
+      "scope": "腾讯云 Octop Harness 的个人版旧地址模板中，Auto 只给输入预算，Hy4 另有 1024000 窗口和 64000 输出。企业版的 auto 为另一标识。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://github.com/TencentCloud/octop-harness/blob/d4004a9e1a7173bdea1894b54fc7341cee5df5d4/src/octop_harness/providers/provider_template.json",
+      "contentSha256": "e1af8dac048f7e8880b8f85609ff80d57796aa6efdb0a8fce05ceaf470b30033"
+    },
+    {
+      "id": "octop-thinking-v152",
+      "url": "https://github.com/TencentCloud/Octop/blob/ba107b303fd5e539f0a7fadb72e378f5bde28f13/src/octop/infra/agents/providers/reasoning.py",
+      "kind": "official-repository",
+      "retrieval": "fetched",
+      "scope": "腾讯云 Octop 保留了新旧 Token Plan 主机和 Auto 推理参数的转换路径。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://github.com/TencentCloud/Octop/blob/ba107b303fd5e539f0a7fadb72e378f5bde28f13/src/octop/infra/agents/providers/reasoning.py",
+      "contentSha256": "4ed55ff1a48278c7aa5ea078bfe1216c681d2d69ff13988bf9327dd46c6c272d"
+    },
+    {
+      "id": "octop-preset-v152",
+      "url": "https://github.com/TencentCloud/Octop/blob/ba107b303fd5e539f0a7fadb72e378f5bde28f13/src/octop/infra/agents/providers/presets.py",
+      "kind": "official-repository",
+      "retrieval": "fetched",
+      "scope": "腾讯云 Octop 的 Token Plan 推理适配规则。tc-code-latest、hy4 可切换 thinking，其他 hy4 前缀仅记录状态。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://github.com/TencentCloud/Octop/blob/ba107b303fd5e539f0a7fadb72e378f5bde28f13/src/octop/infra/agents/providers/presets.py",
+      "contentSha256": "3776eceb406baaf1d4b061a4c207a5389e73d6b603d6a876b9475b83ba2770fe"
+    },
+    {
+      "id": "tx-memory-v152",
+      "url": "https://github.com/TencentCloud/octop-memory/blob/6d3ac2d881ab7642ad694b17ad4c2951549fd6e2/src/octop_memory/ports/llm/reasoning.py",
+      "kind": "official-repository",
+      "retrieval": "fetched",
+      "scope": "腾讯云 Octop Memory 对 hy4 和 hy4-flash 的 high、off 输入映射到 thinking 开关。不能单凭客户端代码扩充本仓的可选强度。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://github.com/TencentCloud/octop-memory/blob/6d3ac2d881ab7642ad694b17ad4c2951549fd6e2/src/octop_memory/ports/llm/reasoning.py",
+      "contentSha256": "b89cba40ee8123aebc92759c3be3820817272dc4eadbd5901cc720fee5cf866f"
+    },
+    {
+      "id": "th-map-v152",
+      "url": "https://github.com/TencentCloud/THCLI/blob/c07c929873539cdf4867b262e9ae2cd93c225f50/src/core/agent/catalog.ts",
+      "kind": "official-repository",
+      "retrieval": "fetched",
+      "scope": "THCLI 按个人版通用套餐表的 tc-code-latest 识别目录，并按模型广场标签映射能力。该映射不约定固定路由。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://github.com/TencentCloud/THCLI/blob/c07c929873539cdf4867b262e9ae2cd93c225f50/src/core/agent/catalog.ts",
+      "contentSha256": "dfa634046333d29db1537eefa03d07ff8e0472e5eb0acf6eb2f5df778d3ff392"
+    },
+    {
+      "id": "thcli-tests-v152",
+      "url": "https://github.com/TencentCloud/THCLI/blob/c07c929873539cdf4867b262e9ae2cd93c225f50/test/agent-config.test.ts",
+      "kind": "official-repository",
+      "retrieval": "fetched",
+      "scope": "腾讯云 THCLI 对中国区个人套餐 OpenAI 协议地址的测试，佐证个人与企业虽共用地址，模型授权仍需区分。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://github.com/TencentCloud/THCLI/blob/c07c929873539cdf4867b262e9ae2cd93c225f50/test/agent-config.test.ts",
+      "contentSha256": "0805e610055728337c4feb183c9dc38cf4f6ec52956cd11f537092641dd44aa6"
+    },
+    {
+      "id": "tx-public-models-v152",
+      "url": "https://tokenhub.tencentmaas.com/plan/v3/models",
+      "kind": "official-api",
+      "retrieval": "unreadable",
+      "scope": "国内 TokenHub 套餐模型目录匿名读取返回 HTTP 401，未取得账号动态授权或配额。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://tokenhub.tencentmaas.com/plan/v3/models"
+    },
+    {
+      "id": "tx-legacy-public-models-v152",
+      "url": "https://api.lkeap.cloud.tencent.com/plan/v3/models",
+      "kind": "official-api",
+      "retrieval": "unreadable",
+      "scope": "旧套餐模型目录匿名读取返回 HTTP 401，仅记录认证边界。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://api.lkeap.cloud.tencent.com/plan/v3/models"
     }
   ]
 }

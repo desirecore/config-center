@@ -5,7 +5,13 @@
 - 精确模型 ID：`kimi-k2.5`。
 - 原始记录于 2026-10-03 迁移。此次补证范围见下文，尚未实测账号。
 
-## 2026-12-26 字段复核
+## 2026-12-26 目录与源码复核（批次 152）
+
+按量 K2.5 的替换型号不等同于旧套餐的实际后端。存量套餐的目录需鉴权，V1 与 V2 均不列入默认候选，保留显式配置。 [v152-bd-oldplan](../SOURCES.md#v152-bd-oldplan)、[v152-bd-report](../SOURCES.md#v152-bd-report)、[v152-bd-renewal](../SOURCES.md#v152-bd-renewal)、[v152-bd-model](../SOURCES.md#v152-bd-model)、[v152-bd-list](../SOURCES.md#v152-bd-list)、[v152-bd-retired](../SOURCES.md#v152-bd-retired)
+
+该接入的 `extra.deprecated` 用于兼容旧客户端的候选筛选。下方提示仅说明资格限制，不代表原厂宣布停服。
+
+## 2026-12-26 首轮核查（批次 151）
 
 固定型号表目前仅列 deepseek-v4-pro 和 glm-5.1。未证实该旧 ID 仍有套餐权限或原倍率，撤下旧倍率描述，保留存量配置待核。 [bd-plan-review-20261226](../SOURCES.md#bd-plan-review-20261226)、[bd-stop-plan-review-20261226](../SOURCES.md#bd-stop-plan-review-20261226)
 
@@ -38,7 +44,9 @@
     "tool_use"
   ],
   "description": "Kimi K2.5，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
-  "displayName": "Kimi K2.5"
+  "displayName": "Kimi K2.5",
+  "extra.deprecated": true,
+  "extra.deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
 }
 ```
 <!-- source-details:end -->
@@ -47,7 +55,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kimi-k2.5` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[baidu-plan](../SOURCES.md#baidu-plan) | [baidu-plan](../SOURCES.md#baidu-plan)、[qianfan-function-calling](../SOURCES.md#qianfan-function-calling)、[qianfan-coding-plan-tools](../SOURCES.md#qianfan-coding-plan-tools)、[bd-plan-review-20261226](../SOURCES.md#bd-plan-review-20261226)、[bd-stop-plan-review-20261226](../SOURCES.md#bd-stop-plan-review-20261226) | partial | `5a25871cc8aa9e3498c21ee6bf65640600c16a750e850d38712e202cf40413c4` |
+| `kimi-k2.5` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[baidu-plan](../SOURCES.md#baidu-plan) | [baidu-plan](../SOURCES.md#baidu-plan)、[qianfan-function-calling](../SOURCES.md#qianfan-function-calling)、[qianfan-coding-plan-tools](../SOURCES.md#qianfan-coding-plan-tools)、[bd-plan-review-20261226](../SOURCES.md#bd-plan-review-20261226)、[bd-stop-plan-review-20261226](../SOURCES.md#bd-stop-plan-review-20261226)、[v152-bd-oldplan](../SOURCES.md#v152-bd-oldplan)、[v152-bd-report](../SOURCES.md#v152-bd-report)、[v152-bd-renewal](../SOURCES.md#v152-bd-renewal)、[v152-bd-model](../SOURCES.md#v152-bd-model)、[v152-bd-list](../SOURCES.md#v152-bd-list)、[v152-bd-retired](../SOURCES.md#v152-bd-retired) | partial | `5132b5f56949148bf0ee04efe1ec015dd8f181069a84e302b257f611be400c2e` |
 
 - 2026-10-05 工具调用核对：`capabilities` 增加 `tool_use`。千帆 Function calling 文档「支持模型范围」列有 kimi-k2.5；Coding Plan 文档可配置的 Model Name 含 kimi-k2.5。套餐当前可用性未重新核实。依据：[qianfan-function-calling](../SOURCES.md#qianfan-function-calling)、[qianfan-coding-plan-tools](../SOURCES.md#qianfan-coding-plan-tools)。本次只核对工具调用一项，其余标签仍是本仓产品标签，核验状态不变。
 

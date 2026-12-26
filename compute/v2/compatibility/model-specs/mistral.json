@@ -75,17 +75,15 @@
       }
     },
     {
-      "displayName": "Mistral Large",
-      "family": "mistral-large-2512",
+      "displayName": "Mistral Large 4 (latest)",
       "match": {
         "exact": [
-          "mistral-large-latest",
-          "mistral-large-2512"
+          "mistral-large-latest"
         ]
       },
       "id": "mistral-large-latest",
       "spec": {
-        "contextWindow": 256000,
+        "contextWindow": 1000000,
         "capabilities": [
           "chat",
           "reasoning",
@@ -97,7 +95,11 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 0.7
+        "supportsReasoning": true,
+        "description": "Mistral Large 的浮动别名，当前指向 Large 4，原厂 1M 窗口，始终推理。",
+        "extra": {
+          "thinkingOnly": true
+        }
       }
     },
     {
@@ -202,6 +204,31 @@
         ],
         "supportsReasoning": true,
         "description": "Mistral 5 Nano 公开预览版，支持图文输入、结构化输出和函数调用"
+      }
+    },
+    {
+      "displayName": "Mistral Large 3",
+      "family": "mistral-large-2512",
+      "match": {
+        "exact": [
+          "mistral-large-2512",
+          "mistral-large-3-25-12"
+        ]
+      },
+      "id": "mistral-large-2512",
+      "spec": {
+        "contextWindow": 256000,
+        "capabilities": [
+          "chat",
+          "code",
+          "vision",
+          "tool_use",
+          "long_context"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "description": "Mistral Large 3 固定版本，原厂 256K 窗口，官方公告将于 2027-04-30 退役。"
       }
     }
   ]

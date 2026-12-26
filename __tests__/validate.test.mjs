@@ -408,7 +408,7 @@ describe('真实数据全量校验', () => {
       const modelSpec = openai.specs.find((item) => item.id === id)
       assert.ok(modelSpec, `model-specs/openai.json 缺少 ${id}`)
       assert.equal(modelSpec.family, id)
-      assert.deepEqual(modelSpec.match.exact, [id])
+      assert.deepEqual(modelSpec.match.exact, [id, `openai/${id}`])
       assert.equal('patterns' in modelSpec.match, false)
       assert.equal(modelSpec.spec.contextWindow, 1050000)
       assert.equal(modelSpec.spec.maxOutputTokens, 128000)

@@ -27,7 +27,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "摩尔线程 Coding Plan，国产 GPU 推理",
+      "description": "摩尔线程历史套餐标识。当前夸娥云接入地址和凭据不同，需单独核对。",
       "capabilities": [
         "chat",
         "code"

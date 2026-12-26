@@ -13,6 +13,10 @@
 
 **套餐接入**  公开 GenStudio 接入指南只确认普通 /maas/v1，未证实旧 Coding Plan 的 deepseek-v3、128000 窗口或 8192 输出。 [infini-mod-v151](../SOURCES.md#infini-mod-v151)、[infini-deepseek-v151](../SOURCES.md#infini-deepseek-v151)、[infini-code-v151](../SOURCES.md#infini-code-v151)
 
+## 2026-12-26 批次 152 复核
+
+**套餐**　原套餐和 GenStudio 两个模型目录均需认证。官方 OpenCode 与 CC Switch 指南仅列通用 /maas/v1，未证实旧套餐的 deepseek-v3 限额。撤掉 128000/8192 未证硬限制，保留原地址。 [infini-public-models-v152](../SOURCES.md#infini-public-models-v152) [infini-maas-v152](../SOURCES.md#infini-maas-v152) [infini-id37-v152](../SOURCES.md#infini-id37-v152) [infini-cc-v152](../SOURCES.md#infini-cc-v152) [infini-oc-v152](../SOURCES.md#infini-oc-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -26,17 +30,17 @@
 <!-- source-details: {"config":"compute/coding-plans/infini-coding.json","id":"deepseek-v3"} -->
 ```json
 {
-  "contextWindow": 128000,
-  "maxOutputTokens": 8192,
   "serviceType": [
     "chat"
   ],
+  "description": "无问芯穹旧套餐兼容标识，调用前请在服务列表核对实际模型 ID 与限额。",
   "capabilities": [
     "chat",
     "reasoning",
     "code",
     "multilingual"
-  ]
+  ],
+  "source": "preset"
 }
 ```
 <!-- source-details:end -->
@@ -45,7 +49,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-v3` | 128000 / 8192 | 套餐：未声明 / 未声明 | 待核实 | [infini-mod-v151](../SOURCES.md#infini-mod-v151)、[infini-deepseek-v151](../SOURCES.md#infini-deepseek-v151)、[infini-code-v151](../SOURCES.md#infini-code-v151)、[infini](../SOURCES.md#infini) | pending | `a57f345eac4899609deadff3264d38ed6265392a5f31cf66b88a60c67f5be07b` |
+| `deepseek-v3` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [infini-mod-v151](../SOURCES.md#infini-mod-v151)、[infini-deepseek-v151](../SOURCES.md#infini-deepseek-v151)、[infini-code-v151](../SOURCES.md#infini-code-v151)、[infini](../SOURCES.md#infini)、[infini-public-models-v152](../SOURCES.md#infini-public-models-v152)、[infini-maas-v152](../SOURCES.md#infini-maas-v152)、[infini-id37-v152](../SOURCES.md#infini-id37-v152)、[infini-cc-v152](../SOURCES.md#infini-cc-v152)、[infini-oc-v152](../SOURCES.md#infini-oc-v152) | pending | `f262d2cb1f9fc0c5d5ff2ef54942402cd29a650586ac7a15de2df2c404ffff2f` |
 
 ## 下次更新核查
 

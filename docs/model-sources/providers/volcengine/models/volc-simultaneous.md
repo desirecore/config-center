@@ -18,6 +18,14 @@
 
 **共享规格和接入**  方舟实时同传要求 clasi WebSocket，旧 doubao-clasi-s2t-241215 已关停。未找到此短名的上游 ID，默认用途映射仍待端到端验证。 [volc-sim-v151](../SOURCES.md#volc-sim-v151)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)
 
+## 2026-12-26 批次 152 复核
+
+**北京按量 API**  OneSDK 示例、方舟 CLASI 与豆包语音同传均使用专用实时会话，路径和资源参数各异，未找到短名转换。V1 禁止菜单选用，V2 拒绝未适配协议。 [ark-sdk-one-v152](../SOURCES.md#ark-sdk-one-v152)、[ark-ast-v152](../SOURCES.md#ark-ast-v152)、[ark-clasi-v152](../SOURCES.md#ark-clasi-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)
+
+**共享规格**  OneSDK 示例、方舟 CLASI 与豆包语音同传均使用专用实时会话，路径和资源参数各异，未找到短名转换。保留本地标识，不据接口说明补模型事实。 [ark-sdk-one-v152](../SOURCES.md#ark-sdk-one-v152)、[ark-ast-v152](../SOURCES.md#ark-ast-v152)、[ark-clasi-v152](../SOURCES.md#ark-clasi-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)
+
+v10.0.225 的原始对话入口没有为此短名提供所需协议。V1 的 `extra.deprecated` 仅用于选择器，不能保证阻断显式调用。候选 V2 在协议层标记 `unsupported`。
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -34,11 +42,17 @@
   "serviceType": [
     "simultaneous_interpret"
   ],
+  "description": "火山引擎同声传译，支持中英双向",
   "capabilities": [
     "simultaneous_interpretation",
     "chinese_optimized",
     "low_latency"
-  ]
+  ],
+  "extra": {
+    "streamingSupported": true,
+    "deprecated": true,
+    "deprecationNotice": "实时同传需要独立的同传 WebSocket 会话，当前接入未适配。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -47,7 +61,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `volc-simultaneous` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [volc-sim-v151](../SOURCES.md#volc-sim-v151)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-sim-api-20261226](../SOURCES.md#ark-sim-api-20261226) | pending | `f17575f711397767a93f8119a3a43b654de2b44defc5c2f74acc7e6b24a24607` |
+| `volc-simultaneous` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [ark-sdk-one-v152](../SOURCES.md#ark-sdk-one-v152)、[ark-ast-v152](../SOURCES.md#ark-ast-v152)、[ark-clasi-v152](../SOURCES.md#ark-clasi-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[volc-sim-v151](../SOURCES.md#volc-sim-v151)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-sim-api-20261226](../SOURCES.md#ark-sim-api-20261226) | pending | `8da626ab5a05f95b18913411d82ff42ab58cc6a07a7b329f71d8b629f0e483ef` |
 
 ### compute/model-specs/volcengine.json
 
@@ -74,7 +88,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `volc-simultaneous` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [volc-sim-v151](../SOURCES.md#volc-sim-v151)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-sim-api-20261226](../SOURCES.md#ark-sim-api-20261226) | pending | `b50ab2732cda30b882d6d58a8af583b007d2077fafdf03f909f5ca6ba4be1b3b` |
+| `volc-simultaneous` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [ark-sdk-one-v152](../SOURCES.md#ark-sdk-one-v152)、[ark-ast-v152](../SOURCES.md#ark-ast-v152)、[ark-clasi-v152](../SOURCES.md#ark-clasi-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[volc-sim-v151](../SOURCES.md#volc-sim-v151)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-sim-api-20261226](../SOURCES.md#ark-sim-api-20261226) | pending | `b50ab2732cda30b882d6d58a8af583b007d2077fafdf03f909f5ca6ba4be1b3b` |
 
 ## 下次更新核查
 

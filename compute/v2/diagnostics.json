@@ -1,9 +1,9 @@
 {
-  "specs": 352,
-  "accesses": 43,
-  "models": 348,
+  "specs": 355,
+  "accesses": 44,
+  "models": 343,
   "bindings": {
-    "exact": 322,
+    "exact": 317,
     "access-local": 17,
     "dynamic": 9
   },
@@ -872,15 +872,6 @@
     },
     {
       "accessId": "provider-mistral-001",
-      "apiModelId": "mistral-large-latest",
-      "field": "defaultTopP",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/mistral.json#mistral-large-latest",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-mistral-001",
       "apiModelId": "mistral-small-latest",
       "field": "capabilities",
       "value": [
@@ -1294,15 +1285,6 @@
       "reason": "订阅单次输出上限未单列，保留原有规划预算",
       "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
       "verification": "local-policy-not-vendor-limit-proof"
-    },
-    {
-      "accessId": "provider-openai-codex-plan-001",
-      "apiModelId": "gpt-reserve",
-      "field": "contextWindow",
-      "value": 272000,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openai-codex.json#gpt-reserve",
-      "verification": "inherited-not-reverified"
     },
     {
       "accessId": "provider-openai-codex-plan-001",
@@ -2095,9 +2077,18 @@
       "apiModelId": "qwen/qwen3.8-max-prime",
       "field": "maxOutputTokens",
       "value": 131072,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openrouter.json#qwen/qwen3.8-max-prime",
-      "verification": "inherited-not-reverified"
+      "reason": "OpenRouter 唯一 Alibaba 托管端点的独立上限",
+      "evidence": "https://openrouter.ai/api/v1/models/qwen/qwen3.8-max-prime/endpoints",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-openrouter-001",
+      "apiModelId": "qwen/qwen3.8-max-prime",
+      "field": "maxInputTokens",
+      "value": 983616,
+      "reason": "OpenRouter 唯一 Alibaba 托管端点的独立上限",
+      "evidence": "https://openrouter.ai/api/v1/models/qwen/qwen3.8-max-prime/endpoints",
+      "verification": "officially-verified-access-contract"
     },
     {
       "accessId": "provider-openrouter-001",
@@ -3179,6 +3170,60 @@
       "verification": "officially-verified-access-contract"
     },
     {
+      "accessId": "provider-perplexity-001",
+      "apiModelId": "sonar-pro",
+      "field": "contextWindow",
+      "value": 200000,
+      "reason": "兼容客户端保留的本地规划预算，Perplexity 未按型号确认转发后的硬上限",
+      "evidence": "https://docs.perplexity.ai/openapi.json",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-perplexity-001",
+      "apiModelId": "sonar-pro",
+      "field": "maxOutputTokens",
+      "value": 8192,
+      "reason": "兼容客户端保留的本地规划预算，Perplexity 未按型号确认转发后的硬上限",
+      "evidence": "https://docs.perplexity.ai/openapi.json",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-perplexity-001",
+      "apiModelId": "sonar-reasoning-pro",
+      "field": "contextWindow",
+      "value": 128000,
+      "reason": "兼容客户端保留的本地规划预算，Perplexity 未按型号确认转发后的硬上限",
+      "evidence": "https://docs.perplexity.ai/openapi.json",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-perplexity-001",
+      "apiModelId": "sonar-reasoning-pro",
+      "field": "maxOutputTokens",
+      "value": 8192,
+      "reason": "兼容客户端保留的本地规划预算，Perplexity 未按型号确认转发后的硬上限",
+      "evidence": "https://docs.perplexity.ai/openapi.json",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-perplexity-001",
+      "apiModelId": "sonar",
+      "field": "contextWindow",
+      "value": 128000,
+      "reason": "兼容客户端保留的本地规划预算，Perplexity 未按型号确认转发后的硬上限",
+      "evidence": "https://docs.perplexity.ai/openapi.json",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-perplexity-001",
+      "apiModelId": "sonar",
+      "field": "maxOutputTokens",
+      "value": 4096,
+      "reason": "兼容客户端保留的本地规划预算，Perplexity 未按型号确认转发后的硬上限",
+      "evidence": "https://docs.perplexity.ai/openapi.json",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
       "accessId": "provider-siliconflow-001",
       "apiModelId": "Qwen/Qwen3.8-27B",
       "field": "serviceType",
@@ -3379,8 +3424,8 @@
     {
       "accessId": "provider-volcengine-001",
       "apiModelId": "doubao-seed-2.0-lite",
-      "field": "maxOutputTokens",
-      "value": 128000,
+      "field": "defaultTopP",
+      "value": 0.7,
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/volcengine.json#doubao-seed-2.0-lite",
       "verification": "inherited-not-reverified"
@@ -3388,20 +3433,11 @@
     {
       "accessId": "provider-volcengine-001",
       "apiModelId": "doubao-seed-2.0-lite",
-      "field": "defaultTopP",
-      "value": 0.7,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/volcengine.json#doubao-seed-2.0-lite",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-volcengine-001",
-      "apiModelId": "doubao-seed-2.0-mini",
-      "field": "maxOutputTokens",
-      "value": 128000,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/volcengine.json#doubao-seed-2.0-mini",
-      "verification": "inherited-not-reverified"
+      "field": "maxInputTokens",
+      "value": 229376,
+      "reason": "方舟按量 260428 LTS 版本独立输入上限 224K，按每 K 1024 token 换算。",
+      "evidence": "https://docs.volcengine.com/docs/zh/ark/model-list.md",
+      "verification": "officially-verified-access-contract"
     },
     {
       "accessId": "provider-volcengine-001",
@@ -3411,6 +3447,15 @@
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/volcengine.json#doubao-seed-2.0-mini",
       "verification": "inherited-not-reverified"
+    },
+    {
+      "accessId": "provider-volcengine-001",
+      "apiModelId": "doubao-seed-2.0-mini",
+      "field": "maxInputTokens",
+      "value": 229376,
+      "reason": "方舟按量 260428 LTS 版本独立输入上限 224K，按每 K 1024 token 换算。",
+      "evidence": "https://docs.volcengine.com/docs/zh/ark/model-list.md",
+      "verification": "officially-verified-access-contract"
     },
     {
       "accessId": "provider-volcengine-001",
@@ -4337,136 +4382,6 @@
     },
     {
       "accessId": "provider-dashscope-coding-001",
-      "apiModelId": "qwen3-coder-plus",
-      "field": "serviceType",
-      "value": [
-        "chat"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/dashscope-coding.json#qwen3-coder-plus",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-coding-001",
-      "apiModelId": "qwen3-coder-plus",
-      "field": "contextWindow",
-      "value": 1000000,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/dashscope-coding.json#qwen3-coder-plus",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-coding-001",
-      "apiModelId": "qwen3-coder-plus",
-      "field": "maxOutputTokens",
-      "value": 65536,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/dashscope-coding.json#qwen3-coder-plus",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-coding-001",
-      "apiModelId": "qwen3-coder-plus",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "code",
-        "tool_use"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/dashscope-coding.json#qwen3-coder-plus",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-coding-001",
-      "apiModelId": "qwen3-coder-next",
-      "field": "serviceType",
-      "value": [
-        "chat"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/dashscope-coding.json#qwen3-coder-next",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-coding-001",
-      "apiModelId": "qwen3-coder-next",
-      "field": "contextWindow",
-      "value": 262144,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/dashscope-coding.json#qwen3-coder-next",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-coding-001",
-      "apiModelId": "qwen3-coder-next",
-      "field": "maxOutputTokens",
-      "value": 65536,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/dashscope-coding.json#qwen3-coder-next",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-coding-001",
-      "apiModelId": "qwen3-coder-next",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "code",
-        "tool_use"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/dashscope-coding.json#qwen3-coder-next",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-coding-001",
-      "apiModelId": "qwen3-max-2026-01-23",
-      "field": "serviceType",
-      "value": [
-        "chat"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/dashscope-coding.json#qwen3-max-2026-01-23",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-coding-001",
-      "apiModelId": "qwen3-max-2026-01-23",
-      "field": "contextWindow",
-      "value": 262144,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/dashscope-coding.json#qwen3-max-2026-01-23",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-coding-001",
-      "apiModelId": "qwen3-max-2026-01-23",
-      "field": "maxOutputTokens",
-      "value": 65536,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/dashscope-coding.json#qwen3-max-2026-01-23",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-coding-001",
-      "apiModelId": "qwen3-max-2026-01-23",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "code",
-        "multilingual",
-        "tool_use",
-        "long_context",
-        "vision"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/dashscope-coding.json#qwen3-max-2026-01-23",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-coding-001",
       "apiModelId": "kimi-k2.5",
       "field": "contextWindow",
       "value": 262144,
@@ -4523,38 +4438,6 @@
       "reason": "preserved-access-contract",
       "evidence": "compute/coding-plans/dashscope-coding.json#glm-5",
       "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-coding-001",
-      "apiModelId": "glm-4.7",
-      "field": "contextWindow",
-      "value": 202752,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/dashscope-coding.json#glm-4.7",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-coding-001",
-      "apiModelId": "glm-4.7",
-      "field": "maxOutputTokens",
-      "value": 131072,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/dashscope-coding.json#glm-4.7",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-coding-001",
-      "apiModelId": "glm-4.7",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "code",
-        "tool_use"
-      ],
-      "reason": "保留原接入标签；2026-10-05 按官网补 tool_use，其余标签未重新核验。",
-      "evidence": "https://help.aliyun.com/zh/model-studio/glm-4-7",
-      "verification": "tool-use-officially-verified-other-tags-inherited"
     },
     {
       "accessId": "provider-dashscope-coding-001",
@@ -4969,24 +4852,6 @@
     {
       "accessId": "provider-infini-coding-001",
       "apiModelId": "deepseek-v3",
-      "field": "contextWindow",
-      "value": 128000,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/infini-coding.json#deepseek-v3",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-infini-coding-001",
-      "apiModelId": "deepseek-v3",
-      "field": "maxOutputTokens",
-      "value": 8192,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/infini-coding.json#deepseek-v3",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-infini-coding-001",
-      "apiModelId": "deepseek-v3",
       "field": "capabilities",
       "value": [
         "chat",
@@ -5252,6 +5117,30 @@
       "evidence": "https://www.kimi.com/code/docs/en/kimi-code/models"
     },
     {
+      "accessId": "provider-moorethread-kuae-coding-001",
+      "apiModelId": "GLM-4.7",
+      "field": "serviceType",
+      "value": [
+        "chat"
+      ],
+      "reason": "夸娥云套餐明确列出的 GLM-4.7 编程和工具能力",
+      "evidence": "https://docs.mthreads.com/kuaecloud/kuaecloud-doc-online/coding_plan/plan_overview/",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-moorethread-kuae-coding-001",
+      "apiModelId": "GLM-4.7",
+      "field": "capabilities",
+      "value": [
+        "chat",
+        "code",
+        "tool_use"
+      ],
+      "reason": "夸娥云套餐明确列出的 GLM-4.7 编程和工具能力",
+      "evidence": "https://docs.mthreads.com/kuaecloud/kuaecloud-doc-online/coding_plan/plan_overview/",
+      "verification": "officially-verified-access-contract"
+    },
+    {
       "accessId": "provider-moorethread-coding-001",
       "apiModelId": "mt-coder",
       "field": "serviceType",
@@ -5383,19 +5272,19 @@
       "accessId": "provider-volcengine-coding-001",
       "apiModelId": "doubao-seed-2.1-pro",
       "field": "contextWindow",
-      "value": 1048576,
-      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "value": 1024000,
+      "reason": "方舟 Coding Plan 个人版明确公布此短名的独立 1024K 窗口。以 Pi 同名示例的 1024000 作为保守预算，与按量 260628 的 256K 限制分开。",
+      "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-plan-overview.md",
       "verification": "officially-verified-access-contract"
     },
     {
       "accessId": "provider-volcengine-coding-001",
       "apiModelId": "doubao-seed-2.1-pro",
       "field": "maxOutputTokens",
-      "value": 262144,
-      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-      "verification": "officially-verified-access-contract"
+      "value": 256000,
+      "reason": "以方舟个人套餐表和同名 Pi 示例 256000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+      "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-volcengine-coding-001",
@@ -5437,19 +5326,19 @@
       "accessId": "provider-volcengine-coding-001",
       "apiModelId": "doubao-seed-2.2-turbo",
       "field": "contextWindow",
-      "value": 1048576,
-      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-      "verification": "officially-verified-access-contract"
+      "value": 1024000,
+      "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+      "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-volcengine-coding-001",
       "apiModelId": "doubao-seed-2.2-turbo",
       "field": "maxOutputTokens",
-      "value": 262144,
-      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-      "verification": "officially-verified-access-contract"
+      "value": 256000,
+      "reason": "以方舟个人套餐表和同名 Pi 示例 256000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+      "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-volcengine-coding-001",
@@ -5481,19 +5370,19 @@
       "accessId": "provider-volcengine-coding-001",
       "apiModelId": "coze-2.2-turbo",
       "field": "contextWindow",
-      "value": 1048576,
-      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-      "verification": "officially-verified-access-contract"
+      "value": 1024000,
+      "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+      "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-volcengine-coding-001",
       "apiModelId": "coze-2.2-turbo",
       "field": "maxOutputTokens",
-      "value": 262144,
-      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-      "verification": "officially-verified-access-contract"
+      "value": 256000,
+      "reason": "以方舟个人套餐表和同名 Pi 示例 256000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+      "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-volcengine-coding-001",
@@ -5526,18 +5415,18 @@
       "apiModelId": "kimi-k3.2-flash",
       "field": "contextWindow",
       "value": 1048576,
-      "reason": "保守选取套餐标称预算与共享限制中较小值，未扩大原厂限制。",
-      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "reason": "以方舟个人套餐表和同名 Pi 示例 1049000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+      "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
       "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-volcengine-coding-001",
       "apiModelId": "kimi-k3.2-flash",
       "field": "maxOutputTokens",
-      "value": 1048576,
-      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-      "verification": "officially-verified-access-contract"
+      "value": 1024000,
+      "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+      "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-volcengine-coding-001",
@@ -5568,19 +5457,19 @@
       "accessId": "provider-volcengine-coding-001",
       "apiModelId": "doubao-seed-evolving",
       "field": "contextWindow",
-      "value": 1048576,
-      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-      "verification": "officially-verified-access-contract"
+      "value": 1024000,
+      "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+      "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-volcengine-coding-001",
       "apiModelId": "doubao-seed-evolving",
       "field": "maxOutputTokens",
-      "value": 262144,
-      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-      "verification": "officially-verified-access-contract"
+      "value": 256000,
+      "reason": "以方舟个人套餐表和同名 Pi 示例 256000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+      "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-volcengine-coding-001",
@@ -5611,19 +5500,19 @@
       "accessId": "provider-volcengine-coding-001",
       "apiModelId": "doubao-seed-2.1-lite",
       "field": "contextWindow",
-      "value": 1048576,
-      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-      "verification": "officially-verified-access-contract"
+      "value": 1024000,
+      "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+      "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-volcengine-coding-001",
       "apiModelId": "doubao-seed-2.1-lite",
       "field": "maxOutputTokens",
-      "value": 262144,
-      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-      "verification": "officially-verified-access-contract"
+      "value": 256000,
+      "reason": "以方舟个人套餐表和同名 Pi 示例 256000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+      "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-volcengine-coding-001",
@@ -5700,8 +5589,8 @@
       "apiModelId": "glm-5.4",
       "field": "contextWindow",
       "value": 1000000,
-      "reason": "保守选取套餐标称预算与共享限制中较小值，未扩大原厂限制。",
-      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+      "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
       "verification": "local-policy-not-vendor-limit-proof"
     },
     {
@@ -5709,8 +5598,8 @@
       "apiModelId": "glm-5.4",
       "field": "maxOutputTokens",
       "value": 128000,
-      "reason": "保守选取套餐标称预算与共享限制中较小值，未扩大原厂限制。",
-      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "reason": "以方舟个人套餐表和同名 Pi 示例 128000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+      "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
       "verification": "local-policy-not-vendor-limit-proof"
     },
     {
@@ -5743,8 +5632,8 @@
       "apiModelId": "deepseek-v4.1-flash-1214",
       "field": "contextWindow",
       "value": 1000000,
-      "reason": "保守选取套餐标称预算与共享限制中较小值，未扩大原厂限制。",
-      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+      "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
       "verification": "local-policy-not-vendor-limit-proof"
     },
     {
@@ -5752,8 +5641,8 @@
       "apiModelId": "deepseek-v4.1-flash-1214",
       "field": "maxOutputTokens",
       "value": 384000,
-      "reason": "保守选取套餐标称预算与共享限制中较小值，未扩大原厂限制。",
-      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
+      "reason": "以方舟个人套餐表和同名 Pi 示例 384000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+      "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
       "verification": "local-policy-not-vendor-limit-proof"
     },
     {
@@ -5785,19 +5674,19 @@
       "accessId": "provider-volcengine-coding-001",
       "apiModelId": "deepseek-v4.1-flash-economy",
       "field": "contextWindow",
-      "value": 1048576,
-      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-      "verification": "officially-verified-access-contract"
+      "value": 1024000,
+      "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+      "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-volcengine-coding-001",
       "apiModelId": "deepseek-v4.1-flash-economy",
       "field": "maxOutputTokens",
-      "value": 393216,
-      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-      "verification": "officially-verified-access-contract"
+      "value": 384000,
+      "reason": "以方舟个人套餐表和同名 Pi 示例 384000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+      "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-volcengine-coding-001",
@@ -5828,19 +5717,19 @@
       "accessId": "provider-volcengine-coding-001",
       "apiModelId": "kimi-k3.1-pro",
       "field": "contextWindow",
-      "value": 1048576,
-      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-      "verification": "officially-verified-access-contract"
+      "value": 1024000,
+      "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+      "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-volcengine-coding-001",
       "apiModelId": "kimi-k3.1-pro",
       "field": "maxOutputTokens",
-      "value": 1048576,
-      "reason": "方舟个人版 Coding Plan 单独公布的限制，K 按 1024 换算。",
-      "evidence": "https://docs.volcengine.com/docs/ark/coding-plan-personal-plan-overview?lang=zh",
-      "verification": "officially-verified-access-contract"
+      "value": 1024000,
+      "reason": "以方舟个人套餐表和同名 Pi 示例 1024000 为规划参考，保留更低的已有预算。示例不是实测硬上限。",
+      "evidence": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-ai-pi.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-volcengine-coding-001",

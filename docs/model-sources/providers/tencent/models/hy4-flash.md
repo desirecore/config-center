@@ -19,6 +19,10 @@
 
 **套餐接入**  个人套餐名单和积分表均确认 hy4-flash。额度按套餐抵扣，未单列独立窗口、输出和思考档位，按量数值不作为套餐证明。 [teplan-v151](../SOURCES.md#teplan-v151)、[teprice-v151](../SOURCES.md#teprice-v151)
 
+## 2026-12-26 批次 152 复核
+
+**套餐**　Octop Memory 明确将 hy4-flash 的 high 转为启用思考。仅确认该 ID 的推理适配能力，未将指定档位、实际窗口、计价或关闭开关作为套餐硬约束。匿名目录返回 401。 [tx-memory-v152](../SOURCES.md#tx-memory-v152) [octop-preset-v152](../SOURCES.md#octop-preset-v152) [t-campus-v152](../SOURCES.md#t-campus-v152) [thcli-tests-v152](../SOURCES.md#thcli-tests-v152) [tx-public-models-v152](../SOURCES.md#tx-public-models-v152)
+
 ## 字段级来源记录
 
 ### compute/model-specs/tencent.json
@@ -145,7 +149,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `hy4-flash` | 1000000 / 64000 | 套餐：未声明 / 未声明 | `modelName`→[teplan-v151](../SOURCES.md#teplan-v151) | [teplan-v151](../SOURCES.md#teplan-v151)、[teprice-v151](../SOURCES.md#teprice-v151)、[tx-plan-20261226](../SOURCES.md#tx-plan-20261226)、[tx-models-20261226](../SOURCES.md#tx-models-20261226)、[tx-thinking-20261226](../SOURCES.md#tx-thinking-20261226) | partial | `269397fc8e47bb1cf6cfcedd18d4c8f69bb521522624fed65d7eb469e81c7188` |
+| `hy4-flash` | 1000000 / 64000 | 套餐：未声明 / 未声明 | `modelName`→[teplan-v151](../SOURCES.md#teplan-v151)、`capabilities.1`→[tx-memory-v152](../SOURCES.md#tx-memory-v152) | [teplan-v151](../SOURCES.md#teplan-v151)、[teprice-v151](../SOURCES.md#teprice-v151)、[tx-plan-20261226](../SOURCES.md#tx-plan-20261226)、[tx-models-20261226](../SOURCES.md#tx-models-20261226)、[tx-thinking-20261226](../SOURCES.md#tx-thinking-20261226)、[tx-memory-v152](../SOURCES.md#tx-memory-v152)、[octop-preset-v152](../SOURCES.md#octop-preset-v152)、[t-campus-v152](../SOURCES.md#t-campus-v152)、[thcli-tests-v152](../SOURCES.md#thcli-tests-v152)、[tx-public-models-v152](../SOURCES.md#tx-public-models-v152) | partial | `269397fc8e47bb1cf6cfcedd18d4c8f69bb521522624fed65d7eb469e81c7188` |
 
 ## 待核实项
 

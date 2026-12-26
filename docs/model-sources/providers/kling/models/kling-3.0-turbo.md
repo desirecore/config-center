@@ -13,6 +13,10 @@
 
 **共享规格**  可灵能力表及新版图生视频路径直接确认此 ID，支持 3 至 15 秒。仅保留规格，不开放旧协议调用。 [kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-30-v151](../SOURCES.md#kling-30-v151)
 
+## 2026-12-26 批次 152 复核
+
+**共享规格**　官方能力表与创建接口确认文生、图生视频，3 至 15 秒，720p 或 1080p。仅登记规格并限定精确匹配，未启用旧协议。 [kling-map-v152](../SOURCES.md#kling-map-v152) [kl-api-76-v152](../SOURCES.md#kl-api-76-v152) [kl-api-80-v152](../SOURCES.md#kl-api-80-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -26,13 +30,24 @@
 <!-- source-details: {"config":"compute/model-specs/kling.json","id":"kling-3.0-turbo"} -->
 ```json
 {
-  "spec.serviceType": [
-    "video_gen"
-  ],
-  "spec.capabilities": [
-    "video_generation",
-    "image_to_video"
-  ]
+  "spec": {
+    "serviceType": [
+      "video_gen"
+    ],
+    "capabilities": [
+      "video_generation",
+      "text_to_video",
+      "image_to_video"
+    ],
+    "description": "可灵视频 3.0 Turbo，文生或图生视频，3 至 15 秒，需新版接口。",
+    "extra": {
+      "maxVideoDuration": 15,
+      "supportedResolutions": [
+        "720p",
+        "1080p"
+      ]
+    }
+  }
 }
 ```
 <!-- source-details:end -->
@@ -41,7 +56,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kling-3.0-turbo` | 未声明 / 未声明 | 非计价主数据 | `id`→[kling-map-v151](../SOURCES.md#kling-map-v151) | [kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-30-v151](../SOURCES.md#kling-30-v151)、[kling](../SOURCES.md#kling) | partial | `bb07191272151a736ff2964c181458123f2ca6818bd52b5a6a06696a3d687424` |
+| `kling-3.0-turbo` | 未声明 / 未声明 | 非计价主数据 | `id`→[kling-map-v152](../SOURCES.md#kling-map-v152)、`spec.extra.maxVideoDuration`→[kl-api-76-v152](../SOURCES.md#kl-api-76-v152)、`spec.extra.supportedResolutions`→[kl-api-76-v152](../SOURCES.md#kl-api-76-v152) | [kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-30-v151](../SOURCES.md#kling-30-v151)、[kling](../SOURCES.md#kling)、[kling-map-v152](../SOURCES.md#kling-map-v152)、[kl-api-76-v152](../SOURCES.md#kl-api-76-v152)、[kl-api-80-v152](../SOURCES.md#kl-api-80-v152) | partial | `4796641273116d53fdd9d8645b75a2e338e08d14b0f1402db9f5284115cb439b` |
 
 ## 下次更新核查
 

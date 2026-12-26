@@ -196,34 +196,14 @@
     },
     {
       "modelName": "gpt-reserve",
-      "displayName": "GPT-Reserve",
+      "displayName": "Luna Reserve",
       "serviceType": [
         "chat"
       ],
-      "description": "ChatGPT 订阅额度计费，参数暂按 GPT-5.6 Luna 配置，待官方规格确认，272K 上下文",
-      "contextWindow": 272000,
-      "maxOutputTokens": 128000,
+      "description": "Luna Reserve，仅在符合条件的账号常规额度用尽时临时使用，不应固定为默认模型。可用性和推理档位由当前会话决定。",
       "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "vision",
-        "long_context",
-        "tool_use",
-        "fast"
+        "chat"
       ],
-      "extra": {
-        "reasoning": {
-          "supportedEfforts": [
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-            "max"
-          ],
-          "defaultEffort": "medium"
-        }
-      },
       "source": "preset"
     },
     {

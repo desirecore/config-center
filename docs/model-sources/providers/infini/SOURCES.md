@@ -33,6 +33,30 @@
 
 [官方入口](https://docs.infini-ai.com/gen-studio/api/text-generation/tutorial-reasoning/deepseek.html) · `fetched`。GenStudio 的 DeepSeek 推理文档。未找到旧套餐 deepseek-v3 的专属参数。
 
+## 2026-12-26 批次 152 深入核查
+
+对比预置模型目录的发现机制与公开集成示例。GenStudio 按量服务与旧 Coding Plan 的路径不同，保留旧地址和原密钥边界。
+
+### infini-id37-v152
+
+[官方入口](https://docs.infini-ai.com/_copy/gen-studio/models/index.md) · `fetched`。可用 ID、上下文和生成长度由当前租户服务详情或认证后的 /maas/v1/models 提供。
+
+### infini-oc-v152
+
+[官方入口](https://docs.infini-ai.com/_copy/shared/gen-studio/coding-tools/gs-use-opencode.md) · `fetched`。OpenCode 指南明确 GenStudio 的普通模型地址和按账号读取模型列表的方式。
+
+### infini-cc-v152
+
+[官方入口](https://docs.infini-ai.com/_copy/shared/gen-studio/coding-tools/gs-use-cc-switch.md) · `fetched`。CC Switch 用例区分 Chat Completions、Responses 和 Anthropic，并未给出旧套餐 deepseek-v3 约束。
+
+### infini-public-models-v152
+
+[官方入口](https://cloud.infini-ai.com/maas/coding/v1/models) · `unreadable`。原先登记的 Coding Plan 列表地址匿名请求返回 HTTP 401，未能确认该别名。
+
+### infini-maas-v152
+
+[官方入口](https://cloud.infini-ai.com/maas/v1/models) · `unreadable`。GenStudio 公布的模型列表地址也返回 HTTP 401，未跨合同外推限制。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -79,6 +103,54 @@
       "checkedAt": "2026-12-26",
       "retrieval": "fetched",
       "contentSha256": "ac99a5cd3d5dcbc78b85edca98217b742d7cc88e504e73b20faadb8821550845"
+    },
+    {
+      "id": "infini-id37-v152",
+      "url": "https://docs.infini-ai.com/_copy/gen-studio/models/index.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "可用 ID、上下文和生成长度由当前租户服务详情或认证后的 /maas/v1/models 提供。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.infini-ai.com/_copy/gen-studio/models/index.md",
+      "contentSha256": "fd36412d5d9c472c16f1d0381b481e811d7e133a22f4643802dd4444b9163a05"
+    },
+    {
+      "id": "infini-oc-v152",
+      "url": "https://docs.infini-ai.com/_copy/shared/gen-studio/coding-tools/gs-use-opencode.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "OpenCode 指南明确 GenStudio 的普通模型地址和按账号读取模型列表的方式。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.infini-ai.com/_copy/shared/gen-studio/coding-tools/gs-use-opencode.md",
+      "contentSha256": "fc2d1d126122a80def6935fc53f56c75f4b8e11e614a20d79f8a4880a2d9b6c8"
+    },
+    {
+      "id": "infini-cc-v152",
+      "url": "https://docs.infini-ai.com/_copy/shared/gen-studio/coding-tools/gs-use-cc-switch.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "CC Switch 用例区分 Chat Completions、Responses 和 Anthropic，并未给出旧套餐 deepseek-v3 约束。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.infini-ai.com/_copy/shared/gen-studio/coding-tools/gs-use-cc-switch.md",
+      "contentSha256": "0c961b2f64c0cfc8bde9dd0afd2db4392e46903be37cfc095c0ff3151a08651d"
+    },
+    {
+      "id": "infini-public-models-v152",
+      "url": "https://cloud.infini-ai.com/maas/coding/v1/models",
+      "kind": "official-api",
+      "retrieval": "unreadable",
+      "scope": "原先登记的 Coding Plan 列表地址匿名请求返回 HTTP 401，未能确认该别名。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://cloud.infini-ai.com/maas/coding/v1/models"
+    },
+    {
+      "id": "infini-maas-v152",
+      "url": "https://cloud.infini-ai.com/maas/v1/models",
+      "kind": "official-api",
+      "retrieval": "unreadable",
+      "scope": "GenStudio 公布的模型列表地址也返回 HTTP 401，未跨合同外推限制。",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://cloud.infini-ai.com/maas/v1/models"
     }
   ]
 }
