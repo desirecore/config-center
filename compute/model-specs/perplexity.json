@@ -3,7 +3,6 @@
   "specs": [
     {
       "displayName": "Sonar Pro",
-      "family": "sonar-pro",
       "match": {
         "exact": [
           "sonar-pro"
@@ -14,24 +13,19 @@
         "capabilities": [
           "chat",
           "web_search",
-          "reasoning",
           "citation"
         ],
         "serviceType": [
           "chat"
         ],
-        "description": "Sonar Pro 兼容标识，具体窗口与输出上限取决于接入端。"
+        "description": "Sonar Pro 兼容标识，支持联网检索和来源引用。高级搜索的多步推理取决于实际请求。"
       }
     },
     {
       "displayName": "Sonar Reasoning Pro",
-      "family": "sonar-reasoning",
       "match": {
         "exact": [
           "sonar-reasoning-pro"
-        ],
-        "patterns": [
-          "sonar-reasoning*"
         ]
       },
       "id": "sonar-reasoning-pro",
@@ -51,13 +45,9 @@
     },
     {
       "displayName": "Sonar",
-      "family": "sonar",
       "match": {
         "exact": [
           "sonar"
-        ],
-        "patterns": [
-          "sonar-*"
         ]
       },
       "id": "sonar",

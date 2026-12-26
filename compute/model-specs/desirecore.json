@@ -3,7 +3,6 @@
   "specs": [
     {
       "displayName": "desirecore-flash",
-      "family": "desirecore-flash",
       "match": {
         "exact": [
           "desirecore-flash"
