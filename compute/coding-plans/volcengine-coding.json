@@ -39,30 +39,25 @@
     "glm-5.1",
     "kimi-k2.6",
     "minimax-m2.5",
-    "minimax-m2.7"
+    "minimax-m2.7",
+    "doubao-seed-2.1-pro",
+    "coze-2.2-turbo",
+    "kimi-k3.2-flash",
+    "doubao-seed-evolving",
+    "doubao-seed-2.1-lite",
+    "doubao-seed-2.0-mini",
+    "deepseek-v4.1-flash-economy",
+    "kimi-k3.1-pro",
+    "kimi-k2.8-preview",
+    "deepseek-v4-flash",
+    "glm-5.3",
+    "kimi-k3",
+    "minimax-m3",
+    "kimi-k2.7-code",
+    "glm-5.2",
+    "kimi-k2-thinking"
   ],
   "models": [
-    {
-      "modelName": "doubao-seed-2.1-pro",
-      "displayName": "豆包 Seed 2.1 Pro",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "火山方舟 Coding Plan，豆包 Seed 2.1 Pro，生产级 Coding 与 Agent 模型",
-      "contextWindow": 1024000,
-      "maxOutputTokens": 256000,
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "vision",
-        "tool_use",
-        "agent",
-        "long_context",
-        "video_understanding"
-      ],
-      "source": "preset"
-    },
     {
       "modelName": "ark-code-latest",
       "displayName": "Ark Code Latest (Auto)",
@@ -92,99 +87,8 @@
         "vision",
         "video_understanding",
         "audio_understanding",
-        "long_context"
-      ],
-      "source": "preset"
-    },
-    {
-      "modelName": "coze-2.2-turbo",
-      "displayName": "Coze 2.2 Turbo (Coding Plan)",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "方舟 Coding Plan 个人版，Coze 2.2 Turbo，按套餐额度抵扣。",
-      "contextWindow": 1024000,
-      "maxOutputTokens": 256000,
-      "capabilities": [
-        "chat",
-        "vision",
-        "video_understanding",
-        "audio_understanding",
-        "long_context"
-      ],
-      "source": "preset"
-    },
-    {
-      "modelName": "kimi-k3.2-flash",
-      "displayName": "Kimi K3.2 Flash (Coding Plan)",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "方舟 Coding Plan 个人版，Kimi K3.2 Flash，按套餐额度抵扣。",
-      "contextWindow": 1048576,
-      "maxOutputTokens": 1024000,
-      "capabilities": [
-        "chat",
-        "vision",
-        "video_understanding",
-        "long_context"
-      ],
-      "extra": {
-        "thinkingOnly": true,
-        "samplingParametersDeprecated": true
-      },
-      "source": "preset"
-    },
-    {
-      "modelName": "doubao-seed-evolving",
-      "displayName": "豆包 Seed Evolving (Coding Plan)",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "方舟 Coding Plan 个人版，豆包 Seed Evolving，按套餐额度抵扣。",
-      "contextWindow": 1024000,
-      "maxOutputTokens": 256000,
-      "capabilities": [
-        "chat",
-        "vision",
-        "video_understanding",
-        "long_context"
-      ],
-      "source": "preset"
-    },
-    {
-      "modelName": "doubao-seed-2.1-lite",
-      "displayName": "豆包 Seed 2.1 Lite (Coding Plan)",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "方舟 Coding Plan 个人版，豆包 Seed 2.1 Lite，按套餐额度抵扣。",
-      "contextWindow": 1024000,
-      "maxOutputTokens": 256000,
-      "capabilities": [
-        "chat",
-        "vision",
-        "video_understanding",
-        "audio_understanding",
-        "long_context"
-      ],
-      "source": "preset"
-    },
-    {
-      "modelName": "doubao-seed-2.0-mini",
-      "displayName": "豆包 Seed 2.0 Mini (Coding Plan)",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "方舟 Coding Plan 个人版，豆包 Seed 2.0 Mini，按套餐额度抵扣。",
-      "contextWindow": 262144,
-      "maxOutputTokens": 131072,
-      "capabilities": [
-        "chat",
-        "vision",
-        "video_understanding",
-        "audio_understanding",
-        "long_context"
+        "long_context",
+        "tool_use"
       ],
       "source": "preset"
     },
@@ -223,44 +127,6 @@
         "video_understanding",
         "long_context"
       ],
-      "source": "preset"
-    },
-    {
-      "modelName": "deepseek-v4.1-flash-economy",
-      "displayName": "DeepSeek V4.1 Flash Economy (Coding Plan)",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "方舟 Coding Plan 个人版，DeepSeek V4.1 Flash Economy，按套餐额度抵扣。",
-      "contextWindow": 1024000,
-      "maxOutputTokens": 384000,
-      "capabilities": [
-        "chat",
-        "vision",
-        "video_understanding",
-        "long_context"
-      ],
-      "source": "preset"
-    },
-    {
-      "modelName": "kimi-k3.1-pro",
-      "displayName": "Kimi K3.1 Pro (Coding Plan)",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "方舟 Coding Plan 个人版，Kimi K3.1 Pro，按套餐额度抵扣。",
-      "contextWindow": 1024000,
-      "maxOutputTokens": 1024000,
-      "capabilities": [
-        "chat",
-        "vision",
-        "video_understanding",
-        "long_context"
-      ],
-      "extra": {
-        "thinkingOnly": true,
-        "samplingParametersDeprecated": true
-      },
       "source": "preset"
     }
   ]
