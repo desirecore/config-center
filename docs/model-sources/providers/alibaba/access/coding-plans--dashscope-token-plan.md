@@ -16,11 +16,15 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/coding-plans/dashscope-token-plan.json -->
-<!-- source-config-fingerprint: 5379eb428a6fcb3efc34aad315cd9ff2ea66c5817de3bcb1caca17c4945b57f7 -->
+<!-- source-config-fingerprint: a4517035e94ede2f49888aad4d5468d72dfb9c59dd035f4ecd6ade1700545815 -->
 
 ## 2026-12-26 套餐名单复核
 
 [团队版](../SOURCES.md#ali-token-plan-team-overview-20261226) 列出 `qwen3.6-plus`、`kimi-k2.5`、`glm-5`、`MiniMax-M2.5`，本次读取的[个人版](../SOURCES.md#ali-token-plan-personal-overview-20261226) 未列出这四款。应以实际订阅权限为准。两个名单均未列出 `glm-4.7`，缺少明确的套餐下线日期，暂留原记录。套餐窗口、单次输出、工具与账号可用性均需独立核实。
+
+## 2026-12-26 批次 155
+
+更正上轮暂留结论。按北京 Token Plan 的完整支持清单和接口校验要求，移除从 Coding Plan 继承的 `glm-4.7` 预设，按本入口登记 tombstone。保留现有端点和密钥归属，无跨套餐迁移。[ali-plan-validation-v155](../SOURCES.md#ali-plan-validation-v155)、[ali-plan-personal-v155](../SOURCES.md#ali-plan-personal-v155)、[ali-plan-team-v155](../SOURCES.md#ali-plan-team-v155)、[ali-extension-split-v155](../SOURCES.md#ali-extension-split-v155)
 
 ## 关联模型
 
@@ -50,6 +54,9 @@
 - [`kimi-k2.5`](../models/kimi-k2.5.md)
 - [`glm-5`](../models/glm-5.md)
 - [`MiniMax-M2.5`](../models/minimax-m2.5.md)
+
+## 本次撤下的预设
+
 - [`glm-4.7`](../models/glm-4.7.md)
 
 ## 更新前检查

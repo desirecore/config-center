@@ -16,11 +16,21 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/moonshot.json -->
-<!-- source-config-fingerprint: 2397f0b863aeb47cb2bc4eb476496e90d5590067b48be7c040f157197fa2ee2a -->
+<!-- source-config-fingerprint: d06e2eaab63037ab43a22bba3bda8746ebf7d9e5ae5cbd1c86df20f69769444c -->
 
-## 2026-12-26 变更
+## 2026-12-26 批次 151 变更
 
 按原厂退役表撤下 K2.5 和六款 V1，登记旧别名及自动入口。K2.6 与两款 K2.7 仍仅供存量用户使用。
+
+## 2026-12-26 批次 155
+
+K2.6、K2.7 Code 和 K2.7 Code Highspeed 已停止向新注册账号提供，预计 2026 年 12 月底全面下线。仅撤下国内按量预设，订阅动态路由和第三方服务独立管理。 [原厂公告](../SOURCES.md#kimi-state-v151)
+
+### 本批撤下的原厂预设
+
+- [`kimi-k2.6`](../models/kimi-k2.6.md)
+- [`kimi-k2.7-code`](../models/kimi-k2.7-code.md)
+- [`kimi-k2.7-code-highspeed`](../models/kimi-k2.7-code-highspeed.md)
 
 ## 关联模型
 
@@ -29,9 +39,6 @@
 - [`kimi-k3.1-pro`](../models/kimi-k3.1-pro.md)
 
 - [`kimi-k3`](../models/kimi-k3.md)
-- [`kimi-k2.7-code`](../models/kimi-k2.7-code.md)
-- [`kimi-k2.7-code-highspeed`](../models/kimi-k2.7-code-highspeed.md)
-- [`kimi-k2.6`](../models/kimi-k2.6.md)
 
 ## 更新前检查
 

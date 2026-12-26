@@ -5,6 +5,14 @@
 - 精确模型 ID：`gpt-reserve`。
 - 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
 
+## 2026-12-26 批次 155 核查
+
+**选择边界**　服务端确认线程设置后客户端才采用临时路由。会话中的“继续”操作不能用于主动申请资格。V1 借用既有弃用提示隐藏普通手选，V2 候选同时关闭选择资格。保留用户显式配置的兼容解析，未判定停服，也未证明本仓客户端可自动获得授权。
+
+**Codex 订阅**　服务端返回额度授权提示后，Codex 才向 Reserve 分派文本对话。常规选择列表不提供该项。本仓保留显式会话 ID，关闭手选和自动路由。未验证账号资格、窗口或推理档位。 [reserve-banner-v155](../SOURCES.md#reserve-banner-v155)、[reserve-switch-v155](../SOURCES.md#reserve-switch-v155)、[reserve-input-v155](../SOURCES.md#reserve-input-v155)、[reserve-submit-v155](../SOURCES.md#reserve-submit-v155)、[reserve-turn-v154](../SOURCES.md#reserve-turn-v154)、[reserve-account-v155](../SOURCES.md#reserve-account-v155)
+
+**共享规格**　官方测试以文本生成 UserTurn 并断言目标为 gpt-reserve。仅核实临时路由的文本对话用途。既不确认独立原厂模型，也不继承常规模型的思考档位和上限。 [reserve-input-v155](../SOURCES.md#reserve-input-v155)、[reserve-turn-v154](../SOURCES.md#reserve-turn-v154)、[reserve-scope-v155](../SOURCES.md#reserve-scope-v155)、[reserve-id-v152](../SOURCES.md#reserve-id-v152)、[reserve-picker-v152](../SOURCES.md#reserve-picker-v152)
+
 ## 2026-12-26 批次 154 核查
 
 **订阅接入**　官方客户端测试会把排队的文本轮次交给临时 Reserve 路由。模拟额度和会话数据不能证明线上推理档或窗口，继续保留手动入口。 [reserve-turn-v154](../SOURCES.md#reserve-turn-v154) [reserve-limit-v152](../SOURCES.md#reserve-limit-v152) [reserve-session-v152](../SOURCES.md#reserve-session-v152) [o-code-v151](../SOURCES.md#o-code-v151)
@@ -47,10 +55,14 @@
   "serviceType": [
     "chat"
   ],
-  "description": "Luna Reserve，仅在符合条件的账号常规额度用尽时临时使用，不应固定为默认模型。可用性和推理档位由当前会话决定。",
+  "description": "Codex 会话的临时文本对话路由，仅普通额度耗尽且获得服务端授权后临时生效，不能作为常规手选型号。",
   "capabilities": [
     "chat"
-  ]
+  ],
+  "extra": {
+    "deprecated": true,
+    "deprecationNotice": "Luna Reserve 仅在普通额度用尽且 Codex 服务授权当前会话时临时使用。请在常规模型中选型，恢复后回到原模型。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -59,7 +71,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-reserve` | 未声明 / 未声明 | USD：未声明 / 未声明 | `modelName`→[reserve-id-v152](../SOURCES.md#reserve-id-v152) | [openai-models](../SOURCES.md#openai-models)、[o-gpt-reserve-v151](../SOURCES.md#o-gpt-reserve-v151)、[o-reserve-v151](../SOURCES.md#o-reserve-v151)、[o-git-v151](../SOURCES.md#o-git-v151)、[o-code-v151](../SOURCES.md#o-code-v151)、[o-alias-v151](../SOURCES.md#o-alias-v151)、[reserve-id-v152](../SOURCES.md#reserve-id-v152)、[reserve-limit-v152](../SOURCES.md#reserve-limit-v152)、[reserve-picker-v152](../SOURCES.md#reserve-picker-v152)、[reserve-session-v152](../SOURCES.md#reserve-session-v152)、[reserve-cloud-v152](../SOURCES.md#reserve-cloud-v152)、[reserve-turn-v154](../SOURCES.md#reserve-turn-v154) | partial | `f413282f50967a9000f767f76058a2dc15598398f01acb0e3c56458d989e38d5` |
+| `gpt-reserve` | 未声明 / 未声明 | USD：未声明 / 未声明 | `modelName`→[reserve-id-v152](../SOURCES.md#reserve-id-v152)、`serviceType.0`→[reserve-input-v155](../SOURCES.md#reserve-input-v155)、`capabilities.0`→[reserve-turn-v154](../SOURCES.md#reserve-turn-v154) | [openai-models](../SOURCES.md#openai-models)、[o-gpt-reserve-v151](../SOURCES.md#o-gpt-reserve-v151)、[o-reserve-v151](../SOURCES.md#o-reserve-v151)、[o-git-v151](../SOURCES.md#o-git-v151)、[o-code-v151](../SOURCES.md#o-code-v151)、[o-alias-v151](../SOURCES.md#o-alias-v151)、[reserve-id-v152](../SOURCES.md#reserve-id-v152)、[reserve-limit-v152](../SOURCES.md#reserve-limit-v152)、[reserve-picker-v152](../SOURCES.md#reserve-picker-v152)、[reserve-session-v152](../SOURCES.md#reserve-session-v152)、[reserve-cloud-v152](../SOURCES.md#reserve-cloud-v152)、[reserve-turn-v154](../SOURCES.md#reserve-turn-v154)、[reserve-banner-v155](../SOURCES.md#reserve-banner-v155)、[reserve-switch-v155](../SOURCES.md#reserve-switch-v155)、[reserve-input-v155](../SOURCES.md#reserve-input-v155)、[reserve-submit-v155](../SOURCES.md#reserve-submit-v155)、[reserve-account-v155](../SOURCES.md#reserve-account-v155) | partial | `3ddba6c292cf13d8074244def71c9eb08df966d5566c3cfc0ff8fbdc4eda15ac` |
 
 ### compute/model-specs/openai.json
 
@@ -105,7 +117,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-reserve` | 未声明 / 未声明 | 非计价主数据 | `id`→[reserve-id-v152](../SOURCES.md#reserve-id-v152) | [openai-models](../SOURCES.md#openai-models)、[o-gpt-reserve-v151](../SOURCES.md#o-gpt-reserve-v151)、[o-reserve-v151](../SOURCES.md#o-reserve-v151)、[o-git-v151](../SOURCES.md#o-git-v151)、[o-code-v151](../SOURCES.md#o-code-v151)、[o-alias-v151](../SOURCES.md#o-alias-v151)、[reserve-id-v152](../SOURCES.md#reserve-id-v152)、[reserve-picker-v152](../SOURCES.md#reserve-picker-v152)、[reserve-session-v152](../SOURCES.md#reserve-session-v152)、[reserve-turn-v154](../SOURCES.md#reserve-turn-v154) | partial | `c05a9ed2bd0154724fa4ba3c2944c6d85a3580cf1913fba52e9ac9bc3dd66408` |
+| `gpt-reserve` | 未声明 / 未声明 | 非计价主数据 | `id`→[reserve-id-v152](../SOURCES.md#reserve-id-v152)、`spec.serviceType.0`→[reserve-input-v155](../SOURCES.md#reserve-input-v155)、`spec.capabilities.0`→[reserve-turn-v154](../SOURCES.md#reserve-turn-v154) | [openai-models](../SOURCES.md#openai-models)、[o-gpt-reserve-v151](../SOURCES.md#o-gpt-reserve-v151)、[o-reserve-v151](../SOURCES.md#o-reserve-v151)、[o-git-v151](../SOURCES.md#o-git-v151)、[o-code-v151](../SOURCES.md#o-code-v151)、[o-alias-v151](../SOURCES.md#o-alias-v151)、[reserve-id-v152](../SOURCES.md#reserve-id-v152)、[reserve-picker-v152](../SOURCES.md#reserve-picker-v152)、[reserve-session-v152](../SOURCES.md#reserve-session-v152)、[reserve-turn-v154](../SOURCES.md#reserve-turn-v154)、[reserve-input-v155](../SOURCES.md#reserve-input-v155)、[reserve-scope-v155](../SOURCES.md#reserve-scope-v155) | partial | `c05a9ed2bd0154724fa4ba3c2944c6d85a3580cf1913fba52e9ac9bc3dd66408` |
 
 ## 下次更新核查
 
@@ -126,6 +138,6 @@
 ```
 <!-- source-metadata:end -->
 
-## 临时规格的路由边界
+## 原始手选策略（已由批次 155 更新）
 
 官方模型页与检索未取得 GPT-Reserve 规格证据。沿用先前显式要求的手动配置，不删除模型；shared spec 的 eligibleForAgent 改为 false，限制自动选型。上下文与能力仍是既有假定值，状态维持 pending；需要原厂正式规格与订阅合同分别核实后才能解开门控。

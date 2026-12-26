@@ -12,11 +12,9 @@
 
 无该类记录。
 
-## 入口有读取记录，但本条模型无字段证明（1 条）
+## 入口有读取记录，但本条模型无字段证明（0 条）
 
-| 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
-| --- | --- | --- | --- |
-| [`kwai-coder`](../../model-sources/providers/kwai/models/kwai-coder.md) | [`compute/coding-plans/kwai-coding.json`](../../../compute/coding-plans/kwai-coding.json) | `modelName` | [kwai-code-v151](../../model-sources/providers/kwai/SOURCES.md#kwai-code-v151)：fetched；[kwai-open-v151](../../model-sources/providers/kwai/SOURCES.md#kwai-open-v151)：fetched；[kwai-plan-v151](../../model-sources/providers/kwai/SOURCES.md#kwai-plan-v151)：unreadable；[kwai-current](../../model-sources/providers/kwai/SOURCES.md#kwai-current)：fetched；[kwai-public-models-v152](../../model-sources/providers/kwai/SOURCES.md#kwai-public-models-v152)：unreadable；[kwai-open-v152](../../model-sources/providers/kwai/SOURCES.md#kwai-open-v152)：fetched；[kwai-code-v152](../../model-sources/providers/kwai/SOURCES.md#kwai-code-v152)：fetched；[kw-launch-v152](../../model-sources/providers/kwai/SOURCES.md#kw-launch-v152)：fetched；[kwai-current-v152](../../model-sources/providers/kwai/SOURCES.md#kwai-current-v152)：fetched |
+无该类记录。
 
 ## 仅确认 ID，参数来源未登记（0 条）
 

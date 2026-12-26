@@ -12,11 +12,9 @@
 
 无该类记录。
 
-## 入口有读取记录，但本条模型无字段证明（1 条）
+## 入口有读取记录，但本条模型无字段证明（0 条）
 
-| 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
-| --- | --- | --- | --- |
-| [`deepseek-v3`](../../model-sources/providers/infini/models/deepseek-v3.md) | [`compute/coding-plans/infini-coding.json`](../../../compute/coding-plans/infini-coding.json) | `modelName` | [infini-mod-v151](../../model-sources/providers/infini/SOURCES.md#infini-mod-v151)：fetched；[infini-deepseek-v151](../../model-sources/providers/infini/SOURCES.md#infini-deepseek-v151)：fetched；[infini-code-v151](../../model-sources/providers/infini/SOURCES.md#infini-code-v151)：fetched；[infini](../../model-sources/providers/infini/SOURCES.md#infini)：unreadable；[infini-public-models-v152](../../model-sources/providers/infini/SOURCES.md#infini-public-models-v152)：unreadable；[infini-maas-v152](../../model-sources/providers/infini/SOURCES.md#infini-maas-v152)：unreadable；[infini-id37-v152](../../model-sources/providers/infini/SOURCES.md#infini-id37-v152)：fetched；[infini-cc-v152](../../model-sources/providers/infini/SOURCES.md#infini-cc-v152)：fetched；[infini-oc-v152](../../model-sources/providers/infini/SOURCES.md#infini-oc-v152)：fetched；[infini-cc-guide-v154](../../model-sources/providers/infini/SOURCES.md#infini-cc-guide-v154)：fetched；[infini-thinking-v154](../../model-sources/providers/infini/SOURCES.md#infini-thinking-v154)：fetched |
+无该类记录。
 
 ## 仅确认 ID，参数来源未登记（0 条）
 

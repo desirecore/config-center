@@ -15,6 +15,10 @@
 <!-- source-config: compute/model-specs/moonshot.json -->
 <!-- source-config-fingerprint: 1bba7934e22adda4648af0911d35e18be4c87ee2f19e9aa908bf01c30bf8ece0 -->
 
+## 2026-12-26 批次 155
+
+对应直连接入已撤下，旧规格按精确标识保留，未将其他供应商的同名服务判定为退役。[原厂公告](../SOURCES.md#kimi-state-v151)
+
 ## 关联模型
 
 - [`kimi-k3.2-flash`](../models/kimi-k3.2-flash.md)

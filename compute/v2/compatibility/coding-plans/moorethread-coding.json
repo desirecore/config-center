@@ -32,7 +32,11 @@
         "chat",
         "code"
       ],
-      "source": "preset"
+      "source": "preset",
+      "extra": {
+        "deprecated": true,
+        "deprecationNotice": "旧预设的地址和型号尚未获原厂确认。夸娥云套餐请使用独立入口与专用密钥。"
+      }
     }
   ]
 }

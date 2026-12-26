@@ -1266,18 +1266,6 @@
       "blockedReasons": []
     },
     {
-      "accessId": "provider-mistral-001",
-      "apiModelId": "codestral-latest",
-      "digest": "38444870b57c8158ba8ef594011b7f627032a31199d80b466de02531864b92a9",
-      "selectable": true,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "codestral-latest",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": false,
-      "blockedReasons": []
-    },
-    {
       "accessId": "provider-moonshot-001",
       "apiModelId": "kimi-k3.1-pro-highspeed",
       "digest": "4bf0055d6c31761b1ea8ab7d6099f989a13adb132ca723172a9aae867df07303",
@@ -1311,42 +1299,6 @@
       "eligibleForCall": true,
       "eligibleForAutoRouting": true,
       "manualOnly": false,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "kimi-k2.7-code",
-      "digest": "dfb99e9fdfbb3aa9f853728874fae21df11fcbefda4b0ff3d8766d7668220a2b",
-      "selectable": true,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "kimi-k2.7-code",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": true,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "kimi-k2.7-code-highspeed",
-      "digest": "0ddf9026e110d8ceb527950365d912cc9375804111ab2ceb9d36f60a0f0db626",
-      "selectable": true,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "kimi-k2.7-code-highspeed",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": true,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "kimi-k2.6",
-      "digest": "b7873b5039c91695f33d86a66dbd36d05c0ca90c85e0352840a1fb4e1d161c11",
-      "selectable": true,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "kimi-k2.6",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": true,
       "blockedReasons": []
     },
     {
@@ -1424,8 +1376,8 @@
     {
       "accessId": "provider-openai-codex-plan-001",
       "apiModelId": "gpt-reserve",
-      "digest": "e05e6450928aa2f9cf7a391d0b82a8fe78cf05b209ec285f7e2a6ab345d22015",
-      "selectable": true,
+      "digest": "75e1aae83f17c3efd2e68df625048f8463ca4bdbc9ddb8095d67faceaeb4a8fa",
+      "selectable": false,
       "effectiveApiFormat": "openai-codex-responses",
       "effectiveApiModelId": "gpt-reserve",
       "eligibleForCall": true,
@@ -1735,54 +1687,6 @@
     },
     {
       "accessId": "provider-openai-001",
-      "apiModelId": "gpt-4.1",
-      "digest": "afa3e1222fee9500bee342e1deb84400dd1c2d87b818176100ea1543e63c1e86",
-      "selectable": true,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "gpt-4.1",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": false,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-openai-001",
-      "apiModelId": "gpt-4.1-mini",
-      "digest": "31e7c0d9062454c58de18192ebd197bd53f1effdbdede6adb043b9ec459ab19a",
-      "selectable": true,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "gpt-4.1-mini",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": false,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-openai-001",
-      "apiModelId": "gpt-4o",
-      "digest": "6f6820e14f6a8d8d20d56c5139d9af130903f267f502053e09ad41023384d2bd",
-      "selectable": true,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "gpt-4o",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": false,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-openai-001",
-      "apiModelId": "gpt-4o-mini",
-      "digest": "36a99c7e3e4fd766451b87b04a52c606692684cf3dc71d986d744919bd73643b",
-      "selectable": true,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "gpt-4o-mini",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": false,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-openai-001",
       "apiModelId": "text-embedding-3-small",
       "digest": "5b03c17d3ebbdad75bab260f74dfef85a5efa00d365f1b4edcc40056d0fa716d",
       "selectable": true,
@@ -1800,30 +1704,6 @@
       "selectable": true,
       "effectiveApiFormat": "openai-completions",
       "effectiveApiModelId": "text-embedding-3-large",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": false,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-openai-001",
-      "apiModelId": "tts-1",
-      "digest": "5c3664586cd362e074f91798708ff06ed755023669b28eb2d9f9da2f1f15bb3f",
-      "selectable": true,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "tts-1",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": false,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-openai-001",
-      "apiModelId": "tts-1-hd",
-      "digest": "846db4f1b5dfad0f61d57dabae3431fb246a17eb46238e22be7064f16f805dbb",
-      "selectable": true,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "tts-1-hd",
       "eligibleForCall": true,
       "eligibleForAutoRouting": false,
       "manualOnly": false,
@@ -2611,30 +2491,6 @@
     },
     {
       "accessId": "provider-xiaomi-001",
-      "apiModelId": "mimo-x-flash-preview",
-      "digest": "b178be4ebf1bed9e9115562c37337f58477b90f2f1421c7f6d5c13802e5cd75c",
-      "selectable": false,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "mimo-x-flash-preview",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": false,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-xiaomi-001",
-      "apiModelId": "mimo-x-pro-preview",
-      "digest": "375bb23fa16a834c0ea6a06c53cf5380dd2492f040b42a2407b223bed929da0d",
-      "selectable": false,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "mimo-x-pro-preview",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": false,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-xiaomi-001",
       "apiModelId": "mimo-v2.5-tts",
       "digest": "09c373b0010b3d34f705cbe3af5c252ba9c6a864ff1e462c886ae36b938c5e52",
       "selectable": true,
@@ -3221,18 +3077,6 @@
     },
     {
       "accessId": "provider-dashscope-token-plan-001",
-      "apiModelId": "glm-4.7",
-      "digest": "3ccfa314cefa3de88ab05f1082807c4cf52b48035751db83608d8d1df6be20c7",
-      "selectable": true,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "glm-4.7",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": true,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-dashscope-token-plan-001",
       "apiModelId": "qwen4-max",
       "digest": "69c4c607cacc27effbcbe06b3b6c72d040e9608c999e703201c0d5124d71a922",
       "selectable": true,
@@ -3277,30 +3121,6 @@
       "eligibleForCall": true,
       "eligibleForAutoRouting": false,
       "manualOnly": false,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-infini-coding-001",
-      "apiModelId": "deepseek-v3",
-      "digest": "09f878c00ef5c319a7392193fd249e961d799fecf77ef86651e7fac6d0977e70",
-      "selectable": true,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "deepseek-v3",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": true,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-kwai-coding-001",
-      "apiModelId": "kwai-coder",
-      "digest": "b57bf0a567f5a710bab9276de41225f1db8afc8968c49caf18ed3fe44f135e44",
-      "selectable": true,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "kwai-coder",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": true,
       "blockedReasons": []
     },
     {
@@ -3486,8 +3306,8 @@
     {
       "accessId": "provider-moorethread-coding-001",
       "apiModelId": "mt-coder",
-      "digest": "240c783c2c1dbb77d65de5200b0c2600943dc658645c468bf8f25175eb89d2ab",
-      "selectable": true,
+      "digest": "5f5669b3a044bec718cf246336bbafea0c151f2af6edd6adc54613d6b8ec5432",
+      "selectable": false,
       "effectiveApiFormat": "openai-completions",
       "effectiveApiModelId": "mt-coder",
       "eligibleForCall": true,

@@ -116,6 +116,24 @@
 
 [官方来源](https://mimo.mi.com/docs/zh-CN/quick-start/summary/model)（`fetched`）。小米开放平台中文模型总览。无法通过该表确认两款桌面预览名的 API 窗口、图像能力和价格。
 
+## 2026-12-26 批次 155 复核
+
+重读 [原桌面邀测公告](#v152-xm-mimo-cn)、[开放平台中文型号表](#mimo-model-cn-v154)、更新与下线说明。小米文档最终域名为 `mimo.mi.com`，三份源码资料的页面均在 `github.com` 返回 HTTP 200，摘要按固定提交的中文 README 文件字节计算。匿名复查[开放平台目录](#v152-xm-list)返回 HTTP 401，未取得账号权限清单。
+
+[本仓旧预设](https://github.com/desirecore/config-center/commit/b4ff98c38c9747442d90fc83a1e2430bef275502)由早期桌面邀测名称建立。桌面正式公开后，官方说明已换用 V2.6 系列。本仓撤下两个未经证实的公开 API 预设，仍保留旧身份及原始快照。没有把桌面发布日当作 API 停服日，亦未推断新旧 ID 之间存在转发关系。
+
+### mimo-invite-v155
+
+[官方资料](https://github.com/XiaomiMiMo/MiMo-Code/blob/eab323a9e5e59ca756eb6451c093df31c57202be/README.zh.md#L21-L35) · `fetched`。桌面正式开放前的中文 README。两个 MiMo-X 代号属于限时限量邀测，未给出开放平台调用合同。
+
+### mimo-ga-v155
+
+[官方资料](https://github.com/XiaomiMiMo/MiMo-Code/blob/c7dbd85d815438c128b8e578ec57da313b696784/README.zh.md#L21-L35) · `fetched`。2026-10-13 正式开放变更在同一段撤去邀测及两款 X-Preview 代号，改列 MiMo-V2.6-Pro 和 MiMo-V2.6-Flash。
+
+### mimo-current-v155
+
+[官方资料](https://github.com/XiaomiMiMo/MiMo-Code/blob/0be6ddd91514c906440b2c6503d3009f909efa39/README.zh.md#L21-L35) · `fetched`。本次核查时官方主分支仍以 V2.6 Pro、Flash 介绍桌面端，没有将 X-Preview 定义成这两个 API 的别名。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -312,6 +330,36 @@
       "checkedAt": "2026-12-26",
       "retrieval": "fetched",
       "contentSha256": "7efa46397b0eac604d7d38ddfd54373ca74091eae610552ae363e155e21b31de"
+    },
+    {
+      "id": "mimo-invite-v155",
+      "url": "https://github.com/XiaomiMiMo/MiMo-Code/blob/eab323a9e5e59ca756eb6451c093df31c57202be/README.zh.md#L21-L35",
+      "resolvedUrl": "https://github.com/XiaomiMiMo/MiMo-Code/blob/eab323a9e5e59ca756eb6451c093df31c57202be/README.zh.md#L21-L35",
+      "kind": "official-repository",
+      "scope": "桌面正式开放前的中文 README。两个 MiMo-X 代号属于限时限量邀测，未给出开放平台调用合同。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "48f8df94c93d3852124a956ad07c2f7555ecd4805bcf8c38f2e1c97786bcf6c8"
+    },
+    {
+      "id": "mimo-ga-v155",
+      "url": "https://github.com/XiaomiMiMo/MiMo-Code/blob/c7dbd85d815438c128b8e578ec57da313b696784/README.zh.md#L21-L35",
+      "resolvedUrl": "https://github.com/XiaomiMiMo/MiMo-Code/blob/c7dbd85d815438c128b8e578ec57da313b696784/README.zh.md#L21-L35",
+      "kind": "official-repository",
+      "scope": "2026-10-13 正式开放变更在同一段撤去邀测及两款 X-Preview 代号，改列 MiMo-V2.6-Pro 和 MiMo-V2.6-Flash。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "86c9a9411ed4fe9c257359209e29ff623d4823b23a6993bb7a7966a417eb67f3"
+    },
+    {
+      "id": "mimo-current-v155",
+      "url": "https://github.com/XiaomiMiMo/MiMo-Code/blob/0be6ddd91514c906440b2c6503d3009f909efa39/README.zh.md#L21-L35",
+      "resolvedUrl": "https://github.com/XiaomiMiMo/MiMo-Code/blob/0be6ddd91514c906440b2c6503d3009f909efa39/README.zh.md#L21-L35",
+      "kind": "official-repository",
+      "scope": "本次核查时官方主分支仍以 V2.6 Pro、Flash 介绍桌面端，没有将 X-Preview 定义成这两个 API 的别名。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "8c4bfe86a0a5cb93592b9d6ed5ca3e92365a27ed0699309c5d343bcc2760382a"
     }
   ]
 }

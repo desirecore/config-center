@@ -30,7 +30,10 @@
     "moonshot-v1-32k-vision-preview",
     "moonshot-v1-128k-vision-preview",
     "kimi-k2.5",
-    "moonshot-v1-auto"
+    "moonshot-v1-auto",
+    "kimi-k2.6",
+    "kimi-k2.7-code",
+    "kimi-k2.7-code-highspeed"
   ],
   "models": [
     {
@@ -153,162 +156,6 @@
       },
       "inputPrice": 20,
       "outputPrice": 100
-    },
-    {
-      "modelName": "kimi-k2.7-code",
-      "displayName": "Kimi K2.7 Code",
-      "serviceType": [
-        "chat",
-        "reasoning"
-      ],
-      "description": "kimi-k2.7-code，仅历史账号可用，官方预计 2026 年 12 月底下线。",
-      "contextWindow": 262144,
-      "maxOutputTokens": 32768,
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "deep_thinking",
-        "code",
-        "tool_use",
-        "agent",
-        "long_context",
-        "vision",
-        "video_understanding",
-        "image_understanding"
-      ],
-      "inputPrice": 6.5,
-      "outputPrice": 27,
-      "extra": {
-        "thinking": {
-          "default": "enabled",
-          "disableSupported": false,
-          "preserveReasoningContent": true
-        },
-        "cacheHitPrice": 1.3,
-        "supportedImageFormats": [
-          "png",
-          "jpeg",
-          "webp",
-          "gif"
-        ],
-        "supportedVideoFormats": [
-          "mp4",
-          "mpeg",
-          "mov",
-          "avi",
-          "x-flv",
-          "mpg",
-          "webm",
-          "wmv",
-          "3gpp"
-        ],
-        "forcedToolChoiceUnsupported": true,
-        "samplingParametersDeprecated": true
-      }
-    },
-    {
-      "modelName": "kimi-k2.7-code-highspeed",
-      "displayName": "Kimi K2.7 Code HighSpeed",
-      "serviceType": [
-        "chat",
-        "reasoning"
-      ],
-      "description": "kimi-k2.7-code-highspeed，仅历史账号可用，官方预计 2026 年 12 月底下线。",
-      "contextWindow": 262144,
-      "maxOutputTokens": 32768,
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "deep_thinking",
-        "code",
-        "tool_use",
-        "agent",
-        "long_context",
-        "vision",
-        "video_understanding",
-        "image_understanding",
-        "fast"
-      ],
-      "inputPrice": 13,
-      "outputPrice": 54,
-      "extra": {
-        "thinking": {
-          "default": "enabled",
-          "disableSupported": false,
-          "preserveReasoningContent": true
-        },
-        "cacheHitPrice": 2.6,
-        "supportedImageFormats": [
-          "png",
-          "jpeg",
-          "webp",
-          "gif"
-        ],
-        "supportedVideoFormats": [
-          "mp4",
-          "mpeg",
-          "mov",
-          "avi",
-          "x-flv",
-          "mpg",
-          "webm",
-          "wmv",
-          "3gpp"
-        ],
-        "forcedToolChoiceUnsupported": true,
-        "samplingParametersDeprecated": true
-      }
-    },
-    {
-      "modelName": "kimi-k2.6",
-      "displayName": "Kimi K2.6",
-      "serviceType": [
-        "chat",
-        "reasoning"
-      ],
-      "description": "kimi-k2.6，仅历史账号可用，官方预计 2026 年 12 月底下线。",
-      "contextWindow": 262144,
-      "maxOutputTokens": 32768,
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "deep_thinking",
-        "code",
-        "tool_use",
-        "agent",
-        "long_context",
-        "vision",
-        "video_understanding",
-        "image_understanding"
-      ],
-      "inputPrice": 6.5,
-      "outputPrice": 27,
-      "extra": {
-        "thinking": {
-          "default": "enabled",
-          "disabledTemperature": 0.6
-        },
-        "cacheHitPrice": 1.1,
-        "supportedImageFormats": [
-          "png",
-          "jpeg",
-          "webp",
-          "gif"
-        ],
-        "supportedVideoFormats": [
-          "mp4",
-          "mpeg",
-          "mov",
-          "avi",
-          "x-flv",
-          "mpg",
-          "webm",
-          "wmv",
-          "3gpp"
-        ],
-        "forcedToolChoiceUnsupported": true,
-        "samplingParametersDeprecated": true
-      }
     }
   ]
 }

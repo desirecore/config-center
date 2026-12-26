@@ -4,7 +4,11 @@
 
 核查日期：2026-10-03。本记录是维护任务清单，不替代单模型字段证明。
 
-## 本轮结论
+## 2026-12-26 批次 155
+
+根据官方个人用户服务调整公告撤下唯一预设，在本仓终止该受管个人套餐接入。既有能力和计价未获新增证明，原记录仅作历史参考。 [infini-sunset-v155](SOURCES.md#infini-sunset-v155)、[infini-portal-v155](SOURCES.md#infini-portal-v155)、[infini-general-v155](SOURCES.md#infini-general-v155)、[infini-public-models-v152](SOURCES.md#infini-public-models-v152)
+
+## 2026-10-03 原始结论
 
 本次官方文档根入口发生 TLS EOF，无法核实托管模型/币种。
 

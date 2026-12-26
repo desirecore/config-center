@@ -130,10 +130,11 @@
     },
     {
       "displayName": "Codestral",
-      "family": "codestral",
       "match": {
-        "patterns": [
-          "codestral*"
+        "exact": [
+          "codestral-latest",
+          "codestral-2508",
+          "codestral-25-08"
         ]
       },
       "id": "codestral-latest",

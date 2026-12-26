@@ -29,10 +29,10 @@ test('夸娥云独立凭据与精确大写型号不继承其他 GLM 套餐，旧
   assert.notEqual(kuae.apiKeyRef, old.apiKeyRef)
   assert.deepEqual(kuae.models.map(m => m.modelName), ['GLM-4.7'])
   assert.ok(old.models.some(m => m.modelName === 'mt-coder'))
-  for (const plan of [kuae, read('compute/coding-plans/infini-coding.json')]) {
+  for (const plan of [kuae, old]) {
     const row = plan.models[0]
     const entry = access(plan.id, row.modelName)
-    assert.equal(entry.binding.kind, 'access-local')
+    assert.equal(entry.binding.kind, plan === kuae ? 'access-local' : 'dynamic')
     assert.equal(entry.modelRef, null)
     assert.deepEqual(entry.billing, [])
     for (const key of ['contextWindow', 'maxOutputTokens', 'inputPrice', 'outputPrice']) {

@@ -2,8 +2,12 @@
 
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
-- 精确模型 ID：`claude-sonnet`。
+- 本仓家族键为 `claude-sonnet`，请求使用渠道支持的具体版本。
 - 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 155 核查
+
+**共享规格**　Sonnet 是官方系列，claude-sonnet 是本仓家族键。现行带版本成员支持 Messages 文本对话，仅核对本地 chat 分类。未证明家族键可直接请求，不从单一版本推断统一参数或退役日期。 [a-family-lines-v155](../SOURCES.md#a-family-lines-v155)、[a-family-overview-v155](../SOURCES.md#a-family-overview-v155)、[a-family-chat-v155](../SOURCES.md#a-family-chat-v155)、[a-code-models-v151](../SOURCES.md#a-code-models-v151)、[a-retirement-v151](../SOURCES.md#a-retirement-v151)
 
 ## 2026-12-26 批次 154 核查
 
@@ -52,7 +56,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `claude-sonnet` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [claude-models](../SOURCES.md#claude-models)、[a-overview-v151](../SOURCES.md#a-overview-v151)、[a-code-models-v151](../SOURCES.md#a-code-models-v151)、[claude-line-v152](../SOURCES.md#claude-line-v152)、[claude-id-v152](../SOURCES.md#claude-id-v152)、[claude-info-v152](../SOURCES.md#claude-info-v152)、[claude-retrieve-v152](../SOURCES.md#claude-retrieve-v152)、[claude-catalog-v152](../SOURCES.md#claude-catalog-v152)、[a-retirement-v151](../SOURCES.md#a-retirement-v151) | pending | `394bb99a9e0a4fa025dcc7bc5950d16709b166be0e22df3877d95f013a3cac59` |
+| `claude-sonnet` | 未声明 / 未声明 | 非计价主数据 | `spec.serviceType.0`→[a-family-chat-v155](../SOURCES.md#a-family-chat-v155)、`spec.capabilities.0`→[a-family-overview-v155](../SOURCES.md#a-family-overview-v155) | [claude-models](../SOURCES.md#claude-models)、[a-overview-v151](../SOURCES.md#a-overview-v151)、[a-code-models-v151](../SOURCES.md#a-code-models-v151)、[claude-line-v152](../SOURCES.md#claude-line-v152)、[claude-id-v152](../SOURCES.md#claude-id-v152)、[claude-info-v152](../SOURCES.md#claude-info-v152)、[claude-retrieve-v152](../SOURCES.md#claude-retrieve-v152)、[claude-catalog-v152](../SOURCES.md#claude-catalog-v152)、[a-retirement-v151](../SOURCES.md#a-retirement-v151)、[a-family-lines-v155](../SOURCES.md#a-family-lines-v155)、[a-family-overview-v155](../SOURCES.md#a-family-overview-v155)、[a-family-chat-v155](../SOURCES.md#a-family-chat-v155) | partial | `394bb99a9e0a4fa025dcc7bc5950d16709b166be0e22df3877d95f013a3cac59` |
 
 ## 下次更新核查
 

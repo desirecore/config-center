@@ -1,3 +1,4 @@
+import { archivedModel } from './model-history.mjs'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
@@ -30,27 +31,25 @@ test('OpenAI 已停服的三个原厂 ID 和日期快照退出直连，历史规
   assert.ok(model('openai', 'gpt-5.4-nano'))
 })
 
-test('语音按字符或分钟计费，旧版的百万 token 输入价格留空', () => {
-  for (const [id, amount, unit] of [
-    ['tts-1', 15, 'million-characters'], ['tts-1-hd', 30, 'million-characters'], ['whisper-1', 0.006, 'minute'],
-  ]) {
-    const charges = entry('openai', id).billing.filter(b => b.unit !== 'annotation')
-    assert.deepEqual(charges.map(b => [b.currency, b.unit, b.amount]), [['USD', unit, amount]])
-    const row = model('openai', id)
-    assert.equal(row.inputPrice, undefined)
-    assert.equal(row.outputPrice, undefined)
-    assert.ok(row.extra.pricingNotes.includes(String(amount)))
-    if (unit === 'million-characters') assert.equal(row.extra.pricePerMillionCharacters, amount)
-    else assert.match(row.extra.pricingNotes, /分钟/)
+test('历史语音按字符计价，仍可用的转写按分钟计价，均不冒用 token 单价', () => {
+  for (const [id, amount] of [['tts-1', 15], ['tts-1-hd', 30]]) {
+    const { fields, record } = archivedModel('openai', id)
+    assert.equal(fields['extra.pricePerMillionCharacters'], amount)
+    assert.equal(record.pricing, 'USD：未声明 / 未声明')
+    assert.ok(fields['extra.pricingNotes'].includes(String(amount)))
+    assert.equal(entry('openai', id), undefined)
   }
+  const charges = entry('openai', 'whisper-1').billing.filter(b => b.unit !== 'annotation')
+  assert.deepEqual(charges.map(b => [b.currency, b.unit, b.amount]), [['USD', 'minute', 0.006]])
+  const row = model('openai', 'whisper-1')
+  assert.equal(row.inputPrice, undefined)
+  assert.equal(row.outputPrice, undefined)
+  assert.match(row.extra.pricingNotes, /分钟/)
 })
 
-test('未来原厂退役日期仅记录在相应的接入，不提前撤销选择', () => {
+test('较远的原厂退役日期仍按入口记录，不跨供应商影响托管型号', () => {
   const hosts = { openai: 'developers.openai.com', mistral: 'docs.mistral.ai', google: 'aistudio.google.com' }
   for (const [name, date, ids] of [
-    ['mistral', '2026-12-31', ['codestral-latest']],
-    ['openai', '2027-01-06', ['tts-1', 'tts-1-hd']],
-    ['openai', '2027-01-14', ['gpt-4.1', 'gpt-4.1-mini', 'gpt-4o', 'gpt-4o-mini']],
     ['openai', '2027-02-10', ['gpt-image-2']],
     ['openai', '2027-02-26', ['whisper-1']],
     ['openai', '2027-04-01', ['gpt-5.1', 'gpt-5.4-nano']],
@@ -72,6 +71,8 @@ test('未来原厂退役日期仅记录在相应的接入，不提前撤销选�
 test('OpenAI API 保留各型号的缓存读价和可用推理档位，5.2 Pro 限 Responses', () => {
   for (const [id, cached] of [
     ['gpt-4.1', 0.5], ['gpt-4.1-mini', 0.1], ['gpt-4o', 1.25], ['gpt-4o-mini', 0.075],
+  ]) assert.equal(archivedModel('openai', id).fields['extra.cachedInputPrice'], cached)
+  for (const [id, cached] of [
     ['gpt-5.1', 0.125], ['gpt-5.2', 0.175],
   ]) assert.equal(model('openai', id).extra.cachedInputPrice, cached)
   const pro = model('openai', 'gpt-5.2-pro')

@@ -4,6 +4,10 @@
 
 目录参数复制自 [GPT-6.2 Sol 共享规格](../../openai/models/gpt-6.2-sol.md#computemodel-specsopenaijson)。云端实际限额、推理档位和账号可用性待核实。
 
+## 2026-12-26 批次 155 核查
+
+**共享规格**　公开算力概念、模型选择和支持列表均未提供此云端 ID 的独立参数。模型目录随账号同步，继续保留既有精确匹配和本地预算，不把其他型号的上限或思考档记为已核。 [dc-concept-v155](../SOURCES.md#dc-concept-v155)、[dc-model-selection-v155](../SOURCES.md#dc-model-selection-v155)、[dc-supported-v155](../SOURCES.md#dc-supported-v155)、[dc-proxy-list-v154](../SOURCES.md#dc-proxy-list-v154)
+
 ## 2026-12-26 批次 154 核查
 
 [原始预设变更](https://github.com/desirecore/config-center/pull/136)明确以精确 ID 选取模型。取消该短名的家族前缀匹配，避免把未证实的预算推给同前缀的其他型号。保留原有精确键，客户端仍按自身规则归一化名称。
@@ -69,7 +73,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `desirecore-flash` | 1050000 / 128000 | 非计价主数据 | 待核实 | [desirecore-compute](../SOURCES.md#desirecore-compute)、[dc-compute-v151](../SOURCES.md#dc-compute-v151)、[dc-setup-v151](../SOURCES.md#dc-setup-v151)、[dc-selection-v152](../SOURCES.md#dc-selection-v152)、[dc-proxy-v152](../SOURCES.md#dc-proxy-v152)、[dc-router-v152](../SOURCES.md#dc-router-v152)、[dc-proxy-list-v154](../SOURCES.md#dc-proxy-list-v154)、[dc-scopes-v154](../SOURCES.md#dc-scopes-v154) | pending | `9cce1988d6d0fd72680397b5185bdb3eb5b09165961118c2118bbcd6406037b9` |
+| `desirecore-flash` | 1050000 / 128000 | 非计价主数据 | 待核实 | [desirecore-compute](../SOURCES.md#desirecore-compute)、[dc-compute-v151](../SOURCES.md#dc-compute-v151)、[dc-setup-v151](../SOURCES.md#dc-setup-v151)、[dc-selection-v152](../SOURCES.md#dc-selection-v152)、[dc-proxy-v152](../SOURCES.md#dc-proxy-v152)、[dc-router-v152](../SOURCES.md#dc-router-v152)、[dc-proxy-list-v154](../SOURCES.md#dc-proxy-list-v154)、[dc-scopes-v154](../SOURCES.md#dc-scopes-v154)、[dc-concept-v155](../SOURCES.md#dc-concept-v155)、[dc-model-selection-v155](../SOURCES.md#dc-model-selection-v155)、[dc-supported-v155](../SOURCES.md#dc-supported-v155) | pending | `9cce1988d6d0fd72680397b5185bdb3eb5b09165961118c2118bbcd6406037b9` |
 
 <!-- source-metadata:start -->
 ```json

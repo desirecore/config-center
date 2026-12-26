@@ -31,7 +31,10 @@ test('百炼旧 Coding Plan 以同端点目录为准，保留其他渠道同名�
     assert.deepEqual(Object.keys(entry.facts), ['description'])
     assert.deepEqual(entry.metadata.legacyIdentity.match, { exact: [id] })
   }
-  for (const file of ['coding-plans/dashscope-token-plan', 'coding-plans/zhipu-coding', 'providers/zhipu']) {
+  const token = data('coding-plans/dashscope-token-plan')
+  assert.ok(token.tombstones.includes('glm-4.7'))
+  assert.ok(!token.models.some(m => m.modelName === 'glm-4.7'))
+  for (const file of ['coding-plans/zhipu-coding', 'providers/zhipu']) {
     assert.ok(data(file).models.some(m => m.modelName === 'glm-4.7'), file)
     assert.equal(effective(file, 'glm-4.7').eligibleForCall, true)
   }
@@ -66,7 +69,6 @@ test('千帆套餐只保留控制台动态路由，九个固定型号从新旧�
 test('千帆撤下的型号不跨渠道清退，第三方托管和大小写独立保留', () => {
   for (const [file, ids] of [
     ['providers/zhipu', ['glm-5', 'glm-5.1']],
-    ['providers/moonshot', ['kimi-k2.6']],
     ['providers/openrouter', ['baidu/ernie-light-dt-1.0-intl']],
     ['coding-plans/dashscope-coding', ['glm-5', 'kimi-k2.5', 'MiniMax-M2.5']],
     ['coding-plans/dashscope-token-plan', ['glm-5', 'kimi-k2.5', 'MiniMax-M2.5']],
@@ -80,28 +82,20 @@ test('千帆撤下的型号不跨渠道清退，第三方托管和大小写独�
   }
 })
 
-test('小米桌面邀测仅限制候选选择，显式请求仍可解析', () => {
+test('小米邀测短名撤下后不指向正式 API 的相近版本', () => {
   const file = 'providers/xiaomi'
-  const ids = ['mimo-x-flash-preview', 'mimo-x-pro-preview']
   const legacy = data(file)
   const access = catalog.accesses.find(a => a.id === legacy.id)
-  assert.deepEqual(legacy.models.filter(m => m.extra?.deprecated).map(m => m.modelName).sort(), ids)
-  for (const id of ids) {
-    const result = effective(file, id)
-    const entry = access.models.find(m => m.apiModelId === id)
-    const extra = legacy.models.find(m => m.modelName === id).extra
-    assert.equal(entry.lifecycle.deprecated, true)
-    assert.equal(extra.deprecated, entry.lifecycle.deprecated)
-    assert.equal(extra.deprecationNotice, entry.lifecycle.deprecationNotice)
-    assert.match(extra.deprecationNotice, /获邀内测/)
-    assert.doesNotMatch(extra.deprecationNotice, /停服|停止服务|下线/)
-    assert.notEqual(spec(entry.modelRef)?.lifecycle.deprecated, true)
-    assert.equal(result.selectable, false, id)
-    assert.equal(result.eligibleForAutoRouting, false, id)
-    assert.equal(result.eligibleForCall, true, id)
-    assert.ok(!legacy.tombstones?.includes(id))
+  for (const variant of ['flash', 'pro']) {
+    const id = `mimo-x-${variant}-preview`
+    assert.ok(legacy.tombstones.includes(id))
+    assert.ok(access.connection.tombstones.includes(id))
+    assert.ok(!access.models.some(m => m.apiModelId === id || m.request.upstreamModelId === id))
+    const history = spec(`xiaomi:${id}`)
+    assert.equal(history.lifecycle.status, 'historical')
+    assert.deepEqual(history.metadata.legacyIdentity.match, { exact: [id] })
+    assert.equal(effective(file, `mimo-v2.6-${variant}`).selectable, true)
   }
-  assert.equal(effective(file, 'mimo-v2.6-pro').selectable, true)
 })
 
 test('Max Prime 托管端点独立记录输入、输出与工具限制', () => {

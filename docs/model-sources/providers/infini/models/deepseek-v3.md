@@ -7,7 +7,7 @@
 
 ## 适用接入面
 
-- [compute/coding-plans/infini-coding.json](../access/coding-plans--infini-coding.md)
+- 历史接入 [compute/coding-plans/infini-coding.json](../access/coding-plans--infini-coding.md)
 
 ## 2026-12-26 批次 151 复核
 
@@ -21,17 +21,21 @@
 
 **套餐接入** Claude Code 指南和推理教程均针对通用目录或 V4 版本。旧套餐和通用目录均返回 401，无法确认旧名或其推理参数。 [infini-cc-guide-v154](../SOURCES.md#infini-cc-guide-v154)、[infini-thinking-v154](../SOURCES.md#infini-thinking-v154)、[infini-public-models-v152](../SOURCES.md#infini-public-models-v152)、[infini-maas-v152](../SOURCES.md#infini-maas-v152)
 
+## 2026-12-26 批次 155 复核
+
+个人用户服务调整公告明确包含 Infini 编码套餐，2026-06-26 23:59:59 停止服务。撤下该入口的 deepseek-v3，不外推企业账号、普通 GenStudio API 或其他厂商同名模型。 [infini-sunset-v155](../SOURCES.md#infini-sunset-v155)、[infini-portal-v155](../SOURCES.md#infini-portal-v155)、[infini-general-v155](../SOURCES.md#infini-general-v155)、[infini-public-models-v152](../SOURCES.md#infini-public-models-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
-### compute/coding-plans/infini-coding.json
+### 历史记录 compute/coding-plans/infini-coding.json
 
 [查看配置](../../../../../compute/coding-plans/infini-coding.json) · [接入面说明](../access/coding-plans--infini-coding.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+原预设的参数和来源指纹保留供历史核对。
 
-<!-- source-details: {"config":"compute/coding-plans/infini-coding.json","id":"deepseek-v3"} -->
+<!-- historical-source-details: {"config":"compute/coding-plans/infini-coding.json","id":"deepseek-v3"} -->
 ```json
 {
   "serviceType": [
@@ -47,15 +51,15 @@
   "source": "preset"
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/coding-plans/infini-coding.json -->
+<!-- historical-source-config: compute/coding-plans/infini-coding.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-v3` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [infini-mod-v151](../SOURCES.md#infini-mod-v151)、[infini-deepseek-v151](../SOURCES.md#infini-deepseek-v151)、[infini-code-v151](../SOURCES.md#infini-code-v151)、[infini](../SOURCES.md#infini)、[infini-public-models-v152](../SOURCES.md#infini-public-models-v152)、[infini-maas-v152](../SOURCES.md#infini-maas-v152)、[infini-id37-v152](../SOURCES.md#infini-id37-v152)、[infini-cc-v152](../SOURCES.md#infini-cc-v152)、[infini-oc-v152](../SOURCES.md#infini-oc-v152)、[infini-cc-guide-v154](../SOURCES.md#infini-cc-guide-v154)、[infini-thinking-v154](../SOURCES.md#infini-thinking-v154) | pending | `f262d2cb1f9fc0c5d5ff2ef54942402cd29a650586ac7a15de2df2c404ffff2f` |
+| 旧 `deepseek-v3` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [infini-mod-v151](../SOURCES.md#infini-mod-v151)、[infini-deepseek-v151](../SOURCES.md#infini-deepseek-v151)、[infini-code-v151](../SOURCES.md#infini-code-v151)、[infini](../SOURCES.md#infini)、[infini-public-models-v152](../SOURCES.md#infini-public-models-v152)、[infini-maas-v152](../SOURCES.md#infini-maas-v152)、[infini-id37-v152](../SOURCES.md#infini-id37-v152)、[infini-cc-v152](../SOURCES.md#infini-cc-v152)、[infini-oc-v152](../SOURCES.md#infini-oc-v152)、[infini-cc-guide-v154](../SOURCES.md#infini-cc-guide-v154)、[infini-thinking-v154](../SOURCES.md#infini-thinking-v154) | pending | `f262d2cb1f9fc0c5d5ff2ef54942402cd29a650586ac7a15de2df2c404ffff2f` |
 
-## 下次更新核查
+## 恢复前核查
 
 - 对照官网核查精确 ID／别名、是否仍列出、上下文／输入／输出限制及单位。
 - 分别核查推理档位、默认值、是否可关闭思考、采样和强制工具选择限制、多模态输入／输出。

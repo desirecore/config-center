@@ -125,6 +125,12 @@ export function sourceUrlError(supplier, value) {
   try { u = new URL(value) } catch { return '不是合法 URL' }
   if (u.protocol !== 'https:' || u.username || u.password) return '必须是无凭据的 HTTPS URL'
   if (u.port) return '不允许非标准端口'
+  // The portal shell links to the public release containing the personal plan notice.
+  // Other paths on the API host must still match the model directory allowlist.
+  if (supplier === 'infini' && [
+    'https://cloud.infini-ai.com/genstudio/model',
+    'https://content.cloud.infini-ai.com/platform-web-prod/assets/js/main.ebcab7ee.js',
+  ].includes(value)) return null
   if (catalogHosts.has(u.hostname)) {
     return publicCatalogs[supplier]?.includes(u.hostname + u.pathname) && !u.search && !u.hash
       ? null : '模型目录必须匹配官方接入地址且不含查询参数'

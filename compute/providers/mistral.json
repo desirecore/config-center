@@ -13,6 +13,11 @@
     "chat",
     "fast"
   ],
+  "tombstones": [
+    "codestral-latest",
+    "codestral-2508",
+    "codestral-25-08"
+  ],
   "models": [
     {
       "modelName": "mistral-large-4",
@@ -139,25 +144,6 @@
       ],
       "inputPrice": 0.15,
       "outputPrice": 0.6,
-      "defaultTemperature": 0.7,
-      "defaultTopP": 1,
-      "extra": {}
-    },
-    {
-      "modelName": "codestral-latest",
-      "displayName": "Codestral",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "Mistral 专业代码模型，支持 Fill-in-the-Middle 补全。Mistral API 将于 2026-12-31 退役",
-      "contextWindow": 128000,
-      "maxOutputTokens": 32768,
-      "capabilities": [
-        "code",
-        "fill_in_the_middle"
-      ],
-      "inputPrice": 0.3,
-      "outputPrice": 0.9,
       "defaultTemperature": 0.7,
       "defaultTopP": 1,
       "extra": {}

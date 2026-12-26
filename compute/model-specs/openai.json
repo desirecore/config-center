@@ -533,7 +533,12 @@
     },
     {
       "displayName": "GPT-4.1",
-      "family": "gpt-4.1",
+      "match": {
+        "exact": [
+          "gpt-4.1",
+          "gpt-4.1-2025-04-14"
+        ]
+      },
       "id": "gpt-4.1",
       "spec": {
         "contextWindow": 1047576,
@@ -554,7 +559,13 @@
     },
     {
       "displayName": "GPT-4o",
-      "family": "gpt-4o",
+      "match": {
+        "exact": [
+          "gpt-4o",
+          "gpt-4o-2024-08-06",
+          "gpt-4o-2024-11-20"
+        ]
+      },
       "id": "gpt-4o",
       "spec": {
         "contextWindow": 128000,
@@ -573,10 +584,10 @@
     },
     {
       "displayName": "GPT-4o Mini",
-      "family": "gpt-4o",
       "match": {
-        "patterns": [
-          "gpt-4o-mini*"
+        "exact": [
+          "gpt-4o-mini",
+          "gpt-4o-mini-2024-07-18"
         ]
       },
       "id": "gpt-4o-mini",
@@ -726,13 +737,10 @@
     },
     {
       "displayName": "GPT-4.1 mini",
-      "family": "gpt-4.1",
       "match": {
         "exact": [
-          "gpt-4.1-mini"
-        ],
-        "patterns": [
-          "gpt-4.1-mini*"
+          "gpt-4.1-mini",
+          "gpt-4.1-mini-2025-04-14"
         ]
       },
       "id": "gpt-4.1-mini",
@@ -826,7 +834,6 @@
     },
     {
       "displayName": "TTS-1",
-      "family": "tts-1",
       "match": {
         "exact": [
           "tts-1"
@@ -845,7 +852,6 @@
     },
     {
       "displayName": "TTS-1-HD",
-      "family": "tts-1",
       "match": {
         "exact": [
           "tts-1-hd"

@@ -19,20 +19,24 @@
 
 ## 适用接入面
 
-- [compute/providers/openai.json](../access/providers--openai.md)
+- 历史接入 [compute/providers/openai.json](../access/providers--openai.md)
 - [compute/model-specs/openai.json](../access/model-specs--openai.md)
+
+## 2026-12-26 批次 155
+
+原厂公布的停服日期为 2027-01-06。本仓提前撤下直连预设，保留历史精确匹配。原接口与 Realtime 传输方式不同，不把旧请求直接转为实时语音。 [原厂公告](../SOURCES.md#o-deprecations-v151)
 
 ## 字段级来源记录
 
 表中输入、输出两列只记录按 token 的报价。语音的计价单位与金额见上面的批次记录和下方配置详情。partial 仅确认列出的字段，账号调用待验。
 
-### compute/providers/openai.json
+### 历史接入 compute/providers/openai.json
 
 [查看配置](../../../../../compute/providers/openai.json) · [接入面说明](../access/providers--openai.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+撤下前的参数和来源快照仅供历史回查。
 
-<!-- source-details: {"config":"compute/providers/openai.json","id":"tts-1-hd"} -->
+<!-- historical-source-details: {"config":"compute/providers/openai.json","id":"tts-1-hd"} -->
 ```json
 {
   "serviceType": [
@@ -46,29 +50,37 @@
   "extra.pricingNotes": "OpenAI Speech API 按文本字符计费，每百万字符 30 美元。"
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/openai.json -->
+<!-- historical-source-config: compute/providers/openai.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `tts-1-hd` | 未声明 / 未声明 | USD：未声明 / 未声明 | `modelName`→[openai-tts-1-hd-v150](../SOURCES.md#openai-tts-1-hd-v150)、`extra.pricePerMillionCharacters`→[openai-tts-1-hd-v150](../SOURCES.md#openai-tts-1-hd-v150)、`extra.pricingNotes`→[openai-tts-1-hd-v150](../SOURCES.md#openai-tts-1-hd-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-speech-migration-v150](../SOURCES.md#openai-speech-migration-v150)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-tts-1-hd-v150](../SOURCES.md#openai-tts-1-hd-v150) | partial | `b83f8338d3a619c44133108159b3abd4467d200cdbdce96446d3c082c889c5f8` |
+| 旧 `tts-1-hd` | 未声明 / 未声明 | USD：未声明 / 未声明 | `modelName`→[openai-tts-1-hd-v150](../SOURCES.md#openai-tts-1-hd-v150)、`extra.pricePerMillionCharacters`→[openai-tts-1-hd-v150](../SOURCES.md#openai-tts-1-hd-v150)、`extra.pricingNotes`→[openai-tts-1-hd-v150](../SOURCES.md#openai-tts-1-hd-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-speech-migration-v150](../SOURCES.md#openai-speech-migration-v150)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-tts-1-hd-v150](../SOURCES.md#openai-tts-1-hd-v150) | partial | `b83f8338d3a619c44133108159b3abd4467d200cdbdce96446d3c082c889c5f8` |
 
 ### compute/model-specs/openai.json
 
 [查看配置](../../../../../compute/model-specs/openai.json) · [接入面说明](../access/model-specs--openai.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+现有规格仅用于旧配置匹配，历史上限不代表当前可用性。
 
 <!-- source-details: {"config":"compute/model-specs/openai.json","id":"tts-1-hd"} -->
 ```json
 {
-  "spec.serviceType": [
-    "tts"
-  ],
-  "spec.capabilities": [
-    "tts"
-  ]
+  "match": {
+    "exact": [
+      "tts-1-hd"
+    ]
+  },
+  "spec": {
+    "capabilities": [
+      "tts"
+    ],
+    "serviceType": [
+      "tts"
+    ],
+    "description": "OpenAI 高清语音合成"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -77,7 +89,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `tts-1-hd` | 未声明 / 未声明 | 非计价主数据 | `id`→[o-tts-1-hd-v151](../SOURCES.md#o-tts-1-hd-v151)、`spec.serviceType`→[o-tts-1-hd-v151](../SOURCES.md#o-tts-1-hd-v151) | [openai-models](../SOURCES.md#openai-models)、[openai-speech-migration-v150](../SOURCES.md#openai-speech-migration-v150)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-tts-1-hd-v150](../SOURCES.md#openai-tts-1-hd-v150)、[o-tts-1-hd-v151](../SOURCES.md#o-tts-1-hd-v151)、[o-deprecations-v151](../SOURCES.md#o-deprecations-v151) | partial | `9f1c92fd2c9a5c898a881d6055ca6b054defb4e40f61e7973d44f0fb4b21c39f` |
+| `tts-1-hd` | 未声明 / 未声明 | 非计价主数据 | `id`→[o-tts-1-hd-v151](../SOURCES.md#o-tts-1-hd-v151)、`spec.serviceType`→[o-tts-1-hd-v151](../SOURCES.md#o-tts-1-hd-v151) | [openai-models](../SOURCES.md#openai-models)、[openai-speech-migration-v150](../SOURCES.md#openai-speech-migration-v150)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-tts-1-hd-v150](../SOURCES.md#openai-tts-1-hd-v150)、[o-tts-1-hd-v151](../SOURCES.md#o-tts-1-hd-v151)、[o-deprecations-v151](../SOURCES.md#o-deprecations-v151) | historical | `3e90a4af7c65494f104c55c78785ee0d4942db7517c972ec3c44b524bdcfef17` |
 
 ## 下次更新核查
 

@@ -147,13 +147,9 @@
     },
     {
       "displayName": "Kimi K2.7 Code",
-      "family": "kimi-k2.7",
       "match": {
         "exact": [
           "kimi-k2.7-code"
-        ],
-        "patterns": [
-          "kimi-k2.7-code*"
         ]
       },
       "id": "kimi-k2.7-code",
@@ -176,7 +172,7 @@
       "routing": {
         "tier": "balanced",
         "routingPriority": 50,
-        "eligibleForAgent": true,
+        "eligibleForAgent": false,
         "defaultReference": false,
         "reasoning": {
           "supportedModes": [
@@ -188,7 +184,11 @@
     },
     {
       "displayName": "Kimi K2.6",
-      "family": "kimi-k2.6",
+      "match": {
+        "exact": [
+          "kimi-k2.6"
+        ]
+      },
       "id": "kimi-k2.6",
       "spec": {
         "contextWindow": 262144,
@@ -211,7 +211,7 @@
       "routing": {
         "tier": "balanced",
         "routingPriority": 45,
-        "eligibleForAgent": true,
+        "eligibleForAgent": false,
         "defaultReference": false,
         "reasoning": {
           "supportedModes": [

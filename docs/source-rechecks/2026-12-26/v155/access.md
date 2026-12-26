@@ -1,0 +1,27 @@
+# v155 实际接入核查清单
+
+[本批汇总](README.md) · [现行缺口清单](../../../source-gaps/README.md)
+
+基线为 v154 的 7 条实际接入。本批有 5 条撤下接入、1 条部分已核、1 条待核。每行按原始文件和精确 ID 定位，来源序号链接到供应商证据目录。字段级证明见型号页，未获证明的值不作上游保证。
+
+## 撤下接入（5）
+
+| 基线文件 | 精确 ID | 本批复核结论 | 官方依据 |
+| --- | --- | --- | --- |
+| [`compute/coding-plans/dashscope-token-plan.json`](../../../../compute/coding-plans/dashscope-token-plan.json) | [`glm-4.7`](../../../../docs/model-sources/providers/alibaba/models/glm-4.7.md) | 该预设在 Coding Plan 接入时加入，切回 Token Plan 后沿用。北京个人版和团队版的完整支持清单均未列此 ID，官方扩展也将两种套餐分表。按接入归属错误撤下，保留智谱直连与其他套餐，不套用按量退役日期。 | [1](../../../../docs/model-sources/providers/alibaba/SOURCES.md#ali-plan-validation-v155) · [2](../../../../docs/model-sources/providers/alibaba/SOURCES.md#ali-plan-personal-v155) · [3](../../../../docs/model-sources/providers/alibaba/SOURCES.md#ali-plan-team-v155) · [4](../../../../docs/model-sources/providers/alibaba/SOURCES.md#ali-extension-split-v155) · [5](../../../../docs/model-sources/providers/alibaba/SOURCES.md#v152-ali-model-depreciation) · [6](../../../../docs/model-sources/providers/alibaba/SOURCES.md#v152-ali-p-list) |
+| [`compute/coding-plans/infini-coding.json`](../../../../compute/coding-plans/infini-coding.json) | [`deepseek-v3`](../../../../docs/model-sources/providers/infini/models/deepseek-v3.md) | 个人用户服务调整公告明确包含 Infini 编码套餐，2026-06-26 23:59:59 停止服务。撤下该入口的 deepseek-v3，不外推企业账号、普通 GenStudio API 或其他厂商同名模型。 | [1](../../../../docs/model-sources/providers/infini/SOURCES.md#infini-sunset-v155) · [2](../../../../docs/model-sources/providers/infini/SOURCES.md#infini-portal-v155) · [3](../../../../docs/model-sources/providers/infini/SOURCES.md#infini-general-v155) · [4](../../../../docs/model-sources/providers/infini/SOURCES.md#infini-public-models-v152) |
+| [`compute/coding-plans/kwai-coding.json`](../../../../compute/coding-plans/kwai-coding.json) | [`kwai-coder`](../../../../docs/model-sources/providers/kwai/models/kwai-coder.md) | 国内模型列表和价格表确认 KAT-Coder 系列停止服务，包括 Pro V2.5 和 Air V2.5。撤下旧套餐兼容名 kwai-coder，未确认它对应某个固定版本。不迁往海外或普通按量网关。 | [1](../../../../docs/model-sources/providers/kwai/SOURCES.md#kwai-models-v155) · [2](../../../../docs/model-sources/providers/kwai/SOURCES.md#kwai-pricing-v155) · [3](../../../../docs/model-sources/providers/kwai/SOURCES.md#kwai-contract-v155) · [4](../../../../docs/model-sources/providers/kwai/SOURCES.md#kwai-code-v152) · [5](../../../../docs/model-sources/providers/kwai/SOURCES.md#kwai-current-v152) |
+| [`compute/providers/xiaomi.json`](../../../../compute/providers/xiaomi.json) | [`mimo-x-flash-preview`](../../../../docs/model-sources/providers/xiaomi/models/mimo-x-flash-preview.md) | MiMo-X-Flash-Preview 为限时桌面邀测代号。小米在 2026-10-13 的正式开放变更中移除该名称，桌面介绍改列 V2.6 系列。撤下本仓按量预设，不将展示名变更认作 API 停服公告或自动映射。 | [1](../../../../docs/model-sources/providers/xiaomi/SOURCES.md#mimo-invite-v155) · [2](../../../../docs/model-sources/providers/xiaomi/SOURCES.md#mimo-ga-v155) · [3](../../../../docs/model-sources/providers/xiaomi/SOURCES.md#mimo-current-v155) · [4](../../../../docs/model-sources/providers/xiaomi/SOURCES.md#mimo-model-cn-v154) · [5](../../../../docs/model-sources/providers/xiaomi/SOURCES.md#v152-xm-list) |
+| [`compute/providers/xiaomi.json`](../../../../compute/providers/xiaomi.json) | [`mimo-x-pro-preview`](../../../../docs/model-sources/providers/xiaomi/models/mimo-x-pro-preview.md) | MiMo-X-Pro-Preview 为限时桌面邀测代号。小米在 2026-10-13 的正式开放变更中移除该名称，桌面介绍改列 V2.6 系列。撤下本仓按量预设，不将展示名变更认作 API 停服公告或自动映射。 | [1](../../../../docs/model-sources/providers/xiaomi/SOURCES.md#mimo-invite-v155) · [2](../../../../docs/model-sources/providers/xiaomi/SOURCES.md#mimo-ga-v155) · [3](../../../../docs/model-sources/providers/xiaomi/SOURCES.md#mimo-current-v155) · [4](../../../../docs/model-sources/providers/xiaomi/SOURCES.md#mimo-model-cn-v154) · [5](../../../../docs/model-sources/providers/xiaomi/SOURCES.md#v152-xm-list) |
+
+## 待核（1）
+
+| 基线文件 | 精确 ID | 本批复核结论 | 官方依据 |
+| --- | --- | --- | --- |
+| [`compute/coding-plans/moorethread-coding.json`](../../../../compute/coding-plans/moorethread-coding.json) | [`mt-coder`](../../../../docs/model-sources/providers/moorethread/models/mt-coder.md) | 摩尔线程原套餐首页指向夸娥云，展示 GLM-4.7。旧 mt-coder 的网关、别名和参数缺少证据，未找到正式下线公告。隐藏旧入口的常规选项，保留显式配置，不迁移凭据。 | [1](../../../../docs/model-sources/providers/moorethread/SOURCES.md#mt-offers-v155) · [2](../../../../docs/model-sources/providers/moorethread/SOURCES.md#mt-portal-v155) · [3](../../../../docs/model-sources/providers/moorethread/SOURCES.md#mt-svc-v152) · [4](../../../../docs/model-sources/providers/moorethread/SOURCES.md#mt-legacy-console-v155) · [5](../../../../docs/model-sources/providers/moorethread/SOURCES.md#mt-public-models-v152) |
+
+## 部分已核（1）
+
+| 基线文件 | 精确 ID | 本批复核结论 | 官方依据 |
+| --- | --- | --- | --- |
+| [`compute/providers/openai-codex.json`](../../../../compute/providers/openai-codex.json) | [`gpt-reserve`](../../../../docs/model-sources/providers/openai/models/gpt-reserve.md) | 服务端返回额度授权提示后，Codex 才向 Reserve 分派文本对话。常规选择列表不提供该项。本仓保留显式会话 ID，关闭手选和自动路由。未验证账号资格、窗口或推理档位。 | [1](../../../../docs/model-sources/providers/openai/SOURCES.md#reserve-banner-v155) · [2](../../../../docs/model-sources/providers/openai/SOURCES.md#reserve-switch-v155) · [3](../../../../docs/model-sources/providers/openai/SOURCES.md#reserve-input-v155) · [4](../../../../docs/model-sources/providers/openai/SOURCES.md#reserve-submit-v155) · [5](../../../../docs/model-sources/providers/openai/SOURCES.md#reserve-turn-v154) · [6](../../../../docs/model-sources/providers/openai/SOURCES.md#reserve-account-v155) |

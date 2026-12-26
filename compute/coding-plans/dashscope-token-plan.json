@@ -17,7 +17,8 @@
   "tombstones": [
     "qwen3.8-max-preview",
     "qwen3.5-plus",
-    "qwen3-coder-plus"
+    "qwen3-coder-plus",
+    "glm-4.7"
   ],
   "codingPlan": {
     "quotas": {},
@@ -525,23 +526,6 @@
         "code",
         "tool_use",
         "long_context"
-      ],
-      "source": "preset"
-    },
-    {
-      "modelName": "glm-4.7",
-      "displayName": "GLM-4.7 (Token Plan)",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "GLM-4.7，百炼 Token Plan 兼容预设，当前权限与限额需按账号确认",
-      "contextWindow": 200000,
-      "maxOutputTokens": 131072,
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "tool_use"
       ],
       "source": "preset"
     },

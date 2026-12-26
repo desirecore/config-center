@@ -4,7 +4,11 @@
 
 核查日期：2026-10-03。本记录是维护任务清单，不替代单模型字段证明。
 
-## 本轮结论
+## 2026-12-26 批次 155
+
+原官网的展示信息已能读取，显示现行夸娥云套餐。它不能证明旧 mt-coder 的请求合同。旧名保留 pending，不再列为常规候选。 [mt-offers-v155](SOURCES.md#mt-offers-v155)、[mt-portal-v155](SOURCES.md#mt-portal-v155)、[mt-svc-v152](SOURCES.md#mt-svc-v152)、[mt-legacy-console-v155](SOURCES.md#mt-legacy-console-v155)、[mt-public-models-v152](SOURCES.md#mt-public-models-v152)
+
+## 2026-10-03 原始结论
 
 官方入口清洗后只有 Coding Plan 标题，不能支持字段级参数。
 

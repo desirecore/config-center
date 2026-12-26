@@ -168,8 +168,6 @@ describe('真实数据全量校验', () => {
       'gpt-5.4-pro',
       'gpt-5.4-mini',
       'gpt-5.4-nano',
-      'gpt-4.1',
-      'gpt-4.1-mini',
     ])
     assert.deepEqual(enabled(openaiCodex), [])
 
@@ -489,7 +487,7 @@ describe('真实数据全量校验', () => {
     }
   })
 
-  it('MiMo-X 内测模型应声明 1M 上下文与图片识别能力', () => {
+  it('MiMo-X 旧邀测预设退出 API，精确兼容规格不声明未证实的窗口或图像能力', () => {
     const provider = JSON.parse(readFileSync(join(ROOT, 'compute', 'providers', 'xiaomi.json'), 'utf8'))
     const specFile = JSON.parse(readFileSync(join(ROOT, 'compute', 'model-specs', 'xiaomi.json'), 'utf8'))
     const modelIds = ['mimo-x-flash-preview', 'mimo-x-pro-preview']
@@ -499,15 +497,10 @@ describe('真实数据全量校验', () => {
       const model = provider.models.find((item) => item.modelName === modelId)
       const modelSpec = specFile.specs.find((item) => item.id === modelId)
 
-      assert.ok(model, `provider 缺少 ${modelId}`)
-      assert.ok(modelSpec, `model-specs 缺少 ${modelId}`)
-      assert.deepEqual(modelSpec.match.exact, [modelId])
-      assert.equal(model.contextWindow, 1000000)
-      assert.equal(modelSpec.spec.contextWindow, 1000000)
-      assert.ok(model.capabilities.includes('vision'))
-      assert.ok(model.serviceType.includes('vision'))
-      assert.ok(modelSpec.spec.capabilities.includes('vision'))
-      assert.ok(modelSpec.spec.serviceType.includes('vision'))
+      assert.equal(model, undefined)
+      assert.ok(provider.tombstones.includes(modelId))
+      assert.deepEqual(modelSpec.match, { exact: [modelId] })
+      assert.deepEqual(Object.keys(modelSpec.spec), ['description'])
     }
   })
 

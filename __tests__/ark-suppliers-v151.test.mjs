@@ -75,7 +75,14 @@ test('腾讯渠道日期公告不全局退役共享标识，其他平台短名�
   }
   const old = sources('tencent', 'tc-code-latest').find(r => r.config === 'compute/coding-plans/tencent-token.json')
   assert.deepEqual(old.fieldSources.map(f => f.field), ['modelName', 'capabilities.1'])
-  for (const [supplier, id] of [['kwai', 'kwai-coder'], ['infini', 'deepseek-v3'], ['moorethread', 'mt-coder']]) {
+  for (const [supplier, id] of [['kwai', 'kwai-coder'], ['infini', 'deepseek-v3']]) {
+    assert.deepEqual(sources(supplier, id), [])
+    const legacy = access(`provider-${supplier}-coding-001`)
+    assert.deepEqual(legacy.models, [])
+    assert.ok(legacy.connection.tombstones.includes(id))
+  }
+  {
+    const supplier = 'moorethread', id = 'mt-coder'
     const [record] = sources(supplier, id)
     assert.equal(record.status, 'pending')
     assert.deepEqual(record.fieldSources, [])

@@ -6,7 +6,7 @@
 - 核验日期：2026-10-03。
 - 接入类别：`coding-plans`。
 
-## 平台配置快照
+## 保留的历史平台配置
 
 - API 协议：`openai-completions`。
 - 端点：`https://cloud.infini-ai.com/maas/coding/v1`。
@@ -16,9 +16,13 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/coding-plans/infini-coding.json -->
-<!-- source-config-fingerprint: 5c1abccdb7f899389849a26fa1998c88bb2d9310ab170002a87d8a25f6ce53cb -->
+<!-- source-config-fingerprint: 763f4c66f9cde42cac44ec0fd552ff51d3197bc96e4e3401d16694e82d947a7d -->
 
-## 关联模型
+## 2026-12-26 批次 155
+
+清空此个人套餐预设的服务和型号，`deepseek-v3` 登记为 tombstone。[退役规则](../../../../../catalog/v2/retirements.json)仅匹配受管的 `provider-infini-coding-001` 和 `cloud.infini-ai.com/maas/coding/v1` 路径。公告按北京时间折算到 UTC。保留原凭据，不迁往普通 `/maas/v1`，不影响自定义供应商。 [infini-sunset-v155](../SOURCES.md#infini-sunset-v155)、[infini-portal-v155](../SOURCES.md#infini-portal-v155)、[infini-general-v155](../SOURCES.md#infini-general-v155)、[infini-public-models-v152](../SOURCES.md#infini-public-models-v152)
+
+## 历史关联模型
 
 - [`deepseek-v3`](../models/deepseek-v3.md)
 

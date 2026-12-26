@@ -15,6 +15,10 @@
 <!-- source-config: compute/model-specs/openai.json -->
 <!-- source-config-fingerprint: 518cc94b2423661556b4b4bd53a68aaf967c51a1c610a1fa8cef7ecb3822abc3 -->
 
+## 2026-12-26 批次 155
+
+对应直连接入已撤下，旧规格按精确标识保留，未将其他供应商的同名服务判定为退役。[原厂公告](../SOURCES.md#o-deprecations-v151)
+
 ## 关联模型
 
 - [`gpt-6.2-cyber`](../models/gpt-6.2-cyber.md)

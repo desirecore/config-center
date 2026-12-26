@@ -215,6 +215,22 @@ Fable 5.2 的 1M/128K 仍是官网简写，沿本仓十进制记录为 1000000/1
 
 重读[Claude Code 版本映射](#a-code-models-v151)、[型号表](#a-overview-v151)和[退役表](#a-retirement-v151)。映射表中 Anthropic API 的 opus 和 sonnet 目前均指向各自的 5.6 版本，网关配置或组织限制可能改变解析结果。本仓 claude-opus 和 claude-sonnet 是系列匹配键，不能由此绑定具体版本或退役日期。
 
+## 2026-12-26 批次 155 模型家族分类
+
+对照系列字段、现行型号总览和 Messages 接口。claude-opus、claude-sonnet 是本仓家族匹配键，不能直接作为通用 API 请求名。仅将现行系列的文本对话交集登记到本地分类，不扩展到所有同前缀名称。
+
+### a-family-lines-v155
+
+[官方文档](https://platform.claude.com/docs/en/api/models/list.md) · `fetched`。Models API 将 opus、sonnet 作为 line 枚举，和完整 ID、生命周期、窗口上限分列。不要根据 ID 前缀推定官方系列归属。
+
+### a-family-chat-v155
+
+[官方文档](https://platform.claude.com/docs/en/api/messages/create.md) · `fetched`。Messages 接口接收文本消息并返回下一条对话回复。model 枚举分别列出带版本的 Claude Opus 和 Sonnet。仅核对系列中的对话用途。
+
+### a-family-overview-v155
+
+[官方文档](https://platform.claude.com/docs/en/models/overview.md) · `fetched`。现行模型总览声明各当前模型均能接收和生成文本，版本表列出 Opus、Sonnet 的完整请求名。不能把当前版本上限下放到家族键。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -610,6 +626,36 @@ Fable 5.2 的 1M/128K 仍是官网简写，沿本仓十进制记录为 1000000/1
       "retrieval": "unreadable",
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://api.anthropic.com/v1/models"
+    },
+    {
+      "id": "a-family-lines-v155",
+      "url": "https://platform.claude.com/docs/en/api/models/list.md",
+      "resolvedUrl": "https://platform.claude.com/docs/en/api/models/list.md",
+      "kind": "official-doc",
+      "scope": "Models API 将 opus、sonnet 作为 line 枚举，和完整 ID、生命周期、窗口上限分列。不要根据 ID 前缀推定官方系列归属。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "9ac1ca972f109144348d2f8f487c0fdffa78ffb6f6de013c4753452360a068fb"
+    },
+    {
+      "id": "a-family-chat-v155",
+      "url": "https://platform.claude.com/docs/en/api/messages/create.md",
+      "resolvedUrl": "https://platform.claude.com/docs/en/api/messages/create.md",
+      "kind": "official-doc",
+      "scope": "Messages 接口接收文本消息并返回下一条对话回复。model 枚举分别列出带版本的 Claude Opus 和 Sonnet。仅核对系列中的对话用途。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "110531f7924936722cb18b68865037792aaf072f432fb0b33b5e745c37975a37"
+    },
+    {
+      "id": "a-family-overview-v155",
+      "url": "https://platform.claude.com/docs/en/models/overview.md",
+      "resolvedUrl": "https://platform.claude.com/docs/en/models/overview.md",
+      "kind": "official-doc",
+      "scope": "现行模型总览声明各当前模型均能接收和生成文本，版本表列出 Opus、Sonnet 的完整请求名。不能把当前版本上限下放到家族键。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "1eb4d520c2aee253ca3a435bf01e12d55302697659980238385c2e110e6e439b"
     }
   ]
 }

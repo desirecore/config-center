@@ -13,20 +13,24 @@
 
 ## 适用接入面
 
-- [compute/providers/openai.json](../access/providers--openai.md)
+- 历史接入 [compute/providers/openai.json](../access/providers--openai.md)
 - [compute/model-specs/openai.json](../access/model-specs--openai.md)
+
+## 2026-12-26 批次 155
+
+原厂公布的停服日期为 2027-01-14。本仓提前撤下直连预设，保留历史精确匹配。同时清退该入口的 `gpt-4o-mini-2024-07-18`。 [原厂公告](../SOURCES.md#o-deprecations-v151)
 
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
-### compute/providers/openai.json
+### 历史接入 compute/providers/openai.json
 
 [查看配置](../../../../../compute/providers/openai.json) · [接入面说明](../access/providers--openai.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+撤下前的参数和来源快照仅供历史回查。
 
-<!-- source-details: {"config":"compute/providers/openai.json","id":"gpt-4o-mini"} -->
+<!-- historical-source-details: {"config":"compute/providers/openai.json","id":"gpt-4o-mini"} -->
 ```json
 {
   "contextWindow": 128000,
@@ -48,35 +52,43 @@
   "extra.cachedInputPrice": 0.075
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/openai.json -->
+<!-- historical-source-config: compute/providers/openai.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-4o-mini` | 128000 / 16384 | USD：0.15 / 0.6 | `modelName`→[openai-gpt-4o-mini-v150](../SOURCES.md#openai-gpt-4o-mini-v150)、`contextWindow`→[openai-gpt-4o-mini-v150](../SOURCES.md#openai-gpt-4o-mini-v150)、`maxOutputTokens`→[openai-gpt-4o-mini-v150](../SOURCES.md#openai-gpt-4o-mini-v150)、`inputPrice`→[openai-gpt-4o-mini-v150](../SOURCES.md#openai-gpt-4o-mini-v150)、`outputPrice`→[openai-gpt-4o-mini-v150](../SOURCES.md#openai-gpt-4o-mini-v150)、`extra.cachedInputPrice`→[openai-gpt-4o-mini-v150](../SOURCES.md#openai-gpt-4o-mini-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-4o-mini-v150](../SOURCES.md#openai-gpt-4o-mini-v150) | partial | `2f67f1bf0b4298bd0d3bacdcc82979ed3b7767be6f66f1572d27a416e6c6ea44` |
+| 旧 `gpt-4o-mini` | 128000 / 16384 | USD：0.15 / 0.6 | `modelName`→[openai-gpt-4o-mini-v150](../SOURCES.md#openai-gpt-4o-mini-v150)、`contextWindow`→[openai-gpt-4o-mini-v150](../SOURCES.md#openai-gpt-4o-mini-v150)、`maxOutputTokens`→[openai-gpt-4o-mini-v150](../SOURCES.md#openai-gpt-4o-mini-v150)、`inputPrice`→[openai-gpt-4o-mini-v150](../SOURCES.md#openai-gpt-4o-mini-v150)、`outputPrice`→[openai-gpt-4o-mini-v150](../SOURCES.md#openai-gpt-4o-mini-v150)、`extra.cachedInputPrice`→[openai-gpt-4o-mini-v150](../SOURCES.md#openai-gpt-4o-mini-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-4o-mini-v150](../SOURCES.md#openai-gpt-4o-mini-v150) | partial | `2f67f1bf0b4298bd0d3bacdcc82979ed3b7767be6f66f1572d27a416e6c6ea44` |
 
 ### compute/model-specs/openai.json
 
 [查看配置](../../../../../compute/model-specs/openai.json) · [接入面说明](../access/model-specs--openai.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+现有规格仅用于旧配置匹配，历史上限不代表当前可用性。
 
 <!-- source-details: {"config":"compute/model-specs/openai.json","id":"gpt-4o-mini"} -->
 ```json
 {
-  "spec.contextWindow": 128000,
-  "spec.maxOutputTokens": 16384,
-  "spec.serviceType": [
-    "vision"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "code",
-    "vision",
-    "tool_use"
-  ],
-  "spec.defaultTemperature": 1
+  "match": {
+    "exact": [
+      "gpt-4o-mini",
+      "gpt-4o-mini-2024-07-18"
+    ]
+  },
+  "spec": {
+    "contextWindow": 128000,
+    "maxOutputTokens": 16384,
+    "capabilities": [
+      "chat",
+      "code",
+      "vision",
+      "tool_use"
+    ],
+    "serviceType": [
+      "vision"
+    ],
+    "defaultTemperature": 1
+  }
 }
 ```
 <!-- source-details:end -->
@@ -85,7 +97,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-4o-mini` | 128000 / 16384 | 非计价主数据 | `id`→[openai-gpt-4o-mini-v150](../SOURCES.md#openai-gpt-4o-mini-v150)、`spec.contextWindow`→[openai-gpt-4o-mini-v150](../SOURCES.md#openai-gpt-4o-mini-v150)、`spec.maxOutputTokens`→[openai-gpt-4o-mini-v150](../SOURCES.md#openai-gpt-4o-mini-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-4o-mini-v150](../SOURCES.md#openai-gpt-4o-mini-v150) | partial | `035b7b88a675a7b66c62b09d75adc8ff0008596a219ff69cc529b69be2fdefb2` |
+| `gpt-4o-mini` | 128000 / 16384 | 非计价主数据 | `id`→[openai-gpt-4o-mini-v150](../SOURCES.md#openai-gpt-4o-mini-v150)、`spec.contextWindow`→[openai-gpt-4o-mini-v150](../SOURCES.md#openai-gpt-4o-mini-v150)、`spec.maxOutputTokens`→[openai-gpt-4o-mini-v150](../SOURCES.md#openai-gpt-4o-mini-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-4o-mini-v150](../SOURCES.md#openai-gpt-4o-mini-v150) | historical | `19f31d1598f10f9f7876b25afc9c6a798545c9df0ebe267d4c5434b915230d81` |
 
 ## 下次更新核查
 

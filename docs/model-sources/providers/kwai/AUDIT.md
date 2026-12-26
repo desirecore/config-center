@@ -4,7 +4,11 @@
 
 核查日期：2026-10-03。本记录是维护任务清单，不替代单模型字段证明。
 
-## 本轮结论
+## 2026-12-26 批次 155
+
+万擎现行模型列表和价格表已直接标明 KwaiKAT 旧型号下线，撤下该入口唯一预设。没有据此断言其他万擎服务不可用。 [kwai-models-v155](SOURCES.md#kwai-models-v155)、[kwai-pricing-v155](SOURCES.md#kwai-pricing-v155)、[kwai-contract-v155](SOURCES.md#kwai-contract-v155)、[kwai-code-v152](SOURCES.md#kwai-code-v152)、[kwai-current-v152](SOURCES.md#kwai-current-v152)
+
+## 2026-10-03 原始结论
 
 可读取的是 StreamLake 国际 Coding Plan，与国内 wanqing 别名并非同一合同。
 

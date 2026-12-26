@@ -15,6 +15,10 @@
 <!-- source-config: compute/model-specs/xiaomi.json -->
 <!-- source-config-fingerprint: cc09131bc3808b8d35d2a227ea3c7373d446a3f7da8190fcd8694032bce96095 -->
 
+## 2026-12-26 批次 155
+
+MiMo-X 两个早期桌面邀测名称仅保留历史精确匹配，不作为新版本别名，不推断其可用窗口或图像输入。详见[桌面正式版记录](../SOURCES.md#mimo-ga-v155)。
+
 ## 关联模型
 
 - [`mimo-v2.6-pro`](../models/mimo-v2.6-pro.md)

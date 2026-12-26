@@ -79,10 +79,11 @@ test('小米旧版本下线，三种语音合成仍保留，桌面内测公告�
     assert.equal(m.inputPrice, undefined)
   }
   for (const id of ['mimo-x-pro-preview', 'mimo-x-flash-preview']) {
-    for (const record of source('xiaomi', id).records) {
-      assert.equal(record.status, 'pending')
-      assert.deepEqual(record.fieldSources, [])
-    }
+    const { records } = source('xiaomi', id)
+    assert.equal(records.length, 1)
+    assert.equal(records[0].config, 'compute/model-specs/xiaomi.json')
+    assert.equal(records[0].status, 'historical')
+    assert.deepEqual(records[0].fieldSources, [])
   }
 })
 

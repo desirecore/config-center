@@ -1,3 +1,4 @@
+import { archivedModel } from './model-history.mjs'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
@@ -55,7 +56,10 @@ test('ZCode 的思考开关仅确认推理适配，Turbo 输出预算限制在�
   assert.equal(row(plan, 'glm-5-turbo').maxOutputTokens, 64000)
   assert.equal(row('providers/zhipu', 'glm-5-turbo').maxOutputTokens, 131072)
   assert.equal(spec('zhipu:glm-5-turbo').facts.maxOutputTokens, 128000)
-  assert.deepEqual(record('alibaba', 'glm-4.7', 'coding-plans/dashscope-token-plan').fieldSources.map(f => f.field), ['modelName'])
+  const file = 'coding-plans/dashscope-token-plan'
+  assert.equal(record('alibaba', 'glm-4.7', file), undefined)
+  const prior = archivedModel('alibaba', 'glm-4.7', file)
+  assert.deepEqual(prior.record.fieldSources.map(f => f.field), ['modelName'])
 })
 
 test('存量音乐接口的歌词与纯音乐能力不外推到套餐额度或价格', () => {

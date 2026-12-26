@@ -7,7 +7,7 @@
 
 ## 适用接入面
 
-- [compute/coding-plans/kwai-coding.json](../access/coding-plans--kwai-coding.md)
+- 历史接入 [compute/coding-plans/kwai-coding.json](../access/coding-plans--kwai-coding.md)
 
 ## 2026-12-26 批次 151 复核
 
@@ -21,17 +21,21 @@
 
 **套餐接入** 国内 OpenCode 示例指定 kat-coder-air-v1。通用指南要求从推理点读取 Model ID，旧套餐目录返回 400 并提示缺少 Action，未取得 kwai-coder 的真实映射。 [kwai-code-v152](../SOURCES.md#kwai-code-v152)、[kwai-open-v152](../SOURCES.md#kwai-open-v152)、[kwai-public-models-v152](../SOURCES.md#kwai-public-models-v152)
 
+## 2026-12-26 批次 155 复核
+
+国内模型列表和价格表确认 KAT-Coder 系列停止服务，包括 Pro V2.5 和 Air V2.5。撤下旧套餐兼容名 kwai-coder，未确认它对应某个固定版本。不迁往海外或普通按量网关。 [kwai-models-v155](../SOURCES.md#kwai-models-v155)、[kwai-pricing-v155](../SOURCES.md#kwai-pricing-v155)、[kwai-contract-v155](../SOURCES.md#kwai-contract-v155)、[kwai-code-v152](../SOURCES.md#kwai-code-v152)、[kwai-current-v152](../SOURCES.md#kwai-current-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
-### compute/coding-plans/kwai-coding.json
+### 历史记录 compute/coding-plans/kwai-coding.json
 
 [查看配置](../../../../../compute/coding-plans/kwai-coding.json) · [接入面说明](../access/coding-plans--kwai-coding.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+原预设的参数和来源指纹保留供历史核对。
 
-<!-- source-details: {"config":"compute/coding-plans/kwai-coding.json","id":"kwai-coder"} -->
+<!-- historical-source-details: {"config":"compute/coding-plans/kwai-coding.json","id":"kwai-coder"} -->
 ```json
 {
   "serviceType": [
@@ -45,15 +49,15 @@
   "source": "preset"
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/coding-plans/kwai-coding.json -->
+<!-- historical-source-config: compute/coding-plans/kwai-coding.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kwai-coder` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [kwai-code-v151](../SOURCES.md#kwai-code-v151)、[kwai-open-v151](../SOURCES.md#kwai-open-v151)、[kwai-plan-v151](../SOURCES.md#kwai-plan-v151)、[kwai-current](../SOURCES.md#kwai-current)、[kwai-public-models-v152](../SOURCES.md#kwai-public-models-v152)、[kwai-open-v152](../SOURCES.md#kwai-open-v152)、[kwai-code-v152](../SOURCES.md#kwai-code-v152)、[kw-launch-v152](../SOURCES.md#kw-launch-v152)、[kwai-current-v152](../SOURCES.md#kwai-current-v152) | pending | `cc416897fbff93f15966b386e74c1b6f796bf3499fd69ca2a39955de5d512efc` |
+| 旧 `kwai-coder` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [kwai-code-v151](../SOURCES.md#kwai-code-v151)、[kwai-open-v151](../SOURCES.md#kwai-open-v151)、[kwai-plan-v151](../SOURCES.md#kwai-plan-v151)、[kwai-current](../SOURCES.md#kwai-current)、[kwai-public-models-v152](../SOURCES.md#kwai-public-models-v152)、[kwai-open-v152](../SOURCES.md#kwai-open-v152)、[kwai-code-v152](../SOURCES.md#kwai-code-v152)、[kw-launch-v152](../SOURCES.md#kw-launch-v152)、[kwai-current-v152](../SOURCES.md#kwai-current-v152) | pending | `cc416897fbff93f15966b386e74c1b6f796bf3499fd69ca2a39955de5d512efc` |
 
-## 下次更新核查
+## 恢复前核查
 
 - 对照官网核查精确 ID／别名、是否仍列出、上下文／输入／输出限制及单位。
 - 分别核查推理档位、默认值、是否可关闭思考、采样和强制工具选择限制、多模态输入／输出。
