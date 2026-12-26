@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
+import { archivedArkModel } from './ark-history.mjs'
 import { parseSourcePage } from '../scripts/validate-sources.mjs'
 import { resolveEffectiveModel } from '../scripts/catalog-v2/effective-model.mjs'
 
@@ -16,21 +17,22 @@ const options = {
   now: '2026-12-26T00:00:00Z',
 }
 
-test('Seed 2.1 日期快照使用独立的按量限制，个人套餐预算单独核对', () => {
+test('Seed 2.1 旧按量预算归档，短名与实际请求版本都从该入口移除', () => {
+  const provider = access('provider-volcengine-001')
   for (const variant of ['pro', 'turbo']) {
     const id = `doubao-seed-2.1-${variant}`
-    const provider = access('provider-volcengine-001')
-    const entry = provider.models.find(m => m.apiModelId === id)
-    const result = resolveEffectiveModel(spec(entry.modelRef), entry, { ...options, connection: provider.connection })
-    const row = model('providers/volcengine', id)
-    assert.equal(result.apiModelId, `doubao-seed-2-1-${variant}-260628`)
-    assert.deepEqual([row.contextWindow, row.maxOutputTokens], [262144, 262144])
-    assert.deepEqual([result.facts.contextWindow, result.facts.maxInputTokens, result.facts.maxOutputTokens],
-      [262144, 262144, 262144])
-    assert.deepEqual(result.pendingOverrides, [])
-    assert.equal(spec(entry.modelRef).facts.maxInputTokens, undefined)
+    const { fields } = archivedArkModel(id)
+    assert.equal(fields.apiModelId, `doubao-seed-2-1-${variant}-260628`)
+    assert.deepEqual([fields.contextWindow, fields.maxOutputTokens], [262144, 262144])
+    for (const name of [id, fields.apiModelId]) {
+      assert.ok(provider.connection.tombstones.includes(name))
+      assert.equal(model('providers/volcengine', name), undefined)
+      assert.ok(!provider.models.some(m => m.apiModelId === name || m.request.upstreamModelId === name))
+    }
+    const kept = spec(`volcengine:${id}`)
+    assert.equal(kept.facts.maxInputTokens, undefined)
+    assert.notEqual(kept.routing.eligibleForAgent, true)
   }
-  assert.equal(model('coding-plans/volcengine-coding', 'doubao-seed-2.1-pro').contextWindow, 1024000)
 })
 
 test('Seedance 旧快照保留历史匹配，当前视频任务与同传短名分别核实', () => {
@@ -44,7 +46,8 @@ test('Seedance 旧快照保留历史匹配，当前视频任务与同传短名�
   const video = sources('volcengine', 'doubao-seedance-2-0-260128')[0]
   assert.ok(video.fieldSources.some(f => f.field === 'extra.maxReferenceImages' && f.source === 'ark-video-api-v151'))
   for (const id of ['volc-simultaneous', 'volc-realtime-voice', 'volc-translation', 'volc-mega-tts-clone']) {
-    for (const record of sources('volcengine', id)) assert.equal(record.status, 'pending')
+    assert.deepEqual(sources('volcengine', id).map(r => r.status), ['historical'])
+    assert.equal(archivedArkModel(id).record.status, 'pending')
   }
 })
 

@@ -5,6 +5,14 @@
 - 精确模型 ID：`sonar`。
 - 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
 
+## 2026-12-26 批次 154 核查
+
+**原厂接入**　确认内置网络检索与引文来源。同步和流式请求仍走旧兼容通道。转发费率和硬上限待核。 [p-chat-ids-v154](../SOURCES.md#p-chat-ids-v154) [p-mark-v151](../SOURCES.md#p-mark-v151) [p-release-v152](../SOURCES.md#p-release-v152) [p-openapi-v152](../SOURCES.md#p-openapi-v152) [p-price-v154](../SOURCES.md#p-price-v154)
+
+**共享规格**　确认内置网络检索与引文来源。仅精确匹配，不再覆盖其他 Sonar 型号。未指定统一窗口或输出上限。 [p-chat-ids-v154](../SOURCES.md#p-chat-ids-v154) [p-mark-v151](../SOURCES.md#p-mark-v151) [p-release-v152](../SOURCES.md#p-release-v152) [p-openapi-v152](../SOURCES.md#p-openapi-v152) [p-baselines-v154](../SOURCES.md#p-baselines-v154)
+
+联网检索可返回来源信息。[原厂变更日志](../SOURCES.md#p-release-v152)要求迁移至 `search_results`，客户端不能依赖旧 `citations` 键。搜索由服务端提供，未声明自定义工具支持。
+
 ## 2026-12-26 批次 152 核查
 
 **原厂接入**　保留 128000 / 4096 作为旧直连的本地窗口和输出预算。OpenAPI 只列 max_tokens 请求上界 128000，Python 和 Node SDK 均未证明该型号的实际窗口或输出上限。 [p-openapi-v152](../SOURCES.md#p-openapi-v152) [p-python-v152](../SOURCES.md#p-python-v152) [p-node-v152](../SOURCES.md#p-node-v152) [p-mapping-v152](../SOURCES.md#p-mapping-v152) [p-migration-v152](../SOURCES.md#p-migration-v152) [p-release-v152](../SOURCES.md#p-release-v152) [p-account-v152](../SOURCES.md#p-account-v152)
@@ -61,7 +69,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `sonar` | 128000 / 4096 | USD：未声明 / 未声明 | `modelName`→[p-openapi-v152](../SOURCES.md#p-openapi-v152) | [perplexity](../SOURCES.md#perplexity)、[p-mark-v151](../SOURCES.md#p-mark-v151)、[p-how-v151](../SOURCES.md#p-how-v151)、[p-price-v151](../SOURCES.md#p-price-v151)、[p-openapi-v152](../SOURCES.md#p-openapi-v152)、[p-python-v152](../SOURCES.md#p-python-v152)、[p-node-v152](../SOURCES.md#p-node-v152)、[p-mapping-v152](../SOURCES.md#p-mapping-v152)、[p-migration-v152](../SOURCES.md#p-migration-v152)、[p-release-v152](../SOURCES.md#p-release-v152)、[p-account-v152](../SOURCES.md#p-account-v152) | partial | `004c67c9b39703de253e92d8d6d9bbb3e8ac42c05b22f1091b8f8c981af27537` |
+| `sonar` | 128000 / 4096 | USD：未声明 / 未声明 | `modelName`→[p-openapi-v152](../SOURCES.md#p-openapi-v152)、`capabilities.1`→[p-chat-ids-v154](../SOURCES.md#p-chat-ids-v154)、`capabilities.2`→[p-release-v152](../SOURCES.md#p-release-v152) | [perplexity](../SOURCES.md#perplexity)、[p-mark-v151](../SOURCES.md#p-mark-v151)、[p-how-v151](../SOURCES.md#p-how-v151)、[p-price-v151](../SOURCES.md#p-price-v151)、[p-openapi-v152](../SOURCES.md#p-openapi-v152)、[p-python-v152](../SOURCES.md#p-python-v152)、[p-node-v152](../SOURCES.md#p-node-v152)、[p-mapping-v152](../SOURCES.md#p-mapping-v152)、[p-migration-v152](../SOURCES.md#p-migration-v152)、[p-release-v152](../SOURCES.md#p-release-v152)、[p-account-v152](../SOURCES.md#p-account-v152)、[p-chat-ids-v154](../SOURCES.md#p-chat-ids-v154)、[p-price-v154](../SOURCES.md#p-price-v154) | partial | `004c67c9b39703de253e92d8d6d9bbb3e8ac42c05b22f1091b8f8c981af27537` |
 
 ### compute/model-specs/perplexity.json
 
@@ -73,13 +81,9 @@
 ```json
 {
   "displayName": "Sonar",
-  "family": "sonar",
   "match": {
     "exact": [
       "sonar"
-    ],
-    "patterns": [
-      "sonar-*"
     ]
   },
   "spec": {
@@ -102,7 +106,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `sonar` | 未声明 / 未声明 | 非计价主数据 | `id`→[p-openapi-v152](../SOURCES.md#p-openapi-v152) | [perplexity](../SOURCES.md#perplexity)、[p-mark-v151](../SOURCES.md#p-mark-v151)、[p-how-v151](../SOURCES.md#p-how-v151)、[p-price-v151](../SOURCES.md#p-price-v151)、[p-openapi-v152](../SOURCES.md#p-openapi-v152)、[p-python-v152](../SOURCES.md#p-python-v152)、[p-node-v152](../SOURCES.md#p-node-v152)、[p-mapping-v152](../SOURCES.md#p-mapping-v152)、[p-migration-v152](../SOURCES.md#p-migration-v152)、[p-release-v152](../SOURCES.md#p-release-v152)、[p-account-v152](../SOURCES.md#p-account-v152) | partial | `e326db67bd1aa9263ce741a51e4e01ad32a9f949becd0696fce1c3c41ba8056f` |
+| `sonar` | 未声明 / 未声明 | 非计价主数据 | `id`→[p-openapi-v152](../SOURCES.md#p-openapi-v152)、`spec.capabilities.1`→[p-chat-ids-v154](../SOURCES.md#p-chat-ids-v154)、`spec.capabilities.2`→[p-release-v152](../SOURCES.md#p-release-v152) | [perplexity](../SOURCES.md#perplexity)、[p-mark-v151](../SOURCES.md#p-mark-v151)、[p-how-v151](../SOURCES.md#p-how-v151)、[p-price-v151](../SOURCES.md#p-price-v151)、[p-openapi-v152](../SOURCES.md#p-openapi-v152)、[p-python-v152](../SOURCES.md#p-python-v152)、[p-node-v152](../SOURCES.md#p-node-v152)、[p-mapping-v152](../SOURCES.md#p-mapping-v152)、[p-migration-v152](../SOURCES.md#p-migration-v152)、[p-release-v152](../SOURCES.md#p-release-v152)、[p-account-v152](../SOURCES.md#p-account-v152)、[p-chat-ids-v154](../SOURCES.md#p-chat-ids-v154)、[p-baselines-v154](../SOURCES.md#p-baselines-v154) | partial | `22eccffaaaada03e332ef5d026f936ff4afa0b41e87912d40b267ad43f5ab712` |
 
 ## 下次更新核查
 

@@ -311,6 +311,20 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
 
 [官方入口](https://api.minimax.cn/v1/models) · `unreadable`。新域名的 /v1/models 未认证返回 HTTP 401，未读取实际订阅名单。
 
+## 2026-12-26 批次 154 核查
+
+### mm-old-cli-v154
+
+[官方来源](https://github.com/MiniMax-AI/cli/blob/24875e0f04220480a7b146fc8db11ca7b0b278aa/README.md)（`fetched`）。旧版官方 CLI 的 Token Plan 使用说明和国内主机地址。仅说明当时的工具接入方式。
+
+### mm-old-quota-v154
+
+[官方来源](https://github.com/MiniMax-AI/cli/blob/24875e0f04220480a7b146fc8db11ca7b0b278aa/src/errors/api.ts)（`fetched`）。旧 CLI 针对 music_generation 的权限提示列出 Music-2.6 需要当时的 Max 或更高档。不能外推到现行订阅，也不能证明具体账号权益。
+
+### mm-old-music-v154
+
+[官方来源](https://github.com/MiniMax-AI/cli/blob/24875e0f04220480a7b146fc8db11ca7b0b278aa/src/commands/music/generate.ts)（`fetched`）。旧 CLI 对 music-2.6 的模型选择、纯音乐开关和歌词输入。通过当前付费接口文档交叉确认长度限制。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -915,6 +929,36 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
       "scope": "新域名的 /v1/models 未认证返回 HTTP 401，未读取实际订阅名单。",
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://api.minimax.cn/v1/models"
+    },
+    {
+      "id": "mm-old-cli-v154",
+      "url": "https://github.com/MiniMax-AI/cli/blob/24875e0f04220480a7b146fc8db11ca7b0b278aa/README.md",
+      "resolvedUrl": "https://github.com/MiniMax-AI/cli/blob/24875e0f04220480a7b146fc8db11ca7b0b278aa/README.md",
+      "kind": "official-repository",
+      "scope": "旧版官方 CLI 的 Token Plan 使用说明和国内主机地址。仅说明当时的工具接入方式。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "3cc6be01c44cc87dbfbae3e608ebea33f95eb95ce0a34a1001392c36a86e9fec"
+    },
+    {
+      "id": "mm-old-quota-v154",
+      "url": "https://github.com/MiniMax-AI/cli/blob/24875e0f04220480a7b146fc8db11ca7b0b278aa/src/errors/api.ts",
+      "resolvedUrl": "https://github.com/MiniMax-AI/cli/blob/24875e0f04220480a7b146fc8db11ca7b0b278aa/src/errors/api.ts",
+      "kind": "official-repository",
+      "scope": "旧 CLI 针对 music_generation 的权限提示列出 Music-2.6 需要当时的 Max 或更高档。不能外推到现行订阅，也不能证明具体账号权益。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "3499a89631d51d075861da2082a3117e64359f77f72458bc23b19de76cfa45b1"
+    },
+    {
+      "id": "mm-old-music-v154",
+      "url": "https://github.com/MiniMax-AI/cli/blob/24875e0f04220480a7b146fc8db11ca7b0b278aa/src/commands/music/generate.ts",
+      "resolvedUrl": "https://github.com/MiniMax-AI/cli/blob/24875e0f04220480a7b146fc8db11ca7b0b278aa/src/commands/music/generate.ts",
+      "kind": "official-repository",
+      "scope": "旧 CLI 对 music-2.6 的模型选择、纯音乐开关和歌词输入。通过当前付费接口文档交叉确认长度限制。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "e615cf1851eca61e8eabe03b61872f6975ed5ca0618fd00a17309c9e2af2207c"
     }
   ]
 }

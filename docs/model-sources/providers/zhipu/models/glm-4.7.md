@@ -23,6 +23,10 @@ ZCode 规范表承认普通 GLM-4.7，国际套餐模板未把它列为内置选
 - [compute/coding-plans/zhipu-coding.json](../access/coding-plans--zhipu-coding.md)
 - [compute/model-specs/zhipu.json](../access/model-specs--zhipu.md)
 
+## 2026-12-26 批次 154 复核
+
+**套餐接入** 官方 ZCode 的 Anthropic Messages 规则单列该型号的思考开关。保留 200000 和 131072 作为客户端预算，不套用其他套餐。仅登记推理适配能力，未证明套餐上限或账号权益。 [v152-glm-builtin](../SOURCES.md#v152-glm-builtin)、[zcode-maintenance-v154](../SOURCES.md#zcode-maintenance-v154)、[zai-switch-v154](../SOURCES.md#zai-switch-v154)、[zai-keys-v154](../SOURCES.md#zai-keys-v154)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -122,7 +126,7 @@ ZCode 规范表承认普通 GLM-4.7，国际套餐模板未把它列为内置选
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-4.7` | 200000 / 131072 | 套餐：未声明 / 未声明 | `modelName`→[glm-pricing](../SOURCES.md#glm-pricing) | [glm-pricing](../SOURCES.md#glm-pricing)、[zhipu-coding-review-20261226](../SOURCES.md#zhipu-coding-review-20261226)、[zhipu-context-review-20261226](../SOURCES.md#zhipu-context-review-20261226)、[zhipu-plan-review-20261226](../SOURCES.md#zhipu-plan-review-20261226)、[v152-glm-builtin](../SOURCES.md#v152-glm-builtin)、[v152-glm-faq](../SOURCES.md#v152-glm-faq)、[v152-z-anthropic](../SOURCES.md#v152-z-anthropic)、[v152-z-plan-list](../SOURCES.md#v152-z-plan-list)、[v152-glm-official](../SOURCES.md#v152-glm-official) | partial | `63466ef62f412c98a96696c5e8bf777821ddcfc0bea43a78206ea2d1d474ae99` |
+| `glm-4.7` | 200000 / 131072 | 套餐：未声明 / 未声明 | `modelName`→[glm-pricing](../SOURCES.md#glm-pricing)、`capabilities.1`→[v152-glm-builtin](../SOURCES.md#v152-glm-builtin) | [glm-pricing](../SOURCES.md#glm-pricing)、[zhipu-coding-review-20261226](../SOURCES.md#zhipu-coding-review-20261226)、[zhipu-context-review-20261226](../SOURCES.md#zhipu-context-review-20261226)、[zhipu-plan-review-20261226](../SOURCES.md#zhipu-plan-review-20261226)、[v152-glm-builtin](../SOURCES.md#v152-glm-builtin)、[v152-glm-faq](../SOURCES.md#v152-glm-faq)、[v152-z-anthropic](../SOURCES.md#v152-z-anthropic)、[v152-z-plan-list](../SOURCES.md#v152-z-plan-list)、[v152-glm-official](../SOURCES.md#v152-glm-official)、[zcode-maintenance-v154](../SOURCES.md#zcode-maintenance-v154)、[zai-switch-v154](../SOURCES.md#zai-switch-v154)、[zai-keys-v154](../SOURCES.md#zai-keys-v154) | partial | `63466ef62f412c98a96696c5e8bf777821ddcfc0bea43a78206ea2d1d474ae99` |
 
 ### compute/model-specs/zhipu.json
 

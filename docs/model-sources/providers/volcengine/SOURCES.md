@@ -356,6 +356,22 @@
 
 [官方来源](https://github.com/volcengine/volcengine-nodejs-sdk/blob/105c47d37e5014e0138f55e6f29a722fce6082b7/service/translate20250301/src/api.ts) · 2026-12-26 · `fetched`。火山 Node.js 翻译 SDK 使用 TranslateText 命令，版本与旧签名文档分开，均非模型对话请求。
 
+## 2026-12-26 批次 154 精简复核
+
+本次重读北京按量模型表、个人套餐模型表、Pi 接入示例、下线与套餐发布公告及专用协议文档。仅将当前表中选定的型号保留为预设，退场记录包括已下线、进入下线周期、未适配和本仓主动精简四类。
+
+### ark-cp-release-v154
+
+[官方公告](https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-model-release.md) · 2026-12-26 · `fetched`。2026 年 12 月 23 日的套餐发布记录明确列出 doubao-seed-2.2-turbo 的工具调用能力，仅限套餐短名。
+
+### ark-eos-v154
+
+[官方公告](https://docs.volcengine.com/docs/zh/ark/model-deprecation-notice.md) · 2026-12-26 · `fetched`。北京按量第六至第十批下线表。逐项核对原型号列、日期例外和替换列，向量模型只停止新购，不要求强制迁移。
+
+### ark-cp-eos-v154
+
+[官方公告](https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-model-deprecation.md) · 2026-12-26 · `fetched`。个人套餐下线记录。12 月 22 日和 23 日批次包含 glm-5.3、kimi-k2.8-preview、deepseek-v4-flash，清退不影响其他渠道。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1110,6 +1126,36 @@
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "6b5fbf8b0cce0c676794ecadd3de3dca8e006283413a9fece962a3142fa47ef3"
+    },
+    {
+      "id": "ark-cp-release-v154",
+      "url": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-model-release.md",
+      "resolvedUrl": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-model-release.md",
+      "kind": "official-announcement",
+      "scope": "2026 年 12 月 23 日的套餐发布记录明确列出 doubao-seed-2.2-turbo 的工具调用能力，仅限套餐短名。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "e55d96b8588026835966d887e9443c8692e92eabf0ca2cad0dcb4c0ee06a2394"
+    },
+    {
+      "id": "ark-eos-v154",
+      "url": "https://docs.volcengine.com/docs/zh/ark/model-deprecation-notice.md",
+      "resolvedUrl": "https://docs.volcengine.com/docs/zh/ark/model-deprecation-notice.md",
+      "kind": "official-announcement",
+      "scope": "北京按量第六至第十批下线表。逐项核对原型号列、日期例外和替换列，向量模型只停止新购，不要求强制迁移。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "c90c81d8edd55e43e36094414c2e6847c7f980b9b2e746445a39f0e42ecd3c5a"
+    },
+    {
+      "id": "ark-cp-eos-v154",
+      "url": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-model-deprecation.md",
+      "resolvedUrl": "https://docs.volcengine.com/docs/zh/ark/coding-plan-personal-model-deprecation.md",
+      "kind": "official-announcement",
+      "scope": "个人套餐下线记录。12 月 22 日和 23 日批次包含 glm-5.3、kimi-k2.8-preview、deepseek-v4-flash，清退不影响其他渠道。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "42dc6f86a911026ecc484ea911571e83af99a5995de24e035dc14c44e497e66b"
     }
   ]
 }

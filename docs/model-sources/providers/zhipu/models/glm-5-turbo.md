@@ -23,6 +23,10 @@
 - [compute/coding-plans/zhipu-coding.json](../access/coding-plans--zhipu-coding.md)
 - [compute/model-specs/zhipu.json](../access/model-specs--zhipu.md)
 
+## 2026-12-26 批次 154 复核
+
+**套餐接入** 官方 ZCode 的 Anthropic Messages 规则单列该型号的思考开关。输出预算按客户端配置从 131072 收至 64000，默认关闭规则不证明停服。仅登记推理适配能力，未证明套餐上限或账号权益。 [v152-glm-builtin](../SOURCES.md#v152-glm-builtin)、[zcode-maintenance-v154](../SOURCES.md#zcode-maintenance-v154)、[zai-switch-v154](../SOURCES.md#zai-switch-v154)、[zai-keys-v154](../SOURCES.md#zai-keys-v154)、[zcode-turbo-switch-v154](../SOURCES.md#zcode-turbo-switch-v154)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -92,7 +96,7 @@
 ```json
 {
   "contextWindow": 200000,
-  "maxOutputTokens": 131072,
+  "maxOutputTokens": 64000,
   "serviceType": [
     "chat",
     "reasoning"
@@ -109,7 +113,7 @@
     "multilingual",
     "fast"
   ],
-  "description": "GLM-5-Turbo (Coding)，国际 Coding Plan 历史配置，当前可用性以账号为准"
+  "description": "国际 Coding Plan 兼容配置。按 ZCode 规划单次输出预算 64000，实际权限和限制以订阅为准。"
 }
 ```
 <!-- source-details:end -->
@@ -118,7 +122,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5-turbo` | 200000 / 131072 | 套餐：未声明 / 未声明 | `modelName`→[glm-pricing](../SOURCES.md#glm-pricing) | [glm-pricing](../SOURCES.md#glm-pricing)、[zhipu-coding-review-20261226](../SOURCES.md#zhipu-coding-review-20261226)、[zhipu-context-review-20261226](../SOURCES.md#zhipu-context-review-20261226)、[zhipu-plan-review-20261226](../SOURCES.md#zhipu-plan-review-20261226)、[v152-glm-builtin](../SOURCES.md#v152-glm-builtin)、[v152-glm-faq](../SOURCES.md#v152-glm-faq)、[v152-z-anthropic](../SOURCES.md#v152-z-anthropic)、[v152-z-plan-list](../SOURCES.md#v152-z-plan-list)、[v152-glm-evidence](../SOURCES.md#v152-glm-evidence)、[v152-glm-presets](../SOURCES.md#v152-glm-presets) | partial | `32d2cece7cc7c7076fa1d76eb0b4598d0e461816a950eeb361212fddf5636cc8` |
+| `glm-5-turbo` | 200000 / 64000 | 套餐：未声明 / 未声明 | `modelName`→[glm-pricing](../SOURCES.md#glm-pricing)、`capabilities.1`→[v152-glm-builtin](../SOURCES.md#v152-glm-builtin) | [glm-pricing](../SOURCES.md#glm-pricing)、[zhipu-coding-review-20261226](../SOURCES.md#zhipu-coding-review-20261226)、[zhipu-context-review-20261226](../SOURCES.md#zhipu-context-review-20261226)、[zhipu-plan-review-20261226](../SOURCES.md#zhipu-plan-review-20261226)、[v152-glm-builtin](../SOURCES.md#v152-glm-builtin)、[v152-glm-faq](../SOURCES.md#v152-glm-faq)、[v152-z-anthropic](../SOURCES.md#v152-z-anthropic)、[v152-z-plan-list](../SOURCES.md#v152-z-plan-list)、[v152-glm-evidence](../SOURCES.md#v152-glm-evidence)、[v152-glm-presets](../SOURCES.md#v152-glm-presets)、[zcode-maintenance-v154](../SOURCES.md#zcode-maintenance-v154)、[zai-switch-v154](../SOURCES.md#zai-switch-v154)、[zai-keys-v154](../SOURCES.md#zai-keys-v154)、[zcode-turbo-switch-v154](../SOURCES.md#zcode-turbo-switch-v154) | partial | `a0a4cd5e0ea7e04a0a2a40b918610171141d3ac4786cf8e0c3fdbd448e610880` |
 
 ### compute/model-specs/zhipu.json
 

@@ -18,6 +18,10 @@
 
 **共享规格**　混元官方示例使用 20250916 日期版。腾讯两份开源目录对日期版还分别给出 28000/20000 与 40000/24000，均未证实无后缀旧名的限额。去掉未证窗口、输出及宽泛匹配。 [tvision-v152](../SOURCES.md#tvision-v152) [we-data-v152](../SOURCES.md#we-data-v152) [t-campus-v152](../SOURCES.md#t-campus-v152)
 
+## 2026-12-26 批次 154 复核
+
+**共享规格** 旧腾讯混元入口已停服且短名已撤下。TokenHub 的 20250916 日期版另有下线安排，不能把日期版能力或时间套到旧名。只保留历史短名。 [本仓移除记录](https://github.com/desirecore/config-center/commit/2324a7ac2f14a6922002226ebd63558450593af2) [tx-old-api-20261226](../SOURCES.md#tx-old-api-20261226)、[teapi-v151](../SOURCES.md#teapi-v151)、[te3ret-v151](../SOURCES.md#te3ret-v151)、[tvision-v152](../SOURCES.md#tvision-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -72,23 +76,7 @@
 <!-- source-details: {"config":"compute/model-specs/tencent.json","id":"hunyuan-t1-vision"} -->
 ```json
 {
-  "spec": {
-    "capabilities": [
-      "chat",
-      "reasoning",
-      "deep_thinking",
-      "code",
-      "math",
-      "vision",
-      "image_understanding"
-    ],
-    "serviceType": [
-      "reasoning"
-    ],
-    "defaultTemperature": null,
-    "supportsReasoning": true,
-    "description": "混元 T1 Vision 兼容短名。具体限额需按版本和入口确认。"
-  }
+  "spec.description": "旧腾讯混元入口的历史短名，不继承带日期版本的视觉参数。"
 }
 ```
 <!-- source-details:end -->
@@ -97,7 +85,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `hunyuan-t1-vision` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [teapi-v151](../SOURCES.md#teapi-v151)、[te3ret-v151](../SOURCES.md#te3ret-v151)、[tencent](../SOURCES.md#tencent)、[tvision-v152](../SOURCES.md#tvision-v152)、[we-data-v152](../SOURCES.md#we-data-v152)、[t-campus-v152](../SOURCES.md#t-campus-v152) | pending | `318c31026e3f1b9d37a0ed32b9f006dea32d3407efc108f7b3380907ed11d8c8` |
+| `hunyuan-t1-vision` | 未声明 / 未声明 | 非计价主数据 | 仅保留历史匹配 | [teapi-v151](../SOURCES.md#teapi-v151)、[te3ret-v151](../SOURCES.md#te3ret-v151)、[tencent](../SOURCES.md#tencent)、[tvision-v152](../SOURCES.md#tvision-v152)、[we-data-v152](../SOURCES.md#we-data-v152)、[t-campus-v152](../SOURCES.md#t-campus-v152)、[tx-old-api-20261226](../SOURCES.md#tx-old-api-20261226) | historical | `95c37cc4cc5046b146728d1334442ef8aa0dac69cecdaa03e0f24d8af408a0f6` |
 
 ## 下次更新核查
 

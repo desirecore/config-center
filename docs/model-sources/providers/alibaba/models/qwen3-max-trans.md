@@ -17,6 +17,10 @@
 
 - [compute/model-specs/qwen.json](../access/model-specs--qwen.md)
 
+## 2026-12-26 批次 154 复核
+
+**共享规格** 旧百炼翻译预设已撤下，当前 MT Plus 与 Uni 均未证实该标识为别名。仅作历史精确匹配，去掉借用的窗口、采样与能力。 [本仓移除记录](https://github.com/desirecore/config-center/commit/66113b06cf64026d9bd563eb3a26fe26fb54a468) [v152-ali-qwen-mt-plus](../SOURCES.md#v152-ali-qwen-mt-plus)、[v152-ali-qwen-mt-uni](../SOURCES.md#v152-ali-qwen-mt-uni)、[v152-ali-model-list-text-generation](../SOURCES.md#v152-ali-model-list-text-generation)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -30,18 +34,7 @@
 <!-- source-details: {"config":"compute/model-specs/qwen.json","id":"qwen3-max-trans"} -->
 ```json
 {
-  "spec.contextWindow": 131072,
-  "spec.maxOutputTokens": 8192,
-  "spec.serviceType": [
-    "translation"
-  ],
-  "spec.capabilities": [
-    "translation",
-    "multilingual",
-    "chinese_optimized"
-  ],
-  "spec.defaultTemperature": 0.65,
-  "spec.description": "历史翻译兼容名，原厂型号与参数待核"
+  "spec.description": "旧百炼翻译预设，仅保留精确名称。未确认其与当前 Qwen MT 的版本关系。"
 }
 ```
 <!-- source-details:end -->
@@ -50,7 +43,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3-max-trans` | 131072 / 8192 | 非计价主数据 | 待核实 | [qwen-models](../SOURCES.md#qwen-models)、[ali-newly-released-models-review-20261226](../SOURCES.md#ali-newly-released-models-review-20261226)、[ali-model-pricing-review-20261226](../SOURCES.md#ali-model-pricing-review-20261226)、[v152-ali-model-list-text-generation](../SOURCES.md#v152-ali-model-list-text-generation)、[v152-ali-qwen-mt-plus](../SOURCES.md#v152-ali-qwen-mt-plus)、[v152-ali-qwen-mt-uni](../SOURCES.md#v152-ali-qwen-mt-uni)、[v152-ali-general](../SOURCES.md#v152-ali-general) | pending | `7b4d9b44853ba51b09461dce3700f4ace8dd28e19c6a3e4725477fb5a318d185` |
+| `qwen3-max-trans` | 未声明 / 未声明 | 非计价主数据 | 仅保留历史匹配 | [qwen-models](../SOURCES.md#qwen-models)、[ali-newly-released-models-review-20261226](../SOURCES.md#ali-newly-released-models-review-20261226)、[ali-model-pricing-review-20261226](../SOURCES.md#ali-model-pricing-review-20261226)、[v152-ali-model-list-text-generation](../SOURCES.md#v152-ali-model-list-text-generation)、[v152-ali-qwen-mt-plus](../SOURCES.md#v152-ali-qwen-mt-plus)、[v152-ali-qwen-mt-uni](../SOURCES.md#v152-ali-qwen-mt-uni)、[v152-ali-general](../SOURCES.md#v152-ali-general) | historical | `106f202eff563963adea37842caa4989658b0c58fa79077892454c22784b0e60` |
 
 ## 下次更新核查
 

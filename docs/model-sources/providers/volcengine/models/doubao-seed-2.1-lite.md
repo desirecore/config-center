@@ -16,6 +16,12 @@
 
 **北京个人套餐**  个人套餐预算取 1024000 / 256000。参考 Pi 与 OpenCode 的同名示例，原有更低值不扩大。字段按官方套餐 K 表与 Pi 同名示例均可支持的预算登记，不声称示例就是上游硬上限。 [ark-cp-v152](../SOURCES.md#ark-cp-v152)、[ark-cp-pi-v152](../SOURCES.md#ark-cp-pi-v152)、[ark-cp-oc-v152](../SOURCES.md#ark-cp-oc-v152)
 
+## 2026-12-26 批次 154 复核
+
+**个人套餐** 按套餐收敛固定选项，移除此预设。当前套餐目录仍列该名称，未认定原厂或其他入口下线。 [ark-cp-v152](../SOURCES.md#ark-cp-v152)、[ark-cp-eos-v154](../SOURCES.md#ark-cp-eos-v154)
+
+**共享规格** 个人套餐短名已从本仓移除，规格仅保留历史精确匹配。官方套餐仍列此型号，不能推断按量版本或其他渠道的能力。 [ark-cp-v152](../SOURCES.md#ark-cp-v152)、[ark-cp-eos-v154](../SOURCES.md#ark-cp-eos-v154)
+
 ## 字段级来源记录
 
 ### compute/model-specs/volcengine.json
@@ -36,13 +42,13 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-2.1-lite` | 未声明 / 未声明 | 非计价主数据 | `id`→[ark-cp-v152](../SOURCES.md#ark-cp-v152) | [ark-cp-v152](../SOURCES.md#ark-cp-v152)、[ark-cp-pi-v152](../SOURCES.md#ark-cp-pi-v152)、[ark-sdk-openviking-v152](../SOURCES.md#ark-sdk-openviking-v152)、[ark-registry-v152](../SOURCES.md#ark-registry-v152)、[ark-cp-v151](../SOURCES.md#ark-cp-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | partial | `739d1a9c5275d8b35685e74ad2a5289e968e378d3c57befa007f17f3ffca2c24` |
+| `doubao-seed-2.1-lite` | 未声明 / 未声明 | 非计价主数据 | `id`→[ark-cp-v152](../SOURCES.md#ark-cp-v152) | [ark-cp-v152](../SOURCES.md#ark-cp-v152)、[ark-cp-pi-v152](../SOURCES.md#ark-cp-pi-v152)、[ark-sdk-openviking-v152](../SOURCES.md#ark-sdk-openviking-v152)、[ark-registry-v152](../SOURCES.md#ark-registry-v152)、[ark-cp-v151](../SOURCES.md#ark-cp-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | historical | `739d1a9c5275d8b35685e74ad2a5289e968e378d3c57befa007f17f3ffca2c24` |
 
-### compute/coding-plans/volcengine-coding.json
+### 历史记录 compute/coding-plans/volcengine-coding.json
 
 [查看配置](../../../../../compute/coding-plans/volcengine-coding.json) · [接入面说明](../access/coding-plans--volcengine-coding.md)
 
-<!-- source-details: {"config":"compute/coding-plans/volcengine-coding.json","id":"doubao-seed-2.1-lite"} -->
+<!-- historical-source-details: {"config":"compute/coding-plans/volcengine-coding.json","id":"doubao-seed-2.1-lite"} -->
 ```json
 {
   "serviceType": [
@@ -61,13 +67,13 @@
   "source": "preset"
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/coding-plans/volcengine-coding.json -->
+<!-- historical-source-config: compute/coding-plans/volcengine-coding.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-2.1-lite` | 1024000 / 256000 | 套餐：未声明 / 未声明 | `modelName`→[ark-cp-v152](../SOURCES.md#ark-cp-v152)、`maxOutputTokens`→[ark-cp-v152](../SOURCES.md#ark-cp-v152)、`contextWindow`→[ark-cp-v152](../SOURCES.md#ark-cp-v152) | [ark-cp-v152](../SOURCES.md#ark-cp-v152)、[ark-cp-pi-v152](../SOURCES.md#ark-cp-pi-v152)、[ark-cp-oc-v152](../SOURCES.md#ark-cp-oc-v152)、[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226) | partial | `652871821f2e431dda8fa36aad59b8f33f07746c27b304eca9da962afa50bb27` |
+| 旧 `doubao-seed-2.1-lite` | 1024000 / 256000 | 套餐：未声明 / 未声明 | `modelName`→[ark-cp-v152](../SOURCES.md#ark-cp-v152)、`maxOutputTokens`→[ark-cp-v152](../SOURCES.md#ark-cp-v152)、`contextWindow`→[ark-cp-v152](../SOURCES.md#ark-cp-v152) | [ark-cp-v152](../SOURCES.md#ark-cp-v152)、[ark-cp-pi-v152](../SOURCES.md#ark-cp-pi-v152)、[ark-cp-oc-v152](../SOURCES.md#ark-cp-oc-v152)、[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226) | partial | `652871821f2e431dda8fa36aad59b8f33f07746c27b304eca9da962afa50bb27` |
 
 <!-- source-metadata:start -->
 ```json

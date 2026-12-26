@@ -67,7 +67,6 @@ test('千帆撤下的型号不跨渠道清退，第三方托管和大小写独�
   for (const [file, ids] of [
     ['providers/zhipu', ['glm-5', 'glm-5.1']],
     ['providers/moonshot', ['kimi-k2.6']],
-    ['providers/volcengine', ['deepseek-v3.2']],
     ['providers/openrouter', ['baidu/ernie-light-dt-1.0-intl']],
     ['coding-plans/dashscope-coding', ['glm-5', 'kimi-k2.5', 'MiniMax-M2.5']],
     ['coding-plans/dashscope-token-plan', ['glm-5', 'kimi-k2.5', 'MiniMax-M2.5']],

@@ -32,6 +32,18 @@
 
 [官方源码](https://github.com/desirecore/new-api/blob/69bb1655aed5be9735e6050801a9e2146e202c01/controller/model.go) · `fetched`。公开网关代码中的 ListModels 按用户组和令牌限制选择模型，未给出具体云端型号的服务配置。
 
+## 2026-12-26 批次 154 复核
+
+再次核对公开文档，没有获得该云端标识的窗口、推理或采样证明。保留产品规划边界，不记录账号配置。
+
+### dc-proxy-list-v154
+
+[官方入口](https://docs.desirecore.com/api/model-proxy) · `fetched`。模型代理指南说明启用的供应商和令牌绑定存在区别。列出名称不能证明真实权限或该型号的具体能力。
+
+### dc-scopes-v154
+
+[官方入口](https://docs.desirecore.com/user-guide/settings/compute-service) · `fetched`。算力配置文档区分供应商、订阅和云端额度，未提供 desirecore-flash 适用的独立模型规格。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -98,6 +110,26 @@
       "checkedAt": "2026-12-26",
       "contentSha256": "877310a5ff8730f1b5ec915173721dee308ce663bada3eeab509864a8a042c33",
       "resolvedUrl": "https://github.com/desirecore/new-api/blob/69bb1655aed5be9735e6050801a9e2146e202c01/controller/model.go"
+    },
+    {
+      "id": "dc-proxy-list-v154",
+      "url": "https://docs.desirecore.com/api/model-proxy",
+      "resolvedUrl": "https://docs.desirecore.com/api/model-proxy",
+      "kind": "official-doc",
+      "scope": "模型代理指南说明启用的供应商和令牌绑定存在区别。列出名称不能证明真实权限或该型号的具体能力。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "2552a1beae6028624aa354530136cf7dbb90b4a8369283810baca396ce533990"
+    },
+    {
+      "id": "dc-scopes-v154",
+      "url": "https://docs.desirecore.com/user-guide/settings/compute-service",
+      "resolvedUrl": "https://docs.desirecore.com/user-guide/settings/compute-service",
+      "kind": "official-doc",
+      "scope": "算力配置文档区分供应商、订阅和云端额度，未提供 desirecore-flash 适用的独立模型规格。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "c863c561f133bb1c79de67de0580399b88af62da75d3425770c3cd7450190a01"
     }
   ]
 }

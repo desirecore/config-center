@@ -2,6 +2,10 @@
 
 [官网证据](SOURCES.md) · [模型与接入导航](README.md)
 
+## 2026-12-26 批次 154
+
+[按量](access/providers--volcengine.md)和[个人套餐](access/coding-plans--volcengine-coding.md)各保留 4 条接入。原先 38 条缺口中，16 条随入口撤下，20 条改作历史精确匹配。Auto 的对话协议和 Seed 2.2 Turbo 套餐短名的输入及工具能力获得证据。仍需逐字段区分尚未证实的硬上限与账号权限。见[汇总与旧用途回退](../../../source-rechecks/2026-12-26/v154/README.md)。
+
 ## 2026-12-26 批次 153 公告复核
 
 [模型发布公告](https://docs.volcengine.com/docs/zh/ark/model-release-announcement.md)分别列出 `doubao-seed-2-2-turbo-261215`、`coze-2-2-turbo-261215` 和 `deepseek-v4-1-flash-economy-261214`。不能将按量版本的能力、上限和价格直接记到个人套餐短名。[模型下线公告](SOURCES.md#ark-eos-v152)指向具体的日期版本，`doubao-seed-2-0-pro-260215` 计划于 2027-01-22 14:00（UTC+8）结束服务。旧 Seed 1.6、1.8、Code Preview 和 DeepSeek 日期版本的替换规则也不能单独证明本仓短名实际路由。

@@ -17,6 +17,10 @@ GLM-4.7 的思考模式不证明存在带 thinking 后缀的独立 ID。型号�
 
 - [compute/model-specs/zhipu.json](../access/model-specs--zhipu.md)
 
+## 2026-12-26 批次 154 复核
+
+**共享规格** 旧供应商已撤下此标识。原厂将思考作为 GLM-4.7 的按轮选项，未证实带 thinking 后缀的独立模型。保留旧配置精确匹配，去掉借用参数。 [本仓移除记录](https://github.com/desirecore/config-center/commit/92e0d4651a9f7ce61208e342e1f3ac88e2c7e3e0) [v152-glm-mode](../SOURCES.md#v152-glm-mode)、[v152-glm-feedback](../SOURCES.md#v152-glm-feedback)、[v152-glm-builtin](../SOURCES.md#v152-glm-builtin)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -30,21 +34,7 @@ GLM-4.7 的思考模式不证明存在带 thinking 后缀的独立 ID。型号�
 <!-- source-details: {"config":"compute/model-specs/zhipu.json","id":"glm-4.7-thinking"} -->
 ```json
 {
-  "spec.contextWindow": 200000,
-  "spec.maxOutputTokens": 128000,
-  "spec.serviceType": [
-    "reasoning"
-  ],
-  "spec.capabilities": [
-    "reasoning",
-    "math",
-    "code",
-    "deep_thinking",
-    "long_context"
-  ],
-  "spec.supportsReasoning": true,
-  "spec.defaultTemperature": null,
-  "spec.description": "GLM-4.7 思考模式的历史兼容名，未确认独立 API 型号"
+  "spec.description": "旧智谱思考模式兼容标识。现有 GLM-4.7 通过请求参数控制思考。"
 }
 ```
 <!-- source-details:end -->
@@ -53,7 +43,7 @@ GLM-4.7 的思考模式不证明存在带 thinking 后缀的独立 ID。型号�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-4.7-thinking` | 200000 / 128000 | 非计价主数据 | 待核实 | [glm53](../SOURCES.md#glm53)、[zhipu-glm-4-7-review-20261226](../SOURCES.md#zhipu-glm-4-7-review-20261226)、[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、[v152-glm-official](../SOURCES.md#v152-glm-official)、[v152-glm-mode](../SOURCES.md#v152-glm-mode)、[v152-glm-feedback](../SOURCES.md#v152-glm-feedback)、[v152-z-api-list](../SOURCES.md#v152-z-api-list) | pending | `387eeea90b9a006b1840ee4107dbbee0bcbfe73e4497236aca5bec5efad04300` |
+| `glm-4.7-thinking` | 未声明 / 未声明 | 非计价主数据 | 仅保留历史匹配 | [glm53](../SOURCES.md#glm53)、[zhipu-glm-4-7-review-20261226](../SOURCES.md#zhipu-glm-4-7-review-20261226)、[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、[v152-glm-official](../SOURCES.md#v152-glm-official)、[v152-glm-mode](../SOURCES.md#v152-glm-mode)、[v152-glm-feedback](../SOURCES.md#v152-glm-feedback)、[v152-z-api-list](../SOURCES.md#v152-z-api-list)、[v152-glm-builtin](../SOURCES.md#v152-glm-builtin) | historical | `176762fdc5f8066370577a1a86214bbcff6690cb09530453af8299dc89f2771a` |
 
 ## 下次更新核查
 

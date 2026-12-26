@@ -24,6 +24,14 @@
 - [compute/providers/xiaomi.json](../access/providers--xiaomi.md)
 - [compute/model-specs/xiaomi.json](../access/model-specs--xiaomi.md)
 
+## 2026-12-26 批次 154 复核
+
+取消该短名的家族前缀匹配，避免把未证实的预算推给同前缀的其他型号。保留原有精确键，客户端仍按自身规则归一化名称。
+
+**按量接入** MiMo-X-Flash-Preview 在中英文桌面公告中均为邀测代号。开放平台目录返回 401，未确认小写请求名或权限，继续隐藏常规选择。 [mimo-desktop-en-v154](../SOURCES.md#mimo-desktop-en-v154)、[v152-xm-mimo-cn](../SOURCES.md#v152-xm-mimo-cn)、[v152-xm-list](../SOURCES.md#v152-xm-list)
+
+**共享规格** 中英文模型总览未提供 MiMo-X-Flash-Preview 的独立规格。桌面应用可处理混合素材不足以证明单模型的图像能力，原有百万窗口与视觉参数仍待核。 [mimo-model-cn-v154](../SOURCES.md#mimo-model-cn-v154)、[v152-xm-mimo-api](../SOURCES.md#v152-xm-mimo-api)、[mimo-desktop-en-v154](../SOURCES.md#mimo-desktop-en-v154)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -57,7 +65,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mimo-x-flash-preview` | 1000000 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [xiaomi](../SOURCES.md#xiaomi)、[xm-cn-preview-review-20261226](../SOURCES.md#xm-cn-preview-review-20261226)、[xm-list-review-20261226](../SOURCES.md#xm-list-review-20261226)、[xm-price-review-20261226](../SOURCES.md#xm-price-review-20261226)、[v152-xiaomi-plugin](../SOURCES.md#v152-xiaomi-plugin)、[v152-xiaomi-catalog](../SOURCES.md#v152-xiaomi-catalog)、[v152-xm-list](../SOURCES.md#v152-xm-list)、[v152-xm-mimo-cn](../SOURCES.md#v152-xm-mimo-cn) | pending | `c1c02526a55075659009e32063b1406f208163b3c0b082fca469a82960283ee1` |
+| `mimo-x-flash-preview` | 1000000 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [xiaomi](../SOURCES.md#xiaomi)、[xm-cn-preview-review-20261226](../SOURCES.md#xm-cn-preview-review-20261226)、[xm-list-review-20261226](../SOURCES.md#xm-list-review-20261226)、[xm-price-review-20261226](../SOURCES.md#xm-price-review-20261226)、[v152-xiaomi-plugin](../SOURCES.md#v152-xiaomi-plugin)、[v152-xiaomi-catalog](../SOURCES.md#v152-xiaomi-catalog)、[v152-xm-list](../SOURCES.md#v152-xm-list)、[v152-xm-mimo-cn](../SOURCES.md#v152-xm-mimo-cn)、[mimo-desktop-en-v154](../SOURCES.md#mimo-desktop-en-v154) | pending | `c1c02526a55075659009e32063b1406f208163b3c0b082fca469a82960283ee1` |
 
 ### compute/model-specs/xiaomi.json
 
@@ -86,7 +94,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mimo-x-flash-preview` | 1000000 / 未声明 | 非计价主数据 | 待核实 | [xiaomi](../SOURCES.md#xiaomi)、[xm-cn-preview-review-20261226](../SOURCES.md#xm-cn-preview-review-20261226)、[xm-list-review-20261226](../SOURCES.md#xm-list-review-20261226)、[xm-price-review-20261226](../SOURCES.md#xm-price-review-20261226)、[v152-xm-latest](../SOURCES.md#v152-xm-latest)、[v152-xm-mimo-api](../SOURCES.md#v152-xm-mimo-api)、[v152-xm-mimo-cn](../SOURCES.md#v152-xm-mimo-cn)、[v152-xiaomi-catalog](../SOURCES.md#v152-xiaomi-catalog) | pending | `d1d7035974aa2cee441060683e7ebb984805badec165f0177bbecab2f2a3bc15` |
+| `mimo-x-flash-preview` | 1000000 / 未声明 | 非计价主数据 | 待核实 | [xiaomi](../SOURCES.md#xiaomi)、[xm-cn-preview-review-20261226](../SOURCES.md#xm-cn-preview-review-20261226)、[xm-list-review-20261226](../SOURCES.md#xm-list-review-20261226)、[xm-price-review-20261226](../SOURCES.md#xm-price-review-20261226)、[v152-xm-latest](../SOURCES.md#v152-xm-latest)、[v152-xm-mimo-api](../SOURCES.md#v152-xm-mimo-api)、[v152-xm-mimo-cn](../SOURCES.md#v152-xm-mimo-cn)、[v152-xiaomi-catalog](../SOURCES.md#v152-xiaomi-catalog)、[mimo-model-cn-v154](../SOURCES.md#mimo-model-cn-v154)、[mimo-desktop-en-v154](../SOURCES.md#mimo-desktop-en-v154) | pending | `1734dacf5b95ff7613c216f8d8976d2e313a21db514aa0b6a3d96629ed2d8424` |
 
 ## 下次更新核查
 

@@ -106,6 +106,16 @@
 
 [官方来源](https://mimo.mi.com/docs/zh-CN/news/latest/mimo-desktop)（`fetched`）。小米桌面端邀测公告列出两款预览代号，适用范围为 MiMo Desktop。
 
+## 2026-12-26 批次 154 核查
+
+### mimo-desktop-en-v154
+
+[官方来源](https://mimo.mi.com/docs/en-US/news/latest/mimo-desktop)（`fetched`）。桌面应用英文公告将两款 MiMo-X Preview 标为限时邀测代号，未提供同名公开 API 的请求示例。
+
+### mimo-model-cn-v154
+
+[官方来源](https://mimo.mi.com/docs/zh-CN/quick-start/summary/model)（`fetched`）。小米开放平台中文模型总览。无法通过该表确认两款桌面预览名的 API 窗口、图像能力和价格。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -282,6 +292,26 @@
       "checkedAt": "2026-12-26",
       "retrieval": "fetched",
       "contentSha256": "ac67b50c1c177ed05b258b7023597e116d1483f67b222ad69bddc00f37d5d756"
+    },
+    {
+      "id": "mimo-desktop-en-v154",
+      "url": "https://mimo.mi.com/docs/en-US/news/latest/mimo-desktop",
+      "resolvedUrl": "https://mimo.mi.com/docs/en-US/news/latest/mimo-desktop",
+      "kind": "official-doc",
+      "scope": "桌面应用英文公告将两款 MiMo-X Preview 标为限时邀测代号，未提供同名公开 API 的请求示例。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "11a94668ac0c5140db3b3b44901b8af4ae87af8f5beab6845dbfc04b08c6239c"
+    },
+    {
+      "id": "mimo-model-cn-v154",
+      "url": "https://mimo.mi.com/docs/zh-CN/quick-start/summary/model",
+      "resolvedUrl": "https://mimo.mi.com/docs/zh-CN/quick-start/summary/model",
+      "kind": "official-doc",
+      "scope": "小米开放平台中文模型总览。无法通过该表确认两款桌面预览名的 API 窗口、图像能力和价格。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "7efa46397b0eac604d7d38ddfd54373ca74091eae610552ae363e155e21b31de"
     }
   ]
 }

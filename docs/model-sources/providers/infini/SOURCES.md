@@ -57,6 +57,16 @@
 
 [官方入口](https://cloud.infini-ai.com/maas/v1/models) · `unreadable`。GenStudio 公布的模型列表地址也返回 HTTP 401，未跨合同外推限制。
 
+## 2026-12-26 批次 154 核查
+
+### infini-cc-guide-v154
+
+[官方来源](https://docs.infini-ai.com/_copy/shared/gen-studio/coding-tools/gs-use-claude-code.md)（`fetched`）。GenStudio 的 Claude Code 配置指南要求从通用模型目录获取 ID，不保证旧套餐基址和型号继续可用。
+
+### infini-thinking-v154
+
+[官方来源](https://docs.infini-ai.com/_copy/gen-studio/api/text-generation/tutorial-reasoning/deepseek.md)（`fetched`）。无问芯穹的 DeepSeek 推理参数示例使用通用接入与指定的 V4 系列 ID，不能作为旧 Coding 接入 deepseek-v3 的能力证据。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -151,6 +161,26 @@
       "scope": "GenStudio 公布的模型列表地址也返回 HTTP 401，未跨合同外推限制。",
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://cloud.infini-ai.com/maas/v1/models"
+    },
+    {
+      "id": "infini-cc-guide-v154",
+      "url": "https://docs.infini-ai.com/_copy/shared/gen-studio/coding-tools/gs-use-claude-code.md",
+      "resolvedUrl": "https://docs.infini-ai.com/_copy/shared/gen-studio/coding-tools/gs-use-claude-code.md",
+      "kind": "official-doc",
+      "scope": "GenStudio 的 Claude Code 配置指南要求从通用模型目录获取 ID，不保证旧套餐基址和型号继续可用。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "402320e1aba395ceb746a4563b429787335571a71fef2997fbce1798c6272b66"
+    },
+    {
+      "id": "infini-thinking-v154",
+      "url": "https://docs.infini-ai.com/_copy/gen-studio/api/text-generation/tutorial-reasoning/deepseek.md",
+      "resolvedUrl": "https://docs.infini-ai.com/_copy/gen-studio/api/text-generation/tutorial-reasoning/deepseek.md",
+      "kind": "official-doc",
+      "scope": "无问芯穹的 DeepSeek 推理参数示例使用通用接入与指定的 V4 系列 ID，不能作为旧 Coding 接入 deepseek-v3 的能力证据。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "ce1f6bce22ad5dc426940df3be8d1d97f05136cb3bcf3ca47edf9b606e6fdf9a"
     }
   ]
 }

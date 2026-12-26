@@ -5,6 +5,12 @@
 - 精确模型 ID：`gpt-reserve`。
 - 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
 
+## 2026-12-26 批次 154 核查
+
+**订阅接入**　官方客户端测试会把排队的文本轮次交给临时 Reserve 路由。模拟额度和会话数据不能证明线上推理档或窗口，继续保留手动入口。 [reserve-turn-v154](../SOURCES.md#reserve-turn-v154) [reserve-limit-v152](../SOURCES.md#reserve-limit-v152) [reserve-session-v152](../SOURCES.md#reserve-session-v152) [o-code-v151](../SOURCES.md#o-code-v151)
+
+**共享规格**　恢复测试在额度恢复后切回原型号。测试中的推理档来自原任务，不是 Reserve 的通用能力证明，继续保留精确匹配。 [reserve-turn-v154](../SOURCES.md#reserve-turn-v154) [reserve-picker-v152](../SOURCES.md#reserve-picker-v152) [reserve-id-v152](../SOURCES.md#reserve-id-v152)
+
 ## 2026-12-26 批次 152 核查
 
 **Codex 订阅**　Codex 源码确认 gpt-reserve 是 Luna Reserve 临时路由，仅符合条件的账号在常规额度受限后可用。保留手选，禁止自动路由和默认参考，撤去借用的固定预算与档位。 [reserve-id-v152](../SOURCES.md#reserve-id-v152) [reserve-limit-v152](../SOURCES.md#reserve-limit-v152) [reserve-picker-v152](../SOURCES.md#reserve-picker-v152) [reserve-session-v152](../SOURCES.md#reserve-session-v152) [reserve-cloud-v152](../SOURCES.md#reserve-cloud-v152)
@@ -53,7 +59,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-reserve` | 未声明 / 未声明 | USD：未声明 / 未声明 | `modelName`→[reserve-id-v152](../SOURCES.md#reserve-id-v152) | [openai-models](../SOURCES.md#openai-models)、[o-gpt-reserve-v151](../SOURCES.md#o-gpt-reserve-v151)、[o-reserve-v151](../SOURCES.md#o-reserve-v151)、[o-git-v151](../SOURCES.md#o-git-v151)、[o-code-v151](../SOURCES.md#o-code-v151)、[o-alias-v151](../SOURCES.md#o-alias-v151)、[reserve-id-v152](../SOURCES.md#reserve-id-v152)、[reserve-limit-v152](../SOURCES.md#reserve-limit-v152)、[reserve-picker-v152](../SOURCES.md#reserve-picker-v152)、[reserve-session-v152](../SOURCES.md#reserve-session-v152)、[reserve-cloud-v152](../SOURCES.md#reserve-cloud-v152) | partial | `f413282f50967a9000f767f76058a2dc15598398f01acb0e3c56458d989e38d5` |
+| `gpt-reserve` | 未声明 / 未声明 | USD：未声明 / 未声明 | `modelName`→[reserve-id-v152](../SOURCES.md#reserve-id-v152) | [openai-models](../SOURCES.md#openai-models)、[o-gpt-reserve-v151](../SOURCES.md#o-gpt-reserve-v151)、[o-reserve-v151](../SOURCES.md#o-reserve-v151)、[o-git-v151](../SOURCES.md#o-git-v151)、[o-code-v151](../SOURCES.md#o-code-v151)、[o-alias-v151](../SOURCES.md#o-alias-v151)、[reserve-id-v152](../SOURCES.md#reserve-id-v152)、[reserve-limit-v152](../SOURCES.md#reserve-limit-v152)、[reserve-picker-v152](../SOURCES.md#reserve-picker-v152)、[reserve-session-v152](../SOURCES.md#reserve-session-v152)、[reserve-cloud-v152](../SOURCES.md#reserve-cloud-v152)、[reserve-turn-v154](../SOURCES.md#reserve-turn-v154) | partial | `f413282f50967a9000f767f76058a2dc15598398f01acb0e3c56458d989e38d5` |
 
 ### compute/model-specs/openai.json
 
@@ -99,7 +105,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-reserve` | 未声明 / 未声明 | 非计价主数据 | `id`→[reserve-id-v152](../SOURCES.md#reserve-id-v152) | [openai-models](../SOURCES.md#openai-models)、[o-gpt-reserve-v151](../SOURCES.md#o-gpt-reserve-v151)、[o-reserve-v151](../SOURCES.md#o-reserve-v151)、[o-git-v151](../SOURCES.md#o-git-v151)、[o-code-v151](../SOURCES.md#o-code-v151)、[o-alias-v151](../SOURCES.md#o-alias-v151)、[reserve-id-v152](../SOURCES.md#reserve-id-v152)、[reserve-picker-v152](../SOURCES.md#reserve-picker-v152)、[reserve-session-v152](../SOURCES.md#reserve-session-v152) | partial | `c05a9ed2bd0154724fa4ba3c2944c6d85a3580cf1913fba52e9ac9bc3dd66408` |
+| `gpt-reserve` | 未声明 / 未声明 | 非计价主数据 | `id`→[reserve-id-v152](../SOURCES.md#reserve-id-v152) | [openai-models](../SOURCES.md#openai-models)、[o-gpt-reserve-v151](../SOURCES.md#o-gpt-reserve-v151)、[o-reserve-v151](../SOURCES.md#o-reserve-v151)、[o-git-v151](../SOURCES.md#o-git-v151)、[o-code-v151](../SOURCES.md#o-code-v151)、[o-alias-v151](../SOURCES.md#o-alias-v151)、[reserve-id-v152](../SOURCES.md#reserve-id-v152)、[reserve-picker-v152](../SOURCES.md#reserve-picker-v152)、[reserve-session-v152](../SOURCES.md#reserve-session-v152)、[reserve-turn-v154](../SOURCES.md#reserve-turn-v154) | partial | `c05a9ed2bd0154724fa4ba3c2944c6d85a3580cf1913fba52e9ac9bc3dd66408` |
 
 ## 下次更新核查
 

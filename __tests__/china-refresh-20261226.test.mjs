@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
+import { archivedArkModel } from './ark-history.mjs'
 import { parseSourcePage } from '../scripts/validate-sources.mjs'
 
 const read = path => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8')
@@ -86,7 +87,9 @@ test('火山方舟按独立型号页确认窗口与音频费率，不使用空�
   const dir = 'docs/model-sources/providers/volcengine'
   const sources = parseSourcePage(read(`${dir}/SOURCES.md`)).metadata.sources
   for (const id of ['doubao-seed-evolving', 'coze-2-2-turbo-261215', 'doubao-seed-2-2-turbo-261215']) {
-    const row = model('providers/volcengine', id)
+    const archived = id === 'coze-2-2-turbo-261215'
+    const row = archived ? archivedArkModel(id).fields : model('providers/volcengine', id)
+    if (archived) assert.ok(data('providers/volcengine').tombstones.includes(id))
     assert.deepEqual([row.contextWindow, row.maxOutputTokens], [1048576, 262144])
     assert.ok(row.capabilities.includes('audio_understanding'))
     assert.deepEqual([row.inputPrice, row.outputPrice, row.extra.cacheHitPrice], [3, 15, 0.15])

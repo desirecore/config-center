@@ -9,11 +9,13 @@ const find = (name, id) => provider(name).models.find(m => m.modelName === id)
 const spec = ref => catalog.specs.find(s => s.modelRef === ref)
 const access = (name, id) => catalog.accesses.find(a => a.connection.id === name).models.find(m => m.apiModelId === id)
 
-test('新装不再把同传默认指向通用对话协议，旧 ID 继续可识别', () => {
+test('同传不再默认指向通用对话协议，旧 ID 只有历史规格和下架记录', () => {
   const serviceMap = read('compute/service-map.json')
   assert.ok(!Object.hasOwn(serviceMap, 'simultaneous_interpret'))
   assert.ok(!Object.values(serviceMap).some(m => m.modelName === 'volc-simultaneous'))
-  assert.equal(find('volcengine', 'volc-simultaneous').extra.deprecated, true)
+  assert.equal(find('volcengine', 'volc-simultaneous'), undefined)
+  assert.ok(provider('volcengine').tombstones.includes('volc-simultaneous'))
+  assert.equal(spec('volcengine:volc-simultaneous').lifecycle.status, 'historical')
 })
 
 test('夸娥云独立凭据与精确大写型号不继承其他 GLM 套餐，旧接入不借用官方限额', () => {

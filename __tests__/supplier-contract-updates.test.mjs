@@ -48,16 +48,19 @@ test('JavaScript shell pages cannot silently become verified Volcengine paramete
   const shared = ['doubao-seed-evolving', 'coze-2-2-turbo-261215', 'doubao-seed-2-2-turbo-261215', 'doubao-seedream-4-0-260415']
   const historical = new Set(['doubao-seedance-1.0-pro', 'doubao-seedance-1.0-pro-fast', 'doubao-seedance-1.5-pro'])
   const retiredSeedSnapshots = new Set(['doubao-seed-2-0-lite-260215', 'doubao-seed-2-0-mini-260215'])
+  const archivedShortNames = new Set([
+    'doubao-seed-2.0-pro', 'doubao-seed-2.0-code', 'doubao-seed-code', 'doubao-seed-1.8',
+    'doubao-seed-1.6', 'doubao-seed-1.6-flash', 'doubao-seed-1.6-lite', 'doubao-seed-1.6-thinking',
+    'doubao-seed-1.6-vision', 'deepseek-r1', 'deepseek-v3.2', 'doubao-embedding', 'doubao-embedding-large',
+    'volc-mega-tts-clone', 'volc-realtime-voice', 'volc-simultaneous', 'volc-translation',
+    'coze-2.2-turbo', 'doubao-seed-2.1-lite', 'deepseek-v4.1-flash-economy',
+  ])
   const allowed = {
-    'compute/coding-plans/volcengine-coding.json': new Set(read('compute/coding-plans/volcengine-coding.json').models.map(m => m.modelName)),
-    'compute/providers/volcengine.json': new Set([...shared,
-      'doubao-seed-2.1-pro', 'doubao-seed-2.1-turbo', 'doubao-seed-2.0-pro', 'doubao-seed-2.0-mini', 'doubao-seed-2.0-lite', 'doubao-seedance-2-0-260128', 'doubao-embedding-large']),
+    'compute/coding-plans/volcengine-coding.json': new Set(['ark-code-latest', 'doubao-seed-2.2-turbo', 'glm-5.4', 'deepseek-v4.1-flash-1214']),
+    'compute/providers/volcengine.json': new Set(['doubao-seed-evolving', 'doubao-seed-2-2-turbo-261215', 'doubao-seedream-4-0-260415', 'doubao-seedance-2-0-260128']),
     'compute/model-specs/volcengine.json': new Set([...shared,
-      'doubao-seed-2.1-pro', 'doubao-seed-2.0-mini', 'doubao-seed-2.2-turbo', 'coze-2.2-turbo',
-      'doubao-seed-2.1-lite', 'deepseek-v4.1-flash-economy', 'doubao-seed-2.1-turbo',
-      'doubao-seedance-2.0', 'doubao-seedance-2.0-fast', 'doubao-seedance-2.0-mini',
-      'doubao-seed-2.0-lite', 'doubao-seed-2.0-pro', 'doubao-seed-2.0-code', 'doubao-seed-code',
-      'doubao-embedding', 'doubao-embedding-large', 'deepseek-v3.2', 'doubao-seed-1.6', 'doubao-seed-1.6-flash', 'doubao-seed-1.8']),
+      'doubao-seed-2.1-pro', 'doubao-seed-2.0-mini', 'doubao-seed-2.2-turbo', 'doubao-seed-2.1-turbo',
+      'doubao-seedance-2.0', 'doubao-seedance-2.0-fast', 'doubao-seedance-2.0-mini', 'doubao-seed-2.0-lite']),
   }
   for (const file of readdirSync(directory)) {
     const page = parseSourcePage(readFileSync(join(directory, file), 'utf8'))
@@ -72,12 +75,25 @@ test('JavaScript shell pages cannot silently become verified Volcengine paramete
         assert.equal(record.status, 'historical')
         assert.deepEqual(record.fieldSources.map(f => [f.field, f.source]), [['match.exact.0', 'ark-eosmd-v151']])
         assert.ok(fetched.has('ark-eosmd-v151'))
+      } else if (archivedShortNames.has(record.id)) {
+        assert.equal(record.config, 'compute/model-specs/volcengine.json')
+        assert.equal(record.status, 'historical', record.id)
+        for (const field of record.fieldSources) {
+          assert.equal(field.field, 'id')
+          assert.ok(fetched.has(field.source), field.source)
+        }
       } else if (allowed[record.config]?.has(record.id)) {
         assert.equal(record.status, 'partial', record.id)
         assert.ok(record.fieldSources.length > 0)
         for (const field of record.fieldSources) {
           assert.ok(fetched.has(field.source), field.source)
-          if (record.config.includes('coding-plans')) assert.match(field.source, /^ark-cp-(?:list-20261226|v151|v152)$/)
+          if (field.source === 'ark-cp-release-v154') {
+            assert.equal(record.id, 'doubao-seed-2.2-turbo')
+            assert.equal(field.field, record.config.includes('coding-plans') ? 'capabilities.5' : 'spec.capabilities.5')
+          } else if (field.source === 'ark-cp-pi-v152') {
+            assert.equal(record.id, 'ark-code-latest')
+            assert.ok(['serviceType.0', 'capabilities.2'].includes(field.field))
+          } else if (record.config.includes('coding-plans')) assert.match(field.source, /^ark-cp-(?:list-20261226|v151|v152)$/)
           else if (field.source.endsWith('-v152')) {
             assert.match(field.source, /^ark-(?:registry|launch26|fees|cp|cp-eos|migration|sdk-(?:agentkit|app|seed|kb|node))-v152$/)
           }

@@ -65,6 +65,22 @@
 
 [官方入口](https://api.perplexity.ai/v1/models) · `unreadable`。无凭据访问返回 HTTP 401。未取得账号模型清单，不用作字段证明。
 
+## 2026-12-26 批次 154 复核
+
+重读[兼容路由说明](#p-mark-v151)、[请求迁移表](#p-mapping-v152)、[产品变更日志](#p-release-v152)和[OpenAPI](#p-openapi-v152)。三个 Chat 标识都支持内置网页检索。联网与引用能力不表示允许调用方提供自定义工具。Sonar Pro 的多步推理对应独立的 Pro Search 功能。旧 sonar-reasoning 不可再用，sonar-deep-research 有独立的请求名，均不应匹配这些预设。
+
+### p-chat-ids-v154
+
+[官方入口](https://docs.perplexity.ai/docs/getting-started/integrations/anythingllm.md) · `fetched`。官方集成指南的 Available Models 明列三个兼容 ID 和同步 Chat 端点，Use Cases 说明联网查询及可追溯的来源链接。仅据此核对 Perplexity 服务能力，不继承第三方客户端的工具权限。
+
+### p-baselines-v154
+
+[官方入口](https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar/benchmarks.md) · `fetched`。旧 Sonar 与 Agent API 的基准测试区分历史模型与新入口。测试集平均成本不等于账号费率。
+
+### p-price-v154
+
+[官方入口](https://docs.perplexity.ai/docs/getting-started/pricing.md) · `fetched`。官方现行价目按具体 API、模型和工具计费，未给出三个旧 Chat ID 转发后的固定报价。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -180,6 +196,36 @@
       "retrieval": "unreadable",
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://api.perplexity.ai/v1/models"
+    },
+    {
+      "id": "p-chat-ids-v154",
+      "url": "https://docs.perplexity.ai/docs/getting-started/integrations/anythingllm.md",
+      "resolvedUrl": "https://docs.perplexity.ai/docs/getting-started/integrations/anythingllm.md",
+      "kind": "official-doc",
+      "scope": "官方集成指南的 Available Models 明列三个兼容 ID 和同步 Chat 端点，Use Cases 说明联网查询及可追溯的来源链接。仅据此核对 Perplexity 服务能力，不继承第三方客户端的工具权限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "0bd2443584b53cca3127f04b18652cf6bde0916680ca07a8987bc12ab71b9e9f"
+    },
+    {
+      "id": "p-baselines-v154",
+      "url": "https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar/benchmarks.md",
+      "resolvedUrl": "https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar/benchmarks.md",
+      "kind": "official-doc",
+      "scope": "旧 Sonar 与 Agent API 的基准测试区分历史模型与新入口。测试集平均成本不等于账号费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "5acb5e8ef31a99860e86ab0b551274c555255f4f6704e128345e8a8061770852"
+    },
+    {
+      "id": "p-price-v154",
+      "url": "https://docs.perplexity.ai/docs/getting-started/pricing.md",
+      "resolvedUrl": "https://docs.perplexity.ai/docs/getting-started/pricing.md",
+      "kind": "official-doc",
+      "scope": "官方现行价目按具体 API、模型和工具计费，未给出三个旧 Chat ID 转发后的固定报价。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "8740682374b7539ae6b0d38cdd8093d68df74754ca2e90a312061d8c13a90386"
     }
   ]
 }

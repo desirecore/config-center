@@ -25,6 +25,10 @@
 
 **套餐**　公开文档仅列历史付费用户可用。现有 CLI 的套餐额度与新媒体表无法证明旧订阅支持该 ID。两个目录均返回 401，仅保留存量说明，未承诺额度、日限额或新购权限。 [mm-music-v152](../SOURCES.md#mm-music-v152) [mm-sub-v152](../SOURCES.md#mm-sub-v152) [mm-legacy-v152](../SOURCES.md#mm-legacy-v152) [cli-quota-v152](../SOURCES.md#cli-quota-v152) [mm-public-models-v152](../SOURCES.md#mm-public-models-v152) [mm-cloud-models-v152](../SOURCES.md#mm-cloud-models-v152)
 
+## 2026-12-26 批次 154 复核
+
+**套餐接入** 旧 CLI 的权限提示明确关联 Music-2.6 和旧 Max 档。存量用户如有接口权限，提示词最多 2000 字符，歌词最多 3500 字符，可生成纯音乐。现行套餐授权与额度仍需账号确认，不继承按量价格。 [mm-old-cli-v154](../SOURCES.md#mm-old-cli-v154)、[mm-old-quota-v154](../SOURCES.md#mm-old-quota-v154)、[mm-old-music-v154](../SOURCES.md#mm-old-music-v154)、[mm-music-v152](../SOURCES.md#mm-music-v152)、[mm-legacy-v152](../SOURCES.md#mm-legacy-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -91,7 +95,7 @@
   "serviceType": [
     "music_gen"
   ],
-  "description": "存量音乐入口。新用户无法开通，套餐是否包含该型号及额度需按账号确认。",
+  "description": "仅供仍有权限的存量用户。提示词最多 2000 字符，歌词最多 3500 字符，支持纯音乐。套餐权益和额度以账号为准。",
   "capabilities": [
     "music_generation",
     "lyrics_input",
@@ -106,7 +110,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `music-2.6` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[minimax-models](../SOURCES.md#minimax-models) | [minimax-models](../SOURCES.md#minimax-models)、[minimax-availability-20261226](../SOURCES.md#minimax-availability-20261226)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151)、[mm-music-v151](../SOURCES.md#mm-music-v151)、[mm-music-v152](../SOURCES.md#mm-music-v152)、[mm-sub-v152](../SOURCES.md#mm-sub-v152)、[mm-legacy-v152](../SOURCES.md#mm-legacy-v152)、[cli-quota-v152](../SOURCES.md#cli-quota-v152)、[mm-public-models-v152](../SOURCES.md#mm-public-models-v152)、[mm-cloud-models-v152](../SOURCES.md#mm-cloud-models-v152) | partial | `55f04c58c10934814deed7e7fc524a796083c11b7fe88c0e329e0a0de3da04d6` |
+| `music-2.6` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[minimax-models](../SOURCES.md#minimax-models)、`capabilities.1`→[mm-old-music-v154](../SOURCES.md#mm-old-music-v154)、`capabilities.2`→[mm-music-v152](../SOURCES.md#mm-music-v152) | [minimax-models](../SOURCES.md#minimax-models)、[minimax-availability-20261226](../SOURCES.md#minimax-availability-20261226)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151)、[mm-music-v151](../SOURCES.md#mm-music-v151)、[mm-music-v152](../SOURCES.md#mm-music-v152)、[mm-sub-v152](../SOURCES.md#mm-sub-v152)、[mm-legacy-v152](../SOURCES.md#mm-legacy-v152)、[cli-quota-v152](../SOURCES.md#cli-quota-v152)、[mm-public-models-v152](../SOURCES.md#mm-public-models-v152)、[mm-cloud-models-v152](../SOURCES.md#mm-cloud-models-v152)、[mm-old-cli-v154](../SOURCES.md#mm-old-cli-v154)、[mm-old-quota-v154](../SOURCES.md#mm-old-quota-v154)、[mm-old-music-v154](../SOURCES.md#mm-old-music-v154) | partial | `a51d6222e609788a8d258aaaf45be4a24037e4409477e0a402711ddfb3bbbc56` |
 
 ### compute/model-specs/minimax.json
 

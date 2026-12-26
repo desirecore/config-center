@@ -7,7 +7,7 @@
 
 ## 适用接入面
 
-- [compute/providers/volcengine.json](../access/providers--volcengine.md)
+- 历史接入 [compute/providers/volcengine.json](../access/providers--volcengine.md)
 - [compute/model-specs/volcengine.json](../access/model-specs--volcengine.md)
 
 ## 2026-12-26 批次 150 复核
@@ -26,17 +26,23 @@
 
 v10.0.225 的原始对话入口没有为此短名提供所需协议。V1 的 `extra.deprecated` 仅用于选择器，不能保证阻断显式调用。候选 V2 在协议层标记 `unsupported`。
 
+## 2026-12-26 批次 154 复核
+
+**北京按量** 同传需要 CLASI 或 AST 实时会话，旧 CLASI 241215 已进入下线表。当前通用对话协议不能承载此接口。移出按量预设，仅在此入口登记清退。 [ark-clasi-v152](../SOURCES.md#ark-clasi-v152)、[ark-ast-v152](../SOURCES.md#ark-ast-v152)、[ark-eos-v154](../SOURCES.md#ark-eos-v154)
+
+**共享规格** 同传需要 CLASI 或 AST 实时会话，旧 CLASI 241215 已进入下线表。当前通用对话协议不能承载此接口。仅保留历史 ID 的精确匹配，原有参数仍为兼容快照。 [ark-clasi-v152](../SOURCES.md#ark-clasi-v152)、[ark-ast-v152](../SOURCES.md#ark-ast-v152)、[ark-eos-v154](../SOURCES.md#ark-eos-v154)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
-### compute/providers/volcengine.json
+### 历史记录 compute/providers/volcengine.json
 
 [查看配置](../../../../../compute/providers/volcengine.json) · [接入面说明](../access/providers--volcengine.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+撤下前配置快照（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/volcengine.json","id":"volc-simultaneous"} -->
+<!-- historical-source-details: {"config":"compute/providers/volcengine.json","id":"volc-simultaneous"} -->
 ```json
 {
   "serviceType": [
@@ -55,13 +61,13 @@ v10.0.225 的原始对话入口没有为此短名提供所需协议。V1 的 `ex
   }
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/volcengine.json -->
+<!-- historical-source-config: compute/providers/volcengine.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `volc-simultaneous` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [ark-sdk-one-v152](../SOURCES.md#ark-sdk-one-v152)、[ark-ast-v152](../SOURCES.md#ark-ast-v152)、[ark-clasi-v152](../SOURCES.md#ark-clasi-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[volc-sim-v151](../SOURCES.md#volc-sim-v151)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-sim-api-20261226](../SOURCES.md#ark-sim-api-20261226) | pending | `8da626ab5a05f95b18913411d82ff42ab58cc6a07a7b329f71d8b629f0e483ef` |
+| 旧 `volc-simultaneous` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [ark-sdk-one-v152](../SOURCES.md#ark-sdk-one-v152)、[ark-ast-v152](../SOURCES.md#ark-ast-v152)、[ark-clasi-v152](../SOURCES.md#ark-clasi-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[volc-sim-v151](../SOURCES.md#volc-sim-v151)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-sim-api-20261226](../SOURCES.md#ark-sim-api-20261226) | pending | `8da626ab5a05f95b18913411d82ff42ab58cc6a07a7b329f71d8b629f0e483ef` |
 
 ### compute/model-specs/volcengine.json
 
@@ -71,16 +77,7 @@ v10.0.225 的原始对话入口没有为此短名提供所需协议。V1 的 `ex
 
 <!-- source-details: {"config":"compute/model-specs/volcengine.json","id":"volc-simultaneous"} -->
 ```json
-{
-  "spec.serviceType": [
-    "simultaneous_interpret"
-  ],
-  "spec.capabilities": [
-    "simultaneous_interpretation",
-    "chinese_optimized",
-    "low_latency"
-  ]
-}
+{}
 ```
 <!-- source-details:end -->
 
@@ -88,7 +85,7 @@ v10.0.225 的原始对话入口没有为此短名提供所需协议。V1 的 `ex
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `volc-simultaneous` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [ark-sdk-one-v152](../SOURCES.md#ark-sdk-one-v152)、[ark-ast-v152](../SOURCES.md#ark-ast-v152)、[ark-clasi-v152](../SOURCES.md#ark-clasi-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[volc-sim-v151](../SOURCES.md#volc-sim-v151)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-sim-api-20261226](../SOURCES.md#ark-sim-api-20261226) | pending | `b50ab2732cda30b882d6d58a8af583b007d2077fafdf03f909f5ca6ba4be1b3b` |
+| `volc-simultaneous` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [ark-sdk-one-v152](../SOURCES.md#ark-sdk-one-v152)、[ark-ast-v152](../SOURCES.md#ark-ast-v152)、[ark-clasi-v152](../SOURCES.md#ark-clasi-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[volc-sim-v151](../SOURCES.md#volc-sim-v151)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-sim-api-20261226](../SOURCES.md#ark-sim-api-20261226) | historical | `648e37fcacb032fdb4f08dd3c93768c5d39dec4f2ed0600543e139d608acd9e0` |
 
 ## 下次更新核查
 

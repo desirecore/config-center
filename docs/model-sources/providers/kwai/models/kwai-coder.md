@@ -17,6 +17,10 @@
 
 **套餐**　国内模型目录请求返回缺少 Action。万擎要求从实际推理点获取模型 ID，未确认 kwai-coder 的映射。保留兼容键，不使用国际网关的 KAT 名称替换国内请求。 [kwai-public-models-v152](../SOURCES.md#kwai-public-models-v152) [kwai-open-v152](../SOURCES.md#kwai-open-v152) [kwai-code-v152](../SOURCES.md#kwai-code-v152) [kw-launch-v152](../SOURCES.md#kw-launch-v152) [kwai-current-v152](../SOURCES.md#kwai-current-v152)
 
+## 2026-12-26 批次 154 复核
+
+**套餐接入** 国内 OpenCode 示例指定 kat-coder-air-v1。通用指南要求从推理点读取 Model ID，旧套餐目录返回 400 并提示缺少 Action，未取得 kwai-coder 的真实映射。 [kwai-code-v152](../SOURCES.md#kwai-code-v152)、[kwai-open-v152](../SOURCES.md#kwai-open-v152)、[kwai-public-models-v152](../SOURCES.md#kwai-public-models-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。

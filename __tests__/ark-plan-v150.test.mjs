@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
+import { archivedArkModel } from './ark-history.mjs'
 import { resolveEffectiveModel } from '../scripts/catalog-v2/effective-model.mjs'
 
 const read = file => JSON.parse(readFileSync(new URL(`../${file}`, import.meta.url), 'utf8'))
@@ -10,9 +11,9 @@ const catalog = read('compute/v2/catalog.json')
 const access = catalog.accesses.find(a => a.id === plan.id)
 const row = id => plan.models.find(m => m.modelName === id)
 
-test('方舟个人版只清退已过正式下线日的套餐预设，保留首选及动态入口', () => {
+test('方舟个人版精简后保留既有下架记录，首选动态入口不套用固定窗口', () => {
   assert.equal(plan.baseUrl, 'https://ark.cn-beijing.volces.com/api/coding/v3')
-  assert.equal(plan.models[0].modelName, 'doubao-seed-2.1-pro')
+  assert.equal(plan.models[0].modelName, 'ark-code-latest')
   const auto = access.models.find(m => m.apiModelId === 'ark-code-latest')
   assert.equal(auto.binding.kind, 'dynamic')
   assert.equal(auto.modelRef, null)
@@ -25,17 +26,26 @@ test('方舟个人版只清退已过正式下线日的套餐预设，保留首�
     assert.equal(row(id), undefined, id)
     assert.ok(plan.tombstones.includes(id), id)
   }
-  assert.ok(direct.models.some(m => m.modelName === 'doubao-seed-2.1-turbo'))
-  assert.equal(direct.models.find(m => m.modelName === 'doubao-seed-2.1-pro').contextWindow, 262144)
-  assert.equal(row('doubao-seed-2.1-pro').contextWindow, 1024000)
+  for (const id of ['doubao-seed-2.1-turbo', 'doubao-seed-2.1-pro']) {
+    assert.ok(direct.tombstones.includes(id))
+    assert.ok(plan.tombstones.includes(id))
+  }
+  assert.equal(archivedArkModel('doubao-seed-2.1-pro').fields.contextWindow, 262144)
+  assert.equal(archivedArkModel('doubao-seed-2.1-pro', 'coding-plans').fields.contextWindow, 1024000)
 })
 
 test('套餐短名不能命中旧 Seed 家族，跨渠道预算、音频及自动路由各自独立', () => {
   for (const id of ['doubao-seed-2.2-turbo', 'coze-2.2-turbo', 'doubao-seed-2.1-lite', 'deepseek-v4.1-flash-economy']) {
     const spec = read('compute/model-specs/volcengine.json').specs.find(s => s.id === id)
     assert.deepEqual(spec.match, { exact: [id] })
-    assert.deepEqual(Object.keys(spec.spec), ['description'])
     assert.equal(spec.family, undefined)
+    if (id === 'doubao-seed-2.2-turbo') {
+      assert.deepEqual(spec.spec.capabilities, row(id).capabilities)
+      assert.equal(spec.spec.contextWindow, undefined)
+      assert.equal(spec.spec.maxOutputTokens, undefined)
+    } else {
+      assert.deepEqual(Object.keys(spec.spec), ['description'])
+    }
   }
   for (const m of access.models) {
     const p = row(m.apiModelId)
@@ -54,8 +64,8 @@ test('套餐短名不能命中旧 Seed 家族，跨渠道预算、音频及自�
     assert.deepEqual(result.pendingOverrides, [])
     assert.deepEqual([result.facts.contextWindow, result.facts.maxOutputTokens], [p.contextWindow, p.maxOutputTokens])
   }
-  assert.ok(row('coze-2.2-turbo').capabilities.includes('audio_understanding'))
-  assert.ok(!row('doubao-seed-evolving').capabilities.includes('audio_understanding'))
+  assert.ok(archivedArkModel('coze-2.2-turbo', 'coding-plans').fields.capabilities.includes('audio_understanding'))
+  assert.ok(!archivedArkModel('doubao-seed-evolving', 'coding-plans').fields.capabilities.includes('audio_understanding'))
   assert.equal(row('glm-5.4').maxOutputTokens, 128000)
-  assert.equal(row('kimi-k3.2-flash').contextWindow, 1048576)
+  assert.equal(archivedArkModel('kimi-k3.2-flash', 'coding-plans').fields.contextWindow, 1048576)
 })

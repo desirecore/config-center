@@ -66,13 +66,9 @@
     },
     {
       "displayName": "豆包 2.0 Pro",
-      "family": "doubao-seed-2",
       "match": {
         "exact": [
           "doubao-seed-2.0-pro"
-        ],
-        "patterns": [
-          "doubao-seed-2.0-pro*"
         ]
       },
       "id": "doubao-seed-2.0-pro",
@@ -160,7 +156,6 @@
     },
     {
       "displayName": "豆包 2.0 Code",
-      "family": "doubao-seed-2",
       "match": {
         "exact": [
           "doubao-seed-2.0-code"
@@ -188,13 +183,9 @@
     },
     {
       "displayName": "豆包 Seed-1.8",
-      "family": "doubao-seed-1",
       "match": {
         "exact": [
           "doubao-seed-1.8"
-        ],
-        "patterns": [
-          "doubao-seed-1.8*"
         ]
       },
       "id": "doubao-seed-1.8",
@@ -219,12 +210,8 @@
     },
     {
       "displayName": "豆包 Seed-1.6",
-      "family": "doubao-seed-1",
       "match": {
         "exact": [
-          "doubao-seed-1.6"
-        ],
-        "patterns": [
           "doubao-seed-1.6"
         ]
       },
@@ -250,7 +237,6 @@
     },
     {
       "displayName": "豆包 Seed-1.6 思考版",
-      "family": "doubao-seed-1",
       "match": {
         "exact": [
           "doubao-seed-1.6-thinking"
@@ -277,7 +263,6 @@
     },
     {
       "displayName": "豆包 Seed-1.6 Flash",
-      "family": "doubao-seed-1",
       "match": {
         "exact": [
           "doubao-seed-1.6-flash"
@@ -303,7 +288,6 @@
     },
     {
       "displayName": "豆包 Seed-1.6 Lite",
-      "family": "doubao-seed-1",
       "match": {
         "exact": [
           "doubao-seed-1.6-lite"
@@ -327,7 +311,6 @@
     },
     {
       "displayName": "豆包 Seed-1.6 视觉版",
-      "family": "doubao-seed-1",
       "match": {
         "exact": [
           "doubao-seed-1.6-vision"
@@ -353,7 +336,6 @@
     },
     {
       "displayName": "豆包 Seed-Code",
-      "family": "doubao-seed-code",
       "match": {
         "exact": [
           "doubao-seed-code"
@@ -378,7 +360,6 @@
     },
     {
       "displayName": "DeepSeek V3.2 (火山引擎)",
-      "family": "deepseek-v3",
       "match": {
         "exact": [
           "deepseek-v3.2"
@@ -403,7 +384,6 @@
     },
     {
       "displayName": "DeepSeek R1 (火山引擎)",
-      "family": "deepseek-r1",
       "match": {
         "exact": [
           "deepseek-r1"
@@ -430,7 +410,6 @@
     },
     {
       "displayName": "豆包 Embedding",
-      "family": "doubao-embedding",
       "match": {
         "exact": [
           "doubao-embedding"
@@ -453,7 +432,6 @@
     },
     {
       "displayName": "豆包 Embedding Large",
-      "family": "doubao-embedding",
       "match": {
         "exact": [
           "doubao-embedding-large"
@@ -476,7 +454,6 @@
     },
     {
       "displayName": "火山声音复刻",
-      "family": "volc-tts",
       "match": {
         "exact": [
           "volc-mega-tts-clone"
@@ -497,7 +474,6 @@
     },
     {
       "displayName": "火山实时语音",
-      "family": "volc-voice",
       "match": {
         "exact": [
           "volc-realtime-voice"
@@ -519,7 +495,6 @@
     },
     {
       "displayName": "火山同声传译",
-      "family": "volc-interpret",
       "match": {
         "exact": [
           "volc-simultaneous"
@@ -540,7 +515,6 @@
     },
     {
       "displayName": "火山翻译",
-      "family": "volc-translation",
       "match": {
         "exact": [
           "volc-translation"
@@ -787,7 +761,7 @@
       "routing": {
         "tier": "balanced",
         "routingPriority": 40,
-        "eligibleForAgent": true,
+        "eligibleForAgent": false,
         "defaultReference": false,
         "reasoning": {
           "supportedModes": [
@@ -930,7 +904,15 @@
       },
       "id": "doubao-seed-2.2-turbo",
       "spec": {
-        "description": "豆包 Seed 2.2 Turbo，方舟套餐独立标识，仅用于精确匹配。"
+        "description": "豆包 Seed 2.2 Turbo，方舟套餐独立标识，仅用于精确匹配。",
+        "capabilities": [
+          "chat",
+          "vision",
+          "video_understanding",
+          "audio_understanding",
+          "long_context",
+          "tool_use"
+        ]
       }
     },
     {

@@ -17,6 +17,10 @@
 
 **套餐**　旧域名 TLS 握手未成功。夸娥云官网另列新网关与 GLM-4.7，未证明 mt-coder 是其别名。单独增加默认关闭的入口，旧账号与凭据不跨域迁移。 [mt-public-models-v152](../SOURCES.md#mt-public-models-v152) [mt-new-public-models-v152](../SOURCES.md#mt-new-public-models-v152) [mt-plan-v152](../SOURCES.md#mt-plan-v152) [mt-guide-v152](../SOURCES.md#mt-guide-v152) [mt-svc-v152](../SOURCES.md#mt-svc-v152) [mt-faq-v152](../SOURCES.md#mt-faq-v152)
 
+## 2026-12-26 批次 154 复核
+
+**套餐接入** 旧网关未取得 HTTP 响应。夸娥云文档仍使用独立域名和 GLM-4.7，公开目录路径返回 404。没有证据将旧 mt-coder 跨域迁移。 [mt-public-models-v152](../SOURCES.md#mt-public-models-v152)、[mt-new-public-models-v152](../SOURCES.md#mt-new-public-models-v152)、[mt-svc-v152](../SOURCES.md#mt-svc-v152)、[mt-guide-v152](../SOURCES.md#mt-guide-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。

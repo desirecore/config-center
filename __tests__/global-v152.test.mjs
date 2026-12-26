@@ -106,3 +106,39 @@ test('无版本家族键和旧实时标识不携带从其他版本借来的数�
   assert.equal(spec('anthropic:claude-opus-5-6').facts.contextWindow, 1000000)
   assert.equal(spec('desirecore:desirecore-flash').routing.eligibleForAgent, false)
 })
+
+test('Sonar 的旧兼容请求名独立匹配，内置检索和外部工具分开核对', () => {
+  const specs = JSON.parse(read('compute/model-specs/perplexity.json')).specs
+  for (const id of ['sonar', 'sonar-pro', 'sonar-reasoning-pro']) {
+    const shared = specs.find(row => row.id === id)
+    const providerRow = projected('perplexity', id)
+    // sonar-reasoning 已移除，sonar-deep-research 有独立合同。都不能由旧通配规则代选。
+    assert.deepEqual(shared.match, { exact: [id] })
+    assert.equal(shared.family, undefined)
+    for (const row of [providerRow, shared.spec]) {
+      assert.ok(row.capabilities.includes('web_search'))
+      assert.equal(row.capabilities.includes('tool_use'), false)
+      assert.equal(row.capabilities.includes('reasoning'), id === 'sonar-reasoning-pro')
+      if (id !== 'sonar-reasoning-pro') assert.ok(row.capabilities.includes('citation'))
+    }
+    const page = parseSourcePage(read(`docs/model-sources/providers/perplexity/models/${id}.md`))
+    for (const prefix of ['', 'spec.']) {
+      const file = prefix ? 'model-specs' : 'providers'
+      const rec = page.records.find(r => r.config === `compute/${file}/perplexity.json`)
+      assert.ok(rec.fieldSources.some(f => f.field === prefix + 'capabilities.1' && f.source === 'p-chat-ids-v154'))
+      assert.ok(rec.fieldSources.some(f => f.field === prefix + 'capabilities.2' && f.source === 'p-release-v152'))
+      assert.ok(!rec.fieldSources.some(f => /(?:contextWindow|maxOutputTokens|Price)$/.test(f.field)))
+    }
+  }
+})
+
+test('Realtime 无后缀旧预设退出目录后仅作精确历史匹配，保留独立的 Preview 规格', () => {
+  const id = 'gpt-4o-realtime'
+  const legacy = spec('openai:' + id)
+  assert.equal(legacy.lifecycle.status, 'historical')
+  assert.equal(legacy.metadata.legacyIdentity.family, undefined)
+  assert.deepEqual(legacy.metadata.legacyIdentity.match, { exact: [id] })
+  assert.ok(JSON.parse(read('compute/providers/openai.json')).tombstones.includes(id))
+  assert.ok(catalog.accesses.every(a => a.models.every(m => m.modelRef !== legacy.modelRef)))
+  assert.ok(spec('openai:gpt-4o-realtime-preview'))
+})

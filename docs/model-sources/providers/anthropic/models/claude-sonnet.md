@@ -5,6 +5,10 @@
 - 精确模型 ID：`claude-sonnet`。
 - 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
 
+## 2026-12-26 批次 154 核查
+
+**共享规格**　Claude Code 的 sonnet 别名在 Anthropic API 默认映射到 5.6，受网关和组织设置影响。本仓 claude-sonnet 仅作系列匹配，不套用 5.6 限制或 4.5 退役日期。 [a-code-models-v151](../SOURCES.md#a-code-models-v151) [a-overview-v151](../SOURCES.md#a-overview-v151) [a-retirement-v151](../SOURCES.md#a-retirement-v151) [claude-retrieve-v152](../SOURCES.md#claude-retrieve-v152)
+
 ## 2026-12-26 批次 152 核查
 
 **共享规格**　官方 SDK 将 Sonnet 作为系列，窗口、输出及思考能力按具体模型返回。未取得账号级响应。保留本地家族键与对话分类，撤掉旧的 1000000 窗口、128000 输出和跨代能力继承。 [claude-line-v152](../SOURCES.md#claude-line-v152) [claude-id-v152](../SOURCES.md#claude-id-v152) [claude-info-v152](../SOURCES.md#claude-info-v152) [claude-retrieve-v152](../SOURCES.md#claude-retrieve-v152) [claude-catalog-v152](../SOURCES.md#claude-catalog-v152)
@@ -48,7 +52,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `claude-sonnet` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [claude-models](../SOURCES.md#claude-models)、[a-overview-v151](../SOURCES.md#a-overview-v151)、[a-code-models-v151](../SOURCES.md#a-code-models-v151)、[claude-line-v152](../SOURCES.md#claude-line-v152)、[claude-id-v152](../SOURCES.md#claude-id-v152)、[claude-info-v152](../SOURCES.md#claude-info-v152)、[claude-retrieve-v152](../SOURCES.md#claude-retrieve-v152)、[claude-catalog-v152](../SOURCES.md#claude-catalog-v152) | pending | `394bb99a9e0a4fa025dcc7bc5950d16709b166be0e22df3877d95f013a3cac59` |
+| `claude-sonnet` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [claude-models](../SOURCES.md#claude-models)、[a-overview-v151](../SOURCES.md#a-overview-v151)、[a-code-models-v151](../SOURCES.md#a-code-models-v151)、[claude-line-v152](../SOURCES.md#claude-line-v152)、[claude-id-v152](../SOURCES.md#claude-id-v152)、[claude-info-v152](../SOURCES.md#claude-info-v152)、[claude-retrieve-v152](../SOURCES.md#claude-retrieve-v152)、[claude-catalog-v152](../SOURCES.md#claude-catalog-v152)、[a-retirement-v151](../SOURCES.md#a-retirement-v151) | pending | `394bb99a9e0a4fa025dcc7bc5950d16709b166be0e22df3877d95f013a3cac59` |
 
 ## 下次更新核查
 

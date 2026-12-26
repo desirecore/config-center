@@ -211,6 +211,10 @@ Fable 5.2 的 1M/128K 仍是官网简写，沿本仓十进制记录为 1000000/1
 
 [官方入口](https://api.anthropic.com/v1/models) · `unreadable`。无凭据访问返回 HTTP 401。未取得账号模型清单，不用作字段证明。
 
+## 2026-12-26 批次 154 复核
+
+重读[Claude Code 版本映射](#a-code-models-v151)、[型号表](#a-overview-v151)和[退役表](#a-retirement-v151)。映射表中 Anthropic API 的 opus 和 sonnet 目前均指向各自的 5.6 版本，网关配置或组织限制可能改变解析结果。本仓 claude-opus 和 claude-sonnet 是系列匹配键，不能由此绑定具体版本或退役日期。
+
 <!-- source-metadata:start -->
 ```json
 {
