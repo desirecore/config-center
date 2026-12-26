@@ -9,6 +9,10 @@
 
 本条窗口、最大输出、effort、模态和价格仅描述 OpenRouter 官方目录本次快照；不同原厂或套餐限制分别记录。USD/token 价格按精确十进制乘以 1000000，web_search、音视频及缓存写入等不同计量项不并入 token 单价。新型号保持手动选择。
 
+## 批次 157 复核
+
+**`compute/providers/openrouter.json`** 对照精确目录和 1 个公开端点。目录未标到期。 已对照现有窗口、输出和已登记计价字段。 [or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-z-ai-glm-5-3-flashx-legal](../SOURCES.md#or-v157-z-ai-glm-5-3-flashx-legal)
+
 ## 字段级来源记录
 
 ### compute/providers/openrouter.json
@@ -57,7 +61,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `z-ai/glm-5.3-flashx-legal` | 1048576 / 131072 | USD：0.37 / 1.25 | `modelName`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`contextWindow`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`maxOutputTokens`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`capabilities`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`inputPrice`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`outputPrice`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`extra.reasoning`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`extra.cachedInputPrice`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`extra.thinkingOnly`→[openrouter-20261116](../SOURCES.md#openrouter-20261116) | [openrouter-20261116](../SOURCES.md#openrouter-20261116) | partial | `637f6df5ba1da06e2a91ae436d24b61c98a6d15cd24af4e0312714fcbc5a4fb1` |
+| `z-ai/glm-5.3-flashx-legal` | 1048576 / 131072 | USD：0.37 / 1.25 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-z-ai-glm-5-3-flashx-legal](../SOURCES.md#or-v157-z-ai-glm-5-3-flashx-legal)、`maxOutputTokens`→[or-v157-z-ai-glm-5-3-flashx-legal](../SOURCES.md#or-v157-z-ai-glm-5-3-flashx-legal)、`capabilities`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.reasoning`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.thinkingOnly`→[openrouter-20261116](../SOURCES.md#openrouter-20261116) | [openrouter-20261116](../SOURCES.md#openrouter-20261116)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-z-ai-glm-5-3-flashx-legal](../SOURCES.md#or-v157-z-ai-glm-5-3-flashx-legal) | partial | `637f6df5ba1da06e2a91ae436d24b61c98a6d15cd24af4e0312714fcbc5a4fb1` |
 
 ## 待核实项
 

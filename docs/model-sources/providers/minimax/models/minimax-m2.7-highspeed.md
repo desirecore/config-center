@@ -16,6 +16,10 @@
 - [compute/coding-plans/minimax-coding.json（历史）](../access/coding-plans--minimax-coding.md)
 - [compute/model-specs/minimax.json](../access/model-specs--minimax.md)
 
+## 批次 157 复核
+
+**`compute/model-specs/minimax.json`** 当前官网停服表记录该原厂 ID。留存旧规格，现行网页未给出历史采样硬限值。 [mm-facts-v157](../SOURCES.md#mm-facts-v157)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -110,7 +114,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-M2.7-highspeed` | 204800 / 204800 | 非计价主数据 | `id`→[minimax-models](../SOURCES.md#minimax-models)；`spec.contextWindow`→[minimax-anthropic](../SOURCES.md#minimax-anthropic)；`spec.maxOutputTokens`→[minimax-messages-api](../SOURCES.md#minimax-messages-api) | [minimax-models](../SOURCES.md#minimax-models)；[minimax-anthropic](../SOURCES.md#minimax-anthropic)；[minimax-messages-api](../SOURCES.md#minimax-messages-api) | partial | `253924de66a7f6bc67314ecf9e61a52b85adcc4d9f4949e8288b4b6ef46ca548` |
+| `MiniMax-M2.7-highspeed` | 204800 / 204800 | 非计价主数据 | `id`→[minimax-models](../SOURCES.md#minimax-models)、`spec.contextWindow`→[minimax-anthropic](../SOURCES.md#minimax-anthropic)、`spec.maxOutputTokens`→[minimax-messages-api](../SOURCES.md#minimax-messages-api) | [minimax-models](../SOURCES.md#minimax-models)、[minimax-anthropic](../SOURCES.md#minimax-anthropic)、[minimax-messages-api](../SOURCES.md#minimax-messages-api)、[mm-facts-v157](../SOURCES.md#mm-facts-v157) | partial | `253924de66a7f6bc67314ecf9e61a52b85adcc4d9f4949e8288b4b6ef46ca548` |
 
 ## 本轮补充核验
 

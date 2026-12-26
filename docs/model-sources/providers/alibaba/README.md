@@ -4,7 +4,7 @@
 
 迁移时包含 66 个单模型文件、6 个单接入面文件，核验日期与状态原样保留。2026-11-16 增补 Qwen4-Max 与独立预览规格后共 68 个单模型文件；新增字段的核验范围见独立记录。
 
-截至 2026-12-26 共 71 个单模型文件。
+截至 2026-12-26 共 72 个单模型文件。
 
 ## 接入面
 
@@ -65,6 +65,7 @@
 - [`qwen3-max-trans`](models/qwen3-max-trans.md)
 - [`qwen3-rerank`](models/qwen3-rerank.md)
 - [`qwen3-vl-flash`](models/qwen3-vl-flash.md)
+- [`qwen-vl-ocr`](models/qwen-vl-ocr.md)
 - [`qwen3-vl-plus`](models/qwen3-vl-plus.md)
 - [`qwen3.5-27b`](models/qwen3.5-27b.md)
 - [`qwen3.5-35b-a3b`](models/qwen3.5-35b-a3b.md)

@@ -62,7 +62,7 @@ Standard 每百万 token 文本、图片和视频输入 0.25 美元，音频输�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-3.1-flash-lite` | 未声明 / 65536 | 非计价主数据 | `id`→[g-31lite-v151](../SOURCES.md#g-31lite-v151)、`spec.maxOutputTokens`→[g-31lite-v151](../SOURCES.md#g-31lite-v151)、`spec.supportsReasoning`→[g-31lite-v151](../SOURCES.md#g-31lite-v151)、`spec.extra.thinkingOnly`→[g-31think-v151](../SOURCES.md#g-31think-v151) | [g-31lite-v151](../SOURCES.md#g-31lite-v151)、[g-31think-v151](../SOURCES.md#g-31think-v151) | partial | `9a5b45d66a80db3f524ee1aa4d7fba79a2d5372d36c54c704ac5b3e88e23217b` |
+| `gemini-3.1-flash-lite` | 未声明 / 65536 | 非计价主数据 | `id`→[g-31lite-v151](../SOURCES.md#g-31lite-v151)、`spec.maxOutputTokens`→[g-31lite-v151](../SOURCES.md#g-31lite-v151)、`spec.supportsReasoning`→[g-31lite-v151](../SOURCES.md#g-31lite-v151)、`spec.extra.thinkingOnly`→[g-31think-v151](../SOURCES.md#g-31think-v151) | [g-31lite-v151](../SOURCES.md#g-31lite-v151)、[g-31think-v151](../SOURCES.md#g-31think-v151)、[g-limit-gemini-3-1-flash-lite-v157](../SOURCES.md#g-limit-gemini-3-1-flash-lite-v157) | partial | `9a5b45d66a80db3f524ee1aa4d7fba79a2d5372d36c54c704ac5b3e88e23217b` |
 
 
 
@@ -122,7 +122,7 @@ Standard 每百万 token 文本、图片和视频输入 0.25 美元，音频输�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-3.1-flash-lite` | 1048576 / 65536 | USD：0.25 / 1.5 | `modelName`→[g-31lite-v151](../SOURCES.md#g-31lite-v151)、`maxOutputTokens`→[g-31lite-v151](../SOURCES.md#g-31lite-v151)、`inputPrice`→[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、`outputPrice`→[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、`extra.audioInputPrice`→[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、`extra.cachePricing`→[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、`extra.reasoning`→[g-31think-v151](../SOURCES.md#g-31think-v151)、`extra.thinkingOnly`→[g-31think-v151](../SOURCES.md#g-31think-v151) | [google-models](../SOURCES.md#google-models)、[gemini-3-1-flash-lite-limits](../SOURCES.md#gemini-3-1-flash-lite-limits)、[google-deprecations-20261226](../SOURCES.md#google-deprecations-20261226)、[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、[g-31lite-v151](../SOURCES.md#g-31lite-v151)、[g-31think-v151](../SOURCES.md#g-31think-v151)、[g-deprecations-v151](../SOURCES.md#g-deprecations-v151) | partial | `f37d3741dc1cf38955e69f7a4e787d8dad228407675ad1a3526ff552c963aaf0` |
+| `gemini-3.1-flash-lite` | 1048576 / 65536 | USD：0.25 / 1.5 | `modelName`→[g-31lite-v151](../SOURCES.md#g-31lite-v151)、`maxOutputTokens`→[g-31lite-v151](../SOURCES.md#g-31lite-v151)、`inputPrice`→[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、`outputPrice`→[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、`extra.audioInputPrice`→[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、`extra.cachePricing`→[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、`extra.reasoning`→[g-31think-v151](../SOURCES.md#g-31think-v151)、`extra.thinkingOnly`→[g-31think-v151](../SOURCES.md#g-31think-v151)、`contextWindow`→[g-limit-gemini-3-1-flash-lite-v157](../SOURCES.md#g-limit-gemini-3-1-flash-lite-v157)、`extra.cachePricing.inputCacheRead`→[g-price-v157](../SOURCES.md#g-price-v157)、`extra.cachePricing.storagePerMillionTokensPerHour`→[g-price-v157](../SOURCES.md#g-price-v157)、`extra.cachePricing.audioInputCacheRead`→[g-price-v157](../SOURCES.md#g-price-v157) | [google-models](../SOURCES.md#google-models)、[gemini-3-1-flash-lite-limits](../SOURCES.md#gemini-3-1-flash-lite-limits)、[google-deprecations-20261226](../SOURCES.md#google-deprecations-20261226)、[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、[g-31lite-v151](../SOURCES.md#g-31lite-v151)、[g-31think-v151](../SOURCES.md#g-31think-v151)、[g-deprecations-v151](../SOURCES.md#g-deprecations-v151)、[g-limit-gemini-3-1-flash-lite-v157](../SOURCES.md#g-limit-gemini-3-1-flash-lite-v157)、[g-price-v157](../SOURCES.md#g-price-v157) | partial | `f37d3741dc1cf38955e69f7a4e787d8dad228407675ad1a3526ff552c963aaf0` |
 
 ## 早期输出上限核查
 
@@ -135,6 +135,11 @@ Standard 每百万 token 文本、图片和视频输入 0.25 美元，音频输�
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 157 复核
+
+- `compute/providers/google.json`。型号表输入上限 1048576、输出上限 65536，现有窗口字段按输入预算使用。Standard 文本输入、输出、缓存读为 0.25 / 1.5 / 0.025 美元/百万 token，缓存存储按百万 token 小时为 1 美元。音频与阶梯另计。 [g-limit-gemini-3-1-flash-lite-v157](../SOURCES.md#g-limit-gemini-3-1-flash-lite-v157) · [g-price-v157](../SOURCES.md#g-price-v157) · [g-31lite-v151](../SOURCES.md#g-31lite-v151)
+- `compute/model-specs/google.json`。型号表输入上限 1048576、输出上限 65536，现有窗口字段按输入预算使用。 [g-limit-gemini-3-1-flash-lite-v157](../SOURCES.md#g-limit-gemini-3-1-flash-lite-v157) · [g-31lite-v151](../SOURCES.md#g-31lite-v151)
 
 <!-- source-metadata:start -->
 ```json

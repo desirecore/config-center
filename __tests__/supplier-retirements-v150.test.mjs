@@ -109,7 +109,11 @@ test('Gemini 3.6 Flash 使用独立精确规格，直连价格与兼容转发分
   assert.deepEqual(row.extra.reasoning, { supportedEfforts: ['minimal', 'low', 'medium', 'high'], defaultEffort: 'medium' })
   for (const [alias, target] of [['gemini-3.5-flash', id], ['gemini-3.7-flash', 'gemini-3.8-flash']]) {
     assert.equal(spec(`google:${alias}`).metadata.recordedFacts.googleApiRedirect.target, target)
-    assert.match(model('google', alias).extra.pricingNotes, /历史快照/)
+    const legacy = model('google', alias)
+    assert.match(legacy.extra.pricingNotes, /历史快照/)
+    assert.equal(legacy.inputPrice, undefined)
+    assert.equal(legacy.outputPrice, undefined)
+    assert.equal(legacy.extra.cachePricing, undefined)
     const direct = model('google', target)
     assert.deepEqual([direct.inputPrice, direct.outputPrice, direct.extra.cachePricing.inputCacheRead], [0.75, 3.75, 0.075])
     assert.match(direct.extra.pricingNotes, /2027-01-01/)

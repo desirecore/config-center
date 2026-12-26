@@ -27,7 +27,6 @@
           "chat",
           "reasoning"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
         "extra": {
           "supportsThinking": true,
@@ -181,7 +180,6 @@
           "reasoning",
           "vision"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
         "extra": {
           "supportsThinking": true,
@@ -207,7 +205,6 @@
     },
     {
       "displayName": "DeepSeek V4 Flash",
-      "family": "deepseek-v4-flash",
       "match": {
         "exact": [
           "deepseek-v4-flash"
@@ -239,7 +236,7 @@
       "routing": {
         "tier": "lightweight",
         "routingPriority": 35,
-        "eligibleForAgent": true,
+        "eligibleForAgent": false,
         "defaultReference": false,
         "reasoning": {
           "supportedModes": [
@@ -301,7 +298,6 @@
     },
     {
       "displayName": "DeepSeek V4 Flash Vision Exp",
-      "family": "deepseek-v4-flash-vision-exp",
       "match": {
         "exact": [
           "deepseek-v4-flash-vision-exp"

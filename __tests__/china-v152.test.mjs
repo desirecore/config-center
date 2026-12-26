@@ -34,10 +34,9 @@ test('百炼旧 Coding Plan 以同端点目录为准，保留其他渠道同名�
   const token = data('coding-plans/dashscope-token-plan')
   assert.ok(token.tombstones.includes('glm-4.7'))
   assert.ok(!token.models.some(m => m.modelName === 'glm-4.7'))
-  for (const file of ['coding-plans/zhipu-coding', 'providers/zhipu']) {
-    assert.ok(data(file).models.some(m => m.modelName === 'glm-4.7'), file)
-    assert.equal(effective(file, 'glm-4.7').eligibleForCall, true)
-  }
+  assert.ok(data('providers/zhipu').models.some(m => m.modelName === 'glm-4.7'))
+  assert.equal(effective('providers/zhipu', 'glm-4.7').eligibleForCall, true)
+  assert.ok(data('coding-plans/zhipu-coding').tombstones.includes('glm-4.7'))
 })
 
 test('千帆套餐只保留控制台动态路由，九个固定型号从新旧投影同时撤下', () => {

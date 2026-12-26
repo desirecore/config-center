@@ -13,6 +13,10 @@
 
 OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。本次只复核标识和费用，既有窗口与能力按各自证据保留。
 
+## 批次 157 复核
+
+**`compute/providers/openrouter.json`** 对照精确目录和 2 个公开端点。目录未标到期。 已对照现有窗口、输出和已登记计价字段。 [or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-qwen-qwen4-max](../SOURCES.md#or-v157-qwen-qwen4-max)
+
 ## 字段级来源记录
 
 ### compute/providers/openrouter.json
@@ -61,7 +65,7 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen/qwen4-max` | 1000000 / 131072 | USD：1.425 / 4.275 | `modelName`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`contextWindow`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`maxOutputTokens`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`capabilities`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`inputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`outputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.reasoning`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`extra.cachedInputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226) | [openrouter-20261116](../SOURCES.md#openrouter-20261116)、[or-models-20261226](../SOURCES.md#or-models-20261226) | partial | `738b52c6cf2131abd257dee9eb341f2f9b7fcb21629f110dcefe6df9339f6220` |
+| `qwen/qwen4-max` | 1000000 / 131072 | USD：1.425 / 4.275 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-qwen-qwen4-max](../SOURCES.md#or-v157-qwen-qwen4-max)、`maxOutputTokens`→[or-v157-qwen-qwen4-max](../SOURCES.md#or-v157-qwen-qwen4-max)、`capabilities`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.reasoning`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157) | [openrouter-20261116](../SOURCES.md#openrouter-20261116)、[or-models-20261226](../SOURCES.md#or-models-20261226)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-qwen-qwen4-max](../SOURCES.md#or-v157-qwen-qwen4-max) | partial | `738b52c6cf2131abd257dee9eb341f2f9b7fcb21629f110dcefe6df9339f6220` |
 
 ## 待核实项
 

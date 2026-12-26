@@ -20,6 +20,12 @@
 
 **接入**　本入口仅核对媒体规格。保留未适配标记与既有独立计费边界，不因新版接口存在而启用旧版调用。 [kling3-v152](../SOURCES.md#kling3-v152) [kling-map-v152](../SOURCES.md#kling-map-v152)
 
+## 批次 157 复核
+
+**`compute/providers/kling.json`** 核对国际站版本、时长、分辨率和按秒计量。现有中国区凭据、按次人民币费用和可用权限需另验，保留适配门控。 [kl-video-v157](../SOURCES.md#kl-video-v157)、[kl-index-v157](../SOURCES.md#kl-index-v157)、[kl-price-v157](../SOURCES.md#kl-price-v157)、[kl-updates-v157](../SOURCES.md#kl-updates-v157)
+
+**`compute/model-specs/kling.json`** 核对国际站版本、时长、分辨率和按秒计量。现有中国区凭据、按次人民币费用和可用权限需另验，保留适配门控。 [kl-video-v157](../SOURCES.md#kl-video-v157)、[kl-index-v157](../SOURCES.md#kl-index-v157)、[kl-price-v157](../SOURCES.md#kl-price-v157)、[kl-updates-v157](../SOURCES.md#kl-updates-v157)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -56,7 +62,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kling-v2-master` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[kling3-v151](../SOURCES.md#kling3-v151)、`extra.maxVideoDuration`→[kling3-v151](../SOURCES.md#kling3-v151) | [kling3-v151](../SOURCES.md#kling3-v151)、[kling-history-v151](../SOURCES.md#kling-history-v151)、[kling](../SOURCES.md#kling)、[kling3-v152](../SOURCES.md#kling3-v152)、[kling-map-v152](../SOURCES.md#kling-map-v152) | partial | `28ce4855edec3dad767aa90a0d60f109cec3ef60ea02773d3a2987e162e40c5f` |
+| `kling-v2-master` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[kling3-v151](../SOURCES.md#kling3-v151)、`extra.maxVideoDuration`→[kl-index-v157](../SOURCES.md#kl-index-v157) | [kling3-v151](../SOURCES.md#kling3-v151)、[kling-history-v151](../SOURCES.md#kling-history-v151)、[kling](../SOURCES.md#kling)、[kling3-v152](../SOURCES.md#kling3-v152)、[kling-map-v152](../SOURCES.md#kling-map-v152)、[kl-video-v157](../SOURCES.md#kl-video-v157)、[kl-index-v157](../SOURCES.md#kl-index-v157)、[kl-price-v157](../SOURCES.md#kl-price-v157)、[kl-updates-v157](../SOURCES.md#kl-updates-v157) | partial | `28ce4855edec3dad767aa90a0d60f109cec3ef60ea02773d3a2987e162e40c5f` |
 
 ### compute/model-specs/kling.json
 
@@ -92,7 +98,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kling-v2-master` | 未声明 / 未声明 | 非计价主数据 | `id`→[kling3-v152](../SOURCES.md#kling3-v152)、`spec.extra.maxVideoDuration`→[kling3-v152](../SOURCES.md#kling3-v152) | [kling3-v151](../SOURCES.md#kling3-v151)、[kling-history-v151](../SOURCES.md#kling-history-v151)、[kling](../SOURCES.md#kling)、[kling3-v152](../SOURCES.md#kling3-v152)、[kling-history-v152](../SOURCES.md#kling-history-v152) | partial | `0114a81a649525141b3cb5da848ed5acec54a325e2ab50add7df32e0f0922995` |
+| `kling-v2-master` | 未声明 / 未声明 | 非计价主数据 | `id`→[kling3-v152](../SOURCES.md#kling3-v152)、`spec.extra.maxVideoDuration`→[kl-index-v157](../SOURCES.md#kl-index-v157) | [kling3-v151](../SOURCES.md#kling3-v151)、[kling-history-v151](../SOURCES.md#kling-history-v151)、[kling](../SOURCES.md#kling)、[kling3-v152](../SOURCES.md#kling3-v152)、[kling-history-v152](../SOURCES.md#kling-history-v152)、[kl-video-v157](../SOURCES.md#kl-video-v157)、[kl-index-v157](../SOURCES.md#kl-index-v157)、[kl-price-v157](../SOURCES.md#kl-price-v157)、[kl-updates-v157](../SOURCES.md#kl-updates-v157) | partial | `0114a81a649525141b3cb5da848ed5acec54a325e2ab50add7df32e0f0922995` |
 
 ## 下次更新核查
 

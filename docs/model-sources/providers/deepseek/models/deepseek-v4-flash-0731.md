@@ -13,6 +13,10 @@
 
 **共享规格**　0731 版本按 1M 家族窗口保留 1000000 的保守预算。官方权重最大位置数为 1048576。更新日志核实此版本支持思考，不推定百炼套餐的单次输出上限。 [ds-0731-v151](../SOURCES.md#ds-0731-v151) [ds-events-v151](../SOURCES.md#ds-events-v151) [ds-aug-v151](../SOURCES.md#ds-aug-v151)
 
+## 批次 157 复核
+
+**`compute/model-specs/deepseek.json`** 精确权重的最大位置数为 1048576。托管套餐另行规定窗口，不将离线上限作为套餐保证。 [ds-weights-0731-v157](../SOURCES.md#ds-weights-0731-v157)、[ds-pricing-v157](../SOURCES.md#ds-pricing-v157)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -57,7 +61,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-v4-flash-0731` | 1000000 / 384000 | 非计价主数据 | `spec.supportsReasoning`→[ds-aug-v151](../SOURCES.md#ds-aug-v151) | [deepseek-pricing](../SOURCES.md#deepseek-pricing)、[ds-0731-v151](../SOURCES.md#ds-0731-v151)、[ds-events-v151](../SOURCES.md#ds-events-v151)、[ds-aug-v151](../SOURCES.md#ds-aug-v151) | partial | `78655b7df315439489b83557a8add0821837471cfab1177f24765323dd87f26e` |
+| `deepseek-v4-flash-0731` | 1000000 / 384000 | 非计价主数据 | `spec.supportsReasoning`→[ds-aug-v151](../SOURCES.md#ds-aug-v151) | [deepseek-pricing](../SOURCES.md#deepseek-pricing)、[ds-0731-v151](../SOURCES.md#ds-0731-v151)、[ds-events-v151](../SOURCES.md#ds-events-v151)、[ds-aug-v151](../SOURCES.md#ds-aug-v151)、[ds-weights-0731-v157](../SOURCES.md#ds-weights-0731-v157)、[ds-pricing-v157](../SOURCES.md#ds-pricing-v157) | partial | `78655b7df315439489b83557a8add0821837471cfab1177f24765323dd87f26e` |
 
 ## 下次更新核查
 

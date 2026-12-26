@@ -83,7 +83,7 @@ Google 自 2026-12-01 将此 API ID 的请求转发至 `gemini-3.5-flash-lite`�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-2.5-flash` | 1048576 / 65536 | 非计价主数据 | `id`→[google-models](../SOURCES.md#google-models)；`spec.maxOutputTokens`→[gemini-2-5-flash-limits](../SOURCES.md#gemini-2-5-flash-limits) |[google-models](../SOURCES.md#google-models)；[gemini-2-5-flash-limits](../SOURCES.md#gemini-2-5-flash-limits) | partial | `a1284981557da3f541a483a6f9e043878a70206720163aaa03e2e3e5e43ac5f0` |
+| `gemini-2.5-flash` | 1048576 / 65536 | 非计价主数据 | `id`→[google-models](../SOURCES.md#google-models)、`spec.maxOutputTokens`→[gemini-2-5-flash-limits](../SOURCES.md#gemini-2-5-flash-limits)、`spec.contextWindow`→[gemini-2-5-flash-limits](../SOURCES.md#gemini-2-5-flash-limits) | [google-models](../SOURCES.md#google-models)、[gemini-2-5-flash-limits](../SOURCES.md#gemini-2-5-flash-limits) | partial | `a1284981557da3f541a483a6f9e043878a70206720163aaa03e2e3e5e43ac5f0` |
 
 ## 本轮补充核验
 
@@ -100,6 +100,10 @@ Google 自 2026-12-01 将此 API ID 的请求转发至 `gemini-3.5-flash-lite`�
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 157 复核
+
+- `compute/model-specs/google.json`。型号表输入上限 1048576、输出上限 65536，现有窗口字段按输入预算使用。 [gemini-2-5-flash-limits](../SOURCES.md#gemini-2-5-flash-limits)
 
 <!-- source-metadata:start -->
 ```json

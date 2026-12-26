@@ -10,14 +10,18 @@ const model = id => api.models.find(row => row.modelName === id)
 const catalog = data('catalog/v2/catalog.json')
 const spec = id => catalog.specs.find(row => row.modelRef === `qwen:${id}`)
 
-test('百炼按量调价区分阶梯、文本排序与翻译，不改变默认映射', () => {
+test('百炼默认 OCR 使用北京专用型号，按量费率与其他用途分开', () => {
   const routes = data('compute/service-map.json')
   for (const [purpose, id] of Object.entries({
-    ocr: 'qwen3-vl-plus', rerank: 'qwen3-rerank', voice_clone: 'cosyvoice-clone', translation: 'qwen-mt-plus',
+    ocr: 'qwen-vl-ocr', rerank: 'qwen3-rerank', voice_clone: 'cosyvoice-clone', translation: 'qwen-mt-plus',
   })) {
     assert.deepEqual(routes[purpose], { modelName: id, providerId: api.id })
     assert.ok(model(id))
   }
+  const ocr = model('qwen-vl-ocr')
+  assert.deepEqual([ocr.contextWindow, ocr.maxOutputTokens, ocr.inputPrice, ocr.outputPrice], [38192, 4096, 0.3, 0.5])
+  assert.deepEqual([spec(ocr.modelName).facts.maxInputTokens, spec(ocr.modelName).facts.maxOutputTokens], [30000, 8192])
+  assert.ok(ocr.capabilities.includes('ocr'))
   const vl = model('qwen3-vl-plus')
   assert.deepEqual([vl.contextWindow, vl.maxOutputTokens, vl.inputPrice, vl.outputPrice], [262144, 32768, 1, 10])
   assert.deepEqual(vl.extra.pricingTiers.map(t => [t.maxInputTokens, t.inputPrice, t.outputPrice, t.thinkingOutputPrice]), [

@@ -8,6 +8,10 @@
 
 Internal 返回思考摘要和加密签名，多轮请求须原样回传 signature。当前未核实客户端能否保留该签名，仅登记规格，不创建预置接入。
 
+## 批次 157 复核
+
+**`compute/model-specs/minimax.json`** 对照国内矩阵的兼容协议、原厂上限、思考与固定采样。按量价格与模型规格分别核对。 [mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)
+
 ## 字段级来源记录
 
 ### compute/model-specs/minimax.json
@@ -47,7 +51,7 @@ Internal 返回思考摘要和加密签名，多轮请求须原样回传 signatu
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-Internal-Model` | 1000000 / 262144 | 非计价主数据 | `id`→[minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、`spec.contextWindow`→[minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、`spec.supportsReasoning`→[minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、`spec.maxOutputTokens`→[minimax-table-20261226](../SOURCES.md#minimax-table-20261226)、`spec.extra.thinkingOnly`→[minimax-table-20261226](../SOURCES.md#minimax-table-20261226) | [minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、[minimax-table-20261226](../SOURCES.md#minimax-table-20261226) | partial | `c452d9e84a1ba32191d3915ec92b6ff6bff6b908285ffd8cb8ad8bd074a56172` |
+| `MiniMax-Internal-Model` | 1000000 / 262144 | 非计价主数据 | `id`→[minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、`spec.contextWindow`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`spec.supportsReasoning`→[minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、`spec.maxOutputTokens`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`spec.extra.thinkingOnly`→[minimax-table-20261226](../SOURCES.md#minimax-table-20261226) | [minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、[minimax-table-20261226](../SOURCES.md#minimax-table-20261226)、[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157) | partial | `c452d9e84a1ba32191d3915ec92b6ff6bff6b908285ffd8cb8ad8bd074a56172` |
 
 <!-- source-metadata:start -->
 ```json

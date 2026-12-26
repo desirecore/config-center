@@ -128,7 +128,7 @@ Ultra是上层subagents编排，Ultrafast是速度层级；二者都不作为新
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6.2-sol` | 1050000 / 128000 | USD：2 / 10 | `modelName`→[openai-sol62-20261118](../SOURCES.md#openai-sol62-20261118)、`contextWindow`→[openai-sol62-20261118](../SOURCES.md#openai-sol62-20261118)、`maxOutputTokens`→[openai-sol62-20261118](../SOURCES.md#openai-sol62-20261118)、`capabilities`→[openai-sol62-20261118](../SOURCES.md#openai-sol62-20261118)、`inputPrice`→[openai-pricing62-20261118](../SOURCES.md#openai-pricing62-20261118)、`outputPrice`→[openai-pricing62-20261118](../SOURCES.md#openai-pricing62-20261118)、`extra.cachedInputPrice`→[openai-pricing62-20261118](../SOURCES.md#openai-pricing62-20261118)、`extra.responsesOnly`→[openai-latest62-20261118](../SOURCES.md#openai-latest62-20261118)、`extra.apiFormatOverride`→[openai-latest62-20261118](../SOURCES.md#openai-latest62-20261118)、`extra.thinkingOnly`→[openai-sol62-20261118](../SOURCES.md#openai-sol62-20261118)、`extra.samplingParametersDeprecated`→[openai-latest62-20261118](../SOURCES.md#openai-latest62-20261118) | [openai-sol62-20261118](../SOURCES.md#openai-sol62-20261118)、[openai-pricing62-20261118](../SOURCES.md#openai-pricing62-20261118)、[openai-latest62-20261118](../SOURCES.md#openai-latest62-20261118) | partial | `fd9b6e47b75d1dbb2e58423b10bfb50e47bf6d57f3aee3bec1b826c783f23334` |
+| `gpt-6.2-sol` | 1050000 / 128000 | USD：2 / 10 | `modelName`→[openai-sol62-20261118](../SOURCES.md#openai-sol62-20261118)、`contextWindow`→[openai-sol62-20261118](../SOURCES.md#openai-sol62-20261118)、`maxOutputTokens`→[openai-sol62-20261118](../SOURCES.md#openai-sol62-20261118)、`capabilities`→[openai-sol62-20261118](../SOURCES.md#openai-sol62-20261118)、`inputPrice`→[openai-pricing62-20261118](../SOURCES.md#openai-pricing62-20261118)、`outputPrice`→[openai-pricing62-20261118](../SOURCES.md#openai-pricing62-20261118)、`extra.cachedInputPrice`→[openai-pricing62-20261118](../SOURCES.md#openai-pricing62-20261118)、`extra.responsesOnly`→[openai-latest62-20261118](../SOURCES.md#openai-latest62-20261118)、`extra.apiFormatOverride`→[openai-latest62-20261118](../SOURCES.md#openai-latest62-20261118)、`extra.thinkingOnly`→[openai-sol62-20261118](../SOURCES.md#openai-sol62-20261118)、`extra.samplingParametersDeprecated`→[openai-latest62-20261118](../SOURCES.md#openai-latest62-20261118) | [openai-sol62-20261118](../SOURCES.md#openai-sol62-20261118)、[openai-pricing62-20261118](../SOURCES.md#openai-pricing62-20261118)、[openai-latest62-20261118](../SOURCES.md#openai-latest62-20261118)、[o-price-v157](../SOURCES.md#o-price-v157) | partial | `fd9b6e47b75d1dbb2e58423b10bfb50e47bf6d57f3aee3bec1b826c783f23334` |
 
 ### compute/providers/openai-codex.json
 
@@ -173,11 +173,17 @@ Ultra是上层subagents编排，Ultrafast是速度层级；二者都不作为新
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6.2-sol` | 500000 / 128000 | USD：未声明 / 未声明 | `modelName`→[openai-work-models-20261118](../SOURCES.md#openai-work-models-20261118)、`contextWindow`→[openai-work-models-20261118](../SOURCES.md#openai-work-models-20261118) | [openai-work-models-20261118](../SOURCES.md#openai-work-models-20261118) | partial | `731d395178dd38a1b31eae651fb5a53b5d518dc09933e1796303871b98bdf080` |
+| `gpt-6.2-sol` | 500000 / 128000 | USD：未声明 / 未声明 | `modelName`→[openai-work-models-20261118](../SOURCES.md#openai-work-models-20261118)、`contextWindow`→[openai-work-models-20261118](../SOURCES.md#openai-work-models-20261118)、`extra.reasoning.supportedEfforts`→[o-git-v151](../SOURCES.md#o-git-v151) | [openai-work-models-20261118](../SOURCES.md#openai-work-models-20261118)、[o-git-v151](../SOURCES.md#o-git-v151) | partial | `731d395178dd38a1b31eae651fb5a53b5d518dc09933e1796303871b98bdf080` |
 
 ## 待核实项
 
 未列出字段仍为未核实；目录、编译和 Schema 校验不能替代账号调用。不同接入面的价格、限制与协议分别核对；未加入默认自动路由。
+
+## 2026-12-26 批次 157 复核
+
+- `compute/providers/openai.json`。原厂同名 Standard 文本短档按百万 token 核对，长上下文、持久缓存、批处理和加速档单独计量。 [o-price-v157](../SOURCES.md#o-price-v157) · [openai-sol62-20261118](../SOURCES.md#openai-sol62-20261118)
+- `compute/providers/openai-codex.json`。固定提交 Codex 表列默认窗口 500000、可选大窗口 872000、默认档 low。当前只登记客户端可表达的档位。表未列固定输出，现有输出为兼容预算。 [o-git-v151](../SOURCES.md#o-git-v151) · [openai-work-models-20261118](../SOURCES.md#openai-work-models-20261118)
+- `compute/model-specs/openai.json`。官方型号页可复核身份或生命周期条目。该页面未用来补写剩余数值条件。 [openai-models-20261118](../SOURCES.md#openai-models-20261118)
 
 <!-- source-metadata:start -->
 ```json

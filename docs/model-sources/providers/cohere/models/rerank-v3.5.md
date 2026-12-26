@@ -38,7 +38,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `rerank-v3.5` | 4096 / 未声明 | 非计价主数据 | `id`→[cohere-models](../SOURCES.md#cohere-models)；`spec.contextWindow`→[cohere-rerank](../SOURCES.md#cohere-rerank) |[cohere-models](../SOURCES.md#cohere-models)；[cohere-rerank](../SOURCES.md#cohere-rerank) | partial | `dfb7f20fb7d49a6a6188859b78c4d5f6b58a405cb06cf8fac18d02d9a4a057d4` |
+| `rerank-v3.5` | 4096 / 未声明 | 非计价主数据 | `id`→[cohere-models](../SOURCES.md#cohere-models)、`spec.contextWindow`→[cohere-rerank](../SOURCES.md#cohere-rerank) | [cohere-models](../SOURCES.md#cohere-models)、[cohere-rerank](../SOURCES.md#cohere-rerank) | partial | `dfb7f20fb7d49a6a6188859b78c4d5f6b58a405cb06cf8fac18d02d9a4a057d4` |
 
 ## 本轮补充核验
 

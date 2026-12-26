@@ -13,6 +13,10 @@
 
 OpenRouter Models API 的 prompt/completion=-1 为动态路由占位值，实际价格取决于选中的模型，不代表免费。 目录的 top_provider 输出上限更新为 65536，实际可用额度依赖路由。
 
+## 批次 157 复核
+
+**`compute/providers/openrouter.json`** 精确目录项为动态路由。负价格为占位，窗口及输出由所选路由约束。目录未标到期。 删除动态路由的固定采样默认值。 [or-catalog-v157](../SOURCES.md#or-catalog-v157)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -36,11 +40,10 @@ OpenRouter Models API 的 prompt/completion=-1 为动态路由占位值，实际
     "auto_routing",
     "tool_use"
   ],
-  "defaultTemperature": 1,
-  "defaultTopP": 1,
   "extra": {
     "pricingNotes": "OpenRouter Models API 的 prompt/completion=-1 为动态路由占位值，实际价格取决于选中的模型，不代表免费。"
-  }
+  },
+  "modelName": "openrouter/auto"
 }
 ```
 <!-- source-details:end -->
@@ -49,7 +52,7 @@ OpenRouter Models API 的 prompt/completion=-1 为动态路由占位值，实际
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `openrouter/auto` | 2000000 / 65536 | USD：未声明 / 未声明 | `contextWindow`→[openrouter-api](../SOURCES.md#openrouter-api)、`modelName`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`maxOutputTokens`→[or-models-20261226](../SOURCES.md#or-models-20261226) | [openrouter-api](../SOURCES.md#openrouter-api)、[openrouter-models-tools](../SOURCES.md#openrouter-models-tools)、[or-models-20261226](../SOURCES.md#or-models-20261226) | partial | `a4636694a5271b005df0da6dfcbba548631277c0cf75497660753ccb671bec37` |
+| `openrouter/auto` | 2000000 / 65536 | USD：未声明 / 未声明 | `contextWindow`→[openrouter-api](../SOURCES.md#openrouter-api)、`modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`maxOutputTokens`→[or-models-20261226](../SOURCES.md#or-models-20261226) | [openrouter-api](../SOURCES.md#openrouter-api)、[openrouter-models-tools](../SOURCES.md#openrouter-models-tools)、[or-models-20261226](../SOURCES.md#or-models-20261226)、[or-catalog-v157](../SOURCES.md#or-catalog-v157) | partial | `c1fc2c16db79e9a9505524c299a35be73c5e3e51a6ebfc8ded1d5d4b5a8b623a` |
 
 - 2026-10-05 工具调用核对：`capabilities` 增加 `tool_use`。OpenRouter 官方模型目录 API 中 openrouter/auto 的 supported_parameters 含 tools、tool_choice。实际能力取决于被路由到的后端模型。依据：[openrouter-models-tools](../SOURCES.md#openrouter-models-tools)。本次只核对工具调用一项，其余标签仍是本仓产品标签，核验状态不变。
 

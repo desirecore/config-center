@@ -61,7 +61,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5.2` | 400000 / 128000 | USD：1.75 / 14 | `modelName`→[openai-gpt-5-2-v150](../SOURCES.md#openai-gpt-5-2-v150)、`contextWindow`→[openai-gpt-5-2-v150](../SOURCES.md#openai-gpt-5-2-v150)、`maxOutputTokens`→[openai-gpt-5-2-v150](../SOURCES.md#openai-gpt-5-2-v150)、`inputPrice`→[openai-gpt-5-2-v150](../SOURCES.md#openai-gpt-5-2-v150)、`outputPrice`→[openai-gpt-5-2-v150](../SOURCES.md#openai-gpt-5-2-v150)、`extra.cachedInputPrice`→[openai-gpt-5-2-v150](../SOURCES.md#openai-gpt-5-2-v150)、`extra.reasoning`→[openai-gpt-5-2-v150](../SOURCES.md#openai-gpt-5-2-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-5-2-v150](../SOURCES.md#openai-gpt-5-2-v150) | partial | `35b10db6402d2f7dec0e2036a99cc4f758193115f4e125877b8e24362a96336a` |
+| `gpt-5.2` | 400000 / 128000 | USD：1.75 / 14 | `modelName`→[openai-gpt-5-2-v150](../SOURCES.md#openai-gpt-5-2-v150)、`contextWindow`→[openai-gpt-5-2-v150](../SOURCES.md#openai-gpt-5-2-v150)、`maxOutputTokens`→[openai-gpt-5-2-v150](../SOURCES.md#openai-gpt-5-2-v150)、`inputPrice`→[openai-gpt-5-2-v150](../SOURCES.md#openai-gpt-5-2-v150)、`outputPrice`→[openai-gpt-5-2-v150](../SOURCES.md#openai-gpt-5-2-v150)、`extra.cachedInputPrice`→[openai-gpt-5-2-v150](../SOURCES.md#openai-gpt-5-2-v150)、`extra.reasoning`→[openai-gpt-5-2-v150](../SOURCES.md#openai-gpt-5-2-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-5-2-v150](../SOURCES.md#openai-gpt-5-2-v150)、[o-price-v157](../SOURCES.md#o-price-v157) | partial | `35b10db6402d2f7dec0e2036a99cc4f758193115f4e125877b8e24362a96336a` |
 
 ### compute/model-specs/openai.json
 

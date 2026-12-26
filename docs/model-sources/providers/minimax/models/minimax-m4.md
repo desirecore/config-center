@@ -14,6 +14,14 @@
 
 **套餐**　订阅指南明确 MiniMax-M4 必须开启思考。工具接入示例中 512K 是客户端配置，现有 1000000 窗口与 131072 输出仍是本仓预算，不作为套餐专属上限。 [mm-tools-v151](../SOURCES.md#mm-tools-v151) [mm-sub-v151](../SOURCES.md#mm-sub-v151) [mm-legacy-v151](../SOURCES.md#mm-legacy-v151)
 
+## 批次 157 复核
+
+**`compute/model-specs/minimax.json`** 对照国内矩阵的兼容协议、原厂上限、思考与固定采样。按量价格与模型规格分别核对。 [mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)
+
+**`compute/providers/minimax.json`** 对照国内矩阵的兼容协议、原厂上限、思考与固定采样。按量价格与模型规格分别核对。 [mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-pricing-v157](../SOURCES.md#mm-pricing-v157)
+
+**`compute/coding-plans/minimax-coding.json`** 对照国内矩阵的兼容协议、原厂上限、思考与固定采样。套餐范围按订阅确认，输出可采用独立本地预算。 [mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-plan-v157](../SOURCES.md#mm-plan-v157)
+
 ## 字段级来源记录
 
 ### compute/model-specs/minimax.json
@@ -70,7 +78,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-M4` | 1000000 / 262144 | 非计价主数据 | `id`→[minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、`spec.contextWindow`→[minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、`spec.maxOutputTokens`→[minimax-m4-messages-20261212](../SOURCES.md#minimax-m4-messages-20261212)、`spec.capabilities`→[minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、`spec.supportsReasoning`→[minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212) | [minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、[minimax-m4-messages-20261212](../SOURCES.md#minimax-m4-messages-20261212) | partial | `ec89657e42f0d4d080abde5a54d04e81830215937016f7eef61f1e0fb4689f20` |
+| `MiniMax-M4` | 1000000 / 262144 | 非计价主数据 | `id`→[minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、`spec.contextWindow`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`spec.maxOutputTokens`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`spec.capabilities`→[minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、`spec.supportsReasoning`→[minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212) | [minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、[minimax-m4-messages-20261212](../SOURCES.md#minimax-m4-messages-20261212)、[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157) | partial | `ec89657e42f0d4d080abde5a54d04e81830215937016f7eef61f1e0fb4689f20` |
 
 ### compute/providers/minimax.json
 
@@ -122,7 +130,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-M4` | 1000000 / 262144 | CNY：5 / 20 | `modelName`→[minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、`contextWindow`→[minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、`capabilities`→[minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、`extra.adaptiveThinking`→[minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、`extra.thinkingOnly`→[minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、`extra.forcedToolChoiceUnsupported`→[minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、`extra.samplingParametersDeprecated`→[minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、`extra.reasoning.supportedEfforts`→[minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、`extra.reasoning.defaultEffort`→[minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、`maxOutputTokens`→[minimax-m4-messages-20261212](../SOURCES.md#minimax-m4-messages-20261212)、`inputPrice`→[minimax-m4-pricing-20261212](../SOURCES.md#minimax-m4-pricing-20261212)、`outputPrice`→[minimax-m4-pricing-20261212](../SOURCES.md#minimax-m4-pricing-20261212)、`extra.cacheReadPrice`→[minimax-m4-pricing-20261212](../SOURCES.md#minimax-m4-pricing-20261212) | [minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、[minimax-m4-messages-20261212](../SOURCES.md#minimax-m4-messages-20261212)、[minimax-m4-pricing-20261212](../SOURCES.md#minimax-m4-pricing-20261212) | partial | `3fc2ed3ce0246e5644493da38db93ec7493b8d830fbcee4711407625ded0fc2a` |
+| `MiniMax-M4` | 1000000 / 262144 | CNY：5 / 20 | `modelName`→[minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、`contextWindow`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`capabilities`→[minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、`extra.adaptiveThinking`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`extra.thinkingOnly`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`extra.forcedToolChoiceUnsupported`→[minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、`extra.samplingParametersDeprecated`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`extra.reasoning.supportedEfforts`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`extra.reasoning.defaultEffort`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`maxOutputTokens`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`inputPrice`→[mm-pricing-v157](../SOURCES.md#mm-pricing-v157)、`outputPrice`→[mm-pricing-v157](../SOURCES.md#mm-pricing-v157)、`extra.cacheReadPrice`→[mm-pricing-v157](../SOURCES.md#mm-pricing-v157) | [minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、[minimax-m4-messages-20261212](../SOURCES.md#minimax-m4-messages-20261212)、[minimax-m4-pricing-20261212](../SOURCES.md#minimax-m4-pricing-20261212)、[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-pricing-v157](../SOURCES.md#mm-pricing-v157) | partial | `3fc2ed3ce0246e5644493da38db93ec7493b8d830fbcee4711407625ded0fc2a` |
 
 ### compute/coding-plans/minimax-coding.json
 
@@ -171,7 +179,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-M4` | 1000000 / 131072 | 套餐：未声明 / 未声明 | `modelName`→[mm-tools-v151](../SOURCES.md#mm-tools-v151)、`extra.thinkingOnly`→[mm-tools-v151](../SOURCES.md#mm-tools-v151) | [minimax-m4-plan-20261212](../SOURCES.md#minimax-m4-plan-20261212)、[minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、[minimax-m4-messages-20261212](../SOURCES.md#minimax-m4-messages-20261212)、[mm-tools-v151](../SOURCES.md#mm-tools-v151)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151) | partial | `8c50d649562be18aa2aba90cc318810915f23fd7af9beb61cbe0c626e53a257e` |
+| `MiniMax-M4` | 1000000 / 131072 | 套餐：未声明 / 未声明 | `modelName`→[mm-tools-v151](../SOURCES.md#mm-tools-v151)、`extra.thinkingOnly`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`contextWindow`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`extra.adaptiveThinking`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`extra.samplingParametersDeprecated`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`extra.reasoning.supportedEfforts`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`extra.reasoning.defaultEffort`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157) | [minimax-m4-plan-20261212](../SOURCES.md#minimax-m4-plan-20261212)、[minimax-m4-sdk-20261212](../SOURCES.md#minimax-m4-sdk-20261212)、[minimax-m4-messages-20261212](../SOURCES.md#minimax-m4-messages-20261212)、[mm-tools-v151](../SOURCES.md#mm-tools-v151)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151)、[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-plan-v157](../SOURCES.md#mm-plan-v157) | partial | `8c50d649562be18aa2aba90cc318810915f23fd7af9beb61cbe0c626e53a257e` |
 
 <!-- source-metadata:start -->
 ```json

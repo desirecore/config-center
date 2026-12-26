@@ -180,7 +180,8 @@ test('unimplemented native models remain blocked and the retired Stability prese
 test('actual outgoing aliases survive canonical transport IDs and V1 projection',()=>{
  const projection=projectV1(catalog);
  const coding=catalog.accesses.find(a=>a.id==='provider-zhipu-coding-001');
- assert.equal(coding.models.find(m=>m.apiModelId==='glm-5.2').request.upstreamModelId,'glm-5.2[1m]');
+ assert.ok(!coding.models.some(m=>m.apiModelId==='glm-5.2'));
+ for (const id of ['glm-5.2','glm-5.2[1m]']) assert.ok(coding.connection.tombstones.includes(id));
  for(const access of catalog.accesses) for(const m of access.models) {
   const wire=m.request.upstreamModelId;
   if(!wire) continue;

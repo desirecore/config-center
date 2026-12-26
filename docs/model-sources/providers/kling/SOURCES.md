@@ -93,6 +93,28 @@
 
 [官方入口](https://kling.ai/document-api/api/video/2-5-turbo/image-to-video/create-image-to-video.md) · `fetched`。2.5 Turbo 图生视频按设置选择 5 或 10 秒，未给出独立的 turbo-pro 视频 ID。
 
+## 批次 157 官方参数复核
+
+### kl-video-v157
+
+[官方来源](https://kling.ai/document-api/guides/capability-map/video.md)。精确视频 ID 的输入、生成时长和分辨率组合。
+
+### kl-index-v157
+
+[官方来源](https://kling.ai/llms.txt)。官方模型索引，包括旧视频 Master 与图像 V2。
+
+### kl-price-v157
+
+[官方来源](https://kling.ai/document-api/pricing/base/video.md)。国际站视频按输出秒计费，区分生成模式。
+
+### kl-updates-v157
+
+[官方来源](https://kling.ai/document-api/updates/api.md)。可灵国际 API 更新日志，说明新端点与旧端点的兼容策略。
+
+### kl-image-v157
+
+[官方来源](https://kling.ai/document-api/guides/capability-map/image.md)。图像 ID 及模式，独立于视频模型。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -279,6 +301,56 @@
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://kling.ai/document-api/api/video/2-5-turbo/image-to-video/create-image-to-video.md",
       "contentSha256": "f5ae3b5a69091db9b47f8b92e9884c1ed2514869e409ac0d049bcdde34064a1d"
+    },
+    {
+      "id": "kl-video-v157",
+      "url": "https://kling.ai/document-api/guides/capability-map/video.md",
+      "kind": "official-doc",
+      "scope": "精确视频 ID 的输入、生成时长和分辨率组合。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://kling.ai/document-api/guides/capability-map/video.md",
+      "contentSha256": "69191134266508ed7656eb1fb15a2264fc63c5d092dd8faed44d97d2e58423dd"
+    },
+    {
+      "id": "kl-index-v157",
+      "url": "https://kling.ai/llms.txt",
+      "kind": "official-doc",
+      "scope": "官方模型索引，包括旧视频 Master 与图像 V2。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://kling.ai/llms.txt",
+      "contentSha256": "aac9ad5ccbdc221748caff66cac8ee7c7fbbfd176d0564f5d25839b36cc2abde"
+    },
+    {
+      "id": "kl-price-v157",
+      "url": "https://kling.ai/document-api/pricing/base/video.md",
+      "kind": "official-doc",
+      "scope": "国际站视频按输出秒计费，区分生成模式。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://kling.ai/document-api/pricing/base/video.md",
+      "contentSha256": "2ae6297c2cfa3f4c3ce832a497eb2b505c68abf759aa66ffeb5ce7329efae93f"
+    },
+    {
+      "id": "kl-updates-v157",
+      "url": "https://kling.ai/document-api/updates/api.md",
+      "kind": "official-doc",
+      "scope": "可灵国际 API 更新日志，说明新端点与旧端点的兼容策略。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://kling.ai/document-api/updates/api.md",
+      "contentSha256": "46551eaf9521588f310fb8535eb6d7bf3b67f62416d11aad159c3dd816dfc13c"
+    },
+    {
+      "id": "kl-image-v157",
+      "url": "https://kling.ai/document-api/guides/capability-map/image.md",
+      "kind": "official-doc",
+      "scope": "图像 ID 及模式，独立于视频模型。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://kling.ai/document-api/guides/capability-map/image.md",
+      "contentSha256": "f6edc802458275ecced75f2bb007c4521e58090b6fa340feb2149383cbff2cd4"
     }
   ]
 }

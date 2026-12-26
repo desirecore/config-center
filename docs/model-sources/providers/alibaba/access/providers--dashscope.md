@@ -40,6 +40,7 @@
 - [`qwen3.7-plus`](../models/qwen3.7-plus.md)
 - [`qwen3.6-flash`](../models/qwen3.6-flash.md)
 - [`qwen-long`](../models/qwen-long.md)
+- [`qwen-vl-ocr`](../models/qwen-vl-ocr.md)
 - [`qwen3-vl-plus`](../models/qwen3-vl-plus.md)
 - [`text-embedding-v3`](../models/text-embedding-v3.md)
 - [`text-embedding-v4`](../models/text-embedding-v4.md)

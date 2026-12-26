@@ -14,6 +14,10 @@
 - [compute/providers/dashscope.json](../access/providers--dashscope.md)
 - [compute/model-specs/qwen.json](../access/model-specs--qwen.md)
 
+## 2026-12-26 批次 157
+
+官方模型上下文 30000。API 单条查询与每篇文档各限 4000 tokens，最多 500 篇，单次总计最多 120000 tokens。按查询长度乘文档数再加各文档长度之和计算。V1 保留接入预算 120000，V2 单模型参数明确为 30000。 [官方文档](../SOURCES.md#ali-qwen3-rerank-20261226)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -56,7 +60,7 @@
 <!-- source-details: {"config":"compute/model-specs/qwen.json","id":"qwen3-rerank"} -->
 ```json
 {
-  "spec.contextWindow": 120000,
+  "spec.contextWindow": 30000,
   "spec.serviceType": [
     "rerank"
   ],
@@ -73,7 +77,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3-rerank` | 120000 / 未声明 | 非计价主数据 | `id`→[ali-qwen3-rerank-20261226](../SOURCES.md#ali-qwen3-rerank-20261226)、`spec.contextWindow`→[ali-qwen3-rerank-20261226](../SOURCES.md#ali-qwen3-rerank-20261226)、`spec.serviceType`→[ali-qwen3-rerank-20261226](../SOURCES.md#ali-qwen3-rerank-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen3-rerank-20261226](../SOURCES.md#ali-qwen3-rerank-20261226) | partial | `848783e768d341bba881241a2d3cf68b120c008705c341fc17748d6138da3296` |
+| `qwen3-rerank` | 30000 / 未声明 | 非计价主数据 | `id`→[ali-qwen3-rerank-20261226](../SOURCES.md#ali-qwen3-rerank-20261226)、`spec.contextWindow`→[ali-qwen3-rerank-20261226](../SOURCES.md#ali-qwen3-rerank-20261226)、`spec.serviceType`→[ali-qwen3-rerank-20261226](../SOURCES.md#ali-qwen3-rerank-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen3-rerank-20261226](../SOURCES.md#ali-qwen3-rerank-20261226) | partial | `aa11c3969ca12c570b56461a1cca66107f2775a2ea4975e0820b54fb85c53445` |
 
 ## 下次更新核查
 

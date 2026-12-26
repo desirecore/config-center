@@ -119,7 +119,7 @@ Terra 原厂 API 明确窗口 1050000、最大输入 922000、最大输出 12800
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6.1-terra` | 500000 / 128000 | USD：未声明 / 未声明 | `modelName`→[o-git-v151](../SOURCES.md#o-git-v151)、`contextWindow`→[o-git-v151](../SOURCES.md#o-git-v151)、`extra.reasoning.defaultEffort`→[o-git-v151](../SOURCES.md#o-git-v151) | [openai-terra61-codex](../SOURCES.md#openai-terra61-codex)、[o-git-v151](../SOURCES.md#o-git-v151)、[o-code-v151](../SOURCES.md#o-code-v151) | partial | `ea3beced0f82920447e1b81bd7f6ca4cf2e8ec24d335acc9bd4d6e0fd8e75c43` |
+| `gpt-6.1-terra` | 500000 / 128000 | USD：未声明 / 未声明 | `modelName`→[o-git-v151](../SOURCES.md#o-git-v151)、`contextWindow`→[o-git-v151](../SOURCES.md#o-git-v151)、`extra.reasoning.defaultEffort`→[o-git-v151](../SOURCES.md#o-git-v151)、`extra.reasoning.supportedEfforts`→[o-git-v151](../SOURCES.md#o-git-v151) | [openai-terra61-codex](../SOURCES.md#openai-terra61-codex)、[o-git-v151](../SOURCES.md#o-git-v151)、[o-code-v151](../SOURCES.md#o-code-v151) | partial | `ea3beced0f82920447e1b81bd7f6ca4cf2e8ec24d335acc9bd4d6e0fd8e75c43` |
 
 ### compute/providers/openai.json
 
@@ -170,12 +170,18 @@ Terra 原厂 API 明确窗口 1050000、最大输入 922000、最大输出 12800
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6.1-terra` | 1050000 / 128000 | USD：1 / 5 | `modelName`→[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)、`contextWindow`→[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)、`maxOutputTokens`→[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)、`capabilities`→[openai-terra61](../SOURCES.md#openai-terra61)、`extra.reasoning`→[openai-terra61](../SOURCES.md#openai-terra61)、`inputPrice`→[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)、`outputPrice`→[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)、`extra.responsesOnly`→[openai-terra61](../SOURCES.md#openai-terra61)、`extra.cachedInputPrice`→[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150) | [openai-terra61](../SOURCES.md#openai-terra61)、[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150) | partial | `7b854fe9ce7d522d0be1edd9fe8606fbfdfe359ba42f7a0ec80e1b5279653556` |
+| `gpt-6.1-terra` | 1050000 / 128000 | USD：1 / 5 | `modelName`→[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)、`contextWindow`→[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)、`maxOutputTokens`→[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)、`capabilities`→[openai-terra61](../SOURCES.md#openai-terra61)、`extra.reasoning`→[openai-terra61](../SOURCES.md#openai-terra61)、`inputPrice`→[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)、`outputPrice`→[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)、`extra.responsesOnly`→[openai-terra61](../SOURCES.md#openai-terra61)、`extra.cachedInputPrice`→[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150) | [openai-terra61](../SOURCES.md#openai-terra61)、[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)、[o-price-v157](../SOURCES.md#o-price-v157) | partial | `7b854fe9ce7d522d0be1edd9fe8606fbfdfe359ba42f7a0ec80e1b5279653556` |
 
 ## 待核实项
 
 - 未列入字段来源的参数维持待核实；本地 Schema、编译与 resolver 对照不能替代账号调用。
 - 原厂、订阅、聚合平台分别复核；不能从模型名称、目录存在或 HTTP 200 推导全部协议能力。
+
+## 2026-12-26 批次 157 复核
+
+- `compute/providers/openai-codex.json`。固定提交 Codex 表列默认窗口 500000、可选大窗口 872000、默认档 low。当前只登记客户端可表达的档位。表未列固定输出，现有输出为兼容预算。 [o-git-v151](../SOURCES.md#o-git-v151) · [openai-terra61-codex](../SOURCES.md#openai-terra61-codex)
+- `compute/providers/openai.json`。原厂同名 Standard 文本短档按百万 token 核对，长上下文、持久缓存、批处理和加速档单独计量。 [o-price-v157](../SOURCES.md#o-price-v157) · [openai-terra61](../SOURCES.md#openai-terra61)
+- `compute/model-specs/openai.json`。官方型号页可比对输入或窗口 1050000、输出 128000。对话、批量及付费平台合同按来源页所列字段边界处理。 [openai-terra61](../SOURCES.md#openai-terra61)
 
 <!-- source-metadata:start -->
 ```json

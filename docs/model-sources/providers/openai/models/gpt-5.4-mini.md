@@ -90,7 +90,7 @@ OpenAI 已于 2026-08-31 停止通过 ChatGPT 登录的 Codex 提供此模型。
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5.4-mini` | 400000 / 128000 | USD：0.75 / 4.5 | `modelName`→[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150)、`contextWindow`→[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150)、`maxOutputTokens`→[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150)、`inputPrice`→[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150)、`outputPrice`→[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150)、`extra.reasoning.supportedEfforts`→[gpt-5-4-mini-api](../SOURCES.md#gpt-5-4-mini-api)、`extra.cachedInputPrice`→[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150) | [gpt-5-4-mini-api](../SOURCES.md#gpt-5-4-mini-api)、[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150) | partial | `c7a1b65adcb143f3980e74c7c506c828863cad4b381f3273c8436b9c8cf79ca3` |
+| `gpt-5.4-mini` | 400000 / 128000 | USD：0.75 / 4.5 | `modelName`→[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150)、`contextWindow`→[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150)、`maxOutputTokens`→[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150)、`inputPrice`→[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150)、`outputPrice`→[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150)、`extra.reasoning.supportedEfforts`→[gpt-5-4-mini-api](../SOURCES.md#gpt-5-4-mini-api)、`extra.cachedInputPrice`→[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150)、`extra.serverSideWebSearch.searchRequestPriceUsd`→[o-price-v157](../SOURCES.md#o-price-v157) | [gpt-5-4-mini-api](../SOURCES.md#gpt-5-4-mini-api)、[openai-gpt-5-4-mini-v150](../SOURCES.md#openai-gpt-5-4-mini-v150)、[o-price-v157](../SOURCES.md#o-price-v157) | partial | `c7a1b65adcb143f3980e74c7c506c828863cad4b381f3273c8436b9c8cf79ca3` |
 
 ### compute/model-specs/openai.json
 
@@ -151,6 +151,11 @@ OpenAI 已于 2026-08-31 停止通过 ChatGPT 登录的 Codex 提供此模型。
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 157 复核
+
+- `compute/providers/openai.json`。原厂同名 Standard 文本短档按百万 token 核对，长上下文、持久缓存、批处理和加速档单独计量。Responses 版 Web Search 每千次 10 美元，搜索内容 token 另计。 [o-price-v157](../SOURCES.md#o-price-v157) · [gpt-5-4-mini-api](../SOURCES.md#gpt-5-4-mini-api)
+- `compute/model-specs/openai.json`。官方型号页可比对输入或窗口 400000、输出 128000。对话、批量及付费平台合同按来源页所列字段边界处理。 [gpt-5-4-mini-api](../SOURCES.md#gpt-5-4-mini-api)
 
 <!-- source-metadata:start -->
 ```json

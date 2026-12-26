@@ -6,6 +6,10 @@
 
 平台窗口 1048576，AI Studio Standard 单次输出上限 65536，Vertex 与部分服务档列出 943718，本仓按 65536 设置。Standard 挂牌价 USD 3/15、缓存读 0.15，Flex 与 Priority 分开计。 本页费率均为每百万 token。平台动态选路与实际账单待验。使用对应 slug 与原厂精确绑定，权限、默认参数和价格均以 OpenRouter 合同为准。
 
+## 批次 157 复核
+
+**`compute/providers/openrouter.json`** 对照精确目录和 5 个公开端点。目录未标到期。 已对照现有窗口、输出和已登记计价字段。 [or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-google-gemini-4-neon](../SOURCES.md#or-v157-google-gemini-4-neon)
+
 ## 字段级来源记录
 
 ### compute/providers/openrouter.json
@@ -47,7 +51,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `google/gemini-4-neon` | 1048576 / 65536 | USD：3 / 15 | `modelName`→[or-models-20261212](../SOURCES.md#or-models-20261212)、`inputPrice`→[or-models-20261212](../SOURCES.md#or-models-20261212)、`outputPrice`→[or-models-20261212](../SOURCES.md#or-models-20261212)、`extra.cachedInputPrice`→[or-models-20261212](../SOURCES.md#or-models-20261212)、`contextWindow`→[or-neon-endpoints-20261212](../SOURCES.md#or-neon-endpoints-20261212)、`maxOutputTokens`→[or-neon-endpoints-20261212](../SOURCES.md#or-neon-endpoints-20261212) | [or-models-20261212](../SOURCES.md#or-models-20261212)、[or-neon-endpoints-20261212](../SOURCES.md#or-neon-endpoints-20261212) | partial | `f61356ddd50f4e4a370ceafdfd7b89545cfbeb0206323f223be91c5e60279772` |
+| `google/gemini-4-neon` | 1048576 / 65536 | USD：3 / 15 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-google-gemini-4-neon](../SOURCES.md#or-v157-google-gemini-4-neon)、`maxOutputTokens`→[or-v157-google-gemini-4-neon](../SOURCES.md#or-v157-google-gemini-4-neon)、`extra.thinkingOnly`→[or-catalog-v157](../SOURCES.md#or-catalog-v157) | [or-models-20261212](../SOURCES.md#or-models-20261212)、[or-neon-endpoints-20261212](../SOURCES.md#or-neon-endpoints-20261212)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-google-gemini-4-neon](../SOURCES.md#or-v157-google-gemini-4-neon) | partial | `f61356ddd50f4e4a370ceafdfd7b89545cfbeb0206323f223be91c5e60279772` |
 
 <!-- source-metadata:start -->
 ```json

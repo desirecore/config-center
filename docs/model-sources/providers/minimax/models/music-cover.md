@@ -16,6 +16,12 @@
 
 **共享规格**　原厂参考音频要求为 6 至 360 秒，文件不超过 50 MB。音乐服务保留存量付费权限。 [mm-cover-v151](../SOURCES.md#mm-cover-v151) [mm-list-v151](../SOURCES.md#mm-list-v151)
 
+## 批次 157 复核
+
+**`compute/providers/minimax.json`** 付费音乐旧型号对新用户停开，符合条件的历史付费用户仍可用。账户权益单独确认。 [mm-cover-v157](../SOURCES.md#mm-cover-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-pricing-v157](../SOURCES.md#mm-pricing-v157)
+
+**`compute/model-specs/minimax.json`** 付费音乐旧型号对新用户停开，符合条件的历史付费用户仍可用。账户权益单独确认。 [mm-cover-v157](../SOURCES.md#mm-cover-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -55,7 +61,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `music-cover` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[mm-cover-v151](../SOURCES.md#mm-cover-v151)、`extra.maxAudioDuration`→[mm-cover-v151](../SOURCES.md#mm-cover-v151)、`extra.maxAudioSize`→[mm-cover-v151](../SOURCES.md#mm-cover-v151)、`extra.supportedFormats`→[mm-cover-v151](../SOURCES.md#mm-cover-v151) | [minimax-models](../SOURCES.md#minimax-models)、[mm-cover-v151](../SOURCES.md#mm-cover-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151) | partial | `8d8dce1753537e6b54fa2a57e27d01c631b394d9d2eac56e654ed166b7e369b4` |
+| `music-cover` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[mm-cover-v151](../SOURCES.md#mm-cover-v151)、`extra.maxAudioDuration`→[mm-cover-v151](../SOURCES.md#mm-cover-v151)、`extra.maxAudioSize`→[mm-cover-v151](../SOURCES.md#mm-cover-v151)、`extra.supportedFormats`→[mm-cover-v151](../SOURCES.md#mm-cover-v151) | [minimax-models](../SOURCES.md#minimax-models)、[mm-cover-v151](../SOURCES.md#mm-cover-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151)、[mm-cover-v157](../SOURCES.md#mm-cover-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-pricing-v157](../SOURCES.md#mm-pricing-v157) | partial | `8d8dce1753537e6b54fa2a57e27d01c631b394d9d2eac56e654ed166b7e369b4` |
 
 ### compute/model-specs/minimax.json
 
@@ -85,7 +91,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `music-cover` | 未声明 / 未声明 | 非计价主数据 | `id`→[mm-cover-v151](../SOURCES.md#mm-cover-v151)、`spec.description`→[mm-cover-v151](../SOURCES.md#mm-cover-v151) | [minimax-models](../SOURCES.md#minimax-models)、[mm-cover-v151](../SOURCES.md#mm-cover-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151) | partial | `411e62491790a5f8e463cf5e98b621a4769bcd5651e9a646d6a79bd8fcd0ff06` |
+| `music-cover` | 未声明 / 未声明 | 非计价主数据 | `id`→[mm-cover-v151](../SOURCES.md#mm-cover-v151)、`spec.description`→[mm-cover-v151](../SOURCES.md#mm-cover-v151) | [minimax-models](../SOURCES.md#minimax-models)、[mm-cover-v151](../SOURCES.md#mm-cover-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151)、[mm-cover-v157](../SOURCES.md#mm-cover-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157) | partial | `411e62491790a5f8e463cf5e98b621a4769bcd5651e9a646d6a79bd8fcd0ff06` |
 
 ## 下次更新核查
 

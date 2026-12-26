@@ -68,7 +68,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `claude-sonnet-5-5` | 1000000 / 128000 | USD：未声明 / 未声明 | `contextWindow`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.adaptiveThinking`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.forcedToolChoiceUnsupported`→[claude-sonnet55](../SOURCES.md#claude-sonnet55)、`extra.reasoning.defaultEffort`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`maxOutputTokens`→[claude-sonnet55](../SOURCES.md#claude-sonnet55)、`modelName`→[claude-sonnet55](../SOURCES.md#claude-sonnet55)、`extra.reasoning.supportedEfforts`→[a-code-models-v151](../SOURCES.md#a-code-models-v151) | [claude-models](../SOURCES.md#claude-models)、[claude-sonnet55](../SOURCES.md#claude-sonnet55)、[a-code-models-v151](../SOURCES.md#a-code-models-v151) | partial | `8fdf4d7eb8d8738e6cbd8a59fe66fc4cfdb59462452884a4df077a0bd8a19904` |
+| `claude-sonnet-5-5` | 1000000 / 128000 | USD：未声明 / 未声明 | `contextWindow`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.adaptiveThinking`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.forcedToolChoiceUnsupported`→[claude-sonnet55](../SOURCES.md#claude-sonnet55)、`extra.reasoning.defaultEffort`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`maxOutputTokens`→[claude-sonnet55](../SOURCES.md#claude-sonnet55)、`modelName`→[claude-sonnet55](../SOURCES.md#claude-sonnet55)、`extra.reasoning.supportedEfforts`→[a-code-models-v151](../SOURCES.md#a-code-models-v151) | [claude-models](../SOURCES.md#claude-models)、[claude-sonnet55](../SOURCES.md#claude-sonnet55)、[a-code-models-v151](../SOURCES.md#a-code-models-v151)、[claude-code-model-20261226](../SOURCES.md#claude-code-model-20261226) | partial | `8fdf4d7eb8d8738e6cbd8a59fe66fc4cfdb59462452884a4df077a0bd8a19904` |
 
 ### compute/providers/anthropic.json
 
@@ -132,7 +132,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `claude-sonnet-5-5` | 1000000 / 128000 | USD：2 / 10 | `contextWindow`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `extra.adaptiveThinking`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `extra.forcedToolChoiceUnsupported`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `extra.reasoning.defaultEffort`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `inputPrice`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `maxOutputTokens`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `modelName`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `outputPrice`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `extra.reasoning.supportedEfforts`→[claude-effort](../SOURCES.md#claude-effort)、`extra.cachePricing`→[claude-pricing-20261226](../SOURCES.md#claude-pricing-20261226) | [claude-models](../SOURCES.md#claude-models), [claude-sonnet55](../SOURCES.md#claude-sonnet55), [claude-effort](../SOURCES.md#claude-effort)、[claude-pricing-20261226](../SOURCES.md#claude-pricing-20261226) | partial | `6c4b54b7117f67710f8f6dd4ed7d15b121980e96e81e2b30ad08defacdde1a62` |
+| `claude-sonnet-5-5` | 1000000 / 128000 | USD：2 / 10 | `contextWindow`→[claude-sonnet55](../SOURCES.md#claude-sonnet55)、`extra.adaptiveThinking`→[claude-sonnet55](../SOURCES.md#claude-sonnet55)、`extra.forcedToolChoiceUnsupported`→[claude-sonnet55](../SOURCES.md#claude-sonnet55)、`extra.reasoning.defaultEffort`→[claude-sonnet55](../SOURCES.md#claude-sonnet55)、`inputPrice`→[claude-sonnet55](../SOURCES.md#claude-sonnet55)、`maxOutputTokens`→[claude-sonnet55](../SOURCES.md#claude-sonnet55)、`modelName`→[claude-sonnet55](../SOURCES.md#claude-sonnet55)、`outputPrice`→[claude-sonnet55](../SOURCES.md#claude-sonnet55)、`extra.reasoning.supportedEfforts`→[claude-effort](../SOURCES.md#claude-effort)、`extra.cachePricing`→[claude-pricing-20261226](../SOURCES.md#claude-pricing-20261226)、`extra.samplingParametersDeprecated`→[claude-sonnet55](../SOURCES.md#claude-sonnet55)、`extra.cachePricing.write5m`→[a-price-v157](../SOURCES.md#a-price-v157)、`extra.cachePricing.write1h`→[a-price-v157](../SOURCES.md#a-price-v157)、`extra.cachePricing.read`→[a-price-v157](../SOURCES.md#a-price-v157)、`extra.serverSideWebSearch.searchRequestPriceUsd`→[a-price-v157](../SOURCES.md#a-price-v157) | [claude-models](../SOURCES.md#claude-models)、[claude-sonnet55](../SOURCES.md#claude-sonnet55)、[claude-effort](../SOURCES.md#claude-effort)、[claude-pricing-20261226](../SOURCES.md#claude-pricing-20261226)、[a-adaptive-v157](../SOURCES.md#a-adaptive-v157)、[a-price-v157](../SOURCES.md#a-price-v157) | partial | `6c4b54b7117f67710f8f6dd4ed7d15b121980e96e81e2b30ad08defacdde1a62` |
 
 ### compute/model-specs/anthropic.json
 
@@ -185,7 +185,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `claude-sonnet-5-5` | 1000000 / 128000 | 非计价主数据 | `id`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `spec.contextWindow`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `spec.extra.adaptiveThinking`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `spec.extra.forcedToolChoiceUnsupported`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `spec.maxOutputTokens`→[claude-sonnet55](../SOURCES.md#claude-sonnet55), `spec.releasedAt`→[claude-sonnet55](../SOURCES.md#claude-sonnet55) | [claude-models](../SOURCES.md#claude-models), [claude-sonnet55](../SOURCES.md#claude-sonnet55) | partial | `721b450117510321de0f49c3b45ec80e2b35091c8d4fa38ceeb99b958deea141` |
+| `claude-sonnet-5-5` | 1000000 / 128000 | 非计价主数据 | `id`→[claude-sonnet55](../SOURCES.md#claude-sonnet55)、`spec.contextWindow`→[claude-sonnet55](../SOURCES.md#claude-sonnet55)、`spec.extra.adaptiveThinking`→[claude-sonnet55](../SOURCES.md#claude-sonnet55)、`spec.extra.forcedToolChoiceUnsupported`→[claude-sonnet55](../SOURCES.md#claude-sonnet55)、`spec.maxOutputTokens`→[claude-sonnet55](../SOURCES.md#claude-sonnet55)、`spec.releasedAt`→[claude-sonnet55](../SOURCES.md#claude-sonnet55)、`spec.supportsReasoning`→[a-adaptive-v157](../SOURCES.md#a-adaptive-v157)、`spec.extra.samplingParametersDeprecated`→[claude-sonnet55](../SOURCES.md#claude-sonnet55) | [claude-models](../SOURCES.md#claude-models)、[claude-sonnet55](../SOURCES.md#claude-sonnet55)、[a-adaptive-v157](../SOURCES.md#a-adaptive-v157) | partial | `721b450117510321de0f49c3b45ec80e2b35091c8d4fa38ceeb99b958deea141` |
 
 ## 下次更新核查
 
@@ -194,6 +194,12 @@
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 157 复核
+
+- `compute/providers/anthropic-claude.json`。官方 Claude Code 模型配置描述订阅渠道可配置名称，原厂 Messages 独立合同不能证明桥接套餐输出上限与费用。 [claude-code-model-20261226](../SOURCES.md#claude-code-model-20261226) · [claude-sonnet55](../SOURCES.md#claude-sonnet55)
+- `compute/providers/anthropic.json`。现行型号表支持自适应思考，批量 Beta 扩展输出单独计。型号文档要求省略采样参数。原厂计价表核对标准或首档输入 2、输出 10 美元/百万 token，以及 5 分钟、1 小时缓存写入与命中。 [a-adaptive-v157](../SOURCES.md#a-adaptive-v157) · [claude-sonnet55](../SOURCES.md#claude-sonnet55) · [a-price-v157](../SOURCES.md#a-price-v157)
+- `compute/model-specs/anthropic.json`。现行型号表支持自适应思考，批量 Beta 扩展输出单独计。型号文档要求省略采样参数。 [a-adaptive-v157](../SOURCES.md#a-adaptive-v157) · [claude-sonnet55](../SOURCES.md#claude-sonnet55)
 
 <!-- source-metadata:start -->
 ```json

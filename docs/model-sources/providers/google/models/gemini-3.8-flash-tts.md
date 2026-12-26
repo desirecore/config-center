@@ -38,7 +38,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-3.8-flash-tts` | 8192 / 16384 | 非计价主数据 | `id`→[google-models](../SOURCES.md#google-models), `spec.contextWindow`→[google-tts](../SOURCES.md#google-tts), `spec.maxOutputTokens`→[google-tts](../SOURCES.md#google-tts) | [google-models](../SOURCES.md#google-models), [google-tts](../SOURCES.md#google-tts) | partial | `a75a5d972a1cdd9c3a692e78b607cf4405d14869650d748c34332275aebadd54` |
+| `gemini-3.8-flash-tts` | 8192 / 16384 | 非计价主数据 | `id`→[google-models](../SOURCES.md#google-models)、`spec.contextWindow`→[google-tts](../SOURCES.md#google-tts)、`spec.maxOutputTokens`→[google-tts](../SOURCES.md#google-tts) | [google-models](../SOURCES.md#google-models)、[google-tts](../SOURCES.md#google-tts) | partial | `a75a5d972a1cdd9c3a692e78b607cf4405d14869650d748c34332275aebadd54` |
 
 ## 下次更新核查
 

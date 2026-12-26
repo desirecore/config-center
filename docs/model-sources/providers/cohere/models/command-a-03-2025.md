@@ -55,7 +55,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `command-a-03-2025` | 256000 / 8000 | USD：2.5 / 10 | `modelName`→[c-models-v151](../SOURCES.md#c-models-v151)、`contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-compat-v151](../SOURCES.md#c-compat-v151)、[c-command-v151](../SOURCES.md#c-command-v151)、[c-rate-v151](../SOURCES.md#c-rate-v151)、[c-a-cost-v151](../SOURCES.md#c-a-cost-v151) | partial | `ba9a23b35bc7fbb34c19f0d7898a60973beff1ad261e9171775bf2e0b8e6e5e2` |
+| `command-a-03-2025` | 256000 / 8000 | USD：2.5 / 10 | `modelName`→[c-models-v151](../SOURCES.md#c-models-v151)、`contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-compat-v151](../SOURCES.md#c-compat-v151)、[c-command-v151](../SOURCES.md#c-command-v151)、[c-rate-v151](../SOURCES.md#c-rate-v151)、[c-a-cost-v151](../SOURCES.md#c-a-cost-v151)、[c-model-index-v157](../SOURCES.md#c-model-index-v157) | partial | `ba9a23b35bc7fbb34c19f0d7898a60973beff1ad261e9171775bf2e0b8e6e5e2` |
 
 ### compute/model-specs/cohere.json
 
@@ -87,7 +87,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `command-a-03-2025` | 256000 / 8000 | 非计价主数据 | `id`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-command-v151](../SOURCES.md#c-command-v151) | partial | `8ba57e678a3465ac6e202d39af63ada73b440f1e028de9e93f435975e897a55c` |
+| `command-a-03-2025` | 256000 / 8000 | 非计价主数据 | `id`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-command-v151](../SOURCES.md#c-command-v151)、[c-model-index-v157](../SOURCES.md#c-model-index-v157) | partial | `8ba57e678a3465ac6e202d39af63ada73b440f1e028de9e93f435975e897a55c` |
 
 ## 下次更新核查
 

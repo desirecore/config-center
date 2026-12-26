@@ -1,9 +1,9 @@
 {
-  "specs": 354,
+  "specs": 355,
   "accesses": 44,
-  "models": 288,
+  "models": 286,
   "bindings": {
-    "exact": 268,
+    "exact": 266,
     "access-local": 13,
     "dynamic": 7
   },
@@ -465,6 +465,15 @@
     },
     {
       "accessId": "provider-dashscope-001",
+      "apiModelId": "qwen3-rerank",
+      "field": "contextWindow",
+      "value": 120000,
+      "reason": "API 单次请求聚合 token 总量用作接入层预算，原厂单模型上下文写在共享规格",
+      "evidence": "https://help.aliyun.com/zh/model-studio/qwen3-rerank",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-dashscope-001",
       "apiModelId": "wan3.0-video-prime",
       "field": "capabilities",
       "value": [
@@ -609,6 +618,15 @@
       "verification": "officially-verified-access-contract"
     },
     {
+      "accessId": "provider-dashscope-001",
+      "apiModelId": "qwen-vl-ocr",
+      "field": "maxOutputTokens",
+      "value": 4096,
+      "reason": "账号无需额外申请时的默认上限",
+      "evidence": "https://help.aliyun.com/zh/model-studio/qwen-vl-ocr",
+      "verification": "officially-verified-access-contract"
+    },
+    {
       "accessId": "provider-deepseek-001",
       "apiModelId": "deepseek-flash",
       "field": "capabilities",
@@ -628,15 +646,6 @@
     },
     {
       "accessId": "provider-deepseek-001",
-      "apiModelId": "deepseek-flash",
-      "field": "defaultTopP",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/deepseek.json#deepseek-flash",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-deepseek-001",
       "apiModelId": "deepseek-v4-pro",
       "field": "capabilities",
       "value": [
@@ -649,15 +658,6 @@
         "tool_use",
         "math"
       ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/deepseek.json#deepseek-v4-pro",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-deepseek-001",
-      "apiModelId": "deepseek-v4-pro",
-      "field": "defaultTopP",
-      "value": 1,
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/deepseek.json#deepseek-v4-pro",
       "verification": "inherited-not-reverified"
@@ -827,15 +827,6 @@
       "verification": "inherited-not-reverified"
     },
     {
-      "accessId": "provider-minimax-001",
-      "apiModelId": "MiniMax-M3",
-      "field": "defaultTopP",
-      "value": 0.95,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/minimax.json#MiniMax-M3",
-      "verification": "inherited-not-reverified"
-    },
-    {
       "accessId": "provider-mistral-001",
       "apiModelId": "mistral-medium-latest",
       "field": "capabilities",
@@ -848,24 +839,6 @@
         "agent",
         "long_context"
       ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/mistral.json#mistral-medium-latest",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-mistral-001",
-      "apiModelId": "mistral-medium-latest",
-      "field": "defaultTemperature",
-      "value": 0.7,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/mistral.json#mistral-medium-latest",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-mistral-001",
-      "apiModelId": "mistral-medium-latest",
-      "field": "defaultTopP",
-      "value": 1,
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/mistral.json#mistral-medium-latest",
       "verification": "inherited-not-reverified"
@@ -884,15 +857,6 @@
         "agent",
         "long_context"
       ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/mistral.json#mistral-small-latest",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-mistral-001",
-      "apiModelId": "mistral-small-latest",
-      "field": "defaultTopP",
-      "value": 1,
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/mistral.json#mistral-small-latest",
       "verification": "inherited-not-reverified"
@@ -1669,19 +1633,37 @@
       "accessId": "provider-openrouter-001",
       "apiModelId": "moonshotai/kimi-k3.1-pro",
       "field": "maxOutputTokens",
-      "value": 943718,
-      "reason": "independent-openrouter-hosted-contract",
-      "evidence": "https://openrouter.ai/api/v1/models",
-      "verification": "officially-verified-access-contract"
+      "value": 32768,
+      "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+      "evidence": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.1-pro/endpoints",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-openrouter-001",
+      "apiModelId": "moonshotai/kimi-k3.1-pro",
+      "field": "contextWindow",
+      "value": 262144,
+      "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+      "evidence": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.1-pro/endpoints",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-openrouter-001",
       "apiModelId": "minimax/minimax-m3.1-flash",
       "field": "contextWindow",
-      "value": 1048576,
-      "reason": "independent-openrouter-hosted-contract",
-      "evidence": "https://openrouter.ai/api/v1/models",
-      "verification": "officially-verified-access-contract"
+      "value": 1000000,
+      "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+      "evidence": "https://openrouter.ai/api/v1/models/minimax/minimax-m3.1-flash/endpoints",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-openrouter-001",
+      "apiModelId": "minimax/minimax-m3.1-flash",
+      "field": "maxOutputTokens",
+      "value": 131072,
+      "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+      "evidence": "https://openrouter.ai/api/v1/models/minimax/minimax-m3.1-flash/endpoints",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-openrouter-001",
@@ -1827,10 +1809,10 @@
       "accessId": "provider-openrouter-001",
       "apiModelId": "minimax/minimax-m3",
       "field": "contextWindow",
-      "value": 1048576,
-      "reason": "本次OpenRouter官方API原样返回独立context_length和top_provider.max_completion_tokens；接入值保留，不复制到原厂规格。顶层目录窗口与top_provider路由窗口不同，二者不得合并。",
-      "evidence": "https://openrouter.ai/api/v1/models",
-      "verification": "officially-verified-access-contract"
+      "value": 262144,
+      "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+      "evidence": "https://openrouter.ai/api/v1/models/minimax/minimax-m3/endpoints",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-openrouter-001",
@@ -1850,10 +1832,10 @@
       "accessId": "provider-openrouter-001",
       "apiModelId": "minimax/minimax-m3",
       "field": "maxOutputTokens",
-      "value": 512000,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openrouter.json#minimax/minimax-m3",
-      "verification": "inherited-not-reverified"
+      "value": 131072,
+      "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+      "evidence": "https://openrouter.ai/api/v1/models/minimax/minimax-m3/endpoints",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-openrouter-001",
@@ -1927,10 +1909,10 @@
       "accessId": "provider-openrouter-001",
       "apiModelId": "deepseek/deepseek-v4.1-flash",
       "field": "contextWindow",
-      "value": 1048576,
-      "reason": "本次OpenRouter官方API原样返回独立context_length和top_provider.max_completion_tokens；接入值保留，不复制到原厂规格。顶层目录窗口与top_provider路由窗口不同，二者不得合并。",
-      "evidence": "https://openrouter.ai/api/v1/models",
-      "verification": "officially-verified-access-contract"
+      "value": 1000000,
+      "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+      "evidence": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash/endpoints",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-openrouter-001",
@@ -1950,10 +1932,10 @@
       "accessId": "provider-openrouter-001",
       "apiModelId": "deepseek/deepseek-v4.1-flash",
       "field": "maxOutputTokens",
-      "value": 943718,
-      "reason": "本次OpenRouter官方API原样返回独立context_length和top_provider.max_completion_tokens；接入值保留，不复制到原厂规格。顶层目录窗口与top_provider路由窗口不同，二者不得合并。",
-      "evidence": "https://openrouter.ai/api/v1/models",
-      "verification": "officially-verified-access-contract"
+      "value": 262144,
+      "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+      "evidence": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash/endpoints",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-openrouter-001",
@@ -1984,10 +1966,19 @@
       "accessId": "provider-openrouter-001",
       "apiModelId": "z-ai/glm-5.3-flash",
       "field": "maxOutputTokens",
-      "value": 943718,
-      "reason": "OpenRouter Models 的 top_provider 输出上限，实际路由可能更小",
-      "evidence": "https://openrouter.ai/api/v1/models",
-      "verification": "officially-verified-access-contract"
+      "value": 128000,
+      "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+      "evidence": "https://openrouter.ai/api/v1/models/z-ai/glm-5.3-flash/endpoints",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-openrouter-001",
+      "apiModelId": "z-ai/glm-5.3-flash",
+      "field": "contextWindow",
+      "value": 524288,
+      "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+      "evidence": "https://openrouter.ai/api/v1/models/z-ai/glm-5.3-flash/endpoints",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-openrouter-001",
@@ -2004,6 +1995,15 @@
     },
     {
       "accessId": "provider-openrouter-001",
+      "apiModelId": "z-ai/glm-5.3",
+      "field": "contextWindow",
+      "value": 1000000,
+      "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+      "evidence": "https://openrouter.ai/api/v1/models/z-ai/glm-5.3/endpoints",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-openrouter-001",
       "apiModelId": "moonshotai/kimi-k3",
       "field": "serviceType",
       "value": [
@@ -2031,10 +2031,19 @@
       "accessId": "provider-openrouter-001",
       "apiModelId": "moonshotai/kimi-k3",
       "field": "maxOutputTokens",
-      "value": 943718,
-      "reason": "本次OpenRouter官方API原样返回独立context_length和top_provider.max_completion_tokens；接入值保留，不复制到原厂规格。顶层目录窗口与top_provider路由窗口不同，二者不得合并。",
-      "evidence": "https://openrouter.ai/api/v1/models",
-      "verification": "officially-verified-access-contract"
+      "value": 65535,
+      "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+      "evidence": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3/endpoints",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-openrouter-001",
+      "apiModelId": "moonshotai/kimi-k3",
+      "field": "contextWindow",
+      "value": 1000000,
+      "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+      "evidence": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3/endpoints",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-openrouter-001",
@@ -2119,24 +2128,6 @@
       "reason": "保留原接入标签；2026-10-05 按官网补 tool_use，其余标签未重新核验。",
       "evidence": "https://openrouter.ai/api/v1/models",
       "verification": "tool-use-officially-verified-other-tags-inherited"
-    },
-    {
-      "accessId": "provider-openrouter-001",
-      "apiModelId": "openrouter/auto",
-      "field": "defaultTemperature",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openrouter.json#openrouter/auto",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-openrouter-001",
-      "apiModelId": "openrouter/auto",
-      "field": "defaultTopP",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openrouter.json#openrouter/auto",
-      "verification": "inherited-not-reverified"
     },
     {
       "accessId": "provider-openrouter-001",
@@ -2228,10 +2219,10 @@
       "accessId": "provider-openrouter-001",
       "apiModelId": "tencent/hy4",
       "field": "maxOutputTokens",
-      "value": 65536,
-      "reason": "independent-openrouter-hosted-contract",
-      "evidence": "https://openrouter.ai/api/v1/models",
-      "verification": "officially-verified-access-contract"
+      "value": 64000,
+      "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+      "evidence": "https://openrouter.ai/api/v1/models/tencent/hy4/endpoints",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-openrouter-001",
@@ -2252,10 +2243,10 @@
       "accessId": "provider-openrouter-001",
       "apiModelId": "google/gemini-4-hydrogen",
       "field": "maxOutputTokens",
-      "value": 943718,
-      "reason": "independent-openrouter-hosted-contract",
-      "evidence": "https://openrouter.ai/api/v1/models",
-      "verification": "officially-verified-access-contract"
+      "value": 65536,
+      "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+      "evidence": "https://openrouter.ai/api/v1/models/google/gemini-4-hydrogen/endpoints",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-openrouter-001",
@@ -2278,10 +2269,10 @@
       "accessId": "provider-openrouter-001",
       "apiModelId": "google/gemini-4-carbon",
       "field": "maxOutputTokens",
-      "value": 943718,
-      "reason": "independent-openrouter-hosted-contract",
-      "evidence": "https://openrouter.ai/api/v1/models",
-      "verification": "officially-verified-access-contract"
+      "value": 32768,
+      "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
+      "evidence": "https://openrouter.ai/api/v1/models/google/gemini-4-carbon/endpoints",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-openrouter-001",
@@ -2550,10 +2541,10 @@
       "accessId": "provider-openrouter-001",
       "apiModelId": "z-ai/glm-5.4",
       "field": "contextWindow",
-      "value": 1048576,
-      "reason": "openrouter-endpoint-context",
+      "value": 262144,
+      "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
       "evidence": "https://openrouter.ai/api/v1/models/z-ai/glm-5.4/endpoints",
-      "verification": "officially-verified-access-contract"
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-openrouter-001",
@@ -4760,135 +4751,6 @@
       ],
       "reason": "preserved-access-contract",
       "evidence": "compute/coding-plans/zhipu-coding.json#glm-5.3-flash",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-zhipu-coding-001",
-      "apiModelId": "glm-5.2",
-      "field": "serviceType",
-      "value": [
-        "chat",
-        "reasoning"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/zhipu-coding.json#glm-5.2",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-zhipu-coding-001",
-      "apiModelId": "glm-5.2",
-      "field": "contextWindow",
-      "value": 1000000,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/zhipu-coding.json#glm-5.2",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-zhipu-coding-001",
-      "apiModelId": "glm-5.2",
-      "field": "maxOutputTokens",
-      "value": 131072,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/zhipu-coding.json#glm-5.2",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-zhipu-coding-001",
-      "apiModelId": "glm-5.2",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "code",
-        "deep_thinking",
-        "long_context",
-        "tool_use",
-        "agent",
-        "math",
-        "multilingual"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/zhipu-coding.json#glm-5.2",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-zhipu-coding-001",
-      "apiModelId": "glm-5-turbo",
-      "field": "serviceType",
-      "value": [
-        "chat",
-        "reasoning"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/zhipu-coding.json#glm-5-turbo",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-zhipu-coding-001",
-      "apiModelId": "glm-5-turbo",
-      "field": "maxOutputTokens",
-      "value": 64000,
-      "reason": "按官方 ZCode 的 GLM-5-Turbo 客户端规则保守规划，不作为套餐硬限制。",
-      "evidence": "https://github.com/zai-org/ZCode/blob/82a618d43999f50b22115cfba5d602ec2c6b9e8b/config/provider/zcode-builtin.json#L1485-L1502",
-      "verification": "local-policy-not-vendor-limit-proof"
-    },
-    {
-      "accessId": "provider-zhipu-coding-001",
-      "apiModelId": "glm-5-turbo",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "code",
-        "deep_thinking",
-        "long_context",
-        "tool_use",
-        "agent",
-        "math",
-        "multilingual",
-        "fast"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/zhipu-coding.json#glm-5-turbo",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-zhipu-coding-001",
-      "apiModelId": "glm-4.7",
-      "field": "serviceType",
-      "value": [
-        "chat",
-        "reasoning"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/zhipu-coding.json#glm-4.7",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-zhipu-coding-001",
-      "apiModelId": "glm-4.7",
-      "field": "maxOutputTokens",
-      "value": 131072,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/zhipu-coding.json#glm-4.7",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-zhipu-coding-001",
-      "apiModelId": "glm-4.7",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "code",
-        "deep_thinking",
-        "long_context",
-        "tool_use",
-        "agent",
-        "multilingual"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/zhipu-coding.json#glm-4.7",
       "verification": "inherited-not-reverified"
     },
     {

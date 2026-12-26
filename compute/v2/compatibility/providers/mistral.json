@@ -64,7 +64,6 @@
       "serviceType": [
         "chat"
       ],
-      "defaultTemperature": 1,
       "description": "Mistral Medium 3.5，官方 API ID mistral-medium-3-5，256K 上下文。Mistral API 将于 2027-04-30 退役",
       "inputPrice": 1.5,
       "outputPrice": 7.5
@@ -88,8 +87,6 @@
       ],
       "inputPrice": 1.5,
       "outputPrice": 7.5,
-      "defaultTemperature": 0.7,
-      "defaultTopP": 1,
       "extra": {}
     },
     {
@@ -144,8 +141,6 @@
       ],
       "inputPrice": 0.15,
       "outputPrice": 0.6,
-      "defaultTemperature": 0.7,
-      "defaultTopP": 1,
       "extra": {}
     }
   ]

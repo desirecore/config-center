@@ -18,6 +18,10 @@
 
 **共享规格**　2026 年 4 月直连发布 1M 窗口，8 月说明思考档位。旧型号现已下线，原厂 API ID 兼容转发至 V4.1 Flash。百度托管不随原厂转发而全局退役。 [ds-events-v151](../SOURCES.md#ds-events-v151) [ds-apr-v151](../SOURCES.md#ds-apr-v151) [ds-aug-v151](../SOURCES.md#ds-aug-v151)
 
+## 批次 157 复核
+
+**`compute/model-specs/deepseek.json`** 原厂确认 V4 Flash 已退役，旧请求名转派现行 Flash 并按现行规格和价格服务。旧规格保留精确历史匹配，退出家族匹配和自动选型。 [ds-legacy-flash-v157](../SOURCES.md#ds-legacy-flash-v157)、[ds-pricing-v157](../SOURCES.md#ds-pricing-v157)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -105,7 +109,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-v4-flash` | 1000000 / 384000 | 非计价主数据 | `id`→[ds-events-v151](../SOURCES.md#ds-events-v151)、`spec.contextWindow`→[ds-apr-v151](../SOURCES.md#ds-apr-v151)、`spec.supportsReasoning`→[ds-aug-v151](../SOURCES.md#ds-aug-v151) | [deepseek-pricing](../SOURCES.md#deepseek-pricing)、[ds-events-v151](../SOURCES.md#ds-events-v151)、[ds-apr-v151](../SOURCES.md#ds-apr-v151)、[ds-aug-v151](../SOURCES.md#ds-aug-v151) | partial | `fe77285cdd450e9570e3bedc4390e5b0de4b61c39f569c7e77fcb4b0b08d2e58` |
+| `deepseek-v4-flash` | 1000000 / 384000 | 非计价主数据 | `id`→[ds-events-v151](../SOURCES.md#ds-events-v151)、`spec.contextWindow`→[ds-apr-v151](../SOURCES.md#ds-apr-v151)、`spec.supportsReasoning`→[ds-aug-v151](../SOURCES.md#ds-aug-v151) | [deepseek-pricing](../SOURCES.md#deepseek-pricing)、[ds-events-v151](../SOURCES.md#ds-events-v151)、[ds-apr-v151](../SOURCES.md#ds-apr-v151)、[ds-aug-v151](../SOURCES.md#ds-aug-v151)、[ds-legacy-flash-v157](../SOURCES.md#ds-legacy-flash-v157)、[ds-pricing-v157](../SOURCES.md#ds-pricing-v157) | historical | `bcc52aec1d9846eb513a7fc5d9895559ed6d14cb525c4908695c281f2a87fb44` |
 
 ## 下次更新核查
 

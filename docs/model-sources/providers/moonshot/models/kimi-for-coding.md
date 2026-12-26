@@ -13,6 +13,10 @@
 
 **套餐**　Kimi Code 当前将此滚动 ID 映射到 K2.8 Preview。最大窗口 1048576，支持图像和视频。推理支持 low、high、max，默认 max，none 请求可关闭思考。套餐未列独立输出上限，撤去 32768，保留动态绑定。 [kimi-code-current-v151](../SOURCES.md#kimi-code-current-v151)
 
+## 批次 157 复核
+
+**`compute/coding-plans/moonshot-coding.json`** 在订阅文档核对短请求名及账户档位。额度、模式与原厂 API 计价分开，订阅未公布的独立输出限制按原边界。 [km-code-v157](../SOURCES.md#km-code-v157)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -62,7 +66,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kimi-for-coding` | 1048576 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[kimi-code-current-v151](../SOURCES.md#kimi-code-current-v151)、`contextWindow`→[kimi-code-current-v151](../SOURCES.md#kimi-code-current-v151)、`extra.reasoning`→[kimi-code-current-v151](../SOURCES.md#kimi-code-current-v151) | [kimi-k3](../SOURCES.md#kimi-k3)、[kimi-code-current-v151](../SOURCES.md#kimi-code-current-v151) | partial | `a3531fb137528cde9ff62efa04159c02546e95b39c51b8a54a0728fec79dba78` |
+| `kimi-for-coding` | 1048576 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[km-code-v157](../SOURCES.md#km-code-v157)、`contextWindow`→[kimi-code-current-v151](../SOURCES.md#kimi-code-current-v151)、`extra.reasoning`→[kimi-code-current-v151](../SOURCES.md#kimi-code-current-v151) | [kimi-k3](../SOURCES.md#kimi-k3)、[kimi-code-current-v151](../SOURCES.md#kimi-code-current-v151)、[km-code-v157](../SOURCES.md#km-code-v157) | partial | `a3531fb137528cde9ff62efa04159c02546e95b39c51b8a54a0728fec79dba78` |
 
 ## 下次更新核查
 

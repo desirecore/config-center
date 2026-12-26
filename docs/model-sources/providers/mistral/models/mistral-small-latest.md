@@ -41,8 +41,6 @@
     "agent",
     "long_context"
   ],
-  "defaultTemperature": 0.7,
-  "defaultTopP": 1,
   "inputPrice": 0.15,
   "outputPrice": 0.6
 }
@@ -53,7 +51,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mistral-small-latest` | 262144 / 未声明 | USD：0.15 / 0.6 | `inputPrice`→[mistral-small](../SOURCES.md#mistral-small), `outputPrice`→[mistral-small](../SOURCES.md#mistral-small) | [mistral-small](../SOURCES.md#mistral-small) | partial | `7393dbface88f2896a09fc787e50fead62e4ce9a1b2cf9854d9f5c75b07dbd84` |
+| `mistral-small-latest` | 262144 / 未声明 | USD：0.15 / 0.6 | `inputPrice`→[mistral-small](../SOURCES.md#mistral-small)、`outputPrice`→[mistral-small](../SOURCES.md#mistral-small)、`modelName`→[m-small4-v157](../SOURCES.md#m-small4-v157) | [mistral-small](../SOURCES.md#mistral-small)、[m-small4-v157](../SOURCES.md#m-small4-v157)、[m-chat-api-v157](../SOURCES.md#m-chat-api-v157) | partial | `0b7b17df104053ab1f40c1571124046d154a6b3a0222f123d57c5e7f1944c1f7` |
 
 ### compute/model-specs/mistral.json
 
@@ -75,8 +73,7 @@
     "reasoning",
     "fast",
     "tool_use"
-  ],
-  "spec.defaultTemperature": 0.7
+  ]
 }
 ```
 <!-- source-details:end -->
@@ -85,7 +82,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mistral-small-latest` | 262144 / 未声明 | 非计价主数据 | `id`→[m-small-v151](../SOURCES.md#m-small-v151)、`spec.contextWindow`→[m-small-v151](../SOURCES.md#m-small-v151) | [mistral-models](../SOURCES.md#mistral-models)、[m-small-v151](../SOURCES.md#m-small-v151) | partial | `e8b00c523efc0bb3e7eebc7443fd41e204c37479bc6854fdf93bfd81a21184de` |
+| `mistral-small-latest` | 262144 / 未声明 | 非计价主数据 | `id`→[m-small-v151](../SOURCES.md#m-small-v151)、`spec.contextWindow`→[m-small-v151](../SOURCES.md#m-small-v151) | [mistral-models](../SOURCES.md#mistral-models)、[m-small-v151](../SOURCES.md#m-small-v151)、[m-small4-v157](../SOURCES.md#m-small4-v157)、[m-chat-api-v157](../SOURCES.md#m-chat-api-v157) | partial | `c19b4c8cff4861dba66d4a257b80d62528413a1bb4ca288983bdb8cc98de8869` |
 
 ## 下次更新核查
 
@@ -94,6 +91,11 @@
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 157 复核
+
+- `compute/providers/mistral.json`。原厂别名仍指 Small 4 v26.03，官方标准每百万 token 为 0.15 / 0.60 美元。采样默认随模型查询，清除固定本地值。 [m-small4-v157](../SOURCES.md#m-small4-v157) · [m-chat-api-v157](../SOURCES.md#m-chat-api-v157) · [mistral-small](../SOURCES.md#mistral-small)
+- `compute/model-specs/mistral.json`。原厂别名仍指 Small 4 v26.03，官方标准每百万 token 为 0.15 / 0.60 美元。采样默认随模型查询，清除固定本地值。 [m-small4-v157](../SOURCES.md#m-small4-v157) · [m-chat-api-v157](../SOURCES.md#m-chat-api-v157) · [m-small-v151](../SOURCES.md#m-small-v151)
 
 <!-- source-metadata:start -->
 ```json

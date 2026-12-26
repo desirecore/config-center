@@ -8,6 +8,10 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。缓存写入按 5 分钟
 
 核对 4 条公开端点记录，窗口和输出分别采用端点所列上限的最小值。未单列独立输入上限。手动选择，不参与默认自动路由。通过 Chat Completions 调用，保留完整 reasoning_details。已离线检查同一模型的工具消息转换，前缀改写和真实签名未实测。
 
+## 批次 157 复核
+
+**`compute/providers/openrouter.json`** 对照精确目录和 4 个公开端点。目录未标到期。 已对照现有窗口、输出和已登记计价字段。 [or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-anthropic-claude-opus-5-6](../SOURCES.md#or-v157-anthropic-claude-opus-5-6)
+
 ## 字段级来源记录
 
 ### compute/providers/openrouter.json
@@ -58,7 +62,7 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。缓存写入按 5 分钟
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `anthropic/claude-opus-5.6` | 1000000 / 128000 | USD：4 / 20 | `modelName`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`inputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`outputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.cachedInputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.cacheWritePrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`contextWindow`→[or-anthropic-claude-opus-5-6-20261226](../SOURCES.md#or-anthropic-claude-opus-5-6-20261226)、`maxOutputTokens`→[or-anthropic-claude-opus-5-6-20261226](../SOURCES.md#or-anthropic-claude-opus-5-6-20261226)、`extra.reasoning`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.thinkingOnly`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.forcedToolChoiceUnsupported`→[or-anthropic-claude-opus-5-6-20261226](../SOURCES.md#or-anthropic-claude-opus-5-6-20261226) | [or-models-20261226](../SOURCES.md#or-models-20261226)、[or-anthropic-claude-opus-5-6-20261226](../SOURCES.md#or-anthropic-claude-opus-5-6-20261226)、[or-replay-20261226](../SOURCES.md#or-replay-20261226) | partial | `73b9e601e8c23cbf6cb9c8c3b1ec3cd4d7ae7d2e4c0be1dd06d5902496acb2df` |
+| `anthropic/claude-opus-5.6` | 1000000 / 128000 | USD：4 / 20 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cacheWritePrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-anthropic-claude-opus-5-6](../SOURCES.md#or-v157-anthropic-claude-opus-5-6)、`maxOutputTokens`→[or-v157-anthropic-claude-opus-5-6](../SOURCES.md#or-v157-anthropic-claude-opus-5-6)、`extra.reasoning`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.thinkingOnly`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.forcedToolChoiceUnsupported`→[or-anthropic-claude-opus-5-6-20261226](../SOURCES.md#or-anthropic-claude-opus-5-6-20261226) | [or-models-20261226](../SOURCES.md#or-models-20261226)、[or-anthropic-claude-opus-5-6-20261226](../SOURCES.md#or-anthropic-claude-opus-5-6-20261226)、[or-replay-20261226](../SOURCES.md#or-replay-20261226)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-anthropic-claude-opus-5-6](../SOURCES.md#or-v157-anthropic-claude-opus-5-6) | partial | `73b9e601e8c23cbf6cb9c8c3b1ec3cd4d7ae7d2e4c0be1dd06d5902496acb2df` |
 
 <!-- source-metadata:start -->
 ```json

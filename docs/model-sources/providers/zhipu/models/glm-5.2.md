@@ -14,8 +14,12 @@
 ## 适用接入面
 
 - [compute/providers/zhipu.json](../access/providers--zhipu.md)
-- [compute/coding-plans/zhipu-coding.json](../access/coding-plans--zhipu-coding.md)
+- 历史接入 [compute/coding-plans/zhipu-coding.json](../access/coding-plans--zhipu-coding.md)
 - [compute/model-specs/zhipu.json](../access/model-specs--zhipu.md)
+
+## 2026-12-26 批次 157 国际套餐核查
+
+国际 Coding Plan FAQ 将 `https://api.z.ai/api/anthropic` 用于 Claude Code 与 Goose，并明确套餐只支持 GLM-5.4、GLM-5.3 与 GLM-5.3-Flash。撤下本入口的 `glm-5.2` 和请求别名 `glm-5.2[1m]`，保留国内按量与其他渠道。[国际套餐 FAQ](../SOURCES.md#zhipu-context-review-20261226) · [套餐权益](../SOURCES.md#zhipu-coding-review-20261226)
 
 ## 字段级来源记录
 
@@ -74,13 +78,13 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | `glm-5.2` | 1000000 / 131072 | CNY：8 / 28 | `extra.reasoning.supportedEfforts`→[glm52-cn-api](../SOURCES.md#glm52-cn-api)；`extra.reasoning.defaultEffort`→[glm52-cn-api](../SOURCES.md#glm52-cn-api) | [glm52-cn-api](../SOURCES.md#glm52-cn-api) | partial | `df3a00f4ea03862ccff3599a8011e40243b3ffb1aff74884b71d672e8b057c0a` |
 
-### compute/coding-plans/zhipu-coding.json
+### 历史接入 compute/coding-plans/zhipu-coding.json
 
 [查看配置](../../../../../compute/coding-plans/zhipu-coding.json) · [接入面说明](../access/coding-plans--zhipu-coding.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+历史配置快照，仅用于回查。
 
-<!-- source-details: {"config":"compute/coding-plans/zhipu-coding.json","id":"glm-5.2"} -->
+<!-- historical-source-details: {"config":"compute/coding-plans/zhipu-coding.json","id":"glm-5.2"} -->
 ```json
 {
   "contextWindow": 1000000,
@@ -115,13 +119,13 @@
   "description": "GLM-5.2 (Coding)，国际 Coding Plan 历史配置，当前可用性以账号为准"
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/coding-plans/zhipu-coding.json -->
+<!-- historical-source-config: compute/coding-plans/zhipu-coding.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5.2` | 1000000 / 131072 | 套餐：未声明 / 未声明 | `extra.reasoning.supportedEfforts`→[glm52-intl-api](../SOURCES.md#glm52-intl-api)、`extra.reasoning.defaultEffort`→[glm52-intl-api](../SOURCES.md#glm52-intl-api) | [glm52-intl-api](../SOURCES.md#glm52-intl-api)、[zhipu-coding-review-20261226](../SOURCES.md#zhipu-coding-review-20261226)、[zhipu-plan-review-20261226](../SOURCES.md#zhipu-plan-review-20261226) | partial | `2a3d429c7c4e6bca743a8e7c5c91cd23047bf1bd48a583d9356634cca63304eb` |
+| 旧 `glm-5.2` | 1000000 / 131072 | 套餐：未声明 / 未声明 | `extra.reasoning.supportedEfforts`→[glm52-intl-api](../SOURCES.md#glm52-intl-api)、`extra.reasoning.defaultEffort`→[glm52-intl-api](../SOURCES.md#glm52-intl-api) | [glm52-intl-api](../SOURCES.md#glm52-intl-api)、[zhipu-coding-review-20261226](../SOURCES.md#zhipu-coding-review-20261226)、[zhipu-plan-review-20261226](../SOURCES.md#zhipu-plan-review-20261226) | partial | `2a3d429c7c4e6bca743a8e7c5c91cd23047bf1bd48a583d9356634cca63304eb` |
 
 ### compute/model-specs/zhipu.json
 

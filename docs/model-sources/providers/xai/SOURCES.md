@@ -74,6 +74,12 @@
 
 [官方入口](https://docs.grok.com/developers/models/grok-4.7.md) · `fetched`。grok-4.7 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
 
+## 2026-12-26 批次 157 来源复核
+
+### x-43-v157
+
+Grok 4.3 型号页的 five reasoning efforts（含 xhigh）、默认 low 和 200K 阶梯价格。 [官方资料](https://docs.grok.com/developers/models/grok-4.3.md)
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -209,6 +215,16 @@
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://docs.grok.com/developers/models/grok-4.7.md",
       "contentSha256": "d2da2a7c85d8f163c0276d3e1f0939347a2f59e12c93f16b921e3d9ac682978c"
+    },
+    {
+      "id": "x-43-v157",
+      "url": "https://docs.grok.com/developers/models/grok-4.3.md",
+      "resolvedUrl": "https://docs.grok.com/developers/models/grok-4.3.md",
+      "kind": "official-doc",
+      "scope": "Grok 4.3 型号页的 five reasoning efforts（含 xhigh）、默认 low 和 200K 阶梯价格。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "9bcd456b37a6fa5bb1b1fed6acd53a2d8128e8f1b60d3eea76f44e3badc4ebc2"
     }
   ]
 }

@@ -14,6 +14,10 @@
 - [compute/providers/dashscope.json](../access/providers--dashscope.md)
 - [compute/model-specs/qwen.json](../access/model-specs--qwen.md)
 
+## 2026-12-26 批次 157
+
+华北 2（北京）模型页给出 32768 的总窗口和最大输入。仅输入按量计费，每百万 tokens 0.5 元。 [官方文档](../SOURCES.md#ali-qwen3-7-text-rerank-20261226)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -34,7 +38,8 @@
     "rerank",
     "multilingual"
   ],
-  "inputPrice": 0.5
+  "inputPrice": 0.5,
+  "contextWindow": 32768
 }
 ```
 <!-- source-details:end -->
@@ -43,7 +48,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.7-text-rerank` | 未声明 / 未声明 | CNY：0.5 / 未声明 | `modelName`→[ali-qwen3-7-text-rerank-20261226](../SOURCES.md#ali-qwen3-7-text-rerank-20261226)、`serviceType`→[ali-qwen3-7-text-rerank-20261226](../SOURCES.md#ali-qwen3-7-text-rerank-20261226)、`inputPrice`→[ali-qwen3-7-text-rerank-20261226](../SOURCES.md#ali-qwen3-7-text-rerank-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-qwen3-7-text-rerank-20261226](../SOURCES.md#ali-qwen3-7-text-rerank-20261226) | partial | `c8cae7514a09ac93544892aba4ec486a4a5102971d03efc7803980bee675adf3` |
+| `qwen3.7-text-rerank` | 32768 / 未声明 | CNY：0.5 / 未声明 | `modelName`→[ali-qwen3-7-text-rerank-20261226](../SOURCES.md#ali-qwen3-7-text-rerank-20261226)、`serviceType`→[ali-qwen3-7-text-rerank-20261226](../SOURCES.md#ali-qwen3-7-text-rerank-20261226)、`inputPrice`→[ali-qwen3-7-text-rerank-20261226](../SOURCES.md#ali-qwen3-7-text-rerank-20261226)、`contextWindow`→[ali-qwen3-7-text-rerank-20261226](../SOURCES.md#ali-qwen3-7-text-rerank-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-qwen3-7-text-rerank-20261226](../SOURCES.md#ali-qwen3-7-text-rerank-20261226) | partial | `633c5e038a3723a767db8135c7e7f3547fad490dca3e52fb13a5692b72ee2a4e` |
 
 ### compute/model-specs/qwen.json
 
@@ -60,7 +65,8 @@
   "spec.capabilities": [
     "rerank",
     "multilingual"
-  ]
+  ],
+  "spec.contextWindow": 32768
 }
 ```
 <!-- source-details:end -->
@@ -69,7 +75,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.7-text-rerank` | 未声明 / 未声明 | 非计价主数据 | `id`→[ali-qwen3-7-text-rerank-20261226](../SOURCES.md#ali-qwen3-7-text-rerank-20261226)、`spec.serviceType`→[ali-qwen3-7-text-rerank-20261226](../SOURCES.md#ali-qwen3-7-text-rerank-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-qwen3-7-text-rerank-20261226](../SOURCES.md#ali-qwen3-7-text-rerank-20261226) | partial | `63c17d41771fe31ad1948284def7e1108f1000a7f94f21a6ca7b4d186108df4c` |
+| `qwen3.7-text-rerank` | 32768 / 未声明 | 非计价主数据 | `id`→[ali-qwen3-7-text-rerank-20261226](../SOURCES.md#ali-qwen3-7-text-rerank-20261226)、`spec.serviceType`→[ali-qwen3-7-text-rerank-20261226](../SOURCES.md#ali-qwen3-7-text-rerank-20261226)、`spec.contextWindow`→[ali-qwen3-7-text-rerank-20261226](../SOURCES.md#ali-qwen3-7-text-rerank-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-qwen3-7-text-rerank-20261226](../SOURCES.md#ali-qwen3-7-text-rerank-20261226) | partial | `5d7bf1c83cb1c4ee16d8e31c8d528e9e7bcd9d2cd01a585a4fff415b77003ce9` |
 
 ## 下次更新核查
 

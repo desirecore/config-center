@@ -81,6 +81,20 @@
 
 [官方入口](https://docs.perplexity.ai/docs/getting-started/pricing.md) · `fetched`。官方现行价目按具体 API、模型和工具计费，未给出三个旧 Chat ID 转发后的固定报价。
 
+## 批次 157 官方参数复核
+
+### p-redispatch-v157
+
+[官方来源](https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar/overview.md)。Sonar 旧版请求兼容与 Agent API 的模型对应。同步和流式转派，异步已停止。
+
+### p-current-prices-v157
+
+[官方来源](https://docs.perplexity.ai/docs/getting-started/pricing.md)。Perplexity 当前 Orchestrator 与 Agent API 的计费表，不能外推到旧 Sonar 兼容路由。
+
+### p-chat-compatible-v157
+
+[官方来源](https://docs.perplexity.ai/docs/getting-started/integrations/anythingllm.md)。兼容集成仍列出 Sonar Chat Completions 的精确同步请求 ID。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -226,6 +240,36 @@
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "8740682374b7539ae6b0d38cdd8093d68df74754ca2e90a312061d8c13a90386"
+    },
+    {
+      "id": "p-redispatch-v157",
+      "url": "https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar/overview.md",
+      "kind": "official-doc",
+      "scope": "Sonar 旧版请求兼容与 Agent API 的模型对应。同步和流式转派，异步已停止。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar/overview.md",
+      "contentSha256": "0d69d139473c27a675e7eaab62a2efc02b9ff1c02a84d16eb22010f125b92395"
+    },
+    {
+      "id": "p-current-prices-v157",
+      "url": "https://docs.perplexity.ai/docs/getting-started/pricing.md",
+      "kind": "official-doc",
+      "scope": "Perplexity 当前 Orchestrator 与 Agent API 的计费表，不能外推到旧 Sonar 兼容路由。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.perplexity.ai/docs/getting-started/pricing.md",
+      "contentSha256": "8740682374b7539ae6b0d38cdd8093d68df74754ca2e90a312061d8c13a90386"
+    },
+    {
+      "id": "p-chat-compatible-v157",
+      "url": "https://docs.perplexity.ai/docs/getting-started/integrations/anythingllm.md",
+      "kind": "official-doc",
+      "scope": "兼容集成仍列出 Sonar Chat Completions 的精确同步请求 ID。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.perplexity.ai/docs/getting-started/integrations/anythingllm.md",
+      "contentSha256": "0bd2443584b53cca3127f04b18652cf6bde0916680ca07a8987bc12ab71b9e9f"
     }
   ]
 }

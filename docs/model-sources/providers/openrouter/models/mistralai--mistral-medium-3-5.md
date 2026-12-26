@@ -9,6 +9,10 @@
 
 - [compute/providers/openrouter.json](../access/providers--openrouter.md)
 
+## 批次 157 复核
+
+**`compute/providers/openrouter.json`** 对照精确目录和 1 个公开端点。目录未标到期。 已对照现有窗口、输出和已登记计价字段。 [or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-mistralai-mistral-medium-3-5](../SOURCES.md#or-v157-mistralai-mistral-medium-3-5)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -43,7 +47,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mistralai/mistral-medium-3-5` | 262144 / 209715 | USD：1.5 / 7.5 | `contextWindow`→[openrouter-api](../SOURCES.md#openrouter-api), `inputPrice`→[openrouter-api](../SOURCES.md#openrouter-api), `maxOutputTokens`→[openrouter-api](../SOURCES.md#openrouter-api), `modelName`→[openrouter-api](../SOURCES.md#openrouter-api), `outputPrice`→[openrouter-api](../SOURCES.md#openrouter-api) | [openrouter-api](../SOURCES.md#openrouter-api) | partial | `a255f4a51d7ba5ada2be9694aedc9aae1f6e8ba5317bd6709d6dab7a0756fe16` |
+| `mistralai/mistral-medium-3-5` | 262144 / 209715 | USD：1.5 / 7.5 | `contextWindow`→[or-v157-mistralai-mistral-medium-3-5](../SOURCES.md#or-v157-mistralai-mistral-medium-3-5)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`maxOutputTokens`→[or-v157-mistralai-mistral-medium-3-5](../SOURCES.md#or-v157-mistralai-mistral-medium-3-5)、`modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157) | [openrouter-api](../SOURCES.md#openrouter-api)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-mistralai-mistral-medium-3-5](../SOURCES.md#or-v157-mistralai-mistral-medium-3-5) | partial | `a255f4a51d7ba5ada2be9694aedc9aae1f6e8ba5317bd6709d6dab7a0756fe16` |
 
 ## 下次更新核查
 

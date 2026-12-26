@@ -14,10 +14,10 @@ test('Kimi domestic token prices remain distinct from write TTL and subscription
   assert.equal(provider.priceCurrency, 'CNY')
   assert.deepEqual([model.inputPrice, model.outputPrice, model.extra.cacheHitPrice], [20, 100, 2])
   assert.equal(model.maxOutputTokens, 1048576)
-  assert.match(model.extra.pricingNotes, /TTL 5min 20, TTL 1h 40/)
+  assert.match(model.extra.pricingNotes, /5 分钟写入 20，1 小时写入 40/)
   const page = parseSourcePage(readFileSync(join(root, 'docs/model-sources/providers/moonshot/models/kimi-k3.md'), 'utf8'))
   const proof = page.records.find(item => item.config === 'compute/providers/moonshot.json').fieldSources
-  for (const field of ['inputPrice', 'outputPrice', 'extra.cacheHitPrice']) assert.ok(proof.some(item => item.field === field && item.source === 'kimi-pricing'))
+  for (const field of ['inputPrice', 'outputPrice', 'extra.cacheHitPrice', 'extra.pricingNotes']) assert.ok(proof.some(item => item.field === field && item.source === 'km-price-v157'))
 })
 test('Xiaomi normal API prices do not use batch rates or ASR duration as token prices', () => {
   const provider = read('compute/providers/xiaomi.json')
@@ -189,10 +189,13 @@ test('MiniMax GA replaces the retired preview without mixing the native and host
   const native = read('compute/providers/minimax.json').models.find(item => item.modelName === 'MiniMax-M3.1-Flash')
   const hosted = read('compute/providers/openrouter.json').models.find(item => item.modelName === 'minimax/minimax-m3.1-flash')
   assert.deepEqual([native.inputPrice, native.outputPrice, native.extra.cacheReadPrice], [1, 4, 0.1])
-  assert.deepEqual([hosted.inputPrice, hosted.outputPrice, hosted.extra.cachedInputPrice], [0.075, 0.3, 0.0075])
-  assert.match(hosted.extra.pricingNotes, /UTC 15:00.*01:00.*0\.15\/0\.6\/0\.015/)
-  assert.equal(effective('compute/providers/openrouter.json', hosted.modelName).facts.contextWindow, 1048576)
-  assert.equal(effective('compute/providers/openrouter.json', hosted.modelName).request.adaptiveThinking, undefined)
+  assert.deepEqual([hosted.inputPrice, hosted.outputPrice, hosted.extra.cachedInputPrice], [0.15, 0.6, 0.015])
+  assert.match(hosted.extra.pricingNotes, /UTC 15:00.*01:00.*0\.075\/0\.30\/0\.0075.*其余为 0\.15\/0\.60\/0\.015/)
+  const resolved = effective('compute/providers/openrouter.json', hosted.modelName)
+  assert.deepEqual([resolved.facts.contextWindow, resolved.facts.maxOutputTokens], [1000000, 131072])
+  assert.equal(resolved.provenance.contextWindow.owner, 'access')
+  assert.equal(resolved.provenance.maxOutputTokens.owner, 'access')
+  assert.equal(resolved.request.adaptiveThinking, undefined)
 })
 test('Kimi API and Code retain distinct request IDs, defaults, tier caps and unknown subscription output', () => {
   for (const [apiId, codeId, window, input, output] of [

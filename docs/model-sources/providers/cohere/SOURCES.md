@@ -95,6 +95,16 @@
 
 [官方入口](https://docs.cohere.com/docs/rerank.md) · `fetched`。原生 Rerank 模型的版本、输入和 API 边界，不能推定 Chat 兼容协议支持重排。
 
+## 2026-12-26 批次 157 来源复核
+
+### c-model-index-v157
+
+原厂 API 官方目录列各型号、上下文与输出预算，独立列第三方部署。 [官方资料](https://docs.cohere.com/docs/models.md)
+
+### c-embedding-v157
+
+原生 Embed 模型目录，列出各版本精确 ID、128k 输入和向量维度。 [官方资料](https://docs.cohere.com/v2/docs/cohere-embed.md)
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -291,6 +301,26 @@
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://docs.cohere.com/docs/rerank.md",
       "contentSha256": "a58806502fc7cecd3d915270515fa293952ca4237494e60ca62891b07fc57024"
+    },
+    {
+      "id": "c-model-index-v157",
+      "url": "https://docs.cohere.com/docs/models.md",
+      "resolvedUrl": "https://docs.cohere.com/docs/models.md",
+      "kind": "official-doc",
+      "scope": "原厂 API 官方目录列各型号、上下文与输出预算，独立列第三方部署。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "8d429cf4ea006694804d88ab1261c4c6db66a1beb878019530d6b9eb922f814c"
+    },
+    {
+      "id": "c-embedding-v157",
+      "url": "https://docs.cohere.com/v2/docs/cohere-embed.md",
+      "resolvedUrl": "https://docs.cohere.com/v2/docs/cohere-embed.md",
+      "kind": "official-doc",
+      "scope": "原生 Embed 模型目录，列出各版本精确 ID、128k 输入和向量维度。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "039bd8f54951d8465b18c7cd012929d8baf539125e9263b6af3c3fd9b615e253"
     }
   ]
 }
