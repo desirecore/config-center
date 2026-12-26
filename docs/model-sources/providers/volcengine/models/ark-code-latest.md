@@ -17,6 +17,10 @@
 
 **套餐接入**  个人套餐 Auto 的模型由控制台管理，文档不承诺固定窗口、输出或输入模态，保留动态绑定。 [ark-cp-v151](../SOURCES.md#ark-cp-v151)
 
+## 2026-12-26 批次 152 复核
+
+**北京个人套餐**  官方 CLI 区分控制台路由候选与可直调名称。Pi 对 Auto 只写 ID，OpenCode 的示例预算不等于路由上限，维持动态。 [ark-sdk-cli-v152](../SOURCES.md#ark-sdk-cli-v152)、[ark-cp-v152](../SOURCES.md#ark-cp-v152)、[ark-cp-pi-v152](../SOURCES.md#ark-cp-pi-v152)、[ark-cp-oc-v152](../SOURCES.md#ark-cp-oc-v152)、[ark-api-plan-v152](../SOURCES.md#ark-api-plan-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -47,7 +51,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `ark-code-latest` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[ark-cp-v151](../SOURCES.md#ark-cp-v151) | [ark-cp-v151](../SOURCES.md#ark-cp-v151)、[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226) | partial | `27af0289ea85211c7a5d1be395dc1bf394ad9d92630c096cfc3712fb26550ef1` |
+| `ark-code-latest` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[ark-cp-v152](../SOURCES.md#ark-cp-v152) | [ark-sdk-cli-v152](../SOURCES.md#ark-sdk-cli-v152)、[ark-cp-v152](../SOURCES.md#ark-cp-v152)、[ark-cp-pi-v152](../SOURCES.md#ark-cp-pi-v152)、[ark-cp-oc-v152](../SOURCES.md#ark-cp-oc-v152)、[ark-api-plan-v152](../SOURCES.md#ark-api-plan-v152)、[ark-cp-v151](../SOURCES.md#ark-cp-v151)、[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226) | partial | `27af0289ea85211c7a5d1be395dc1bf394ad9d92630c096cfc3712fb26550ef1` |
 
 ## 下次更新核查
 

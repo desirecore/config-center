@@ -48,6 +48,10 @@ providers/<supplier>/
 
 复核 115 条接入和 177 条共享规格，按原始接入与型号列出 292 条核查结论。详见[本批汇总](../source-rechecks/2026-12-26/v151/README.md)、[接入清单](../source-rechecks/2026-12-26/v151/access.md)和[共享规格清单](../source-rechecks/2026-12-26/v151/specs.md)。
 
+## 2026-12-26 批次 152
+
+复核 55 条接入和 54 条规格，25 条补到部分字段，6 条撤下接入，6 条转为历史规格，另有 72 条仍缺参数证据。见[复核结论与升级影响](../source-rechecks/2026-12-26/v152/README.md)、[接入清单](../source-rechecks/2026-12-26/v152/access.md)和[共享规格清单](../source-rechecks/2026-12-26/v152/specs.md)。
+
 ## 供应商导航
 
 | 供应商 | 模型文件 | 接入面文件 |
@@ -56,7 +60,7 @@ providers/<supplier>/
 | [Anthropic](providers/anthropic/README.md) | 15 | 3 |
 | [百川](providers/baichuan/README.md) | 4 | 2 |
 | [百度千帆](providers/baidu/README.md) | 17 | 3 |
-| [Cohere](providers/cohere/README.md) | 10 | 2 |
+| [Cohere](providers/cohere/README.md) | 12 | 2 |
 | [TypeSafe Jev](providers/typesafe/README.md) | 3 | 2 |
 | [DeepSeek](providers/deepseek/README.md) | 9 | 2 |
 | [DesireCore](providers/desirecore/README.md) | 1 | 1 |
@@ -66,9 +70,9 @@ providers/<supplier>/
 | [可灵](providers/kling/README.md) | 6 | 2 |
 | [快手 StreamLake Coding](providers/kwai/README.md) | 1 | 1 |
 | [MiniMax](providers/minimax/README.md) | 34 | 3 |
-| [Mistral](providers/mistral/README.md) | 9 | 2 |
+| [Mistral](providers/mistral/README.md) | 10 | 2 |
 | [月之暗面 Kimi](providers/moonshot/README.md) | 20 | 3 |
-| [摩尔线程](providers/moorethread/README.md) | 1 | 1 |
+| [摩尔线程](providers/moorethread/README.md) | 2 | 2 |
 | [Ollama](providers/ollama/README.md) | 1 | 1 |
 | [OpenAI](providers/openai/README.md) | 59 | 4 |
 | [OpenRouter](providers/openrouter/README.md) | 45 | 1 |
@@ -77,10 +81,10 @@ providers/<supplier>/
 | [Stability AI](providers/stability/README.md) | 2 | 2 |
 | [匿名模型历史兼容](providers/stealth/README.md) | 1 | 1 |
 | [腾讯混元](providers/tencent/README.md) | 21 | 5 |
-| [火山引擎](providers/volcengine/README.md) | 48 | 3 |
+| [火山引擎](providers/volcengine/README.md) | 50 | 3 |
 | [xAI](providers/xai/README.md) | 7 | 2 |
 | [小米 MiMo](providers/xiaomi/README.md) | 15 | 2 |
-| [讯飞星火](providers/xunfei/README.md) | 2 | 2 |
+| [讯飞星火](providers/xunfei/README.md) | 2 | 3 |
 | [智谱](providers/zhipu/README.md) | 16 | 4 |
 
 ## 阅读示例

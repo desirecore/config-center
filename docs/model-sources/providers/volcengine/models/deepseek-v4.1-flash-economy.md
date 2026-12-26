@@ -10,6 +10,12 @@
 
 **共享规格**  个人套餐确认此短 ID。原厂另有日期版本，型号未唯一锁定，合同限制继续只在套餐内维护。 [ark-cp-v151](../SOURCES.md#ark-cp-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)
 
+## 2026-12-26 批次 152 复核
+
+**共享规格**  个人套餐、Pi 手工配置均列出该短 ID，官方 CLI 要求按入口区分模型版本。只核对套餐身份，不将套餐示例作为跨渠道硬上限。 [ark-cp-v152](../SOURCES.md#ark-cp-v152)、[ark-cp-pi-v152](../SOURCES.md#ark-cp-pi-v152)、[ark-sdk-cli-v152](../SOURCES.md#ark-sdk-cli-v152)、[ark-registry-v152](../SOURCES.md#ark-registry-v152)
+
+**北京个人套餐**  个人套餐预算取 1024000 / 384000。参考 Pi 与 OpenCode 的同名示例，原有更低值不扩大。字段按官方套餐 K 表与 Pi 同名示例均可支持的预算登记，不声称示例就是上游硬上限。 [ark-cp-v152](../SOURCES.md#ark-cp-v152)、[ark-cp-pi-v152](../SOURCES.md#ark-cp-pi-v152)、[ark-cp-oc-v152](../SOURCES.md#ark-cp-oc-v152)
+
 ## 字段级来源记录
 
 ### compute/model-specs/volcengine.json
@@ -30,7 +36,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-v4.1-flash-economy` | 未声明 / 未声明 | 非计价主数据 | `id`→[ark-cp-v151](../SOURCES.md#ark-cp-v151) | [ark-cp-v151](../SOURCES.md#ark-cp-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | partial | `9bd90f79639ffd5e9e3972445df9bcc74af8a3a44580ed9d22d578b60a326601` |
+| `deepseek-v4.1-flash-economy` | 未声明 / 未声明 | 非计价主数据 | `id`→[ark-cp-v152](../SOURCES.md#ark-cp-v152) | [ark-cp-v152](../SOURCES.md#ark-cp-v152)、[ark-cp-pi-v152](../SOURCES.md#ark-cp-pi-v152)、[ark-sdk-cli-v152](../SOURCES.md#ark-sdk-cli-v152)、[ark-registry-v152](../SOURCES.md#ark-registry-v152)、[ark-cp-v151](../SOURCES.md#ark-cp-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | partial | `9bd90f79639ffd5e9e3972445df9bcc74af8a3a44580ed9d22d578b60a326601` |
 
 ### compute/coding-plans/volcengine-coding.json
 
@@ -43,8 +49,8 @@
     "chat"
   ],
   "description": "方舟 Coding Plan 个人版，DeepSeek V4.1 Flash Economy，按套餐额度抵扣。",
-  "contextWindow": 1048576,
-  "maxOutputTokens": 393216,
+  "contextWindow": 1024000,
+  "maxOutputTokens": 384000,
   "capabilities": [
     "chat",
     "vision",
@@ -60,7 +66,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-v4.1-flash-economy` | 1048576 / 393216 | 套餐：未声明 / 未声明 | `modelName`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、`contextWindow`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、`maxOutputTokens`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | [ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226) | partial | `254e548cb880af0e5fb5d749ca6245d317835a56f778bbe8621a123ed64d52dd` |
+| `deepseek-v4.1-flash-economy` | 1024000 / 384000 | 套餐：未声明 / 未声明 | `modelName`→[ark-cp-v152](../SOURCES.md#ark-cp-v152)、`maxOutputTokens`→[ark-cp-v152](../SOURCES.md#ark-cp-v152)、`contextWindow`→[ark-cp-v152](../SOURCES.md#ark-cp-v152) | [ark-cp-v152](../SOURCES.md#ark-cp-v152)、[ark-cp-pi-v152](../SOURCES.md#ark-cp-pi-v152)、[ark-cp-oc-v152](../SOURCES.md#ark-cp-oc-v152)、[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226) | partial | `de2888c9df0b1fada112995a1562ca8148a71d5853a8d7265770280edf6b1120` |
 
 <!-- source-metadata:start -->
 ```json

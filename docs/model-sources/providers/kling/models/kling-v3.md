@@ -14,6 +14,12 @@
 
 **共享规格和接入**  官方视频表确认 ID 和最长 15 秒。旧任务 API 的型号记录保留，客户端未注册视频适配器，仍禁止调用。 [kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-history-v151](../SOURCES.md#kling-history-v151)、[kling-auth-v151](../SOURCES.md#kling-auth-v151)
 
+## 2026-12-26 批次 152 复核
+
+**共享规格**　官方能力表与创建接口确认文生、图生视频，3 至 15 秒，720p、1080p 或 4K。仅登记规格并限定精确匹配，未启用旧协议。 [kling-map-v152](../SOURCES.md#kling-map-v152) [kl-api-84-v152](../SOURCES.md#kl-api-84-v152) [kl-api-88-v152](../SOURCES.md#kl-api-88-v152)
+
+**接入**　本入口仅核对媒体规格。保留未适配标记与既有独立计费边界，不因新版接口存在而启用旧版调用。 [kl-api-84-v152](../SOURCES.md#kl-api-84-v152) [kling-map-v152](../SOURCES.md#kling-map-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -32,11 +38,17 @@
   ],
   "capabilities": [
     "video_generation",
+    "text_to_video",
     "image_to_video"
   ],
   "description": "可灵 3.0，支持文生视频、图生视频，最长 15 秒",
   "extra": {
-    "maxVideoDuration": 15
+    "maxVideoDuration": 15,
+    "supportedResolutions": [
+      "720p",
+      "1080p",
+      "4k"
+    ]
   }
 }
 ```
@@ -46,7 +58,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kling-v3` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[kling-map-v151](../SOURCES.md#kling-map-v151)、`extra.maxVideoDuration`→[kling-map-v151](../SOURCES.md#kling-map-v151) | [kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-history-v151](../SOURCES.md#kling-history-v151)、[kling-auth-v151](../SOURCES.md#kling-auth-v151)、[kling](../SOURCES.md#kling) | partial | `689c4bda55656b58792b63dc8dd7091e20a053a51d355ba341ce5b977d25c956` |
+| `kling-v3` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[kling-map-v151](../SOURCES.md#kling-map-v151)、`extra.maxVideoDuration`→[kling-map-v151](../SOURCES.md#kling-map-v151)、`extra.supportedResolutions`→[kl-api-84-v152](../SOURCES.md#kl-api-84-v152) | [kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-history-v151](../SOURCES.md#kling-history-v151)、[kling-auth-v151](../SOURCES.md#kling-auth-v151)、[kling](../SOURCES.md#kling)、[kl-api-84-v152](../SOURCES.md#kl-api-84-v152)、[kling-map-v152](../SOURCES.md#kling-map-v152) | partial | `40655a770d75c9316072aed7e647c98fe62f6c80b60892b4166a9bb39af37af4` |
 
 ### compute/model-specs/kling.json
 
@@ -63,9 +75,18 @@
     ],
     "capabilities": [
       "video_generation",
+      "text_to_video",
       "image_to_video"
     ],
-    "description": "可灵 3.0，支持文生视频、图生视频，最长 15 秒"
+    "description": "可灵 3.0，支持文生视频、图生视频，最长 15 秒",
+    "extra": {
+      "maxVideoDuration": 15,
+      "supportedResolutions": [
+        "720p",
+        "1080p",
+        "4k"
+      ]
+    }
   }
 }
 ```
@@ -75,7 +96,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kling-v3` | 未声明 / 未声明 | 非计价主数据 | `id`→[kling-map-v151](../SOURCES.md#kling-map-v151) | [kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-history-v151](../SOURCES.md#kling-history-v151)、[kling-auth-v151](../SOURCES.md#kling-auth-v151)、[kling](../SOURCES.md#kling) | partial | `6a197f60da70261a1c5f2b380a058f3c1b3f30155b182a42024fad8096eb9f7f` |
+| `kling-v3` | 未声明 / 未声明 | 非计价主数据 | `id`→[kling-map-v152](../SOURCES.md#kling-map-v152)、`spec.extra.maxVideoDuration`→[kl-api-84-v152](../SOURCES.md#kl-api-84-v152)、`spec.extra.supportedResolutions`→[kl-api-84-v152](../SOURCES.md#kl-api-84-v152) | [kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-history-v151](../SOURCES.md#kling-history-v151)、[kling-auth-v151](../SOURCES.md#kling-auth-v151)、[kling](../SOURCES.md#kling)、[kling-map-v152](../SOURCES.md#kling-map-v152)、[kl-api-84-v152](../SOURCES.md#kl-api-84-v152)、[kl-api-88-v152](../SOURCES.md#kl-api-88-v152) | partial | `67f2f3aa3e65a1175a9aad7df3fe61b9a145cd9bbe962aad641567dc1b299d75` |
 
 ## 下次更新核查
 

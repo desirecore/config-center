@@ -78,6 +78,34 @@
 
 [官方原文](https://mimo.mi.com/docs/zh-CN/quick-start/usage-guide/audio/speech-synthesis-v2.5)（`fetched`）。MiMo-V2.5-TTS 三款语音合成模型的精确名称和使用方式，区分预设、复刻和音色设计。
 
+## 2026-12-26 目录与源码复核（批次 152）
+
+桌面端邀测公告和开放平台 API 分开核对。客户端动态获取的目录不能作为期望型号的硬编码能力证明。
+
+### v152-xiaomi-catalog
+
+[官方来源](https://github.com/XiaomiMiMo/MiMo-Code/blob/8aa8307e32859e49f76fe2563a10ecc09b368e93/packages/cli/src/provider/models-catalog.ts)（`fetched`）。MiMo Code 的模型清单实现依赖运行时目录，可用实体由当前目录控制。静态快照不能证明账号已获预览权限。
+
+### v152-xiaomi-plugin
+
+[官方来源](https://github.com/XiaomiMiMo/MiMo-Code/blob/8aa8307e32859e49f76fe2563a10ecc09b368e93/packages/cli/src/plugin/mimo.ts)（`fetched`）。MiMo Code 官方插件按登录端点区分供应商，未给出这两个预览 ID 在公共 API 的独立调用合同。
+
+### v152-xm-latest
+
+[官方来源](https://mimo.mi.com/docs/zh-CN/updates/model)（`fetched`）。小米开放平台的版本发布历史，未见两个桌面邀测代号作为独立 API 型号。
+
+### v152-xm-list
+
+[官方来源](https://api.xiaomimimo.com/v1/models)（`unreadable`）。小米开放平台模型目录请求返回 HTTP 401，未取得当前账号的预览模型能力或上限。
+
+### v152-xm-mimo-api
+
+[官方来源](https://mimo.mi.com/docs/en-US/quick-start/summary/model)（`fetched`）。小米 API 的当前公开型号及限制，未列出桌面邀测代号。
+
+### v152-xm-mimo-cn
+
+[官方来源](https://mimo.mi.com/docs/zh-CN/news/latest/mimo-desktop)（`fetched`）。小米桌面端邀测公告列出两款预览代号，适用范围为 MiMo Desktop。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -194,6 +222,66 @@
       "checkedAt": "2026-12-26",
       "retrieval": "fetched",
       "contentSha256": "0f45cec5d0961259d284708e1550d374baf5d5b274f3940db6af01b631b5872d"
+    },
+    {
+      "id": "v152-xiaomi-catalog",
+      "url": "https://github.com/XiaomiMiMo/MiMo-Code/blob/8aa8307e32859e49f76fe2563a10ecc09b368e93/packages/cli/src/provider/models-catalog.ts",
+      "resolvedUrl": "https://github.com/XiaomiMiMo/MiMo-Code/blob/8aa8307e32859e49f76fe2563a10ecc09b368e93/packages/cli/src/provider/models-catalog.ts",
+      "kind": "official-repository",
+      "scope": "MiMo Code 的模型清单实现依赖运行时目录，可用实体由当前目录控制。静态快照不能证明账号已获预览权限。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "9fbc78f10f10d399664bbc0bfb2d48c67cb1954b7a73a3ccb431fc6a8c90677c"
+    },
+    {
+      "id": "v152-xiaomi-plugin",
+      "url": "https://github.com/XiaomiMiMo/MiMo-Code/blob/8aa8307e32859e49f76fe2563a10ecc09b368e93/packages/cli/src/plugin/mimo.ts",
+      "resolvedUrl": "https://github.com/XiaomiMiMo/MiMo-Code/blob/8aa8307e32859e49f76fe2563a10ecc09b368e93/packages/cli/src/plugin/mimo.ts",
+      "kind": "official-repository",
+      "scope": "MiMo Code 官方插件按登录端点区分供应商，未给出这两个预览 ID 在公共 API 的独立调用合同。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "b3be7eef52fb5d6336b92c266785f7df22b34eb2756d184a31b8f19e9823726d"
+    },
+    {
+      "id": "v152-xm-latest",
+      "url": "https://mimo.mi.com/docs/zh-CN/updates/model",
+      "resolvedUrl": "https://mimo.mi.com/docs/zh-CN/updates/model",
+      "kind": "official-doc",
+      "scope": "小米开放平台的版本发布历史，未见两个桌面邀测代号作为独立 API 型号。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "8aa64975633b5afec85be04ae25bb31e9217508a357fa06860c3b213146f666a"
+    },
+    {
+      "id": "v152-xm-list",
+      "url": "https://api.xiaomimimo.com/v1/models",
+      "resolvedUrl": "https://api.xiaomimimo.com/v1/models",
+      "kind": "official-api",
+      "scope": "小米开放平台模型目录请求返回 HTTP 401，未取得当前账号的预览模型能力或上限。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "unreadable",
+      "contentSha256": null
+    },
+    {
+      "id": "v152-xm-mimo-api",
+      "url": "https://mimo.mi.com/docs/en-US/quick-start/summary/model",
+      "resolvedUrl": "https://mimo.mi.com/docs/en-US/quick-start/summary/model",
+      "kind": "official-doc",
+      "scope": "小米 API 的当前公开型号及限制，未列出桌面邀测代号。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "5f0cae198d228243f136058e39ff6e64c2ef09a638a2acae7c4bde2f5594b03e"
+    },
+    {
+      "id": "v152-xm-mimo-cn",
+      "url": "https://mimo.mi.com/docs/zh-CN/news/latest/mimo-desktop",
+      "resolvedUrl": "https://mimo.mi.com/docs/zh-CN/news/latest/mimo-desktop",
+      "kind": "official-doc",
+      "scope": "小米桌面端邀测公告列出两款预览代号，适用范围为 MiMo Desktop。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "ac67b50c1c177ed05b258b7023597e116d1483f67b222ad69bddc00f37d5d756"
     }
   ]
 }

@@ -16,15 +16,17 @@
 
 | 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
 | --- | --- | --- | --- |
-| [`mt-coder`](../../model-sources/providers/moorethread/models/mt-coder.md) | [`compute/coding-plans/moorethread-coding.json`](../../../compute/coding-plans/moorethread-coding.json) | `modelName` | [mt-plan-v151](../../model-sources/providers/moorethread/SOURCES.md#mt-plan-v151)：fetched；[mt-tools-v151](../../model-sources/providers/moorethread/SOURCES.md#mt-tools-v151)：fetched；[moorethread](../../model-sources/providers/moorethread/SOURCES.md#moorethread)：shell |
+| [`mt-coder`](../../model-sources/providers/moorethread/models/mt-coder.md) | [`compute/coding-plans/moorethread-coding.json`](../../../compute/coding-plans/moorethread-coding.json) | `modelName` | [mt-plan-v151](../../model-sources/providers/moorethread/SOURCES.md#mt-plan-v151)：fetched；[mt-tools-v151](../../model-sources/providers/moorethread/SOURCES.md#mt-tools-v151)：fetched；[moorethread](../../model-sources/providers/moorethread/SOURCES.md#moorethread)：shell；[mt-public-models-v152](../../model-sources/providers/moorethread/SOURCES.md#mt-public-models-v152)：unreadable；[mt-new-public-models-v152](../../model-sources/providers/moorethread/SOURCES.md#mt-new-public-models-v152)：unreadable；[mt-plan-v152](../../model-sources/providers/moorethread/SOURCES.md#mt-plan-v152)：fetched；[mt-guide-v152](../../model-sources/providers/moorethread/SOURCES.md#mt-guide-v152)：fetched；[mt-svc-v152](../../model-sources/providers/moorethread/SOURCES.md#mt-svc-v152)：fetched；[mt-faq-v152](../../model-sources/providers/moorethread/SOURCES.md#mt-faq-v152)：fetched |
 
 ## 仅确认 ID，参数来源未登记（0 条）
 
 无该类记录。
 
-## 已有部分参数证明，仍需区分未证明字段（0 条）
+## 已有部分参数证明，仍需区分未证明字段（1 条）
 
-无该类记录。
+| 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
+| --- | --- | --- | --- |
+| [`GLM-4.7`](../../model-sources/providers/moorethread/models/glm-4.7.md) | [`compute/coding-plans/moorethread-kuae-coding.json`](../../../compute/coding-plans/moorethread-kuae-coding.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [mt-svc-v152](../../model-sources/providers/moorethread/SOURCES.md#mt-svc-v152)：fetched；[mt-plan-v152](../../model-sources/providers/moorethread/SOURCES.md#mt-plan-v152)：fetched；[mt-guide-v152](../../model-sources/providers/moorethread/SOURCES.md#mt-guide-v152)：fetched；[mt-new-public-models-v152](../../model-sources/providers/moorethread/SOURCES.md#mt-new-public-models-v152)：unreadable |
 
 ## 历史身份/参数不证明当前可用性（0 条）
 

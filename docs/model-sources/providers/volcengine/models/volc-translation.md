@@ -14,6 +14,14 @@
 
 **共享规格和接入**  专用 TranslateText 请求使用独立主机和签名鉴权。未证实该短名及现有方舟对话端点适用。 [ark-trans-v151](../SOURCES.md#ark-trans-v151)
 
+## 2026-12-26 批次 152 复核
+
+**北京按量 API**  官方 Node.js SDK 通过 TranslateText 操作发起独立签名请求，未确认当前短名映射。V1 禁止菜单选用，V2 拒绝未适配协议。 [ark-sdk-mt-v152](../SOURCES.md#ark-sdk-mt-v152)、[ark-trans-v152](../SOURCES.md#ark-trans-v152)
+
+**共享规格**  官方 Node.js SDK 通过 TranslateText 操作发起独立签名请求，未确认当前短名映射。保留本地标识，不据接口说明补模型事实。 [ark-sdk-mt-v152](../SOURCES.md#ark-sdk-mt-v152)、[ark-trans-v152](../SOURCES.md#ark-trans-v152)
+
+v10.0.225 的原始对话入口没有为此短名提供所需协议。V1 的 `extra.deprecated` 仅用于选择器，不能保证阻断显式调用。候选 V2 在协议层标记 `unsupported`。
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -30,11 +38,16 @@
   "serviceType": [
     "translation"
   ],
+  "description": "火山引擎机器翻译，支持多语种互译",
   "capabilities": [
     "translation",
     "multilingual",
     "chinese_optimized"
-  ]
+  ],
+  "extra": {
+    "deprecated": true,
+    "deprecationNotice": "机器翻译需要独立的 TranslateText 签名接口，当前接入未适配。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -43,7 +56,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `volc-translation` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [ark-trans-v151](../SOURCES.md#ark-trans-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `db122b875c7b59baec587c6f6396f19ae87f927a8ed70a80fb255b17daa2fa41` |
+| `volc-translation` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [ark-sdk-mt-v152](../SOURCES.md#ark-sdk-mt-v152)、[ark-trans-v152](../SOURCES.md#ark-trans-v152)、[ark-trans-v151](../SOURCES.md#ark-trans-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `ed4edf4ea37ffed703a643c68a04873a3fb145a3fad013a456722e9d359abf71` |
 
 ### compute/model-specs/volcengine.json
 
@@ -70,7 +83,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `volc-translation` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [ark-trans-v151](../SOURCES.md#ark-trans-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `6d7a8eb0de1238718b1363aed9e105bef3de13e253e8e7bcb7fd9c9cdc9012c1` |
+| `volc-translation` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [ark-sdk-mt-v152](../SOURCES.md#ark-sdk-mt-v152)、[ark-trans-v152](../SOURCES.md#ark-trans-v152)、[ark-trans-v151](../SOURCES.md#ark-trans-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `6d7a8eb0de1238718b1363aed9e105bef3de13e253e8e7bcb7fd9c9cdc9012c1` |
 
 ## 下次更新核查
 

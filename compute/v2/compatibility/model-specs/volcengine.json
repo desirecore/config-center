@@ -97,19 +97,16 @@
     },
     {
       "displayName": "豆包 2.0 Lite",
-      "family": "doubao-seed-2",
       "match": {
         "exact": [
-          "doubao-seed-2.0-lite"
-        ],
-        "patterns": [
-          "doubao-seed-2.0-lite*"
+          "doubao-seed-2.0-lite",
+          "doubao-seed-2-0-lite-260428"
         ]
       },
       "id": "doubao-seed-2.0-lite",
       "spec": {
-        "contextWindow": 256000,
-        "maxOutputTokens": 32000,
+        "contextWindow": 262144,
+        "maxOutputTokens": 131072,
         "capabilities": [
           "chat",
           "reasoning",
@@ -125,24 +122,22 @@
           "chat"
         ],
         "defaultTemperature": 1,
-        "description": "豆包 Seed 2.0 全模态均衡模型，支持视频/图像/音频/文本统一理解"
+        "description": "豆包 Seed 2.0 全模态均衡模型，支持视频/图像/音频/文本统一理解",
+        "supportsReasoning": true
       }
     },
     {
       "displayName": "豆包 2.0 Mini",
-      "family": "doubao-seed-2",
       "match": {
         "exact": [
-          "doubao-seed-2.0-mini"
-        ],
-        "patterns": [
-          "doubao-seed-2.0-mini*"
+          "doubao-seed-2.0-mini",
+          "doubao-seed-2-0-mini-260428"
         ]
       },
       "id": "doubao-seed-2.0-mini",
       "spec": {
-        "contextWindow": 256000,
-        "maxOutputTokens": 32000,
+        "contextWindow": 262144,
+        "maxOutputTokens": 131072,
         "capabilities": [
           "chat",
           "reasoning",
@@ -159,7 +154,8 @@
           "chat"
         ],
         "defaultTemperature": 1,
-        "description": "豆包 Seed 2.0 全模态轻量模型，低延迟高并发，支持全模态理解"
+        "description": "豆包 Seed 2.0 全模态轻量模型，低延迟高并发，支持全模态理解",
+        "supportsReasoning": true
       }
     },
     {
@@ -971,6 +967,30 @@
       "id": "deepseek-v4.1-flash-economy",
       "spec": {
         "description": "DeepSeek V4.1 Flash Economy，方舟套餐独立标识，仅用于精确匹配。"
+      }
+    },
+    {
+      "displayName": "豆包 Seed 2.0 Lite 260215",
+      "match": {
+        "exact": [
+          "doubao-seed-2-0-lite-260215"
+        ]
+      },
+      "id": "doubao-seed-2-0-lite-260215",
+      "spec": {
+        "description": "豆包 Seed 2.0 Lite，260215 旧版本已于 2026-10-22 停止服务，仅作历史精确匹配。"
+      }
+    },
+    {
+      "displayName": "豆包 Seed 2.0 Mini 260215",
+      "match": {
+        "exact": [
+          "doubao-seed-2-0-mini-260215"
+        ]
+      },
+      "id": "doubao-seed-2-0-mini-260215",
+      "spec": {
+        "description": "豆包 Seed 2.0 Mini，260215 旧版本已于 2026-10-22 停止服务，仅作历史精确匹配。"
       }
     }
   ]

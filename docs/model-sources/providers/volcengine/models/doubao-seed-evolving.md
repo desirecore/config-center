@@ -23,6 +23,10 @@
 
 个人版套餐列明 1024K 窗口、256K 最大输出，支持文本、图片、视频输入。K 参照同平台 256K 对应 262144 的口径换算。仅按套餐明列模态登记，未继承按量渠道的音频能力。套餐不继承按量费率，独立工具、采样、思考回放与账号权益待验。
 
+## 2026-12-26 批次 152 复核
+
+**北京个人套餐**  个人套餐预算取 1024000 / 256000。参考 Pi 与 OpenCode 的同名示例，原有更低值不扩大。字段按官方套餐 K 表与 Pi 同名示例均可支持的预算登记，不声称示例就是上游硬上限。 [ark-cp-v152](../SOURCES.md#ark-cp-v152)、[ark-cp-pi-v152](../SOURCES.md#ark-cp-pi-v152)、[ark-cp-oc-v152](../SOURCES.md#ark-cp-oc-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -132,8 +136,8 @@
     "chat"
   ],
   "description": "方舟 Coding Plan 个人版，豆包 Seed Evolving，按套餐额度抵扣。",
-  "contextWindow": 1048576,
-  "maxOutputTokens": 262144,
+  "contextWindow": 1024000,
+  "maxOutputTokens": 256000,
   "capabilities": [
     "chat",
     "vision",
@@ -149,7 +153,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-evolving` | 1048576 / 262144 | 套餐：未声明 / 未声明 | `modelName`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、`contextWindow`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、`maxOutputTokens`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | [ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226) | partial | `a95ab16273028a1d0637a6e012798ff5ca891f2219bb9b6a371c2f18812bf931` |
+| `doubao-seed-evolving` | 1024000 / 256000 | 套餐：未声明 / 未声明 | `modelName`→[ark-cp-v152](../SOURCES.md#ark-cp-v152)、`maxOutputTokens`→[ark-cp-v152](../SOURCES.md#ark-cp-v152)、`contextWindow`→[ark-cp-v152](../SOURCES.md#ark-cp-v152) | [ark-cp-v152](../SOURCES.md#ark-cp-v152)、[ark-cp-pi-v152](../SOURCES.md#ark-cp-pi-v152)、[ark-cp-oc-v152](../SOURCES.md#ark-cp-oc-v152)、[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226) | partial | `c62691df0f685a77bebd83badeab0b80cb6630c74da38f1cfdfce27cc955eed1` |
 
 ## 下次更新核查
 

@@ -5,7 +5,15 @@
 - 精确模型 ID：`mimo-x-flash-preview`。
 - 原始记录于 2026-10-03 迁移。此次补证范围见下文，尚未实测账号。
 
-## 2026-12-26 字段复核
+## 2026-12-26 目录与源码复核（批次 152）
+
+**接入面** MiMo Code 按登录端点使用动态目录。开放平台目录请求需鉴权，未确认桌面邀测代号可作 API 参数。V1 与 V2 均不列入默认候选，保留邀测账号的显式配置。 [v152-xiaomi-plugin](../SOURCES.md#v152-xiaomi-plugin)、[v152-xiaomi-catalog](../SOURCES.md#v152-xiaomi-catalog)、[v152-xm-list](../SOURCES.md#v152-xm-list)、[v152-xm-mimo-cn](../SOURCES.md#v152-xm-mimo-cn)
+
+**共享规格** 小米发布记录和 API 型号表均未列出此桌面邀测代号。官方客户端不以陈旧快照恢复缺失模型，百万窗口与图像能力仍为待核配置。 [v152-xm-latest](../SOURCES.md#v152-xm-latest)、[v152-xm-mimo-api](../SOURCES.md#v152-xm-mimo-api)、[v152-xm-mimo-cn](../SOURCES.md#v152-xm-mimo-cn)、[v152-xiaomi-catalog](../SOURCES.md#v152-xiaomi-catalog)
+
+该接入的 `extra.deprecated` 用于兼容旧客户端的候选筛选。下方提示仅说明资格限制，不代表原厂宣布停服。
+
+## 2026-12-26 首轮核查（批次 151）
 
 **按量接口** 桌面邀测公告确认预览代号，未在开放平台公开清单和价格表查到同名 API。保留内测条目，图像能力和百万窗口未在 API 侧核实。 [xm-cn-preview-review-20261226](../SOURCES.md#xm-cn-preview-review-20261226)、[xm-list-review-20261226](../SOURCES.md#xm-list-review-20261226)、[xm-price-review-20261226](../SOURCES.md#xm-price-review-20261226)
 
@@ -37,7 +45,10 @@
   "capabilities": [
     "chat",
     "vision"
-  ]
+  ],
+  "description": "MiMo-X-Flash Preview，桌面邀测型号，开放平台调用权限、窗口与图像支持待核",
+  "extra.deprecated": true,
+  "extra.deprecationNotice": "MiMo-X 预览型号仅限获邀内测。请确认账号具有相应接口权限，桌面邀测资格不保证开放平台可用。"
 }
 ```
 <!-- source-details:end -->
@@ -46,7 +57,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mimo-x-flash-preview` | 1000000 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [xiaomi](../SOURCES.md#xiaomi)、[xm-cn-preview-review-20261226](../SOURCES.md#xm-cn-preview-review-20261226)、[xm-list-review-20261226](../SOURCES.md#xm-list-review-20261226)、[xm-price-review-20261226](../SOURCES.md#xm-price-review-20261226) | pending | `e4a203fd34a794bb1160d070d45d68020ff1adc17e4b27a1d8db123da0c1fc22` |
+| `mimo-x-flash-preview` | 1000000 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [xiaomi](../SOURCES.md#xiaomi)、[xm-cn-preview-review-20261226](../SOURCES.md#xm-cn-preview-review-20261226)、[xm-list-review-20261226](../SOURCES.md#xm-list-review-20261226)、[xm-price-review-20261226](../SOURCES.md#xm-price-review-20261226)、[v152-xiaomi-plugin](../SOURCES.md#v152-xiaomi-plugin)、[v152-xiaomi-catalog](../SOURCES.md#v152-xiaomi-catalog)、[v152-xm-list](../SOURCES.md#v152-xm-list)、[v152-xm-mimo-cn](../SOURCES.md#v152-xm-mimo-cn) | pending | `c1c02526a55075659009e32063b1406f208163b3c0b082fca469a82960283ee1` |
 
 ### compute/model-specs/xiaomi.json
 
@@ -65,7 +76,8 @@
   "spec.capabilities": [
     "chat",
     "vision"
-  ]
+  ],
+  "spec.description": "MiMo-X-Flash Preview，桌面邀测型号，开放平台调用权限、窗口与图像支持待核"
 }
 ```
 <!-- source-details:end -->
@@ -74,7 +86,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mimo-x-flash-preview` | 1000000 / 未声明 | 非计价主数据 | 待核实 | [xiaomi](../SOURCES.md#xiaomi)、[xm-cn-preview-review-20261226](../SOURCES.md#xm-cn-preview-review-20261226)、[xm-list-review-20261226](../SOURCES.md#xm-list-review-20261226)、[xm-price-review-20261226](../SOURCES.md#xm-price-review-20261226) | pending | `bdbd179f0ebe3a338a2e119162963733f73f318b3e4c79e666b0379c94bcac5c` |
+| `mimo-x-flash-preview` | 1000000 / 未声明 | 非计价主数据 | 待核实 | [xiaomi](../SOURCES.md#xiaomi)、[xm-cn-preview-review-20261226](../SOURCES.md#xm-cn-preview-review-20261226)、[xm-list-review-20261226](../SOURCES.md#xm-list-review-20261226)、[xm-price-review-20261226](../SOURCES.md#xm-price-review-20261226)、[v152-xm-latest](../SOURCES.md#v152-xm-latest)、[v152-xm-mimo-api](../SOURCES.md#v152-xm-mimo-api)、[v152-xm-mimo-cn](../SOURCES.md#v152-xm-mimo-cn)、[v152-xiaomi-catalog](../SOURCES.md#v152-xiaomi-catalog) | pending | `d1d7035974aa2cee441060683e7ebb984805badec165f0177bbecab2f2a3bc15` |
 
 ## 下次更新核查
 

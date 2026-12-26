@@ -18,6 +18,10 @@
 <!-- source-config: compute/providers/mistral.json -->
 <!-- source-config-fingerprint: 3ac1dc9699af3a662e59037cb08de245e9f2f87c305c7df345445d4e3754b07a -->
 
+## 2026-12-26 批次 152
+
+原厂 [最新型号表](../SOURCES.md#m-model-index-v152) 明确将 `mistral-large-latest` 列入 Large 4。此浮动名称不继承 Large 3 的退役日期或费率。
+
 ## 关联模型
 
 - [`mistral-large-4`](../models/mistral-large-4.md)

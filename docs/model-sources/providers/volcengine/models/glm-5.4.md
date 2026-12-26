@@ -10,6 +10,10 @@
 
 **套餐接入**  个人套餐仅列 1024K 窗口和 128K 输出。当前数值为跨端点保守预算，未把它们作为官方整数上限。 [ark-cp-v151](../SOURCES.md#ark-cp-v151)
 
+## 2026-12-26 批次 152 复核
+
+**北京个人套餐**  个人套餐预算取 1000000 / 128000。套餐上限为 1024K / 128K，Pi 示例为 1024000 / 128000，保留更低的窗口。未据示例扩展原厂参数。 [ark-cp-v152](../SOURCES.md#ark-cp-v152)、[ark-cp-pi-v152](../SOURCES.md#ark-cp-pi-v152)、[ark-cp-oc-v152](../SOURCES.md#ark-cp-oc-v152)、[ark-plan-list-v152](../SOURCES.md#ark-plan-list-v152)、[ark-api-plan-v152](../SOURCES.md#ark-api-plan-v152)
+
 ## 字段级来源记录
 
 ### compute/coding-plans/volcengine-coding.json
@@ -43,7 +47,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5.4` | 1000000 / 128000 | 套餐：未声明 / 未声明 | `modelName`→[ark-cp-v151](../SOURCES.md#ark-cp-v151) | [ark-cp-v151](../SOURCES.md#ark-cp-v151)、[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226) | partial | `f2ee1dacebc1174ba5b4a1a7e644214cc90bcb3ac233095fb4ccc809a2b0bff5` |
+| `glm-5.4` | 1000000 / 128000 | 套餐：未声明 / 未声明 | `modelName`→[ark-cp-v152](../SOURCES.md#ark-cp-v152)、`maxOutputTokens`→[ark-cp-v152](../SOURCES.md#ark-cp-v152) | [ark-cp-v152](../SOURCES.md#ark-cp-v152)、[ark-cp-pi-v152](../SOURCES.md#ark-cp-pi-v152)、[ark-cp-oc-v152](../SOURCES.md#ark-cp-oc-v152)、[ark-plan-list-v152](../SOURCES.md#ark-plan-list-v152)、[ark-api-plan-v152](../SOURCES.md#ark-api-plan-v152)、[ark-cp-v151](../SOURCES.md#ark-cp-v151)、[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226) | partial | `f2ee1dacebc1174ba5b4a1a7e644214cc90bcb3ac233095fb4ccc809a2b0bff5` |
 
 <!-- source-metadata:start -->
 ```json

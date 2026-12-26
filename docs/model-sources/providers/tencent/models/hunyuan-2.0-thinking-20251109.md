@@ -14,6 +14,10 @@
 
 **共享规格**  旧套餐下线通知只列混元 2.0 短名。未找到 hunyuan-2.0-thinking-20251109 日期版本的独立输入输出和采样合同，原厂旧接入已清退。 [tedates-v151](../SOURCES.md#tedates-v151)、[migration-v151](../SOURCES.md#migration-v151)、[legacy-v151](../SOURCES.md#legacy-v151)
 
+## 2026-12-26 批次 152 复核
+
+**共享规格**　腾讯 WeKnora 历史种子精确匹配此日期版本，文本输入，支持推理。旧版文档已跳转，未证实原先相加得到的总窗口及输出限制。撤去这两项数字并限精确匹配，旧平台不恢复。 [we-data-v152](../SOURCES.md#we-data-v152) [we-api-v152](../SOURCES.md#we-api-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -77,19 +81,20 @@
 <!-- source-details: {"config":"compute/model-specs/tencent.json","id":"hunyuan-2.0-thinking-20251109"} -->
 ```json
 {
-  "spec.contextWindow": 196608,
-  "spec.maxOutputTokens": 65536,
-  "spec.serviceType": [
-    "reasoning"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "reasoning",
-    "deep_thinking",
-    "long_context"
-  ],
-  "spec.supportsReasoning": true,
-  "spec.defaultTemperature": null
+  "spec": {
+    "capabilities": [
+      "chat",
+      "reasoning",
+      "deep_thinking",
+      "long_context"
+    ],
+    "serviceType": [
+      "reasoning"
+    ],
+    "defaultTemperature": null,
+    "supportsReasoning": true,
+    "description": "腾讯混元 2.0 Thinking 旧版文本模型，仅保留日期版本的精确匹配。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -98,7 +103,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `hunyuan-2.0-thinking-20251109` | 196608 / 65536 | 非计价主数据 | 待核实 | [tedates-v151](../SOURCES.md#tedates-v151)、[migration-v151](../SOURCES.md#migration-v151)、[legacy-v151](../SOURCES.md#legacy-v151)、[tencent](../SOURCES.md#tencent) | pending | `ff7c765ea5f8da2e6b3a0ba3c9744512da13691e2472a3e0d1dcdb9afa671e0d` |
+| `hunyuan-2.0-thinking-20251109` | 未声明 / 未声明 | 非计价主数据 | `id`→[we-data-v152](../SOURCES.md#we-data-v152)、`spec.supportsReasoning`→[we-data-v152](../SOURCES.md#we-data-v152) | [tedates-v151](../SOURCES.md#tedates-v151)、[migration-v151](../SOURCES.md#migration-v151)、[legacy-v151](../SOURCES.md#legacy-v151)、[tencent](../SOURCES.md#tencent)、[we-data-v152](../SOURCES.md#we-data-v152)、[we-api-v152](../SOURCES.md#we-api-v152) | historical | `b8de6ada0f1d580647cf1f71cae4da34b832e489e2098d5d92aebbddddd2769e` |
 
 ## 下次更新核查
 

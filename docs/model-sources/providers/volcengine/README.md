@@ -2,7 +2,7 @@
 
 [总索引](../../README.md) · [官网证据与边界](SOURCES.md) · [数据闭环核查](AUDIT.md)
 
-本目录包含 48 个单模型文件、3 个单接入面文件。核验日期与状态见各型号页。
+本目录包含 50 个单模型文件、3 个单接入面文件。核验日期与状态见各型号页。
 
 ## 接入面
 
@@ -11,6 +11,9 @@
 - [compute/model-specs/volcengine.json](access/model-specs--volcengine.md)
 
 ## 模型
+
+- [`doubao-seed-2-0-lite-260215`](models/doubao-seed-2-0-lite-260215.md)
+- [`doubao-seed-2-0-mini-260215`](models/doubao-seed-2-0-mini-260215.md)
 
 - [`doubao-seed-2.2-turbo`](models/doubao-seed-2.2-turbo.md)
 - [`coze-2.2-turbo`](models/coze-2.2-turbo.md)

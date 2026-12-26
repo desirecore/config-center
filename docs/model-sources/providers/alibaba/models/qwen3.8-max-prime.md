@@ -5,7 +5,11 @@
 - 精确模型 ID：`qwen3.8-max-prime`。
 - 原始记录于 2026-10-03 迁移。此次补证范围见下文，尚未实测账号。
 
-## 2026-12-26 字段复核
+## 2026-12-26 目录与源码复核（批次 152）
+
+该规格仅绑定 OpenRouter 的 qwen/qwen3.8-max-prime。唯一公开的 Alibaba 端点明确 1000000 窗口和推理参数，单独核对这两个字段。未确认百炼按量接口存在同名调用 ID。 [v152-openr-prime](../SOURCES.md#v152-openr-prime)、[v152-ali-qwen3-8-max](../SOURCES.md#v152-ali-qwen3-8-max)
+
+## 2026-12-26 首轮核查（批次 151）
 
 百炼候选型号页只有页面壳，历史发布清单未确认完整 ID。平台托管合同不能用作百炼原厂窗口与推理参数的证明。 [ali-qwen3-8-max-prime-review-20261226](../SOURCES.md#ali-qwen3-8-max-prime-review-20261226)、[ali-newly-released-models-review-20261226](../SOURCES.md#ali-newly-released-models-review-20261226)
 
@@ -47,7 +51,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.8-max-prime` | 1000000 / 未声明 | 非计价主数据 | `id`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen3-8-max-prime-review-20261226](../SOURCES.md#ali-qwen3-8-max-prime-review-20261226)、[ali-newly-released-models-review-20261226](../SOURCES.md#ali-newly-released-models-review-20261226) | partial | `e93017da4e52835bd99919c56c10ceabbcf9afd0b3c93ba57f3e67d783d0af7f` |
+| `qwen3.8-max-prime` | 1000000 / 未声明 | 非计价主数据 | `spec.contextWindow`→[v152-openr-prime](../SOURCES.md#v152-openr-prime)、`spec.supportsReasoning`→[v152-openr-prime](../SOURCES.md#v152-openr-prime) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen3-8-max-prime-review-20261226](../SOURCES.md#ali-qwen3-8-max-prime-review-20261226)、[ali-newly-released-models-review-20261226](../SOURCES.md#ali-newly-released-models-review-20261226)、[v152-openr-prime](../SOURCES.md#v152-openr-prime)、[v152-ali-qwen3-8-max](../SOURCES.md#v152-ali-qwen3-8-max) | partial | `e93017da4e52835bd99919c56c10ceabbcf9afd0b3c93ba57f3e67d783d0af7f` |
 
 ## 下次更新核查
 

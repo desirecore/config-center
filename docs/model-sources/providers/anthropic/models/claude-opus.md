@@ -5,6 +5,10 @@
 - 精确模型 ID：`claude-opus`。
 - 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
 
+## 2026-12-26 批次 152 核查
+
+**共享规格**　官方 SDK 将 Opus 作为系列，窗口、输出及思考能力按具体模型返回。未取得账号级响应。保留本地家族键与对话分类，撤掉旧的 1000000 窗口、128000 输出和跨代能力继承。 [claude-line-v152](../SOURCES.md#claude-line-v152) [claude-id-v152](../SOURCES.md#claude-id-v152) [claude-info-v152](../SOURCES.md#claude-info-v152) [claude-retrieve-v152](../SOURCES.md#claude-retrieve-v152) [claude-catalog-v152](../SOURCES.md#claude-catalog-v152)
+
 ## 2026-12-26 批次 151 核查
 
 **共享规格**　Opus 仅用于该家族的本地兜底匹配，官方型号页按具体代际列出限制。Claude Code 的动态别名会滚动升级，不能据此为此短名确认统一的窗口、输出或推理合同。 [a-overview-v151](../SOURCES.md#a-overview-v151) [a-code-models-v151](../SOURCES.md#a-code-models-v151)
@@ -26,20 +30,16 @@
 <!-- source-details: {"config":"compute/model-specs/anthropic.json","id":"claude-opus"} -->
 ```json
 {
-  "spec.contextWindow": 1000000,
-  "spec.maxOutputTokens": 128000,
-  "spec.serviceType": [
-    "chat"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "reasoning",
-    "code",
-    "vision",
-    "tool_use",
-    "long_context"
-  ],
-  "spec.supportsReasoning": true
+  "family": "claude-opus",
+  "spec": {
+    "capabilities": [
+      "chat"
+    ],
+    "serviceType": [
+      "chat"
+    ],
+    "description": "Claude Opus 家族匹配项。上下文、输出和可用能力以实际版本为准。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -48,7 +48,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `claude-opus` | 1000000 / 128000 | 非计价主数据 | 待核实 | [claude-models](../SOURCES.md#claude-models)、[a-overview-v151](../SOURCES.md#a-overview-v151)、[a-code-models-v151](../SOURCES.md#a-code-models-v151) | pending | `dcfa611a14501c353ede081302d5dcf601f4713daa7c9d66eed89b8398ef6991` |
+| `claude-opus` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [claude-models](../SOURCES.md#claude-models)、[a-overview-v151](../SOURCES.md#a-overview-v151)、[a-code-models-v151](../SOURCES.md#a-code-models-v151)、[claude-line-v152](../SOURCES.md#claude-line-v152)、[claude-id-v152](../SOURCES.md#claude-id-v152)、[claude-info-v152](../SOURCES.md#claude-info-v152)、[claude-retrieve-v152](../SOURCES.md#claude-retrieve-v152)、[claude-catalog-v152](../SOURCES.md#claude-catalog-v152) | pending | `71f438ceb97147a76031a4a12b03d3c648b3fe4b712484033ab40e11f800b3bc` |
 
 ## 下次更新核查
 

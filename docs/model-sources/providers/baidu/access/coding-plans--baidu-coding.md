@@ -22,6 +22,10 @@
 
 [停售通知](../SOURCES.md#bd-stop-plan-review-20261226) 明确 2026-07-13 10:00 起停止新购，原订阅可用至有效期结束。[套餐指南](../SOURCES.md#bd-plan-review-20261226) 仅列 deepseek-v4-pro 和 glm-5.1 两个固定名称。qianfan-code-latest 改由订阅控制台选型。未用按量端点的下线通知判定套餐停服，其他旧入口是否仍可使用需要核对存量账号。
 
+## 2026-12-26 目录与源码复核（批次 152）
+
+官方[迁移说明](../SOURCES.md#v152-bd-report)和[授权协议](../SOURCES.md#v152-bd-renewal)将有效期内存量权益与迁移后的 Token Plan 分开。公开[固定型号表](../SOURCES.md#v152-bd-oldplan)只有 deepseek-v4-pro 和 glm-5.1，控制台选型仍使用 qianfan-code-latest。其他八条入口保留给存量配置，V1 使用 `extra.deprecated`，候选 V2 同步关闭默认选择并保留显式请求资格。实际可用性按原订阅单独验证。
+
 ## 关联模型
 
 - [`qianfan-code-latest`](../models/qianfan-code-latest.md)

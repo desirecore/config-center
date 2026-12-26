@@ -13,6 +13,10 @@
 
 OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。本次只复核标识和费用，既有窗口与能力按各自证据保留。
 
+## 2026-12-26 目录与源码复核（批次 152）
+
+当前公开目录有一个 Alibaba 端点。窗口 1000000，独立最大输入 983616，最大输出 131072。支持工具与推理，但 tool_choice 仅允许 auto 和 none。V1 保留普通工具并禁用强制工具，V2 同步约束和独立输入上限。报价不变。 [v152-openr-prime](../SOURCES.md#v152-openr-prime)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -40,6 +44,7 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实
   "outputPrice": 12,
   "maxOutputTokens": 131072,
   "extra": {
+    "forcedToolChoiceUnsupported": true,
     "cachedInputPrice": 0.5,
     "pricingNotes": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。"
   }
@@ -51,7 +56,7 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen/qwen3.8-max-prime` | 1000000 / 131072 | USD：4 / 12 | `contextWindow`→[openrouter-api](../SOURCES.md#openrouter-api)、`inputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`maxOutputTokens`→[openrouter-api](../SOURCES.md#openrouter-api)、`modelName`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`outputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.cachedInputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226) | [openrouter-api](../SOURCES.md#openrouter-api)、[or-models-20261226](../SOURCES.md#or-models-20261226) | partial | `2728b11d3968912fbe82e4bd3b14db6b70662d3b86d6679f9598a4a529cd773e` |
+| `qwen/qwen3.8-max-prime` | 1000000 / 131072 | USD：4 / 12 | `contextWindow`→[v152-openr-prime](../SOURCES.md#v152-openr-prime)、`inputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`maxOutputTokens`→[v152-openr-prime](../SOURCES.md#v152-openr-prime)、`modelName`→[v152-openr-prime](../SOURCES.md#v152-openr-prime)、`outputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.cachedInputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.forcedToolChoiceUnsupported`→[v152-openr-prime](../SOURCES.md#v152-openr-prime) | [openrouter-api](../SOURCES.md#openrouter-api)、[or-models-20261226](../SOURCES.md#or-models-20261226)、[v152-openr-prime](../SOURCES.md#v152-openr-prime) | partial | `ba24a840b90a5942b500a117368e03c669de8aa1f68339e9a412258b1bff9d21` |
 
 ## 下次更新核查
 

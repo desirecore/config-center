@@ -28,9 +28,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "无问芯穹 Coding Plan，DeepSeek V3 编程优化",
-      "contextWindow": 128000,
-      "maxOutputTokens": 8192,
+      "description": "无问芯穹旧套餐兼容标识，调用前请在服务列表核对实际模型 ID 与限额。",
       "capabilities": [
         "chat",
         "reasoning",

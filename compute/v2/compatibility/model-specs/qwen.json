@@ -1025,7 +1025,7 @@
           "translation"
         ],
         "defaultTemperature": 0.65,
-        "description": "通义千问翻译，中英日韩等多语种互译"
+        "description": "历史翻译兼容名，原厂型号与参数待核"
       }
     },
     {
@@ -1053,7 +1053,7 @@
           "chat"
         ],
         "defaultTemperature": 0.7,
-        "description": "通义千问3 Coder 编程模型（通过 OpenRouter 提供，:free 层）"
+        "description": "Qwen3 Coder 旧免费路由兼容名，原厂型号与参数待核"
       }
     },
     {
@@ -1214,7 +1214,7 @@
       },
       "id": "qwen3-coder-plus",
       "spec": {
-        "description": "精确绑定已有接入型号，参数未核实；identity-only规格不继承旧family能力、窗口、协议或自动路由资格。"
+        "description": "百炼历史编程型号，仅保留精确名称，不从相邻型号继承能力或限额"
       }
     },
     {
@@ -1227,7 +1227,7 @@
       },
       "id": "qwen3-coder-next",
       "spec": {
-        "description": "精确绑定已有接入型号，参数未核实；identity-only规格不继承旧family能力、窗口、协议或自动路由资格。"
+        "description": "百炼历史编程型号，仅保留精确名称，不从相邻型号继承能力或限额"
       }
     },
     {

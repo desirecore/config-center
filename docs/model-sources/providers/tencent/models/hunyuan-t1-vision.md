@@ -14,6 +14,10 @@
 
 **共享规格**  当前协议表列出 hunyuan-t1-vision-20250916。12 月 30 日下线通知针对该日期版本，不能替代未标日期的视觉短名证明。 [teapi-v151](../SOURCES.md#teapi-v151)、[te3ret-v151](../SOURCES.md#te3ret-v151)
 
+## 2026-12-26 批次 152 复核
+
+**共享规格**　混元官方示例使用 20250916 日期版。腾讯两份开源目录对日期版还分别给出 28000/20000 与 40000/24000，均未证实无后缀旧名的限额。去掉未证窗口、输出及宽泛匹配。 [tvision-v152](../SOURCES.md#tvision-v152) [we-data-v152](../SOURCES.md#we-data-v152) [t-campus-v152](../SOURCES.md#t-campus-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -68,22 +72,23 @@
 <!-- source-details: {"config":"compute/model-specs/tencent.json","id":"hunyuan-t1-vision"} -->
 ```json
 {
-  "spec.contextWindow": 131072,
-  "spec.maxOutputTokens": 32768,
-  "spec.serviceType": [
-    "reasoning"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "reasoning",
-    "deep_thinking",
-    "code",
-    "math",
-    "vision",
-    "image_understanding"
-  ],
-  "spec.supportsReasoning": true,
-  "spec.defaultTemperature": null
+  "spec": {
+    "capabilities": [
+      "chat",
+      "reasoning",
+      "deep_thinking",
+      "code",
+      "math",
+      "vision",
+      "image_understanding"
+    ],
+    "serviceType": [
+      "reasoning"
+    ],
+    "defaultTemperature": null,
+    "supportsReasoning": true,
+    "description": "混元 T1 Vision 兼容短名。具体限额需按版本和入口确认。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -92,7 +97,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `hunyuan-t1-vision` | 131072 / 32768 | 非计价主数据 | 待核实 | [teapi-v151](../SOURCES.md#teapi-v151)、[te3ret-v151](../SOURCES.md#te3ret-v151)、[tencent](../SOURCES.md#tencent) | pending | `4a80d50b9ed7878d6d705c0f97696bf018ee19c9208c774e0b942050277c8ee6` |
+| `hunyuan-t1-vision` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [teapi-v151](../SOURCES.md#teapi-v151)、[te3ret-v151](../SOURCES.md#te3ret-v151)、[tencent](../SOURCES.md#tencent)、[tvision-v152](../SOURCES.md#tvision-v152)、[we-data-v152](../SOURCES.md#we-data-v152)、[t-campus-v152](../SOURCES.md#t-campus-v152) | pending | `318c31026e3f1b9d37a0ed32b9f006dea32d3407efc108f7b3380907ed11d8c8` |
 
 ## 下次更新核查
 

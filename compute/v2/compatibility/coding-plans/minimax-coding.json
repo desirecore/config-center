@@ -99,14 +99,23 @@
       "serviceType": [
         "tts"
       ],
-      "description": "speech-2.8-hd，存量订阅的可用性和额度以账号权益为准。",
+      "description": "speech-2.8-hd，同步合成每次少于 10000 字符。可用性和额度以账号权益为准。",
       "capabilities": [
         "tts",
         "multilingual",
         "emotion_control",
         "voice_clone"
       ],
-      "source": "preset"
+      "source": "preset",
+      "extra": {
+        "maxTextLength": 9999,
+        "supportedFormats": [
+          "mp3",
+          "wav",
+          "pcm",
+          "flac"
+        ]
+      }
     },
     {
       "modelName": "speech-2.8-turbo",
@@ -114,14 +123,23 @@
       "serviceType": [
         "tts"
       ],
-      "description": "speech-2.8-turbo，存量订阅的可用性和额度以账号权益为准。",
+      "description": "speech-2.8-turbo，同步合成每次少于 10000 字符。可用性和额度以账号权益为准。",
       "capabilities": [
         "tts",
         "multilingual",
         "emotion_control",
         "fast"
       ],
-      "source": "preset"
+      "source": "preset",
+      "extra": {
+        "maxTextLength": 9999,
+        "supportedFormats": [
+          "mp3",
+          "wav",
+          "pcm",
+          "flac"
+        ]
+      }
     },
     {
       "modelName": "image-01",
@@ -129,12 +147,15 @@
       "serviceType": [
         "image_gen"
       ],
-      "description": "image-01，存量订阅的可用性和额度以账号权益为准。",
+      "description": "image-01，提示词最多 1500 字符。存量套餐授权另核。",
       "capabilities": [
         "image_generation",
         "subject_reference"
       ],
-      "source": "preset"
+      "source": "preset",
+      "extra": {
+        "maxPromptLength": 1500
+      }
     },
     {
       "modelName": "image-01-live",
@@ -142,13 +163,16 @@
       "serviceType": [
         "image_gen"
       ],
-      "description": "image-01-live，存量订阅的可用性和额度以账号权益为准。",
+      "description": "image-01-live，提示词最多 1500 字符。存量套餐授权另核。",
       "capabilities": [
         "image_generation",
         "style_control",
         "subject_reference"
       ],
-      "source": "preset"
+      "source": "preset",
+      "extra": {
+        "maxPromptLength": 1500
+      }
     },
     {
       "modelName": "MiniMax-Hailuo-2.3",
@@ -156,14 +180,21 @@
       "serviceType": [
         "video_gen"
       ],
-      "description": "MiniMax-Hailuo-2.3，存量订阅的可用性和额度以账号权益为准。",
+      "description": "文生或图生视频，768P 支持 6 或 10 秒，1080P 仅 6 秒。可用性以套餐为准。",
       "capabilities": [
         "video_generation",
         "text_to_video",
         "image_to_video",
         "camera_control"
       ],
-      "source": "preset"
+      "source": "preset",
+      "extra": {
+        "maxVideoDuration": 10,
+        "supportedResolutions": [
+          "768p",
+          "1080p"
+        ]
+      }
     },
     {
       "modelName": "MiniMax-Hailuo-2.3-Fast",
@@ -171,13 +202,20 @@
       "serviceType": [
         "video_gen"
       ],
-      "description": "MiniMax-Hailuo-2.3-Fast，存量订阅的可用性和额度以账号权益为准。",
+      "description": "仅图生视频，768P 支持 6 或 10 秒，1080P 仅 6 秒。可用性以套餐为准。",
       "capabilities": [
         "video_generation",
         "image_to_video",
         "fast"
       ],
-      "source": "preset"
+      "source": "preset",
+      "extra": {
+        "maxVideoDuration": 10,
+        "supportedResolutions": [
+          "768p",
+          "1080p"
+        ]
+      }
     },
     {
       "modelName": "music-2.6",
@@ -185,7 +223,7 @@
       "serviceType": [
         "music_gen"
       ],
-      "description": "MiniMax 歌曲生成，原厂音乐服务已停止向新用户开放。存量套餐的可用性和额度以账号为准。",
+      "description": "存量音乐入口。新用户无法开通，套餐是否包含该型号及额度需按账号确认。",
       "capabilities": [
         "music_generation",
         "lyrics_input",

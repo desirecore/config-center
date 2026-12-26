@@ -5,6 +5,14 @@
 - 精确模型 ID：`sonar-pro`。
 - 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
 
+## 2026-12-26 批次 152 核查
+
+**原厂接入**　保留 200000 / 8192 作为旧直连的本地窗口和输出预算。OpenAPI 只列 max_tokens 请求上界 128000，Python 和 Node SDK 均未证明该型号的实际窗口或输出上限。 [p-openapi-v152](../SOURCES.md#p-openapi-v152) [p-python-v152](../SOURCES.md#p-python-v152) [p-node-v152](../SOURCES.md#p-node-v152) [p-mapping-v152](../SOURCES.md#p-mapping-v152) [p-migration-v152](../SOURCES.md#p-migration-v152) [p-release-v152](../SOURCES.md#p-release-v152) [p-account-v152](../SOURCES.md#p-account-v152)
+
+原厂旧接口枚举了这一精确 ID。Python 与 Node 的生成客户端均使用 `/chat/completions`，该路径与 `/v1/sonar` 对应。请求约束 `0 < max_tokens ≤ 128000` 只校验请求值。通用的 `reasoning_effort` 选项不能证明此型号支持各档。网页搜索、引用和外部工具调用各自独立。
+
+**共享规格**　SDK 和 OpenAPI 未单列转发后的硬上限，移出共享窗口与输出值。旧标识的预算仅在兼容入口保留。 [p-openapi-v152](../SOURCES.md#p-openapi-v152) [p-python-v152](../SOURCES.md#p-python-v152) [p-node-v152](../SOURCES.md#p-node-v152) [p-mapping-v152](../SOURCES.md#p-mapping-v152) [p-migration-v152](../SOURCES.md#p-migration-v152) [p-release-v152](../SOURCES.md#p-release-v152) [p-account-v152](../SOURCES.md#p-account-v152)
+
 ## 2026-12-26 批次 151 核查
 
 **原厂接入**　Sonar Chat Completions 自 2026-09-27 结束原支持，同步和流式仍逐步转发，异步停止。原厂建议迁移到 Agent API 的 fast 档，未取得旧 ID 转发后独立费率，撤下原固定报价。 [p-mark-v151](../SOURCES.md#p-mark-v151) [p-how-v151](../SOURCES.md#p-how-v151) [p-price-v151](../SOURCES.md#p-price-v151)
@@ -29,19 +37,22 @@
 <!-- source-details: {"config":"compute/providers/perplexity.json","id":"sonar-pro"} -->
 ```json
 {
-  "contextWindow": 200000,
-  "maxOutputTokens": 8192,
+  "displayName": "Sonar Pro",
   "serviceType": [
     "chat"
   ],
+  "description": "Sonar Pro 兼容接入。仅支持同步和流式转发，窗口与输出数值为本地规划预算。",
+  "contextWindow": 200000,
+  "maxOutputTokens": 8192,
   "capabilities": [
     "chat",
     "web_search",
     "reasoning",
     "citation"
   ],
-  "extra.pricingNotes": "Sonar 转发后的单价、工具费用和各档请求费尚未逐项公布。按实际账单结算，未预填固定费用。",
-  "description": "Sonar Pro 兼容入口，原厂同步和流式请求按型号逐步转交 Agent API，异步请求已停止。"
+  "extra": {
+    "pricingNotes": "Sonar 转发后的单价、工具费用和各档请求费尚未逐项公布。按实际账单结算，未预填固定费用。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -50,7 +61,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `sonar-pro` | 200000 / 8192 | USD：未声明 / 未声明 | `modelName`→[p-mark-v151](../SOURCES.md#p-mark-v151) | [perplexity](../SOURCES.md#perplexity)、[p-mark-v151](../SOURCES.md#p-mark-v151)、[p-how-v151](../SOURCES.md#p-how-v151)、[p-price-v151](../SOURCES.md#p-price-v151) | partial | `49a3437406f01652f5c84cf2111266fcbcd43eabc2de4fd54511944a34b05b24` |
+| `sonar-pro` | 200000 / 8192 | USD：未声明 / 未声明 | `modelName`→[p-openapi-v152](../SOURCES.md#p-openapi-v152) | [perplexity](../SOURCES.md#perplexity)、[p-mark-v151](../SOURCES.md#p-mark-v151)、[p-how-v151](../SOURCES.md#p-how-v151)、[p-price-v151](../SOURCES.md#p-price-v151)、[p-openapi-v152](../SOURCES.md#p-openapi-v152)、[p-python-v152](../SOURCES.md#p-python-v152)、[p-node-v152](../SOURCES.md#p-node-v152)、[p-mapping-v152](../SOURCES.md#p-mapping-v152)、[p-migration-v152](../SOURCES.md#p-migration-v152)、[p-release-v152](../SOURCES.md#p-release-v152)、[p-account-v152](../SOURCES.md#p-account-v152) | partial | `8d066b0b8ba28f9ad73debef465b63ea29ea5cda78f3ec93158a6d5e482eb002` |
 
 ### compute/model-specs/perplexity.json
 
@@ -61,17 +72,25 @@
 <!-- source-details: {"config":"compute/model-specs/perplexity.json","id":"sonar-pro"} -->
 ```json
 {
-  "spec.contextWindow": 200000,
-  "spec.maxOutputTokens": 8192,
-  "spec.serviceType": [
-    "chat"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "web_search",
-    "reasoning",
-    "citation"
-  ]
+  "displayName": "Sonar Pro",
+  "family": "sonar-pro",
+  "match": {
+    "exact": [
+      "sonar-pro"
+    ]
+  },
+  "spec": {
+    "capabilities": [
+      "chat",
+      "web_search",
+      "reasoning",
+      "citation"
+    ],
+    "serviceType": [
+      "chat"
+    ],
+    "description": "Sonar Pro 兼容标识，具体窗口与输出上限取决于接入端。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -80,7 +99,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `sonar-pro` | 200000 / 8192 | 非计价主数据 | `id`→[p-mark-v151](../SOURCES.md#p-mark-v151) | [perplexity](../SOURCES.md#perplexity)、[p-mark-v151](../SOURCES.md#p-mark-v151)、[p-how-v151](../SOURCES.md#p-how-v151)、[p-price-v151](../SOURCES.md#p-price-v151) | partial | `333bdfa39e2d5f1c07040e470408ed5a1efd68bc22d31a2ee524465cd84ca8d9` |
+| `sonar-pro` | 未声明 / 未声明 | 非计价主数据 | `id`→[p-openapi-v152](../SOURCES.md#p-openapi-v152) | [perplexity](../SOURCES.md#perplexity)、[p-mark-v151](../SOURCES.md#p-mark-v151)、[p-how-v151](../SOURCES.md#p-how-v151)、[p-price-v151](../SOURCES.md#p-price-v151)、[p-openapi-v152](../SOURCES.md#p-openapi-v152)、[p-python-v152](../SOURCES.md#p-python-v152)、[p-node-v152](../SOURCES.md#p-node-v152)、[p-mapping-v152](../SOURCES.md#p-mapping-v152)、[p-migration-v152](../SOURCES.md#p-migration-v152)、[p-release-v152](../SOURCES.md#p-release-v152)、[p-account-v152](../SOURCES.md#p-account-v152) | partial | `48266003d03538a30b2910b73362adf2aeb2eeed43a3705253c58ef727ca4401` |
 
 ## 下次更新核查
 

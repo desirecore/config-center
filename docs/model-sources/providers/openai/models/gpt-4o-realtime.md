@@ -5,6 +5,10 @@
 - 精确模型 ID：`gpt-4o-realtime`。
 - 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
 
+## 2026-12-26 批次 152 核查
+
+**共享规格**　官方停服表确认无后缀 ID 于 2027-01-20 关闭。SDK 仅列 Preview 系列的具体类型，原厂无后缀型号页 404、接口需认证，撤去借自预览版的 32000 窗口、4096 输出和采样默认值。 [o-rt-deprecation-v152](../SOURCES.md#o-rt-deprecation-v152) [o-rt-types-v152](../SOURCES.md#o-rt-types-v152) [o-rt-page-v152](../SOURCES.md#o-rt-page-v152) [o-rt-api-v152](../SOURCES.md#o-rt-api-v152)
+
 ## 2026-12-26 批次 151 核查
 
 **共享规格**　停服表列明旧 ID 于 2027-01-20 关闭。独立规格地址返回 404，未能确认原有窗口、采样、输出限制，不将 Preview 规格当作无后缀版本的证据。 [o-deprecations-v151](../SOURCES.md#o-deprecations-v151) [o-gpt-4o-realtime-v151](../SOURCES.md#o-gpt-4o-realtime-v151)
@@ -26,24 +30,21 @@
 <!-- source-details: {"config":"compute/model-specs/openai.json","id":"gpt-4o-realtime"} -->
 ```json
 {
-  "spec.contextWindow": 32000,
-  "spec.maxOutputTokens": 4096,
-  "spec.serviceType": [
-    "omni"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "vision",
-    "tts",
-    "asr",
-    "realtime"
-  ],
-  "spec.defaultTemperature": 0.7,
-  "spec.description": "GPT-4o Realtime 旧标识，原厂公告 2027-01-20 停服，当前未预设直连",
+  "displayName": "GPT-4o Realtime",
+  "family": "gpt-4o-realtime",
   "match": {
     "exact": [
       "gpt-4o-realtime"
     ]
+  },
+  "spec": {
+    "capabilities": [
+      "realtime"
+    ],
+    "serviceType": [
+      "omni"
+    ],
+    "description": "GPT-4o Realtime 旧标识，原厂公告 2027-01-20 停服。独立窗口与输出未公布，不继承 Preview 的数值。"
   }
 }
 ```
@@ -53,7 +54,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-4o-realtime` | 32000 / 4096 | 非计价主数据 | `id`→[o-deprecations-v151](../SOURCES.md#o-deprecations-v151) | [openai-models](../SOURCES.md#openai-models)、[o-deprecations-v151](../SOURCES.md#o-deprecations-v151)、[o-gpt-4o-realtime-v151](../SOURCES.md#o-gpt-4o-realtime-v151) | partial | `f6da048f1f983fc85d1188f3ddc062688c5bf221acb476e47b3ed6d1a8ec3720` |
+| `gpt-4o-realtime` | 未声明 / 未声明 | 非计价主数据 | `id`→[o-rt-deprecation-v152](../SOURCES.md#o-rt-deprecation-v152) | [openai-models](../SOURCES.md#openai-models)、[o-deprecations-v151](../SOURCES.md#o-deprecations-v151)、[o-gpt-4o-realtime-v151](../SOURCES.md#o-gpt-4o-realtime-v151)、[o-rt-deprecation-v152](../SOURCES.md#o-rt-deprecation-v152)、[o-rt-types-v152](../SOURCES.md#o-rt-types-v152)、[o-rt-page-v152](../SOURCES.md#o-rt-page-v152)、[o-rt-api-v152](../SOURCES.md#o-rt-api-v152) | partial | `6349aa763c70aee93191b6cb11c335250f9972010ed37d38a76b084131627b55` |
 
 ## 下次更新核查
 

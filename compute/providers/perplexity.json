@@ -19,7 +19,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "Sonar Pro 兼容入口，原厂同步和流式请求按型号逐步转交 Agent API，异步请求已停止。",
+      "description": "Sonar Pro 兼容接入。仅支持同步和流式转发，窗口与输出数值为本地规划预算。",
       "contextWindow": 200000,
       "maxOutputTokens": 8192,
       "capabilities": [
@@ -38,7 +38,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "Sonar Reasoning Pro 兼容入口，原厂同步和流式请求按型号逐步转交 Agent API，异步请求已停止。",
+      "description": "Sonar Reasoning Pro 兼容接入。仅支持同步和流式转发，窗口与输出数值为本地规划预算。",
       "contextWindow": 128000,
       "maxOutputTokens": 8192,
       "capabilities": [
@@ -57,7 +57,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "Sonar 兼容入口，原厂同步和流式请求按型号逐步转交 Agent API，异步请求已停止。",
+      "description": "Sonar 兼容接入。仅支持同步和流式转发，窗口与输出数值为本地规划预算。",
       "contextWindow": 128000,
       "maxOutputTokens": 4096,
       "capabilities": [

@@ -16,7 +16,7 @@ const options = {
   now: '2026-12-26T00:00:00Z',
 }
 
-test('Seed 2.1 日期快照使用独立的按量限制，个人套餐预算不受影响', () => {
+test('Seed 2.1 日期快照使用独立的按量限制，个人套餐预算单独核对', () => {
   for (const variant of ['pro', 'turbo']) {
     const id = `doubao-seed-2.1-${variant}`
     const provider = access('provider-volcengine-001')
@@ -30,7 +30,7 @@ test('Seed 2.1 日期快照使用独立的按量限制，个人套餐预算不�
     assert.deepEqual(result.pendingOverrides, [])
     assert.equal(spec(entry.modelRef).facts.maxInputTokens, undefined)
   }
-  assert.equal(model('coding-plans/volcengine-coding', 'doubao-seed-2.1-pro').contextWindow, 1048576)
+  assert.equal(model('coding-plans/volcengine-coding', 'doubao-seed-2.1-pro').contextWindow, 1024000)
 })
 
 test('Seedance 旧快照保留历史匹配，当前视频任务与同传短名分别核实', () => {
@@ -58,8 +58,9 @@ test('可灵任务保持协议门控，按秒计费不能冒充人民币固定�
   assert.deepEqual(model('providers/kling', 'kling-v2-master').extra.supportedResolutions, ['1080p'])
   assert.equal(model('providers/kling', 'kling-v3').extra.maxVideoDuration, 15)
   for (const id of ['kling-v2', 'kling-v2-5-turbo-pro']) {
-    assert.equal(model('providers/kling', id).extra, undefined)
-    assert.ok(sources('kling', id).every(r => r.status === 'pending'))
+    assert.equal(model('providers/kling', id), undefined)
+    assert.ok(provider.connection.tombstones.includes(id))
+    assert.deepEqual(sources('kling', id).map(r => r.status), ['historical'])
   }
 })
 
@@ -70,7 +71,7 @@ test('腾讯渠道日期公告不全局退役共享标识，其他平台短名�
     assert.equal(s.lifecycle.retiredAt, undefined)
   }
   const old = sources('tencent', 'tc-code-latest').find(r => r.config === 'compute/coding-plans/tencent-token.json')
-  assert.deepEqual(old.fieldSources.map(f => f.field), ['modelName'])
+  assert.deepEqual(old.fieldSources.map(f => f.field), ['modelName', 'capabilities.1'])
   for (const [supplier, id] of [['kwai', 'kwai-coder'], ['infini', 'deepseek-v3'], ['moorethread', 'mt-coder']]) {
     const [record] = sources(supplier, id)
     assert.equal(record.status, 'pending')

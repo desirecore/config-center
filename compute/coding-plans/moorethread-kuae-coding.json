@@ -1,0 +1,38 @@
+{
+  "id": "provider-moorethread-kuae-coding-001",
+  "provider": "moorethread-kuae-coding",
+  "brandGroup": "moorethread-kuae",
+  "label": "摩尔线程夸娥云 Coding Plan",
+  "baseUrl": "https://coding-plan-endpoint.kuaecloud.net/v1",
+  "apiFormat": "openai-completions",
+  "apiKeyRef": "moorethread-kuae-coding",
+  "apiKeyVerified": false,
+  "enabled": false,
+  "status": "unconfigured",
+  "accessMode": "coding-plan",
+  "services": [
+    "chat"
+  ],
+  "codingPlan": {
+    "quotas": {},
+    "usageTracking": {
+      "method": "none"
+    }
+  },
+  "models": [
+    {
+      "modelName": "GLM-4.7",
+      "displayName": "GLM-4.7（夸娥云）",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "夸娥云 Coding Plan，使用独立套餐密钥。实际可用性和额度取决于订阅。",
+      "capabilities": [
+        "chat",
+        "code",
+        "tool_use"
+      ],
+      "source": "preset"
+    }
+  ]
+}

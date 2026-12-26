@@ -14,6 +14,12 @@
 
 **共享规格和接入**  官方记录的 PRO 是 2.5 Turbo 模式，未确认此拼接 ID。保留兼容标识，撤下未经证实的 4K、时长与每次 2.5 元报价。 [kling-history-v151](../SOURCES.md#kling-history-v151)、[kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-price-v151](../SOURCES.md#kling-price-v151)
 
+## 2026-12-26 批次 152 复核
+
+**接入**　PRO 是旧版生成模式，现行创建接口按参数指定分辨率。未找到此拼接名的独立合同。从视频预设撤下该重复入口，不将模式名作为独立 ID。 [kling-history-v152](../SOURCES.md#kling-history-v152) [kling-map-v152](../SOURCES.md#kling-map-v152) [kl-api-144-v152](../SOURCES.md#kl-api-144-v152) [kl-api-140-v152](../SOURCES.md#kl-api-140-v152)
+
+**共享规格**　PRO 是旧版生成模式，现行创建接口按参数指定分辨率。未找到此拼接名的独立合同。仅保留历史精确键，去掉未证实的能力。 [kling-history-v152](../SOURCES.md#kling-history-v152) [kling-map-v152](../SOURCES.md#kling-map-v152) [kl-api-144-v152](../SOURCES.md#kl-api-144-v152) [kl-api-140-v152](../SOURCES.md#kl-api-140-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -24,7 +30,7 @@
 
 当前配置详情（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/kling.json","id":"kling-v2-5-turbo-pro"} -->
+<!-- historical-source-details: {"config":"compute/providers/kling.json","id":"kling-v2-5-turbo-pro"} -->
 ```json
 {
   "serviceType": [
@@ -38,9 +44,9 @@
   ]
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/kling.json -->
+<!-- historical-source-config: compute/providers/kling.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -56,15 +62,7 @@
 ```json
 {
   "spec": {
-    "capabilities": [
-      "video_generation",
-      "chinese_optimized",
-      "ultra_quality"
-    ],
-    "serviceType": [
-      "video_gen"
-    ],
-    "description": "可灵 2.5 Turbo Pro 历史配置，独立视频模型 ID 待核实"
+    "description": "旧配置用名。PRO 是 2.5 Turbo 生成模式，未证实存在独立的拼接 ID。"
   }
 }
 ```
@@ -74,7 +72,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kling-v2-5-turbo-pro` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [kling-history-v151](../SOURCES.md#kling-history-v151)、[kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-price-v151](../SOURCES.md#kling-price-v151)、[kling](../SOURCES.md#kling) | pending | `c64e2d47c53c31a29052d668e3f27af4153bbac2af21f5e77bc6ac09208388b1` |
+| `kling-v2-5-turbo-pro` | 未声明 / 未声明 | 非计价主数据 | 仅历史兼容 | [kling-history-v151](../SOURCES.md#kling-history-v151)、[kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-price-v151](../SOURCES.md#kling-price-v151)、[kling](../SOURCES.md#kling)、[kling-history-v152](../SOURCES.md#kling-history-v152)、[kling-map-v152](../SOURCES.md#kling-map-v152)、[kl-api-144-v152](../SOURCES.md#kl-api-144-v152)、[kl-api-140-v152](../SOURCES.md#kl-api-140-v152) | historical | `f5fb1913cb61bb97906526513f942791aabeeb10b0255031498f0a4b74235662` |
 
 ## 下次更新核查
 

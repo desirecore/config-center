@@ -148,6 +148,42 @@ Large 4 推理档位及流中思考内容块的结构。
 
 [官方示例](https://docs.mistral.ai/inference/conversations/structured-output/json-mode.md) · `fetched`。原厂 JSON 模式示例中的完整模型 ID，示例未给出别名指向、窗口或费率。
 
+## 批次 152 复核
+
+2026-12-26 逐条复核。本次同时检查型号页的 API model IDs 与 Aliases 两栏。前者明确列出 `mistral-large-latest`，足以修正上轮只按别名栏判断的结果。 GitHub 链接固定到本次读取的提交，摘要对文件原文计算。未进行付费调用。
+
+### m4-alias-v152
+
+[官方入口](https://docs.mistral.ai/models/mistral-large-4-0.md) · `fetched`。Large 4 官方型号页的 API model IDs 列明确包含 mistral-large-latest。列有 1M 窗口、图文输入、思考和直连美元价格。
+
+### m-pricing-v152
+
+[官方入口](https://docs.mistral.ai/inference/pricing.md) · `fetched`。Mistral 全球 Standard 价格表，区分输入、缓存读和输出，其他处理档位另计。
+
+### m-model-index-v152
+
+[官方入口](https://docs.mistral.ai/models.md) · `fetched`。官方目录将 mistral-large-4、mistral-large-4-0 和 mistral-large-latest 归为同一版本。
+
+### m-tools-v152
+
+[官方入口](https://docs.mistral.ai/inference/conversations/function-calling.md) · `fetched`。Function Calling 指南的支持矩阵将浮动调用名指向 Large 4，示例使用同一 ID。
+
+### m-think-v152
+
+[官方入口](https://docs.mistral.ai/inference/conversations/reasoning.md) · `fetched`。Large 4 始终推理，支持 low、medium、high，省略时默认 high。
+
+### m3-pin-v152
+
+[官方入口](https://docs.mistral.ai/models/mistral-large-3-25-12.md) · `fetched`。Large 3 固定 ID、别名、256K 窗口及 2027-04-30 退役计划。
+
+### m-python-card-v152
+
+[官方源码](https://github.com/mistralai/client-python/blob/b53a00c8156b802392f86d12474ba4d1b4a78f38/src/mistralai/client/models/basemodelcard.py) · `fetched`。Python SDK 通用模型卡以 aliases、max_context_length 表示服务端信息，类默认值不作为具体型号上限。
+
+### m-account-v152
+
+[官方入口](https://api.mistral.ai/v1/models/mistral-large-latest) · `unreadable`。无凭据访问返回 HTTP 401。未取得账号模型清单，不用作字段证明。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -404,6 +440,85 @@ Large 4 推理档位及流中思考内容块的结构。
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://docs.mistral.ai/inference/conversations/structured-output/json-mode.md",
       "contentSha256": "f16482d5bbd0614b1d6759ac0cd120dedbdecd5cb15f753a2befd9f78fc5c9fb"
+    },
+    {
+      "id": "m4-alias-v152",
+      "url": "https://docs.mistral.ai/models/mistral-large-4-0.md",
+      "kind": "official-doc",
+      "scope": "Large 4 官方型号页的 API model IDs 列明确包含 mistral-large-latest。列有 1M 窗口、图文输入、思考和直连美元价格。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.mistral.ai/models/mistral-large-4-0.md",
+      "contentSha256": "78beecdef53cecd33075a873f609fcf996263aa1af9478c809dfb64c553dbd51"
+    },
+    {
+      "id": "m-pricing-v152",
+      "url": "https://docs.mistral.ai/inference/pricing.md",
+      "kind": "official-doc",
+      "scope": "Mistral 全球 Standard 价格表，区分输入、缓存读和输出，其他处理档位另计。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.mistral.ai/inference/pricing.md",
+      "contentSha256": "4369bbbb434a1248c68b870121c7fe2fac47e5a211acfe68820a54e783ab159f"
+    },
+    {
+      "id": "m-model-index-v152",
+      "url": "https://docs.mistral.ai/models.md",
+      "kind": "official-doc",
+      "scope": "官方目录将 mistral-large-4、mistral-large-4-0 和 mistral-large-latest 归为同一版本。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.mistral.ai/models.md",
+      "contentSha256": "6ae353d077b9a2812f702d94fa2a3afe71b2174499b5e2ca5762e30812374ce6"
+    },
+    {
+      "id": "m-tools-v152",
+      "url": "https://docs.mistral.ai/inference/conversations/function-calling.md",
+      "kind": "official-doc",
+      "scope": "Function Calling 指南的支持矩阵将浮动调用名指向 Large 4，示例使用同一 ID。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.mistral.ai/inference/conversations/function-calling.md",
+      "contentSha256": "78efb1fdd7c9ead77122f77ec4e638f47532e0fedc0c60e8bf94225a93472d59"
+    },
+    {
+      "id": "m-think-v152",
+      "url": "https://docs.mistral.ai/inference/conversations/reasoning.md",
+      "kind": "official-doc",
+      "scope": "Large 4 始终推理，支持 low、medium、high，省略时默认 high。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.mistral.ai/inference/conversations/reasoning.md",
+      "contentSha256": "12ad7f21139d5429a883c1a7e4496993e44519b295d4e8e24d6702507637166e"
+    },
+    {
+      "id": "m3-pin-v152",
+      "url": "https://docs.mistral.ai/models/mistral-large-3-25-12.md",
+      "kind": "official-doc",
+      "scope": "Large 3 固定 ID、别名、256K 窗口及 2027-04-30 退役计划。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.mistral.ai/models/mistral-large-3-25-12.md",
+      "contentSha256": "abb5c0dd7fb8025b85522a370a45ee384e1c470ba0d24f4811aedc7f2030d8d9"
+    },
+    {
+      "id": "m-python-card-v152",
+      "url": "https://github.com/mistralai/client-python/blob/b53a00c8156b802392f86d12474ba4d1b4a78f38/src/mistralai/client/models/basemodelcard.py",
+      "kind": "official-repository",
+      "scope": "Python SDK 通用模型卡以 aliases、max_context_length 表示服务端信息，类默认值不作为具体型号上限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "3e8a5f9469dbb24aadaa21deb96065e5835447073ed9b56398d38cb6c4a9f54d",
+      "resolvedUrl": "https://github.com/mistralai/client-python/blob/b53a00c8156b802392f86d12474ba4d1b4a78f38/src/mistralai/client/models/basemodelcard.py"
+    },
+    {
+      "id": "m-account-v152",
+      "url": "https://api.mistral.ai/v1/models/mistral-large-latest",
+      "kind": "official-api",
+      "scope": "无凭据访问返回 HTTP 401。未取得账号模型清单，不用作字段证明。",
+      "retrieval": "unreadable",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://api.mistral.ai/v1/models/mistral-large-latest"
     }
   ]
 }

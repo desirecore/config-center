@@ -5,7 +5,13 @@
 - 精确模型 ID：`kimi-k2.6`。
 - 原始记录于 2026-10-03 迁移。此次补证范围见下文，尚未实测账号。
 
-## 2026-12-26 字段复核
+## 2026-12-26 目录与源码复核（批次 152）
+
+按量 K2.6 的状态不足以确认旧套餐权限，迁移后使用不同的额度规则。存量套餐的目录需鉴权，V1 与 V2 均不列入默认候选，保留显式配置。 [v152-bd-oldplan](../SOURCES.md#v152-bd-oldplan)、[v152-bd-report](../SOURCES.md#v152-bd-report)、[v152-bd-renewal](../SOURCES.md#v152-bd-renewal)、[v152-bd-model](../SOURCES.md#v152-bd-model)、[v152-bd-list](../SOURCES.md#v152-bd-list)、[v152-bd-retired](../SOURCES.md#v152-bd-retired)
+
+该接入的 `extra.deprecated` 用于兼容旧客户端的候选筛选。下方提示仅说明资格限制，不代表原厂宣布停服。
+
+## 2026-12-26 首轮核查（批次 151）
 
 固定型号表目前仅列 deepseek-v4-pro 和 glm-5.1。未证实该旧 ID 仍有套餐权限或原倍率，撤下旧倍率描述，保留存量配置待核。 [bd-plan-review-20261226](../SOURCES.md#bd-plan-review-20261226)、[bd-stop-plan-review-20261226](../SOURCES.md#bd-stop-plan-review-20261226)
 
@@ -37,7 +43,9 @@
     "long_context"
   ],
   "description": "Kimi K2.6，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
-  "displayName": "Kimi K2.6"
+  "displayName": "Kimi K2.6",
+  "extra.deprecated": true,
+  "extra.deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
 }
 ```
 <!-- source-details:end -->
@@ -46,7 +54,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kimi-k2.6` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[baidu-models](../SOURCES.md#baidu-models) | [baidu-models](../SOURCES.md#baidu-models)、[bd-plan-review-20261226](../SOURCES.md#bd-plan-review-20261226)、[bd-stop-plan-review-20261226](../SOURCES.md#bd-stop-plan-review-20261226) | partial | `facf9ae9fe405a51216e8c7be1074adbd46c4e43f2bd4b80c762f93e5b6ade33` |
+| `kimi-k2.6` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[baidu-models](../SOURCES.md#baidu-models) | [baidu-models](../SOURCES.md#baidu-models)、[bd-plan-review-20261226](../SOURCES.md#bd-plan-review-20261226)、[bd-stop-plan-review-20261226](../SOURCES.md#bd-stop-plan-review-20261226)、[v152-bd-oldplan](../SOURCES.md#v152-bd-oldplan)、[v152-bd-report](../SOURCES.md#v152-bd-report)、[v152-bd-renewal](../SOURCES.md#v152-bd-renewal)、[v152-bd-model](../SOURCES.md#v152-bd-model)、[v152-bd-list](../SOURCES.md#v152-bd-list)、[v152-bd-retired](../SOURCES.md#v152-bd-retired) | partial | `0872f41cec2c30c3ec7fed168dc4b9e0b31f6e45c55a0c48d18a84bc89038be4` |
 
 ## 下次更新核查
 

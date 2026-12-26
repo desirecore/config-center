@@ -14,6 +14,10 @@
 
 **共享规格**  智能体平台曾使用此短名，但其公告仅限该入口。TokenHub 的 vision-video 日期型号不能证明旧混元视觉规格。 [adp-vision-v151](../SOURCES.md#adp-vision-v151)、[teapi-v151](../SOURCES.md#teapi-v151)
 
+## 2026-12-26 批次 152 复核
+
+**共享规格**　腾讯 WeKnora 同名种子给出 32000 窗口、8000 输出、文本和图像输入，标记非推理。按该短名修订，去掉跨系列 family，不能推断现行渠道可用。 [we-data-v152](../SOURCES.md#we-data-v152) [we-api-v152](../SOURCES.md#we-api-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -68,21 +72,24 @@
 <!-- source-details: {"config":"compute/model-specs/tencent.json","id":"hunyuan-turbos-vision"} -->
 ```json
 {
-  "spec.contextWindow": 32768,
-  "spec.maxOutputTokens": 16384,
-  "spec.serviceType": [
-    "chat"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "reasoning",
-    "code",
-    "vision",
-    "image_understanding",
-    "fast",
-    "tool_use"
-  ],
-  "spec.defaultTemperature": 1
+  "spec": {
+    "contextWindow": 32000,
+    "maxOutputTokens": 8000,
+    "capabilities": [
+      "chat",
+      "code",
+      "vision",
+      "image_understanding",
+      "fast",
+      "tool_use"
+    ],
+    "serviceType": [
+      "chat"
+    ],
+    "defaultTemperature": 1,
+    "description": "混元 TurboS Vision，腾讯 WeKnora 的旧版文本和图片配置，不继承 Vision Video 版本。",
+    "supportsReasoning": false
+  }
 }
 ```
 <!-- source-details:end -->
@@ -91,7 +98,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `hunyuan-turbos-vision` | 32768 / 16384 | 非计价主数据 | 待核实 | [adp-vision-v151](../SOURCES.md#adp-vision-v151)、[teapi-v151](../SOURCES.md#teapi-v151)、[tencent](../SOURCES.md#tencent) | pending | `53202b5db52d8b440298d412236108c8499c869dd1f270c368febc9c8a6d3a8a` |
+| `hunyuan-turbos-vision` | 32000 / 8000 | 非计价主数据 | `id`→[we-data-v152](../SOURCES.md#we-data-v152)、`spec.contextWindow`→[we-data-v152](../SOURCES.md#we-data-v152)、`spec.maxOutputTokens`→[we-data-v152](../SOURCES.md#we-data-v152)、`spec.supportsReasoning`→[we-data-v152](../SOURCES.md#we-data-v152) | [adp-vision-v151](../SOURCES.md#adp-vision-v151)、[teapi-v151](../SOURCES.md#teapi-v151)、[tencent](../SOURCES.md#tencent)、[we-data-v152](../SOURCES.md#we-data-v152)、[we-api-v152](../SOURCES.md#we-api-v152) | partial | `1f99815564f18a25c460473002b1be88b503894aa2e25abd939cb18bc5d70704` |
 
 ## 下次更新核查
 

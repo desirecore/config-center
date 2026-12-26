@@ -372,7 +372,7 @@
         ],
         "defaultTemperature": null,
         "supportsReasoning": true,
-        "description": "智谱GLM-4.7深度思考模式，交错式/保留式/轮级思考"
+        "description": "GLM-4.7 思考模式的历史兼容名，未确认独立 API 型号"
       }
     },
     {

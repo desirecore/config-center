@@ -430,6 +430,82 @@ Qwen3.7 Max 官网给出 1000000 上下文、131072 最大输出和北京 12/36 
 
 [官方原文](https://help.aliyun.com/zh/model-studio/token-plan-team-overview.md)（`fetched`）。百炼团队 Token Plan 套餐当前支持清单。
 
+## 2026-12-26 目录与源码复核（批次 152）
+
+旧 Coding Plan 的公开目录与套餐表相互印证。Qwen Code 种子仅用于解释历史客户端配置。托管 Max Prime 只确认既有 OpenRouter 绑定，不用于其他型号或套餐。
+
+### v152-ali-c-list
+
+[官方来源](https://coding.dashscope.aliyuncs.com/v1/models)（`fetched`）。北京地域旧 Coding Plan 的模型目录。两次独立 GET 均返回同一完整响应，共 6 条，hasMore 为 false。目录不披露具体账号的剩余额度。
+
+### v152-ali-coding-plan
+
+[官方来源](https://help.aliyun.com/zh/model-studio/coding-plan.md)（`fetched`）。当前套餐表明确限定精确版本，六个名称与本次 API 目录逐项一致。
+
+### v152-ali-discontinued
+
+[官方来源](https://github.com/QwenLM/qwen-code/blob/e694b02fc66120227a0c13ffd804c13e9cfc4231/packages/vscode-ide-companion/src/webview/utils/discontinuedModel.ts)（`fetched`）。Qwen Code 停用检测只针对 qwen-oauth 免费层，不用于判定 Coding Plan 的退役日期。
+
+### v152-ali-general
+
+[官方来源](https://dashscope.aliyuncs.com/compatible-mode/v1/models)（`unreadable`）。通用兼容端点的目录查询返回 HTTP 401，未取得账号型号与参数。
+
+### v152-ali-model-depreciation
+
+[官方来源](https://help.aliyun.com/zh/model-studio/model-depreciation.md)（`fetched`）。已下线型号和下线机制，区分中国区按量 API 及明确涵盖的订阅套餐。
+
+### v152-ali-model-list-text-generation
+
+[官方来源](https://help.aliyun.com/zh/model-studio/model-list-text-generation.md)（`fetched`）。百炼文本模型目录，区分正式版与别名、历史代码模型及翻译系列。
+
+### v152-ali-p-list
+
+[官方来源](https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/models)（`unreadable`）。Token Plan 兼容端点的目录查询返回 HTTP 401，未取得账号模型列表。
+
+### v152-ali-preset
+
+[官方来源](https://github.com/QwenLM/qwen-code/blob/e694b02fc66120227a0c13ffd804c13e9cfc4231/packages/core/src/providers/presets/alibaba-coding-plan.ts)（`fetched`）。Qwen Code 官方源文件保留 10 项历史模型与本地窗口，启用服务端发现。其静态窗口仅证明客户端配置，不能覆盖现行套餐清单。
+
+### v152-ali-qwen-coder
+
+[官方来源](https://help.aliyun.com/zh/model-studio/qwen-coder.md)（`fetched`）。代码能力指南以 qwen3-coder-flash 为示例，不能确证历史免费路由的后端或上限。
+
+### v152-ali-qwen-mt-plus
+
+[官方来源](https://help.aliyun.com/zh/model-studio/qwen-mt-plus.md)（`fetched`）。翻译型号 qwen-mt-plus 的独立接口和限制，不能证明 qwen3-max-trans 的配置。
+
+### v152-ali-qwen-mt-uni
+
+[官方来源](https://help.aliyun.com/zh/model-studio/qwen-mt-uni.md)（`fetched`）。全模态翻译模型的独立名称与使用范围，不证明旧翻译短名。
+
+### v152-ali-qwen3-8-max
+
+[官方来源](https://help.aliyun.com/zh/model-studio/qwen3-8-max.md)（`fetched`）。百炼 Qwen3.8 Max 本体的原厂文档，与托管 Prime 合同分离。
+
+### v152-ali-qwen3-coder-flash
+
+[官方来源](https://help.aliyun.com/zh/model-studio/qwen3-coder-flash.md)（`fetched`）。Coder Flash 的独立 API 型号，仅用来排除同系列名称误配。
+
+### v152-ali-token-plan-faq
+
+[官方来源](https://help.aliyun.com/zh/model-studio/token-plan-faq.md)（`fetched`）。套餐常见问题和版本差异，不作为旧 Coding Plan 的合同依据。
+
+### v152-ali-token-plan-personal-overview
+
+[官方来源](https://help.aliyun.com/zh/model-studio/token-plan-personal-overview.md)（`fetched`）。个人版订阅的精确型号清单。
+
+### v152-ali-token-plan-product-updates
+
+[官方来源](https://help.aliyun.com/zh/model-studio/token-plan-product-updates.md)（`fetched`）。Token Plan 历史变更，未找到 GLM-4.7 的套餐授权与限额声明。
+
+### v152-ali-token-plan-team-overview
+
+[官方来源](https://help.aliyun.com/zh/model-studio/token-plan-team-overview.md)（`fetched`）。团队版订阅的精确型号清单。
+
+### v152-openr-prime
+
+[官方来源](https://openrouter.ai/api/v1/models/qwen/qwen3.8-max-prime/endpoints)（`fetched`）。OpenRouter 唯一公开的 Alibaba 托管端点，核对完整 slug、推理能力、窗口、独立输入输出和工具选择规则。不得外推到百炼直连。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1346,6 +1422,186 @@ Qwen3.7 Max 官网给出 1000000 上下文、131072 最大输出和北京 12/36 
       "checkedAt": "2026-12-26",
       "retrieval": "fetched",
       "contentSha256": "d8744c7a892f45bc068c2cc6a5429251e5aa650d572dd59548696898e11d80d4"
+    },
+    {
+      "id": "v152-ali-c-list",
+      "url": "https://coding.dashscope.aliyuncs.com/v1/models",
+      "resolvedUrl": "https://coding.dashscope.aliyuncs.com/v1/models",
+      "kind": "official-api",
+      "scope": "北京地域旧 Coding Plan 的模型目录。两次独立 GET 均返回同一完整响应，共 6 条，hasMore 为 false。目录不披露具体账号的剩余额度。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "793053cf1987e2fec5c11dc791479a78244a2e14a411f6a688d16261ec1904d3"
+    },
+    {
+      "id": "v152-ali-coding-plan",
+      "url": "https://help.aliyun.com/zh/model-studio/coding-plan.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/coding-plan.md",
+      "kind": "official-doc",
+      "scope": "当前套餐表明确限定精确版本，六个名称与本次 API 目录逐项一致。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "2ba4ca9acc95806c88cb730f9e1b18b9e65396dab0b593b6ce08f7c440ca65ae"
+    },
+    {
+      "id": "v152-ali-discontinued",
+      "url": "https://github.com/QwenLM/qwen-code/blob/e694b02fc66120227a0c13ffd804c13e9cfc4231/packages/vscode-ide-companion/src/webview/utils/discontinuedModel.ts",
+      "resolvedUrl": "https://github.com/QwenLM/qwen-code/blob/e694b02fc66120227a0c13ffd804c13e9cfc4231/packages/vscode-ide-companion/src/webview/utils/discontinuedModel.ts",
+      "kind": "official-repository",
+      "scope": "Qwen Code 停用检测只针对 qwen-oauth 免费层，不用于判定 Coding Plan 的退役日期。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "90933f8c5ba9f4df29d0d23d1d47dda964255878c4ff920aee6dc55a90d887f3"
+    },
+    {
+      "id": "v152-ali-general",
+      "url": "https://dashscope.aliyuncs.com/compatible-mode/v1/models",
+      "resolvedUrl": "https://dashscope.aliyuncs.com/compatible-mode/v1/models",
+      "kind": "official-api",
+      "scope": "通用兼容端点的目录查询返回 HTTP 401，未取得账号型号与参数。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "unreadable",
+      "contentSha256": null
+    },
+    {
+      "id": "v152-ali-model-depreciation",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/model-depreciation.md",
+      "kind": "official-doc",
+      "scope": "已下线型号和下线机制，区分中国区按量 API 及明确涵盖的订阅套餐。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "83ff7e92515a272329c545548c3fa627b7ecafcaaf6ba5843c27d45b8bf4b572"
+    },
+    {
+      "id": "v152-ali-model-list-text-generation",
+      "url": "https://help.aliyun.com/zh/model-studio/model-list-text-generation.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/model-list-text-generation.md",
+      "kind": "official-doc",
+      "scope": "百炼文本模型目录，区分正式版与别名、历史代码模型及翻译系列。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "6bf126fb696dca680cd9c99e15faf595da9f39bc352fee43513ef8ad04fbb1ee"
+    },
+    {
+      "id": "v152-ali-p-list",
+      "url": "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/models",
+      "resolvedUrl": "https://token-plan.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/models",
+      "kind": "official-api",
+      "scope": "Token Plan 兼容端点的目录查询返回 HTTP 401，未取得账号模型列表。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "unreadable",
+      "contentSha256": null
+    },
+    {
+      "id": "v152-ali-preset",
+      "url": "https://github.com/QwenLM/qwen-code/blob/e694b02fc66120227a0c13ffd804c13e9cfc4231/packages/core/src/providers/presets/alibaba-coding-plan.ts",
+      "resolvedUrl": "https://github.com/QwenLM/qwen-code/blob/e694b02fc66120227a0c13ffd804c13e9cfc4231/packages/core/src/providers/presets/alibaba-coding-plan.ts",
+      "kind": "official-repository",
+      "scope": "Qwen Code 官方源文件保留 10 项历史模型与本地窗口，启用服务端发现。其静态窗口仅证明客户端配置，不能覆盖现行套餐清单。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "733e5f62a5e5be7d21d8908842aa12ec66f68f8ff7fed5409af42bb20cfbece0"
+    },
+    {
+      "id": "v152-ali-qwen-coder",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-coder.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen-coder.md",
+      "kind": "official-doc",
+      "scope": "代码能力指南以 qwen3-coder-flash 为示例，不能确证历史免费路由的后端或上限。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "e3b29b1e220835f1e22b473a4221ce8e984df6faa8c3162c36b929ad0cec7c93"
+    },
+    {
+      "id": "v152-ali-qwen-mt-plus",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-mt-plus.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen-mt-plus.md",
+      "kind": "official-doc",
+      "scope": "翻译型号 qwen-mt-plus 的独立接口和限制，不能证明 qwen3-max-trans 的配置。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "125ab5f6a9c35db432d05e852380727899ce82ae6f030d332b483fb4ee670bed"
+    },
+    {
+      "id": "v152-ali-qwen-mt-uni",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-mt-uni.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen-mt-uni.md",
+      "kind": "official-doc",
+      "scope": "全模态翻译模型的独立名称与使用范围，不证明旧翻译短名。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "4950eb84ce00a32c95aeab341b9e123d867e728274177b8e0ebba4ac7f54aa65"
+    },
+    {
+      "id": "v152-ali-qwen3-8-max",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-8-max.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen3-8-max.md",
+      "kind": "official-doc",
+      "scope": "百炼 Qwen3.8 Max 本体的原厂文档，与托管 Prime 合同分离。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "a871b3f3752725f4ed756bec1020e5ade51b8831a0b9dfdedf384a196db01aef"
+    },
+    {
+      "id": "v152-ali-qwen3-coder-flash",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-coder-flash.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen3-coder-flash.md",
+      "kind": "official-doc",
+      "scope": "Coder Flash 的独立 API 型号，仅用来排除同系列名称误配。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "b16c987f52de462d72ef3883dcda69910b64e7d8569a3b71acf358381239cdae"
+    },
+    {
+      "id": "v152-ali-token-plan-faq",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-faq.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/token-plan-faq.md",
+      "kind": "official-doc",
+      "scope": "套餐常见问题和版本差异，不作为旧 Coding Plan 的合同依据。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "99f29962dc90793d643d722cc8ae8837fb1427736550c3c3f865105b166ecc9b"
+    },
+    {
+      "id": "v152-ali-token-plan-personal-overview",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview.md",
+      "kind": "official-doc",
+      "scope": "个人版订阅的精确型号清单。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "287568eeefd6581d6cf20004139b6b0712495e5357cea208aa6c911aa82c1d01"
+    },
+    {
+      "id": "v152-ali-token-plan-product-updates",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-product-updates.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/token-plan-product-updates.md",
+      "kind": "official-doc",
+      "scope": "Token Plan 历史变更，未找到 GLM-4.7 的套餐授权与限额声明。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "7c8161cf266d88bd6c8ede0ad375ef1760996036c3ed8f430abc019fd666d561"
+    },
+    {
+      "id": "v152-ali-token-plan-team-overview",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-team-overview.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/token-plan-team-overview.md",
+      "kind": "official-doc",
+      "scope": "团队版订阅的精确型号清单。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "d8744c7a892f45bc068c2cc6a5429251e5aa650d572dd59548696898e11d80d4"
+    },
+    {
+      "id": "v152-openr-prime",
+      "url": "https://openrouter.ai/api/v1/models/qwen/qwen3.8-max-prime/endpoints",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/qwen/qwen3.8-max-prime/endpoints",
+      "kind": "official-api",
+      "scope": "OpenRouter 唯一公开的 Alibaba 托管端点，核对完整 slug、推理能力、窗口、独立输入输出和工具选择规则。不得外推到百炼直连。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "47c1019faa2f18bfe1146b35a3d29f7c41034fb0de30bfb0a3f85a0590aca32b"
     }
   ]
 }

@@ -589,6 +589,66 @@ Work/Codex 独立记录：Sol 默认上下文 500000，Astra 默认 272000；官
 
 [官方入口](https://developers.openai.com/api/docs/models/whisper-1.md) · `fetched`。whisper-1 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
 
+## 批次 152 复核
+
+2026-12-26 逐条复核。三款 5.6 Pro 的窗口和输出来自对应 OpenRouter 端点。原厂 API 和 Codex 不继承托管条目的参数。 GitHub 链接固定到本次读取的提交，摘要对文件原文计算。未进行付费调用。
+
+### o-rt-deprecation-v152
+
+[官方入口](https://developers.openai.com/api/docs/deprecations.md) · `fetched`。退役表将无后缀 gpt-4o-realtime 与 preview 的停服日期分开。
+
+### o-rt-page-v152
+
+[官方入口](https://developers.openai.com/api/docs/models/gpt-4o-realtime) · `unreadable`。无后缀的型号页直接访问返回 404，不支持复用 Preview 的规格。
+
+### o-rt-types-v152
+
+[官方源码](https://github.com/openai/openai-python/blob/feea9da036222246eecef6fcdd8778c57734be6b/src/openai/types/realtime/realtime_session_create_request_param.py) · `fetched`。Realtime 会话创建的 SDK 类型列出 Preview 及快照，没有提供无后缀标识的独立限额。
+
+### o-rt-api-v152
+
+[官方入口](https://api.openai.com/v1/models/gpt-4o-realtime) · `unreadable`。无凭据访问返回 HTTP 401。未取得账号模型清单，不用作字段证明。
+
+### o-56-mode-v152
+
+[官方入口](https://developers.openai.com/api/docs/guides/latest-model/gpt-5.6.md) · `fetched`。OpenAI API 请求保持 GPT-5.6 的基础 ID，在 Responses API 里用 reasoning.mode 选择 Pro。
+
+### o-56-regions-v152
+
+[官方入口](https://developers.openai.com/api/docs/guides/data-residency.md) · `fetched`。原厂数据驻留指南的 /v1/responses 表按基础模型和处理地域区分可用快照。托管端点另查。
+
+### or-56-sol-pro-v152
+
+[官方入口](https://openrouter.ai/api/v1/models/openai/gpt-5.6-sol-pro/endpoints) · `fetched`。openai/gpt-5.6-sol-pro 的四条 OpenRouter 端点。仅用于该条托管规格的窗口、独立输入、输出上限与推理能力，不证明直连或订阅能使用同名 ID。
+
+### or-56-terra-pro-v152
+
+[官方入口](https://openrouter.ai/api/v1/models/openai/gpt-5.6-terra-pro/endpoints) · `fetched`。openai/gpt-5.6-terra-pro 的四条 OpenRouter 端点。仅用于该条托管规格的窗口、独立输入、输出上限与推理能力，不证明直连或订阅能使用同名 ID。
+
+### or-56-luna-pro-v152
+
+[官方入口](https://openrouter.ai/api/v1/models/openai/gpt-5.6-luna-pro/endpoints) · `fetched`。openai/gpt-5.6-luna-pro 的四条 OpenRouter 端点。仅用于该条托管规格的窗口、独立输入、输出上限与推理能力，不证明直连或订阅能使用同名 ID。
+
+### reserve-id-v152
+
+[官方源码](https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/model_catalog.rs) · `fetched`。官方 Codex 将 gpt-reserve 显示为 Luna Reserve，常规模型常量为 gpt-6-luna，Reserve 不参加持久目标迁移。
+
+### reserve-limit-v152
+
+[官方源码](https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/app-server-protocol/src/protocol/v2/account.rs) · `fetched`。账号额度请求的 supports_luna_reserve 面向符合条件的 ChatGPT CLI 用户，普通用量受限后才可能触发。
+
+### reserve-picker-v152
+
+[官方源码](https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/chatwidget/luna_reserve_model.rs) · `fetched`。会话选择器借用 normal_model_slug 指定的常规模型元数据，找不到时尝试 Luna，保留 Reserve 路由。
+
+### reserve-session-v152
+
+[官方源码](https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/chatwidget/model_popups.rs) · `fetched`。选择推理档仅作用于活动任务，不持久化为用户默认模型。
+
+### reserve-cloud-v152
+
+[官方源码](https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/app-server-client/src/cloud_backend/model_defaults.rs) · `fetched`。桌面云端任务读取默认模型时排除 gpt-reserve。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1748,6 +1808,144 @@ Work/Codex 独立记录：Sol 默认上下文 500000，Astra 默认 272000；官
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://developers.openai.com/api/docs/models/whisper-1.md",
       "contentSha256": "4c9550c82ce7b7ac67ed804567ad6b5cf2ce74829bafdd08e717a4d1830a063c"
+    },
+    {
+      "id": "o-rt-deprecation-v152",
+      "url": "https://developers.openai.com/api/docs/deprecations.md",
+      "kind": "official-doc",
+      "scope": "退役表将无后缀 gpt-4o-realtime 与 preview 的停服日期分开。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/deprecations.md",
+      "contentSha256": "d9477b42ab042273cd0858d244334b8bbff9ad12f014c39b851a16bd45346573"
+    },
+    {
+      "id": "o-rt-page-v152",
+      "url": "https://developers.openai.com/api/docs/models/gpt-4o-realtime",
+      "kind": "official-doc",
+      "scope": "无后缀的型号页直接访问返回 404，不支持复用 Preview 的规格。",
+      "retrieval": "unreadable",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-4o-realtime"
+    },
+    {
+      "id": "o-rt-types-v152",
+      "url": "https://github.com/openai/openai-python/blob/feea9da036222246eecef6fcdd8778c57734be6b/src/openai/types/realtime/realtime_session_create_request_param.py",
+      "kind": "official-repository",
+      "scope": "Realtime 会话创建的 SDK 类型列出 Preview 及快照，没有提供无后缀标识的独立限额。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "4d3029f6b87135b2ef6a77bcd87cca58e07c9b501ddc02c7e51884fa1c0ab74a",
+      "resolvedUrl": "https://github.com/openai/openai-python/blob/feea9da036222246eecef6fcdd8778c57734be6b/src/openai/types/realtime/realtime_session_create_request_param.py"
+    },
+    {
+      "id": "o-rt-api-v152",
+      "url": "https://api.openai.com/v1/models/gpt-4o-realtime",
+      "kind": "official-api",
+      "scope": "无凭据访问返回 HTTP 401。未取得账号模型清单，不用作字段证明。",
+      "retrieval": "unreadable",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://api.openai.com/v1/models/gpt-4o-realtime"
+    },
+    {
+      "id": "o-56-mode-v152",
+      "url": "https://developers.openai.com/api/docs/guides/latest-model/gpt-5.6.md",
+      "kind": "official-doc",
+      "scope": "OpenAI API 请求保持 GPT-5.6 的基础 ID，在 Responses API 里用 reasoning.mode 选择 Pro。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/guides/latest-model/gpt-5.6.md",
+      "contentSha256": "bcbc002991e3ff6491ba5c4d38d8f5c497fa785c0b11ea27d92c9d34676ab460"
+    },
+    {
+      "id": "o-56-regions-v152",
+      "url": "https://developers.openai.com/api/docs/guides/data-residency.md",
+      "kind": "official-doc",
+      "scope": "原厂数据驻留指南的 /v1/responses 表按基础模型和处理地域区分可用快照。托管端点另查。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://developers.openai.com/api/docs/guides/data-residency.md",
+      "contentSha256": "6ddb867e93a1d7d9fc370febe994c7d38e8e029c1461ceae2427ab596bce4719"
+    },
+    {
+      "id": "or-56-sol-pro-v152",
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-5.6-sol-pro/endpoints",
+      "kind": "official-api",
+      "scope": "openai/gpt-5.6-sol-pro 的四条 OpenRouter 端点。仅用于该条托管规格的窗口、独立输入、输出上限与推理能力，不证明直连或订阅能使用同名 ID。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/openai/gpt-5.6-sol-pro/endpoints",
+      "contentSha256": "230bbfa20e166e75cfae35871ba5791a3e005aeece7065c8e8d5dd8351f5d8a2"
+    },
+    {
+      "id": "or-56-terra-pro-v152",
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-5.6-terra-pro/endpoints",
+      "kind": "official-api",
+      "scope": "openai/gpt-5.6-terra-pro 的四条 OpenRouter 端点。仅用于该条托管规格的窗口、独立输入、输出上限与推理能力，不证明直连或订阅能使用同名 ID。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/openai/gpt-5.6-terra-pro/endpoints",
+      "contentSha256": "91b85b90c321d9a3c1aeea10057304259f4d723b9085f4fdc12c16a19ec82b8f"
+    },
+    {
+      "id": "or-56-luna-pro-v152",
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-5.6-luna-pro/endpoints",
+      "kind": "official-api",
+      "scope": "openai/gpt-5.6-luna-pro 的四条 OpenRouter 端点。仅用于该条托管规格的窗口、独立输入、输出上限与推理能力，不证明直连或订阅能使用同名 ID。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/openai/gpt-5.6-luna-pro/endpoints",
+      "contentSha256": "d3ae70b1d1fb44a7a8f17078028fc08676f3dd59b9c6d914559935ed0c958bbc"
+    },
+    {
+      "id": "reserve-id-v152",
+      "url": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/model_catalog.rs",
+      "kind": "official-repository",
+      "scope": "官方 Codex 将 gpt-reserve 显示为 Luna Reserve，常规模型常量为 gpt-6-luna，Reserve 不参加持久目标迁移。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "1f0927e3e2df3401ad950615fe0ea3a773d342faa0a4694dc551b38b9d3c28be",
+      "resolvedUrl": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/model_catalog.rs"
+    },
+    {
+      "id": "reserve-limit-v152",
+      "url": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/app-server-protocol/src/protocol/v2/account.rs",
+      "kind": "official-repository",
+      "scope": "账号额度请求的 supports_luna_reserve 面向符合条件的 ChatGPT CLI 用户，普通用量受限后才可能触发。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "657c62a979fcdc552a4f6343a2382a5278383bb77b120d1d77b40849f6fba3cd",
+      "resolvedUrl": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/app-server-protocol/src/protocol/v2/account.rs"
+    },
+    {
+      "id": "reserve-picker-v152",
+      "url": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/chatwidget/luna_reserve_model.rs",
+      "kind": "official-repository",
+      "scope": "会话选择器借用 normal_model_slug 指定的常规模型元数据，找不到时尝试 Luna，保留 Reserve 路由。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "f9a4961ab91534898bd8ed2e951366549f6352468e752062b9e53ea95ebb4425",
+      "resolvedUrl": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/chatwidget/luna_reserve_model.rs"
+    },
+    {
+      "id": "reserve-session-v152",
+      "url": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/chatwidget/model_popups.rs",
+      "kind": "official-repository",
+      "scope": "选择推理档仅作用于活动任务，不持久化为用户默认模型。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "8580bc9e1b3b2d0fdd8466223939dfd0d4436bca05147da141e1117b9e48ba2e",
+      "resolvedUrl": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/chatwidget/model_popups.rs"
+    },
+    {
+      "id": "reserve-cloud-v152",
+      "url": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/app-server-client/src/cloud_backend/model_defaults.rs",
+      "kind": "official-repository",
+      "scope": "桌面云端任务读取默认模型时排除 gpt-reserve。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "b3133f8da61f9b2b9ecca57ff0bea00a914f7ded76b88f113c703ebcf2aa8e59",
+      "resolvedUrl": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/app-server-client/src/cloud_backend/model_defaults.rs"
     }
   ]
 }

@@ -156,7 +156,7 @@
           "chat",
           "vision"
         ],
-        "description": "小米 MiMo-X Flash 内测模型，1M 上下文，支持图片识别"
+        "description": "MiMo-X-Flash Preview，桌面邀测型号，开放平台调用权限、窗口与图像支持待核"
       }
     },
     {
@@ -178,7 +178,7 @@
           "chat",
           "vision"
         ],
-        "description": "小米 MiMo-X Pro 内测模型，1M 上下文，支持图片识别"
+        "description": "MiMo-X-Pro Preview，桌面邀测型号，开放平台调用权限、窗口与图像支持待核"
       }
     },
     {

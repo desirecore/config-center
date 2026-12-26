@@ -5,7 +5,13 @@
 - 精确模型 ID：`qwen3-coder-next`。
 - 原始记录于 2026-10-03 迁移。此次补证范围见下文，尚未实测账号。
 
-## 2026-12-26 字段复核
+## 2026-12-26 目录与源码复核（批次 152）
+
+**旧 Coding Plan** Qwen Code 旧预设曾登记 262144 的客户端窗口。北京套餐两次完整目录均仅返回六款，与当前套餐表完全一致。仅撤下此接入并登记 tombstone，不推断其他渠道停服。 [v152-ali-c-list](../SOURCES.md#v152-ali-c-list)、[v152-ali-coding-plan](../SOURCES.md#v152-ali-coding-plan)、[v152-ali-preset](../SOURCES.md#v152-ali-preset)
+
+**共享规格** 按量 API 于 2026-10-10 下线，北京旧编程套餐实时目录也不再提供。旧客户端种子的 262144 窗口不作为原厂硬上限。仅保留精确历史身份，不继承其他 Coder 的能力、预算或路由。 [v152-ali-model-depreciation](../SOURCES.md#v152-ali-model-depreciation)、[v152-ali-c-list](../SOURCES.md#v152-ali-c-list)、[v152-ali-preset](../SOURCES.md#v152-ali-preset)、[v152-ali-discontinued](../SOURCES.md#v152-ali-discontinued)
+
+## 2026-12-26 首轮核查（批次 151）
 
 **旧 Coding Plan** 旧 Coding Plan 当前套餐表与上下文 FAQ 都不列该型号。阿里云 OpenClaw 部署示例曾列此 ID，但无法证明当前权限或实际限额。 [ali-coding-plan-review-20261226](../SOURCES.md#ali-coding-plan-review-20261226)、[ali-coding-plan-faq-review-20261226](../SOURCES.md#ali-coding-plan-faq-review-20261226)、[ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226)、[ali-faq-review-20261226](../SOURCES.md#ali-faq-review-20261226)
 
@@ -13,19 +19,19 @@
 
 ## 适用接入面
 
-- [compute/coding-plans/dashscope-coding.json](../access/coding-plans--dashscope-coding.md)
+- 历史接入 [compute/coding-plans/dashscope-coding.json](../access/coding-plans--dashscope-coding.md)
 
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
-### compute/coding-plans/dashscope-coding.json
+### 历史接入 compute/coding-plans/dashscope-coding.json
 
 [查看配置](../../../../../compute/coding-plans/dashscope-coding.json) · [接入面说明](../access/coding-plans--dashscope-coding.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+撤下前配置详情（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/coding-plans/dashscope-coding.json","id":"qwen3-coder-next"} -->
+<!-- historical-source-details: {"config":"compute/coding-plans/dashscope-coding.json","id":"qwen3-coder-next"} -->
 ```json
 {
   "contextWindow": 262144,
@@ -40,9 +46,9 @@
   ]
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/coding-plans/dashscope-coding.json -->
+<!-- historical-source-config: compute/coding-plans/dashscope-coding.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -69,12 +75,12 @@
 
 ## compute/model-specs/qwen.json：精确绑定
 
-仅登记既有接入精确身份；官网字段证据待核，不能把本记录当作完整能力合同。
+仅登记旧接入的精确名称，不继承其他版本的能力或额度。
 
 <!-- source-details: {"config":"compute/model-specs/qwen.json","id":"qwen3-coder-next"} -->
 ```json
 {
-  "spec.description": "精确绑定已有接入型号，参数未核实；identity-only规格不继承旧family能力、窗口、协议或自动路由资格。"
+  "spec.description": "百炼历史编程型号，仅保留精确名称，不从相邻型号继承能力或限额"
 }
 ```
 <!-- source-details:end -->
@@ -83,4 +89,4 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3-coder-next` | 未声明 / 未声明 | 非计价主数据 | `id`→[ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226) | [qwen-coding](../SOURCES.md#qwen-coding)、[ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226)、[ali-newly-released-models-review-20261226](../SOURCES.md#ali-newly-released-models-review-20261226)、[ali-coding-plan-review-20261226](../SOURCES.md#ali-coding-plan-review-20261226) | partial | `949ea8dd99a8c45948115ff0c61db7e27a400298c62bce1382db9cf8817eb00f` |
+| `qwen3-coder-next` | 未声明 / 未声明 | 非计价主数据 | `id`→[ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226) | [qwen-coding](../SOURCES.md#qwen-coding)、[ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226)、[ali-newly-released-models-review-20261226](../SOURCES.md#ali-newly-released-models-review-20261226)、[ali-coding-plan-review-20261226](../SOURCES.md#ali-coding-plan-review-20261226)、[v152-ali-model-depreciation](../SOURCES.md#v152-ali-model-depreciation)、[v152-ali-c-list](../SOURCES.md#v152-ali-c-list)、[v152-ali-preset](../SOURCES.md#v152-ali-preset)、[v152-ali-discontinued](../SOURCES.md#v152-ali-discontinued) | historical | `c38f0eeff6f881dd0dfb0b5fdfbafaf304a90965526cc934d98ef8df20a6637f` |

@@ -1,9 +1,8 @@
 {
-  "description": "快手可灵视频生成系列模型规格。参数来源：config-center compute/providers/kling.json。所有模型均为视频生成（video_gen），无上下文窗口概念。",
+  "description": "可灵媒体规格。视频按精确版本记录，历史图像 ID 与旧模式名称不继承视频参数。",
   "specs": [
     {
       "displayName": "可灵 3.0 Turbo",
-      "family": "kling-3.0-turbo",
       "match": {
         "exact": [
           "kling-3.0-turbo"
@@ -16,14 +15,21 @@
         ],
         "capabilities": [
           "video_generation",
+          "text_to_video",
           "image_to_video"
         ],
-        "description": "可灵 3.0 Turbo，新版 /image-to-video/kling-3.0-turbo API，需独立协议适配"
+        "description": "可灵视频 3.0 Turbo，文生或图生视频，3 至 15 秒，需新版接口。",
+        "extra": {
+          "maxVideoDuration": 15,
+          "supportedResolutions": [
+            "720p",
+            "1080p"
+          ]
+        }
       }
     },
     {
       "displayName": "可灵 3.0",
-      "family": "kling-v3",
       "match": {
         "exact": [
           "kling-v3"
@@ -36,39 +42,49 @@
         ],
         "capabilities": [
           "video_generation",
+          "text_to_video",
           "image_to_video"
         ],
-        "description": "可灵 3.0，支持文生视频、图生视频，最长 15 秒"
+        "description": "可灵 3.0，支持文生视频、图生视频，最长 15 秒",
+        "extra": {
+          "maxVideoDuration": 15,
+          "supportedResolutions": [
+            "720p",
+            "1080p",
+            "4k"
+          ]
+        }
       }
     },
     {
       "displayName": "可灵 V2.5 Turbo",
-      "family": "kling-v2-5",
       "match": {
         "exact": [
           "kling-v2-5-turbo"
-        ],
-        "patterns": [
-          "kling-v2-5-turbo*"
         ]
       },
       "id": "kling-v2-5-turbo",
       "spec": {
         "capabilities": [
           "video_generation",
-          "chinese_optimized",
-          "high_quality",
-          "fast"
+          "text_to_video",
+          "image_to_video"
         ],
         "serviceType": [
           "video_gen"
         ],
-        "description": "可灵 2.5 Turbo，最长 10 秒，最高 1080p"
+        "description": "可灵 2.5 Turbo，最长 10 秒，最高 1080p",
+        "extra": {
+          "maxVideoDuration": 10,
+          "supportedResolutions": [
+            "720p",
+            "1080p"
+          ]
+        }
       }
     },
     {
       "displayName": "可灵 V2.5 Turbo Pro",
-      "family": "kling-v2-5",
       "match": {
         "exact": [
           "kling-v2-5-turbo-pro"
@@ -76,20 +92,11 @@
       },
       "id": "kling-v2-5-turbo-pro",
       "spec": {
-        "capabilities": [
-          "video_generation",
-          "chinese_optimized",
-          "ultra_quality"
-        ],
-        "serviceType": [
-          "video_gen"
-        ],
-        "description": "可灵 2.5 Turbo Pro 历史配置，独立视频模型 ID 待核实"
+        "description": "旧配置用名。PRO 是 2.5 Turbo 生成模式，未证实存在独立的拼接 ID。"
       }
     },
     {
-      "displayName": "可灵 V2",
-      "family": "kling-v2",
+      "displayName": "可灵图像 2.0（历史标识）",
       "match": {
         "exact": [
           "kling-v2"
@@ -98,19 +105,16 @@
       "id": "kling-v2",
       "spec": {
         "capabilities": [
-          "video_generation",
-          "chinese_optimized",
-          "high_quality"
+          "image_generation"
         ],
         "serviceType": [
-          "video_gen"
+          "image_gen"
         ],
-        "description": "可灵 V2 历史配置，视频接口的独立 ID 待核实"
+        "description": "可灵图像 2.0 历史标识，不用于视频。视频 2.0 的标识为 kling-v2-master。"
       }
     },
     {
       "displayName": "可灵 V2 Master",
-      "family": "kling-v2",
       "match": {
         "exact": [
           "kling-v2-master"
@@ -120,13 +124,19 @@
       "spec": {
         "capabilities": [
           "video_generation",
-          "chinese_optimized",
-          "ultra_quality"
+          "text_to_video",
+          "image_to_video"
         ],
         "serviceType": [
           "video_gen"
         ],
-        "description": "可灵 2.0 Master，文生视频和图生视频，最长 10 秒，最高 1080p"
+        "description": "可灵 2.0 Master，文生视频和图生视频，最长 10 秒，最高 1080p",
+        "extra": {
+          "maxVideoDuration": 10,
+          "supportedResolutions": [
+            "1080p"
+          ]
+        }
       }
     }
   ]

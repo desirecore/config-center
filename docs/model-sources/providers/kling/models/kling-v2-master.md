@@ -14,6 +14,12 @@
 
 **共享规格和接入**  可灵官方旧版视频索引确认 2.0 Master 的 ID、最长 10 秒及最高 1080p，纠正 4K 误标。当前账号权限待验。 [kling3-v151](../SOURCES.md#kling3-v151)、[kling-history-v151](../SOURCES.md#kling-history-v151)
 
+## 2026-12-26 批次 152 复核
+
+**共享规格**　旧版索引明确 2.0 Master 支持文生与图生视频，最长 10 秒、最高 1080p。保守保留 1080p，独立协议门控不变。 [kling3-v152](../SOURCES.md#kling3-v152) [kling-history-v152](../SOURCES.md#kling-history-v152)
+
+**接入**　本入口仅核对媒体规格。保留未适配标记与既有独立计费边界，不因新版接口存在而启用旧版调用。 [kling3-v152](../SOURCES.md#kling3-v152) [kling-map-v152](../SOURCES.md#kling-map-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -33,8 +39,8 @@
   "description": "可灵 2.0 Master，文生视频和图生视频，最长 10 秒，最高 1080p",
   "capabilities": [
     "video_generation",
-    "chinese_optimized",
-    "ultra_quality"
+    "text_to_video",
+    "image_to_video"
   ],
   "extra": {
     "maxVideoDuration": 10,
@@ -50,7 +56,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kling-v2-master` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[kling3-v151](../SOURCES.md#kling3-v151)、`extra.maxVideoDuration`→[kling3-v151](../SOURCES.md#kling3-v151) | [kling3-v151](../SOURCES.md#kling3-v151)、[kling-history-v151](../SOURCES.md#kling-history-v151)、[kling](../SOURCES.md#kling) | partial | `88d6cd92a1140c805b0775e356df456994560e380fe2724bb5382a54ccadbf6f` |
+| `kling-v2-master` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[kling3-v151](../SOURCES.md#kling3-v151)、`extra.maxVideoDuration`→[kling3-v151](../SOURCES.md#kling3-v151) | [kling3-v151](../SOURCES.md#kling3-v151)、[kling-history-v151](../SOURCES.md#kling-history-v151)、[kling](../SOURCES.md#kling)、[kling3-v152](../SOURCES.md#kling3-v152)、[kling-map-v152](../SOURCES.md#kling-map-v152) | partial | `28ce4855edec3dad767aa90a0d60f109cec3ef60ea02773d3a2987e162e40c5f` |
 
 ### compute/model-specs/kling.json
 
@@ -64,13 +70,19 @@
   "spec": {
     "capabilities": [
       "video_generation",
-      "chinese_optimized",
-      "ultra_quality"
+      "text_to_video",
+      "image_to_video"
     ],
     "serviceType": [
       "video_gen"
     ],
-    "description": "可灵 2.0 Master，文生视频和图生视频，最长 10 秒，最高 1080p"
+    "description": "可灵 2.0 Master，文生视频和图生视频，最长 10 秒，最高 1080p",
+    "extra": {
+      "maxVideoDuration": 10,
+      "supportedResolutions": [
+        "1080p"
+      ]
+    }
   }
 }
 ```
@@ -80,7 +92,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kling-v2-master` | 未声明 / 未声明 | 非计价主数据 | `id`→[kling3-v151](../SOURCES.md#kling3-v151) | [kling3-v151](../SOURCES.md#kling3-v151)、[kling-history-v151](../SOURCES.md#kling-history-v151)、[kling](../SOURCES.md#kling) | partial | `098e9df697523a0e4082527eb7ae603a289bf5508b0890501e1f95baeab8a335` |
+| `kling-v2-master` | 未声明 / 未声明 | 非计价主数据 | `id`→[kling3-v152](../SOURCES.md#kling3-v152)、`spec.extra.maxVideoDuration`→[kling3-v152](../SOURCES.md#kling3-v152) | [kling3-v151](../SOURCES.md#kling3-v151)、[kling-history-v151](../SOURCES.md#kling-history-v151)、[kling](../SOURCES.md#kling)、[kling3-v152](../SOURCES.md#kling3-v152)、[kling-history-v152](../SOURCES.md#kling-history-v152) | partial | `0114a81a649525141b3cb5da848ed5acec54a325e2ab50add7df32e0f0922995` |
 
 ## 下次更新核查
 

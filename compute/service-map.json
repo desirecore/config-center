@@ -59,10 +59,6 @@
     "modelName": "gpt-realtime-2.1",
     "providerId": "provider-openai-001"
   },
-  "simultaneous_interpret": {
-    "modelName": "volc-simultaneous",
-    "providerId": "provider-volcengine-001"
-  },
   "translation": {
     "modelName": "qwen-mt-plus",
     "providerId": "provider-dashscope-001"

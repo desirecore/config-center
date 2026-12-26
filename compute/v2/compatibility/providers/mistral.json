@@ -89,12 +89,12 @@
     },
     {
       "modelName": "mistral-large-latest",
-      "displayName": "Mistral Large 3",
+      "displayName": "Mistral Large 4 (latest)",
       "serviceType": [
         "chat"
       ],
-      "description": "Mistral 旗舰模型，256K 上下文，支持视觉和工具调用",
-      "contextWindow": 256000,
+      "description": "mistral-large-latest 当前指向 Large 4，默认 high，原厂窗口 1M，精确版本可选 mistral-large-4。",
+      "contextWindow": 1000000,
       "capabilities": [
         "chat",
         "reasoning",
@@ -103,11 +103,21 @@
         "tool_use",
         "long_context"
       ],
-      "inputPrice": 0.5,
-      "outputPrice": 1.5,
-      "defaultTemperature": 0.7,
-      "defaultTopP": 1,
-      "extra": {}
+      "inputPrice": 0.7,
+      "outputPrice": 2.1,
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "low",
+            "medium",
+            "high"
+          ],
+          "defaultEffort": "high"
+        },
+        "thinkingOnly": true,
+        "cachedInputPrice": 0.07,
+        "pricingNotes": "Mistral Standard，美元/百万 token。区域推理、Batch 与 Priority 另计。"
+      }
     },
     {
       "modelName": "mistral-small-latest",

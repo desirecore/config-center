@@ -16,6 +16,22 @@
 
 [官方入口](https://docs.desirecore.com/getting-started/configure-api-key) · `fetched`。账号与 API 接入说明，不证明云端模型身份或上下文参数。
 
+## 批次 152 复核
+
+2026-12-26 逐条复核。公开文档和网关源码只说明账号模型如何列出，不能证明线上部署的具体合同。 GitHub 链接固定到本次读取的提交，摘要对文件原文计算。未进行付费调用。
+
+### dc-selection-v152
+
+[官方源码](https://github.com/desirecore/docs/blob/e2acdab908678b1df8f5d435bbd1c7657b485cfa/docs/02-user-guide/02-conversations/04-model-selection.md) · `fetched`。官方模型选择说明。云端模型由账号登录后绑定，实际使用取决于可用额度。
+
+### dc-proxy-v152
+
+[官方源码](https://github.com/desirecore/docs/blob/e2acdab908678b1df8f5d435bbd1c7657b485cfa/docs/07-api/05-model-proxy.md) · `fetched`。公开 API 文档区分可见模型列表、Provider 绑定和实际请求权限。
+
+### dc-router-v152
+
+[官方源码](https://github.com/desirecore/new-api/blob/69bb1655aed5be9735e6050801a9e2146e202c01/controller/model.go) · `fetched`。公开网关代码中的 ListModels 按用户组和令牌限制选择模型，未给出具体云端型号的服务配置。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -52,6 +68,36 @@
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "2faa28774f24d08c2b070b9d90db40881c3dfc06a18b8ddd19fb37efe4522fd7"
+    },
+    {
+      "id": "dc-selection-v152",
+      "url": "https://github.com/desirecore/docs/blob/e2acdab908678b1df8f5d435bbd1c7657b485cfa/docs/02-user-guide/02-conversations/04-model-selection.md",
+      "kind": "official-repository",
+      "scope": "官方模型选择说明。云端模型由账号登录后绑定，实际使用取决于可用额度。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "df9341d4d99e506ff1a8b2d7d18dbea64cda69b411e4adfe868a8fd26204cb53",
+      "resolvedUrl": "https://github.com/desirecore/docs/blob/e2acdab908678b1df8f5d435bbd1c7657b485cfa/docs/02-user-guide/02-conversations/04-model-selection.md"
+    },
+    {
+      "id": "dc-proxy-v152",
+      "url": "https://github.com/desirecore/docs/blob/e2acdab908678b1df8f5d435bbd1c7657b485cfa/docs/07-api/05-model-proxy.md",
+      "kind": "official-repository",
+      "scope": "公开 API 文档区分可见模型列表、Provider 绑定和实际请求权限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "3c56abeb9b085b1d6e37caf5d494935c59378359687f77a2ea7d4fe44ec2e709",
+      "resolvedUrl": "https://github.com/desirecore/docs/blob/e2acdab908678b1df8f5d435bbd1c7657b485cfa/docs/07-api/05-model-proxy.md"
+    },
+    {
+      "id": "dc-router-v152",
+      "url": "https://github.com/desirecore/new-api/blob/69bb1655aed5be9735e6050801a9e2146e202c01/controller/model.go",
+      "kind": "official-repository",
+      "scope": "公开网关代码中的 ListModels 按用户组和令牌限制选择模型，未给出具体云端型号的服务配置。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "877310a5ff8730f1b5ec915173721dee308ce663bada3eeab509864a8a042c33",
+      "resolvedUrl": "https://github.com/desirecore/new-api/blob/69bb1655aed5be9735e6050801a9e2146e202c01/controller/model.go"
     }
   ]
 }

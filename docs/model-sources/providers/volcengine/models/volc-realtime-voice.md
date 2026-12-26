@@ -14,6 +14,14 @@
 
 **共享规格和接入**  豆包端到端语音要求独立 WebSocket 会话 /api/v3/realtime/dialogue，未证实本地短名可用或可走通用对话协议。 [ark-speech-v151](../SOURCES.md#ark-speech-v151)
 
+## 2026-12-26 批次 152 复核
+
+**北京按量 API**  VeADK 配置与原厂文档均要求独立实时语音 WebSocket，无法用现有对话端点替代。V1 禁止菜单选用，V2 拒绝未适配协议。 [ark-sdk-dialogue-v152](../SOURCES.md#ark-sdk-dialogue-v152)、[ark-voice-v152](../SOURCES.md#ark-voice-v152)
+
+**共享规格**  VeADK 配置与原厂文档均要求独立实时语音 WebSocket，无法用现有对话端点替代。保留本地标识，不据接口说明补模型事实。 [ark-sdk-dialogue-v152](../SOURCES.md#ark-sdk-dialogue-v152)、[ark-voice-v152](../SOURCES.md#ark-voice-v152)
+
+v10.0.225 的原始对话入口没有为此短名提供所需协议。V1 的 `extra.deprecated` 仅用于选择器，不能保证阻断显式调用。候选 V2 在协议层标记 `unsupported`。
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -30,12 +38,21 @@
   "serviceType": [
     "realtime_voice"
   ],
+  "description": "火山引擎实时语音交互",
   "capabilities": [
     "realtime",
     "speech_to_speech",
     "low_latency",
     "chinese_optimized"
-  ]
+  ],
+  "extra": {
+    "supportedModes": [
+      "speech-to-speech"
+    ],
+    "latencyMs": 200,
+    "deprecated": true,
+    "deprecationNotice": "实时语音对话需要独立的 WebSocket 会话，当前接入未适配。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -44,7 +61,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `volc-realtime-voice` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [ark-speech-v151](../SOURCES.md#ark-speech-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `2846a78337f50bcd601ba07b7b4430f0c7fd2bb685f02686823cb368348f8b7e` |
+| `volc-realtime-voice` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [ark-sdk-dialogue-v152](../SOURCES.md#ark-sdk-dialogue-v152)、[ark-voice-v152](../SOURCES.md#ark-voice-v152)、[ark-speech-v151](../SOURCES.md#ark-speech-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `4af1c0487fb8794cde00dfb3e90da2af823bf355aa6f684543cf5a712f01c922` |
 
 ### compute/model-specs/volcengine.json
 
@@ -72,7 +89,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `volc-realtime-voice` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [ark-speech-v151](../SOURCES.md#ark-speech-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `bff4fb32b24b366a2392efb5ad3e20b9cfcdb597617f153cae36e227ab770331` |
+| `volc-realtime-voice` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [ark-sdk-dialogue-v152](../SOURCES.md#ark-sdk-dialogue-v152)、[ark-voice-v152](../SOURCES.md#ark-voice-v152)、[ark-speech-v151](../SOURCES.md#ark-speech-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `bff4fb32b24b366a2392efb5ad3e20b9cfcdb597617f153cae36e227ab770331` |
 
 ## 下次更新核查
 

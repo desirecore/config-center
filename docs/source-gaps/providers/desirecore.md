@@ -16,7 +16,7 @@
 
 | 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
 | --- | --- | --- | --- |
-| [`desirecore-flash`](../../model-sources/providers/desirecore/models/desirecore-flash.md) | [`compute/model-specs/desirecore.json`](../../../compute/model-specs/desirecore.json) | `id`、`spec.contextWindow`、`spec.extra.samplingParametersDeprecated`、`spec.extra.thinkingOnly`、`spec.maxOutputTokens`、`spec.supportsReasoning` | [desirecore-compute](../../model-sources/providers/desirecore/SOURCES.md#desirecore-compute)：fetched；[dc-compute-v151](../../model-sources/providers/desirecore/SOURCES.md#dc-compute-v151)：fetched；[dc-setup-v151](../../model-sources/providers/desirecore/SOURCES.md#dc-setup-v151)：fetched |
+| [`desirecore-flash`](../../model-sources/providers/desirecore/models/desirecore-flash.md) | [`compute/model-specs/desirecore.json`](../../../compute/model-specs/desirecore.json) | `id`、`spec.contextWindow`、`spec.extra.samplingParametersDeprecated`、`spec.extra.thinkingOnly`、`spec.maxOutputTokens`、`spec.supportsReasoning` | [desirecore-compute](../../model-sources/providers/desirecore/SOURCES.md#desirecore-compute)：fetched；[dc-compute-v151](../../model-sources/providers/desirecore/SOURCES.md#dc-compute-v151)：fetched；[dc-setup-v151](../../model-sources/providers/desirecore/SOURCES.md#dc-setup-v151)：fetched；[dc-selection-v152](../../model-sources/providers/desirecore/SOURCES.md#dc-selection-v152)：fetched；[dc-proxy-v152](../../model-sources/providers/desirecore/SOURCES.md#dc-proxy-v152)：fetched；[dc-router-v152](../../model-sources/providers/desirecore/SOURCES.md#dc-router-v152)：fetched |
 
 ## 仅确认 ID，参数来源未登记（0 条）
 

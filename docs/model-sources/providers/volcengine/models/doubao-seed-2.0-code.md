@@ -21,6 +21,12 @@
 
 **共享规格**  方舟下线表列出 doubao-seed-2-0-code-preview-260215。未证实该短名固定映射到公告快照，不能据替换型号回填共享窗口与输出。 [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)
 
+## 2026-12-26 批次 152 复核
+
+**北京按量 API**  个人套餐短名与按量 doubao-seed-2-0-code-preview-260215 所属合同不同。按量短名的当前指向与费率仍待账号核对。 [ark-sdk-discovery-v152](../SOURCES.md#ark-sdk-discovery-v152)、[ark-launch26-v152](../SOURCES.md#ark-launch26-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-cp-eos-v152](../SOURCES.md#ark-cp-eos-v152)、[ark-api-models-v152](../SOURCES.md#ark-api-models-v152)
+
+**共享规格**  个人套餐下线清单可核实历史短名。个人套餐短名与按量 doubao-seed-2-0-code-preview-260215 所属合同不同，保留历史身份与按量限制的区别。 [ark-sdk-discovery-v152](../SOURCES.md#ark-sdk-discovery-v152)、[ark-launch26-v152](../SOURCES.md#ark-launch26-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-cp-eos-v152](../SOURCES.md#ark-cp-eos-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -77,7 +83,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-2.0-code` | 256000 / 128000 | CNY：3.2 / 16 | 待核实 | [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `31638b64bb784e6aa0cdbdd3288c116b61d5e6014907cdd1960770e50f449a2f` |
+| `doubao-seed-2.0-code` | 256000 / 128000 | CNY：3.2 / 16 | 待核实 | [ark-sdk-discovery-v152](../SOURCES.md#ark-sdk-discovery-v152)、[ark-launch26-v152](../SOURCES.md#ark-launch26-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-cp-eos-v152](../SOURCES.md#ark-cp-eos-v152)、[ark-api-models-v152](../SOURCES.md#ark-api-models-v152)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `31638b64bb784e6aa0cdbdd3288c116b61d5e6014907cdd1960770e50f449a2f` |
 
 ### 历史记录 compute/coding-plans/volcengine-coding.json
 
@@ -139,7 +145,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-2.0-code` | 256000 / 128000 | 非计价主数据 | 待核实 | [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `cf70b712624ad35352dfd19f8d906fb50adfc457d3b39391456f564361fb9df6` |
+| `doubao-seed-2.0-code` | 256000 / 128000 | 非计价主数据 | `id`→[ark-cp-eos-v152](../SOURCES.md#ark-cp-eos-v152) | [ark-sdk-discovery-v152](../SOURCES.md#ark-sdk-discovery-v152)、[ark-launch26-v152](../SOURCES.md#ark-launch26-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-cp-eos-v152](../SOURCES.md#ark-cp-eos-v152)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | partial | `cf70b712624ad35352dfd19f8d906fb50adfc457d3b39391456f564361fb9df6` |
 
 ## 下次更新核查
 

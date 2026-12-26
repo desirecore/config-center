@@ -26,6 +26,10 @@
 
 [官方下线记录](../SOURCES.md#xm-retire-review-20261226) 明确四个 MiMo V2 ID 已失效，补入本接入的 tombstones。V2.5 系列语音合成仍在 API 型号表中。
 
+## 2026-12-26 目录与源码复核（批次 152）
+
+两条 MiMo-X 预览代号只在[桌面邀测公告](../SOURCES.md#v152-xm-mimo-cn)中确认。[开放平台目录读取](../SOURCES.md#v152-xm-list)需凭据。仅在本接入保留邀测资格提示。V1 使用 `extra.deprecated`，候选 V2 同步关闭默认选择并保留显式请求资格，其他 MiMo 型号不变。
+
 ## 关联模型
 
 - [`mimo-v2.6-pro`](../models/mimo-v2.6-pro.md)

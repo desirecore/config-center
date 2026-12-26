@@ -27,7 +27,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "快手 KwaiKAT Coding Plan，编程辅助模型",
+      "description": "快手万擎套餐兼容标识，实际 Model ID 需在已订阅的推理点确认。",
       "capabilities": [
         "chat",
         "code"

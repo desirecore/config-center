@@ -13,6 +13,10 @@
 
 **套餐接入**  国内指南确认 wanqing 的 /api/gateway/coding/v1，示例为 kat-coder-air-v1 等，未证实 kwai-coder 别名。活动页 404 不构成退役证明。 [kwai-code-v151](../SOURCES.md#kwai-code-v151)、[kwai-open-v151](../SOURCES.md#kwai-open-v151)、[kwai-plan-v151](../SOURCES.md#kwai-plan-v151)
 
+## 2026-12-26 批次 152 复核
+
+**套餐**　国内模型目录请求返回缺少 Action。万擎要求从实际推理点获取模型 ID，未确认 kwai-coder 的映射。保留兼容键，不使用国际网关的 KAT 名称替换国内请求。 [kwai-public-models-v152](../SOURCES.md#kwai-public-models-v152) [kwai-open-v152](../SOURCES.md#kwai-open-v152) [kwai-code-v152](../SOURCES.md#kwai-code-v152) [kw-launch-v152](../SOURCES.md#kw-launch-v152) [kwai-current-v152](../SOURCES.md#kwai-current-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -29,10 +33,12 @@
   "serviceType": [
     "chat"
   ],
+  "description": "快手万擎套餐兼容标识，实际 Model ID 需在已订阅的推理点确认。",
   "capabilities": [
     "chat",
     "code"
-  ]
+  ],
+  "source": "preset"
 }
 ```
 <!-- source-details:end -->
@@ -41,7 +47,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kwai-coder` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [kwai-code-v151](../SOURCES.md#kwai-code-v151)、[kwai-open-v151](../SOURCES.md#kwai-open-v151)、[kwai-plan-v151](../SOURCES.md#kwai-plan-v151)、[kwai-current](../SOURCES.md#kwai-current) | pending | `a7fd011b64ff8af96ed9786ef4170cc6315474bda70685510959ac636d68c733` |
+| `kwai-coder` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [kwai-code-v151](../SOURCES.md#kwai-code-v151)、[kwai-open-v151](../SOURCES.md#kwai-open-v151)、[kwai-plan-v151](../SOURCES.md#kwai-plan-v151)、[kwai-current](../SOURCES.md#kwai-current)、[kwai-public-models-v152](../SOURCES.md#kwai-public-models-v152)、[kwai-open-v152](../SOURCES.md#kwai-open-v152)、[kwai-code-v152](../SOURCES.md#kwai-code-v152)、[kw-launch-v152](../SOURCES.md#kw-launch-v152)、[kwai-current-v152](../SOURCES.md#kwai-current-v152) | pending | `cc416897fbff93f15966b386e74c1b6f796bf3499fd69ca2a39955de5d512efc` |
 
 ## 下次更新核查
 

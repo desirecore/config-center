@@ -15,6 +15,10 @@
 
 **套餐接入**  个人套餐名单和积分表均确认 hy4。额度按套餐抵扣，未单列独立窗口、输出和思考档位，按量数值不作为套餐证明。 [teplan-v151](../SOURCES.md#teplan-v151)、[teprice-v151](../SOURCES.md#teprice-v151)
 
+## 2026-12-26 批次 152 复核
+
+**套餐**　旧个人版和新版企业模板均不能证明新版个人额度。Octop 单列个人版 Hy4 思考开关，保留原有窗口与输出预算，不把示例当作硬限制。匿名目录返回 401。 [tx-harness-v152](../SOURCES.md#tx-harness-v152) [octop-preset-v152](../SOURCES.md#octop-preset-v152) [thcli-tests-v152](../SOURCES.md#thcli-tests-v152) [tx-public-models-v152](../SOURCES.md#tx-public-models-v152)
+
 ## 字段级来源记录
 
 ### compute/model-specs/tencent.json
@@ -141,7 +145,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `hy4` | 1000000 / 64000 | 套餐：未声明 / 未声明 | `modelName`→[teplan-v151](../SOURCES.md#teplan-v151) | [teplan-v151](../SOURCES.md#teplan-v151)、[teprice-v151](../SOURCES.md#teprice-v151)、[tx-plan-20261226](../SOURCES.md#tx-plan-20261226)、[tx-models-20261226](../SOURCES.md#tx-models-20261226)、[tx-thinking-20261226](../SOURCES.md#tx-thinking-20261226) | partial | `47f96ffc93e1a94b447b82f1e6478247586cfbf32834863d858fc9fc7979ecee` |
+| `hy4` | 1000000 / 64000 | 套餐：未声明 / 未声明 | `modelName`→[teplan-v151](../SOURCES.md#teplan-v151)、`capabilities.1`→[octop-preset-v152](../SOURCES.md#octop-preset-v152) | [teplan-v151](../SOURCES.md#teplan-v151)、[teprice-v151](../SOURCES.md#teprice-v151)、[tx-plan-20261226](../SOURCES.md#tx-plan-20261226)、[tx-models-20261226](../SOURCES.md#tx-models-20261226)、[tx-thinking-20261226](../SOURCES.md#tx-thinking-20261226)、[tx-harness-v152](../SOURCES.md#tx-harness-v152)、[octop-preset-v152](../SOURCES.md#octop-preset-v152)、[thcli-tests-v152](../SOURCES.md#thcli-tests-v152)、[tx-public-models-v152](../SOURCES.md#tx-public-models-v152) | partial | `47f96ffc93e1a94b447b82f1e6478247586cfbf32834863d858fc9fc7979ecee` |
 
 ## 待核实项
 

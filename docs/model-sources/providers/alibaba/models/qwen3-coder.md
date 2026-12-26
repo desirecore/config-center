@@ -5,7 +5,11 @@
 - 精确模型 ID：`qwen3-coder`。
 - 原始记录于 2026-10-03 迁移。此次补证范围见下文，尚未实测账号。
 
-## 2026-12-26 字段复核
+## 2026-12-26 目录与源码复核（批次 152）
+
+代码指南使用 Coder Flash。官方客户端的停用逻辑只识别旧 OAuth 认证方式，不能确证 OpenRouter 免费路由关联的具体版本。将说明改为旧路由兼容名，保留待核。 [v152-ali-qwen-coder](../SOURCES.md#v152-ali-qwen-coder)、[v152-ali-qwen3-coder-flash](../SOURCES.md#v152-ali-qwen3-coder-flash)、[v152-ali-discontinued](../SOURCES.md#v152-ali-discontinued)、[v152-ali-general](../SOURCES.md#v152-ali-general)
+
+## 2026-12-26 首轮核查（批次 151）
 
 本仓短名和免费路由别名无法唯一定位原厂版本。百炼历史列表中的 Plus、Next 和 480B 均不能证明此记录的具体窗口与输出。 [ali-qwen-coder-review-20261226](../SOURCES.md#ali-qwen-coder-review-20261226)、[ali-newly-released-models-review-20261226](../SOURCES.md#ali-newly-released-models-review-20261226)
 
@@ -38,7 +42,8 @@
     "agent",
     "tool_use"
   ],
-  "spec.defaultTemperature": 0.7
+  "spec.defaultTemperature": 0.7,
+  "spec.description": "Qwen3 Coder 旧免费路由兼容名，原厂型号与参数待核"
 }
 ```
 <!-- source-details:end -->
@@ -47,7 +52,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3-coder` | 262144 / 65536 | 非计价主数据 | 待核实 | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen-coder-review-20261226](../SOURCES.md#ali-qwen-coder-review-20261226)、[ali-newly-released-models-review-20261226](../SOURCES.md#ali-newly-released-models-review-20261226) | pending | `8c0b5c39fbb499a9bc9429d4ee7fa1aa6ff6a43ae8bb24bdba48c2493cc4c5bd` |
+| `qwen3-coder` | 262144 / 65536 | 非计价主数据 | 待核实 | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen-coder-review-20261226](../SOURCES.md#ali-qwen-coder-review-20261226)、[ali-newly-released-models-review-20261226](../SOURCES.md#ali-newly-released-models-review-20261226)、[v152-ali-qwen-coder](../SOURCES.md#v152-ali-qwen-coder)、[v152-ali-qwen3-coder-flash](../SOURCES.md#v152-ali-qwen3-coder-flash)、[v152-ali-discontinued](../SOURCES.md#v152-ali-discontinued)、[v152-ali-general](../SOURCES.md#v152-ali-general) | pending | `eec85ce8686112bd4445ac22235023733666b4d16e2924dcc890b23220e57d59` |
 
 ## 下次更新核查
 

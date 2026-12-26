@@ -21,6 +21,12 @@
 
 **共享规格**  260215 版将于 2027 年 1 月 22 日停止服务。未核实该短名是否指定此版本，不把公告日期或固定采样参数套给共享短名。 [ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-chat-v151](../SOURCES.md#ark-chat-v151)
 
+## 2026-12-26 批次 152 复核
+
+**共享规格**  官方 AgentKit 配置确有该短名。其沙箱预算不能证明按量参数，未将 260215 的下线时间设置为全局退役日。 [ark-sdk-agentkit-v152](../SOURCES.md#ark-sdk-agentkit-v152)、[ark-registry-v152](../SOURCES.md#ark-registry-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)
+
+**北京按量 API**  官方仍列 260215，但指定版本已进入下线周期。保留现有短名并提示 2027-01-22 14:00 北京时间下线计划，不擅自迁移或锁定版本。 [ark-registry-v152](../SOURCES.md#ark-registry-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-sdk-agentkit-v152](../SOURCES.md#ark-sdk-agentkit-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -35,7 +41,7 @@
   "serviceType": [
     "chat"
   ],
-  "description": "火山引擎豆包 Seed 2.0 旗舰模型，256K上下文，支持复杂推理、Agent 和多模态理解",
+  "description": "豆包 Seed 2.0 Pro。260215 版本计划于北京时间 2027-01-22 14:00 停服，具体接入点请核实版本。",
   "contextWindow": 256000,
   "maxOutputTokens": 128000,
   "capabilities": [
@@ -78,7 +84,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-2.0-pro` | 256000 / 128000 | CNY：3.2 / 16 | `inputPrice`→[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)、`outputPrice`→[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226) | [ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)、[ark-api-list-20261226](../SOURCES.md#ark-api-list-20261226)、[volcengine-models](../SOURCES.md#volcengine-models) | partial | `af1cbf467667eeb0606fce2f05aa2d3bfb01f48b99bc867ae230c5ee0f7964b8` |
+| `doubao-seed-2.0-pro` | 256000 / 128000 | CNY：3.2 / 16 | `inputPrice`→[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)、`outputPrice`→[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226) | [ark-registry-v152](../SOURCES.md#ark-registry-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-sdk-agentkit-v152](../SOURCES.md#ark-sdk-agentkit-v152)、[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)、[ark-api-list-20261226](../SOURCES.md#ark-api-list-20261226)、[volcengine-models](../SOURCES.md#volcengine-models) | partial | `69b605947df141abb2078d33347e06087d1479344cd9bcdeddd4fbe1a7f1f316` |
 
 ### 历史记录 compute/coding-plans/volcengine-coding.json
 
@@ -141,7 +147,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-2.0-pro` | 256000 / 128000 | 非计价主数据 | 待核实 | [ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-chat-v151](../SOURCES.md#ark-chat-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `9a6e5f7752fb6a3a8a45a61be385b1fa31808f06094f8eff7280113aeb9a814c` |
+| `doubao-seed-2.0-pro` | 256000 / 128000 | 非计价主数据 | `id`→[ark-sdk-agentkit-v152](../SOURCES.md#ark-sdk-agentkit-v152) | [ark-sdk-agentkit-v152](../SOURCES.md#ark-sdk-agentkit-v152)、[ark-registry-v152](../SOURCES.md#ark-registry-v152)、[ark-eos-v152](../SOURCES.md#ark-eos-v152)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-chat-v151](../SOURCES.md#ark-chat-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | partial | `9a6e5f7752fb6a3a8a45a61be385b1fa31808f06094f8eff7280113aeb9a814c` |
 
 ## 下次更新核查
 

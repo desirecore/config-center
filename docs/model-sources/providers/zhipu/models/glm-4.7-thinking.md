@@ -5,7 +5,11 @@
 - 精确模型 ID：`glm-4.7-thinking`。
 - 原始记录于 2026-10-03 迁移。此次补证范围见下文，尚未实测账号。
 
-## 2026-12-26 字段复核
+## 2026-12-26 目录与源码复核（批次 152）
+
+ZCode 完整名称规范表包含 GLM-4.7，但没有独立 thinking 后缀。原厂按轮思考由调用参数控制，目录需鉴权。保留兼容键，不从基础版推定独立规格。 [v152-glm-official](../SOURCES.md#v152-glm-official)、[v152-glm-mode](../SOURCES.md#v152-glm-mode)、[v152-glm-feedback](../SOURCES.md#v152-glm-feedback)、[v152-z-api-list](../SOURCES.md#v152-z-api-list)
+
+## 2026-12-26 首轮核查（批次 151）
 
 GLM-4.7 的思考模式不证明存在带 thinking 后缀的独立 ID。型号页与 API 枚举未列该标识，保留待核。 [zhipu-glm-4-7-review-20261226](../SOURCES.md#zhipu-glm-4-7-review-20261226)、[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)
 
@@ -39,7 +43,8 @@ GLM-4.7 的思考模式不证明存在带 thinking 后缀的独立 ID。型号�
     "long_context"
   ],
   "spec.supportsReasoning": true,
-  "spec.defaultTemperature": null
+  "spec.defaultTemperature": null,
+  "spec.description": "GLM-4.7 思考模式的历史兼容名，未确认独立 API 型号"
 }
 ```
 <!-- source-details:end -->
@@ -48,7 +53,7 @@ GLM-4.7 的思考模式不证明存在带 thinking 后缀的独立 ID。型号�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-4.7-thinking` | 200000 / 128000 | 非计价主数据 | 待核实 | [glm53](../SOURCES.md#glm53)、[zhipu-glm-4-7-review-20261226](../SOURCES.md#zhipu-glm-4-7-review-20261226)、[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226) | pending | `60eafbd64407f997aea54f8ae38eafecc813f3c1a6e60fa8ee6115b75ae1f12b` |
+| `glm-4.7-thinking` | 200000 / 128000 | 非计价主数据 | 待核实 | [glm53](../SOURCES.md#glm53)、[zhipu-glm-4-7-review-20261226](../SOURCES.md#zhipu-glm-4-7-review-20261226)、[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、[v152-glm-official](../SOURCES.md#v152-glm-official)、[v152-glm-mode](../SOURCES.md#v152-glm-mode)、[v152-glm-feedback](../SOURCES.md#v152-glm-feedback)、[v152-z-api-list](../SOURCES.md#v152-z-api-list) | pending | `387eeea90b9a006b1840ee4107dbbee0bcbfe73e4497236aca5bec5efad04300` |
 
 ## 下次更新核查
 

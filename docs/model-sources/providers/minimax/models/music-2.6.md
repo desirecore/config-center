@@ -21,6 +21,10 @@
 
 **共享规格**　支持纯音乐与非纯音乐。后者歌词最多 3500 字符，仅限存量付费用户。 [mm-music-v151](../SOURCES.md#mm-music-v151) [mm-list-v151](../SOURCES.md#mm-list-v151)
 
+## 2026-12-26 批次 152 复核
+
+**套餐**　公开文档仅列历史付费用户可用。现有 CLI 的套餐额度与新媒体表无法证明旧订阅支持该 ID。两个目录均返回 401，仅保留存量说明，未承诺额度、日限额或新购权限。 [mm-music-v152](../SOURCES.md#mm-music-v152) [mm-sub-v152](../SOURCES.md#mm-sub-v152) [mm-legacy-v152](../SOURCES.md#mm-legacy-v152) [cli-quota-v152](../SOURCES.md#cli-quota-v152) [mm-public-models-v152](../SOURCES.md#mm-public-models-v152) [mm-cloud-models-v152](../SOURCES.md#mm-cloud-models-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -87,7 +91,7 @@
   "serviceType": [
     "music_gen"
   ],
-  "description": "MiniMax 歌曲生成，原厂音乐服务已停止向新用户开放。存量套餐的可用性和额度以账号为准。",
+  "description": "存量音乐入口。新用户无法开通，套餐是否包含该型号及额度需按账号确认。",
   "capabilities": [
     "music_generation",
     "lyrics_input",
@@ -102,7 +106,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `music-2.6` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[minimax-models](../SOURCES.md#minimax-models) | [minimax-models](../SOURCES.md#minimax-models)、[minimax-availability-20261226](../SOURCES.md#minimax-availability-20261226)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151)、[mm-music-v151](../SOURCES.md#mm-music-v151) | partial | `5e545e14d0f3c9c1d5d761e3e742e78dbe46d97365d618108a8b4c090de6d680` |
+| `music-2.6` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[minimax-models](../SOURCES.md#minimax-models) | [minimax-models](../SOURCES.md#minimax-models)、[minimax-availability-20261226](../SOURCES.md#minimax-availability-20261226)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151)、[mm-music-v151](../SOURCES.md#mm-music-v151)、[mm-music-v152](../SOURCES.md#mm-music-v152)、[mm-sub-v152](../SOURCES.md#mm-sub-v152)、[mm-legacy-v152](../SOURCES.md#mm-legacy-v152)、[cli-quota-v152](../SOURCES.md#cli-quota-v152)、[mm-public-models-v152](../SOURCES.md#mm-public-models-v152)、[mm-cloud-models-v152](../SOURCES.md#mm-cloud-models-v152) | partial | `55f04c58c10934814deed7e7fc524a796083c11b7fe88c0e329e0a0de3da04d6` |
 
 ### compute/model-specs/minimax.json
 
