@@ -28,7 +28,6 @@
     },
     {
       "displayName": "混元 Hy3",
-      "family": "hy3",
       "match": {
         "exact": [
           "hy3"
@@ -36,8 +35,6 @@
       },
       "id": "hy3",
       "spec": {
-        "contextWindow": 262144,
-        "maxOutputTokens": 128000,
         "capabilities": [
           "chat",
           "reasoning",
@@ -49,7 +46,6 @@
           "chat",
           "reasoning"
         ],
-        "defaultTemperature": 0.9,
         "supportsReasoning": true,
         "description": "腾讯混元 Hy3，TokenHub 公告于北京时间 2026-12-30 零点下线，符合条件的请求将转发至 hy4-flash",
         "releasedAt": "2026-07-06"
@@ -225,7 +221,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "description": "混元 TurboS Vision，腾讯 WeKnora 的旧版文本和图片配置，不继承 Vision Video 版本。",
         "supportsReasoning": false
       }

@@ -232,8 +232,7 @@
       "family": "kimi-k2.5",
       "id": "kimi-k2.5",
       "spec": {
-        "contextWindow": 256000,
-        "maxOutputTokens": 32768,
+        "contextWindow": 262144,
         "capabilities": [
           "chat",
           "reasoning",

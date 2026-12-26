@@ -21,7 +21,6 @@
       ],
       "description": "Llama 3.1 70B，本地部署窗口取决于服务器的 num_ctx 和可用显存。",
       "contextWindow": 131072,
-      "maxOutputTokens": 8192,
       "capabilities": [
         "chat",
         "code",
