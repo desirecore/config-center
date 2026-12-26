@@ -8,10 +8,10 @@
 - 未取得可读官网证据：**0 条**。
 - 入口有读取记录，但本条模型无字段证明：**0 条**。
 - 仅确认 ID，参数来源未登记：**0 条**。
-- 已有部分参数证明，仍需区分未证明字段：**554 条**。
-- 历史身份/参数不证明当前可用性：**88 条**。
+- 已有部分参数证明，仍需区分未证明字段：**551 条**。
+- 历史身份/参数不证明当前可用性：**90 条**。
 
-总计 642 条：前四类需要补证；partial 类逐条列出已有数据中尚未登记证明的关键字段，不能全部当作数据已核；historical 另列。
+总计 641 条：前四类需要补证；partial 类逐条列出已有数据中尚未登记证明的关键字段，不能全部当作数据已核；historical 另列。
 
 其中 0 条尚无 ID 以外的参数证明，涉及 0 条接入和 0 条共享规格。仅凭缺证不能认定参数错误。
 
@@ -23,31 +23,31 @@
 | --- | --- | --- | --- |
 | voice_clone | [cosyvoice-clone](../model-sources/providers/alibaba/models/cosyvoice-clone.md) | partial | `modelName` |
 | translation | [qwen-mt-plus](../model-sources/providers/alibaba/models/qwen-mt-plus.md) | partial | — |
+| ocr | [qwen-vl-ocr](../model-sources/providers/alibaba/models/qwen-vl-ocr.md) | partial | — |
 | rerank | [qwen3-rerank](../model-sources/providers/alibaba/models/qwen3-rerank.md) | partial | — |
-| ocr | [qwen3-vl-plus](../model-sources/providers/alibaba/models/qwen3-vl-plus.md) | partial | `defaultTemperature`、`defaultTopP` |
-| computer_use | [claude-sonnet-5](../model-sources/providers/anthropic/models/claude-sonnet-5.md) | partial | `extra.adaptiveThinking`、`extra.cachePricing.read`、`extra.cachePricing.write1h`、`extra.cachePricing.write5m`、`extra.samplingParametersDeprecated`、`extra.serverSideWebSearch.searchRequestPriceUsd` |
-| reasoning | [deepseek-flash](../model-sources/providers/deepseek/models/deepseek-flash.md) | partial | `defaultTemperature`、`defaultTopP` |
+| computer_use | [claude-sonnet-5](../model-sources/providers/anthropic/models/claude-sonnet-5.md) | partial | — |
+| reasoning | [deepseek-flash](../model-sources/providers/deepseek/models/deepseek-flash.md) | partial | — |
 | image_gen | [image-01](../model-sources/providers/minimax/models/image-01.md) | partial | — |
 | video_gen | [MiniMax-Hailuo-2.3](../model-sources/providers/minimax/models/minimax-hailuo-2.3.md) | partial | — |
 | music_gen | [music-2.6](../model-sources/providers/minimax/models/music-2.6.md) | partial | — |
 | tts | [speech-2.8-turbo](../model-sources/providers/minimax/models/speech-2.8-turbo.md) | partial | — |
-| chat、vision | [gpt-5.4-mini](../model-sources/providers/openai/models/gpt-5.4-mini.md) | partial | `extra.serverSideWebSearch.searchRequestPriceUsd` |
-| fast | [gpt-5.4-nano](../model-sources/providers/openai/models/gpt-5.4-nano.md) | partial | `extra.serverSideWebSearch.searchRequestPriceUsd` |
-| responses | [gpt-5.5](../model-sources/providers/openai/models/gpt-5.5.md) | partial | `extra.serverSideWebSearch.searchRequestPriceUsd` |
+| chat、vision | [gpt-5.4-mini](../model-sources/providers/openai/models/gpt-5.4-mini.md) | partial | — |
+| fast | [gpt-5.4-nano](../model-sources/providers/openai/models/gpt-5.4-nano.md) | partial | — |
+| responses | [gpt-5.5](../model-sources/providers/openai/models/gpt-5.5.md) | partial | — |
 | omni、realtime_voice | [gpt-realtime-2.1](../model-sources/providers/openai/models/gpt-realtime-2.1.md) | partial | — |
-| embedding | [text-embedding-3-small](../model-sources/providers/openai/models/text-embedding-3-small.md) | partial | `contextWindow` |
+| embedding | [text-embedding-3-small](../model-sources/providers/openai/models/text-embedding-3-small.md) | partial | — |
 | asr | [whisper-large-v3](../model-sources/providers/openai/models/whisper-large-v3.md) | partial | `modelName` |
 
 ## 各供应商清单
 
 | 供应商清单 | 未登记入口 | 入口不可读 | 无字段证明 | 仅 ID | 参数部分已核 | 历史 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [alibaba](providers/alibaba.md) | 0 | 0 | 0 | 0 | 114 | 9 |
+| [alibaba](providers/alibaba.md) | 0 | 0 | 0 | 0 | 116 | 9 |
 | [anthropic](providers/anthropic.md) | 0 | 0 | 0 | 0 | 26 | 1 |
 | [baichuan](providers/baichuan.md) | 0 | 0 | 0 | 0 | 8 | 0 |
 | [baidu](providers/baidu.md) | 0 | 0 | 0 | 0 | 7 | 5 |
 | [cohere](providers/cohere.md) | 0 | 0 | 0 | 0 | 17 | 0 |
-| [deepseek](providers/deepseek.md) | 0 | 0 | 0 | 0 | 9 | 2 |
+| [deepseek](providers/deepseek.md) | 0 | 0 | 0 | 0 | 7 | 4 |
 | [desirecore](providers/desirecore.md) | 0 | 0 | 0 | 0 | 0 | 0 |
 | [github-copilot](providers/github-copilot.md) | 0 | 0 | 0 | 0 | 0 | 0 |
 | [google](providers/google.md) | 0 | 0 | 0 | 0 | 50 | 1 |
@@ -71,7 +71,7 @@
 | [xai](providers/xai.md) | 0 | 0 | 0 | 0 | 7 | 1 |
 | [xiaomi](providers/xiaomi.md) | 0 | 0 | 0 | 0 | 15 | 7 |
 | [xunfei](providers/xunfei.md) | 0 | 0 | 0 | 0 | 4 | 0 |
-| [zhipu](providers/zhipu.md) | 0 | 0 | 0 | 0 | 34 | 1 |
+| [zhipu](providers/zhipu.md) | 0 | 0 | 0 | 0 | 31 | 1 |
 
 最新实际重检候选与统一复核说明见 [2026-12-26 来源重检](../source-rechecks/2026-12-26/README.md)。本目录计数仍依据原已登记字段证明，候选未自动提高原核验状态。
 

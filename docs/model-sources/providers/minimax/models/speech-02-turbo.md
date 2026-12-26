@@ -15,6 +15,12 @@
 
 同步 HTTP 接口限制为少于 10000 字符，本仓最大值为 9999。按量格式取当前语音规格与官网支持格式的交集，PCM 对应客户端 pcm16le。汉字按两个计费字符计算，其余计量规则以[官方价格表](../SOURCES.md#minimax-billing-20261226)为准。客户端使用 24000 Hz 单声道 PCM，默认音色见[系统音色列表](../SOURCES.md#minimax-voices-20261226)。此次未测试付费调用。
 
+## 批次 157 复核
+
+**`compute/providers/minimax.json`** 同步 T2A 枚举及字符限制已核。按量 HD 与 Turbo 每万计费字符 3.50 元和 2.00 元。计费字符与单次长度分别处理。 [mm-speech-v157](../SOURCES.md#mm-speech-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-pricing-v157](../SOURCES.md#mm-pricing-v157)
+
+**`compute/model-specs/minimax.json`** 同步 T2A 枚举及字符限制已核。按量 HD 与 Turbo 每万计费字符 3.50 元和 2.00 元。计费字符与单次长度分别处理。 [mm-speech-v157](../SOURCES.md#mm-speech-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -58,7 +64,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `speech-02-turbo` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[minimax-t2a-20261226](../SOURCES.md#minimax-t2a-20261226)、`extra.maxTextLength`→[minimax-t2a-20261226](../SOURCES.md#minimax-t2a-20261226)、`extra.pricePerMillionCharacters`→[minimax-billing-20261226](../SOURCES.md#minimax-billing-20261226) | [minimax-t2a-20261226](../SOURCES.md#minimax-t2a-20261226)、[minimax-billing-20261226](../SOURCES.md#minimax-billing-20261226)、[minimax-models](../SOURCES.md#minimax-models)、[minimax-voices-20261226](../SOURCES.md#minimax-voices-20261226) | partial | `c3f5b318aed74f300e27709a9959f81a41d655b28e9b475df34c00a728ad80d0` |
+| `speech-02-turbo` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[minimax-t2a-20261226](../SOURCES.md#minimax-t2a-20261226)、`extra.maxTextLength`→[mm-speech-v157](../SOURCES.md#mm-speech-v157)、`extra.pricePerMillionCharacters`→[mm-pricing-v157](../SOURCES.md#mm-pricing-v157) | [minimax-t2a-20261226](../SOURCES.md#minimax-t2a-20261226)、[minimax-billing-20261226](../SOURCES.md#minimax-billing-20261226)、[minimax-models](../SOURCES.md#minimax-models)、[minimax-voices-20261226](../SOURCES.md#minimax-voices-20261226)、[mm-speech-v157](../SOURCES.md#mm-speech-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-pricing-v157](../SOURCES.md#mm-pricing-v157) | partial | `c3f5b318aed74f300e27709a9959f81a41d655b28e9b475df34c00a728ad80d0` |
 
 ### compute/model-specs/minimax.json
 
@@ -180,7 +186,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `speech-02-turbo` | 未声明 / 未声明 | 非计价主数据 | `id`→[minimax-models](../SOURCES.md#minimax-models)、`spec.extra.speech.outputFormats`→[minimax-t2a-http](../SOURCES.md#minimax-t2a-http)、`spec.extra.speech.sampleRates`→[minimax-t2a-http](../SOURCES.md#minimax-t2a-http)、`spec.extra.speech.voices`→[minimax-system-voices](../SOURCES.md#minimax-system-voices) | [minimax-models](../SOURCES.md#minimax-models)、[minimax-t2a-http](../SOURCES.md#minimax-t2a-http)、[minimax-system-voices](../SOURCES.md#minimax-system-voices) | partial | `9cf9b2c037db62810007a371989e5490d58367622f79b4864e397798d7bcedcf` |
+| `speech-02-turbo` | 未声明 / 未声明 | 非计价主数据 | `id`→[minimax-models](../SOURCES.md#minimax-models)、`spec.extra.speech.outputFormats`→[minimax-t2a-http](../SOURCES.md#minimax-t2a-http)、`spec.extra.speech.sampleRates`→[minimax-t2a-http](../SOURCES.md#minimax-t2a-http)、`spec.extra.speech.voices`→[minimax-system-voices](../SOURCES.md#minimax-system-voices) | [minimax-models](../SOURCES.md#minimax-models)、[minimax-t2a-http](../SOURCES.md#minimax-t2a-http)、[minimax-system-voices](../SOURCES.md#minimax-system-voices)、[mm-speech-v157](../SOURCES.md#mm-speech-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157) | partial | `9cf9b2c037db62810007a371989e5490d58367622f79b4864e397798d7bcedcf` |
 
 ## 下次更新核查
 

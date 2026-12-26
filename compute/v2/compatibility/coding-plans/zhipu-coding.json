@@ -24,7 +24,11 @@
   "tombstones": [
     "glm-5.1",
     "glm-5",
-    "glm-4.5-air"
+    "glm-4.5-air",
+    "glm-5.2",
+    "glm-5.2[1m]",
+    "glm-5-turbo",
+    "glm-4.7"
   ],
   "models": [
     {
@@ -106,91 +110,6 @@
           "defaultEffort": "max"
         }
       },
-      "source": "preset"
-    },
-    {
-      "modelName": "glm-5.2",
-      "apiModelId": "glm-5.2[1m]",
-      "displayName": "GLM-5.2 (Coding)",
-      "serviceType": [
-        "chat",
-        "reasoning"
-      ],
-      "description": "GLM-5.2 (Coding)，国际 Coding Plan 历史配置，当前可用性以账号为准",
-      "contextWindow": 1000000,
-      "maxOutputTokens": 131072,
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "deep_thinking",
-        "long_context",
-        "tool_use",
-        "agent",
-        "math",
-        "multilingual"
-      ],
-      "extra": {
-        "codingPlanLongContextModelId": "glm-5.2[1m]",
-        "reasoning": {
-          "supportedEfforts": [
-            "max",
-            "xhigh",
-            "high",
-            "medium",
-            "low",
-            "minimal",
-            "none"
-          ],
-          "defaultEffort": "max"
-        }
-      },
-      "source": "preset"
-    },
-    {
-      "modelName": "glm-5-turbo",
-      "displayName": "GLM-5-Turbo (Coding)",
-      "serviceType": [
-        "chat",
-        "reasoning"
-      ],
-      "description": "国际 Coding Plan 兼容配置。按 ZCode 规划单次输出预算 64000，实际权限和限制以订阅为准。",
-      "contextWindow": 200000,
-      "maxOutputTokens": 64000,
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "deep_thinking",
-        "long_context",
-        "tool_use",
-        "agent",
-        "math",
-        "multilingual",
-        "fast"
-      ],
-      "source": "preset"
-    },
-    {
-      "modelName": "glm-4.7",
-      "displayName": "GLM-4.7 (Coding)",
-      "serviceType": [
-        "chat",
-        "reasoning"
-      ],
-      "description": "GLM-4.7 (Coding)，国际 Coding Plan 历史配置，当前可用性以账号为准",
-      "contextWindow": 200000,
-      "maxOutputTokens": 131072,
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "deep_thinking",
-        "long_context",
-        "tool_use",
-        "agent",
-        "multilingual"
-      ],
       "source": "preset"
     },
     {

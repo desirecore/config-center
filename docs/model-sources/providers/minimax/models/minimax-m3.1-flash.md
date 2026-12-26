@@ -11,6 +11,14 @@
 
 新型号的 tier、routingPriority、eligibleForAgent=false 与 defaultReference=false 是本仓策略；保持手动选择，未扩大默认自动路由。
 
+## 批次 157 复核
+
+**`compute/model-specs/minimax.json`** 对照国内矩阵的兼容协议、原厂上限、思考与固定采样。按量价格与模型规格分别核对。 [mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)
+
+**`compute/providers/minimax.json`** 对照国内矩阵的兼容协议、原厂上限、思考与固定采样。按量价格与模型规格分别核对。 [mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-pricing-v157](../SOURCES.md#mm-pricing-v157)
+
+**`compute/coding-plans/minimax-coding.json`** 对照国内矩阵的兼容协议、原厂上限、思考与固定采样。套餐范围按订阅确认，输出可采用独立本地预算。 [mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-plan-v157](../SOURCES.md#mm-plan-v157)
+
 ## 字段级来源记录
 
 ### compute/model-specs/minimax.json
@@ -72,7 +80,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-M3.1-Flash` | 1000000 / 524288 | 非计价主数据 | `id`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`spec.contextWindow`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`spec.maxOutputTokens`→[minimax-flash31-messages](../SOURCES.md#minimax-flash31-messages)、`spec.capabilities`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`spec.supportsReasoning`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`spec.extra.thinkingOnly`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`spec.extra.samplingParametersDeprecated`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk) | [minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、[minimax-flash31-messages](../SOURCES.md#minimax-flash31-messages) | partial | `950873241610a26c68e85d48e4dfda6cd265af168895b96d752edbbd2839fcf2` |
+| `MiniMax-M3.1-Flash` | 1000000 / 524288 | 非计价主数据 | `id`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`spec.contextWindow`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`spec.maxOutputTokens`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`spec.capabilities`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`spec.supportsReasoning`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`spec.extra.thinkingOnly`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`spec.extra.samplingParametersDeprecated`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk) | [minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、[minimax-flash31-messages](../SOURCES.md#minimax-flash31-messages)、[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157) | partial | `950873241610a26c68e85d48e4dfda6cd265af168895b96d752edbbd2839fcf2` |
 
 ### compute/providers/minimax.json
 
@@ -127,7 +135,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-M3.1-Flash` | 1000000 / 524288 | CNY：1 / 4 | `modelName`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`contextWindow`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`maxOutputTokens`→[minimax-flash31-messages](../SOURCES.md#minimax-flash31-messages)、`capabilities`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`extra.reasoning`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`extra.thinkingOnly`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`extra.samplingParametersDeprecated`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`extra.adaptiveThinking`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`inputPrice`→[minimax-flash31-pricing](../SOURCES.md#minimax-flash31-pricing)、`outputPrice`→[minimax-flash31-pricing](../SOURCES.md#minimax-flash31-pricing)、`extra.cacheReadPrice`→[minimax-flash31-pricing](../SOURCES.md#minimax-flash31-pricing) | [minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、[minimax-flash31-messages](../SOURCES.md#minimax-flash31-messages)、[minimax-flash31-pricing](../SOURCES.md#minimax-flash31-pricing) | partial | `d805490493ccd07b86f498642c58b59a1d3667acaf85924e4aaa1cda66ee2bd7` |
+| `MiniMax-M3.1-Flash` | 1000000 / 524288 | CNY：1 / 4 | `modelName`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`contextWindow`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`maxOutputTokens`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`capabilities`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`extra.reasoning`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`extra.thinkingOnly`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`extra.samplingParametersDeprecated`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`extra.adaptiveThinking`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`inputPrice`→[mm-pricing-v157](../SOURCES.md#mm-pricing-v157)、`outputPrice`→[mm-pricing-v157](../SOURCES.md#mm-pricing-v157)、`extra.cacheReadPrice`→[mm-pricing-v157](../SOURCES.md#mm-pricing-v157)、`extra.reasoning.supportedEfforts`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`extra.reasoning.defaultEffort`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157) | [minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、[minimax-flash31-messages](../SOURCES.md#minimax-flash31-messages)、[minimax-flash31-pricing](../SOURCES.md#minimax-flash31-pricing)、[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-pricing-v157](../SOURCES.md#mm-pricing-v157) | partial | `d805490493ccd07b86f498642c58b59a1d3667acaf85924e4aaa1cda66ee2bd7` |
 
 ### compute/coding-plans/minimax-coding.json
 
@@ -179,7 +187,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-M3.1-Flash` | 1000000 / 524288 | 套餐：未声明 / 未声明 | `modelName`→[minimax-flash31-plan](../SOURCES.md#minimax-flash31-plan)、`contextWindow`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`maxOutputTokens`→[minimax-flash31-messages](../SOURCES.md#minimax-flash31-messages)、`capabilities`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`extra.reasoning`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`extra.thinkingOnly`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`extra.samplingParametersDeprecated`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`extra.adaptiveThinking`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk) | [minimax-flash31-plan](../SOURCES.md#minimax-flash31-plan)、[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、[minimax-flash31-messages](../SOURCES.md#minimax-flash31-messages) | partial | `fdf3994499878dc60b0ecc6245071d365794cbc2db88e6c621919d0300c4a1b7` |
+| `MiniMax-M3.1-Flash` | 1000000 / 524288 | 套餐：未声明 / 未声明 | `modelName`→[minimax-flash31-plan](../SOURCES.md#minimax-flash31-plan)、`contextWindow`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`maxOutputTokens`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`capabilities`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`extra.reasoning`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`extra.thinkingOnly`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`extra.samplingParametersDeprecated`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`extra.adaptiveThinking`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`extra.reasoning.supportedEfforts`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`extra.reasoning.defaultEffort`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157) | [minimax-flash31-plan](../SOURCES.md#minimax-flash31-plan)、[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、[minimax-flash31-messages](../SOURCES.md#minimax-flash31-messages)、[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-plan-v157](../SOURCES.md#mm-plan-v157) | partial | `fdf3994499878dc60b0ecc6245071d365794cbc2db88e6c621919d0300c4a1b7` |
 
 ## 待核实项
 

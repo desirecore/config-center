@@ -10,6 +10,10 @@
 
 OpenRouter 2026-12-26 挂牌价，美元/百万 token。当前报价对应 Venice FP8，未单列缓存读，其他端点价格不混用。本次只复核标识和费用，既有窗口与能力按各自证据保留。
 
+## 批次 157 复核
+
+**`compute/providers/openrouter.json`** 对照精确目录和 20 个公开端点。目录未标到期。 已对照现有窗口、输出和已登记计价字段。 [or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-qwen-qwen4-35b-a3b](../SOURCES.md#or-v157-qwen-qwen4-35b-a3b)
+
 ## 字段级来源记录
 
 ### compute/providers/openrouter.json
@@ -48,7 +52,7 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。当前报价对应 Venic
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen/qwen4-35b-a3b` | 262144 / 32768 | USD：0.02 / 0.15 | `modelName`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`inputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`outputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`contextWindow`→[or-qwen-a3b-endpoints-20261212](../SOURCES.md#or-qwen-a3b-endpoints-20261212)、`maxOutputTokens`→[or-qwen-a3b-endpoints-20261212](../SOURCES.md#or-qwen-a3b-endpoints-20261212)、`extra.forcedToolChoiceUnsupported`→[or-qwen-a3b-endpoints-20261212](../SOURCES.md#or-qwen-a3b-endpoints-20261212) | [or-models-20261212](../SOURCES.md#or-models-20261212)、[or-qwen-a3b-endpoints-20261212](../SOURCES.md#or-qwen-a3b-endpoints-20261212)、[or-models-20261226](../SOURCES.md#or-models-20261226)、[or-qwen-qwen4-35b-a3b-20261226](../SOURCES.md#or-qwen-qwen4-35b-a3b-20261226) | partial | `7b0bf32dc84dd899979d79a4a97084d4104cbebd0293f75f09df220e9fd0c98c` |
+| `qwen/qwen4-35b-a3b` | 262144 / 32768 | USD：0.02 / 0.15 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-qwen-qwen4-35b-a3b](../SOURCES.md#or-v157-qwen-qwen4-35b-a3b)、`maxOutputTokens`→[or-v157-qwen-qwen4-35b-a3b](../SOURCES.md#or-v157-qwen-qwen4-35b-a3b)、`extra.forcedToolChoiceUnsupported`→[or-qwen-a3b-endpoints-20261212](../SOURCES.md#or-qwen-a3b-endpoints-20261212) | [or-models-20261212](../SOURCES.md#or-models-20261212)、[or-qwen-a3b-endpoints-20261212](../SOURCES.md#or-qwen-a3b-endpoints-20261212)、[or-models-20261226](../SOURCES.md#or-models-20261226)、[or-qwen-qwen4-35b-a3b-20261226](../SOURCES.md#or-qwen-qwen4-35b-a3b-20261226)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-qwen-qwen4-35b-a3b](../SOURCES.md#or-v157-qwen-qwen4-35b-a3b) | partial | `7b0bf32dc84dd899979d79a4a97084d4104cbebd0293f75f09df220e9fd0c98c` |
 
 <!-- source-metadata:start -->
 ```json

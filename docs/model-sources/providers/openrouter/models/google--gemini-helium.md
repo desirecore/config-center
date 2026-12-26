@@ -8,6 +8,10 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。按普通端点估算，
 
 核对 5 条公开端点记录，窗口和输出分别采用端点所列上限的最小值。未单列独立输入上限。手动选择，不参与默认自动路由。平台默认 medium，与原厂 high 分开。
 
+## 批次 157 复核
+
+**`compute/providers/openrouter.json`** 对照精确目录和 5 个公开端点。目录未标到期。 已对照现有窗口、输出和已登记计价字段。 [or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-google-gemini-helium](../SOURCES.md#or-v157-google-gemini-helium)
+
 ## 字段级来源记录
 
 ### compute/providers/openrouter.json
@@ -58,7 +62,7 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。按普通端点估算，
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `google/gemini-helium` | 1048576 / 65536 | USD：1.5 / 7.5 | `modelName`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`inputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`outputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.cachedInputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`contextWindow`→[or-google-gemini-helium-20261226](../SOURCES.md#or-google-gemini-helium-20261226)、`maxOutputTokens`→[or-google-gemini-helium-20261226](../SOURCES.md#or-google-gemini-helium-20261226)、`extra.reasoning`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.thinkingOnly`→[or-models-20261226](../SOURCES.md#or-models-20261226) | [or-models-20261226](../SOURCES.md#or-models-20261226)、[or-google-gemini-helium-20261226](../SOURCES.md#or-google-gemini-helium-20261226) | partial | `b33847c4f0672d5cb278530565f8c57faf3b08c1c33b6be75f20192b47ad511a` |
+| `google/gemini-helium` | 1048576 / 65536 | USD：1.5 / 7.5 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-google-gemini-helium](../SOURCES.md#or-v157-google-gemini-helium)、`maxOutputTokens`→[or-v157-google-gemini-helium](../SOURCES.md#or-v157-google-gemini-helium)、`extra.reasoning`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.thinkingOnly`→[or-models-20261226](../SOURCES.md#or-models-20261226) | [or-models-20261226](../SOURCES.md#or-models-20261226)、[or-google-gemini-helium-20261226](../SOURCES.md#or-google-gemini-helium-20261226)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-google-gemini-helium](../SOURCES.md#or-v157-google-gemini-helium) | partial | `b33847c4f0672d5cb278530565f8c57faf3b08c1c33b6be75f20192b47ad511a` |
 
 <!-- source-metadata:start -->
 ```json

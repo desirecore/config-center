@@ -18,6 +18,10 @@
 
 **共享规格**　8 月官方公告确认该精确实验 ID 支持图像理解和工具任务。原模型已下线，直连兼容转发，关闭实验 ID 的 Agent 自动选择。历史预算仍待证实。 [ds-events-v151](../SOURCES.md#ds-events-v151)
 
+## 批次 157 复核
+
+**`compute/model-specs/deepseek.json`** 原厂确认视觉实验版已退役，旧请求名转派现行 Flash 并按现行规格和价格服务。保留精确历史匹配。 [ds-legacy-flash-v157](../SOURCES.md#ds-legacy-flash-v157)、[ds-pricing-v157](../SOURCES.md#ds-pricing-v157)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -111,7 +115,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-v4-flash-vision-exp` | 1000000 / 384000 | 非计价主数据 | `id`→[ds-events-v151](../SOURCES.md#ds-events-v151)、`spec.capabilities.4`→[ds-events-v151](../SOURCES.md#ds-events-v151) | [deepseek-pricing](../SOURCES.md#deepseek-pricing)、[ds-events-v151](../SOURCES.md#ds-events-v151) | partial | `69569381858e6998d9226ee16f1438098b315bb608900869615b09efe387ed70` |
+| `deepseek-v4-flash-vision-exp` | 1000000 / 384000 | 非计价主数据 | `id`→[ds-events-v151](../SOURCES.md#ds-events-v151)、`spec.capabilities.4`→[ds-events-v151](../SOURCES.md#ds-events-v151) | [deepseek-pricing](../SOURCES.md#deepseek-pricing)、[ds-events-v151](../SOURCES.md#ds-events-v151)、[ds-legacy-flash-v157](../SOURCES.md#ds-legacy-flash-v157)、[ds-pricing-v157](../SOURCES.md#ds-pricing-v157) | historical | `7c116fec00222eab9ad545b8eccc3bd2ede82a7d9b33a90d050d38b46cebea10` |
 
 ## 下次更新核查
 

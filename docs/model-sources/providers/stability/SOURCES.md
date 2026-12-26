@@ -38,6 +38,20 @@
 
 [官方入口](https://stability.ai/news-updates/introducing-stable-diffusion-3-5) · `fetched`。Stable Diffusion 3.5 Large 的权重和图像能力，不涉及云端当前可用性。
 
+## 批次 157 官方参数复核
+
+### s-release-v157
+
+[官方来源](https://docs.stability.ai/release-notes.md)。Stability 官方已停止的图像 API 及继续维护的音频产品。
+
+### s-audio-v157
+
+[官方来源](https://docs.stability.ai/api-reference/stable-audio/text-to-audio.md)。Stable Audio 原厂文本生成服务 ID、参数与轮询。
+
+### s-weights-v157
+
+[官方来源](https://stability.ai/news-updates/introducing-stable-diffusion-3-5)。Stable Diffusion 3.5 Large 的公开权重身份与历史模型能力。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -90,6 +104,36 @@
       "url": "https://stability.ai/news-updates/introducing-stable-diffusion-3-5",
       "kind": "official-doc",
       "scope": "Stable Diffusion 3.5 Large 的权重和图像能力，不涉及云端当前可用性。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://stability.ai/news-updates/introducing-stable-diffusion-3-5",
+      "contentSha256": "0b659763a23fb52d8ff5dc7024a8c4ef34d6643d649d8f89130bb4257b000f09"
+    },
+    {
+      "id": "s-release-v157",
+      "url": "https://docs.stability.ai/release-notes.md",
+      "kind": "official-announcement",
+      "scope": "Stability 官方已停止的图像 API 及继续维护的音频产品。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.stability.ai/release-notes.md",
+      "contentSha256": "6b7e7675e3d5c861cd0da947a2f4a783590529618022d1de2345dd69ef55777d"
+    },
+    {
+      "id": "s-audio-v157",
+      "url": "https://docs.stability.ai/api-reference/stable-audio/text-to-audio.md",
+      "kind": "official-doc",
+      "scope": "Stable Audio 原厂文本生成服务 ID、参数与轮询。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.stability.ai/api-reference/stable-audio/text-to-audio.md",
+      "contentSha256": "d1c89cc63758f9209a177dd474f841ae4609fed600b8966b91b3fb4061bbdcf3"
+    },
+    {
+      "id": "s-weights-v157",
+      "url": "https://stability.ai/news-updates/introducing-stable-diffusion-3-5",
+      "kind": "official-announcement",
+      "scope": "Stable Diffusion 3.5 Large 的公开权重身份与历史模型能力。",
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://stability.ai/news-updates/introducing-stable-diffusion-3-5",

@@ -9,6 +9,10 @@
 
 本条窗口、最大输出、effort、模态和价格仅描述 OpenRouter 官方目录本次快照；不同原厂或套餐限制分别记录。USD/token 价格按精确十进制乘以 1000000，web_search、音视频及缓存写入等不同计量项不并入 token 单价。新型号保持手动选择。
 
+## 批次 157 复核
+
+**`compute/providers/openrouter.json`** 对照精确目录和 4 个公开端点。目录未标到期。 maxOutputTokens 65536 → 64000。 [or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-tencent-hy4](../SOURCES.md#or-v157-tencent-hy4)
+
 ## 字段级来源记录
 
 ### compute/providers/openrouter.json
@@ -25,7 +29,7 @@
   ],
   "description": "Hy4，OpenRouter 独立托管入口；参数与美元计价以平台目录为准",
   "contextWindow": 1048576,
-  "maxOutputTokens": 65536,
+  "maxOutputTokens": 64000,
   "capabilities": [
     "chat",
     "reasoning",
@@ -46,7 +50,8 @@
     },
     "cachedInputPrice": 0.021,
     "pricingNotes": "OpenRouter 官方 Models API 2026-11-16 快照；USD/token × 1000000；窗口、输出、effort 与计价属于独立托管合同，不反写原厂或订阅。"
-  }
+  },
+  "modelName": "tencent/hy4"
 }
 ```
 <!-- source-details:end -->
@@ -55,7 +60,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `tencent/hy4` | 1048576 / 65536 | USD：0.417 / 1.2505 | `modelName`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`contextWindow`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`maxOutputTokens`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`capabilities`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`inputPrice`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`outputPrice`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`extra.reasoning`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`extra.cachedInputPrice`→[openrouter-20261116](../SOURCES.md#openrouter-20261116) | [openrouter-20261116](../SOURCES.md#openrouter-20261116) | partial | `9b405548f028d90a8e86f83528a53664bfcb918a9341a55496b98429b3066fd6` |
+| `tencent/hy4` | 1048576 / 64000 | USD：0.417 / 1.2505 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-tencent-hy4](../SOURCES.md#or-v157-tencent-hy4)、`capabilities`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.reasoning`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`maxOutputTokens`→[or-v157-tencent-hy4](../SOURCES.md#or-v157-tencent-hy4) | [openrouter-20261116](../SOURCES.md#openrouter-20261116)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-tencent-hy4](../SOURCES.md#or-v157-tencent-hy4) | partial | `dd07b2eb9f35a6ecc7de1ea8ca04328aa2a9aa9f657b9334e69df542c28d717c` |
 
 ## 待核实项
 

@@ -49,7 +49,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `text-embedding-3-large` | 8192 / 未声明 | USD：0.13 / 未声明 | `modelName`→[openai-text-embedding-3-large-v150](../SOURCES.md#openai-text-embedding-3-large-v150)、`inputPrice`→[openai-text-embedding-3-large-v150](../SOURCES.md#openai-text-embedding-3-large-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-text-embedding-3-large-v150](../SOURCES.md#openai-text-embedding-3-large-v150) | partial | `ceee564cdb298fae911c16c64a3845e33437b4b7a20fc9940bc016cc077de6d6` |
+| `text-embedding-3-large` | 8192 / 未声明 | USD：0.13 / 未声明 | `modelName`→[openai-text-embedding-3-large-v150](../SOURCES.md#openai-text-embedding-3-large-v150)、`inputPrice`→[openai-text-embedding-3-large-v150](../SOURCES.md#openai-text-embedding-3-large-v150)、`contextWindow`→[o-embed-limit-v157](../SOURCES.md#o-embed-limit-v157) | [openai-models](../SOURCES.md#openai-models)、[openai-text-embedding-3-large-v150](../SOURCES.md#openai-text-embedding-3-large-v150)、[o-embed-limit-v157](../SOURCES.md#o-embed-limit-v157) | partial | `ceee564cdb298fae911c16c64a3845e33437b4b7a20fc9940bc016cc077de6d6` |
 
 ### compute/model-specs/openai.json
 
@@ -85,6 +85,11 @@
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 157 复核
+
+- `compute/providers/openai.json`。每条 Embedding 输入上限 8192，整个请求累计上限 300000。 [o-embed-limit-v157](../SOURCES.md#o-embed-limit-v157) · [openai-text-embedding-3-large-v150](../SOURCES.md#openai-text-embedding-3-large-v150)
+- `compute/model-specs/openai.json`。官方型号页可复核身份或生命周期条目。该页面未用来补写剩余数值条件。 [openai-text-embedding-3-large-v150](../SOURCES.md#openai-text-embedding-3-large-v150)
 
 <!-- source-metadata:start -->
 ```json

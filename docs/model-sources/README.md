@@ -68,11 +68,15 @@ providers/<supplier>/
 
 移除摩尔线程旧套餐的唯一预设，以及本仓为 DesireCore Flash 提供的共享规格。原参数仅保留在来源页归档，见[移除范围与升级影响](../source-rechecks/2026-12-26/v156.md)。
 
+## 2026-12-26 批次 157
+
+复核 288 条实际接入和 266 条共享规格，调整智谱国际套餐和百炼默认 OCR。逐条结论见[本批复核](../source-rechecks/2026-12-26/v157/README.md)。
+
 ## 供应商导航
 
 | 供应商 | 模型文件 | 接入面文件 |
 | --- | ---: | ---: |
-| [阿里云百炼 / Qwen / Wan / HappyHorse](providers/alibaba/README.md) | 71 | 6 |
+| [阿里云百炼 / Qwen / Wan / HappyHorse](providers/alibaba/README.md) | 72 | 6 |
 | [Anthropic](providers/anthropic/README.md) | 15 | 3 |
 | [百川](providers/baichuan/README.md) | 4 | 2 |
 | [百度千帆](providers/baidu/README.md) | 17 | 3 |

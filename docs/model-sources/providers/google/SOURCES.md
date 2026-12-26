@@ -376,6 +376,44 @@ Carbon 与 Hydrogen 的上下文是统一 1048576（输入、思考与输出共�
 
 [官方入口](https://aistudio.google.com/docs/models/gemini-3.1-pro-preview.md) · `fetched`。gemini-3.1-pro-preview 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
 
+## 2026-12-26 批次 157 来源复核
+
+### g-price-v157
+
+Google Gemini API Standard 价格表。长上下文、音频、缓存读和存储分项。未来价格另核。 [官方资料](https://aistudio.google.com/docs/pricing.md)
+
+### g-lifecycle-v157
+
+官方停服和重定向清单。区分自动转发旧请求名与彻底关闭端点。 [官方资料](https://aistudio.google.com/docs/deprecations.md)
+
+### g-limit-gemini-3-flash-preview-v157
+
+Google API gemini-3-flash-preview 型号页，区分输入 token 限制与输出 token 限制。 [官方资料](https://aistudio.google.com/docs/models/gemini-3-flash-preview.md)
+
+### g-limit-gemini-3-1-flash-lite-v157
+
+Google API gemini-3.1-flash-lite 型号页，区分输入 token 限制与输出 token 限制。 [官方资料](https://aistudio.google.com/docs/models/gemini-3.1-flash-lite.md)
+
+### g-limit-gemini-3-1-pro-preview-v157
+
+Google API gemini-3.1-pro-preview 型号页，区分输入 token 限制与输出 token 限制。 [官方资料](https://aistudio.google.com/docs/models/gemini-3.1-pro-preview.md)
+
+### g-limit-gemini-3-5-flash-lite-v157
+
+Google API gemini-3.5-flash-lite 型号页，区分输入 token 限制与输出 token 限制。 [官方资料](https://aistudio.google.com/docs/models/gemini-3.5-flash-lite.md)
+
+### g-limit-gemini-3-5-flash-v157
+
+Google API gemini-3.5-flash 型号页，区分输入 token 限制与输出 token 限制。 [官方资料](https://aistudio.google.com/docs/models/gemini-3.5-flash.md)
+
+### g-limit-gemini-3-7-flash-v157
+
+Google API gemini-3.7-flash 型号页，区分输入 token 限制与输出 token 限制。 [官方资料](https://aistudio.google.com/docs/models/gemini-3.7-flash.md)
+
+### g-limit-gemini-3-8-flash-v157
+
+Google API gemini-3.8-flash 型号页，区分输入 token 限制与输出 token 限制。 [官方资料](https://aistudio.google.com/docs/models/gemini-3.8-flash.md)
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1092,6 +1130,96 @@ Carbon 与 Hydrogen 的上下文是统一 1048576（输入、思考与输出共�
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-3.1-pro-preview.md",
       "contentSha256": "2244930167bf4ecd243bd149427942fa43b8280604cdf35d278172720884e301"
+    },
+    {
+      "id": "g-price-v157",
+      "url": "https://aistudio.google.com/docs/pricing.md",
+      "resolvedUrl": "https://aistudio.google.com/docs/pricing.md",
+      "kind": "official-doc",
+      "scope": "Google Gemini API Standard 价格表。长上下文、音频、缓存读和存储分项。未来价格另核。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "7891643b0be922474a262954e1d09eea1a5877abe03d2c0a234c77f482255de3"
+    },
+    {
+      "id": "g-lifecycle-v157",
+      "url": "https://aistudio.google.com/docs/deprecations.md",
+      "resolvedUrl": "https://aistudio.google.com/docs/deprecations.md",
+      "kind": "official-doc",
+      "scope": "官方停服和重定向清单。区分自动转发旧请求名与彻底关闭端点。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "0732d1dec76fa5ab8d81f130d71249c8fe61ac6932c09becc1700a19944f1d17"
+    },
+    {
+      "id": "g-limit-gemini-3-flash-preview-v157",
+      "url": "https://aistudio.google.com/docs/models/gemini-3-flash-preview.md",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-3-flash-preview.md",
+      "kind": "official-doc",
+      "scope": "Google API gemini-3-flash-preview 型号页，区分输入 token 限制与输出 token 限制。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "fbbc2240845f1a90910a6c1825986319e4b8d6ed80b21a126bd4e37a36331e88"
+    },
+    {
+      "id": "g-limit-gemini-3-1-flash-lite-v157",
+      "url": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite.md",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite.md",
+      "kind": "official-doc",
+      "scope": "Google API gemini-3.1-flash-lite 型号页，区分输入 token 限制与输出 token 限制。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "bd27d4b5c3ef6b0d8e38e3d160acaf2fc71b38e3dded79fb62845223637b3d20"
+    },
+    {
+      "id": "g-limit-gemini-3-1-pro-preview-v157",
+      "url": "https://aistudio.google.com/docs/models/gemini-3.1-pro-preview.md",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-3.1-pro-preview.md",
+      "kind": "official-doc",
+      "scope": "Google API gemini-3.1-pro-preview 型号页，区分输入 token 限制与输出 token 限制。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "2244930167bf4ecd243bd149427942fa43b8280604cdf35d278172720884e301"
+    },
+    {
+      "id": "g-limit-gemini-3-5-flash-lite-v157",
+      "url": "https://aistudio.google.com/docs/models/gemini-3.5-flash-lite.md",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-3.5-flash-lite.md",
+      "kind": "official-doc",
+      "scope": "Google API gemini-3.5-flash-lite 型号页，区分输入 token 限制与输出 token 限制。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "76f9f2276f152ba71d6de6ee514158c9eb45067e91e912c7b273ba17c38550b8"
+    },
+    {
+      "id": "g-limit-gemini-3-5-flash-v157",
+      "url": "https://aistudio.google.com/docs/models/gemini-3.5-flash.md",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-3.5-flash.md",
+      "kind": "official-doc",
+      "scope": "Google API gemini-3.5-flash 型号页，区分输入 token 限制与输出 token 限制。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "91172dc64cc6387713ee360c3dc797aaed6ffa6af6d828317219c7c061156189"
+    },
+    {
+      "id": "g-limit-gemini-3-7-flash-v157",
+      "url": "https://aistudio.google.com/docs/models/gemini-3.7-flash.md",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-3.7-flash.md",
+      "kind": "official-doc",
+      "scope": "Google API gemini-3.7-flash 型号页，区分输入 token 限制与输出 token 限制。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "5c05214932246a8d3a08613d17b34463c90ce4861b4b250ea3226a3748f107b1"
+    },
+    {
+      "id": "g-limit-gemini-3-8-flash-v157",
+      "url": "https://aistudio.google.com/docs/models/gemini-3.8-flash.md",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-3.8-flash.md",
+      "kind": "official-doc",
+      "scope": "Google API gemini-3.8-flash 型号页，区分输入 token 限制与输出 token 限制。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "5253493950ce00fde05e32b9e231dcba5aae9c31386c9ebee345828370a5714a"
     }
   ]
 }

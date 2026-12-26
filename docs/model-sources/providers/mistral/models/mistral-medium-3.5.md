@@ -37,8 +37,7 @@
     "vision",
     "tool_use"
   ],
-  "spec.supportsReasoning": true,
-  "spec.defaultTemperature": 1
+  "spec.supportsReasoning": true
 }
 ```
 <!-- source-details:end -->
@@ -47,7 +46,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mistral-medium-3.5` | 262144 / 未声明 | 非计价主数据 | `spec.contextWindow`→[m-med-v151](../SOURCES.md#m-med-v151)、`spec.supportsReasoning`→[m-med-v151](../SOURCES.md#m-med-v151) | [mistral-models](../SOURCES.md#mistral-models)、[m-med-v151](../SOURCES.md#m-med-v151)、[m-think-v151](../SOURCES.md#m-think-v151) | partial | `58214f7ba5abcf3bb6b03ae17dc601268048ca832999d2ea58167ff27b0dfcfb` |
+| `mistral-medium-3.5` | 262144 / 未声明 | 非计价主数据 | `spec.contextWindow`→[m-med-v151](../SOURCES.md#m-med-v151)、`spec.supportsReasoning`→[m-med-v151](../SOURCES.md#m-med-v151) | [mistral-models](../SOURCES.md#mistral-models)、[m-med-v151](../SOURCES.md#m-med-v151)、[m-think-v151](../SOURCES.md#m-think-v151)、[m-chat-api-v157](../SOURCES.md#m-chat-api-v157) | partial | `e14f5d2b3594c61230876319026d281276c603fd68c4e64913d98e2610ef70e8` |
 
 ## 下次更新核查
 
@@ -56,6 +55,10 @@
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 157 复核
+
+- `compute/model-specs/mistral.json`。同一 Medium 3.5 卡覆盖 26.04 版本及原厂浮动别名，预计 2027-04-30 退役。移除固定采样值以遵循原厂动态默认。 [m-med-v151](../SOURCES.md#m-med-v151) · [m-chat-api-v157](../SOURCES.md#m-chat-api-v157)
 
 <!-- source-metadata:start -->
 ```json

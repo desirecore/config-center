@@ -29,6 +29,14 @@
 
 **套餐接入** 旧 CLI 的权限提示明确关联 Music-2.6 和旧 Max 档。存量用户如有接口权限，提示词最多 2000 字符，歌词最多 3500 字符，可生成纯音乐。现行套餐授权与额度仍需账号确认，不继承按量价格。 [mm-old-cli-v154](../SOURCES.md#mm-old-cli-v154)、[mm-old-quota-v154](../SOURCES.md#mm-old-quota-v154)、[mm-old-music-v154](../SOURCES.md#mm-old-music-v154)、[mm-music-v152](../SOURCES.md#mm-music-v152)、[mm-legacy-v152](../SOURCES.md#mm-legacy-v152)
 
+## 批次 157 复核
+
+**`compute/providers/minimax.json`** 付费音乐旧型号对新用户停开，符合条件的历史付费用户仍可用。账户权益单独确认。 [mm-music-v157](../SOURCES.md#mm-music-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-pricing-v157](../SOURCES.md#mm-pricing-v157)
+
+**`compute/coding-plans/minimax-coding.json`** 付费音乐旧型号对新用户停开，符合条件的历史付费用户仍可用。账户权益单独确认。 [mm-music-v157](../SOURCES.md#mm-music-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-oldplan-v157](../SOURCES.md#mm-oldplan-v157)
+
+**`compute/model-specs/minimax.json`** 付费音乐旧型号对新用户停开，符合条件的历史付费用户仍可用。账户权益单独确认。 [mm-music-v157](../SOURCES.md#mm-music-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -81,7 +89,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `music-2.6` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[minimax-music-20261226](../SOURCES.md#minimax-music-20261226)、`extra.pricePerSongUpToFiveMinutes`→[minimax-billing-20261226](../SOURCES.md#minimax-billing-20261226)、`extra.maxLyricsLength`→[minimax-music-20261226](../SOURCES.md#minimax-music-20261226)、`extra.maxPromptLength`→[minimax-music-20261226](../SOURCES.md#minimax-music-20261226) | [minimax-music-20261226](../SOURCES.md#minimax-music-20261226)、[minimax-billing-20261226](../SOURCES.md#minimax-billing-20261226)、[minimax-availability-20261226](../SOURCES.md#minimax-availability-20261226)、[minimax-models](../SOURCES.md#minimax-models) | partial | `37ba46d098edf71792cb3b5831826c1ecf451befacb9946df22258e500d69b9b` |
+| `music-2.6` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[minimax-music-20261226](../SOURCES.md#minimax-music-20261226)、`extra.pricePerSongUpToFiveMinutes`→[mm-pricing-v157](../SOURCES.md#mm-pricing-v157)、`extra.maxLyricsLength`→[minimax-music-20261226](../SOURCES.md#minimax-music-20261226)、`extra.maxPromptLength`→[minimax-music-20261226](../SOURCES.md#minimax-music-20261226) | [minimax-music-20261226](../SOURCES.md#minimax-music-20261226)、[minimax-billing-20261226](../SOURCES.md#minimax-billing-20261226)、[minimax-availability-20261226](../SOURCES.md#minimax-availability-20261226)、[minimax-models](../SOURCES.md#minimax-models)、[mm-music-v157](../SOURCES.md#mm-music-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-pricing-v157](../SOURCES.md#mm-pricing-v157) | partial | `37ba46d098edf71792cb3b5831826c1ecf451befacb9946df22258e500d69b9b` |
 
 ### compute/coding-plans/minimax-coding.json
 
@@ -110,7 +118,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `music-2.6` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[minimax-models](../SOURCES.md#minimax-models)、`capabilities.1`→[mm-old-music-v154](../SOURCES.md#mm-old-music-v154)、`capabilities.2`→[mm-music-v152](../SOURCES.md#mm-music-v152) | [minimax-models](../SOURCES.md#minimax-models)、[minimax-availability-20261226](../SOURCES.md#minimax-availability-20261226)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151)、[mm-music-v151](../SOURCES.md#mm-music-v151)、[mm-music-v152](../SOURCES.md#mm-music-v152)、[mm-sub-v152](../SOURCES.md#mm-sub-v152)、[mm-legacy-v152](../SOURCES.md#mm-legacy-v152)、[cli-quota-v152](../SOURCES.md#cli-quota-v152)、[mm-public-models-v152](../SOURCES.md#mm-public-models-v152)、[mm-cloud-models-v152](../SOURCES.md#mm-cloud-models-v152)、[mm-old-cli-v154](../SOURCES.md#mm-old-cli-v154)、[mm-old-quota-v154](../SOURCES.md#mm-old-quota-v154)、[mm-old-music-v154](../SOURCES.md#mm-old-music-v154) | partial | `a51d6222e609788a8d258aaaf45be4a24037e4409477e0a402711ddfb3bbbc56` |
+| `music-2.6` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[minimax-models](../SOURCES.md#minimax-models)、`capabilities.1`→[mm-old-music-v154](../SOURCES.md#mm-old-music-v154)、`capabilities.2`→[mm-music-v152](../SOURCES.md#mm-music-v152) | [minimax-models](../SOURCES.md#minimax-models)、[minimax-availability-20261226](../SOURCES.md#minimax-availability-20261226)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151)、[mm-music-v151](../SOURCES.md#mm-music-v151)、[mm-music-v152](../SOURCES.md#mm-music-v152)、[mm-sub-v152](../SOURCES.md#mm-sub-v152)、[mm-legacy-v152](../SOURCES.md#mm-legacy-v152)、[cli-quota-v152](../SOURCES.md#cli-quota-v152)、[mm-public-models-v152](../SOURCES.md#mm-public-models-v152)、[mm-cloud-models-v152](../SOURCES.md#mm-cloud-models-v152)、[mm-old-cli-v154](../SOURCES.md#mm-old-cli-v154)、[mm-old-quota-v154](../SOURCES.md#mm-old-quota-v154)、[mm-old-music-v154](../SOURCES.md#mm-old-music-v154)、[mm-music-v157](../SOURCES.md#mm-music-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-oldplan-v157](../SOURCES.md#mm-oldplan-v157) | partial | `a51d6222e609788a8d258aaaf45be4a24037e4409477e0a402711ddfb3bbbc56` |
 
 ### compute/model-specs/minimax.json
 
@@ -141,7 +149,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `music-2.6` | 未声明 / 未声明 | 非计价主数据 | `id`→[mm-music-v151](../SOURCES.md#mm-music-v151)、`spec.description`→[mm-music-v151](../SOURCES.md#mm-music-v151) | [minimax-models](../SOURCES.md#minimax-models)、[mm-music-v151](../SOURCES.md#mm-music-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151) | partial | `fac71fd13d38b60181199bd85ce6dce45adce4d4dde6c1ec6e81e483756e3873` |
+| `music-2.6` | 未声明 / 未声明 | 非计价主数据 | `id`→[mm-music-v151](../SOURCES.md#mm-music-v151)、`spec.description`→[mm-music-v151](../SOURCES.md#mm-music-v151) | [minimax-models](../SOURCES.md#minimax-models)、[mm-music-v151](../SOURCES.md#mm-music-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151)、[mm-music-v157](../SOURCES.md#mm-music-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157) | partial | `fac71fd13d38b60181199bd85ce6dce45adce4d4dde6c1ec6e81e483756e3873` |
 
 ## 下次更新核查
 

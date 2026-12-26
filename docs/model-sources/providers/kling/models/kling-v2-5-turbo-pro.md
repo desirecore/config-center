@@ -20,6 +20,10 @@
 
 **共享规格**　PRO 是旧版生成模式，现行创建接口按参数指定分辨率。未找到此拼接名的独立合同。仅保留历史精确键，去掉未证实的能力。 [kling-history-v152](../SOURCES.md#kling-history-v152) [kling-map-v152](../SOURCES.md#kling-map-v152) [kl-api-144-v152](../SOURCES.md#kl-api-144-v152) [kl-api-140-v152](../SOURCES.md#kl-api-140-v152)
 
+## 批次 157 复核
+
+**`compute/model-specs/kling.json`** PRO 是 Turbo 的生成模式。按模式和秒数读取国际费率，历史兼容名不作为独立视频 API ID。 [kl-video-v157](../SOURCES.md#kl-video-v157)、[kl-index-v157](../SOURCES.md#kl-index-v157)、[kl-price-v157](../SOURCES.md#kl-price-v157)、[kl-updates-v157](../SOURCES.md#kl-updates-v157)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -72,7 +76,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kling-v2-5-turbo-pro` | 未声明 / 未声明 | 非计价主数据 | 仅历史兼容 | [kling-history-v151](../SOURCES.md#kling-history-v151)、[kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-price-v151](../SOURCES.md#kling-price-v151)、[kling](../SOURCES.md#kling)、[kling-history-v152](../SOURCES.md#kling-history-v152)、[kling-map-v152](../SOURCES.md#kling-map-v152)、[kl-api-144-v152](../SOURCES.md#kl-api-144-v152)、[kl-api-140-v152](../SOURCES.md#kl-api-140-v152) | historical | `f5fb1913cb61bb97906526513f942791aabeeb10b0255031498f0a4b74235662` |
+| `kling-v2-5-turbo-pro` | 未声明 / 未声明 | 非计价主数据 |  | [kling-history-v151](../SOURCES.md#kling-history-v151)、[kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-price-v151](../SOURCES.md#kling-price-v151)、[kling](../SOURCES.md#kling)、[kling-history-v152](../SOURCES.md#kling-history-v152)、[kling-map-v152](../SOURCES.md#kling-map-v152)、[kl-api-144-v152](../SOURCES.md#kl-api-144-v152)、[kl-api-140-v152](../SOURCES.md#kl-api-140-v152)、[kl-video-v157](../SOURCES.md#kl-video-v157)、[kl-index-v157](../SOURCES.md#kl-index-v157)、[kl-price-v157](../SOURCES.md#kl-price-v157)、[kl-updates-v157](../SOURCES.md#kl-updates-v157) | historical | `f5fb1913cb61bb97906526513f942791aabeeb10b0255031498f0a4b74235662` |
 
 ## 下次更新核查
 

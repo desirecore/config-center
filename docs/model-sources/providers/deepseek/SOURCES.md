@@ -65,6 +65,32 @@
 
 [官方入口](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813/raw/main/config.json) · `fetched`。Pro 0813 最大位置数与原厂托管窗口分开。
 
+## 批次 157 官方参数复核
+
+### ds-thinking-v157
+
+[官方来源](https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/)。DeepSeek 原厂思考模式与非思考模式的温度、top_p、思维回传与档位限制。
+
+### ds-pricing-v157
+
+[官方来源](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/)。DeepSeek 中国大陆原厂接入，明确模型版本、上下文、输出与峰谷价。
+
+### ds-updates-v157
+
+[官方来源](https://api-docs.deepseek.com/zh-cn/updates/)。原厂升级日志，含旧兼容请求名、各代快照与停服后转派。
+
+### ds-weights-0731-v157
+
+[官方来源](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731/raw/main/config.json)。核对公开权重的精确身份与上下文，独立于托管合同。
+
+### ds-weights-0813-v157
+
+[官方来源](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813/raw/main/config.json)。核对公开权重的精确身份与上下文，独立于托管合同。
+
+### ds-legacy-flash-v157
+
+[官方来源](https://api-docs.deepseek.com/zh-cn/news/news260910/)。原厂说明旧 V4 Flash 与视觉实验版退出，旧请求名转派。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -181,6 +207,66 @@
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "9dd2a89255469e120b333668ef5a169b7ae46c00f6bbab786bf0be457546aec0"
+    },
+    {
+      "id": "ds-thinking-v157",
+      "url": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/",
+      "kind": "official-doc",
+      "scope": "DeepSeek 原厂思考模式与非思考模式的温度、top_p、思维回传与档位限制。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://api-docs.deepseek.com/zh-cn/guides/thinking_mode/",
+      "contentSha256": "cefd2213fe0fceb86a90a5e6292cd62b3b4d68102f2e5ac8a6f96406b31352db"
+    },
+    {
+      "id": "ds-pricing-v157",
+      "url": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+      "kind": "official-doc",
+      "scope": "DeepSeek 中国大陆原厂接入，明确模型版本、上下文、输出与峰谷价。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+      "contentSha256": "ee96605e4f544e39919083e282456a783cc99786a68b505fb8c3442bc7892b39"
+    },
+    {
+      "id": "ds-updates-v157",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "kind": "official-announcement",
+      "scope": "原厂升级日志，含旧兼容请求名、各代快照与停服后转派。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "contentSha256": "8dff40e885f0c2aa45f3a47a84f4b20ee3cf988dda84c4cb1eb4478b1ed863f6"
+    },
+    {
+      "id": "ds-weights-0731-v157",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731/raw/main/config.json",
+      "kind": "official-doc",
+      "scope": "核对公开权重的精确身份与上下文，独立于托管合同。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731/raw/main/config.json",
+      "contentSha256": "6c8f3d2d3b48707541b88f32f22ef3f0f8a6b57d8523281e2b8d3cdb0ae9a023"
+    },
+    {
+      "id": "ds-weights-0813-v157",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813/raw/main/config.json",
+      "kind": "official-doc",
+      "scope": "核对公开权重的精确身份与上下文，独立于托管合同。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813/raw/main/config.json",
+      "contentSha256": "9dd2a89255469e120b333668ef5a169b7ae46c00f6bbab786bf0be457546aec0"
+    },
+    {
+      "id": "ds-legacy-flash-v157",
+      "url": "https://api-docs.deepseek.com/zh-cn/news/news260910/",
+      "kind": "official-doc",
+      "scope": "原厂说明旧 V4 Flash 与视觉实验版退出，旧请求名转派。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://api-docs.deepseek.com/zh-cn/news/news260910/",
+      "contentSha256": "d18ff29c128897a32b37bc90b7abf1f2e477adc67e29ee9c4966c853dd9d5416"
     }
   ]
 }

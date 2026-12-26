@@ -2,6 +2,12 @@
 
 默认映射属于本仓产品策略，最新型号不自动替换旧默认。所有本地 providerId/modelName 必须实际存在；云端动态目录例外逐项记录。引用校验不代表新模型质量、成本、延迟或协议实测。
 
+## 2026-12-26 批次 157 OCR
+
+百炼北京 qwen3-vl-plus 将于 2026-12-30 停止新购，停服计划为 2027-03-01。OCR 默认迁到同一北京按量入口的 qwen-vl-ocr，保留存量入口和停服提醒。兼容协议使用文字提示和图片输入，账号默认最大输出 4096。
+
+[下线公告](https://help.aliyun.com/zh/model-studio/model-depreciation) · [OCR 参数和费率](../../model-sources/providers/alibaba/models/qwen-vl-ocr.md)
+
 ## 2026-12-26 批次 155 停服与旧映射
 
 当前默认用途均未命中本批撤下项。旧版客户端对显式配置的 OpenAI 朗读可能回退至 Realtime，旧语音合成协议仍不支持此路由。默认朗读保持 MiniMax。无问芯穹个人套餐停用后，支持退役清理的客户端会清除指向该受管入口的用途映射并保留凭据。详见[升级说明](../../source-rechecks/2026-12-26/v155/README.md)。
@@ -78,7 +84,7 @@
       "providerId": "provider-local-whisper"
     },
     "ocr": {
-      "modelName": "qwen3-vl-plus",
+      "modelName": "qwen-vl-ocr",
       "providerId": "provider-dashscope-001"
     },
     "responses": {

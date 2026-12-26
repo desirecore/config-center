@@ -13,6 +13,10 @@
 
 计价只写 Standard USD/百万 tokens。长输入覆盖源字段 min_prompt_tokens=272000 及读/写/输入/输出价分别记在定价说明与 canonical metadata，不声称现有客户端会按阶或缓存写入自动估算。OpenAI Fast/Ultrafast 是端点层级，分别为 Standard token 价的 2/3 倍；未给当前条目固定这些层级，也不把它们当新模型或合并价。 Pro 的每 token 单价与基础版相同，更多推理 token 会提高单请求成本。当前只证明官网公共目录和参数合同，不代表账号调用通过。
 
+## 批次 157 复核
+
+**`compute/providers/openrouter.json`** 对照精确目录和 4 个公开端点。目录未标到期。 已对照现有窗口、输出和已登记计价字段。 [or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-openai-gpt-6-2-sol-pro](../SOURCES.md#or-v157-openai-gpt-6-2-sol-pro)
+
 ## 字段级来源记录
 
 ### compute/providers/openrouter.json
@@ -64,7 +68,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `openai/gpt-6.2-sol-pro` | 1050000 / 128000 | USD：2 / 10 | `modelName`→[openrouter-20261118](../SOURCES.md#openrouter-20261118)、`modelName`→[openrouter-pro-mode-20261118](../SOURCES.md#openrouter-pro-mode-20261118)、`contextWindow`→[openrouter-20261118](../SOURCES.md#openrouter-20261118)、`maxOutputTokens`→[openrouter-20261118](../SOURCES.md#openrouter-20261118)、`capabilities`→[openrouter-20261118](../SOURCES.md#openrouter-20261118)、`inputPrice`→[openrouter-20261118](../SOURCES.md#openrouter-20261118)、`outputPrice`→[openrouter-20261118](../SOURCES.md#openrouter-20261118)、`extra.cachedInputPrice`→[openrouter-20261118](../SOURCES.md#openrouter-20261118)、`extra.cacheWritePrice`→[openrouter-20261118](../SOURCES.md#openrouter-20261118)、`extra.reasoning.supportedEfforts`→[openrouter-20261118](../SOURCES.md#openrouter-20261118)、`extra.reasoning.defaultEffort`→[openrouter-20261118](../SOURCES.md#openrouter-20261118)、`extra.thinkingOnly`→[openrouter-20261118](../SOURCES.md#openrouter-20261118) | [openrouter-20261118](../SOURCES.md#openrouter-20261118)、[openrouter-pro-mode-20261118](../SOURCES.md#openrouter-pro-mode-20261118) | partial | `86eab7959ca84c47dd51a6900859317ee196edad080b50d099fe979f18335c40` |
+| `openai/gpt-6.2-sol-pro` | 1050000 / 128000 | USD：2 / 10 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-openai-gpt-6-2-sol-pro](../SOURCES.md#or-v157-openai-gpt-6-2-sol-pro)、`maxOutputTokens`→[or-v157-openai-gpt-6-2-sol-pro](../SOURCES.md#or-v157-openai-gpt-6-2-sol-pro)、`capabilities`→[openrouter-20261118](../SOURCES.md#openrouter-20261118)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cacheWritePrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.reasoning.supportedEfforts`→[openrouter-20261118](../SOURCES.md#openrouter-20261118)、`extra.reasoning.defaultEffort`→[openrouter-20261118](../SOURCES.md#openrouter-20261118)、`extra.thinkingOnly`→[openrouter-20261118](../SOURCES.md#openrouter-20261118) | [openrouter-20261118](../SOURCES.md#openrouter-20261118)、[openrouter-pro-mode-20261118](../SOURCES.md#openrouter-pro-mode-20261118)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-openai-gpt-6-2-sol-pro](../SOURCES.md#or-v157-openai-gpt-6-2-sol-pro) | partial | `86eab7959ca84c47dd51a6900859317ee196edad080b50d099fe979f18335c40` |
 
 ## 待核实项
 

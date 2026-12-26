@@ -234,6 +234,180 @@ tencent/hy4-preview 本次未在 Models 目录列出。对应的 Endpoints API �
 
 [官方来源](https://openrouter.ai/api/v1/models/qwen/qwen3.8-max-prime/endpoints)（`fetched`）。OpenRouter 唯一公开的 Alibaba 托管端点，核对完整 slug、推理能力、窗口、独立输入输出和工具选择规则。不得外推到百炼直连。
 
+## 批次 157 官方参数复核
+
+### or-catalog-v157
+
+[官方来源](https://openrouter.ai/api/v1/models)。OpenRouter 全球公共 Models API。模型顶层窗口、默认路由输出以及美元每 token 挂牌价分别记录。
+
+### or-v157-anthropic-claude-haiku-5-5
+
+[官方来源](https://openrouter.ai/api/v1/models/anthropic/claude-haiku-5.5/endpoints)。精确托管 ID anthropic/claude-haiku-5.5 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-anthropic-claude-opus-5-5
+
+[官方来源](https://openrouter.ai/api/v1/models/anthropic/claude-opus-5.5/endpoints)。精确托管 ID anthropic/claude-opus-5.5 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-anthropic-claude-opus-5-6
+
+[官方来源](https://openrouter.ai/api/v1/models/anthropic/claude-opus-5.6/endpoints)。精确托管 ID anthropic/claude-opus-5.6 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-anthropic-claude-sonnet-5-5
+
+[官方来源](https://openrouter.ai/api/v1/models/anthropic/claude-sonnet-5.5/endpoints)。精确托管 ID anthropic/claude-sonnet-5.5 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-anthropic-claude-sonnet-5-6
+
+[官方来源](https://openrouter.ai/api/v1/models/anthropic/claude-sonnet-5.6/endpoints)。精确托管 ID anthropic/claude-sonnet-5.6 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-baidu-ernie-light-dt-1-0-intl
+
+[官方来源](https://openrouter.ai/api/v1/models/baidu/ernie-light-dt-1.0-intl/endpoints)。精确托管 ID baidu/ernie-light-dt-1.0-intl 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-cohere-command-a-plus
+
+[官方来源](https://openrouter.ai/api/v1/models/cohere/command-a-plus/endpoints)。精确托管 ID cohere/command-a-plus 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-deepseek-deepseek-v4-1-flash-1214
+
+[官方来源](https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints)。精确托管 ID deepseek/deepseek-v4.1-flash-1214 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-deepseek-deepseek-v4-1-flash
+
+[官方来源](https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash/endpoints)。精确托管 ID deepseek/deepseek-v4.1-flash 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-google-gemini-3-8-flash
+
+[官方来源](https://openrouter.ai/api/v1/models/google/gemini-3.8-flash/endpoints)。精确托管 ID google/gemini-3.8-flash 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-google-gemini-4-argon
+
+[官方来源](https://openrouter.ai/api/v1/models/google/gemini-4-argon/endpoints)。精确托管 ID google/gemini-4-argon 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-google-gemini-4-carbon
+
+[官方来源](https://openrouter.ai/api/v1/models/google/gemini-4-carbon/endpoints)。精确托管 ID google/gemini-4-carbon 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-google-gemini-4-hydrogen
+
+[官方来源](https://openrouter.ai/api/v1/models/google/gemini-4-hydrogen/endpoints)。精确托管 ID google/gemini-4-hydrogen 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-google-gemini-4-neon
+
+[官方来源](https://openrouter.ai/api/v1/models/google/gemini-4-neon/endpoints)。精确托管 ID google/gemini-4-neon 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-google-gemini-helium
+
+[官方来源](https://openrouter.ai/api/v1/models/google/gemini-helium/endpoints)。精确托管 ID google/gemini-helium 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-minimax-minimax-m3-1-flash
+
+[官方来源](https://openrouter.ai/api/v1/models/minimax/minimax-m3.1-flash/endpoints)。精确托管 ID minimax/minimax-m3.1-flash 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-minimax-minimax-m3
+
+[官方来源](https://openrouter.ai/api/v1/models/minimax/minimax-m3/endpoints)。精确托管 ID minimax/minimax-m3 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-minimax-minimax-m4
+
+[官方来源](https://openrouter.ai/api/v1/models/minimax/minimax-m4/endpoints)。精确托管 ID minimax/minimax-m4 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-mistralai-mistral-5-flash
+
+[官方来源](https://openrouter.ai/api/v1/models/mistralai/mistral-5-flash/endpoints)。精确托管 ID mistralai/mistral-5-flash 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-mistralai-mistral-5-nano
+
+[官方来源](https://openrouter.ai/api/v1/models/mistralai/mistral-5-nano/endpoints)。精确托管 ID mistralai/mistral-5-nano 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-mistralai-mistral-large-4-0
+
+[官方来源](https://openrouter.ai/api/v1/models/mistralai/mistral-large-4-0/endpoints)。精确托管 ID mistralai/mistral-large-4-0 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-mistralai-mistral-medium-3-5
+
+[官方来源](https://openrouter.ai/api/v1/models/mistralai/mistral-medium-3-5/endpoints)。精确托管 ID mistralai/mistral-medium-3-5 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-moonshotai-kimi-k3-1-pro
+
+[官方来源](https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.1-pro/endpoints)。精确托管 ID moonshotai/kimi-k3.1-pro 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-moonshotai-kimi-k3-2-flash
+
+[官方来源](https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.2-flash/endpoints)。精确托管 ID moonshotai/kimi-k3.2-flash 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-moonshotai-kimi-k3
+
+[官方来源](https://openrouter.ai/api/v1/models/moonshotai/kimi-k3/endpoints)。精确托管 ID moonshotai/kimi-k3 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-openai-gpt-6-1-sol
+
+[官方来源](https://openrouter.ai/api/v1/models/openai/gpt-6.1-sol/endpoints)。精确托管 ID openai/gpt-6.1-sol 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-openai-gpt-6-1-terra
+
+[官方来源](https://openrouter.ai/api/v1/models/openai/gpt-6.1-terra/endpoints)。精确托管 ID openai/gpt-6.1-terra 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-openai-gpt-6-2-astra-pro
+
+[官方来源](https://openrouter.ai/api/v1/models/openai/gpt-6.2-astra-pro/endpoints)。精确托管 ID openai/gpt-6.2-astra-pro 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-openai-gpt-6-2-astra
+
+[官方来源](https://openrouter.ai/api/v1/models/openai/gpt-6.2-astra/endpoints)。精确托管 ID openai/gpt-6.2-astra 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-openai-gpt-6-2-sol-pro
+
+[官方来源](https://openrouter.ai/api/v1/models/openai/gpt-6.2-sol-pro/endpoints)。精确托管 ID openai/gpt-6.2-sol-pro 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-openai-gpt-6-2-sol
+
+[官方来源](https://openrouter.ai/api/v1/models/openai/gpt-6.2-sol/endpoints)。精确托管 ID openai/gpt-6.2-sol 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-openai-gpt-6-3-astra
+
+[官方来源](https://openrouter.ai/api/v1/models/openai/gpt-6.3-astra/endpoints)。精确托管 ID openai/gpt-6.3-astra 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-qwen-qwen3-8-max-prime
+
+[官方来源](https://openrouter.ai/api/v1/models/qwen/qwen3.8-max-prime/endpoints)。精确托管 ID qwen/qwen3.8-max-prime 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-qwen-qwen3-8-omni-flash
+
+[官方来源](https://openrouter.ai/api/v1/models/qwen/qwen3.8-omni-flash/endpoints)。精确托管 ID qwen/qwen3.8-omni-flash 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-qwen-qwen4-35b-a3b
+
+[官方来源](https://openrouter.ai/api/v1/models/qwen/qwen4-35b-a3b/endpoints)。精确托管 ID qwen/qwen4-35b-a3b 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-qwen-qwen4-max
+
+[官方来源](https://openrouter.ai/api/v1/models/qwen/qwen4-max/endpoints)。精确托管 ID qwen/qwen4-max 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-tencent-hy4-1-flash
+
+[官方来源](https://openrouter.ai/api/v1/models/tencent/hy4.1-flash/endpoints)。精确托管 ID tencent/hy4.1-flash 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-tencent-hy4
+
+[官方来源](https://openrouter.ai/api/v1/models/tencent/hy4/endpoints)。精确托管 ID tencent/hy4 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-z-ai-glm-5-3-flash
+
+[官方来源](https://openrouter.ai/api/v1/models/z-ai/glm-5.3-flash/endpoints)。精确托管 ID z-ai/glm-5.3-flash 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-z-ai-glm-5-3-flashx-legal
+
+[官方来源](https://openrouter.ai/api/v1/models/z-ai/glm-5.3-flashx-legal/endpoints)。精确托管 ID z-ai/glm-5.3-flashx-legal 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-z-ai-glm-5-3
+
+[官方来源](https://openrouter.ai/api/v1/models/z-ai/glm-5.3/endpoints)。精确托管 ID z-ai/glm-5.3 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
+### or-v157-z-ai-glm-5-4
+
+[官方来源](https://openrouter.ai/api/v1/models/z-ai/glm-5.4/endpoints)。精确托管 ID z-ai/glm-5.4 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -568,6 +742,436 @@ tencent/hy4-preview 本次未在 Models 目录列出。对应的 Endpoints API �
       "checkedAt": "2026-12-26",
       "retrieval": "fetched",
       "contentSha256": "47c1019faa2f18bfe1146b35a3d29f7c41034fb0de30bfb0a3f85a0590aca32b"
+    },
+    {
+      "id": "or-catalog-v157",
+      "url": "https://openrouter.ai/api/v1/models",
+      "kind": "official-api",
+      "scope": "OpenRouter 全球公共 Models API。模型顶层窗口、默认路由输出以及美元每 token 挂牌价分别记录。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models",
+      "contentSha256": "4539c5dec166df9089109e738cdc723458b49d2222e4c423d77896ed5a41b9b3"
+    },
+    {
+      "id": "or-v157-anthropic-claude-haiku-5-5",
+      "url": "https://openrouter.ai/api/v1/models/anthropic/claude-haiku-5.5/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID anthropic/claude-haiku-5.5 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/anthropic/claude-haiku-5.5/endpoints",
+      "contentSha256": "bc9e9ca064c762aa2d364bb011323cdbe43e6585ef596c40e5cd1a4741472cd9"
+    },
+    {
+      "id": "or-v157-anthropic-claude-opus-5-5",
+      "url": "https://openrouter.ai/api/v1/models/anthropic/claude-opus-5.5/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID anthropic/claude-opus-5.5 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/anthropic/claude-opus-5.5/endpoints",
+      "contentSha256": "79a16fce87892eacaedda282e4fd4c20453ef0346f6367775e7fad73180aeaca"
+    },
+    {
+      "id": "or-v157-anthropic-claude-opus-5-6",
+      "url": "https://openrouter.ai/api/v1/models/anthropic/claude-opus-5.6/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID anthropic/claude-opus-5.6 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/anthropic/claude-opus-5.6/endpoints",
+      "contentSha256": "74c48126ea8c6280e6a6dc78a7e2403af5ce26bdcbda22f538985d375256944d"
+    },
+    {
+      "id": "or-v157-anthropic-claude-sonnet-5-5",
+      "url": "https://openrouter.ai/api/v1/models/anthropic/claude-sonnet-5.5/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID anthropic/claude-sonnet-5.5 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/anthropic/claude-sonnet-5.5/endpoints",
+      "contentSha256": "b45d428185094cac8a78e4e005f9c4c11918af7721528c38aef67ab3dcbae759"
+    },
+    {
+      "id": "or-v157-anthropic-claude-sonnet-5-6",
+      "url": "https://openrouter.ai/api/v1/models/anthropic/claude-sonnet-5.6/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID anthropic/claude-sonnet-5.6 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/anthropic/claude-sonnet-5.6/endpoints",
+      "contentSha256": "c657fb168c92e4b6faca40077fb701b44dfcaa4fbd82e75b568a380cce0d006a"
+    },
+    {
+      "id": "or-v157-baidu-ernie-light-dt-1-0-intl",
+      "url": "https://openrouter.ai/api/v1/models/baidu/ernie-light-dt-1.0-intl/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID baidu/ernie-light-dt-1.0-intl 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/baidu/ernie-light-dt-1.0-intl/endpoints",
+      "contentSha256": "f02317c7f05bdb5fe0e6660534a8e32c88f8be49539fb6799f0903bd6b33595b"
+    },
+    {
+      "id": "or-v157-cohere-command-a-plus",
+      "url": "https://openrouter.ai/api/v1/models/cohere/command-a-plus/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID cohere/command-a-plus 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/cohere/command-a-plus/endpoints",
+      "contentSha256": "4a35c83084bbe1589ce7f054dbb264f87c3f776a4624961a6f65a06bcd7f90aa"
+    },
+    {
+      "id": "or-v157-deepseek-deepseek-v4-1-flash-1214",
+      "url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID deepseek/deepseek-v4.1-flash-1214 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints",
+      "contentSha256": "e818f1778076ffc4c25fc251181f9f06c92e82f731fd2b9679e6321938b53ab4"
+    },
+    {
+      "id": "or-v157-deepseek-deepseek-v4-1-flash",
+      "url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID deepseek/deepseek-v4.1-flash 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash/endpoints",
+      "contentSha256": "406914ebfa37a995f92189bbe75d6082dfe51e71d93254f957fa493ccf18bfb3"
+    },
+    {
+      "id": "or-v157-google-gemini-3-8-flash",
+      "url": "https://openrouter.ai/api/v1/models/google/gemini-3.8-flash/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID google/gemini-3.8-flash 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/google/gemini-3.8-flash/endpoints",
+      "contentSha256": "a7698161c4a4360f768ac9688e1e795b04cbfd9a50bea1786c30cc7b64894f19"
+    },
+    {
+      "id": "or-v157-google-gemini-4-argon",
+      "url": "https://openrouter.ai/api/v1/models/google/gemini-4-argon/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID google/gemini-4-argon 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/google/gemini-4-argon/endpoints",
+      "contentSha256": "2d36a5485b7e9e150ae2bc3100ac23e9633bc01159b9c0e53e3747d5f04c1ed7"
+    },
+    {
+      "id": "or-v157-google-gemini-4-carbon",
+      "url": "https://openrouter.ai/api/v1/models/google/gemini-4-carbon/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID google/gemini-4-carbon 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/google/gemini-4-carbon/endpoints",
+      "contentSha256": "f27215b33cb3c510dc9704c340830cf1ebc0ab4f4bbb5a2339c14cc5c60f7ab7"
+    },
+    {
+      "id": "or-v157-google-gemini-4-hydrogen",
+      "url": "https://openrouter.ai/api/v1/models/google/gemini-4-hydrogen/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID google/gemini-4-hydrogen 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/google/gemini-4-hydrogen/endpoints",
+      "contentSha256": "51efde30897368b4268d1e697b3b65d1730882909369703c1200aa557c1572e6"
+    },
+    {
+      "id": "or-v157-google-gemini-4-neon",
+      "url": "https://openrouter.ai/api/v1/models/google/gemini-4-neon/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID google/gemini-4-neon 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/google/gemini-4-neon/endpoints",
+      "contentSha256": "94bf71217cd6669178f53e446d7720f0d5a16233930b6ea1c528258e332e7f33"
+    },
+    {
+      "id": "or-v157-google-gemini-helium",
+      "url": "https://openrouter.ai/api/v1/models/google/gemini-helium/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID google/gemini-helium 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/google/gemini-helium/endpoints",
+      "contentSha256": "5d3aece5cf429ffef9c6d8202743bbbdf6e31e62fd24a1dc3c1d80bfb4faee98"
+    },
+    {
+      "id": "or-v157-minimax-minimax-m3-1-flash",
+      "url": "https://openrouter.ai/api/v1/models/minimax/minimax-m3.1-flash/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID minimax/minimax-m3.1-flash 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/minimax/minimax-m3.1-flash/endpoints",
+      "contentSha256": "980e491ff1862c87d55430f86c6e4834a041879c5521bde566700b5cc09dc98c"
+    },
+    {
+      "id": "or-v157-minimax-minimax-m3",
+      "url": "https://openrouter.ai/api/v1/models/minimax/minimax-m3/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID minimax/minimax-m3 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/minimax/minimax-m3/endpoints",
+      "contentSha256": "430cf15682c0a92e94a2e545378e5c522696af1b993be6855431d2314c193a3a"
+    },
+    {
+      "id": "or-v157-minimax-minimax-m4",
+      "url": "https://openrouter.ai/api/v1/models/minimax/minimax-m4/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID minimax/minimax-m4 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/minimax/minimax-m4/endpoints",
+      "contentSha256": "faa4bd5cbbbe51854cc506728573365e6ded1d1f6c61d5c52b656d29d1f49116"
+    },
+    {
+      "id": "or-v157-mistralai-mistral-5-flash",
+      "url": "https://openrouter.ai/api/v1/models/mistralai/mistral-5-flash/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID mistralai/mistral-5-flash 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/mistralai/mistral-5-flash/endpoints",
+      "contentSha256": "9cf78f334e3f8eb07c459ba9f63ae33b60b431be11685c6d611cc22963f85297"
+    },
+    {
+      "id": "or-v157-mistralai-mistral-5-nano",
+      "url": "https://openrouter.ai/api/v1/models/mistralai/mistral-5-nano/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID mistralai/mistral-5-nano 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/mistralai/mistral-5-nano/endpoints",
+      "contentSha256": "7e25a5d85118e240d9a998a467a25a8eb3f95933906f2cf99eb4d14c9f144bfc"
+    },
+    {
+      "id": "or-v157-mistralai-mistral-large-4-0",
+      "url": "https://openrouter.ai/api/v1/models/mistralai/mistral-large-4-0/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID mistralai/mistral-large-4-0 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/mistralai/mistral-large-4-0/endpoints",
+      "contentSha256": "ebfec646b1d194432a8ec074d3b61b14f6a90167df026fa0480a3eeec76838c9"
+    },
+    {
+      "id": "or-v157-mistralai-mistral-medium-3-5",
+      "url": "https://openrouter.ai/api/v1/models/mistralai/mistral-medium-3-5/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID mistralai/mistral-medium-3-5 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/mistralai/mistral-medium-3-5/endpoints",
+      "contentSha256": "c571c2c22f59534babfc0526baf03d47777bd7629d7d92b0b63e68e504fbde4a"
+    },
+    {
+      "id": "or-v157-moonshotai-kimi-k3-1-pro",
+      "url": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.1-pro/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID moonshotai/kimi-k3.1-pro 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.1-pro/endpoints",
+      "contentSha256": "2c39d306713d60b932988cf27c790609fb1d23888a640324af1514fb93f07dc4"
+    },
+    {
+      "id": "or-v157-moonshotai-kimi-k3-2-flash",
+      "url": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.2-flash/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID moonshotai/kimi-k3.2-flash 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.2-flash/endpoints",
+      "contentSha256": "49438d5c0afda5a50c5d9866601a93bcde59a67a0eff055dca07609059b2f3ec"
+    },
+    {
+      "id": "or-v157-moonshotai-kimi-k3",
+      "url": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID moonshotai/kimi-k3 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3/endpoints",
+      "contentSha256": "1b9c0666e3097daa1c25b6aa2c0ea7a67320b59f6bdc708ec6dec656b29874e9"
+    },
+    {
+      "id": "or-v157-openai-gpt-6-1-sol",
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-6.1-sol/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID openai/gpt-6.1-sol 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/openai/gpt-6.1-sol/endpoints",
+      "contentSha256": "6595ab43a4985f86fc9b529932e651de2bcee27a02da0cf877240b0d7cb957f0"
+    },
+    {
+      "id": "or-v157-openai-gpt-6-1-terra",
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-6.1-terra/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID openai/gpt-6.1-terra 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/openai/gpt-6.1-terra/endpoints",
+      "contentSha256": "09e3150364a286b9484ba093e1fe4f274311500c324dcdbe24fc52a43021023f"
+    },
+    {
+      "id": "or-v157-openai-gpt-6-2-astra-pro",
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-6.2-astra-pro/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID openai/gpt-6.2-astra-pro 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/openai/gpt-6.2-astra-pro/endpoints",
+      "contentSha256": "648d96c4c0f2b9d3da21eece8f823963cf46ddeac5fc958a6bea38b7c9d05657"
+    },
+    {
+      "id": "or-v157-openai-gpt-6-2-astra",
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-6.2-astra/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID openai/gpt-6.2-astra 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/openai/gpt-6.2-astra/endpoints",
+      "contentSha256": "a2b2259ae4260452ff7405176b04dad4fa4641085330439463783cfc8d1e6f57"
+    },
+    {
+      "id": "or-v157-openai-gpt-6-2-sol-pro",
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-6.2-sol-pro/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID openai/gpt-6.2-sol-pro 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/openai/gpt-6.2-sol-pro/endpoints",
+      "contentSha256": "9e7c69674ca0387b04a6dcfed532b91979e19028574967fb3c1b5cb0b72df711"
+    },
+    {
+      "id": "or-v157-openai-gpt-6-2-sol",
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-6.2-sol/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID openai/gpt-6.2-sol 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/openai/gpt-6.2-sol/endpoints",
+      "contentSha256": "bcafecc478c58e1a195ad44a0ba8418a8d8d614c9723c93d8b09223e184e06c7"
+    },
+    {
+      "id": "or-v157-openai-gpt-6-3-astra",
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-6.3-astra/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID openai/gpt-6.3-astra 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/openai/gpt-6.3-astra/endpoints",
+      "contentSha256": "0bd8407c159aaedb38b3b4db09d5008912091ca0ead9baf860937ce46dabb9b4"
+    },
+    {
+      "id": "or-v157-qwen-qwen3-8-max-prime",
+      "url": "https://openrouter.ai/api/v1/models/qwen/qwen3.8-max-prime/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID qwen/qwen3.8-max-prime 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/qwen/qwen3.8-max-prime/endpoints",
+      "contentSha256": "47c1019faa2f18bfe1146b35a3d29f7c41034fb0de30bfb0a3f85a0590aca32b"
+    },
+    {
+      "id": "or-v157-qwen-qwen3-8-omni-flash",
+      "url": "https://openrouter.ai/api/v1/models/qwen/qwen3.8-omni-flash/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID qwen/qwen3.8-omni-flash 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/qwen/qwen3.8-omni-flash/endpoints",
+      "contentSha256": "659195d21d48374f4c58f7b09773bb83b3496af3b1bfb7885276fb20429be540"
+    },
+    {
+      "id": "or-v157-qwen-qwen4-35b-a3b",
+      "url": "https://openrouter.ai/api/v1/models/qwen/qwen4-35b-a3b/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID qwen/qwen4-35b-a3b 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/qwen/qwen4-35b-a3b/endpoints",
+      "contentSha256": "5ed91d4319f1cb0a63233174e937ed2ba211277945a03aaeb827856ed767236d"
+    },
+    {
+      "id": "or-v157-qwen-qwen4-max",
+      "url": "https://openrouter.ai/api/v1/models/qwen/qwen4-max/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID qwen/qwen4-max 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/qwen/qwen4-max/endpoints",
+      "contentSha256": "709994ba3d8387784cab36596fdbb0d06b2ef910d48538947f27bf42a1c17606"
+    },
+    {
+      "id": "or-v157-tencent-hy4-1-flash",
+      "url": "https://openrouter.ai/api/v1/models/tencent/hy4.1-flash/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID tencent/hy4.1-flash 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/tencent/hy4.1-flash/endpoints",
+      "contentSha256": "952b278c30afc05d5284c26765f418665cec0e62554fa6c9bdc14cdca87bdeae"
+    },
+    {
+      "id": "or-v157-tencent-hy4",
+      "url": "https://openrouter.ai/api/v1/models/tencent/hy4/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID tencent/hy4 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/tencent/hy4/endpoints",
+      "contentSha256": "e4451e1b7e9ef29cf53af46cc6ce2c4e1b415a9d54c5f1ebb554769467cc86f0"
+    },
+    {
+      "id": "or-v157-z-ai-glm-5-3-flash",
+      "url": "https://openrouter.ai/api/v1/models/z-ai/glm-5.3-flash/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID z-ai/glm-5.3-flash 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/z-ai/glm-5.3-flash/endpoints",
+      "contentSha256": "345fe780660fec408c7ab1339fdb8752151150d957cc29f4b5c60471d124b6ef"
+    },
+    {
+      "id": "or-v157-z-ai-glm-5-3-flashx-legal",
+      "url": "https://openrouter.ai/api/v1/models/z-ai/glm-5.3-flashx-legal/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID z-ai/glm-5.3-flashx-legal 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/z-ai/glm-5.3-flashx-legal/endpoints",
+      "contentSha256": "9cd65d25a9e82cdb4904edf07f60f9b081753e8e6eb08dea23256596107fd1c4"
+    },
+    {
+      "id": "or-v157-z-ai-glm-5-3",
+      "url": "https://openrouter.ai/api/v1/models/z-ai/glm-5.3/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID z-ai/glm-5.3 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/z-ai/glm-5.3/endpoints",
+      "contentSha256": "5fd93c8712765c86868112c7fcb0bdd2e8be39ad14e6216714eaf56ec89c3848"
+    },
+    {
+      "id": "or-v157-z-ai-glm-5-4",
+      "url": "https://openrouter.ai/api/v1/models/z-ai/glm-5.4/endpoints",
+      "kind": "official-api",
+      "scope": "精确托管 ID z-ai/glm-5.4 的公开路由。按端点核对上下文、输出及参数列表，账号可见路由另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/z-ai/glm-5.4/endpoints",
+      "contentSha256": "39415bc7d1a56e30a009d7398450c0d5c11920fbffa13bf6bb35c8e7ab2ed97a"
     }
   ]
 }

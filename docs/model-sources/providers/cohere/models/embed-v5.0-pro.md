@@ -41,7 +41,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `embed-v5.0-pro` | 128000 / 未声明 | USD：未声明 / 未声明 | `extra.defaultDimension`→[cohere-embed](../SOURCES.md#cohere-embed), `modelName`→[cohere-models](../SOURCES.md#cohere-models)；`extra.defaultDimension`→[cohere-models](../SOURCES.md#cohere-models) | [cohere-embed](../SOURCES.md#cohere-embed), [cohere-models](../SOURCES.md#cohere-models) | partial | `c39dbf7e430873ac18f25292da6308ced9910764055d5a1558c965731d556564` |
+| `embed-v5.0-pro` | 128000 / 未声明 | USD：未声明 / 未声明 | `extra.defaultDimension`→[cohere-embed](../SOURCES.md#cohere-embed)、`modelName`→[cohere-models](../SOURCES.md#cohere-models)、`extra.defaultDimension`→[cohere-models](../SOURCES.md#cohere-models)、`contextWindow`→[c-embedding-v157](../SOURCES.md#c-embedding-v157) | [cohere-embed](../SOURCES.md#cohere-embed)、[cohere-models](../SOURCES.md#cohere-models)、[c-embedding-v157](../SOURCES.md#c-embedding-v157) | partial | `c39dbf7e430873ac18f25292da6308ced9910764055d5a1558c965731d556564` |
 
 ### compute/model-specs/cohere.json
 
@@ -79,7 +79,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `embed-v5.0-pro` | 128000 / 未声明 | 非计价主数据 | `id`→[cohere-models](../SOURCES.md#cohere-models), `spec.extra.defaultDimension`→[cohere-embed](../SOURCES.md#cohere-embed), `spec.extra.dimensions`→[cohere-embed](../SOURCES.md#cohere-embed)；`spec.extra.dimensions`→[cohere-models](../SOURCES.md#cohere-models)；`spec.extra.defaultDimension`→[cohere-models](../SOURCES.md#cohere-models) | [cohere-embed](../SOURCES.md#cohere-embed), [cohere-models](../SOURCES.md#cohere-models) | partial | `da0a4136e27363bcc3c73806d7c2ef3f696698f3373799b7aad4a378d3a3bc4d` |
+| `embed-v5.0-pro` | 128000 / 未声明 | 非计价主数据 | `id`→[cohere-models](../SOURCES.md#cohere-models)、`spec.extra.defaultDimension`→[cohere-embed](../SOURCES.md#cohere-embed)、`spec.extra.dimensions`→[cohere-embed](../SOURCES.md#cohere-embed)、`spec.extra.dimensions`→[cohere-models](../SOURCES.md#cohere-models)、`spec.extra.defaultDimension`→[cohere-models](../SOURCES.md#cohere-models)、`spec.contextWindow`→[c-embedding-v157](../SOURCES.md#c-embedding-v157) | [cohere-embed](../SOURCES.md#cohere-embed)、[cohere-models](../SOURCES.md#cohere-models)、[c-embedding-v157](../SOURCES.md#c-embedding-v157) | partial | `da0a4136e27363bcc3c73806d7c2ef3f696698f3373799b7aad4a378d3a3bc4d` |
 
 ## 本轮补充核验
 
@@ -96,6 +96,11 @@
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 157 复核
+
+- `compute/providers/cohere.json`。Cohere 官方 Embed 表给出型号与 128k 输入，原生端点的维度参数和兼容层是否可透传分别核查。 [c-embedding-v157](../SOURCES.md#c-embedding-v157) · [cohere-embed](../SOURCES.md#cohere-embed)
+- `compute/model-specs/cohere.json`。Cohere 官方 Embed 表给出型号与 128k 输入，原生端点的维度参数和兼容层是否可透传分别核查。 [c-embedding-v157](../SOURCES.md#c-embedding-v157) · [cohere-embed](../SOURCES.md#cohere-embed)
 
 <!-- source-metadata:start -->
 ```json

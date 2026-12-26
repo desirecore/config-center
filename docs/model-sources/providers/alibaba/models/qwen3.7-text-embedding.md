@@ -14,6 +14,10 @@
 - [compute/providers/dashscope.json](../access/providers--dashscope.md)
 - [compute/model-specs/qwen.json](../access/model-specs--qwen.md)
 
+## 2026-12-26 批次 157
+
+华北 2（北京）模型页给出 131072 的总窗口和最大输入。普通请求每百万输入 tokens 0.5 元，Batch 价格独立。 [官方文档](../SOURCES.md#ali-qwen3-7-text-embedding-20261226)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -35,7 +39,8 @@
     "multilingual"
   ],
   "inputPrice": 0.5,
-  "outputPrice": 0
+  "outputPrice": 0,
+  "contextWindow": 131072
 }
 ```
 <!-- source-details:end -->
@@ -44,7 +49,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.7-text-embedding` | 未声明 / 未声明 | CNY：0.5 / 0 | `inputPrice`→[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226)、`modelName`→[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226)、`serviceType`→[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226) | [qwen-models](../SOURCES.md#qwen-models), [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226) | partial | `0afc1be3f581606a9f35e49edc2e89d1f6b593d610e4ec7732c6e80983b615c6` |
+| `qwen3.7-text-embedding` | 131072 / 未声明 | CNY：0.5 / 0 | `inputPrice`→[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226)、`modelName`→[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226)、`serviceType`→[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226)、`contextWindow`→[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226) | [qwen-models](../SOURCES.md#qwen-models), [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226) | partial | `6615f779bcb2279af930b667069b6e693b2f6369bf101f67f8d09ecad0e11dce` |
 
 ### compute/model-specs/qwen.json
 
@@ -61,7 +66,8 @@
   "spec.capabilities": [
     "text_embedding",
     "multilingual"
-  ]
+  ],
+  "spec.contextWindow": 131072
 }
 ```
 <!-- source-details:end -->
@@ -70,7 +76,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.7-text-embedding` | 未声明 / 未声明 | 非计价主数据 | `id`→[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226)、`spec.serviceType`→[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226) | partial | `c8484a0ab9552f73cf1dc0f9ec8b5528cfd1fcf507c4cebdda8bc6cde232c3b5` |
+| `qwen3.7-text-embedding` | 131072 / 未声明 | 非计价主数据 | `id`→[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226)、`spec.serviceType`→[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226)、`spec.contextWindow`→[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226) | partial | `2f4560ea21765c514f7fb5d3d2190bd0d7194ea1ac1a657b4829d38a0b43269b` |
 
 ## 下次更新核查
 

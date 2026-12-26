@@ -107,7 +107,8 @@ describe('真实数据全量校验', () => {
     }
     assert.equal(routed.length, 89)
     assert.ok(!routed.some(spec => spec.id === 'desirecore-flash'))
-    assert.equal(routed.filter(spec => spec.routing.eligibleForAgent).length, 36)
+    assert.equal(routed.filter(spec => spec.routing.eligibleForAgent).length, 35)
+    assert.equal(routed.find(spec => spec.id === 'deepseek-v4-flash').routing.eligibleForAgent, false)
     assert.equal(routed.every((spec) => spec.routing.reasoning.supportedModes.includes(spec.routing.reasoning.defaultMode)), true)
     assert.equal(routed.every((spec) => Array.isArray(spec.spec.capabilities)), true)
   })
@@ -283,7 +284,7 @@ describe('真实数据全量校验', () => {
     assert.equal(specs.length, 1, `model-specs 中 ${modelId} 应且仅应有一条规格`)
     assert.deepEqual(specs[0].match.exact, [modelId])
     assert.equal('patterns' in specs[0].match, false)
-    assert.equal(specs[0].family, modelId)
+    assert.equal(specs[0].family, undefined)
     assert.equal(specs[0].spec.contextWindow, 1000000)
     assert.equal(specs[0].spec.maxOutputTokens, 384000)
     assert.equal(specs[0].spec.supportsReasoning, true)
@@ -579,7 +580,7 @@ describe('真实数据全量校验', () => {
       ['openai', 'openai', 'gpt-6-luna', 1050000, 128000, 0.1, 0.5, 'medium'],
       ['anthropic', 'anthropic', 'claude-opus-5-5', 1000000, 128000, 4, 20, 'medium'],
       ['google', 'google', 'gemini-3.8-flash', 1048576, 65536, 0.75, 3.75, null],
-      ['google', 'google', 'gemini-3.7-flash', 1048576, 65536, 0.75, 3.75, null],
+      ['google', 'google', 'gemini-3.7-flash', 1048576, 65536, undefined, undefined, null],
       ['google', 'google', 'gemini-3.5-flash-lite', 1048576, 65536, 0.3, 2.5, 'minimal'],
       ['dashscope', 'qwen', 'qwen3.8-max', 1000000, 131072, 12, 36, null],
       ['dashscope', 'qwen', 'qwen3.8-flash', 1000000, 131072, 0.8, 2.7, null],
@@ -763,7 +764,7 @@ describe('真实数据全量校验', () => {
     ]) {
       assert.ok(modelSpec, `model-specs 缺少 ${id}`)
       assert.deepEqual(modelSpec.match.exact, [id])
-      assert.equal(modelSpec.family, id)
+      assert.equal(modelSpec.family, id === 'deepseek-v4-flash' ? undefined : id)
     }
 
     assert.equal('patterns' in deepseekBase.match, false)

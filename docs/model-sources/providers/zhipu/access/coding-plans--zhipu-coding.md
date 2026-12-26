@@ -16,11 +16,21 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/coding-plans/zhipu-coding.json -->
-<!-- source-config-fingerprint: 216545d9735d82aa449095af877d4bb8a714615e74771238553b32765dce2201 -->
+<!-- source-config-fingerprint: e9610cb6052d404bb0efbe9693294862d5b87ce250958025508653fef41ef34c -->
 
 ## 2026-12-26 目录与源码复核（批次 152）
 
 [ZCode 官方配置](../SOURCES.md#v152-glm-builtin)的 zai-api 模板使用同一 Anthropic 端点和 Coding Plan 凭据，内置 5.4、5.3、5.3 Flash。旧模板、Start Plan 和用户自定义列表都不能证明当前账号权限。没有取得 GLM-4.7 或 GLM-5-Turbo 的正式停服公告，未改入口与默认策略。
+
+## 2026-12-26 批次 157
+
+国际套餐 FAQ 明确 `https://api.z.ai/api/anthropic` 接入只可调用 GLM-5.4、GLM-5.3、GLM-5.3-Flash。国内按量与其他接入独立核对。[套餐 FAQ](../SOURCES.md#zhipu-context-review-20261226) · [套餐权益](../SOURCES.md#zhipu-coding-review-20261226)
+
+### 本批撤下的预设
+
+- [`glm-4.7`](../models/glm-4.7.md)
+- [`glm-5-turbo`](../models/glm-5-turbo.md)
+- [`glm-5.2`](../models/glm-5.2.md)
 
 ## 关联模型
 
@@ -28,9 +38,6 @@
 
 - [`glm-5.3`](../models/glm-5.3.md)
 - [`glm-5.3-flash`](../models/glm-5.3-flash.md)
-- [`glm-5.2`](../models/glm-5.2.md)
-- [`glm-5-turbo`](../models/glm-5-turbo.md)
-- [`glm-4.7`](../models/glm-4.7.md)
 
 ## 更新前检查
 

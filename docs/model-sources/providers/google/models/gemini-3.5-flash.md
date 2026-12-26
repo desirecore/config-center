@@ -41,12 +41,7 @@
     "tool_use",
     "fast"
   ],
-  "inputPrice": 1.5,
-  "outputPrice": 9,
-  "extra.cachePricing": {
-    "inputCacheRead": 0.75
-  },
-  "extra.pricingNotes": "Google API 已转发至 gemini-3.6-flash。此兼容 ID 的价格为历史快照，转发后的实际结算待核实。",
+  "extra.pricingNotes": "Google API 已转发至 gemini-3.6-flash。移除历史快照价格，转发后的结算以渠道账单为准。",
   "extra.reasoning": {
     "supportedEfforts": [
       "minimal",
@@ -67,7 +62,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-3.5-flash` | 1048576 / 65536 | USD：1.5 / 9 | `modelName`→[google-models](../SOURCES.md#google-models)、`maxOutputTokens`→[gemini-3-5-flash-limits](../SOURCES.md#gemini-3-5-flash-limits)、`extra.thinkingOnly`→[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)、`extra.samplingParametersDeprecated`→[google-flash-params-20261226](../SOURCES.md#google-flash-params-20261226)、`extra.reasoning.defaultEffort`→[google-flash35-guide-20261226](../SOURCES.md#google-flash35-guide-20261226)、`extra.reasoning.supportedEfforts`→[google-flash35-guide-20261226](../SOURCES.md#google-flash35-guide-20261226) | [google-models](../SOURCES.md#google-models)、[gemini-3-5-flash-limits](../SOURCES.md#gemini-3-5-flash-limits)、[google-flash35-20261226](../SOURCES.md#google-flash35-20261226)、[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)、[google-flash-params-20261226](../SOURCES.md#google-flash-params-20261226)、[google-flash35-guide-20261226](../SOURCES.md#google-flash35-guide-20261226)、[google-changelog-20261226](../SOURCES.md#google-changelog-20261226)、[google-deprecations-20261226](../SOURCES.md#google-deprecations-20261226) | partial | `9535caf47a12cc0c386238cf48e018994b783b7dabe05c649bb665f22dfa3ad2` |
+| `gemini-3.5-flash` | 1048576 / 65536 | USD：未声明 / 未声明 | `modelName`→[google-models](../SOURCES.md#google-models)、`maxOutputTokens`→[gemini-3-5-flash-limits](../SOURCES.md#gemini-3-5-flash-limits)、`extra.thinkingOnly`→[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)、`extra.samplingParametersDeprecated`→[google-flash-params-20261226](../SOURCES.md#google-flash-params-20261226)、`extra.reasoning.defaultEffort`→[google-flash35-guide-20261226](../SOURCES.md#google-flash35-guide-20261226)、`extra.reasoning.supportedEfforts`→[google-flash35-guide-20261226](../SOURCES.md#google-flash35-guide-20261226)、`contextWindow`→[g-limit-gemini-3-5-flash-v157](../SOURCES.md#g-limit-gemini-3-5-flash-v157) | [google-models](../SOURCES.md#google-models)、[gemini-3-5-flash-limits](../SOURCES.md#gemini-3-5-flash-limits)、[google-flash35-20261226](../SOURCES.md#google-flash35-20261226)、[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)、[google-flash-params-20261226](../SOURCES.md#google-flash-params-20261226)、[google-flash35-guide-20261226](../SOURCES.md#google-flash35-guide-20261226)、[google-changelog-20261226](../SOURCES.md#google-changelog-20261226)、[google-deprecations-20261226](../SOURCES.md#google-deprecations-20261226)、[g-limit-gemini-3-5-flash-v157](../SOURCES.md#g-limit-gemini-3-5-flash-v157)、[g-lifecycle-v157](../SOURCES.md#g-lifecycle-v157) | partial | `62f68b5a93345f6890d20cc3b41ed536efe73f9041fd27e3261abe736c685326` |
 
 ### compute/model-specs/google.json
 
@@ -108,7 +103,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-3.5-flash` | 1048576 / 65536 | 非计价主数据 | `id`→[google-models](../SOURCES.md#google-models)；`spec.maxOutputTokens`→[gemini-3-5-flash-limits](../SOURCES.md#gemini-3-5-flash-limits)；`spec.extra.thinkingOnly`→[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)；`spec.extra.samplingParametersDeprecated`→[google-flash-params-20261226](../SOURCES.md#google-flash-params-20261226) |[google-models](../SOURCES.md#google-models)；[gemini-3-5-flash-limits](../SOURCES.md#gemini-3-5-flash-limits)；[google-flash35-20261226](../SOURCES.md#google-flash35-20261226)；[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)；[google-flash-params-20261226](../SOURCES.md#google-flash-params-20261226)；[google-changelog-20261226](../SOURCES.md#google-changelog-20261226)；[google-deprecations-20261226](../SOURCES.md#google-deprecations-20261226) | partial | `cf0074cb547f1998c80ebf0713b196a3a67ad924c091e5ef14cfada0e2b136a3` |
+| `gemini-3.5-flash` | 1048576 / 65536 | 非计价主数据 | `id`→[google-models](../SOURCES.md#google-models)、`spec.maxOutputTokens`→[gemini-3-5-flash-limits](../SOURCES.md#gemini-3-5-flash-limits)、`spec.extra.thinkingOnly`→[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)、`spec.extra.samplingParametersDeprecated`→[google-flash-params-20261226](../SOURCES.md#google-flash-params-20261226)、`spec.contextWindow`→[g-limit-gemini-3-5-flash-v157](../SOURCES.md#g-limit-gemini-3-5-flash-v157) | [google-models](../SOURCES.md#google-models)、[gemini-3-5-flash-limits](../SOURCES.md#gemini-3-5-flash-limits)、[google-flash35-20261226](../SOURCES.md#google-flash35-20261226)、[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)、[google-flash-params-20261226](../SOURCES.md#google-flash-params-20261226)、[google-changelog-20261226](../SOURCES.md#google-changelog-20261226)、[google-deprecations-20261226](../SOURCES.md#google-deprecations-20261226)、[g-limit-gemini-3-5-flash-v157](../SOURCES.md#g-limit-gemini-3-5-flash-v157)、[g-lifecycle-v157](../SOURCES.md#g-lifecycle-v157) | partial | `cf0074cb547f1998c80ebf0713b196a3a67ad924c091e5ef14cfada0e2b136a3` |
 
 ## 本轮补充核验
 
@@ -131,6 +126,11 @@ Google 已弃用 temperature、top_p 和 top_k。直连与共享规格移除采�
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 157 复核
+
+- `compute/providers/google.json`。型号表输入上限 1048576、输出上限 65536，现有窗口字段按输入预算使用。旧 API ID 仍转发到 gemini-3.6-flash。移除历史价格，原本每百万 token 输入 1.5、输出 9、缓存读 0.75 美元只供回看。 [g-limit-gemini-3-5-flash-v157](../SOURCES.md#g-limit-gemini-3-5-flash-v157) · [g-lifecycle-v157](../SOURCES.md#g-lifecycle-v157) · [google-flash35-20261226](../SOURCES.md#google-flash35-20261226)
+- `compute/model-specs/google.json`。型号表输入上限 1048576、输出上限 65536，现有窗口字段按输入预算使用。Google 确认旧 API ID 仍转发到 gemini-3.6-flash。 [g-limit-gemini-3-5-flash-v157](../SOURCES.md#g-limit-gemini-3-5-flash-v157) · [g-lifecycle-v157](../SOURCES.md#g-lifecycle-v157) · [google-flash35-20261226](../SOURCES.md#google-flash35-20261226)
 
 <!-- source-metadata:start -->
 ```json

@@ -13,6 +13,10 @@
 
 OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。本次只复核标识和费用，既有窗口与能力按各自证据保留。
 
+## 批次 157 复核
+
+**`compute/providers/openrouter.json`** 对照精确目录和 29 个公开端点。目录未标到期。 contextWindow 1048576 → 1000000、maxOutputTokens 943718 → 65535。 [or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-moonshotai-kimi-k3](../SOURCES.md#or-v157-moonshotai-kimi-k3)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -29,7 +33,7 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实
   "serviceType": [
     "chat"
   ],
-  "contextWindow": 1048576,
+  "contextWindow": 1000000,
   "capabilities": [
     "chat",
     "vision",
@@ -42,7 +46,8 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实
     "cachedInputPrice": 0.182,
     "pricingNotes": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。"
   },
-  "maxOutputTokens": 943718
+  "maxOutputTokens": 65535,
+  "modelName": "moonshotai/kimi-k3"
 }
 ```
 <!-- source-details:end -->
@@ -51,7 +56,7 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `moonshotai/kimi-k3` | 1048576 / 943718 | USD：0.192 / 15.9 | `contextWindow`→[openrouter-api](../SOURCES.md#openrouter-api)、`inputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`maxOutputTokens`→[openrouter-api](../SOURCES.md#openrouter-api)、`modelName`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`outputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.cachedInputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226) | [openrouter-api](../SOURCES.md#openrouter-api)、[or-models-20261226](../SOURCES.md#or-models-20261226) | partial | `917482312d2312622d8cc1fd3dc4836435af4861978aad9527e4f1668dda5f91` |
+| `moonshotai/kimi-k3` | 1000000 / 65535 | USD：0.192 / 15.9 | `inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-moonshotai-kimi-k3](../SOURCES.md#or-v157-moonshotai-kimi-k3)、`maxOutputTokens`→[or-v157-moonshotai-kimi-k3](../SOURCES.md#or-v157-moonshotai-kimi-k3) | [openrouter-api](../SOURCES.md#openrouter-api)、[or-models-20261226](../SOURCES.md#or-models-20261226)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-moonshotai-kimi-k3](../SOURCES.md#or-v157-moonshotai-kimi-k3) | partial | `d4dcf2b41bf6c0367fb830ebc4ac3aac71e2a01ac7f431cbc3020e7d2a5a84fe` |
 
 ## 下次更新核查
 

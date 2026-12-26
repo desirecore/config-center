@@ -8,6 +8,12 @@
 
 高速版仅按量开放，使用国内 Anthropic Messages，人民币每百万 token 输入 10、输出 40、缓存读 0.60。套餐不添加，独立输入上限与客户端多轮回放待验。
 
+## 批次 157 复核
+
+**`compute/model-specs/minimax.json`** 对照国内矩阵的兼容协议、原厂上限、思考与固定采样。按量价格与模型规格分别核对。 [mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)
+
+**`compute/providers/minimax.json`** 对照国内矩阵的兼容协议、原厂上限、思考与固定采样。按量价格与模型规格分别核对。 [mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-pricing-v157](../SOURCES.md#mm-pricing-v157)
+
 ## 字段级来源记录
 
 ### compute/model-specs/minimax.json
@@ -64,7 +70,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-M4-Highspeed` | 1000000 / 262144 | 非计价主数据 | `id`→[minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、`spec.contextWindow`→[minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、`spec.supportsReasoning`→[minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、`spec.maxOutputTokens`→[minimax-table-20261226](../SOURCES.md#minimax-table-20261226)、`spec.extra.thinkingOnly`→[minimax-table-20261226](../SOURCES.md#minimax-table-20261226) | [minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、[minimax-table-20261226](../SOURCES.md#minimax-table-20261226) | partial | `2dabd4123efc4a7ba6d629bc14cf5e1cd833bc5cfab2e1dea1b43751829ca5d7` |
+| `MiniMax-M4-Highspeed` | 1000000 / 262144 | 非计价主数据 | `id`→[minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、`spec.contextWindow`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`spec.supportsReasoning`→[minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、`spec.maxOutputTokens`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`spec.extra.thinkingOnly`→[minimax-table-20261226](../SOURCES.md#minimax-table-20261226) | [minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、[minimax-table-20261226](../SOURCES.md#minimax-table-20261226)、[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157) | partial | `2dabd4123efc4a7ba6d629bc14cf5e1cd833bc5cfab2e1dea1b43751829ca5d7` |
 
 ### compute/providers/minimax.json
 
@@ -116,7 +122,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-M4-Highspeed` | 1000000 / 262144 | CNY：10 / 40 | `modelName`→[minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、`contextWindow`→[minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、`extra.adaptiveThinking`→[minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、`extra.reasoning.supportedEfforts`→[minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、`extra.reasoning.defaultEffort`→[minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、`maxOutputTokens`→[minimax-table-20261226](../SOURCES.md#minimax-table-20261226)、`extra.thinkingOnly`→[minimax-table-20261226](../SOURCES.md#minimax-table-20261226)、`extra.samplingParametersDeprecated`→[minimax-table-20261226](../SOURCES.md#minimax-table-20261226)、`extra.forcedToolChoiceUnsupported`→[minimax-messages-20261226](../SOURCES.md#minimax-messages-20261226)、`inputPrice`→[minimax-price-20261226](../SOURCES.md#minimax-price-20261226)、`outputPrice`→[minimax-price-20261226](../SOURCES.md#minimax-price-20261226)、`extra.cacheReadPrice`→[minimax-price-20261226](../SOURCES.md#minimax-price-20261226) | [minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、[minimax-table-20261226](../SOURCES.md#minimax-table-20261226)、[minimax-messages-20261226](../SOURCES.md#minimax-messages-20261226)、[minimax-price-20261226](../SOURCES.md#minimax-price-20261226)、[minimax-faq-20261226](../SOURCES.md#minimax-faq-20261226) | partial | `9097ee7ba8b400f04d3e6b9d2c33c453ed6cfaba995cf8c034ee2ca0f5ce9000` |
+| `MiniMax-M4-Highspeed` | 1000000 / 262144 | CNY：10 / 40 | `modelName`→[minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、`contextWindow`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`extra.adaptiveThinking`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`extra.reasoning.supportedEfforts`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`extra.reasoning.defaultEffort`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`maxOutputTokens`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`extra.thinkingOnly`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`extra.samplingParametersDeprecated`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`extra.forcedToolChoiceUnsupported`→[minimax-messages-20261226](../SOURCES.md#minimax-messages-20261226)、`inputPrice`→[mm-pricing-v157](../SOURCES.md#mm-pricing-v157)、`outputPrice`→[mm-pricing-v157](../SOURCES.md#mm-pricing-v157)、`extra.cacheReadPrice`→[mm-pricing-v157](../SOURCES.md#mm-pricing-v157) | [minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、[minimax-table-20261226](../SOURCES.md#minimax-table-20261226)、[minimax-messages-20261226](../SOURCES.md#minimax-messages-20261226)、[minimax-price-20261226](../SOURCES.md#minimax-price-20261226)、[minimax-faq-20261226](../SOURCES.md#minimax-faq-20261226)、[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-pricing-v157](../SOURCES.md#mm-pricing-v157) | partial | `9097ee7ba8b400f04d3e6b9d2c33c453ed6cfaba995cf8c034ee2ca0f5ce9000` |
 
 <!-- source-metadata:start -->
 ```json

@@ -10,6 +10,10 @@
 - [compute/providers/xiaomi.json](../access/providers--xiaomi.md)
 - [compute/model-specs/xiaomi.json](../access/model-specs--xiaomi.md)
 
+## 2026-12-26 批次 157
+
+小米中国区实时 ASR 按输入音频时长计价，人民币 0.5 元/小时。海外报价与国内分开。 [官方文档](../SOURCES.md#xm-price-review-20261226)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -31,7 +35,8 @@
   "capabilities": [
     "asr",
     "multilingual"
-  ]
+  ],
+  "description": "小米 MiMo V2.5 语音转写。中国区实时 API 按输入音频时长计费，人民币 0.5 元/小时。"
 }
 ```
 <!-- source-details:end -->
@@ -40,7 +45,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mimo-v2.5-asr` | 8192 / 2048 | CNY：未声明 / 未声明 | `modelName`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`contextWindow`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`maxOutputTokens`→[xiaomi-models](../SOURCES.md#xiaomi-models) | [xiaomi-models](../SOURCES.md#xiaomi-models) | partial | `b2a80d502df4232d134d9bd8a61027e2d7117ccf80f04fd3efd90a67f4d1da44` |
+| `mimo-v2.5-asr` | 8192 / 2048 | CNY：未声明 / 未声明 | `modelName`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`contextWindow`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`maxOutputTokens`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`description`→[xm-price-review-20261226](../SOURCES.md#xm-price-review-20261226) | [xiaomi-models](../SOURCES.md#xiaomi-models)、[xm-price-review-20261226](../SOURCES.md#xm-price-review-20261226) | partial | `3967ae86086badf487a1c342e00c5882cc9041aba65adfd1119df522527e3e6c` |
 
 ### compute/model-specs/xiaomi.json
 

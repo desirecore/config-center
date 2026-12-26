@@ -91,7 +91,7 @@ OpenAI 已于 2026-10-14 停止通过 ChatGPT 登录的 Codex 提供此模型。
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5.5` | 1050000 / 128000 | USD：5 / 30 | `modelName`→[openai-gpt-5-5-v150](../SOURCES.md#openai-gpt-5-5-v150)、`contextWindow`→[openai-gpt-5-5-v150](../SOURCES.md#openai-gpt-5-5-v150)、`maxOutputTokens`→[openai-gpt-5-5-v150](../SOURCES.md#openai-gpt-5-5-v150)、`inputPrice`→[openai-gpt-5-5-v150](../SOURCES.md#openai-gpt-5-5-v150)、`outputPrice`→[openai-gpt-5-5-v150](../SOURCES.md#openai-gpt-5-5-v150)、`extra.reasoning.supportedEfforts`→[gpt-5-5-api](../SOURCES.md#gpt-5-5-api)、`extra.reasoning.defaultEffort`→[gpt-5-5-api](../SOURCES.md#gpt-5-5-api)、`extra.cachedInputPrice`→[openai-gpt-5-5-v150](../SOURCES.md#openai-gpt-5-5-v150) | [gpt-5-5-api](../SOURCES.md#gpt-5-5-api)、[openai-gpt-5-5-v150](../SOURCES.md#openai-gpt-5-5-v150) | partial | `d81d0f737806bf9f659256f032d8158f6c5fbf91327945f04136f57773964370` |
+| `gpt-5.5` | 1050000 / 128000 | USD：5 / 30 | `modelName`→[openai-gpt-5-5-v150](../SOURCES.md#openai-gpt-5-5-v150)、`contextWindow`→[openai-gpt-5-5-v150](../SOURCES.md#openai-gpt-5-5-v150)、`maxOutputTokens`→[openai-gpt-5-5-v150](../SOURCES.md#openai-gpt-5-5-v150)、`inputPrice`→[openai-gpt-5-5-v150](../SOURCES.md#openai-gpt-5-5-v150)、`outputPrice`→[openai-gpt-5-5-v150](../SOURCES.md#openai-gpt-5-5-v150)、`extra.reasoning.supportedEfforts`→[gpt-5-5-api](../SOURCES.md#gpt-5-5-api)、`extra.reasoning.defaultEffort`→[gpt-5-5-api](../SOURCES.md#gpt-5-5-api)、`extra.cachedInputPrice`→[openai-gpt-5-5-v150](../SOURCES.md#openai-gpt-5-5-v150)、`extra.serverSideWebSearch.searchRequestPriceUsd`→[o-price-v157](../SOURCES.md#o-price-v157) | [gpt-5-5-api](../SOURCES.md#gpt-5-5-api)、[openai-gpt-5-5-v150](../SOURCES.md#openai-gpt-5-5-v150)、[o-price-v157](../SOURCES.md#o-price-v157) | partial | `d81d0f737806bf9f659256f032d8158f6c5fbf91327945f04136f57773964370` |
 
 ### compute/model-specs/openai.json
 
@@ -152,6 +152,11 @@ OpenAI 已于 2026-10-14 停止通过 ChatGPT 登录的 Codex 提供此模型。
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 157 复核
+
+- `compute/providers/openai.json`。原厂同名 Standard 文本短档按百万 token 核对，长上下文、持久缓存、批处理和加速档单独计量。Responses 版 Web Search 每千次 10 美元，搜索内容 token 另计。 [o-price-v157](../SOURCES.md#o-price-v157) · [gpt-5-5-api](../SOURCES.md#gpt-5-5-api)
+- `compute/model-specs/openai.json`。有对应精确标识的供应商文档可比对输入或窗口 1050000、输出 128000。对话、批量及付费平台合同按来源页所列字段边界处理。 [gpt-5-5-api](../SOURCES.md#gpt-5-5-api)
 
 <!-- source-metadata:start -->
 ```json

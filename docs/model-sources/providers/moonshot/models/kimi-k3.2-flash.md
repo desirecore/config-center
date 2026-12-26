@@ -8,6 +8,10 @@
 
 [Kimi Code 使用短 ID](k3.2-flash.md)。订阅的档位和输出限制单列，短 ID 不进入全局别名。OpenRouter 精确匹配 `moonshotai/kimi-k3.2-flash`，托管计费和限制见该平台记录。
 
+## 批次 157 复核
+
+**`compute/model-specs/moonshot.json`** 原厂规格指南列出窗口与输出设置。大陆目录仍未向普通按量账号开放，采购渠道与订阅另算。 [km-flash-v157](../SOURCES.md#km-flash-v157)、[km-price-v157](../SOURCES.md#km-price-v157)、[km-cache-v157](../SOURCES.md#km-cache-v157)
+
 ## 字段级来源记录
 
 ### compute/model-specs/moonshot.json
@@ -64,7 +68,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kimi-k3.2-flash` | 1048576 / 1048576 | 非计价主数据 | `id`→[kimi-flash-20261226](../SOURCES.md#kimi-flash-20261226)、`spec.maxOutputTokens`→[kimi-flash-20261226](../SOURCES.md#kimi-flash-20261226)、`spec.capabilities`→[kimi-flash-20261226](../SOURCES.md#kimi-flash-20261226)、`spec.supportsReasoning`→[kimi-flash-20261226](../SOURCES.md#kimi-flash-20261226)、`spec.extra.thinkingOnly`→[kimi-flash-20261226](../SOURCES.md#kimi-flash-20261226)、`spec.extra.samplingParametersDeprecated`→[kimi-flash-20261226](../SOURCES.md#kimi-flash-20261226)、`spec.contextWindow`→[kimi-price-20261226](../SOURCES.md#kimi-price-20261226) | [kimi-flash-20261226](../SOURCES.md#kimi-flash-20261226)、[kimi-price-20261226](../SOURCES.md#kimi-price-20261226) | partial | `3945e488bf367b9dc2d763fc694ac3ad3e799c2fce405c2477fc7254e70d8ba8` |
+| `kimi-k3.2-flash` | 1048576 / 1048576 | 非计价主数据 | `id`→[kimi-flash-20261226](../SOURCES.md#kimi-flash-20261226)、`spec.maxOutputTokens`→[km-flash-v157](../SOURCES.md#km-flash-v157)、`spec.capabilities`→[kimi-flash-20261226](../SOURCES.md#kimi-flash-20261226)、`spec.supportsReasoning`→[kimi-flash-20261226](../SOURCES.md#kimi-flash-20261226)、`spec.extra.thinkingOnly`→[kimi-flash-20261226](../SOURCES.md#kimi-flash-20261226)、`spec.extra.samplingParametersDeprecated`→[kimi-flash-20261226](../SOURCES.md#kimi-flash-20261226)、`spec.contextWindow`→[km-price-v157](../SOURCES.md#km-price-v157) | [kimi-flash-20261226](../SOURCES.md#kimi-flash-20261226)、[kimi-price-20261226](../SOURCES.md#kimi-price-20261226)、[km-flash-v157](../SOURCES.md#km-flash-v157)、[km-price-v157](../SOURCES.md#km-price-v157)、[km-cache-v157](../SOURCES.md#km-cache-v157) | partial | `3945e488bf367b9dc2d763fc694ac3ad3e799c2fce405c2477fc7254e70d8ba8` |
 
 <!-- source-metadata:start -->
 ```json

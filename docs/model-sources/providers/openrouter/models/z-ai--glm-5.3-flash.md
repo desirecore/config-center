@@ -13,6 +13,10 @@
 
 OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。 top_provider 的输出上限更新为 943718，实际限制随端点变化。
 
+## 批次 157 复核
+
+**`compute/providers/openrouter.json`** 对照精确目录和 46 个公开端点。目录未标到期。 contextWindow 1048576 → 524288、maxOutputTokens 943718 → 128000。 [or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-z-ai-glm-5-3-flash](../SOURCES.md#or-v157-z-ai-glm-5-3-flash)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -29,7 +33,7 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实
   "serviceType": [
     "chat"
   ],
-  "contextWindow": 1048576,
+  "contextWindow": 524288,
   "capabilities": [
     "chat",
     "vision",
@@ -42,7 +46,8 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实
     "cachedInputPrice": 0.015,
     "pricingNotes": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。"
   },
-  "maxOutputTokens": 943718
+  "maxOutputTokens": 128000,
+  "modelName": "z-ai/glm-5.3-flash"
 }
 ```
 <!-- source-details:end -->
@@ -51,7 +56,7 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `z-ai/glm-5.3-flash` | 1048576 / 943718 | USD：0.075 / 0.25 | `contextWindow`→[openrouter-api](../SOURCES.md#openrouter-api)、`inputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`maxOutputTokens`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`modelName`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`outputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.cachedInputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226) | [openrouter-api](../SOURCES.md#openrouter-api)、[or-models-20261226](../SOURCES.md#or-models-20261226) | partial | `caf65dbbce258baece135cafdddf0f2b16f5ff844d3a204e1caa4643eb40e6a9` |
+| `z-ai/glm-5.3-flash` | 524288 / 128000 | USD：0.075 / 0.25 | `inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-z-ai-glm-5-3-flash](../SOURCES.md#or-v157-z-ai-glm-5-3-flash)、`maxOutputTokens`→[or-v157-z-ai-glm-5-3-flash](../SOURCES.md#or-v157-z-ai-glm-5-3-flash) | [openrouter-api](../SOURCES.md#openrouter-api)、[or-models-20261226](../SOURCES.md#or-models-20261226)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-z-ai-glm-5-3-flash](../SOURCES.md#or-v157-z-ai-glm-5-3-flash) | partial | `26e1c37e641c9e0b1fe7e73f39b18cce7e3bffbb706e1a7ee121981dd0b2bd6b` |
 
 ## 下次更新核查
 

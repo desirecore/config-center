@@ -13,6 +13,10 @@
 
 OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。本次只复核标识和费用，既有窗口与能力按各自证据保留。
 
+## 批次 157 复核
+
+**`compute/providers/openrouter.json`** 对照精确目录和 30 个公开端点。目录未标到期。 contextWindow 1048576 → 1000000、maxOutputTokens 943718 → 262144、inputPrice 0.05 → 0.13、outputPrice 0.24 → 0.59、extra.cachedInputPrice 0.018 → 0.002。 [or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-deepseek-deepseek-v4-1-flash](../SOURCES.md#or-v157-deepseek-deepseek-v4-1-flash)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -29,20 +33,21 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实
   "serviceType": [
     "chat"
   ],
-  "contextWindow": 1048576,
+  "contextWindow": 1000000,
   "capabilities": [
     "chat",
     "vision",
     "tool_use",
     "reasoning"
   ],
-  "inputPrice": 0.05,
-  "outputPrice": 0.24,
+  "inputPrice": 0.13,
+  "outputPrice": 0.59,
   "extra": {
-    "cachedInputPrice": 0.018,
+    "cachedInputPrice": 0.002,
     "pricingNotes": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。"
   },
-  "maxOutputTokens": 943718
+  "maxOutputTokens": 262144,
+  "modelName": "deepseek/deepseek-v4.1-flash"
 }
 ```
 <!-- source-details:end -->
@@ -51,7 +56,7 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek/deepseek-v4.1-flash` | 1048576 / 943718 | USD：0.05 / 0.24 | `contextWindow`→[openrouter-api](../SOURCES.md#openrouter-api)、`inputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`maxOutputTokens`→[openrouter-api](../SOURCES.md#openrouter-api)、`modelName`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`outputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.cachedInputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226) | [openrouter-api](../SOURCES.md#openrouter-api)、[or-models-20261226](../SOURCES.md#or-models-20261226) | partial | `bf13b5bc8893f009f98d73cd978b283fd2ad0fc254d5f8f12399ced93e26ba49` |
+| `deepseek/deepseek-v4.1-flash` | 1000000 / 262144 | USD：0.13 / 0.59 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-deepseek-deepseek-v4-1-flash](../SOURCES.md#or-v157-deepseek-deepseek-v4-1-flash)、`maxOutputTokens`→[or-v157-deepseek-deepseek-v4-1-flash](../SOURCES.md#or-v157-deepseek-deepseek-v4-1-flash)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157) | [openrouter-api](../SOURCES.md#openrouter-api)、[or-models-20261226](../SOURCES.md#or-models-20261226)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-deepseek-deepseek-v4-1-flash](../SOURCES.md#or-v157-deepseek-deepseek-v4-1-flash) | partial | `48d569c8301e44a175026536fa09f37d25c842ec73e094672bf2c6e1c19ae6f3` |
 
 ## 下次更新核查
 

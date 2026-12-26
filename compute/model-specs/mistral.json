@@ -69,7 +69,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
         "description": "Mistral Medium 3.5，官方 API ID mistral-medium-3-5，256K 上下文"
       }
@@ -124,8 +123,7 @@
         ],
         "serviceType": [
           "fast"
-        ],
-        "defaultTemperature": 0.7
+        ]
       }
     },
     {

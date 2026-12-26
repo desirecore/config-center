@@ -27,6 +27,14 @@
 
 **套餐**　旧版 CLI 权限错误将此型号列在 Max 档。支持文生或图生视频。768P 可用 6 或 10 秒，1080P 仅 6 秒。仅确认请求约束，新旧套餐权益和用量需分别核对。 [mm-errors-v152](../SOURCES.md#mm-errors-v152) [cli-vcmd-v152](../SOURCES.md#cli-vcmd-v152) [mm-i2v-v152](../SOURCES.md#mm-i2v-v152) [mm-t2v-v152](../SOURCES.md#mm-t2v-v152) [mm-sub-v152](../SOURCES.md#mm-sub-v152) [mm-legacy-v152](../SOURCES.md#mm-legacy-v152) [mm-public-models-v152](../SOURCES.md#mm-public-models-v152)
 
+## 批次 157 复核
+
+**`compute/providers/minimax.json`** 按精确视频 ID 对照原生接口，核对分辨率时长组合。按量价目的元/视频与 H3 元/秒分列。接入门控按原有接口适配情况保留。 [mm-i2v-v157](../SOURCES.md#mm-i2v-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-pricing-v157](../SOURCES.md#mm-pricing-v157)
+
+**`compute/coding-plans/minimax-coding.json`** 按精确视频 ID 对照原生接口，核对分辨率时长组合。按量价目的元/视频与 H3 元/秒分列。套餐额度单独核验。 [mm-i2v-v157](../SOURCES.md#mm-i2v-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-oldplan-v157](../SOURCES.md#mm-oldplan-v157)
+
+**`compute/model-specs/minimax.json`** 按精确视频 ID 对照原生接口，核对分辨率时长组合。按量价目的元/视频与 H3 元/秒分列。接入门控按原有接口适配情况保留。 [mm-i2v-v157](../SOURCES.md#mm-i2v-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -70,7 +78,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-Hailuo-2.3` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、`extra.maxVideoDuration`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、`extra.supportedResolutions`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151) | [minimax-video-20261226](../SOURCES.md#minimax-video-20261226)、[minimax-i2v-20261226](../SOURCES.md#minimax-i2v-20261226)、[minimax-hailuo](../SOURCES.md#minimax-hailuo)、[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、[mm-fees-v151](../SOURCES.md#mm-fees-v151) | partial | `b1087f38ac72cdeea337c7389025b5c39501f1cf54711307e8d4df6898282527` |
+| `MiniMax-Hailuo-2.3` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、`extra.maxVideoDuration`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、`extra.supportedResolutions`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、`extra.pricingNotes`→[mm-pricing-v157](../SOURCES.md#mm-pricing-v157) | [minimax-video-20261226](../SOURCES.md#minimax-video-20261226)、[minimax-i2v-20261226](../SOURCES.md#minimax-i2v-20261226)、[minimax-hailuo](../SOURCES.md#minimax-hailuo)、[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、[mm-fees-v151](../SOURCES.md#mm-fees-v151)、[mm-i2v-v157](../SOURCES.md#mm-i2v-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-pricing-v157](../SOURCES.md#mm-pricing-v157) | partial | `b1087f38ac72cdeea337c7389025b5c39501f1cf54711307e8d4df6898282527` |
 
 ### compute/coding-plans/minimax-coding.json
 
@@ -107,7 +115,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-Hailuo-2.3` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[mm-i2v-v152](../SOURCES.md#mm-i2v-v152)、`extra.maxVideoDuration`→[mm-i2v-v152](../SOURCES.md#mm-i2v-v152)、`extra.supportedResolutions`→[mm-i2v-v152](../SOURCES.md#mm-i2v-v152) | [minimax-hailuo](../SOURCES.md#minimax-hailuo)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151)、[mm-faq-v151](../SOURCES.md#mm-faq-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151)、[mm-errors-v152](../SOURCES.md#mm-errors-v152)、[cli-vcmd-v152](../SOURCES.md#cli-vcmd-v152)、[mm-i2v-v152](../SOURCES.md#mm-i2v-v152)、[mm-t2v-v152](../SOURCES.md#mm-t2v-v152)、[mm-sub-v152](../SOURCES.md#mm-sub-v152)、[mm-legacy-v152](../SOURCES.md#mm-legacy-v152)、[mm-public-models-v152](../SOURCES.md#mm-public-models-v152) | partial | `b3ff514b5fed6ed65c5ae27046dd10fb87f86c588fe8dcfa9b00ea9e97ce7ba1` |
+| `MiniMax-Hailuo-2.3` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[mm-i2v-v152](../SOURCES.md#mm-i2v-v152)、`extra.maxVideoDuration`→[mm-i2v-v152](../SOURCES.md#mm-i2v-v152)、`extra.supportedResolutions`→[mm-i2v-v152](../SOURCES.md#mm-i2v-v152) | [minimax-hailuo](../SOURCES.md#minimax-hailuo)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151)、[mm-faq-v151](../SOURCES.md#mm-faq-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151)、[mm-errors-v152](../SOURCES.md#mm-errors-v152)、[cli-vcmd-v152](../SOURCES.md#cli-vcmd-v152)、[mm-i2v-v152](../SOURCES.md#mm-i2v-v152)、[mm-t2v-v152](../SOURCES.md#mm-t2v-v152)、[mm-sub-v152](../SOURCES.md#mm-sub-v152)、[mm-legacy-v152](../SOURCES.md#mm-legacy-v152)、[mm-public-models-v152](../SOURCES.md#mm-public-models-v152)、[mm-i2v-v157](../SOURCES.md#mm-i2v-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-oldplan-v157](../SOURCES.md#mm-oldplan-v157) | partial | `b3ff514b5fed6ed65c5ae27046dd10fb87f86c588fe8dcfa9b00ea9e97ce7ba1` |
 
 ### compute/model-specs/minimax.json
 
@@ -140,7 +148,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-Hailuo-2.3` | 未声明 / 未声明 | 非计价主数据 | `id`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、`spec.description`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151) | [minimax-hailuo](../SOURCES.md#minimax-hailuo)、[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、[mm-t2v-v151](../SOURCES.md#mm-t2v-v151) | partial | `8b20c60a70889c7d0dbbc663f4e94a3870bd4d306d79ecf145b504f778b52e30` |
+| `MiniMax-Hailuo-2.3` | 未声明 / 未声明 | 非计价主数据 | `id`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、`spec.description`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151) | [minimax-hailuo](../SOURCES.md#minimax-hailuo)、[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、[mm-t2v-v151](../SOURCES.md#mm-t2v-v151)、[mm-i2v-v157](../SOURCES.md#mm-i2v-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157) | partial | `8b20c60a70889c7d0dbbc663f4e94a3870bd4d306d79ecf145b504f778b52e30` |
 
 ## 下次更新核查
 

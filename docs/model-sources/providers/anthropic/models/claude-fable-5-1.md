@@ -63,7 +63,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `claude-fable-5-1` | 1000000 / 128000 | USD：未声明 / 未声明 | `modelName`→[claude-fable51](../SOURCES.md#claude-fable51)、`contextWindow`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.adaptiveThinking`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.reasoning.defaultEffort`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.reasoning.supportedEfforts`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.thinkingOnly`→[a-fable-5-1-v151](../SOURCES.md#a-fable-5-1-v151) | [claude-models](../SOURCES.md#claude-models)、[claude-fable51](../SOURCES.md#claude-fable51)、[a-code-models-v151](../SOURCES.md#a-code-models-v151)、[a-fable-5-1-v151](../SOURCES.md#a-fable-5-1-v151) | partial | `8676a78498c4b22fa8d9a383970c53c8a20da7a335a507290c4e5513c29d0e99` |
+| `claude-fable-5-1` | 1000000 / 128000 | USD：未声明 / 未声明 | `modelName`→[claude-fable51](../SOURCES.md#claude-fable51)、`contextWindow`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.adaptiveThinking`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.reasoning.defaultEffort`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.reasoning.supportedEfforts`→[a-code-models-v151](../SOURCES.md#a-code-models-v151)、`extra.thinkingOnly`→[a-fable-5-1-v151](../SOURCES.md#a-fable-5-1-v151) | [claude-models](../SOURCES.md#claude-models)、[claude-fable51](../SOURCES.md#claude-fable51)、[a-code-models-v151](../SOURCES.md#a-code-models-v151)、[a-fable-5-1-v151](../SOURCES.md#a-fable-5-1-v151)、[claude-code-model-20261226](../SOURCES.md#claude-code-model-20261226) | partial | `8676a78498c4b22fa8d9a383970c53c8a20da7a335a507290c4e5513c29d0e99` |
 
 ### compute/providers/anthropic.json
 
@@ -127,7 +127,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `claude-fable-5-1` | 1000000 / 128000 | USD：10 / 50 | `modelName`→[claude-fable51](../SOURCES.md#claude-fable51), `contextWindow`→[claude-fable51](../SOURCES.md#claude-fable51), `maxOutputTokens`→[claude-fable51](../SOURCES.md#claude-fable51), `inputPrice`→[claude-fable51](../SOURCES.md#claude-fable51), `outputPrice`→[claude-fable51](../SOURCES.md#claude-fable51), `extra.reasoning.defaultEffort`→[claude-fable51](../SOURCES.md#claude-fable51), `extra.reasoning.supportedEfforts`→[claude-effort](../SOURCES.md#claude-effort) | [claude-models](../SOURCES.md#claude-models), [claude-fable51](../SOURCES.md#claude-fable51), [claude-effort](../SOURCES.md#claude-effort) | partial | `0c277612edfecf40cf814529cde3510488e8690ec2dc483d61ebd4fb354c352a` |
+| `claude-fable-5-1` | 1000000 / 128000 | USD：10 / 50 | `modelName`→[claude-fable51](../SOURCES.md#claude-fable51)、`contextWindow`→[claude-fable51](../SOURCES.md#claude-fable51)、`maxOutputTokens`→[claude-fable51](../SOURCES.md#claude-fable51)、`inputPrice`→[claude-fable51](../SOURCES.md#claude-fable51)、`outputPrice`→[claude-fable51](../SOURCES.md#claude-fable51)、`extra.reasoning.defaultEffort`→[claude-fable51](../SOURCES.md#claude-fable51)、`extra.reasoning.supportedEfforts`→[claude-effort](../SOURCES.md#claude-effort)、`extra.adaptiveThinking`→[a-adaptive-v157](../SOURCES.md#a-adaptive-v157)、`extra.thinkingOnly`→[claude-fable51](../SOURCES.md#claude-fable51)、`extra.cachePricing.write5m`→[a-price-v157](../SOURCES.md#a-price-v157)、`extra.cachePricing.write1h`→[a-price-v157](../SOURCES.md#a-price-v157)、`extra.cachePricing.read`→[a-price-v157](../SOURCES.md#a-price-v157)、`extra.serverSideWebSearch.searchRequestPriceUsd`→[a-price-v157](../SOURCES.md#a-price-v157) | [claude-models](../SOURCES.md#claude-models)、[claude-fable51](../SOURCES.md#claude-fable51)、[claude-effort](../SOURCES.md#claude-effort)、[a-adaptive-v157](../SOURCES.md#a-adaptive-v157)、[a-price-v157](../SOURCES.md#a-price-v157) | partial | `0c277612edfecf40cf814529cde3510488e8690ec2dc483d61ebd4fb354c352a` |
 
 ### compute/model-specs/anthropic.json
 
@@ -180,7 +180,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `claude-fable-5-1` | 1000000 / 128000 | 非计价主数据 | `id`→[claude-fable51](../SOURCES.md#claude-fable51), `spec.contextWindow`→[claude-fable51](../SOURCES.md#claude-fable51), `spec.maxOutputTokens`→[claude-fable51](../SOURCES.md#claude-fable51) | [claude-models](../SOURCES.md#claude-models), [claude-fable51](../SOURCES.md#claude-fable51) | partial | `fc72b0d7c506d81052e9545c27713e6a0283730973b7df96bf64755a054c0b23` |
+| `claude-fable-5-1` | 1000000 / 128000 | 非计价主数据 | `id`→[claude-fable51](../SOURCES.md#claude-fable51)、`spec.contextWindow`→[claude-fable51](../SOURCES.md#claude-fable51)、`spec.maxOutputTokens`→[claude-fable51](../SOURCES.md#claude-fable51)、`spec.extra.adaptiveThinking`→[a-adaptive-v157](../SOURCES.md#a-adaptive-v157)、`spec.supportsReasoning`→[a-adaptive-v157](../SOURCES.md#a-adaptive-v157)、`spec.extra.thinkingOnly`→[claude-fable51](../SOURCES.md#claude-fable51) | [claude-models](../SOURCES.md#claude-models)、[claude-fable51](../SOURCES.md#claude-fable51)、[a-adaptive-v157](../SOURCES.md#a-adaptive-v157) | partial | `fc72b0d7c506d81052e9545c27713e6a0283730973b7df96bf64755a054c0b23` |
 
 ## 下次更新核查
 
@@ -189,6 +189,12 @@
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 157 复核
+
+- `compute/providers/anthropic-claude.json`。官方 Claude Code 模型配置描述订阅渠道可配置名称，原厂 Messages 独立合同不能证明桥接套餐输出上限与费用。 [claude-code-model-20261226](../SOURCES.md#claude-code-model-20261226) · [claude-fable51](../SOURCES.md#claude-fable51)
+- `compute/providers/anthropic.json`。现行型号表支持自适应思考，批量 Beta 扩展输出单独计。原厂计价表核对标准或首档输入 10、输出 50 美元/百万 token，以及 5 分钟、1 小时缓存写入与命中。 [a-adaptive-v157](../SOURCES.md#a-adaptive-v157) · [claude-fable51](../SOURCES.md#claude-fable51) · [a-price-v157](../SOURCES.md#a-price-v157)
+- `compute/model-specs/anthropic.json`。现行型号表支持自适应思考，批量 Beta 扩展输出单独计。 [a-adaptive-v157](../SOURCES.md#a-adaptive-v157) · [claude-fable51](../SOURCES.md#claude-fable51)
 
 <!-- source-metadata:start -->
 ```json

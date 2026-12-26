@@ -47,7 +47,8 @@
       "none",
       "low",
       "medium",
-      "high"
+      "high",
+      "xhigh"
     ],
     "defaultEffort": "low"
   },
@@ -74,7 +75,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `grok-4.3` | 1000000 / 未声明 | USD：1.25 / 2.5 | `modelName`→[grok43-model](../SOURCES.md#grok43-model)；`contextWindow`→[grok43-model](../SOURCES.md#grok43-model)；`inputPrice`→[grok43-model](../SOURCES.md#grok43-model)；`outputPrice`→[grok43-model](../SOURCES.md#grok43-model)；`extra.cachedInputPrice`→[grok43-model](../SOURCES.md#grok43-model)；`extra.reasoning.supportedEfforts`→[grok43-model](../SOURCES.md#grok43-model)；`extra.reasoning.defaultEffort`→[grok43-model](../SOURCES.md#grok43-model)、`extra.pricingTiers`→[xai-grok43-20261226](../SOURCES.md#xai-grok43-20261226)、`extra.pricingNotes`→[xai-grok43-20261226](../SOURCES.md#xai-grok43-20261226) | [grok43-model](../SOURCES.md#grok43-model)、[xai-grok43-20261226](../SOURCES.md#xai-grok43-20261226) | partial | `a0ebe9ba194e692db0d49eb58e02dab1ed0e17813d8a50122f9cc44e0a3f9c1b` |
+| `grok-4.3` | 1000000 / 未声明 | USD：1.25 / 2.5 | `modelName`→[grok43-model](../SOURCES.md#grok43-model)、`contextWindow`→[grok43-model](../SOURCES.md#grok43-model)、`inputPrice`→[grok43-model](../SOURCES.md#grok43-model)、`outputPrice`→[grok43-model](../SOURCES.md#grok43-model)、`extra.cachedInputPrice`→[grok43-model](../SOURCES.md#grok43-model)、`extra.reasoning.supportedEfforts`→[grok43-model](../SOURCES.md#grok43-model)、`extra.reasoning.defaultEffort`→[grok43-model](../SOURCES.md#grok43-model)、`extra.pricingTiers`→[xai-grok43-20261226](../SOURCES.md#xai-grok43-20261226)、`extra.pricingNotes`→[xai-grok43-20261226](../SOURCES.md#xai-grok43-20261226) | [grok43-model](../SOURCES.md#grok43-model)、[xai-grok43-20261226](../SOURCES.md#xai-grok43-20261226)、[x-43-v157](../SOURCES.md#x-43-v157) | partial | `83562ef6dfad279559c47beb369d40803407054776b03469c972aa7fec12146d` |
 
 官方同页 Capabilities 列 none/low/medium/high，Details 额外列 xhigh，存在口径差异；保留四个无争议档位，默认 low。不能据此扩张 xhigh。
 
@@ -85,6 +86,10 @@
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 157 复核
+
+- `compute/providers/xai.json`。原厂支持 xhigh，默认 low。按 200000 提示词 token 计费阶梯，保持采样默认待核。 [x-43-v157](../SOURCES.md#x-43-v157) · [grok43-model](../SOURCES.md#grok43-model)
 
 <!-- source-metadata:start -->
 ```json

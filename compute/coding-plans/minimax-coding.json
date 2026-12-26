@@ -91,7 +91,10 @@
         "agent",
         "long_context"
       ],
-      "source": "preset"
+      "source": "preset",
+      "extra": {
+        "samplingParametersDeprecated": true
+      }
     },
     {
       "modelName": "speech-2.8-hd",

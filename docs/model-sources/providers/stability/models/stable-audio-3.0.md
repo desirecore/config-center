@@ -13,6 +13,10 @@
 
 - [compute/model-specs/stability.json](../access/model-specs--stability.md)
 
+## 批次 157 复核
+
+**`compute/model-specs/stability.json`** 原厂音频模型仍有独立音频合同。保留音频规格，旧图像接入已退役，禁止替换同一端点或凭据。 [s-release-v157](../SOURCES.md#s-release-v157)、[s-audio-v157](../SOURCES.md#s-audio-v157)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -49,7 +53,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `stable-audio-3.0` | 未声明 / 未声明 | 非计价主数据 | `spec.releasedAt`→[s-retire-v151](../SOURCES.md#s-retire-v151)、`spec.serviceType`→[s-model-v151](../SOURCES.md#s-model-v151) | [stability](../SOURCES.md#stability)、[s-model-v151](../SOURCES.md#s-model-v151)、[s-retire-v151](../SOURCES.md#s-retire-v151) | partial | `ad5b2829d8879b947ed3cf94f894bee60f229f5515dba662b7f33cab5128b363` |
+| `stable-audio-3.0` | 未声明 / 未声明 | 非计价主数据 | `spec.releasedAt`→[s-retire-v151](../SOURCES.md#s-retire-v151)、`spec.serviceType`→[s-model-v151](../SOURCES.md#s-model-v151)、`id`→[s-audio-v157](../SOURCES.md#s-audio-v157) | [stability](../SOURCES.md#stability)、[s-model-v151](../SOURCES.md#s-model-v151)、[s-retire-v151](../SOURCES.md#s-retire-v151)、[s-release-v157](../SOURCES.md#s-release-v157)、[s-audio-v157](../SOURCES.md#s-audio-v157) | partial | `ad5b2829d8879b947ed3cf94f894bee60f229f5515dba662b7f33cab5128b363` |
 
 ## 下次更新核查
 

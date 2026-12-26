@@ -98,8 +98,6 @@
       ],
       "inputPrice": 2.1,
       "outputPrice": 8.4,
-      "defaultTemperature": 1,
-      "defaultTopP": 0.95,
       "extra": {
         "pricingTiers": [
           {
@@ -129,7 +127,8 @@
             "cacheReadPrice": 1.26
           }
         ],
-        "pricingNotes": "MiniMax 国内开放平台按量计费永久五折价格。"
+        "pricingNotes": "MiniMax 国内开放平台按量计费永久五折价格。",
+        "samplingParametersDeprecated": true
       }
     },
     {

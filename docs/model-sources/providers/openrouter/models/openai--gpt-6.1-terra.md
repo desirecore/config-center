@@ -9,6 +9,10 @@
 
 只新增 gpt-6.1-terra、claude-haiku-5.5、minimax-m3.1-flash、kimi-k3.1-pro、gemini-4-argon 和 mistral-large-4-0 六个托管条目，不添加 batch 变体、Terra Pro 或本次未取得原厂精确身份证明的其他目录项。价格以 Decimal 等价十进制换算 USD/token × 1000000；不得把媒体、search 单位视为 token 费。MiniMax 平台窗口 1048576 与原厂 1000000 不同，Kimi/Argon 输出 943718 均为独立平台合同；无账号调用验收。
 
+## 批次 157 复核
+
+**`compute/providers/openrouter.json`** 对照精确目录和 5 个公开端点。目录未标到期。 已对照现有窗口、输出和已登记计价字段。 [or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-openai-gpt-6-1-terra](../SOURCES.md#or-v157-openai-gpt-6-1-terra)
+
 ## 字段级来源记录
 
 ### compute/providers/openrouter.json
@@ -48,7 +52,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `openai/gpt-6.1-terra` | 1050000 / 128000 | USD：1 / 5 | `modelName`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`contextWindow`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`maxOutputTokens`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`capabilities`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`inputPrice`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`outputPrice`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`extra.cachedInputPrice`→[openrouter-20261028](../SOURCES.md#openrouter-20261028) | [openrouter-20261028](../SOURCES.md#openrouter-20261028) | partial | `be29693d01fcce616721db3bc36f6064053d94b1f5ec48092186935050886eb8` |
+| `openai/gpt-6.1-terra` | 1050000 / 128000 | USD：1 / 5 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-openai-gpt-6-1-terra](../SOURCES.md#or-v157-openai-gpt-6-1-terra)、`maxOutputTokens`→[or-v157-openai-gpt-6-1-terra](../SOURCES.md#or-v157-openai-gpt-6-1-terra)、`capabilities`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157) | [openrouter-20261028](../SOURCES.md#openrouter-20261028)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-openai-gpt-6-1-terra](../SOURCES.md#or-v157-openai-gpt-6-1-terra) | partial | `be29693d01fcce616721db3bc36f6064053d94b1f5ec48092186935050886eb8` |
 
 ## 待核实项
 

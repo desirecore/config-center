@@ -11,6 +11,12 @@
 
 新型号的 tier、routingPriority、eligibleForAgent=false 与 defaultReference=false 是本仓策略；保持手动选择，未扩大默认自动路由。
 
+## 批次 157 复核
+
+**`compute/model-specs/moonshot.json`** 核对原厂 1048576 窗口、单次输出及人民币标准价。按不同 TTL 单列缓存写入，批量推理价格继续按独立通道。 [km-quick-v157](../SOURCES.md#km-quick-v157)、[km-price-v157](../SOURCES.md#km-price-v157)、[km-cache-v157](../SOURCES.md#km-cache-v157)
+
+**`compute/providers/moonshot.json`** 核对原厂 1048576 窗口、单次输出及人民币标准价。按不同 TTL 单列缓存写入，批量推理价格继续按独立通道。 [km-quick-v157](../SOURCES.md#km-quick-v157)、[km-price-v157](../SOURCES.md#km-price-v157)、[km-cache-v157](../SOURCES.md#km-cache-v157)
+
 ## 字段级来源记录
 
 ### compute/model-specs/moonshot.json
@@ -67,7 +73,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kimi-k3.1-pro-highspeed` | 1048576 / 1048576 | 非计价主数据 | `id`→[kimi-k31](../SOURCES.md#kimi-k31)、`spec.contextWindow`→[kimi-k31-context](../SOURCES.md#kimi-k31-context)、`spec.maxOutputTokens`→[kimi-k31](../SOURCES.md#kimi-k31)、`spec.capabilities`→[kimi-k31](../SOURCES.md#kimi-k31)、`spec.supportsReasoning`→[kimi-k31](../SOURCES.md#kimi-k31)、`spec.extra.thinkingOnly`→[kimi-k31](../SOURCES.md#kimi-k31)、`spec.extra.samplingParametersDeprecated`→[kimi-k31](../SOURCES.md#kimi-k31) | [kimi-k31](../SOURCES.md#kimi-k31)、[kimi-k31-context](../SOURCES.md#kimi-k31-context) | partial | `aa6e1b2c55035df0bfb2c9ea619d41dde5d0eef5ef1fa55cc0c5adfd9f058924` |
+| `kimi-k3.1-pro-highspeed` | 1048576 / 1048576 | 非计价主数据 | `id`→[kimi-k31](../SOURCES.md#kimi-k31)、`spec.contextWindow`→[km-price-v157](../SOURCES.md#km-price-v157)、`spec.maxOutputTokens`→[km-quick-v157](../SOURCES.md#km-quick-v157)、`spec.capabilities`→[kimi-k31](../SOURCES.md#kimi-k31)、`spec.supportsReasoning`→[kimi-k31](../SOURCES.md#kimi-k31)、`spec.extra.thinkingOnly`→[kimi-k31](../SOURCES.md#kimi-k31)、`spec.extra.samplingParametersDeprecated`→[kimi-k31](../SOURCES.md#kimi-k31) | [kimi-k31](../SOURCES.md#kimi-k31)、[kimi-k31-context](../SOURCES.md#kimi-k31-context)、[km-quick-v157](../SOURCES.md#km-quick-v157)、[km-price-v157](../SOURCES.md#km-price-v157)、[km-cache-v157](../SOURCES.md#km-cache-v157) | partial | `aa6e1b2c55035df0bfb2c9ea619d41dde5d0eef5ef1fa55cc0c5adfd9f058924` |
 
 ### compute/providers/moonshot.json
 
@@ -112,7 +118,7 @@
     "thinkingOnly": true,
     "samplingParametersDeprecated": true,
     "cacheHitPrice": 1.3,
-    "pricingNotes": "Kimi 国内 CNY/百万 tokens：输入 26、输出 136、缓存命中 1.30；官网首页缓存写入 26，TTL 的额外档位本次未取得证明，不以此推断其他 TTL 价格。"
+    "pricingNotes": "Kimi 中国大陆按量，人民币/百万 token：未命中输入 26，输出 136，缓存读取 1.3，5 分钟写入 26，1 小时写入 52。重复前缀命中按缓存读取计价。"
   }
 }
 ```
@@ -122,7 +128,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kimi-k3.1-pro-highspeed` | 1048576 / 1048576 | CNY：26 / 136 | `modelName`→[kimi-k31](../SOURCES.md#kimi-k31)、`contextWindow`→[kimi-k31-context](../SOURCES.md#kimi-k31-context)、`maxOutputTokens`→[kimi-k31](../SOURCES.md#kimi-k31)、`capabilities`→[kimi-k31](../SOURCES.md#kimi-k31)、`extra.reasoning`→[kimi-k31](../SOURCES.md#kimi-k31)、`extra.thinkingOnly`→[kimi-k31](../SOURCES.md#kimi-k31)、`extra.samplingParametersDeprecated`→[kimi-k31](../SOURCES.md#kimi-k31)、`extra.thinking`→[kimi-k31](../SOURCES.md#kimi-k31)、`inputPrice`→[kimi-k31-pricing](../SOURCES.md#kimi-k31-pricing)、`outputPrice`→[kimi-k31-pricing](../SOURCES.md#kimi-k31-pricing)、`extra.cacheHitPrice`→[kimi-k31-pricing](../SOURCES.md#kimi-k31-pricing) | [kimi-k31](../SOURCES.md#kimi-k31)、[kimi-k31-context](../SOURCES.md#kimi-k31-context)、[kimi-k31-pricing](../SOURCES.md#kimi-k31-pricing) | partial | `36e7bb05215080e63ec38aaad7951a7ee19f00c83da2040789bd650b4cc51511` |
+| `kimi-k3.1-pro-highspeed` | 1048576 / 1048576 | CNY：26 / 136 | `modelName`→[kimi-k31](../SOURCES.md#kimi-k31)、`contextWindow`→[km-price-v157](../SOURCES.md#km-price-v157)、`maxOutputTokens`→[km-quick-v157](../SOURCES.md#km-quick-v157)、`capabilities`→[kimi-k31](../SOURCES.md#kimi-k31)、`extra.reasoning`→[kimi-k31](../SOURCES.md#kimi-k31)、`extra.thinkingOnly`→[kimi-k31](../SOURCES.md#kimi-k31)、`extra.samplingParametersDeprecated`→[kimi-k31](../SOURCES.md#kimi-k31)、`extra.thinking`→[kimi-k31](../SOURCES.md#kimi-k31)、`inputPrice`→[km-price-v157](../SOURCES.md#km-price-v157)、`outputPrice`→[km-price-v157](../SOURCES.md#km-price-v157)、`extra.cacheHitPrice`→[km-price-v157](../SOURCES.md#km-price-v157)、`extra.pricingNotes`→[km-price-v157](../SOURCES.md#km-price-v157) | [kimi-k31](../SOURCES.md#kimi-k31)、[kimi-k31-context](../SOURCES.md#kimi-k31-context)、[kimi-k31-pricing](../SOURCES.md#kimi-k31-pricing)、[km-quick-v157](../SOURCES.md#km-quick-v157)、[km-price-v157](../SOURCES.md#km-price-v157)、[km-cache-v157](../SOURCES.md#km-cache-v157) | partial | `92cccad2f0083bca130cdb54a032abd3b6dfd0924e41268543f15c4eb3442c27` |
 
 ## 待核实项
 

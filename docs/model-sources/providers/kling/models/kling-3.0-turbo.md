@@ -17,6 +17,10 @@
 
 **共享规格**　官方能力表与创建接口确认文生、图生视频，3 至 15 秒，720p 或 1080p。仅登记规格并限定精确匹配，未启用旧协议。 [kling-map-v152](../SOURCES.md#kling-map-v152) [kl-api-76-v152](../SOURCES.md#kl-api-76-v152) [kl-api-80-v152](../SOURCES.md#kl-api-80-v152)
 
+## 批次 157 复核
+
+**`compute/model-specs/kling.json`** 核对国际站版本、时长、分辨率和按秒计量。现有中国区凭据、按次人民币费用和可用权限需另验，保留适配门控。 [kl-video-v157](../SOURCES.md#kl-video-v157)、[kl-index-v157](../SOURCES.md#kl-index-v157)、[kl-price-v157](../SOURCES.md#kl-price-v157)、[kl-updates-v157](../SOURCES.md#kl-updates-v157)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -56,7 +60,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kling-3.0-turbo` | 未声明 / 未声明 | 非计价主数据 | `id`→[kling-map-v152](../SOURCES.md#kling-map-v152)、`spec.extra.maxVideoDuration`→[kl-api-76-v152](../SOURCES.md#kl-api-76-v152)、`spec.extra.supportedResolutions`→[kl-api-76-v152](../SOURCES.md#kl-api-76-v152) | [kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-30-v151](../SOURCES.md#kling-30-v151)、[kling](../SOURCES.md#kling)、[kling-map-v152](../SOURCES.md#kling-map-v152)、[kl-api-76-v152](../SOURCES.md#kl-api-76-v152)、[kl-api-80-v152](../SOURCES.md#kl-api-80-v152) | partial | `4796641273116d53fdd9d8645b75a2e338e08d14b0f1402db9f5284115cb439b` |
+| `kling-3.0-turbo` | 未声明 / 未声明 | 非计价主数据 | `id`→[kling-map-v152](../SOURCES.md#kling-map-v152)、`spec.extra.maxVideoDuration`→[kl-video-v157](../SOURCES.md#kl-video-v157)、`spec.extra.supportedResolutions`→[kl-video-v157](../SOURCES.md#kl-video-v157) | [kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-30-v151](../SOURCES.md#kling-30-v151)、[kling](../SOURCES.md#kling)、[kling-map-v152](../SOURCES.md#kling-map-v152)、[kl-api-76-v152](../SOURCES.md#kl-api-76-v152)、[kl-api-80-v152](../SOURCES.md#kl-api-80-v152)、[kl-video-v157](../SOURCES.md#kl-video-v157)、[kl-index-v157](../SOURCES.md#kl-index-v157)、[kl-price-v157](../SOURCES.md#kl-price-v157)、[kl-updates-v157](../SOURCES.md#kl-updates-v157) | partial | `4796641273116d53fdd9d8645b75a2e338e08d14b0f1402db9f5284115cb439b` |
 
 ## 下次更新核查
 

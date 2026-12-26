@@ -133,6 +133,40 @@ K3 国内端点和 low/high/max（默认 max）、始终思考、固定采样参
 
 [官方入口](https://huggingface.co/moonshotai/Kimi-K2-Instruct-0905) · `fetched`。0905 更新为 256K，不能将其套用于所有未注明版本的短名。
 
+## 批次 157 官方参数复核
+
+### km-code-v157
+
+[官方来源](https://www.kimi.com/code/docs/en/kimi-code/models)。Kimi Code 的订阅专用 ID、滚动请求名与账号档位。
+
+### km-quick-v157
+
+[官方来源](https://platform.kimi.com/docs/guide/kimi-k3-1-pro-quickstart.md)。K3.1 Pro 及 Highspeed 国内按量入口、输出和固定采样。
+
+### km-price-v157
+
+[官方来源](https://platform.kimi.com/docs/pricing/chat)。中国大陆 Kimi API 可见价格表。嵌入前端的定价表列出各 K3 型号的人民币未命中、输出、命中和两种 TTL 写入价。
+
+### km-cache-v157
+
+[官方来源](https://platform.kimi.com/docs/guide/context-caching.md)。Kimi API 缓存写入、命中及 5 分钟与 1 小时的续期规则。
+
+### km-flash-v157
+
+[官方来源](https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart.md)。K3.2 Flash 模型指南列出参数与建议；公开 API 状态独立核查。
+
+### km-k3-v157
+
+[官方来源](https://platform.kimi.com/docs/guide/kimi-k3-quickstart.md)。国内 K3 按量窗口、默认输出、工具调用及采样。
+
+### km-k25-weights-v157
+
+[官方来源](https://huggingface.co/moonshotai/Kimi-K2.5)。核对公开权重的精确身份与上下文，独立于托管合同。
+
+### km-models-v157
+
+[官方来源](https://platform.kimi.com/docs/models.md)。国内按量目录，确认 K3 系列型号及 K2 旧型号产品状态。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -359,6 +393,86 @@ K3 国内端点和 low/high/max（默认 max）、始终思考、固定采样参
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "044770aef8cd0a4da801d3a9c8060103d4139910d804fa37238d80f213bb9be4"
+    },
+    {
+      "id": "km-code-v157",
+      "url": "https://www.kimi.com/code/docs/en/kimi-code/models",
+      "kind": "official-doc",
+      "scope": "Kimi Code 的订阅专用 ID、滚动请求名与账号档位。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://www.kimi.com/code/docs/en/kimi-code/models",
+      "contentSha256": "4911394251be1cfe6d1363f3c06f88ae8f02045a2c37b52842ef7f32682eebe4"
+    },
+    {
+      "id": "km-quick-v157",
+      "url": "https://platform.kimi.com/docs/guide/kimi-k3-1-pro-quickstart.md",
+      "kind": "official-doc",
+      "scope": "K3.1 Pro 及 Highspeed 国内按量入口、输出和固定采样。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.kimi.com/docs/guide/kimi-k3-1-pro-quickstart.md",
+      "contentSha256": "f7100cced0270807379739d2f90aaff84ebee8026b9c9ad6e3a06a0fd77fafa1"
+    },
+    {
+      "id": "km-price-v157",
+      "url": "https://platform.kimi.com/docs/pricing/chat",
+      "kind": "official-doc",
+      "scope": "中国大陆 Kimi API 可见价格表。嵌入前端的定价表列出各 K3 型号的人民币未命中、输出、命中和两种 TTL 写入价。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.kimi.com/docs/pricing/chat",
+      "contentSha256": "33b5e0a7b94ee32ff20b703b115ff1ccbea7872e8e760571fea625eb0d1fa1dd"
+    },
+    {
+      "id": "km-cache-v157",
+      "url": "https://platform.kimi.com/docs/guide/context-caching.md",
+      "kind": "official-doc",
+      "scope": "Kimi API 缓存写入、命中及 5 分钟与 1 小时的续期规则。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.kimi.com/docs/guide/context-caching.md",
+      "contentSha256": "001b82c7e7e726a9dd872e6eb49a5fb0034015ba847d22d9bb04d204306934ca"
+    },
+    {
+      "id": "km-flash-v157",
+      "url": "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart.md",
+      "kind": "official-doc",
+      "scope": "K3.2 Flash 模型指南列出参数与建议；公开 API 状态独立核查。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart.md",
+      "contentSha256": "a08363cc9ebba6cf26c277855f10f61c937706a33917d7a01b12a819e0b7455b"
+    },
+    {
+      "id": "km-k3-v157",
+      "url": "https://platform.kimi.com/docs/guide/kimi-k3-quickstart.md",
+      "kind": "official-doc",
+      "scope": "国内 K3 按量窗口、默认输出、工具调用及采样。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.kimi.com/docs/guide/kimi-k3-quickstart.md",
+      "contentSha256": "26da1a574ea654fd147edb07e5b08f3bccc2d779f194e7557b7268d827bcd741"
+    },
+    {
+      "id": "km-k25-weights-v157",
+      "url": "https://huggingface.co/moonshotai/Kimi-K2.5",
+      "kind": "official-doc",
+      "scope": "核对公开权重的精确身份与上下文，独立于托管合同。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://huggingface.co/moonshotai/Kimi-K2.5",
+      "contentSha256": "a950aa61ac5ff94d366a9d06692334f976b0e6bf7338ca3725af10774911d2c9"
+    },
+    {
+      "id": "km-models-v157",
+      "url": "https://platform.kimi.com/docs/models.md",
+      "kind": "official-doc",
+      "scope": "国内按量目录，确认 K3 系列型号及 K2 旧型号产品状态。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.kimi.com/docs/models.md",
+      "contentSha256": "eae49f5ad27b4c791e67224aeae752541b655e534c7802064dcc5d098d4f7001"
     }
   ]
 }

@@ -190,7 +190,7 @@
       "serviceType": [
         "asr"
       ],
-      "description": "小米 MiMo 语音识别模型，支持中英文提示与整段 WAV/MP3 识别",
+      "description": "小米 MiMo V2.5 语音转写。中国区实时 API 按输入音频时长计费，人民币 0.5 元/小时。",
       "contextWindow": 8192,
       "maxOutputTokens": 2048,
       "capabilities": [

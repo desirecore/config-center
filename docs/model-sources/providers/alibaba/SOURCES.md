@@ -538,6 +538,18 @@ Qwen Code 官方扩展固定提交的页面在 `github.com` 返回 HTTP 200，�
 
 [官方资料](https://github.com/QwenLM/qwen-code/blob/22cae555b44cb9eb885a920eb4319a9de2c16f60/packages/vscode-ide-companion/src/services/subscriptionPlanDefinitions.ts#L88-L171) · `fetched`。Qwen Code 官方扩展于 2026-05-26 将 Token Plan 与 Coding Plan 区分为两张模型表。glm-4.7 仅见于当时的 Coding Plan。Token Plan 表被明确绑定到北京套餐端点。
 
+### ali-ocr-model-v157
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwenvl-ocr) · 2026-12-26 · `fetched`。北京通用按量 qwen-vl-ocr、总窗口 38192、输入 30000、审批后最大输出 8192、能力和每百万 token 费率。
+
+### ali-ocr-usage-v157
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwen-vl-ocr) · 2026-12-26 · `fetched`。OpenAI 兼容对话 API 接受图片与文本提示。默认 max_tokens 为 4096，最高 8192 需申请。原生 ocr_options 不适用于兼容接口。
+
+### ali-beijing-base-v157
+
+[官方文档](https://help.aliyun.com/zh/model-studio/base-url) · 2026-12-26 · `fetched`。北京按量旧共享域名 dashscope.aliyuncs.com 仍可使用，与工作空间专属域名分开。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1694,6 +1706,36 @@ Qwen Code 官方扩展固定提交的页面在 `github.com` 返回 HTTP 200，�
       "checkedAt": "2026-12-26",
       "retrieval": "fetched",
       "contentSha256": "2fc5a1a26e487e2de0abcf26962578cc1b8447e867764852bfd3399d06491c94"
+    },
+    {
+      "id": "ali-ocr-model-v157",
+      "url": "https://help.aliyun.com/zh/model-studio/qwenvl-ocr",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwenvl-ocr",
+      "kind": "official-doc",
+      "scope": "北京通用按量 qwen-vl-ocr、总窗口 38192、输入 30000、审批后最大输出 8192、能力和每百万 token 费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "c2b0463e2ff66e0e694e2524eaf63cb1e2ac0d2febc5bc3330d59093409c5cf7"
+    },
+    {
+      "id": "ali-ocr-usage-v157",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-vl-ocr",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen-vl-ocr",
+      "kind": "official-doc",
+      "scope": "OpenAI 兼容对话 API 接受图片与文本提示。默认 max_tokens 为 4096，最高 8192 需申请。原生 ocr_options 不适用于兼容接口。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "b98e1c03c50d1361e6d561dbfa34d8619269a86855a061a1b0f451556342b9a7"
+    },
+    {
+      "id": "ali-beijing-base-v157",
+      "url": "https://help.aliyun.com/zh/model-studio/base-url",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/base-url",
+      "kind": "official-doc",
+      "scope": "北京按量旧共享域名 dashscope.aliyuncs.com 仍可使用，与工作空间专属域名分开。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "93265403f0d23602bcd56297021cbead74598811ba7da56a49d5e403df35743b"
     }
   ]
 }

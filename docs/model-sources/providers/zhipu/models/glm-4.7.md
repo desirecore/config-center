@@ -20,12 +20,16 @@ ZCode 规范表承认普通 GLM-4.7，国际套餐模板未把它列为内置选
 ## 适用接入面
 
 - [compute/providers/zhipu.json](../access/providers--zhipu.md)
-- [compute/coding-plans/zhipu-coding.json](../access/coding-plans--zhipu-coding.md)
+- 历史接入 [compute/coding-plans/zhipu-coding.json](../access/coding-plans--zhipu-coding.md)
 - [compute/model-specs/zhipu.json](../access/model-specs--zhipu.md)
 
 ## 2026-12-26 批次 154 复核
 
 **套餐接入** 官方 ZCode 的 Anthropic Messages 规则单列该型号的思考开关。保留 200000 和 131072 作为客户端预算，不套用其他套餐。仅登记推理适配能力，未证明套餐上限或账号权益。 [v152-glm-builtin](../SOURCES.md#v152-glm-builtin)、[zcode-maintenance-v154](../SOURCES.md#zcode-maintenance-v154)、[zai-switch-v154](../SOURCES.md#zai-switch-v154)、[zai-keys-v154](../SOURCES.md#zai-keys-v154)
+
+## 2026-12-26 批次 157 国际套餐核查
+
+国际 Coding Plan FAQ 将 `https://api.z.ai/api/anthropic` 用于 Claude Code 与 Goose，并明确套餐只支持 GLM-5.4、GLM-5.3 与 GLM-5.3-Flash。撤下本入口的 `glm-4.7`，保留国内按量与其他渠道。[国际套餐 FAQ](../SOURCES.md#zhipu-context-review-20261226) · [套餐权益](../SOURCES.md#zhipu-coding-review-20261226)
 
 ## 字段级来源记录
 
@@ -92,13 +96,13 @@ ZCode 规范表承认普通 GLM-4.7，国际套餐模板未把它列为内置选
 | --- | --- | --- | --- | --- | --- | --- |
 | `glm-4.7` | 200000 / 131072 | CNY：2 / 8 | `modelName`→[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、`contextWindow`→[zhipu-glm-4-7-review-20261226](../SOURCES.md#zhipu-glm-4-7-review-20261226)、`inputPrice`→[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、`outputPrice`→[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、`extra.cacheHitPrice`→[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、`extra.cacheStoragePrice`→[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、`extra.pricingTiers`→[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226) | [glm-pricing](../SOURCES.md#glm-pricing)、[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、[zhipu-glm-4-7-review-20261226](../SOURCES.md#zhipu-glm-4-7-review-20261226)、[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、[zhipu-cn-api-review-20261226](../SOURCES.md#zhipu-cn-api-review-20261226) | partial | `49e0f611e87b4863717517ff8d7b148da8f8c9fbff0ba78a02d57e2942d0bb15` |
 
-### compute/coding-plans/zhipu-coding.json
+### 历史接入 compute/coding-plans/zhipu-coding.json
 
 [查看配置](../../../../../compute/coding-plans/zhipu-coding.json) · [接入面说明](../access/coding-plans--zhipu-coding.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+历史配置快照，仅用于回查。
 
-<!-- source-details: {"config":"compute/coding-plans/zhipu-coding.json","id":"glm-4.7"} -->
+<!-- historical-source-details: {"config":"compute/coding-plans/zhipu-coding.json","id":"glm-4.7"} -->
 ```json
 {
   "contextWindow": 200000,
@@ -120,13 +124,13 @@ ZCode 规范表承认普通 GLM-4.7，国际套餐模板未把它列为内置选
   "description": "GLM-4.7 (Coding)，国际 Coding Plan 历史配置，当前可用性以账号为准"
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/coding-plans/zhipu-coding.json -->
+<!-- historical-source-config: compute/coding-plans/zhipu-coding.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-4.7` | 200000 / 131072 | 套餐：未声明 / 未声明 | `modelName`→[glm-pricing](../SOURCES.md#glm-pricing)、`capabilities.1`→[v152-glm-builtin](../SOURCES.md#v152-glm-builtin) | [glm-pricing](../SOURCES.md#glm-pricing)、[zhipu-coding-review-20261226](../SOURCES.md#zhipu-coding-review-20261226)、[zhipu-context-review-20261226](../SOURCES.md#zhipu-context-review-20261226)、[zhipu-plan-review-20261226](../SOURCES.md#zhipu-plan-review-20261226)、[v152-glm-builtin](../SOURCES.md#v152-glm-builtin)、[v152-glm-faq](../SOURCES.md#v152-glm-faq)、[v152-z-anthropic](../SOURCES.md#v152-z-anthropic)、[v152-z-plan-list](../SOURCES.md#v152-z-plan-list)、[v152-glm-official](../SOURCES.md#v152-glm-official)、[zcode-maintenance-v154](../SOURCES.md#zcode-maintenance-v154)、[zai-switch-v154](../SOURCES.md#zai-switch-v154)、[zai-keys-v154](../SOURCES.md#zai-keys-v154) | partial | `63466ef62f412c98a96696c5e8bf777821ddcfc0bea43a78206ea2d1d474ae99` |
+| 旧 `glm-4.7` | 200000 / 131072 | 套餐：未声明 / 未声明 | `modelName`→[glm-pricing](../SOURCES.md#glm-pricing)、`capabilities.1`→[v152-glm-builtin](../SOURCES.md#v152-glm-builtin) | [glm-pricing](../SOURCES.md#glm-pricing)、[zhipu-coding-review-20261226](../SOURCES.md#zhipu-coding-review-20261226)、[zhipu-context-review-20261226](../SOURCES.md#zhipu-context-review-20261226)、[zhipu-plan-review-20261226](../SOURCES.md#zhipu-plan-review-20261226)、[v152-glm-builtin](../SOURCES.md#v152-glm-builtin)、[v152-glm-faq](../SOURCES.md#v152-glm-faq)、[v152-z-anthropic](../SOURCES.md#v152-z-anthropic)、[v152-z-plan-list](../SOURCES.md#v152-z-plan-list)、[v152-glm-official](../SOURCES.md#v152-glm-official)、[zcode-maintenance-v154](../SOURCES.md#zcode-maintenance-v154)、[zai-switch-v154](../SOURCES.md#zai-switch-v154)、[zai-keys-v154](../SOURCES.md#zai-keys-v154) | partial | `63466ef62f412c98a96696c5e8bf777821ddcfc0bea43a78206ea2d1d474ae99` |
 
 ### compute/model-specs/zhipu.json
 

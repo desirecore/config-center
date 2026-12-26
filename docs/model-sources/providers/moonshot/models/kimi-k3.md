@@ -10,6 +10,12 @@
 - [compute/providers/moonshot.json](../access/providers--moonshot.md)
 - [compute/model-specs/moonshot.json](../access/model-specs--moonshot.md)
 
+## 批次 157 复核
+
+**`compute/providers/moonshot.json`** 核对原厂 1048576 窗口、单次输出及人民币标准价。按不同 TTL 单列缓存写入，批量推理价格继续按独立通道。 [km-k3-v157](../SOURCES.md#km-k3-v157)、[km-price-v157](../SOURCES.md#km-price-v157)、[km-cache-v157](../SOURCES.md#km-cache-v157)
+
+**`compute/model-specs/moonshot.json`** 核对原厂 1048576 窗口、单次输出及人民币标准价。按不同 TTL 单列缓存写入，批量推理价格继续按独立通道。 [km-k3-v157](../SOURCES.md#km-k3-v157)、[km-price-v157](../SOURCES.md#km-price-v157)、[km-cache-v157](../SOURCES.md#km-cache-v157)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -48,7 +54,7 @@
   },
   "extra.thinkingOnly": true,
   "extra.samplingParametersDeprecated": true,
-  "extra.pricingNotes": "CNY per 1M tokens: input 20, output 100, cache hit 2. Cache writes: TTL 5min 20, TTL 1h 40; recorded separately from cache-hit billing.",
+  "extra.pricingNotes": "Kimi 中国大陆按量，人民币/百万 token：未命中输入 20，输出 100，缓存读取 2，5 分钟写入 20，1 小时写入 40。重复前缀命中按缓存读取计价。",
   "inputPrice": 20,
   "outputPrice": 100,
   "extra.cacheHitPrice": 2
@@ -60,7 +66,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kimi-k3` | 1048576 / 1048576 | CNY：20 / 100 | `contextWindow`→[kimi-pricing](../SOURCES.md#kimi-pricing)、`extra.reasoning.defaultEffort`→[kimi-k3](../SOURCES.md#kimi-k3)、`extra.reasoning.supportedEfforts`→[kimi-k3](../SOURCES.md#kimi-k3)、`extra.samplingParametersDeprecated`→[kimi-k3](../SOURCES.md#kimi-k3)、`extra.thinkingOnly`→[kimi-k3](../SOURCES.md#kimi-k3)、`maxOutputTokens`→[kimi-k3](../SOURCES.md#kimi-k3)、`modelName`→[kimi-pricing](../SOURCES.md#kimi-pricing)、`inputPrice`→[kimi-pricing](../SOURCES.md#kimi-pricing)、`outputPrice`→[kimi-pricing](../SOURCES.md#kimi-pricing)、`extra.cacheHitPrice`→[kimi-pricing](../SOURCES.md#kimi-pricing)、`extra.pricingNotes`→[kimi-pricing](../SOURCES.md#kimi-pricing) | [kimi-pricing](../SOURCES.md#kimi-pricing)、[kimi-k3](../SOURCES.md#kimi-k3) | partial | `ff0ea59f00b5873742ebb33938a6669b58ebd88b81677772c1be55f577ed315c` |
+| `kimi-k3` | 1048576 / 1048576 | CNY：20 / 100 | `contextWindow`→[km-price-v157](../SOURCES.md#km-price-v157)、`extra.reasoning.defaultEffort`→[kimi-k3](../SOURCES.md#kimi-k3)、`extra.reasoning.supportedEfforts`→[kimi-k3](../SOURCES.md#kimi-k3)、`extra.samplingParametersDeprecated`→[kimi-k3](../SOURCES.md#kimi-k3)、`extra.thinkingOnly`→[kimi-k3](../SOURCES.md#kimi-k3)、`maxOutputTokens`→[km-k3-v157](../SOURCES.md#km-k3-v157)、`modelName`→[kimi-pricing](../SOURCES.md#kimi-pricing)、`inputPrice`→[km-price-v157](../SOURCES.md#km-price-v157)、`outputPrice`→[km-price-v157](../SOURCES.md#km-price-v157)、`extra.cacheHitPrice`→[km-price-v157](../SOURCES.md#km-price-v157)、`extra.pricingNotes`→[km-price-v157](../SOURCES.md#km-price-v157) | [kimi-pricing](../SOURCES.md#kimi-pricing)、[kimi-k3](../SOURCES.md#kimi-k3)、[km-k3-v157](../SOURCES.md#km-k3-v157)、[km-price-v157](../SOURCES.md#km-price-v157)、[km-cache-v157](../SOURCES.md#km-cache-v157) | partial | `5dfe4de0d7c3354e457c41295b865b7e8bf65236bfa76ff72328ce7388afaadd` |
 
 ### compute/model-specs/moonshot.json
 
@@ -109,7 +115,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kimi-k3` | 1048576 / 1048576 | 非计价主数据 | `id`→[kimi-pricing](../SOURCES.md#kimi-pricing)、`spec.contextWindow`→[kimi-pricing](../SOURCES.md#kimi-pricing)、`spec.extra.samplingParametersDeprecated`→[kimi-k3](../SOURCES.md#kimi-k3)、`spec.extra.thinkingOnly`→[kimi-k3](../SOURCES.md#kimi-k3)、`spec.maxOutputTokens`→[kimi-k3](../SOURCES.md#kimi-k3) | [kimi-pricing](../SOURCES.md#kimi-pricing)、[kimi-k3](../SOURCES.md#kimi-k3) | partial | `f947390f30eaeb54eeb5e3c20ca0f89cc2e0b11840cb3d9ab38de088fcae91fb` |
+| `kimi-k3` | 1048576 / 1048576 | 非计价主数据 | `id`→[kimi-pricing](../SOURCES.md#kimi-pricing)、`spec.contextWindow`→[km-price-v157](../SOURCES.md#km-price-v157)、`spec.extra.samplingParametersDeprecated`→[kimi-k3](../SOURCES.md#kimi-k3)、`spec.extra.thinkingOnly`→[kimi-k3](../SOURCES.md#kimi-k3)、`spec.maxOutputTokens`→[km-k3-v157](../SOURCES.md#km-k3-v157) | [kimi-pricing](../SOURCES.md#kimi-pricing)、[kimi-k3](../SOURCES.md#kimi-k3)、[km-k3-v157](../SOURCES.md#km-k3-v157)、[km-price-v157](../SOURCES.md#km-price-v157)、[km-cache-v157](../SOURCES.md#km-cache-v157) | partial | `f947390f30eaeb54eeb5e3c20ca0f89cc2e0b11840cb3d9ab38de088fcae91fb` |
 
 ## 下次更新核查
 

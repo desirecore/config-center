@@ -184,6 +184,16 @@ Large 4 推理档位及流中思考内容块的结构。
 
 [官方入口](https://api.mistral.ai/v1/models/mistral-large-latest) · `unreadable`。无凭据访问返回 HTTP 401。未取得账号模型清单，不用作字段证明。
 
+## 2026-12-26 批次 157 来源复核
+
+### m-chat-api-v157
+
+Chat Completions 的 temperature 缺省取决于具体型号，接口建议区间不证明该型号的默认值。 [官方资料](https://docs.mistral.ai/api/endpoint/chat.md)
+
+### m-small4-v157
+
+Small 4 v26.03 原厂卡，含精确别名、GA、256K 规格简写及标准美元计价。 [官方资料](https://docs.mistral.ai/models/mistral-small-4-0-26-03.md)
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -519,6 +529,26 @@ Large 4 推理档位及流中思考内容块的结构。
       "retrieval": "unreadable",
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://api.mistral.ai/v1/models/mistral-large-latest"
+    },
+    {
+      "id": "m-chat-api-v157",
+      "url": "https://docs.mistral.ai/api/endpoint/chat.md",
+      "resolvedUrl": "https://docs.mistral.ai/api/endpoint/chat.md",
+      "kind": "official-doc",
+      "scope": "Chat Completions 的 temperature 缺省取决于具体型号，接口建议区间不证明该型号的默认值。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "8a135643788bd7e7e4f1564b1e3d312c081c807201b799ad88e9d1e14ead0d36"
+    },
+    {
+      "id": "m-small4-v157",
+      "url": "https://docs.mistral.ai/models/mistral-small-4-0-26-03.md",
+      "resolvedUrl": "https://docs.mistral.ai/models/mistral-small-4-0-26-03.md",
+      "kind": "official-doc",
+      "scope": "Small 4 v26.03 原厂卡，含精确别名、GA、256K 规格简写及标准美元计价。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "495a49da8d29e78671a95085e32a9677611a88738ab4ee21144c18d770874dd0"
     }
   ]
 }

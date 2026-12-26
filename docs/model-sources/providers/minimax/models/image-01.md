@@ -25,6 +25,14 @@
 
 **套餐**　CLI 将该 ID 发送至旧 image_generation 接口。原厂接口限定提示词最多 1500 字符，不套用新 H3 接口。旧套餐提示按接口区分，不能推断具体账号授权。 [cli-img-v152](../SOURCES.md#cli-img-v152) [mm-img-v152](../SOURCES.md#mm-img-v152) [mm-errors-v152](../SOURCES.md#mm-errors-v152) [mm-legacy-v152](../SOURCES.md#mm-legacy-v152) [mm-sub-v152](../SOURCES.md#mm-sub-v152) [mm-public-models-v152](../SOURCES.md#mm-public-models-v152)
 
+## 批次 157 复核
+
+**`compute/providers/minimax.json`** 旧 01 接口保留。Live 的风格限对应 ID，大陆按量 0.025 元/张，订阅额度独立。 [mm-image-v157](../SOURCES.md#mm-image-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-pricing-v157](../SOURCES.md#mm-pricing-v157)
+
+**`compute/coding-plans/minimax-coding.json`** 旧 01 接口保留。Live 的风格限对应 ID，大陆按量 0.025 元/张，订阅额度独立。 [mm-image-v157](../SOURCES.md#mm-image-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-oldplan-v157](../SOURCES.md#mm-oldplan-v157)
+
+**`compute/model-specs/minimax.json`** 旧 01 接口保留。Live 的风格限对应 ID，大陆按量 0.025 元/张，订阅额度独立。 [mm-image-v157](../SOURCES.md#mm-image-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -75,7 +83,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `image-01` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[minimax-availability-20261226](../SOURCES.md#minimax-availability-20261226)、`extra.pricePerImage`→[minimax-billing-20261226](../SOURCES.md#minimax-billing-20261226) | [minimax-availability-20261226](../SOURCES.md#minimax-availability-20261226)、[minimax-billing-20261226](../SOURCES.md#minimax-billing-20261226)、[minimax-models](../SOURCES.md#minimax-models) | partial | `06b51ce557de6fc165769d2921568e0e8b6b564592f1c15d225b3af6ff904f59` |
+| `image-01` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[minimax-availability-20261226](../SOURCES.md#minimax-availability-20261226)、`extra.pricePerImage`→[mm-pricing-v157](../SOURCES.md#mm-pricing-v157)、`extra.maxPromptLength`→[mm-image-v157](../SOURCES.md#mm-image-v157) | [minimax-availability-20261226](../SOURCES.md#minimax-availability-20261226)、[minimax-billing-20261226](../SOURCES.md#minimax-billing-20261226)、[minimax-models](../SOURCES.md#minimax-models)、[mm-image-v157](../SOURCES.md#mm-image-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-pricing-v157](../SOURCES.md#mm-pricing-v157) | partial | `06b51ce557de6fc165769d2921568e0e8b6b564592f1c15d225b3af6ff904f59` |
 
 ### compute/coding-plans/minimax-coding.json
 
@@ -106,7 +114,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `image-01` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[mm-img-v152](../SOURCES.md#mm-img-v152)、`extra.maxPromptLength`→[mm-img-v152](../SOURCES.md#mm-img-v152) | [minimax-models](../SOURCES.md#minimax-models)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151)、[mm-faq-v151](../SOURCES.md#mm-faq-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151)、[cli-img-v152](../SOURCES.md#cli-img-v152)、[mm-img-v152](../SOURCES.md#mm-img-v152)、[mm-errors-v152](../SOURCES.md#mm-errors-v152)、[mm-legacy-v152](../SOURCES.md#mm-legacy-v152)、[mm-sub-v152](../SOURCES.md#mm-sub-v152)、[mm-public-models-v152](../SOURCES.md#mm-public-models-v152) | partial | `6c8364b0d33051cacc7f415441a6d6e8b05f9a98273f3d1af9c072e4dee897df` |
+| `image-01` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[mm-img-v152](../SOURCES.md#mm-img-v152)、`extra.maxPromptLength`→[mm-image-v157](../SOURCES.md#mm-image-v157) | [minimax-models](../SOURCES.md#minimax-models)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151)、[mm-faq-v151](../SOURCES.md#mm-faq-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151)、[cli-img-v152](../SOURCES.md#cli-img-v152)、[mm-img-v152](../SOURCES.md#mm-img-v152)、[mm-errors-v152](../SOURCES.md#mm-errors-v152)、[mm-legacy-v152](../SOURCES.md#mm-legacy-v152)、[mm-sub-v152](../SOURCES.md#mm-sub-v152)、[mm-public-models-v152](../SOURCES.md#mm-public-models-v152)、[mm-image-v157](../SOURCES.md#mm-image-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-oldplan-v157](../SOURCES.md#mm-oldplan-v157) | partial | `6c8364b0d33051cacc7f415441a6d6e8b05f9a98273f3d1af9c072e4dee897df` |
 
 ### compute/model-specs/minimax.json
 
@@ -136,7 +144,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `image-01` | 未声明 / 未声明 | 非计价主数据 | `id`→[mm-t2i-v151](../SOURCES.md#mm-t2i-v151)、`spec.description`→[mm-t2i-v151](../SOURCES.md#mm-t2i-v151) | [minimax-models](../SOURCES.md#minimax-models)、[mm-t2i-v151](../SOURCES.md#mm-t2i-v151)、[mm-i2i-v151](../SOURCES.md#mm-i2i-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151) | partial | `32637eba0bcb646137278e6183f5ffa062184a3bc5ebb247403574c52ede6aed` |
+| `image-01` | 未声明 / 未声明 | 非计价主数据 | `id`→[mm-t2i-v151](../SOURCES.md#mm-t2i-v151)、`spec.description`→[mm-t2i-v151](../SOURCES.md#mm-t2i-v151) | [minimax-models](../SOURCES.md#minimax-models)、[mm-t2i-v151](../SOURCES.md#mm-t2i-v151)、[mm-i2i-v151](../SOURCES.md#mm-i2i-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151)、[mm-image-v157](../SOURCES.md#mm-image-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157) | partial | `32637eba0bcb646137278e6183f5ffa062184a3bc5ebb247403574c52ede6aed` |
 
 ## 下次更新核查
 

@@ -13,6 +13,10 @@
 
 OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。 平台列出 high 和 none。原厂已拒绝 none，保守地仅启用 high。
 
+## 批次 157 复核
+
+**`compute/providers/openrouter.json`** 对照精确目录和 1 个公开端点。目录未标到期。 平台目录也公布 none；共享规格仍要求思考，预设暂只提供已兼容的 high。 [or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-mistralai-mistral-large-4-0](../SOURCES.md#or-v157-mistralai-mistral-large-4-0)
+
 ## 字段级来源记录
 
 ### compute/providers/openrouter.json
@@ -59,7 +63,7 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mistralai/mistral-large-4-0` | 1048576 / 262144 | USD：0.7 / 2.1 | `modelName`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`contextWindow`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`maxOutputTokens`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`capabilities`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`inputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`outputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.cachedInputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226) | [openrouter-20261028](../SOURCES.md#openrouter-20261028)、[or-models-20261226](../SOURCES.md#or-models-20261226) | partial | `b1b5300f56409e3b95e7a426bb5d2a35b0b7e872b3a96e3de9edfa78aa97b792` |
+| `mistralai/mistral-large-4-0` | 1048576 / 262144 | USD：0.7 / 2.1 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-mistralai-mistral-large-4-0](../SOURCES.md#or-v157-mistralai-mistral-large-4-0)、`maxOutputTokens`→[or-v157-mistralai-mistral-large-4-0](../SOURCES.md#or-v157-mistralai-mistral-large-4-0)、`capabilities`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.reasoning.defaultEffort`→[or-catalog-v157](../SOURCES.md#or-catalog-v157) | [openrouter-20261028](../SOURCES.md#openrouter-20261028)、[or-models-20261226](../SOURCES.md#or-models-20261226)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-mistralai-mistral-large-4-0](../SOURCES.md#or-v157-mistralai-mistral-large-4-0) | partial | `b1b5300f56409e3b95e7a426bb5d2a35b0b7e872b3a96e3de9edfa78aa97b792` |
 
 ## 待核实项
 

@@ -13,6 +13,10 @@
 
 OpenRouter 2026-12-26 挂牌价，美元/百万 token。OpenRouter 仍列出 Vertex 端点，Google API 的转发安排另计。本次只复核标识和费用，既有窗口与能力按各自证据保留。
 
+## 批次 157 复核
+
+**`compute/providers/openrouter.json`** 对照精确目录和 2 个公开端点。目录未标到期。 已对照现有窗口、输出和已登记计价字段。 [or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-google-gemini-4-argon](../SOURCES.md#or-v157-google-gemini-4-argon)
+
 ## 字段级来源记录
 
 ### compute/providers/openrouter.json
@@ -54,7 +58,7 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。OpenRouter 仍列出 Ver
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `google/gemini-4-argon` | 1048576 / 943718 | USD：4 / 20 | `modelName`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`contextWindow`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`maxOutputTokens`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`capabilities`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`inputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`outputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.cachedInputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226) | [openrouter-20261028](../SOURCES.md#openrouter-20261028)、[or-models-20261226](../SOURCES.md#or-models-20261226)、[or-google-gemini-4-argon-20261226](../SOURCES.md#or-google-gemini-4-argon-20261226) | partial | `e0e822ce81ec3c20c52f5575677defe91d5971f6cce765817d7834704fca9b26` |
+| `google/gemini-4-argon` | 1048576 / 943718 | USD：4 / 20 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-google-gemini-4-argon](../SOURCES.md#or-v157-google-gemini-4-argon)、`maxOutputTokens`→[or-v157-google-gemini-4-argon](../SOURCES.md#or-v157-google-gemini-4-argon)、`capabilities`→[openrouter-20261028](../SOURCES.md#openrouter-20261028)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157) | [openrouter-20261028](../SOURCES.md#openrouter-20261028)、[or-models-20261226](../SOURCES.md#or-models-20261226)、[or-google-gemini-4-argon-20261226](../SOURCES.md#or-google-gemini-4-argon-20261226)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-google-gemini-4-argon](../SOURCES.md#or-v157-google-gemini-4-argon) | partial | `e0e822ce81ec3c20c52f5575677defe91d5971f6cce765817d7834704fca9b26` |
 
 ## 待核实项
 

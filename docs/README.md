@@ -16,6 +16,7 @@
 - [2026-12-14 媒体生成 Profile 来源复核](source-rechecks/2026-12-14-media-profiles/README.md)
 
 - [2026-12-26 批次 150 迁移、计价与到期检查](source-rechecks/2026-12-26/v150.md)
+- [2026-12-26 批次 157 复核 554 条接入与规格](source-rechecks/2026-12-26/v157/README.md)
 - [2026-12-26 批次 156 移除旧套餐预设和云端共享规格](source-rechecks/2026-12-26/v156.md)
 - [2026-12-26 批次 155 旧入口、近期停服与剩余 13 条复核](source-rechecks/2026-12-26/v155/README.md)
 - [2026-12-26 批次 154 火山引擎精简、升级影响与 64 条参数复核](source-rechecks/2026-12-26/v154/README.md)

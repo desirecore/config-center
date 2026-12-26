@@ -13,6 +13,10 @@
 
 **共享规格**　发布者权重卡说明训练长度 100 万，推理最长 400 万。原 API 已移出预设，不将权重能力视作托管合同，保留原来的本地预算。 [mm-text01-v151](../SOURCES.md#mm-text01-v151) [mm-list-v151](../SOURCES.md#mm-list-v151)
 
+## 批次 157 复核
+
+**`compute/model-specs/minimax.json`** 模型卡确认训练上下文为 1M，公开权重推理最高 4M。历史预算、托管合同与离线权重各自独立，当前目录未列不足以证明停服日期。 [mm-text01-weights-v157](../SOURCES.md#mm-text01-weights-v157)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -49,7 +53,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-Text-01` | 1000000 / 131072 | 非计价主数据 | `spec.description`→[mm-text01-v151](../SOURCES.md#mm-text01-v151) | [minimax-models](../SOURCES.md#minimax-models)、[mm-text01-v151](../SOURCES.md#mm-text01-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151) | partial | `6bfd0c7fb0861cdc3435cf065e28934d1c1bb26f063ecc4bd5d50972f680a4b5` |
+| `MiniMax-Text-01` | 1000000 / 131072 | 非计价主数据 | `spec.description`→[mm-text01-v151](../SOURCES.md#mm-text01-v151) | [minimax-models](../SOURCES.md#minimax-models)、[mm-text01-v151](../SOURCES.md#mm-text01-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151)、[mm-text01-weights-v157](../SOURCES.md#mm-text01-weights-v157) | partial | `6bfd0c7fb0861cdc3435cf065e28934d1c1bb26f063ecc4bd5d50972f680a4b5` |
 
 ## 下次更新核查
 

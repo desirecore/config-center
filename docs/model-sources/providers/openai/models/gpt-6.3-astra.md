@@ -117,7 +117,7 @@ Codex 使用官方默认 272000 窗口。独立输入和输出限额待核，128
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6.3-astra` | 1050000 / 128000 | USD：8 / 40 | `modelName`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`contextWindow`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`maxOutputTokens`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`capabilities`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`extra.apiFormatOverride`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`extra.reasoning.supportedEfforts`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`inputPrice`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`outputPrice`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`extra.cachedInputPrice`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212) | [openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、[openai-astra63-migration-20261212](../SOURCES.md#openai-astra63-migration-20261212) | partial | `20aadfbe6645a07dff2bcf6746da05b4d19ad5170bc5523d45ec9b2f5bb0cde5` |
+| `gpt-6.3-astra` | 1050000 / 128000 | USD：8 / 40 | `modelName`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`contextWindow`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`maxOutputTokens`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`capabilities`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`extra.apiFormatOverride`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`extra.reasoning.supportedEfforts`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`inputPrice`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`outputPrice`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、`extra.cachedInputPrice`→[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212) | [openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、[openai-astra63-migration-20261212](../SOURCES.md#openai-astra63-migration-20261212)、[o-price-v157](../SOURCES.md#o-price-v157) | partial | `20aadfbe6645a07dff2bcf6746da05b4d19ad5170bc5523d45ec9b2f5bb0cde5` |
 
 ### compute/providers/openai-codex.json
 
@@ -162,7 +162,13 @@ Codex 使用官方默认 272000 窗口。独立输入和输出限额待核，128
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6.3-astra` | 272000 / 128000 | USD：未声明 / 未声明 | `modelName`→[openai-codex63-20261212](../SOURCES.md#openai-codex63-20261212)、`contextWindow`→[openai-codex63-20261212](../SOURCES.md#openai-codex63-20261212) | [openai-codex63-20261212](../SOURCES.md#openai-codex63-20261212)、[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212) | partial | `559baa3f0ee98f6e0d771089f72b3fa171451d89389277e740aa6c86d11ff806` |
+| `gpt-6.3-astra` | 272000 / 128000 | USD：未声明 / 未声明 | `modelName`→[openai-codex63-20261212](../SOURCES.md#openai-codex63-20261212)、`contextWindow`→[openai-codex63-20261212](../SOURCES.md#openai-codex63-20261212)、`extra.reasoning.supportedEfforts`→[o-git-v151](../SOURCES.md#o-git-v151) | [openai-codex63-20261212](../SOURCES.md#openai-codex63-20261212)、[openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)、[o-git-v151](../SOURCES.md#o-git-v151) | partial | `559baa3f0ee98f6e0d771089f72b3fa171451d89389277e740aa6c86d11ff806` |
+
+## 2026-12-26 批次 157 复核
+
+- `compute/providers/openai.json`。原厂同名 Standard 文本短档按百万 token 核对，长上下文、持久缓存、批处理和加速档单独计量。官方页列出固定推理档 low、medium、high、xhigh、max，持久推理另走独立合同。 [o-price-v157](../SOURCES.md#o-price-v157) · [openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)
+- `compute/providers/openai-codex.json`。固定提交 Codex 表列默认窗口 272000、可选大窗口 872000、默认档 low。当前只登记客户端可表达的档位。表未列固定输出，现有输出为兼容预算。 [o-git-v151](../SOURCES.md#o-git-v151) · [openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)
+- `compute/model-specs/openai.json`。官方型号页可比对输入或窗口 1050000、输出 128000。对话、批量及付费平台合同按来源页所列字段边界处理。 [openai-astra63-20261212](../SOURCES.md#openai-astra63-20261212)
 
 <!-- source-metadata:start -->
 ```json

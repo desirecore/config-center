@@ -55,7 +55,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `command-r7b-12-2024` | 128000 / 4000 | USD：0.0375 / 0.15 | `modelName`→[c-models-v151](../SOURCES.md#c-models-v151)、`contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-compat-v151](../SOURCES.md#c-compat-v151)、[c-r7b-v151](../SOURCES.md#c-r7b-v151)、[c-rate-v151](../SOURCES.md#c-rate-v151)、[c-pricing-v151](../SOURCES.md#c-pricing-v151)、[c-r7b-cost-v151](../SOURCES.md#c-r7b-cost-v151) | partial | `47004e3a7465dc6eb9a04a208d1723d0762c65f55394616e13d3452a2c439520` |
+| `command-r7b-12-2024` | 128000 / 4000 | USD：0.0375 / 0.15 | `modelName`→[c-models-v151](../SOURCES.md#c-models-v151)、`contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-compat-v151](../SOURCES.md#c-compat-v151)、[c-r7b-v151](../SOURCES.md#c-r7b-v151)、[c-rate-v151](../SOURCES.md#c-rate-v151)、[c-pricing-v151](../SOURCES.md#c-pricing-v151)、[c-r7b-cost-v151](../SOURCES.md#c-r7b-cost-v151)、[c-model-index-v157](../SOURCES.md#c-model-index-v157) | partial | `47004e3a7465dc6eb9a04a208d1723d0762c65f55394616e13d3452a2c439520` |
 
 ### compute/model-specs/cohere.json
 
@@ -87,7 +87,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `command-r7b-12-2024` | 128000 / 4000 | 非计价主数据 | `id`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-r7b-v151](../SOURCES.md#c-r7b-v151) | partial | `d099504d0bbed341d961b706e024f785b3a25f0a030ed0f47797e5768d155d1b` |
+| `command-r7b-12-2024` | 128000 / 4000 | 非计价主数据 | `id`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-r7b-v151](../SOURCES.md#c-r7b-v151)、[c-model-index-v157](../SOURCES.md#c-model-index-v157) | partial | `d099504d0bbed341d961b706e024f785b3a25f0a030ed0f47797e5768d155d1b` |
 
 ## 下次更新核查
 

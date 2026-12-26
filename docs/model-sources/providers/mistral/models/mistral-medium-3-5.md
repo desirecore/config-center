@@ -37,7 +37,6 @@ Medium 3.5 在原厂 API 同时提供 `mistral-medium-3-5`、`mistral-medium-lat
     "vision",
     "tool_use"
   ],
-  "defaultTemperature": 1,
   "inputPrice": 1.5,
   "outputPrice": 7.5,
   "description": "Mistral Medium 3.5，官方 API ID mistral-medium-3-5，256K 上下文。Mistral API 将于 2027-04-30 退役"
@@ -49,7 +48,7 @@ Medium 3.5 在原厂 API 同时提供 `mistral-medium-3-5`、`mistral-medium-lat
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mistral-medium-3-5` | 262144 / 未声明 | USD：1.5 / 7.5 | `inputPrice`→[mistral-medium](../SOURCES.md#mistral-medium)、`modelName`→[mistral-medium-v150](../SOURCES.md#mistral-medium-v150)、`outputPrice`→[mistral-medium](../SOURCES.md#mistral-medium) | [mistral-medium](../SOURCES.md#mistral-medium)、[mistral-medium-v150](../SOURCES.md#mistral-medium-v150) | partial | `aa9912c33076dea062858e65c0ce9e6cd9ea9d296b8fcccf8a3e84e72bfb2d0f` |
+| `mistral-medium-3-5` | 262144 / 未声明 | USD：1.5 / 7.5 | `inputPrice`→[mistral-medium](../SOURCES.md#mistral-medium)、`modelName`→[mistral-medium-v150](../SOURCES.md#mistral-medium-v150)、`outputPrice`→[mistral-medium](../SOURCES.md#mistral-medium) | [mistral-medium](../SOURCES.md#mistral-medium)、[mistral-medium-v150](../SOURCES.md#mistral-medium-v150)、[m-med-v151](../SOURCES.md#m-med-v151)、[m-chat-api-v157](../SOURCES.md#m-chat-api-v157) | partial | `d76a38877b1fb60cfa4ddc2b6c0d3fdce30c2014a3d1ea9831affffd5455de41` |
 
 ## 下次更新核查
 
@@ -58,6 +57,10 @@ Medium 3.5 在原厂 API 同时提供 `mistral-medium-3-5`、`mistral-medium-lat
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 157 复核
+
+- `compute/providers/mistral.json`。同一 Medium 3.5 卡覆盖 26.04 版本及原厂浮动别名，预计 2027-04-30 退役。移除固定采样值以遵循原厂动态默认。 [m-med-v151](../SOURCES.md#m-med-v151) · [m-chat-api-v157](../SOURCES.md#m-chat-api-v157) · [mistral-medium](../SOURCES.md#mistral-medium)
 
 <!-- source-metadata:start -->
 ```json

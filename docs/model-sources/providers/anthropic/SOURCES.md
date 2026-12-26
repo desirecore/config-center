@@ -231,6 +231,16 @@ Fable 5.2 的 1M/128K 仍是官网简写，沿本仓十进制记录为 1000000/1
 
 [官方文档](https://platform.claude.com/docs/en/models/overview.md) · `fetched`。现行模型总览声明各当前模型均能接收和生成文本，版本表列出 Opus、Sonnet 的完整请求名。不能把当前版本上限下放到家族键。
 
+## 2026-12-26 批次 157 来源复核
+
+### a-price-v157
+
+Claude API 价格表，标准部署的模型基本费率、5 分钟和 1 小时缓存写入、缓存读与 Web Search 调用。 [官方资料](https://platform.claude.com/docs/en/about-claude/pricing.md)
+
+### a-adaptive-v157
+
+Adaptive Thinking 功能页，逐型号列出自适应思考与 Claude API 支持范围。 [官方资料](https://platform.claude.com/docs/en/build-with-claude/adaptive-thinking.md)
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -656,6 +666,26 @@ Fable 5.2 的 1M/128K 仍是官网简写，沿本仓十进制记录为 1000000/1
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "1eb4d520c2aee253ca3a435bf01e12d55302697659980238385c2e110e6e439b"
+    },
+    {
+      "id": "a-price-v157",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing.md",
+      "resolvedUrl": "https://platform.claude.com/docs/en/about-claude/pricing.md",
+      "kind": "official-doc",
+      "scope": "Claude API 价格表，标准部署的模型基本费率、5 分钟和 1 小时缓存写入、缓存读与 Web Search 调用。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "04f664dbf11c8bcafb8317f951666f3b4d736c542b754cb82b47c92933d7d5c2"
+    },
+    {
+      "id": "a-adaptive-v157",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/adaptive-thinking.md",
+      "resolvedUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/adaptive.md",
+      "kind": "official-doc",
+      "scope": "Adaptive Thinking 功能页，逐型号列出自适应思考与 Claude API 支持范围。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "225360d6103ca274068ca9347f502f4f5bc7974ada46e73d1c5fd57be58d78a9"
     }
   ]
 }

@@ -55,7 +55,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `command-a-plus-05-2026` | 128000 / 64000 | USD：未声明 / 未声明 | `extra.reasoning.supportedEfforts`→[cohere-compat](../SOURCES.md#cohere-compat), `modelName`→[cohere-models](../SOURCES.md#cohere-models) | [cohere-compat](../SOURCES.md#cohere-compat), [cohere-models](../SOURCES.md#cohere-models) | partial | `6228712281ee27601c0b0f7c60cdd85e4d882e8041288c27a06105e27b580641` |
+| `command-a-plus-05-2026` | 128000 / 64000 | USD：未声明 / 未声明 | `extra.reasoning.supportedEfforts`→[cohere-compat](../SOURCES.md#cohere-compat)、`modelName`→[cohere-models](../SOURCES.md#cohere-models)、`contextWindow`→[c-model-index-v157](../SOURCES.md#c-model-index-v157)、`maxOutputTokens`→[c-model-index-v157](../SOURCES.md#c-model-index-v157) | [cohere-compat](../SOURCES.md#cohere-compat)、[cohere-models](../SOURCES.md#cohere-models)、[c-model-index-v157](../SOURCES.md#c-model-index-v157) | partial | `6228712281ee27601c0b0f7c60cdd85e4d882e8041288c27a06105e27b580641` |
 
 ### compute/model-specs/cohere.json
 
@@ -88,7 +88,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `command-a-plus-05-2026` | 128000 / 64000 | 非计价主数据 | `id`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.supportsReasoning`→[c-plus-v151](../SOURCES.md#c-plus-v151) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-plus-v151](../SOURCES.md#c-plus-v151) | partial | `67d42211584e059cf7d73cd6a2b69d58c6b9a02977beb44e2ee1e3dff8832974` |
+| `command-a-plus-05-2026` | 128000 / 64000 | 非计价主数据 | `id`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.supportsReasoning`→[c-plus-v151](../SOURCES.md#c-plus-v151) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-plus-v151](../SOURCES.md#c-plus-v151)、[c-model-index-v157](../SOURCES.md#c-model-index-v157) | partial | `67d42211584e059cf7d73cd6a2b69d58c6b9a02977beb44e2ee1e3dff8832974` |
 
 ## 下次更新核查
 
@@ -97,6 +97,11 @@
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 157 复核
+
+- `compute/providers/cohere.json`。官方同名 Live 模型表给出 128000 窗口、64000 输出。兼容层采样默认和第三方部署价格不直接采用。 [c-model-index-v157](../SOURCES.md#c-model-index-v157) · [cohere-compat](../SOURCES.md#cohere-compat)
+- `compute/model-specs/cohere.json`。官方同名 Live 模型表给出 128000 窗口、64000 输出。兼容层采样默认和第三方部署价格不直接采用。 [c-model-index-v157](../SOURCES.md#c-model-index-v157) · [cohere-models](../SOURCES.md#cohere-models)
 
 <!-- source-metadata:start -->
 ```json

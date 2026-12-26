@@ -83,7 +83,7 @@ test('Preview 精确规格阻止旧客户端剥离后继承正式版合同', () 
   assert.equal(catalog.accesses.some(a => a.models.some(m => m.modelRef === preview.modelRef)), false)
 })
 
-test('Gemini 原生单次输出、平台长输出及默认思考档位不串用', () => {
+test('Gemini 原生单次输出、OpenRouter 跨端点预算及思考档位独立', () => {
   const carbon = providerModel('google', 'gemini-4-carbon')
   const hydrogen = providerModel('google', 'gemini-4-hydrogen')
   assert.deepEqual([carbon.maxOutputTokens, hydrogen.maxOutputTokens], [32768, 65536])
@@ -92,9 +92,15 @@ test('Gemini 原生单次输出、平台长输出及默认思考档位不串用'
   assert.equal(hydrogen.extra.reasoning.supportedEfforts.includes('xhigh'), false)
   assert.equal(hydrogen.extra.reasoning.defaultEffort, 'high')
   assert.match(carbon.extra.pricingNotes, /2026-12-01/)
-  for (const id of ['gemini-4-carbon', 'gemini-4-hydrogen']) {
-    assert.equal(providerModel('openrouter', `google/${id}`).maxOutputTokens, 943718)
-    assert.equal(effective('compute/providers/openrouter.json', `google/${id}`).facts.maxOutputTokens, 943718)
+  // Long-output routes advertise 943718, but the shared budget follows the lowest public endpoint.
+  for (const [id, budget] of [['gemini-4-carbon', 32768], ['gemini-4-hydrogen', 65536]]) {
+    assert.equal(providerModel('openrouter', `google/${id}`).maxOutputTokens, budget)
+    const result = effective('compute/providers/openrouter.json', `google/${id}`)
+    assert.equal(result.facts.maxOutputTokens, budget)
+    const entry = catalog.accesses.find(provider => provider.id === 'provider-openrouter-001')
+      .models.find(model => model.apiModelId === `google/${id}`)
+    assert.equal(entry.overrides.maxOutputTokens.verification, 'local-policy-not-vendor-limit-proof')
+    assert.equal(entry.overrides.maxOutputTokens.evidence, `https://openrouter.ai/api/v1/models/google/${id}/endpoints`)
   }
   const hosted = providerModel('openrouter', 'google/gemini-4-hydrogen')
   assert.equal(hosted.extra.reasoning.defaultEffort, 'medium')

@@ -44,7 +44,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `embed-v4.0` | 128000 / 0 | USD：0.12 / 0 | `modelName`→[cohere-models](../SOURCES.md#cohere-models)；`extra.defaultDimension`→[cohere-models](../SOURCES.md#cohere-models) | [cohere-models](../SOURCES.md#cohere-models) | partial | `1b14287bc87b2f32efa8a5a8eafc13c972fa2e4fd7bc3fa4c00262dfe33ecf0d` |
+| `embed-v4.0` | 128000 / 0 | USD：0.12 / 0 | `modelName`→[cohere-models](../SOURCES.md#cohere-models)、`extra.defaultDimension`→[cohere-models](../SOURCES.md#cohere-models)、`contextWindow`→[c-embedding-v157](../SOURCES.md#c-embedding-v157) | [cohere-models](../SOURCES.md#cohere-models)、[c-embedding-v157](../SOURCES.md#c-embedding-v157) | partial | `1b14287bc87b2f32efa8a5a8eafc13c972fa2e4fd7bc3fa4c00262dfe33ecf0d` |
 
 ### compute/model-specs/cohere.json
 
@@ -78,7 +78,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `embed-v4.0` | 128000 / 未声明 | 非计价主数据 | `id`→[cohere-models](../SOURCES.md#cohere-models)；`spec.extra.dimensions`→[cohere-models](../SOURCES.md#cohere-models)；`spec.extra.defaultDimension`→[cohere-models](../SOURCES.md#cohere-models) | [cohere-models](../SOURCES.md#cohere-models) | partial | `46794dc51487aa6af50a9bc92e9aae5e38dc9de06e8104669a28a225e6e8a0cd` |
+| `embed-v4.0` | 128000 / 未声明 | 非计价主数据 | `id`→[cohere-models](../SOURCES.md#cohere-models)、`spec.extra.dimensions`→[cohere-models](../SOURCES.md#cohere-models)、`spec.extra.defaultDimension`→[cohere-models](../SOURCES.md#cohere-models)、`spec.contextWindow`→[c-embedding-v157](../SOURCES.md#c-embedding-v157) | [cohere-models](../SOURCES.md#cohere-models)、[c-embedding-v157](../SOURCES.md#c-embedding-v157) | partial | `46794dc51487aa6af50a9bc92e9aae5e38dc9de06e8104669a28a225e6e8a0cd` |
 
 ## 本轮补充核验
 
@@ -95,6 +95,11 @@
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 157 复核
+
+- `compute/providers/cohere.json`。Cohere 官方 Embed 表给出型号与 128k 输入，原生端点的维度参数和兼容层是否可透传分别核查。 [c-embedding-v157](../SOURCES.md#c-embedding-v157) · [cohere-models](../SOURCES.md#cohere-models)
+- `compute/model-specs/cohere.json`。Cohere 官方 Embed 表给出型号与 128k 输入，原生端点的维度参数和兼容层是否可透传分别核查。 [c-embedding-v157](../SOURCES.md#c-embedding-v157) · [cohere-models](../SOURCES.md#cohere-models)
 
 <!-- source-metadata:start -->
 ```json

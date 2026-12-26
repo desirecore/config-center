@@ -689,6 +689,16 @@ Work/Codex 独立记录：Sol 默认上下文 500000，Astra 默认 272000；官
 
 [官方源码](https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/app-server/tests/suite/v2/luna_reserve.rs#L29-L48) · `fetched`。模拟不同登录方式的账号额度读取，认证方式和客户端声明共同决定是否请求 Reserve 支持。该测试不证明任一真实账号可用。
 
+## 2026-12-26 批次 157 来源复核
+
+### o-price-v157
+
+OpenAI API 美元价目，区分原厂 Standard、长上下文及 Responses 内置搜索。 [官方资料](https://developers.openai.com/api/docs/pricing.md)
+
+### o-embed-limit-v157
+
+Embeddings 每条输入 8192 token，累计每次请求 300000。旧接入 contextWindow 在本库用作单条预算。 [官方资料](https://developers.openai.com/api/reference/resources/embeddings/methods/create.md)
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -2066,6 +2076,26 @@ Work/Codex 独立记录：Sol 默认上下文 500000，Astra 默认 272000；官
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "efca126d4ba74ae0e61b680139751d924a0fea261063c42f7ca6cde5cdcb312d"
+    },
+    {
+      "id": "o-price-v157",
+      "url": "https://developers.openai.com/api/docs/pricing.md",
+      "resolvedUrl": "https://developers.openai.com/api/docs/pricing.md",
+      "kind": "official-doc",
+      "scope": "OpenAI API 美元价目，区分原厂 Standard、长上下文及 Responses 内置搜索。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "6afeb283f6b6c552a91a5157be8b1c81dc9090d0f189e1f7ad8988fbf4917030"
+    },
+    {
+      "id": "o-embed-limit-v157",
+      "url": "https://developers.openai.com/api/reference/resources/embeddings/methods/create.md",
+      "resolvedUrl": "https://developers.openai.com/api/reference/resources/embeddings/methods/create.md",
+      "kind": "official-doc",
+      "scope": "Embeddings 每条输入 8192 token，累计每次请求 300000。旧接入 contextWindow 在本库用作单条预算。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "b3b6a99014340a1a35b9956a8ce82db269571199cef5f2515d812a681afaeda4"
     }
   ]
 }

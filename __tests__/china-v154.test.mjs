@@ -3,7 +3,6 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
 import { parseSourcePage } from '../scripts/validate-sources.mjs'
-import { resolveEffectiveModel } from '../scripts/catalog-v2/effective-model.mjs'
 
 const read = path => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8')
 const data = file => JSON.parse(read(`compute/${file}.json`))
@@ -37,24 +36,21 @@ test('已撤下接入的旧短名和免费路由只保留精确匹配，不提�
   }
 })
 
-test('ZCode 的思考开关仅确认推理适配，Turbo 输出预算限制在国际套餐', () => {
+test('国际套餐撤下旧型号，保留 ZCode 推理与本地规划历史', () => {
   const plan = 'coding-plans/zhipu-coding'
-  const provider = catalog.accesses.find(a => a.id === data(plan).id)
-  for (const id of ['glm-4.7', 'glm-5-turbo']) {
-    const proofs = record('zhipu', id, plan).fieldSources.filter(f => f.field !== 'modelName')
-    assert.deepEqual(proofs.map(f => [f.field, f.source]), [['capabilities.1', 'v152-glm-builtin']])
-    assert.equal(row(plan, id).capabilities[1], 'reasoning')
+  const provider = data(plan)
+  for (const id of ['glm-4.7', 'glm-5-turbo', 'glm-5.2']) {
+    assert.ok(provider.tombstones.includes(id), id)
+    assert.equal(row(plan, id), undefined)
+    assert.ok(row('providers/zhipu', id), id)
   }
-  const entry = provider.models.find(m => m.apiModelId === 'glm-5-turbo')
-  assert.equal(entry.overrides.maxOutputTokens.verification, 'local-policy-not-vendor-limit-proof')
-  assert.match(entry.overrides.maxOutputTokens.evidence, /zcode-builtin\.json#L1485-L1502$/)
-  const actual = resolveEffectiveModel(spec(entry.modelRef), entry, {
-    connection: provider.connection, now: '2026-12-26T00:00:00Z', publicationState: 'published',
-    requiredClientVersion: '0.0.0', clientVersion: '10.0.229',
-  })
-  assert.equal(actual.facts.maxOutputTokens, 64000)
-  assert.equal(row(plan, 'glm-5-turbo').maxOutputTokens, 64000)
-  assert.equal(row('providers/zhipu', 'glm-5-turbo').maxOutputTokens, 131072)
+  assert.ok(provider.tombstones.includes('glm-5.2[1m]'))
+  for (const id of ['glm-4.7', 'glm-5-turbo']) {
+    const archived = archivedModel('zhipu', id, plan)
+    const proofs = archived.record.fieldSources.filter(f => f.field !== 'modelName')
+    assert.deepEqual(proofs.map(f => [f.field, f.source]), [['capabilities.1', 'v152-glm-builtin']])
+    if (id === 'glm-5-turbo') assert.equal(archived.fields.maxOutputTokens, 64000)
+  }
   assert.equal(spec('zhipu:glm-5-turbo').facts.maxOutputTokens, 128000)
   const file = 'coding-plans/dashscope-token-plan'
   assert.equal(record('alibaba', 'glm-4.7', file), undefined)

@@ -63,7 +63,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5.4-nano` | 400000 / 128000 | USD：0.2 / 1.25 | `modelName`→[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150)、`contextWindow`→[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150)、`maxOutputTokens`→[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150)、`inputPrice`→[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150)、`outputPrice`→[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150)、`extra.reasoning.supportedEfforts`→[gpt-5-4-nano-api](../SOURCES.md#gpt-5-4-nano-api)、`extra.cachedInputPrice`→[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150) | [gpt-5-4-nano-api](../SOURCES.md#gpt-5-4-nano-api)、[openai-gpt-5-4-nano-tools](../SOURCES.md#openai-gpt-5-4-nano-tools)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150) | partial | `58b41b47c089450ef5be5cb8ac841f65d626812ac11fb5ebd0785dbebabf8016` |
+| `gpt-5.4-nano` | 400000 / 128000 | USD：0.2 / 1.25 | `modelName`→[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150)、`contextWindow`→[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150)、`maxOutputTokens`→[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150)、`inputPrice`→[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150)、`outputPrice`→[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150)、`extra.reasoning.supportedEfforts`→[gpt-5-4-nano-api](../SOURCES.md#gpt-5-4-nano-api)、`extra.cachedInputPrice`→[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150)、`extra.serverSideWebSearch.searchRequestPriceUsd`→[o-price-v157](../SOURCES.md#o-price-v157) | [gpt-5-4-nano-api](../SOURCES.md#gpt-5-4-nano-api)、[openai-gpt-5-4-nano-tools](../SOURCES.md#openai-gpt-5-4-nano-tools)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150)、[o-price-v157](../SOURCES.md#o-price-v157) | partial | `58b41b47c089450ef5be5cb8ac841f65d626812ac11fb5ebd0785dbebabf8016` |
 
 - 2026-10-05 工具调用核对：`capabilities` 增加 `tool_use`。官网型号页 Supported features 列有 function_calling，Chat Completions 与 Responses 端点均为 Supported。依据：[openai-gpt-5-4-nano-tools](../SOURCES.md#openai-gpt-5-4-nano-tools)。本次只核对工具调用一项，其余标签仍是本仓产品标签，核验状态不变。
 
@@ -78,6 +78,11 @@
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 157 复核
+
+- `compute/providers/openai.json`。原厂同名 Standard 文本短档按百万 token 核对，长上下文、持久缓存、批处理和加速档单独计量。Responses 版 Web Search 每千次 10 美元，搜索内容 token 另计。 [o-price-v157](../SOURCES.md#o-price-v157) · [gpt-5-4-nano-api](../SOURCES.md#gpt-5-4-nano-api)
+- `compute/model-specs/openai.json`。官方型号页可比对输入或窗口 400000、输出 128000。对话、批量及付费平台合同按来源页所列字段边界处理。 [gpt-5-4-nano-api](../SOURCES.md#gpt-5-4-nano-api)
 
 <!-- source-metadata:start -->
 ```json

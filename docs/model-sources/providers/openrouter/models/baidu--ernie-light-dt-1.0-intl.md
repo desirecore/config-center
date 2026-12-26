@@ -11,6 +11,10 @@
 
 本条为平台本地精确身份（access-local），没有原厂 ModelSpec，不通过别名或家族推断关联；百度官方新品公告可确认产品名称，尚未证明相同字符串是国内千帆请求 ID。
 
+## 批次 157 复核
+
+**`compute/providers/openrouter.json`** 对照精确目录和 1 个公开端点。目录未标到期。 已对照现有窗口、输出和已登记计价字段。 [or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-baidu-ernie-light-dt-1-0-intl](../SOURCES.md#or-v157-baidu-ernie-light-dt-1-0-intl)
+
 ## 字段级来源记录
 
 ### compute/providers/openrouter.json
@@ -57,7 +61,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `baidu/ernie-light-dt-1.0-intl` | 1024000 / 131072 | USD：1.13 / 3.94 | `modelName`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`contextWindow`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`maxOutputTokens`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`capabilities`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`inputPrice`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`outputPrice`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`extra.reasoning`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`extra.cachedInputPrice`→[openrouter-20261116](../SOURCES.md#openrouter-20261116) | [openrouter-20261116](../SOURCES.md#openrouter-20261116) | partial | `21d369719b7f85efb25e6cebce187a83d4ad76c7fb48ab40001121e2de523a93` |
+| `baidu/ernie-light-dt-1.0-intl` | 1024000 / 131072 | USD：1.13 / 3.94 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-baidu-ernie-light-dt-1-0-intl](../SOURCES.md#or-v157-baidu-ernie-light-dt-1-0-intl)、`maxOutputTokens`→[or-v157-baidu-ernie-light-dt-1-0-intl](../SOURCES.md#or-v157-baidu-ernie-light-dt-1-0-intl)、`capabilities`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.reasoning`→[openrouter-20261116](../SOURCES.md#openrouter-20261116)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157) | [openrouter-20261116](../SOURCES.md#openrouter-20261116)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-baidu-ernie-light-dt-1-0-intl](../SOURCES.md#or-v157-baidu-ernie-light-dt-1-0-intl) | partial | `21d369719b7f85efb25e6cebce187a83d4ad76c7fb48ab40001121e2de523a93` |
 
 ## 待核实项
 

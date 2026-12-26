@@ -16,6 +16,10 @@
 
 **共享规格**　原厂直连已下线，其他供应商仍可能托管。K2.5 模型卡支持思考模式，权重最大位置数 262144。保留共享旧预算 256000，单独的平台窗口和输出不据此放大。 [kimi-k25-model-v151](../SOURCES.md#kimi-k25-model-v151) [kimi-k25-config-v151](../SOURCES.md#kimi-k25-config-v151) [kimi-state-v151](../SOURCES.md#kimi-state-v151) [kimi-cost-v151](../SOURCES.md#kimi-cost-v151)
 
+## 批次 157 复核
+
+**`compute/model-specs/moonshot.json`** 当前原厂目录确认 K2.5 已下线。公开模型卡确认离线模型身份和 256K 上下文；仍在百炼套餐内的同名接入另验。 [km-k25-weights-v157](../SOURCES.md#km-k25-weights-v157)、[km-models-v157](../SOURCES.md#km-models-v157)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -97,7 +101,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kimi-k2.5` | 256000 / 32768 | 非计价主数据 | `id`→[kimi-state-v151](../SOURCES.md#kimi-state-v151)、`spec.supportsReasoning`→[kimi-k25-model-v151](../SOURCES.md#kimi-k25-model-v151) | [kimi-k3](../SOURCES.md#kimi-k3)、[kimi-k25-model-v151](../SOURCES.md#kimi-k25-model-v151)、[kimi-k25-config-v151](../SOURCES.md#kimi-k25-config-v151)、[kimi-state-v151](../SOURCES.md#kimi-state-v151)、[kimi-cost-v151](../SOURCES.md#kimi-cost-v151) | partial | `a0b1f089cec067813b19347e664fa4c96bc609472ff86f249eacaf38e5142385` |
+| `kimi-k2.5` | 256000 / 32768 | 非计价主数据 | `id`→[kimi-state-v151](../SOURCES.md#kimi-state-v151)、`spec.supportsReasoning`→[kimi-k25-model-v151](../SOURCES.md#kimi-k25-model-v151) | [kimi-k3](../SOURCES.md#kimi-k3)、[kimi-k25-model-v151](../SOURCES.md#kimi-k25-model-v151)、[kimi-k25-config-v151](../SOURCES.md#kimi-k25-config-v151)、[kimi-state-v151](../SOURCES.md#kimi-state-v151)、[kimi-cost-v151](../SOURCES.md#kimi-cost-v151)、[km-k25-weights-v157](../SOURCES.md#km-k25-weights-v157)、[km-models-v157](../SOURCES.md#km-models-v157) | partial | `a0b1f089cec067813b19347e664fa4c96bc609472ff86f249eacaf38e5142385` |
 
 ## 下次更新核查
 

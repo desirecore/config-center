@@ -116,7 +116,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6-luna` | 1050000 / 128000 | USD：0.1 / 0.5 | `modelName`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`contextWindow`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`maxOutputTokens`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`inputPrice`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`outputPrice`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`extra.cachedInputPrice`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150) | partial | `8db050e3af15294084918d9670b57b3d03b8dc34833b2111dab588096e65b212` |
+| `gpt-6-luna` | 1050000 / 128000 | USD：0.1 / 0.5 | `modelName`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`contextWindow`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`maxOutputTokens`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`inputPrice`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`outputPrice`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`extra.cachedInputPrice`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`extra.serverSideWebSearch.searchRequestPriceUsd`→[o-price-v157](../SOURCES.md#o-price-v157) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、[o-price-v157](../SOURCES.md#o-price-v157) | partial | `8db050e3af15294084918d9670b57b3d03b8dc34833b2111dab588096e65b212` |
 
 ### compute/model-specs/openai.json
 
@@ -174,6 +174,12 @@
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 157 复核
+
+- `compute/providers/openai-codex.json`。固定提交 Codex 表列默认窗口 272000、可选大窗口 872000、默认档 medium。当前只登记客户端可表达的档位。表未列固定输出，现有输出为兼容预算。 [o-git-v151](../SOURCES.md#o-git-v151) · [openai-models](../SOURCES.md#openai-models)
+- `compute/providers/openai.json`。原厂同名 Standard 文本短档按百万 token 核对，长上下文、持久缓存、批处理和加速档单独计量。Responses 版 Web Search 每千次 10 美元，搜索内容 token 另计。 [o-price-v157](../SOURCES.md#o-price-v157) · [openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)
+- `compute/model-specs/openai.json`。官方型号页可比对输入或窗口 1050000、输出 128000。对话、批量及付费平台合同按来源页所列字段边界处理。 [openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)
 
 <!-- source-metadata:start -->
 ```json

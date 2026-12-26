@@ -325,6 +325,64 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
 
 [官方来源](https://github.com/MiniMax-AI/cli/blob/24875e0f04220480a7b146fc8db11ca7b0b278aa/src/commands/music/generate.ts)（`fetched`）。旧 CLI 对 music-2.6 的模型选择、纯音乐开关和歌词输入。通过当前付费接口文档交叉确认长度限制。
 
+## 批次 157 官方参数复核
+
+### mm-image-v157
+
+[官方来源](https://platform.minimax.cn/docs/api-reference/image-generation-t2i.md)。中国大陆按量原生接口的请求 ID、支持功能与参数。
+
+### mm-facts-v157
+
+[官方来源](https://platform.minimax.cn/docs/faq/models.md)。中国大陆现行模型、历史接口和停止服务说明。
+
+### mm-pricing-v157
+
+[官方来源](https://platform.minimax.cn/docs/pricing/overview.md)。中国大陆按量模型价目，独立记录按量档位、人民币及计费单位。
+
+### mm-oldplan-v157
+
+[官方来源](https://platform.minimax.cn/docs/m-plan/token-plan-notice.md)。旧 Token Plan 续费及历史权益。
+
+### mm-h3-v157
+
+[官方来源](https://platform.minimax.cn/docs/api-reference/video-generation-v2-create.md)。中国大陆按量原生接口的请求 ID、支持功能与参数。
+
+### mm-i2v-v157
+
+[官方来源](https://platform.minimax.cn/docs/api-reference/video-generation-i2v.md)。中国大陆按量原生接口的请求 ID、支持功能与参数。
+
+### mm-matrix-v157
+
+[官方来源](https://platform.minimax.cn/docs/guides/text-models-matrix.md)。中国大陆语言模型的逐型号模态、请求协议、默认输出、窗口、思考与采样。
+
+### mm-plan-v157
+
+[官方来源](https://platform.minimax.cn/docs/m-plan/faq.md)。中国大陆 M Plan 模型权限与按套餐扣减。
+
+### mm-music-v157
+
+[官方来源](https://platform.minimax.cn/docs/api-reference/music-generation.md)。中国大陆按量原生接口的请求 ID、支持功能与参数。
+
+### mm-cover-v157
+
+[官方来源](https://platform.minimax.cn/docs/api-reference/music-cover-preprocess.md)。中国大陆按量原生接口的请求 ID、支持功能与参数。
+
+### mm-s2v-v157
+
+[官方来源](https://platform.minimax.cn/docs/api-reference/video-generation-s2v.md)。中国大陆按量原生接口的请求 ID、支持功能与参数。
+
+### mm-speech-v157
+
+[官方来源](https://platform.minimax.cn/docs/api-reference/speech-t2a-http.md)。中国大陆按量原生接口的请求 ID、支持功能与参数。
+
+### mm-t2v-v157
+
+[官方来源](https://platform.minimax.cn/docs/api-reference/video-generation-t2v.md)。中国大陆按量原生接口的请求 ID、支持功能与参数。
+
+### mm-text01-weights-v157
+
+[官方来源](https://huggingface.co/MiniMaxAI/MiniMax-Text-01)。核对公开权重的精确身份与上下文，独立于托管合同。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -959,6 +1017,146 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
       "checkedAt": "2026-12-26",
       "retrieval": "fetched",
       "contentSha256": "e615cf1851eca61e8eabe03b61872f6975ed5ca0618fd00a17309c9e2af2207c"
+    },
+    {
+      "id": "mm-image-v157",
+      "url": "https://platform.minimax.cn/docs/api-reference/image-generation-t2i.md",
+      "kind": "official-doc",
+      "scope": "中国大陆按量原生接口的请求 ID、支持功能与参数。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/image-generation-t2i.md",
+      "contentSha256": "7cec01bd1cae63cf9b5aedc18308691e11ef7f54f22b09b0c7d4d1209ca0c2e3"
+    },
+    {
+      "id": "mm-facts-v157",
+      "url": "https://platform.minimax.cn/docs/faq/models.md",
+      "kind": "official-doc",
+      "scope": "中国大陆现行模型、历史接口和停止服务说明。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.minimax.cn/docs/faq/models.md",
+      "contentSha256": "3b2f92a2be0c9d758acfcd5df2c399d5d1eb3debfbe80a5917a1de0ad2e80f04"
+    },
+    {
+      "id": "mm-pricing-v157",
+      "url": "https://platform.minimax.cn/docs/pricing/overview.md",
+      "kind": "official-doc",
+      "scope": "中国大陆按量模型价目，独立记录按量档位、人民币及计费单位。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.minimax.cn/docs/pricing/overview.md",
+      "contentSha256": "a3c45572fee4accfb7d24a0a919a30a498215c1f97195a6f7bc8a13aa1ef6f71"
+    },
+    {
+      "id": "mm-oldplan-v157",
+      "url": "https://platform.minimax.cn/docs/m-plan/token-plan-notice.md",
+      "kind": "official-doc",
+      "scope": "旧 Token Plan 续费及历史权益。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.minimax.cn/docs/m-plan/token-plan-notice.md",
+      "contentSha256": "bd75fd8162dc582faa6aee464fa030f3e26f1bdc96b9940650192e70940dec28"
+    },
+    {
+      "id": "mm-h3-v157",
+      "url": "https://platform.minimax.cn/docs/api-reference/video-generation-v2-create.md",
+      "kind": "official-doc",
+      "scope": "中国大陆按量原生接口的请求 ID、支持功能与参数。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/video-generation-v2-create.md",
+      "contentSha256": "4e6121264785953b73696264a0409687638328b40ae48638c36c04c8915204ca"
+    },
+    {
+      "id": "mm-i2v-v157",
+      "url": "https://platform.minimax.cn/docs/api-reference/video-generation-i2v.md",
+      "kind": "official-doc",
+      "scope": "中国大陆按量原生接口的请求 ID、支持功能与参数。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/video-generation-i2v.md",
+      "contentSha256": "a91bc090b661aba81d178d9a15a3207326813a89c94cfe2a8b0f564ab791cc8c"
+    },
+    {
+      "id": "mm-matrix-v157",
+      "url": "https://platform.minimax.cn/docs/guides/text-models-matrix.md",
+      "kind": "official-doc",
+      "scope": "中国大陆语言模型的逐型号模态、请求协议、默认输出、窗口、思考与采样。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.minimax.cn/docs/guides/text-models-matrix.md",
+      "contentSha256": "507c9c71e2f3326ee738a30c4c4a33fb908b0608aa3d83a3dad7c3601f1315a5"
+    },
+    {
+      "id": "mm-plan-v157",
+      "url": "https://platform.minimax.cn/docs/m-plan/faq.md",
+      "kind": "official-doc",
+      "scope": "中国大陆 M Plan 模型权限与按套餐扣减。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.minimax.cn/docs/m-plan/faq.md",
+      "contentSha256": "0acd651bd53058737e326987f2c310a2be14196094adc6c58070d1e8ed92c618"
+    },
+    {
+      "id": "mm-music-v157",
+      "url": "https://platform.minimax.cn/docs/api-reference/music-generation.md",
+      "kind": "official-doc",
+      "scope": "中国大陆按量原生接口的请求 ID、支持功能与参数。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/music-generation.md",
+      "contentSha256": "8a26666efc10d1573b66c3614f7b741af4e02f856790beddb66fbb1855182177"
+    },
+    {
+      "id": "mm-cover-v157",
+      "url": "https://platform.minimax.cn/docs/api-reference/music-cover-preprocess.md",
+      "kind": "official-doc",
+      "scope": "中国大陆按量原生接口的请求 ID、支持功能与参数。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/music-cover-preprocess.md",
+      "contentSha256": "52cfcc2276f67b66c7000d7839dcb935f7f1f2b86914ce6fca7412c02c1d31a1"
+    },
+    {
+      "id": "mm-s2v-v157",
+      "url": "https://platform.minimax.cn/docs/api-reference/video-generation-s2v.md",
+      "kind": "official-doc",
+      "scope": "中国大陆按量原生接口的请求 ID、支持功能与参数。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/video-generation-s2v.md",
+      "contentSha256": "85bfb3e118de35b0985155311fda71998d2d32f3460cb127d1e73ca2190cf64a"
+    },
+    {
+      "id": "mm-speech-v157",
+      "url": "https://platform.minimax.cn/docs/api-reference/speech-t2a-http.md",
+      "kind": "official-doc",
+      "scope": "中国大陆按量原生接口的请求 ID、支持功能与参数。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/speech-t2a-http.md",
+      "contentSha256": "cb1f1b87a855a3295873d231cca207e2e565f0b7ffdd587acf921cd9cb31b1b4"
+    },
+    {
+      "id": "mm-t2v-v157",
+      "url": "https://platform.minimax.cn/docs/api-reference/video-generation-t2v.md",
+      "kind": "official-doc",
+      "scope": "中国大陆按量原生接口的请求 ID、支持功能与参数。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/video-generation-t2v.md",
+      "contentSha256": "8cd5db8ef7e6020b15d4e226c35fe434cdb263417423e847293296b731d65419"
+    },
+    {
+      "id": "mm-text01-weights-v157",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-Text-01",
+      "kind": "official-doc",
+      "scope": "核对公开权重的精确身份与上下文，独立于托管合同。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://huggingface.co/MiniMaxAI/MiniMax-Text-01",
+      "contentSha256": "0111e4f4c2756b59d571d8dcf9b32211d2cf47a0f707bcc221752122ca8457b4"
     }
   ]
 }

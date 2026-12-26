@@ -32,7 +32,7 @@
     "providerId": "provider-local-whisper"
   },
   "ocr": {
-    "modelName": "qwen3-vl-plus",
+    "modelName": "qwen-vl-ocr",
     "providerId": "provider-dashscope-001"
   },
   "responses": {

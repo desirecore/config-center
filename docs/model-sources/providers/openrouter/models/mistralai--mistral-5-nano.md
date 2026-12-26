@@ -8,6 +8,10 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。当前路由含折扣，
 
 核对 2 条公开端点记录，窗口和输出分别采用端点所列上限的最小值。未单列独立输入上限。手动选择，不参与默认自动路由。
 
+## 批次 157 复核
+
+**`compute/providers/openrouter.json`** 对照精确目录和 2 个公开端点。目录未标到期。 已对照现有窗口、输出和已登记计价字段。 [or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-mistralai-mistral-5-nano](../SOURCES.md#or-v157-mistralai-mistral-5-nano)
+
 ## 字段级来源记录
 
 ### compute/providers/openrouter.json
@@ -53,7 +57,7 @@ OpenRouter 2026-12-26 挂牌价，美元/百万 token。当前路由含折扣，
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mistralai/mistral-5-nano` | 1048576 / 262144 | USD：0.042 / 0.12 | `modelName`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`inputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`outputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.cachedInputPrice`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`contextWindow`→[or-mistralai-mistral-5-nano-20261226](../SOURCES.md#or-mistralai-mistral-5-nano-20261226)、`maxOutputTokens`→[or-mistralai-mistral-5-nano-20261226](../SOURCES.md#or-mistralai-mistral-5-nano-20261226)、`extra.reasoning`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.thinkingOnly`→[or-models-20261226](../SOURCES.md#or-models-20261226) | [or-models-20261226](../SOURCES.md#or-models-20261226)、[or-mistralai-mistral-5-nano-20261226](../SOURCES.md#or-mistralai-mistral-5-nano-20261226) | partial | `af8b3f572ee0bb73a3917cca14bb997c4c5ee2263d15d0ad2aa1f6f5ad3c0c73` |
+| `mistralai/mistral-5-nano` | 1048576 / 262144 | USD：0.042 / 0.12 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-mistralai-mistral-5-nano](../SOURCES.md#or-v157-mistralai-mistral-5-nano)、`maxOutputTokens`→[or-v157-mistralai-mistral-5-nano](../SOURCES.md#or-v157-mistralai-mistral-5-nano)、`extra.reasoning`→[or-models-20261226](../SOURCES.md#or-models-20261226)、`extra.thinkingOnly`→[or-models-20261226](../SOURCES.md#or-models-20261226) | [or-models-20261226](../SOURCES.md#or-models-20261226)、[or-mistralai-mistral-5-nano-20261226](../SOURCES.md#or-mistralai-mistral-5-nano-20261226)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-mistralai-mistral-5-nano](../SOURCES.md#or-v157-mistralai-mistral-5-nano) | partial | `af8b3f572ee0bb73a3917cca14bb997c4c5ee2263d15d0ad2aa1f6f5ad3c0c73` |
 
 <!-- source-metadata:start -->
 ```json
