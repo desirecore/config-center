@@ -87,7 +87,6 @@
     },
     {
       "displayName": "文心 ERNIE 4.5 Turbo 20260402",
-      "family": "ernie-4.5",
       "match": {
         "exact": [
           "ernie-4.5-turbo-20260402"
@@ -108,7 +107,7 @@
           "chat"
         ],
         "defaultTemperature": 0.8,
-        "description": "百度 ERNIE 4.5 Turbo 20260402 快照版，128K 上下文"
+        "description": "文心 ERNIE 4.5 Turbo 日期快照，国内按量接口已退役，仅保留旧配置的精确匹配。"
       }
     },
     {

@@ -32,8 +32,10 @@ test('Xiaomi normal API prices do not use batch rates or ASR duration as token p
 test('Baidu Coding Plan does not inherit native ERNIE vision or obsolete quota multipliers', () => {
   const plan = read('compute/coding-plans/baidu-coding.json')
   assert.equal(plan.models.some(item => item.capabilities?.includes('vision')), false)
-  const glm = plan.models.find(item => item.modelName === 'glm-5.1')
-  assert.match(glm.description, /高峰抵扣 ×4 \/ 低峰 ×3/)
+  assert.ok(plan.tombstones.includes('glm-5.1'))
+  assert.ok(!plan.models.some(item => item.modelName === 'glm-5.1'))
+  assert.doesNotMatch(plan.models.find(item => item.modelName === 'qianfan-code-latest').description, /抵扣|×\d/)
+  assert.deepEqual(plan.codingPlan.quotas, {})
   const api = read('compute/providers/baidu.json')
   assert.ok(api.tombstones.includes('ernie-5.0'))
   assert.ok(!api.models.some(item => item.modelName === 'ernie-5.0'))

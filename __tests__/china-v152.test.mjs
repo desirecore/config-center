@@ -37,33 +37,72 @@ test('百炼旧 Coding Plan 以同端点目录为准，保留其他渠道同名�
   }
 })
 
-test('千帆已停售套餐和小米桌面邀测仅限制候选选择，显式请求仍可解析', () => {
+test('千帆套餐只保留控制台动态路由，九个固定型号从新旧投影同时撤下', () => {
+  const file = 'coding-plans/baidu-coding'
+  const plan = data(file)
+  const removed = [
+    'deepseek-v3.2', 'deepseek-v4-flash', 'ernie-4.5-turbo-20260402', 'glm-5', 'glm-5.1',
+    'kimi-k2.5', 'kimi-k2.6', 'minimax-m2.5', 'minimax-m2.7',
+  ]
+  const id = 'qianfan-code-latest'
+  assert.deepEqual(plan.models.map(m => m.modelName), [id])
+  assert.deepEqual([...plan.tombstones].sort(), removed)
+  assert.deepEqual(data(`v2/compatibility/${file}`), plan)
+  const access = data('v2/catalog').accesses.find(a => a.id === plan.id)
+  assert.deepEqual(access.connection.tombstones, plan.tombstones)
+  assert.deepEqual(access.models.map(m => m.apiModelId), [id])
+  assert.equal(access.models[0].binding.kind, 'dynamic')
+  assert.equal(access.models[0].modelRef, null)
+  const result = effective(file, id)
+  assert.equal(result.apiModelId, id)
+  assert.equal(result.selectable, true)
+  assert.equal(result.eligibleForCall, true)
+  assert.equal(result.eligibleForAutoRouting, false)
+  assert.equal(result.facts.contextWindow, undefined)
+  assert.equal(result.facts.maxOutputTokens, undefined)
+  assert.deepEqual(result.billing, [])
+})
+
+test('千帆撤下的型号不跨渠道清退，第三方托管和大小写独立保留', () => {
   for (const [file, ids] of [
-    ['coding-plans/baidu-coding', ['deepseek-v3.2', 'deepseek-v4-flash', 'ernie-4.5-turbo-20260402',
-      'glm-5', 'kimi-k2.5', 'kimi-k2.6', 'minimax-m2.5', 'minimax-m2.7']],
-    ['providers/xiaomi', ['mimo-x-flash-preview', 'mimo-x-pro-preview']],
+    ['providers/zhipu', ['glm-5', 'glm-5.1']],
+    ['providers/moonshot', ['kimi-k2.6']],
+    ['providers/volcengine', ['deepseek-v3.2']],
+    ['providers/openrouter', ['baidu/ernie-light-dt-1.0-intl']],
+    ['coding-plans/dashscope-coding', ['glm-5', 'kimi-k2.5', 'MiniMax-M2.5']],
+    ['coding-plans/dashscope-token-plan', ['glm-5', 'kimi-k2.5', 'MiniMax-M2.5']],
   ]) {
-    const legacy = data(file)
-    const access = catalog.accesses.find(a => a.id === legacy.id)
-    assert.deepEqual(legacy.models.filter(m => m.extra?.deprecated).map(m => m.modelName).sort(), [...ids].sort())
+    const provider = data(file)
     for (const id of ids) {
-      const result = effective(file, id)
-      const entry = access.models.find(m => m.apiModelId === id)
-      const extra = legacy.models.find(m => m.modelName === id).extra
-      assert.equal(entry.lifecycle.deprecated, true)
-      assert.equal(extra.deprecated, entry.lifecycle.deprecated)
-      assert.equal(extra.deprecationNotice, entry.lifecycle.deprecationNotice)
-      assert.match(extra.deprecationNotice, file === 'providers/xiaomi' ? /获邀内测/ : /停止新购/)
-      assert.doesNotMatch(extra.deprecationNotice, /停服|停止服务|下线/)
-      assert.notEqual(spec(entry.modelRef)?.lifecycle.deprecated, true)
-      assert.equal(result.selectable, false, id)
-      assert.equal(result.eligibleForAutoRouting, false, id)
-      assert.equal(result.eligibleForCall, true, id)
-      assert.ok(!legacy.tombstones?.includes(id))
+      assert.ok(provider.models.some(m => m.modelName === id), `${file}#${id}`)
+      assert.ok(!provider.tombstones?.includes(id))
+      assert.equal(effective(file, id).eligibleForCall, true, `${file}#${id}`)
     }
   }
-  for (const id of ['qianfan-code-latest', 'glm-5.1']) assert.equal(effective('coding-plans/baidu-coding', id).selectable, true)
-  assert.equal(effective('providers/xiaomi', 'mimo-v2.6-pro').selectable, true)
+})
+
+test('小米桌面邀测仅限制候选选择，显式请求仍可解析', () => {
+  const file = 'providers/xiaomi'
+  const ids = ['mimo-x-flash-preview', 'mimo-x-pro-preview']
+  const legacy = data(file)
+  const access = catalog.accesses.find(a => a.id === legacy.id)
+  assert.deepEqual(legacy.models.filter(m => m.extra?.deprecated).map(m => m.modelName).sort(), ids)
+  for (const id of ids) {
+    const result = effective(file, id)
+    const entry = access.models.find(m => m.apiModelId === id)
+    const extra = legacy.models.find(m => m.modelName === id).extra
+    assert.equal(entry.lifecycle.deprecated, true)
+    assert.equal(extra.deprecated, entry.lifecycle.deprecated)
+    assert.equal(extra.deprecationNotice, entry.lifecycle.deprecationNotice)
+    assert.match(extra.deprecationNotice, /获邀内测/)
+    assert.doesNotMatch(extra.deprecationNotice, /停服|停止服务|下线/)
+    assert.notEqual(spec(entry.modelRef)?.lifecycle.deprecated, true)
+    assert.equal(result.selectable, false, id)
+    assert.equal(result.eligibleForAutoRouting, false, id)
+    assert.equal(result.eligibleForCall, true, id)
+    assert.ok(!legacy.tombstones?.includes(id))
+  }
+  assert.equal(effective(file, 'mimo-v2.6-pro').selectable, true)
 })
 
 test('Max Prime 托管端点独立记录输入、输出与工具限制', () => {

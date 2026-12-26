@@ -11,16 +11,22 @@ const spec = ref => catalog.specs.find(s => s.modelRef === ref)
 const row = (path, id) => data(path).models.find(m => m.modelName === id)
 const source = (supplier, id) => parseSourcePage(read(`docs/model-sources/providers/${supplier}/models/${id}.md`))
 
-test('千帆北京按量接口撤下过期型号，不影响共用规格的旧套餐', () => {
+test('千帆按量旧型号仅保留历史规格，旧套餐撤下的 4.5 快照按日期精确匹配', () => {
   const paid = data('providers/baidu')
   for (const id of ['ernie-5.0', 'ernie-5.0-thinking-latest', 'ernie-4.5-turbo-128k', 'ernie-4.5-turbo-20260402', 'ernie-x1.1']) {
     assert.ok(paid.tombstones.includes(id))
     assert.ok(!paid.models.some(m => m.modelName === id))
-    assert.ok(spec(`baidu:${id}`))
+    assert.equal(spec(`baidu:${id}`).lifecycle.status, 'historical', id)
   }
-  const plan = data('coding-plans/baidu-coding')
-  assert.ok(plan.models.some(m => m.modelName === 'ernie-4.5-turbo-20260402'))
-  assert.notEqual(spec('baidu:ernie-4.5-turbo-20260402').lifecycle.status, 'historical')
+  const id = 'ernie-4.5-turbo-20260402'
+  const snapshot = spec(`baidu:${id}`)
+  assert.equal(snapshot.metadata.recordedFacts.originRetirement.date, '2026-10-29')
+  assert.deepEqual(snapshot.metadata.legacyIdentity.match, { exact: [id] })
+  assert.equal(snapshot.metadata.legacyIdentity.family, undefined)
+  assert.ok(catalog.accesses.every(a => !a.models.some(m => m.modelRef === snapshot.modelRef)))
+  const legacy = data('model-specs/baidu').specs.find(s => s.id === id)
+  assert.deepEqual(legacy.match, { exact: [id] })
+  assert.equal(legacy.family, undefined)
   const dynamic = row('coding-plans/baidu-coding', 'qianfan-code-latest')
   assert.match(dynamic.description, /控制台/)
   assert.equal(dynamic.inputPrice, undefined)
@@ -29,11 +35,13 @@ test('千帆北京按量接口撤下过期型号，不影响共用规格的旧�
 test('国内文心预设限精确名称，避免国际托管 ID 继承国内的窗口和费率', () => {
   const paid = data('providers/baidu')
   const access = catalog.accesses.find(a => a.id === paid.id)
-  for (const [id, window, output, inputRate, outputRate] of [
+  const retained = [
     ['ernie-5.1', 131072, 65536, 4, 18],
     ['ernie-light-dt-1.0', 1000000, 131072, 8, 28],
     ['ernie-5.5-flash-preview', 1000000, 1000000, 2, 8],
-  ]) {
+  ]
+  assert.deepEqual(paid.models.map(m => m.modelName).sort(), retained.map(([id]) => id).sort())
+  for (const [id, window, output, inputRate, outputRate] of retained) {
     const s = spec(`baidu:${id}`)
     assert.deepEqual(s.metadata.legacyIdentity.match, { exact: [id] })
     assert.equal(s.metadata.legacyIdentity.family, undefined)

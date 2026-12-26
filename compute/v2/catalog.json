@@ -849,11 +849,11 @@
           "chat"
         ],
         "defaultTemperature": 0.8,
-        "description": "百度 ERNIE 4.5 Turbo 20260402 快照版，128K 上下文"
+        "description": "文心 ERNIE 4.5 Turbo 日期快照，国内按量接口已退役，仅保留旧配置的精确匹配。"
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -32525,7 +32525,18 @@
             "method": "none",
             "consoleUrl": "https://console.bce.baidu.com/qianfan/codingplan"
           }
-        }
+        },
+        "tombstones": [
+          "deepseek-v3.2",
+          "deepseek-v4-flash",
+          "ernie-4.5-turbo-20260402",
+          "glm-5",
+          "glm-5.1",
+          "kimi-k2.5",
+          "kimi-k2.6",
+          "minimax-m2.5",
+          "minimax-m2.7"
+        ]
       },
       "models": [
         {
@@ -32568,374 +32579,6 @@
             },
             "recordedExtra": {},
             "sourceRecord": "compute/coding-plans/baidu-coding.json#qianfan-code-latest",
-            "automaticRouting": false
-          }
-        },
-        {
-          "apiModelId": "deepseek-v3.2",
-          "modelRef": "volcengine:deepseek-v3.2",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "code",
-                "tool_use"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/baidu-coding.json#deepseek-v3.2",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown",
-            "selectable": false,
-            "deprecated": true,
-            "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "DeepSeek V3.2",
-              "description": "DeepSeek V3.2，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/coding-plans/baidu-coding.json#deepseek-v3.2"
-          }
-        },
-        {
-          "apiModelId": "deepseek-v4-flash",
-          "modelRef": "deepseek:deepseek-v4-flash",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/baidu-coding.json#deepseek-v4-flash",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "code",
-                "fast"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/baidu-coding.json#deepseek-v4-flash",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown",
-            "selectable": false,
-            "deprecated": true,
-            "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "DeepSeek V4 Flash",
-              "description": "DeepSeek V4 Flash，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/coding-plans/baidu-coding.json#deepseek-v4-flash"
-          }
-        },
-        {
-          "apiModelId": "ernie-4.5-turbo-20260402",
-          "modelRef": "baidu:ernie-4.5-turbo-20260402",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "capabilities": {
-              "value": [
-                "chat",
-                "code",
-                "fast"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/baidu-coding.json#ernie-4.5-turbo-20260402",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown",
-            "selectable": false,
-            "deprecated": true,
-            "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "文心 ERNIE 4.5 Turbo",
-              "description": "文心 ERNIE 4.5 Turbo，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/coding-plans/baidu-coding.json#ernie-4.5-turbo-20260402"
-          }
-        },
-        {
-          "apiModelId": "glm-5",
-          "modelRef": "zhipu:glm-5",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "code",
-                "agent",
-                "tool_use"
-              ],
-              "reason": "保留原接入标签；2026-10-05 按官网补 tool_use，其余标签未重新核验。",
-              "evidence": "https://cloud.baidu.com/doc/qianfan-docs/s/xm95lyys5",
-              "verification": "tool-use-officially-verified-other-tags-inherited"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown",
-            "selectable": false,
-            "deprecated": true,
-            "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "GLM-5",
-              "description": "GLM-5，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/coding-plans/baidu-coding.json#glm-5"
-          }
-        },
-        {
-          "apiModelId": "glm-5.1",
-          "modelRef": "zhipu:glm-5.1",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "code",
-                "agent"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/baidu-coding.json#glm-5.1",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "GLM-5.1",
-              "description": "智谱 GLM-5.1（千帆 Coding Plan 渠道），高峰抵扣 ×4 / 低峰 ×3；高峰时段随流量动态调整",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/coding-plans/baidu-coding.json#glm-5.1"
-          }
-        },
-        {
-          "apiModelId": "kimi-k2.5",
-          "modelRef": "moonshot:kimi-k2.5",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "code",
-                "agent",
-                "long_context",
-                "tool_use"
-              ],
-              "reason": "保留原接入标签；2026-10-05 按官网补 tool_use，其余标签未重新核验。",
-              "evidence": "https://cloud.baidu.com/doc/qianfan-docs/s/xm95lyys5",
-              "verification": "tool-use-officially-verified-other-tags-inherited"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown",
-            "selectable": false,
-            "deprecated": true,
-            "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Kimi K2.5",
-              "description": "Kimi K2.5，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/coding-plans/baidu-coding.json#kimi-k2.5"
-          }
-        },
-        {
-          "apiModelId": "kimi-k2.6",
-          "modelRef": "moonshot:kimi-k2.6",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "code",
-                "agent",
-                "long_context"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/baidu-coding.json#kimi-k2.6",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown",
-            "selectable": false,
-            "deprecated": true,
-            "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Kimi K2.6",
-              "description": "Kimi K2.6，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/coding-plans/baidu-coding.json#kimi-k2.6"
-          }
-        },
-        {
-          "apiModelId": "minimax-m2.5",
-          "modelRef": null,
-          "binding": {
-            "kind": "access-local",
-            "reason": "精确身份未证实；保留接入本地字段，禁止normalized/stripped/family制造原厂绑定。"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/baidu-coding.json#minimax-m2.5",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "code",
-                "tool_use"
-              ],
-              "reason": "保留原接入标签；2026-10-05 按官网补 tool_use，其余标签未重新核验。",
-              "evidence": "https://cloud.baidu.com/doc/qianfan-docs/s/xm95lyys5",
-              "verification": "tool-use-officially-verified-other-tags-inherited"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown",
-            "selectable": false,
-            "deprecated": true,
-            "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "MiniMax M2.5",
-              "description": "MiniMax M2.5，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/coding-plans/baidu-coding.json#minimax-m2.5",
-            "automaticRouting": false
-          }
-        },
-        {
-          "apiModelId": "minimax-m2.7",
-          "modelRef": null,
-          "binding": {
-            "kind": "access-local",
-            "reason": "精确身份未证实；保留接入本地字段，禁止normalized/stripped/family制造原厂绑定。"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/baidu-coding.json#minimax-m2.7",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "code",
-                "agent"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/baidu-coding.json#minimax-m2.7",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown",
-            "selectable": false,
-            "deprecated": true,
-            "deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "MiniMax M2.7",
-              "description": "MiniMax M2.7，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/coding-plans/baidu-coding.json#minimax-m2.7",
             "automaticRouting": false
           }
         }
@@ -36958,5 +36601,5 @@
     "authority": "catalog/v2/catalog.json",
     "verification": "migration-preserves-existing-evidence"
   },
-  "digest": "0cb4c952ac3e60689b101d35fbbe59629bffd065390a13e408457ccbf8e46a13"
+  "digest": "9377778fe3d744cef5e3432dc2d20148b1cada1c64158fd6da97aaaf3a6dadd0"
 }

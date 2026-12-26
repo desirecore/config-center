@@ -16,5 +16,6 @@
 - [2026-12-14 媒体生成 Profile 来源复核](source-rechecks/2026-12-14-media-profiles/README.md)
 
 - [2026-12-26 批次 150 迁移、计价与到期检查](source-rechecks/2026-12-26/v150.md)
+- [2026-12-26 批次 153 百度精简与方舟公告核查](source-rechecks/2026-12-26/v153.md)
 - [2026-12-26 批次 152 接入与规格证据复核及升级影响](source-rechecks/2026-12-26/v152/README.md)
 - [2026-12-26 批次 151 实际接入与共享规格逐项复核](source-rechecks/2026-12-26/v151/README.md)
