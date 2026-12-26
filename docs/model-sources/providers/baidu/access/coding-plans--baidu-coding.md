@@ -16,7 +16,7 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/coding-plans/baidu-coding.json -->
-<!-- source-config-fingerprint: dc80d509281427dd0a4e54d579a19f8221a505ec91d5958b47068c37583c6087 -->
+<!-- source-config-fingerprint: c4368ff1dacbce9620a8a8fa93f2c33b5ca40db2c67e5def5f63a92f0c83a77b -->
 
 ## 2026-12-26 复核
 
@@ -26,9 +26,18 @@
 
 官方[迁移说明](../SOURCES.md#v152-bd-report)和[授权协议](../SOURCES.md#v152-bd-renewal)将有效期内存量权益与迁移后的 Token Plan 分开。公开[固定型号表](../SOURCES.md#v152-bd-oldplan)只有 deepseek-v4-pro 和 glm-5.1，控制台选型仍使用 qianfan-code-latest。其他八条入口保留给存量配置，V1 使用 `extra.deprecated`，候选 V2 同步关闭默认选择并保留显式请求资格。实际可用性按原订阅单独验证。
 
+## 2026-12-26 批次 153
+
+本入口只保留[控制台选型](../models/qianfan-code-latest.md)。撤下的九条固定型号均写入该入口的 `tombstones`，不涉及其他供应商或千帆按量预设。旧客户端遇到已撤下的预设时可能回退到控制台选型，实际模型与抵扣取决于订阅配置。修改配置前可先核对控制台中的当前选择。
+
+[旧套餐指南](../SOURCES.md#v152-bd-oldplan)仍列出固定名称 `glm-5.1`，此次与其他八条旧记录一并撤下，原因是本仓统一采用控制台选型。未据[匿名目录返回的 401](../SOURCES.md#v152-bd-list)认定任何账号停服。端点仍为 `https://qianfan.baidubce.com/v2/coding`，不替换成新 Token Plan 的接入或凭据。
+
 ## 关联模型
 
 - [`qianfan-code-latest`](../models/qianfan-code-latest.md)
+
+## 批次 153 撤下的固定接入
+
 - [`deepseek-v3.2`](../models/deepseek-v3.2.md)
 - [`deepseek-v4-flash`](../models/deepseek-v4-flash.md)
 - [`ernie-4.5-turbo-20260402`](../models/ernie-4.5-turbo-20260402.md)

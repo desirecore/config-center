@@ -25,6 +25,10 @@
 - [`ernie-light-dt-1.0`](../models/ernie-light-dt-1.0.md)
 - [`ernie-5.5-flash-preview`](../models/ernie-5.5-flash-preview.md)
 
+## 历史规格
+
+批次 153 撤下旧套餐固定接入后，`ernie-4.5-turbo-20260402` 已无本仓预设引用。[退役台账](../SOURCES.md#v152-bd-retired)只证明其按量退役时间。该日期版本与其他旧型号均仅作历史兼容。
+
 - [`ernie-5.0-thinking-latest`](../models/ernie-5.0-thinking-latest.md)
 - [`ernie-5.0`](../models/ernie-5.0.md)
 - [`ernie-4.5-turbo-128k`](../models/ernie-4.5-turbo-128k.md)

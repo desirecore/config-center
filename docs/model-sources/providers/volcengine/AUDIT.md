@@ -2,6 +2,14 @@
 
 [官网证据](SOURCES.md) · [模型与接入导航](README.md)
 
+## 2026-12-26 批次 153 公告复核
+
+[模型发布公告](https://docs.volcengine.com/docs/zh/ark/model-release-announcement.md)分别列出 `doubao-seed-2-2-turbo-261215`、`coze-2-2-turbo-261215` 和 `deepseek-v4-1-flash-economy-261214`。不能将按量版本的能力、上限和价格直接记到个人套餐短名。[模型下线公告](SOURCES.md#ark-eos-v152)指向具体的日期版本，`doubao-seed-2-0-pro-260215` 计划于 2027-01-22 14:00（UTC+8）结束服务。旧 Seed 1.6、1.8、Code Preview 和 DeepSeek 日期版本的替换规则也不能单独证明本仓短名实际路由。
+
+[产品更新公告](https://console.volcengine.com/ark/region:cn-beijing/docs/product-update-announcements)和[日志采集说明](https://docs.volcengine.com/docs/ark/log-collection?lang=zh)区分模型发布与实际调用追踪。已配置投递的推理接入点可在同地域日志服务 TLS 的 `ark-inference-log` 主题中核对请求型号和状态码。没有记录不代表不支持，单条成功记录不能证明上限或账号间的通用权限。当前[缺口表](../../../source-gaps/providers/volcengine.md)按接入与规格分别统计。
+
+## 2026-10-03 原始记录
+
 本轮实际读取 model-list、coding-plan 和 Seed入口的清洗正文，三者均只返回“需要启用JavaScript”的页面壳，11914字节HTML不含模型合同；latest入口另有TLS握手超时。Seed入口最终跳到latest页面，不能当作旧Seed详情。
 
 所有66条记录继续pending，不使用第三方补参数。下一步用官方文档可读正文/官方仓库或有授权的控制台，首先查Seed2.1 Pro/Turbo、Doubao精确日期版本的上下文、输入和输出独立限制，再查媒体任务轮询/端点、国内价格以及套餐清单。取得正文前不调整数值，不把200或跳转成功视为核实。

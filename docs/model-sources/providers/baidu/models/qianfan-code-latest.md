@@ -9,6 +9,10 @@
 
 调用名指向订阅管理中选择的模型，切换后约一分钟生效。保留动态绑定，不固化底层型号和费率。套餐已停售，存量账户有效期内可用。 [bd-plan-review-20261226](../SOURCES.md#bd-plan-review-20261226)、[bd-stop-plan-review-20261226](../SOURCES.md#bd-stop-plan-review-20261226)
 
+## 2026-12-26 批次 153
+
+[旧套餐指南](../SOURCES.md#v152-bd-oldplan)仍指定该控制台选型名称，现为本仓旧套餐唯一预设。固定接入回退到此名称时，请核对订阅管理中的实际选项。不同选项的底模、限制和抵扣可能不同。
+
 ## 适用接入面
 
 - [compute/coding-plans/baidu-coding.json](../access/coding-plans--baidu-coding.md)

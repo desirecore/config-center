@@ -5,6 +5,10 @@
 - 精确模型 ID：`deepseek-v4-flash`。
 - 原始记录于 2026-10-03 迁移。此次补证范围见下文，尚未实测账号。
 
+## 2026-12-26 批次 153
+
+[千帆旧套餐](../SOURCES.md#v152-bd-oldplan)固定选型表未列此 ID。本仓仅保留[控制台选型](qianfan-code-latest.md)，撤下本条固定预设，不推断存量账号权限或其他渠道状态。
+
 ## 2026-12-26 目录与源码复核（批次 152）
 
 按量 Flash 存在快照更替，不能将另一个 Flash ID 或 Pro 的额度套入旧套餐。存量套餐的目录需鉴权，V1 与 V2 均不列入默认候选，保留显式配置。 [v152-bd-oldplan](../SOURCES.md#v152-bd-oldplan)、[v152-bd-report](../SOURCES.md#v152-bd-report)、[v152-bd-renewal](../SOURCES.md#v152-bd-renewal)、[v152-bd-model](../SOURCES.md#v152-bd-model)、[v152-bd-list](../SOURCES.md#v152-bd-list)、[v152-bd-retired](../SOURCES.md#v152-bd-retired)
@@ -17,19 +21,19 @@
 
 ## 适用接入面
 
-- [compute/coding-plans/baidu-coding.json](../access/coding-plans--baidu-coding.md)
+- 历史接入 [compute/coding-plans/baidu-coding.json](../access/coding-plans--baidu-coding.md)
 
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
-### compute/coding-plans/baidu-coding.json
+### 历史接入 compute/coding-plans/baidu-coding.json
 
 [查看配置](../../../../../compute/coding-plans/baidu-coding.json) · [接入面说明](../access/coding-plans--baidu-coding.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+撤下前配置快照。原核验状态和指纹仅用于回查。
 
-<!-- source-details: {"config":"compute/coding-plans/baidu-coding.json","id":"deepseek-v4-flash"} -->
+<!-- historical-source-details: {"config":"compute/coding-plans/baidu-coding.json","id":"deepseek-v4-flash"} -->
 ```json
 {
   "serviceType": [
@@ -47,9 +51,9 @@
   "extra.deprecationNotice": "千帆旧版 Coding Plan 已停止新购。此型号仅保留给存量配置，实际可用性请以原订阅权限为准。"
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/coding-plans/baidu-coding.json -->
+<!-- historical-source-config: compute/coding-plans/baidu-coding.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |

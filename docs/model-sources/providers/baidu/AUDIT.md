@@ -2,6 +2,12 @@
 
 [官网证据](SOURCES.md) · [模型与接入导航](README.md)
 
+## 2026-12-26 批次 153
+
+[国内按量](access/providers--baidu.md)保留三个文心型号，[旧套餐](access/coding-plans--baidu-coding.md)仅保留控制台选型。九条固定接入的历史快照保留在各自型号页。原有八条缺少参数证明的记录中，七条随套餐固定入口撤下，一条转为[历史规格](models/ernie-4.5-turbo-20260402.md)。缺口减少来自接入范围变化，不表示补齐了原参数。当前待核项见[百度来源清单](../../../source-gaps/providers/baidu.md)。
+
+## 2026-10-03 原始记录
+
 本轮实际读取国际模型目录与国内Coding Plan。国际目录ERNIE5.0输出65536、GLM5.2输出131072等不能直接证明国内qianfan.baidubce.com合同，未复制其数字或美元价格。国内普通模型路径补读最终跳转文档首页，不是目标规格。
 
 Coding Plan明确仅编程工具使用、专属BaseURL/API Key；FAQ明确当前套餐不支持图像理解。已移除套餐ERNIE4.5 Turbo的vision标签，保留原厂普通API视觉规格。GLM5.1官方抵扣为高峰4/低峰3，修正旧描述6；高峰时段随流量可变。页面固定modelName列表不含Kimi K2.6，但未以目录缺席直接删掉该历史套餐项，需更当前的Token Plan公告/控制台验证。MiniMaxM2.5标“即将下线”未给精确时间，不提前删除。

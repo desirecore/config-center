@@ -10,11 +10,17 @@
 - [compute/coding-plans/baidu-coding.json](access/coding-plans--baidu-coding.md)
 - [compute/model-specs/baidu.json](access/model-specs--baidu.md)
 
-## 模型
+## 百度国内按量模型
 
 - [`ernie-5.1`](models/ernie-5.1.md)
 - [`ernie-light-dt-1.0`](models/ernie-light-dt-1.0.md)
 - [`ernie-5.5-flash-preview`](models/ernie-5.5-flash-preview.md)
+
+## 旧版 Coding Plan 控制台选型
+
+- [`qianfan-code-latest`](models/qianfan-code-latest.md)
+
+## 已撤下的接入与历史规格
 
 - [`deepseek-v3.2`](models/deepseek-v3.2.md)
 - [`deepseek-v4-flash`](models/deepseek-v4-flash.md)
@@ -29,4 +35,3 @@
 - [`kimi-k2.6`](models/kimi-k2.6.md)
 - [`minimax-m2.5`](models/minimax-m2.5.md)
 - [`minimax-m2.7`](models/minimax-m2.7.md)
-- [`qianfan-code-latest`](models/qianfan-code-latest.md)
