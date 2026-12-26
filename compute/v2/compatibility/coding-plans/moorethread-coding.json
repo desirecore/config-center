@@ -2,7 +2,7 @@
   "id": "provider-moorethread-coding-001",
   "provider": "moorethread",
   "brandGroup": "moorethread",
-  "label": "摩尔线程 Token (Coding) Plan",
+  "label": "摩尔线程旧 Coding Plan（预设已下架）",
   "baseUrl": "https://api.mthreads.com/v1",
   "apiFormat": "openai-completions",
   "apiKeyRef": "",
@@ -10,9 +10,7 @@
   "enabled": false,
   "status": "unconfigured",
   "accessMode": "coding-plan",
-  "services": [
-    "chat"
-  ],
+  "services": [],
   "codingPlan": {
     "quotas": {},
     "usageTracking": {
@@ -20,23 +18,8 @@
       "consoleUrl": "https://www.mthreads.com/console"
     }
   },
-  "models": [
-    {
-      "modelName": "mt-coder",
-      "displayName": "MT Coder (Coding)",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "摩尔线程历史套餐标识。当前夸娥云接入地址和凭据不同，需单独核对。",
-      "capabilities": [
-        "chat",
-        "code"
-      ],
-      "source": "preset",
-      "extra": {
-        "deprecated": true,
-        "deprecationNotice": "旧预设的地址和型号尚未获原厂确认。夸娥云套餐请使用独立入口与专用密钥。"
-      }
-    }
-  ]
+  "tombstones": [
+    "mt-coder"
+  ],
+  "models": []
 }

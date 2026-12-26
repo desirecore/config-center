@@ -2,7 +2,7 @@
 
 [总索引](../../README.md) · [官网证据与边界](SOURCES.md) · [数据闭环核查](AUDIT.md)
 
-本目录包含 2 个单模型文件、2 个单接入面文件。旧入口与夸娥云分开登记。
+本目录包含 2 个单模型文件、2 个单接入面文件。旧入口已清空预设，夸娥云独立登记。
 
 ## 接入面
 
@@ -14,4 +14,4 @@
 
 - [`GLM-4.7`](models/glm-4.7.md)
 
-- [`mt-coder`](models/mt-coder.md)
+- 历史记录 [`mt-coder`](models/mt-coder.md)

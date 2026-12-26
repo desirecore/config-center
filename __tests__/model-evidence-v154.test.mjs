@@ -28,17 +28,12 @@ test('v154 两份逐项核查清单完整覆盖 v153 的基线文件和型号，
   }
 })
 
-test('云端短名和桌面邀测名的预算不通过家族前缀继承', () => {
-  for (const [file, ids] of [
-    ['desirecore', ['desirecore-flash']],
-    ['xiaomi', ['mimo-x-pro-preview', 'mimo-x-flash-preview']],
-  ]) {
-    const url = new URL(`../compute/model-specs/${file}.json`, import.meta.url)
-    const { specs } = JSON.parse(readFileSync(url, 'utf8'))
-    for (const id of ids) {
-      const spec = specs.find(s => s.id === id)
-      assert.deepEqual(spec.match, { exact: [id] })
-      assert.equal(spec.family, undefined)
-    }
+test('小米桌面邀测名不通过家族前缀继承', () => {
+  const url = new URL('../compute/model-specs/xiaomi.json', import.meta.url)
+  const { specs } = JSON.parse(readFileSync(url, 'utf8'))
+  for (const id of ['mimo-x-pro-preview', 'mimo-x-flash-preview']) {
+    const spec = specs.find(s => s.id === id)
+    assert.deepEqual(spec.match, { exact: [id] })
+    assert.equal(spec.family, undefined)
   }
 })

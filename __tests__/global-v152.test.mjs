@@ -115,7 +115,7 @@ test('无版本家族键和旧实时标识不携带从其他版本借来的数�
   }
   assert.equal(spec('openai:gpt-4o-realtime-preview').facts.contextWindow, 32000)
   assert.equal(spec('anthropic:claude-opus-5-6').facts.contextWindow, 1000000)
-  assert.equal(spec('desirecore:desirecore-flash').routing.eligibleForAgent, false)
+  assert.equal(spec('desirecore:desirecore-flash'), undefined)
 })
 
 test('Sonar 的旧兼容请求名独立匹配，内置检索和外部工具分开核对', () => {
@@ -182,7 +182,5 @@ test('Codex 会话和 Claude 家族的补证限于文本对话，不能推定其
       ['spec.capabilities.0', 'a-family-overview-v155'],
     ])
   }
-  const [flash] = sources('desirecore', 'desirecore-flash')
-  assert.equal(flash.status, 'pending')
-  assert.deepEqual(flash.fieldSources, [])
+  assert.deepEqual(sources('desirecore', 'desirecore-flash'), [])
 })

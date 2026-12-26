@@ -1,5 +1,7 @@
 # DesireCore 官网证据
 
+本仓已在[批次 156](../../../source-rechecks/2026-12-26/v156.md)移除这条共享规格。下列记录只说明原始参数的来历与证据范围。
+
 ### desirecore-compute
 
 [算力服务配置](https://docs.desirecore.com/user-guide/settings/compute-service) 说明官方云端算力会在登录后同步账号可用模型。本页未公布 `desirecore-flash` 的参数。该型号的配置值来自 [GPT-6.2 Sol 共享规格](../openai/models/gpt-6.2-sol.md#computemodel-specsopenaijson)。

@@ -2,12 +2,16 @@
 
 [官网证据](../SOURCES.md) · [共享规格配置](../../../../../compute/model-specs/desirecore.json)
 
-客户端以精确模型 ID 匹配共享规格。云端接入和计费由账号模型目录下发。
+共享规格文件保留空列表，现行预设不包含云端模型参数。
 
 <!-- source-config: compute/model-specs/desirecore.json -->
-<!-- source-config-fingerprint: 750777e660f6d0ca34e3b2ecfc837efe6d279e4689cbc4c48a8bc992428256c0 -->
+<!-- source-config-fingerprint: 0b081b4eda158aafade8cb339b417d39678e720e2b81f310c27db031095581f0 -->
 
-## 关联模型
+## 2026-12-26 批次 156
+
+已移除本仓的精确匹配、推理选项和借用的预算。[云端模型列表](../SOURCES.md#dc-model-selection-v155)仍由账号服务独立下发，本批不控制服务器的模型可见性。
+
+## 历史模型
 
 - [`desirecore-flash`](../models/desirecore-flash.md)
 
@@ -16,7 +20,7 @@
 {
   "formatVersion": 1,
   "supplier": "desirecore",
-  "checkedAt": "2026-11-30",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

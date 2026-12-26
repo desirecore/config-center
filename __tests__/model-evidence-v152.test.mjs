@@ -18,7 +18,7 @@ test('同传不再默认指向通用对话协议，旧 ID 只有历史规格和�
   assert.equal(spec('volcengine:volc-simultaneous').lifecycle.status, 'historical')
 })
 
-test('夸娥云独立凭据与精确大写型号不继承其他 GLM 套餐，旧接入不借用官方限额', () => {
+test('夸娥云独立凭据与精确大写型号不继承其他 GLM 套餐', () => {
   const kuae = read('compute/coding-plans/moorethread-kuae-coding.json')
   const old = read('compute/coding-plans/moorethread-coding.json')
   assert.equal(kuae.enabled, false)
@@ -28,17 +28,16 @@ test('夸娥云独立凭据与精确大写型号不继承其他 GLM 套餐，旧
   assert.equal(kuae.apiKeyRef, 'moorethread-kuae-coding')
   assert.notEqual(kuae.apiKeyRef, old.apiKeyRef)
   assert.deepEqual(kuae.models.map(m => m.modelName), ['GLM-4.7'])
-  assert.ok(old.models.some(m => m.modelName === 'mt-coder'))
-  for (const plan of [kuae, old]) {
-    const row = plan.models[0]
-    const entry = access(plan.id, row.modelName)
-    assert.equal(entry.binding.kind, plan === kuae ? 'access-local' : 'dynamic')
-    assert.equal(entry.modelRef, null)
-    assert.deepEqual(entry.billing, [])
-    for (const key of ['contextWindow', 'maxOutputTokens', 'inputPrice', 'outputPrice']) {
-      assert.equal(row[key], undefined)
-      assert.equal(entry.overrides[key], undefined)
-    }
+  assert.deepEqual(old.models, [])
+  assert.deepEqual(old.tombstones, ['mt-coder'])
+  const row = kuae.models[0]
+  const entry = access(kuae.id, row.modelName)
+  assert.equal(entry.binding.kind, 'access-local')
+  assert.equal(entry.modelRef, null)
+  assert.deepEqual(entry.billing, [])
+  for (const key of ['contextWindow', 'maxOutputTokens', 'inputPrice', 'outputPrice']) {
+    assert.equal(row[key], undefined)
+    assert.equal(entry.overrides[key], undefined)
   }
 })
 

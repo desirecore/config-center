@@ -1,8 +1,12 @@
 # desirecore-flash 模型来源
 
+## 2026-12-26 批次 156
+
+已移除本仓的精确匹配、推理选项和借用的预算。[云端模型列表](../SOURCES.md#dc-model-selection-v155)仍由账号服务独立下发，本批不控制服务器的模型可见性。以下旧参数与证据指纹仅作历史记录。
+
 [共享规格配置](../../../../../compute/model-specs/desirecore.json) · [官网证据](../SOURCES.md)
 
-目录参数复制自 [GPT-6.2 Sol 共享规格](../../openai/models/gpt-6.2-sol.md#computemodel-specsopenaijson)。云端实际限额、推理档位和账号可用性待核实。
+旧目录参数复制自 [GPT-6.2 Sol 共享规格](../../openai/models/gpt-6.2-sol.md#computemodel-specsopenaijson)。云端实际限额、推理档位和账号可用性待核实。
 
 ## 2026-12-26 批次 155 核查
 
@@ -24,7 +28,7 @@
 
 **共享规格**　已查算力配置与账号指南，没有公开此云端 ID 的独立窗口、输出及推理合同。保留原有本仓规划值与手动边界，不能按同名或其他厂商的模型推定接入保证。 [dc-compute-v151](../SOURCES.md#dc-compute-v151) [dc-setup-v151](../SOURCES.md#dc-setup-v151)
 
-<!-- source-details: {"config":"compute/model-specs/desirecore.json","id":"desirecore-flash"} -->
+<!-- historical-source-details: {"config":"compute/model-specs/desirecore.json","id":"desirecore-flash"} -->
 ```json
 {
   "spec": {
@@ -67,13 +71,13 @@
   }
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/model-specs/desirecore.json -->
+<!-- historical-source-config: compute/model-specs/desirecore.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `desirecore-flash` | 1050000 / 128000 | 非计价主数据 | 待核实 | [desirecore-compute](../SOURCES.md#desirecore-compute)、[dc-compute-v151](../SOURCES.md#dc-compute-v151)、[dc-setup-v151](../SOURCES.md#dc-setup-v151)、[dc-selection-v152](../SOURCES.md#dc-selection-v152)、[dc-proxy-v152](../SOURCES.md#dc-proxy-v152)、[dc-router-v152](../SOURCES.md#dc-router-v152)、[dc-proxy-list-v154](../SOURCES.md#dc-proxy-list-v154)、[dc-scopes-v154](../SOURCES.md#dc-scopes-v154)、[dc-concept-v155](../SOURCES.md#dc-concept-v155)、[dc-model-selection-v155](../SOURCES.md#dc-model-selection-v155)、[dc-supported-v155](../SOURCES.md#dc-supported-v155) | pending | `9cce1988d6d0fd72680397b5185bdb3eb5b09165961118c2118bbcd6406037b9` |
+| 旧 `desirecore-flash` | 1050000 / 128000 | 非计价主数据 | 待核实 | [desirecore-compute](../SOURCES.md#desirecore-compute)、[dc-compute-v151](../SOURCES.md#dc-compute-v151)、[dc-setup-v151](../SOURCES.md#dc-setup-v151)、[dc-selection-v152](../SOURCES.md#dc-selection-v152)、[dc-proxy-v152](../SOURCES.md#dc-proxy-v152)、[dc-router-v152](../SOURCES.md#dc-router-v152)、[dc-proxy-list-v154](../SOURCES.md#dc-proxy-list-v154)、[dc-scopes-v154](../SOURCES.md#dc-scopes-v154)、[dc-concept-v155](../SOURCES.md#dc-concept-v155)、[dc-model-selection-v155](../SOURCES.md#dc-model-selection-v155)、[dc-supported-v155](../SOURCES.md#dc-supported-v155) | pending | `9cce1988d6d0fd72680397b5185bdb3eb5b09165961118c2118bbcd6406037b9` |
 
 <!-- source-metadata:start -->
 ```json

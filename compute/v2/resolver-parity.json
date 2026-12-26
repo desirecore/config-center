@@ -3304,18 +3304,6 @@
       "blockedReasons": []
     },
     {
-      "accessId": "provider-moorethread-coding-001",
-      "apiModelId": "mt-coder",
-      "digest": "5f5669b3a044bec718cf246336bbafea0c151f2af6edd6adc54613d6b8ec5432",
-      "selectable": false,
-      "effectiveApiFormat": "openai-completions",
-      "effectiveApiModelId": "mt-coder",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": true,
-      "blockedReasons": []
-    },
-    {
       "accessId": "provider-tencent-tokenhub-plan-001",
       "apiModelId": "tc-code-latest",
       "digest": "62af0971d5ec3bdb4a3079fe7128e6866aa33776abd3bf542f4febafdc1c2a30",
