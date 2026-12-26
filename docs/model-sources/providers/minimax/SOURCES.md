@@ -183,6 +183,74 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
 
 [官方正文](https://platform.minimax.cn/docs/api-reference/video-generation-i2v.md) · 2026-12-26。Hailuo 图生视频分辨率与时长的对应关系，02 额外支持 512P。
 
+## 2026-12-26 批次 151 逐项复核
+
+按量 API 的音视频限制和套餐权益分开处理。M Plan 与仍在续费的旧 Token Plan 名单并不相同，未从按量原价外推免费配额。归档版本只标记历史状态。
+
+### mm-list-v151
+
+[官方入口](https://platform.minimax.cn/docs/faq/models.md) · `fetched`。原厂现行与历史型号，区分已下线、兼容保留和音乐仅存量账号开放。
+
+### mm-fees-v151
+
+[官方入口](https://platform.minimax.cn/docs/pricing/overview.md) · `fetched`。国内按量视频根据分辨率、时长和生成方式分别计费。
+
+### mm-i2v-v151
+
+[官方入口](https://platform.minimax.cn/docs/api-reference/video-generation-i2v.md) · `fetched`。图生视频的版本、时长、分辨率与异步请求。
+
+### mm-t2v-v151
+
+[官方入口](https://platform.minimax.cn/docs/api-reference/video-generation-t2v.md) · `fetched`。文生视频及运镜型号的时长和分辨率。
+
+### mm-s2v-v151
+
+[官方入口](https://platform.minimax.cn/docs/api-reference/video-generation-s2v.md) · `fetched`。主体参考视频的单一主体与异步任务。
+
+### mm-h3-v151
+
+[官方入口](https://platform.minimax.cn/docs/api-reference/video-generation-v2-create.md) · `fetched`。V2 视频创建合同中 H3 与 H3 Max 的输入、时长和分辨率。
+
+### mm-cover-v151
+
+[官方入口](https://platform.minimax.cn/docs/api-reference/music-cover-preprocess.md) · `fetched`。翻唱参考音频的大小、时长和支持格式。
+
+### mm-music-v151
+
+[官方入口](https://platform.minimax.cn/docs/api-reference/music-generation.md) · `fetched`。Music 2.6 歌词与纯音乐模式，付费账号存量限制。
+
+### mm-t2i-v151
+
+[官方入口](https://platform.minimax.cn/docs/api-reference/image-generation-t2i.md) · `fetched`。文生图旧版 01 的提示词限制与 Live 画风选项。
+
+### mm-i2i-v151
+
+[官方入口](https://platform.minimax.cn/docs/api-reference/image-generation-i2i.md) · `fetched`。图生图与主体参考。
+
+### mm-sub-v151
+
+[官方入口](https://platform.minimax.cn/docs/m-plan/intro.md) · `fetched`。M Plan 各档位的模型类别与周额度。
+
+### mm-legacy-v151
+
+[官方入口](https://platform.minimax.cn/docs/m-plan/token-plan-notice.md) · `fetched`。旧 Token Plan 的续费和权益保留规则，未公布旧媒体 ID 的逐日额度。
+
+### mm-tools-v151
+
+[官方入口](https://platform.minimax.cn/docs/m-plan/other-tools.md) · `fetched`。M4 订阅调用 ID 和始终思考要求。所列 512K 是客户端配置示例。
+
+### mm-faq-v151
+
+[官方入口](https://platform.minimax.cn/docs/m-plan/faq.md) · `fetched`。订阅与按量密钥不同，额度扣减和支持范围按账号区分。
+
+### mm-speech-v151
+
+[官方入口](https://platform.minimax.cn/docs/api-reference/speech-t2a-http.md) · `fetched`。同步语音公开模型枚举，只证明原厂接口，不独立证明某套餐可调用。
+
+### mm-text01-v151
+
+[官方入口](https://huggingface.co/MiniMaxAI/MiniMax-Text-01) · `fetched`。原厂权重卡区分训练上下文 100 万和权重推理最长 400 万，未确认旧 API 实际输出上限。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -489,6 +557,166 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
       "retrieval": "fetched",
       "contentSha256": "a91bc090b661aba81d178d9a15a3207326813a89c94cfe2a8b0f564ab791cc8c",
       "scope": "Hailuo 图生视频分辨率与时长的对应关系，02 额外支持 512P。"
+    },
+    {
+      "id": "mm-list-v151",
+      "url": "https://platform.minimax.cn/docs/faq/models.md",
+      "resolvedUrl": "https://platform.minimax.cn/docs/faq/models.md",
+      "kind": "official-doc",
+      "scope": "原厂现行与历史型号，区分已下线、兼容保留和音乐仅存量账号开放。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "3b2f92a2be0c9d758acfcd5df2c399d5d1eb3debfbe80a5917a1de0ad2e80f04"
+    },
+    {
+      "id": "mm-fees-v151",
+      "url": "https://platform.minimax.cn/docs/pricing/overview.md",
+      "resolvedUrl": "https://platform.minimax.cn/docs/pricing/overview.md",
+      "kind": "official-doc",
+      "scope": "国内按量视频根据分辨率、时长和生成方式分别计费。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "a3c45572fee4accfb7d24a0a919a30a498215c1f97195a6f7bc8a13aa1ef6f71"
+    },
+    {
+      "id": "mm-i2v-v151",
+      "url": "https://platform.minimax.cn/docs/api-reference/video-generation-i2v.md",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/video-generation-i2v.md",
+      "kind": "official-doc",
+      "scope": "图生视频的版本、时长、分辨率与异步请求。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "a91bc090b661aba81d178d9a15a3207326813a89c94cfe2a8b0f564ab791cc8c"
+    },
+    {
+      "id": "mm-t2v-v151",
+      "url": "https://platform.minimax.cn/docs/api-reference/video-generation-t2v.md",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/video-generation-t2v.md",
+      "kind": "official-doc",
+      "scope": "文生视频及运镜型号的时长和分辨率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "8cd5db8ef7e6020b15d4e226c35fe434cdb263417423e847293296b731d65419"
+    },
+    {
+      "id": "mm-s2v-v151",
+      "url": "https://platform.minimax.cn/docs/api-reference/video-generation-s2v.md",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/video-generation-s2v.md",
+      "kind": "official-doc",
+      "scope": "主体参考视频的单一主体与异步任务。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "85bfb3e118de35b0985155311fda71998d2d32f3460cb127d1e73ca2190cf64a"
+    },
+    {
+      "id": "mm-h3-v151",
+      "url": "https://platform.minimax.cn/docs/api-reference/video-generation-v2-create.md",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/video-generation-v2-create.md",
+      "kind": "official-doc",
+      "scope": "V2 视频创建合同中 H3 与 H3 Max 的输入、时长和分辨率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "4e6121264785953b73696264a0409687638328b40ae48638c36c04c8915204ca"
+    },
+    {
+      "id": "mm-cover-v151",
+      "url": "https://platform.minimax.cn/docs/api-reference/music-cover-preprocess.md",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/music-cover-preprocess.md",
+      "kind": "official-doc",
+      "scope": "翻唱参考音频的大小、时长和支持格式。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "52cfcc2276f67b66c7000d7839dcb935f7f1f2b86914ce6fca7412c02c1d31a1"
+    },
+    {
+      "id": "mm-music-v151",
+      "url": "https://platform.minimax.cn/docs/api-reference/music-generation.md",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/music-generation.md",
+      "kind": "official-doc",
+      "scope": "Music 2.6 歌词与纯音乐模式，付费账号存量限制。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "8a26666efc10d1573b66c3614f7b741af4e02f856790beddb66fbb1855182177"
+    },
+    {
+      "id": "mm-t2i-v151",
+      "url": "https://platform.minimax.cn/docs/api-reference/image-generation-t2i.md",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/image-generation-t2i.md",
+      "kind": "official-doc",
+      "scope": "文生图旧版 01 的提示词限制与 Live 画风选项。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "7cec01bd1cae63cf9b5aedc18308691e11ef7f54f22b09b0c7d4d1209ca0c2e3"
+    },
+    {
+      "id": "mm-i2i-v151",
+      "url": "https://platform.minimax.cn/docs/api-reference/image-generation-i2i.md",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/image-generation-i2i.md",
+      "kind": "official-doc",
+      "scope": "图生图与主体参考。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "b30a3f57e866852a81e0469ee226fbfc0b5d65303e479ac80eb6c5cbad0fe387"
+    },
+    {
+      "id": "mm-sub-v151",
+      "url": "https://platform.minimax.cn/docs/m-plan/intro.md",
+      "resolvedUrl": "https://platform.minimax.cn/docs/m-plan/intro.md",
+      "kind": "official-doc",
+      "scope": "M Plan 各档位的模型类别与周额度。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "bd25accc3180a1e146c12b1a5cfb71c9dd76fc852076604220a8d143537c1bd9"
+    },
+    {
+      "id": "mm-legacy-v151",
+      "url": "https://platform.minimax.cn/docs/m-plan/token-plan-notice.md",
+      "resolvedUrl": "https://platform.minimax.cn/docs/m-plan/token-plan-notice.md",
+      "kind": "official-doc",
+      "scope": "旧 Token Plan 的续费和权益保留规则，未公布旧媒体 ID 的逐日额度。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "bd75fd8162dc582faa6aee464fa030f3e26f1bdc96b9940650192e70940dec28"
+    },
+    {
+      "id": "mm-tools-v151",
+      "url": "https://platform.minimax.cn/docs/m-plan/other-tools.md",
+      "resolvedUrl": "https://platform.minimax.cn/docs/m-plan/other-tools.md",
+      "kind": "official-doc",
+      "scope": "M4 订阅调用 ID 和始终思考要求。所列 512K 是客户端配置示例。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "817eafd48c96eb6c731eadf6cea49f28907c9e8985a6bf4d1ab00115cd702468"
+    },
+    {
+      "id": "mm-faq-v151",
+      "url": "https://platform.minimax.cn/docs/m-plan/faq.md",
+      "resolvedUrl": "https://platform.minimax.cn/docs/m-plan/faq.md",
+      "kind": "official-doc",
+      "scope": "订阅与按量密钥不同，额度扣减和支持范围按账号区分。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "0acd651bd53058737e326987f2c310a2be14196094adc6c58070d1e8ed92c618"
+    },
+    {
+      "id": "mm-speech-v151",
+      "url": "https://platform.minimax.cn/docs/api-reference/speech-t2a-http.md",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/speech-t2a-http.md",
+      "kind": "official-doc",
+      "scope": "同步语音公开模型枚举，只证明原厂接口，不独立证明某套餐可调用。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "cb1f1b87a855a3295873d231cca207e2e565f0b7ffdd587acf921cd9cb31b1b4"
+    },
+    {
+      "id": "mm-text01-v151",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-Text-01",
+      "resolvedUrl": "https://huggingface.co/MiniMaxAI/MiniMax-Text-01",
+      "kind": "official-repository",
+      "scope": "原厂权重卡区分训练上下文 100 万和权重推理最长 400 万，未确认旧 API 实际输出上限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "a8b735fbc0545b042e4e676c79a5bc4aa98cbd06ea0ef55d93e41370c8290f12"
     }
   ]
 }

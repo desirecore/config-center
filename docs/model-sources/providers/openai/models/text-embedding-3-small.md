@@ -5,6 +5,10 @@
 - 精确模型 ID：`text-embedding-3-small`。
 - 首次记录于 2026-10-03，迁移时未提高核验状态。2026-12-26 的复核仅覆盖下列字段。
 
+## 2026-12-26 批次 151 核查
+
+**共享规格**　官方嵌入指南和端点参考明确每条文本最多 8192 token。该值是单条输入预算，多条输入的请求总量另有限制。 [o-embeddings-v151](../SOURCES.md#o-embeddings-v151) [o-embedding-limit-v151](../SOURCES.md#o-embedding-limit-v151)
+
 ## 2026-12-26 批次 150 核查
 
 原厂嵌入请求每百万输入 token 0.02 美元。该型号页未单列窗口，保留既有窗口及其原核验范围。[openai-text-embedding-3-small-v150](../SOURCES.md#openai-text-embedding-3-small-v150)
@@ -72,7 +76,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `text-embedding-3-small` | 8192 / 未声明 | 非计价主数据 | `id`→[openai-text-embedding-3-small-v150](../SOURCES.md#openai-text-embedding-3-small-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-text-embedding-3-small-v150](../SOURCES.md#openai-text-embedding-3-small-v150) | partial | `9047608ab8629ce50f1902ce8ac44bee650f828593574f84b2a1097785a8d062` |
+| `text-embedding-3-small` | 8192 / 未声明 | 非计价主数据 | `id`→[o-embeddings-v151](../SOURCES.md#o-embeddings-v151)、`spec.contextWindow`→[o-embeddings-v151](../SOURCES.md#o-embeddings-v151)、`spec.serviceType`→[o-embeddings-v151](../SOURCES.md#o-embeddings-v151) | [openai-models](../SOURCES.md#openai-models)、[openai-text-embedding-3-small-v150](../SOURCES.md#openai-text-embedding-3-small-v150)、[o-embeddings-v151](../SOURCES.md#o-embeddings-v151)、[o-embedding-limit-v151](../SOURCES.md#o-embedding-limit-v151) | partial | `9047608ab8629ce50f1902ce8ac44bee650f828593574f84b2a1097785a8d062` |
 
 ## 下次更新核查
 

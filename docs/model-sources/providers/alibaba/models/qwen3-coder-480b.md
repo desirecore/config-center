@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`qwen3-coder-480b`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录于 2026-10-03 迁移。此次补证范围见下文，尚未实测账号。
+
+## 2026-12-26 字段复核
+
+官方模型卡的完整匹配名为 Qwen/Qwen3-Coder-480B-A35B-Instruct，原生窗口为 262144。本仓短 ID 不是原厂调用名，未证明单次输出也能达到 262144。 [ali-model-480-review-20261226](../SOURCES.md#ali-model-480-review-20261226)
 
 ## 适用接入面
 
@@ -43,7 +47,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3-coder-480b` | 262144 / 262144 | 非计价主数据 | 待核实 | [qwen-pricing](../SOURCES.md#qwen-pricing) | pending | `95a6f8061b8af088ee0ab049de5bdef1761c7fb2e2e45172597a22175d27438b` |
+| `qwen3-coder-480b` | 262144 / 262144 | 非计价主数据 | `spec.contextWindow`→[ali-model-480-review-20261226](../SOURCES.md#ali-model-480-review-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-model-480-review-20261226](../SOURCES.md#ali-model-480-review-20261226) | partial | `95a6f8061b8af088ee0ab049de5bdef1761c7fb2e2e45172597a22175d27438b` |
 
 ## 下次更新核查
 
@@ -58,7 +62,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

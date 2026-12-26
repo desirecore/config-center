@@ -1,7 +1,7 @@
 {
   "id": "provider-stability-001",
   "provider": "stability",
-  "label": "Stability SDXL",
+  "label": "Stability AI 图像服务（已退役）",
   "baseUrl": "https://api.stability.ai/v2beta",
   "apiFormat": "stability-rest-api",
   "apiKeyRef": "stability",
@@ -9,35 +9,11 @@
   "enabled": false,
   "status": "unconfigured",
   "priceCurrency": "USD",
-  "services": [
-    "image_gen"
+  "services": [],
+  "tombstones": [
+    "stable-diffusion-3.5-large",
+    "sd3.5-large",
+    "sd3-large"
   ],
-  "models": [
-    {
-      "modelName": "stable-diffusion-3.5-large",
-      "displayName": "Stable Diffusion 3.5 Large",
-      "serviceType": ["image_gen"],
-      "description": "Stability AI 旗舰文生图模型",
-      "capabilities": [
-        "image_generation",
-        "high_quality",
-        "controllable"
-      ],
-      "extra": {
-        "supportedImageSizes": [
-          "1024x1024",
-          "1152x896",
-          "896x1152",
-          "1216x832",
-          "832x1216"
-        ],
-        "supportedStyles": [
-          "photographic",
-          "digital-art",
-          "anime",
-          "comic-book"
-        ]
-      }
-    }
-  ]
+  "models": []
 }

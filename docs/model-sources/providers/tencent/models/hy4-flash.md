@@ -15,6 +15,10 @@
 
 12 月 24 日更新后的 TokenHub 列表将 `hy4-flash` 标为 Hy4.1 flash。沿用共享 ID 及十进制预算。仅把 [OpenRouter 精确 ID](../../openrouter/models/tencent--hy4.1-flash.md) 加入匹配，托管价格与输出限制单独维护。
 
+## 2026-12-26 批次 151 复核
+
+**套餐接入**  个人套餐名单和积分表均确认 hy4-flash。额度按套餐抵扣，未单列独立窗口、输出和思考档位，按量数值不作为套餐证明。 [teplan-v151](../SOURCES.md#teplan-v151)、[teprice-v151](../SOURCES.md#teprice-v151)
+
 ## 字段级来源记录
 
 ### compute/model-specs/tencent.json
@@ -141,7 +145,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `hy4-flash` | 1000000 / 64000 | 套餐：未声明 / 未声明 | `modelName`→[tx-plan-20261226](../SOURCES.md#tx-plan-20261226) | [tx-plan-20261226](../SOURCES.md#tx-plan-20261226)、[tx-models-20261226](../SOURCES.md#tx-models-20261226)、[tx-thinking-20261226](../SOURCES.md#tx-thinking-20261226) | partial | `269397fc8e47bb1cf6cfcedd18d4c8f69bb521522624fed65d7eb469e81c7188` |
+| `hy4-flash` | 1000000 / 64000 | 套餐：未声明 / 未声明 | `modelName`→[teplan-v151](../SOURCES.md#teplan-v151) | [teplan-v151](../SOURCES.md#teplan-v151)、[teprice-v151](../SOURCES.md#teprice-v151)、[tx-plan-20261226](../SOURCES.md#tx-plan-20261226)、[tx-models-20261226](../SOURCES.md#tx-models-20261226)、[tx-thinking-20261226](../SOURCES.md#tx-thinking-20261226) | partial | `269397fc8e47bb1cf6cfcedd18d4c8f69bb521522624fed65d7eb469e81c7188` |
 
 ## 待核实项
 

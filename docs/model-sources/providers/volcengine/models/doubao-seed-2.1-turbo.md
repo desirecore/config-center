@@ -3,7 +3,7 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`doubao-seed-2.1-turbo`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
@@ -16,6 +16,12 @@
 方舟 Coding Plan 个人版于 2026-10-09 正式下线该套餐入口，已登记套餐墓碑。原记录仅供历史核对，其他渠道状态单独判断。[ark-cp-eos-20261226](../SOURCES.md#ark-cp-eos-20261226)
 
 按量入口使用 doubao-seed-2-1-turbo-260628。官方同时列出 256K 窗口、输入、输出和思维链，各项不能相加。输出按二进制 K 记为 262144，已有窗口 256000 仍按保守预算处理。共享规格的数值不据此提高。基准价格仅指非音频常规推理。[ark-api-list-20261226](../SOURCES.md#ark-api-list-20261226)、[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格**  按量配置显式绑定 260628 快照，官方为 256K 窗口、最大输出 256K，支持深度思考。更正为 262144，独立套餐合同不受影响。 [ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-chat-v151](../SOURCES.md#ark-chat-v151)
+
+**按量接入**  直连接入明确请求 260628 日期版本。按官方 256K 记 262144 窗口、输入与输出，输入上限仅进 V2 按量接入。 [ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-chat-v151](../SOURCES.md#ark-chat-v151)
 
 ## 字段级来源记录
 
@@ -34,7 +40,7 @@
     "vision"
   ],
   "description": "火山方舟豆包 Seed 2.1 Turbo，高吞吐低成本生产模型，适合规模化 Agent 和 Coding 调用",
-  "contextWindow": 256000,
+  "contextWindow": 262144,
   "maxOutputTokens": 262144,
   "capabilities": [
     "chat",
@@ -66,7 +72,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-2.1-turbo` | 256000 / 262144 | CNY：3 / 15 | `inputPrice`→[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)、`outputPrice`→[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)、`apiModelId`→[ark-api-list-20261226](../SOURCES.md#ark-api-list-20261226)、`maxOutputTokens`→[ark-api-list-20261226](../SOURCES.md#ark-api-list-20261226)、`extra.cacheHitPrice`→[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)、`extra.cacheStoragePricePerMillionTokenHour`→[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226) | [ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)、[ark-api-list-20261226](../SOURCES.md#ark-api-list-20261226)、[volcengine-models](../SOURCES.md#volcengine-models) | partial | `04c47b104f3f02ce84131904c86c73bebc6352021266b905b7e69dab24142518` |
+| `doubao-seed-2.1-turbo` | 262144 / 262144 | CNY：3 / 15 | `inputPrice`→[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)、`outputPrice`→[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)、`apiModelId`→[ark-table-v151](../SOURCES.md#ark-table-v151)、`maxOutputTokens`→[ark-table-v151](../SOURCES.md#ark-table-v151)、`extra.cacheHitPrice`→[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)、`extra.cacheStoragePricePerMillionTokenHour`→[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)、`contextWindow`→[ark-table-v151](../SOURCES.md#ark-table-v151) | [ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-chat-v151](../SOURCES.md#ark-chat-v151)、[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)、[ark-api-list-20261226](../SOURCES.md#ark-api-list-20261226)、[volcengine-models](../SOURCES.md#volcengine-models) | partial | `70031be7b192f73ef04a36b5078215c608ff53b4ea5a04cefe31bc8bcb4e0a82` |
 
 ### 历史记录 compute/coding-plans/volcengine-coding.json
 
@@ -111,35 +117,40 @@
 <!-- source-details: {"config":"compute/model-specs/volcengine.json","id":"doubao-seed-2.1-turbo"} -->
 ```json
 {
-  "spec.contextWindow": 256000,
-  "spec.maxOutputTokens": 128000,
-  "spec.serviceType": [
-    "chat"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "reasoning",
-    "code",
-    "multilingual",
-    "long_context",
-    "tool_use",
-    "vision"
-  ],
-  "spec.supportsReasoning": true,
-  "routing.tier": "balanced",
-  "routing.routingPriority": 40,
-  "routing.eligibleForAgent": true,
-  "routing.reasoning": {
-    "supportedModes": [
-      "auto",
-      "off",
-      "minimal",
-      "low",
-      "medium",
-      "high",
-      "xhigh"
+  "spec": {
+    "contextWindow": 262144,
+    "maxOutputTokens": 262144,
+    "capabilities": [
+      "chat",
+      "reasoning",
+      "code",
+      "multilingual",
+      "long_context",
+      "tool_use",
+      "vision"
     ],
-    "defaultMode": "medium"
+    "serviceType": [
+      "chat"
+    ],
+    "supportsReasoning": true
+  },
+  "routing": {
+    "tier": "balanced",
+    "routingPriority": 40,
+    "eligibleForAgent": true,
+    "defaultReference": false,
+    "reasoning": {
+      "supportedModes": [
+        "auto",
+        "off",
+        "minimal",
+        "low",
+        "medium",
+        "high",
+        "xhigh"
+      ],
+      "defaultMode": "medium"
+    }
   }
 }
 ```
@@ -149,7 +160,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-2.1-turbo` | 256000 / 128000 | 非计价主数据 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `e1880f0f1399ca206066da2239ff08112daa522032bf434c304a69cc06f1b876` |
+| `doubao-seed-2.1-turbo` | 262144 / 262144 | 非计价主数据 | `spec.contextWindow`→[ark-table-v151](../SOURCES.md#ark-table-v151)、`spec.maxOutputTokens`→[ark-table-v151](../SOURCES.md#ark-table-v151)、`spec.supportsReasoning`→[ark-table-v151](../SOURCES.md#ark-table-v151) | [ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-chat-v151](../SOURCES.md#ark-chat-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | partial | `e56ba1e599d6204dbe0a9a023522f3c800d081eb6a43dc2a839ea804f87c23df` |
 
 ## 下次更新核查
 

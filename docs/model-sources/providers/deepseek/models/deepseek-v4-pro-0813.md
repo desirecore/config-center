@@ -3,11 +3,15 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`deepseek-v4-pro-0813`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 
 ## 适用接入面
 
 - [compute/model-specs/deepseek.json](../access/model-specs--deepseek.md)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格**　官方价格页将直连 Pro 映射到 0813 版本。1M 上下文和 384K 输出按十进制，支持思考。权重最大位置数独立，不改变套餐限额。 [ds-now-v151](../SOURCES.md#ds-now-v151) [ds-0813-v151](../SOURCES.md#ds-0813-v151) [ds-aug-v151](../SOURCES.md#ds-aug-v151)
 
 ## 字段级来源记录
 
@@ -22,35 +26,30 @@
 <!-- source-details: {"config":"compute/model-specs/deepseek.json","id":"deepseek-v4-pro-0813"} -->
 ```json
 {
-  "spec.contextWindow": 1000000,
-  "spec.maxOutputTokens": 384000,
-  "spec.serviceType": [
-    "chat",
-    "reasoning"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "reasoning",
-    "deep_thinking",
-    "code",
-    "math",
-    "science",
-    "multilingual",
-    "tool_use"
-  ],
-  "spec.supportsReasoning": true,
-  "spec.defaultTemperature": 1,
-  "routing.tier": "flagship",
-  "routing.routingPriority": 30,
-  "routing.eligibleForAgent": true,
-  "routing.reasoning": {
-    "supportedModes": [
-      "auto",
-      "low",
-      "high",
-      "max"
+  "spec": {
+    "contextWindow": 1000000,
+    "maxOutputTokens": 384000,
+    "capabilities": [
+      "chat",
+      "reasoning",
+      "deep_thinking",
+      "code",
+      "math",
+      "science",
+      "multilingual",
+      "tool_use"
     ],
-    "defaultMode": "high"
+    "serviceType": [
+      "chat",
+      "reasoning"
+    ],
+    "defaultTemperature": 1,
+    "supportsReasoning": true,
+    "extra": {
+      "supportsThinking": true,
+      "thinkingDefault": true
+    },
+    "description": "DeepSeek V4 Pro 0813 版本，1.6T MoE 架构，100 万上下文"
   }
 }
 ```
@@ -60,7 +59,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-v4-pro-0813` | 1000000 / 384000 | 非计价主数据 | `id`→[deepseek-pricing](../SOURCES.md#deepseek-pricing) | [deepseek-pricing](../SOURCES.md#deepseek-pricing) | partial | `046bdb28174244880767f8d83990424ec87d77c9350b000cb7212316386d9484` |
+| `deepseek-v4-pro-0813` | 1000000 / 384000 | 非计价主数据 | `id`→[deepseek-pricing](../SOURCES.md#deepseek-pricing)、`spec.contextWindow`→[ds-now-v151](../SOURCES.md#ds-now-v151)、`spec.maxOutputTokens`→[ds-now-v151](../SOURCES.md#ds-now-v151)、`spec.supportsReasoning`→[ds-now-v151](../SOURCES.md#ds-now-v151) | [deepseek-pricing](../SOURCES.md#deepseek-pricing)、[ds-now-v151](../SOURCES.md#ds-now-v151)、[ds-0813-v151](../SOURCES.md#ds-0813-v151)、[ds-aug-v151](../SOURCES.md#ds-aug-v151) | partial | `046bdb28174244880767f8d83990424ec87d77c9350b000cb7212316386d9484` |
 
 ## 下次更新核查
 
@@ -75,7 +74,7 @@
 {
   "formatVersion": 1,
   "supplier": "deepseek",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

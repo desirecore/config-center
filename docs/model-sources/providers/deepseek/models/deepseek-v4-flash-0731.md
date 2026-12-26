@@ -3,11 +3,15 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`deepseek-v4-flash-0731`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 
 ## 适用接入面
 
 - [compute/model-specs/deepseek.json](../access/model-specs--deepseek.md)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格**　0731 版本按 1M 家族窗口保留 1000000 的保守预算。官方权重最大位置数为 1048576。更新日志核实此版本支持思考，不推定百炼套餐的单次输出上限。 [ds-0731-v151](../SOURCES.md#ds-0731-v151) [ds-events-v151](../SOURCES.md#ds-events-v151) [ds-aug-v151](../SOURCES.md#ds-aug-v151)
 
 ## 字段级来源记录
 
@@ -22,32 +26,28 @@
 <!-- source-details: {"config":"compute/model-specs/deepseek.json","id":"deepseek-v4-flash-0731"} -->
 ```json
 {
-  "spec.contextWindow": 1000000,
-  "spec.maxOutputTokens": 384000,
-  "spec.serviceType": [
-    "chat",
-    "reasoning"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "code",
-    "reasoning",
-    "deep_thinking",
-    "multilingual",
-    "tool_use"
-  ],
-  "spec.supportsReasoning": true,
-  "spec.defaultTemperature": 1,
-  "routing.tier": "lightweight",
-  "routing.routingPriority": 35,
-  "routing.eligibleForAgent": true,
-  "routing.reasoning": {
-    "supportedModes": [
-      "auto",
-      "high",
-      "max"
+  "spec": {
+    "contextWindow": 1000000,
+    "maxOutputTokens": 384000,
+    "capabilities": [
+      "chat",
+      "code",
+      "reasoning",
+      "deep_thinking",
+      "multilingual",
+      "tool_use"
     ],
-    "defaultMode": "high"
+    "serviceType": [
+      "chat",
+      "reasoning"
+    ],
+    "defaultTemperature": 1,
+    "supportsReasoning": true,
+    "extra": {
+      "supportsThinking": true,
+      "thinkingDefault": true
+    },
+    "description": "DeepSeek V4 Flash 0731 固定版本，100 万上下文"
   }
 }
 ```
@@ -57,7 +57,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-v4-flash-0731` | 1000000 / 384000 | 非计价主数据 | 待核实 | [deepseek-pricing](../SOURCES.md#deepseek-pricing) | pending | `78655b7df315439489b83557a8add0821837471cfab1177f24765323dd87f26e` |
+| `deepseek-v4-flash-0731` | 1000000 / 384000 | 非计价主数据 | `spec.supportsReasoning`→[ds-aug-v151](../SOURCES.md#ds-aug-v151) | [deepseek-pricing](../SOURCES.md#deepseek-pricing)、[ds-0731-v151](../SOURCES.md#ds-0731-v151)、[ds-events-v151](../SOURCES.md#ds-events-v151)、[ds-aug-v151](../SOURCES.md#ds-aug-v151) | partial | `78655b7df315439489b83557a8add0821837471cfab1177f24765323dd87f26e` |
 
 ## 下次更新核查
 
@@ -72,7 +72,7 @@
 {
   "formatVersion": 1,
   "supplier": "deepseek",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -5,6 +5,10 @@
 - 精确模型 ID：`gpt-6-astra`。
 - 首次记录于 2026-10-03，迁移时未提高核验状态。2026-12-26 的复核仅覆盖下列字段。
 
+## 2026-12-26 批次 151 核查
+
+**Codex 订阅**　官方 Codex 固定版本清单列默认窗口 272000，默认推理 low。仅开放客户端能表达的 low 至 max 交集，128000 是本仓输出预算，未核实账号硬上限。 [o-git-v151](../SOURCES.md#o-git-v151) [o-code-v151](../SOURCES.md#o-code-v151)
+
 ## 2026-12-26 批次 150 核查
 
 原厂 API 窗口 1050000，最大输出 128000。Standard 基础价每百万 token 输入 10 美元、输出 50 美元、缓存读 1 美元。本次核对不涉及订阅、批处理或特殊服务档位。[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)
@@ -28,7 +32,7 @@
 <!-- source-details: {"config":"compute/providers/openai-codex.json","id":"gpt-6-astra"} -->
 ```json
 {
-  "contextWindow": 1050000,
+  "contextWindow": 272000,
   "maxOutputTokens": 128000,
   "serviceType": [
     "chat"
@@ -50,8 +54,9 @@
       "xhigh",
       "max"
     ],
-    "defaultEffort": "medium"
-  }
+    "defaultEffort": "low"
+  },
+  "description": "GPT-6 Astra，Codex 默认窗口 272000，订阅额度与实际可用性取决于账号"
 }
 ```
 <!-- source-details:end -->
@@ -60,7 +65,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6-astra` | 1050000 / 128000 | USD：未声明 / 未声明 | `modelName`→[openai-models](../SOURCES.md#openai-models) | [openai-models](../SOURCES.md#openai-models) | partial | `8e958e8a76f90b126b2a3aed30fb7abb2cd2ae16d9df51fa3238518581dcc787` |
+| `gpt-6-astra` | 272000 / 128000 | USD：未声明 / 未声明 | `modelName`→[o-git-v151](../SOURCES.md#o-git-v151)、`contextWindow`→[o-git-v151](../SOURCES.md#o-git-v151)、`extra.reasoning.defaultEffort`→[o-git-v151](../SOURCES.md#o-git-v151) | [openai-models](../SOURCES.md#openai-models)、[o-git-v151](../SOURCES.md#o-git-v151)、[o-code-v151](../SOURCES.md#o-code-v151) | partial | `2571ac3b11cfc57366467e563eb61259e0f329657c5936780cedaa769dcd0b5b` |
 
 ### compute/providers/openai.json
 

@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`command-a-plus-05-2026`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**共享规格**　Command A+ 支持图文输入与思考，目录列 128k 窗口、64k 输出，按十进制登记。未将其他托管平台的窗口反写原厂。 [c-models-v151](../SOURCES.md#c-models-v151) [c-plus-v151](../SOURCES.md#c-plus-v151)
 
 ## 适用接入面
 
@@ -84,7 +88,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `command-a-plus-05-2026` | 128000 / 64000 | 非计价主数据 | `id`→[cohere-models](../SOURCES.md#cohere-models) | [cohere-models](../SOURCES.md#cohere-models) | partial | `67d42211584e059cf7d73cd6a2b69d58c6b9a02977beb44e2ee1e3dff8832974` |
+| `command-a-plus-05-2026` | 128000 / 64000 | 非计价主数据 | `id`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.supportsReasoning`→[c-plus-v151](../SOURCES.md#c-plus-v151) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-plus-v151](../SOURCES.md#c-plus-v151) | partial | `67d42211584e059cf7d73cd6a2b69d58c6b9a02977beb44e2ee1e3dff8832974` |
 
 ## 下次更新核查
 
@@ -99,7 +103,7 @@
 {
   "formatVersion": 1,
   "supplier": "cohere",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

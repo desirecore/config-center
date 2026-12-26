@@ -335,7 +335,7 @@
       "routing": {
         "tier": "flagship",
         "routingPriority": 40,
-        "eligibleForAgent": true,
+        "eligibleForAgent": false,
         "defaultReference": false,
         "reasoning": {
           "supportedModes": [

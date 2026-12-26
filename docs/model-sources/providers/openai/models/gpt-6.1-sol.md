@@ -5,6 +5,10 @@
 - 精确模型 ID：`gpt-6.1-sol`。
 - 首次记录于 2026-10-03，迁移时未提高核验状态。2026-12-26 的复核仅覆盖下列字段。
 
+## 2026-12-26 批次 151 核查
+
+**Codex 订阅**　同一批核查覆盖 Codex 6.1 Sol。默认窗口按订阅清单收窄为 500000，默认 low。未把公开 API 的窗口或独立最大输入当作订阅上限，128000 是保守规划输出。 [o-git-v151](../SOURCES.md#o-git-v151) [o-code-v151](../SOURCES.md#o-code-v151)
+
 ## 2026-12-26 批次 150 核查
 
 原厂 API 窗口 1050000，最大输出 128000。Standard 基础价每百万 token 输入 2 美元、输出 10 美元、缓存读 0.1 美元。本次核对不涉及订阅、批处理或特殊服务档位。[openai-gpt-6-1-sol-v150](../SOURCES.md#openai-gpt-6-1-sol-v150)
@@ -28,7 +32,7 @@
 <!-- source-details: {"config":"compute/providers/openai-codex.json","id":"gpt-6.1-sol"} -->
 ```json
 {
-  "contextWindow": 1050000,
+  "contextWindow": 500000,
   "maxOutputTokens": 128000,
   "serviceType": [
     "chat"
@@ -50,8 +54,9 @@
       "xhigh",
       "max"
     ],
-    "defaultEffort": "medium"
-  }
+    "defaultEffort": "low"
+  },
+  "description": "GPT-6.1 Sol，Codex 默认窗口 500000，订阅额度与实际可用性取决于账号"
 }
 ```
 <!-- source-details:end -->
@@ -60,7 +65,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6.1-sol` | 1050000 / 128000 | USD：未声明 / 未声明 | `contextWindow`→[openai-sol61](../SOURCES.md#openai-sol61), `maxOutputTokens`→[openai-sol61](../SOURCES.md#openai-sol61), `modelName`→[openai-models](../SOURCES.md#openai-models) | [openai-models](../SOURCES.md#openai-models), [openai-sol61](../SOURCES.md#openai-sol61) | partial | `3527505f9acb6a84d43acf690d8ede9b78252d5af336af5189d6092711dc5f02` |
+| `gpt-6.1-sol` | 500000 / 128000 | USD：未声明 / 未声明 | `contextWindow`→[o-git-v151](../SOURCES.md#o-git-v151)、`modelName`→[o-git-v151](../SOURCES.md#o-git-v151)、`extra.reasoning.defaultEffort`→[o-git-v151](../SOURCES.md#o-git-v151) | [openai-models](../SOURCES.md#openai-models)、[openai-sol61](../SOURCES.md#openai-sol61)、[o-git-v151](../SOURCES.md#o-git-v151)、[o-code-v151](../SOURCES.md#o-code-v151) | partial | `08c31dde37df697d52c5dd684bbec5c5840470a0624816d37a5ab04e485dc3df` |
 
 ### compute/providers/openai.json
 

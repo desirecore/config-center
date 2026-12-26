@@ -3,7 +3,7 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`doubao-seed-code`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
@@ -14,6 +14,12 @@
 ## 2026-12-26 批次 150 复核
 
 方舟 Coding Plan 个人版于 2026-08-05 正式下线该套餐入口，已登记套餐墓碑。原记录仅供历史核对，其他渠道状态单独判断。[ark-cp-eos-20261226](../SOURCES.md#ark-cp-eos-20261226)
+
+## 2026-12-26 批次 151 复核
+
+**按量接入**  方舟下线表列出 doubao-seed-code-preview-251028。未证实当前接入短名会路由至哪个版本，旧费率、调用资格待验。 [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)
+
+**共享规格**  方舟下线表列出 doubao-seed-code-preview-251028。未证实该短名固定映射到公告快照，不能据替换型号回填共享窗口与输出。 [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)
 
 ## 字段级来源记录
 
@@ -51,7 +57,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-code` | 256000 / 32768 | CNY：1.2 / 8 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `1161bbe3aa651bc85ebca7ce073be1428017b9ce36786d7595d6ca9f63a3a51c` |
+| `doubao-seed-code` | 256000 / 32768 | CNY：1.2 / 8 | 待核实 | [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `1161bbe3aa651bc85ebca7ce073be1428017b9ce36786d7595d6ca9f63a3a51c` |
 
 ### 历史记录 compute/coding-plans/volcengine-coding.json
 
@@ -110,7 +116,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-code` | 256000 / 32768 | 非计价主数据 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `95363d19b782dd3cda5c27c1e41bc74f289e120f7a734a1d9eba269c8a72ea28` |
+| `doubao-seed-code` | 256000 / 32768 | 非计价主数据 | 待核实 | [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | pending | `95363d19b782dd3cda5c27c1e41bc74f289e120f7a734a1d9eba269c8a72ea28` |
 
 ## 下次更新核查
 

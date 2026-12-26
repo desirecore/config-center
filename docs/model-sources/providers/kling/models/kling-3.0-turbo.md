@@ -3,11 +3,15 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`kling-3.0-turbo`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
 - [compute/model-specs/kling.json](../access/model-specs--kling.md)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格**  可灵能力表及新版图生视频路径直接确认此 ID，支持 3 至 15 秒。仅保留规格，不开放旧协议调用。 [kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-30-v151](../SOURCES.md#kling-30-v151)
 
 ## 字段级来源记录
 
@@ -37,7 +41,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kling-3.0-turbo` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [kling](../SOURCES.md#kling) | pending | `bb07191272151a736ff2964c181458123f2ca6818bd52b5a6a06696a3d687424` |
+| `kling-3.0-turbo` | 未声明 / 未声明 | 非计价主数据 | `id`→[kling-map-v151](../SOURCES.md#kling-map-v151) | [kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-30-v151](../SOURCES.md#kling-30-v151)、[kling](../SOURCES.md#kling) | partial | `bb07191272151a736ff2964c181458123f2ca6818bd52b5a6a06696a3d687424` |
 
 ## 下次更新核查
 
@@ -52,7 +56,7 @@
 {
   "formatVersion": 1,
   "supplier": "kling",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

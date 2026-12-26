@@ -18,6 +18,10 @@
 <!-- source-config: compute/coding-plans/baidu-coding.json -->
 <!-- source-config-fingerprint: dc80d509281427dd0a4e54d579a19f8221a505ec91d5958b47068c37583c6087 -->
 
+## 2026-12-26 复核
+
+[停售通知](../SOURCES.md#bd-stop-plan-review-20261226) 明确 2026-07-13 10:00 起停止新购，原订阅可用至有效期结束。[套餐指南](../SOURCES.md#bd-plan-review-20261226) 仅列 deepseek-v4-pro 和 glm-5.1 两个固定名称。qianfan-code-latest 改由订阅控制台选型。未用按量端点的下线通知判定套餐停服，其他旧入口是否仍可使用需要核对存量账号。
+
 ## 关联模型
 
 - [`qianfan-code-latest`](../models/qianfan-code-latest.md)
@@ -42,7 +46,7 @@
 {
   "formatVersion": 1,
   "supplier": "baidu",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

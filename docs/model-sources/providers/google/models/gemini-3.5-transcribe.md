@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`gemini-3.5-transcribe`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**共享规格**　录音转写单次最长 1 小时，启用说话人区分或逐词时间戳时最长 30 分钟。按音频时长描述，不换算为 token 窗口。 [g-gemini-3-5-transcribe-v151](../SOURCES.md#g-gemini-3-5-transcribe-v151) [g-change-v151](../SOURCES.md#g-change-v151)
 
 ## 适用接入面
 
@@ -27,7 +31,13 @@
   ],
   "spec.capabilities": [
     "asr"
-  ]
+  ],
+  "spec.description": "Gemini 3.5 Transcribe，单次最长 1 小时，启用说话人区分或逐词时间戳时限 30 分钟",
+  "match": {
+    "exact": [
+      "gemini-3.5-transcribe"
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -36,7 +46,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-3.5-transcribe` | 未声明 / 未声明 | 非计价主数据 | `id`→[google-models](../SOURCES.md#google-models) | [google-models](../SOURCES.md#google-models) | partial | `fe5c67268c1eed0d19c77de5d939a3a03059e468390da7906f2dbf429dc118df` |
+| `gemini-3.5-transcribe` | 未声明 / 未声明 | 非计价主数据 | `id`→[g-gemini-3-5-transcribe-v151](../SOURCES.md#g-gemini-3-5-transcribe-v151)、`spec.serviceType`→[g-gemini-3-5-transcribe-v151](../SOURCES.md#g-gemini-3-5-transcribe-v151) | [google-models](../SOURCES.md#google-models)、[g-gemini-3-5-transcribe-v151](../SOURCES.md#g-gemini-3-5-transcribe-v151)、[g-change-v151](../SOURCES.md#g-change-v151) | partial | `fd85226e7e5176dee6aaefcc0cfc0cb599d4ee21b2d2c7ebe33ab10c65531b66` |
 
 ## 下次更新核查
 
@@ -51,7 +61,7 @@
 {
   "formatVersion": 1,
   "supplier": "google",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

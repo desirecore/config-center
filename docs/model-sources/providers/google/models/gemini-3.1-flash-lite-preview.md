@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`gemini-3.1-flash-lite-preview`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**共享规格**　2026-05-25 已停止服务。历史型号页确认独立输入 1048576 和输出 65536，收窄预览版匹配规则，避免匹配正式版及衍生型号。 [g-gemini-3-1-flash-lite-preview-v151](../SOURCES.md#g-gemini-3-1-flash-lite-preview-v151) [g-deprecations-v151](../SOURCES.md#g-deprecations-v151)
 
 ## 适用接入面
 
@@ -36,7 +40,13 @@
     "tool_use",
     "fast"
   ],
-  "spec.defaultTemperature": 1
+  "spec.defaultTemperature": 1,
+  "spec.description": "Gemini 3.1 Flash-Lite Preview，已于 2026-05-25 停服，保留预览版历史规格",
+  "match": {
+    "exact": [
+      "gemini-3.1-flash-lite-preview"
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -45,7 +55,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-3.1-flash-lite-preview` | 1048576 / 65536 | 非计价主数据 | `id`→[google-models](../SOURCES.md#google-models) | [google-models](../SOURCES.md#google-models) | partial | `54b9b1c69b0ec40aee8338a5e8ae5e898ef11632c35a094ca37de475ed8d05b7` |
+| `gemini-3.1-flash-lite-preview` | 1048576 / 65536 | 非计价主数据 | `id`→[g-gemini-3-1-flash-lite-preview-v151](../SOURCES.md#g-gemini-3-1-flash-lite-preview-v151)、`spec.maxOutputTokens`→[g-gemini-3-1-flash-lite-preview-v151](../SOURCES.md#g-gemini-3-1-flash-lite-preview-v151) | [google-models](../SOURCES.md#google-models)、[g-gemini-3-1-flash-lite-preview-v151](../SOURCES.md#g-gemini-3-1-flash-lite-preview-v151)、[g-deprecations-v151](../SOURCES.md#g-deprecations-v151) | historical | `f29b5d22a7c430f99ac50b2f495629ecdea173f60e0113ef82af0a7ae9ea0cef` |
 
 ## 下次更新核查
 
@@ -60,7 +70,7 @@
 {
   "formatVersion": 1,
   "supplier": "google",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`qwen3-coder-next`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录于 2026-10-03 迁移。此次补证范围见下文，尚未实测账号。
+
+## 2026-12-26 字段复核
+
+**旧 Coding Plan** 旧 Coding Plan 当前套餐表与上下文 FAQ 都不列该型号。阿里云 OpenClaw 部署示例曾列此 ID，但无法证明当前权限或实际限额。 [ali-coding-plan-review-20261226](../SOURCES.md#ali-coding-plan-review-20261226)、[ali-coding-plan-faq-review-20261226](../SOURCES.md#ali-coding-plan-faq-review-20261226)、[ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226)、[ali-faq-review-20261226](../SOURCES.md#ali-faq-review-20261226)
+
+**共享规格** 百炼按量 API 已列入 2026-10-10 下线清单。保留原有精确名称，未确认旧套餐停服，维持仅身份匹配，不继承相近型号限额。 [ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226)、[ali-newly-released-models-review-20261226](../SOURCES.md#ali-newly-released-models-review-20261226)、[ali-coding-plan-review-20261226](../SOURCES.md#ali-coding-plan-review-20261226)
 
 ## 适用接入面
 
@@ -40,7 +46,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3-coder-next` | 262144 / 65536 | 套餐：未声明 / 未声明 | `modelName`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `19e213ea21c5e4fe6666ed2899a2006c9fe9ff61f0d05646173db8f401fb7b58` |
+| `qwen3-coder-next` | 262144 / 65536 | 套餐：未声明 / 未声明 | `modelName`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-coding-plan-review-20261226](../SOURCES.md#ali-coding-plan-review-20261226)、[ali-coding-plan-faq-review-20261226](../SOURCES.md#ali-coding-plan-faq-review-20261226)、[ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226)、[ali-faq-review-20261226](../SOURCES.md#ali-faq-review-20261226) | partial | `19e213ea21c5e4fe6666ed2899a2006c9fe9ff61f0d05646173db8f401fb7b58` |
 
 ## 下次更新核查
 
@@ -55,7 +61,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```
@@ -77,4 +83,4 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3-coder-next` | 未声明 / 未声明 | 非计价主数据 | `id`→[qwen-coding](../SOURCES.md#qwen-coding) | [qwen-coding](../SOURCES.md#qwen-coding) | partial | `949ea8dd99a8c45948115ff0c61db7e27a400298c62bce1382db9cf8817eb00f` |
+| `qwen3-coder-next` | 未声明 / 未声明 | 非计价主数据 | `id`→[ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226) | [qwen-coding](../SOURCES.md#qwen-coding)、[ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226)、[ali-newly-released-models-review-20261226](../SOURCES.md#ali-newly-released-models-review-20261226)、[ali-coding-plan-review-20261226](../SOURCES.md#ali-coding-plan-review-20261226) | partial | `949ea8dd99a8c45948115ff0c61db7e27a400298c62bce1382db9cf8817eb00f` |

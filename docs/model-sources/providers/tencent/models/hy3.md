@@ -3,11 +3,15 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`hy3`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
 - [compute/model-specs/tencent.json](../access/model-specs--tencent.md)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格**  核实型号、7 月 6 日上线及推理能力。官方限制为 256k 窗口、192k 输入、128k 输出，精确整数及默认温度待核。12 月 30 日起 TokenHub 将有条件转发到 hy4-flash。 [temodels-v151](../SOURCES.md#temodels-v151)、[tereleases-v151](../SOURCES.md#tereleases-v151)、[te3ret-v151](../SOURCES.md#te3ret-v151)
 
 ## 字段级来源记录
 
@@ -22,22 +26,25 @@
 <!-- source-details: {"config":"compute/model-specs/tencent.json","id":"hy3"} -->
 ```json
 {
-  "spec.contextWindow": 262144,
-  "spec.maxOutputTokens": 128000,
-  "spec.serviceType": [
-    "chat",
-    "reasoning"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "reasoning",
-    "code",
-    "tool_use",
-    "agent"
-  ],
-  "spec.supportsReasoning": true,
-  "spec.defaultTemperature": 0.9,
-  "spec.releasedAt": "2026-07-06"
+  "spec": {
+    "contextWindow": 262144,
+    "maxOutputTokens": 128000,
+    "capabilities": [
+      "chat",
+      "reasoning",
+      "code",
+      "tool_use",
+      "agent"
+    ],
+    "serviceType": [
+      "chat",
+      "reasoning"
+    ],
+    "defaultTemperature": 0.9,
+    "supportsReasoning": true,
+    "description": "腾讯混元 Hy3，TokenHub 公告于北京时间 2026-12-30 零点下线，符合条件的请求将转发至 hy4-flash",
+    "releasedAt": "2026-07-06"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -46,7 +53,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `hy3` | 262144 / 128000 | 非计价主数据 | `id`→[tencent](../SOURCES.md#tencent) | [tencent](../SOURCES.md#tencent) | partial | `d1c836cd21794c4ffb790d496858ebca2573e8f5c5d184c83a4a78d5ad420fa8` |
+| `hy3` | 262144 / 128000 | 非计价主数据 | `id`→[temodels-v151](../SOURCES.md#temodels-v151)、`spec.supportsReasoning`→[temodels-v151](../SOURCES.md#temodels-v151)、`spec.releasedAt`→[tereleases-v151](../SOURCES.md#tereleases-v151) | [temodels-v151](../SOURCES.md#temodels-v151)、[tereleases-v151](../SOURCES.md#tereleases-v151)、[te3ret-v151](../SOURCES.md#te3ret-v151)、[tencent](../SOURCES.md#tencent) | partial | `536c1b7c82f2f6b467550b3f480e243a29f723b9db181b04a492465c2488ce4e` |
 
 ## 下次更新核查
 
@@ -61,7 +68,7 @@
 {
   "formatVersion": 1,
   "supplier": "tencent",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

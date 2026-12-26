@@ -3,11 +3,15 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`Qwen/Qwen3-235B-A22B-Instruct-2507`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 
 ## 适用接入面
 
 - [compute/providers/siliconflow.json](../access/providers--siliconflow.md)
+
+## 2026-12-26 批次 151 复核
+
+**接入**　硅基流动公告列明该精确 ID 于 2026-05-15 下线，清退此入口并加 tombstone。其他平台及原厂同名型号独立处理。 [sf-end-v151](../SOURCES.md#sf-end-v151) [sf-price-v151](../SOURCES.md#sf-price-v151)
 
 ## 字段级来源记录
 
@@ -19,7 +23,7 @@
 
 当前配置详情（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/siliconflow.json","id":"Qwen/Qwen3-235B-A22B-Instruct-2507"} -->
+<!-- historical-source-details: {"config":"compute/providers/siliconflow.json","id":"Qwen/Qwen3-235B-A22B-Instruct-2507"} -->
 ```json
 {
   "contextWindow": 262144,
@@ -41,9 +45,9 @@
   "outputPrice": 10
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/siliconflow.json -->
+<!-- historical-source-config: compute/providers/siliconflow.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -62,7 +66,7 @@
 {
   "formatVersion": 1,
   "supplier": "siliconflow",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

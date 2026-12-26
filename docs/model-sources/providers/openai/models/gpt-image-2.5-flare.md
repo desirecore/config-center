@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`gpt-image-2.5-flare`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**原厂接入**　Standard 文本输入、图像输入和图像输出每百万 token 分别为 5、8、30 美元。缓存文本和图像分别为 1.25、2 美元，仅适用于 Responses API 生成的图像。 [o-gpt-image-2-5-flare-v151](../SOURCES.md#o-gpt-image-2-5-flare-v151) [o-pricing-v151](../SOURCES.md#o-pricing-v151) [o-image-v151](../SOURCES.md#o-image-v151)
+
+**共享规格**　原厂列出文本与图像输入、图像生成及编辑端点。不从主对话模型继承窗口。 [o-gpt-image-2-5-flare-v151](../SOURCES.md#o-gpt-image-2-5-flare-v151) [o-image-v151](../SOURCES.md#o-image-v151)
 
 ## 适用接入面
 
@@ -35,7 +41,8 @@
   ],
   "inputPrice": 5,
   "outputPrice": 30,
-  "extra.pricingNotes": "Text input $5/M tokens, image input $8/M tokens, image output $30/M tokens; quality supports low, medium, high, xhigh, max, auto."
+  "extra.pricingNotes": "OpenAI Standard 每百万 token 文本输入 5、图像输入 8、图像输出 30 美元。文本和图像缓存价仅适用于通过 Responses API 生成的图像，Image API 不享受该折扣。",
+  "description": "快速图像生成与编辑模型，适合日常高质量出图"
 }
 ```
 <!-- source-details:end -->
@@ -44,7 +51,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-image-2.5-flare` | 未声明 / 未声明 | USD：5 / 30 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `237068880cc16f6de272e1434be409d05d82e9649f0103c5f38fd90d79790135` |
+| `gpt-image-2.5-flare` | 未声明 / 未声明 | USD：5 / 30 | `modelName`→[o-gpt-image-2-5-flare-v151](../SOURCES.md#o-gpt-image-2-5-flare-v151)、`inputPrice`→[o-pricing-v151](../SOURCES.md#o-pricing-v151)、`outputPrice`→[o-pricing-v151](../SOURCES.md#o-pricing-v151)、`extra.imageInputPrice`→[o-pricing-v151](../SOURCES.md#o-pricing-v151)、`extra.textCachedInputPrice`→[o-pricing-v151](../SOURCES.md#o-pricing-v151)、`extra.imageCachedInputPrice`→[o-pricing-v151](../SOURCES.md#o-pricing-v151) | [openai-models](../SOURCES.md#openai-models)、[o-gpt-image-2-5-flare-v151](../SOURCES.md#o-gpt-image-2-5-flare-v151)、[o-pricing-v151](../SOURCES.md#o-pricing-v151)、[o-image-v151](../SOURCES.md#o-image-v151) | partial | `137a39410a24b3d5c3ef75caebd827c6d048ccf9c79130a4bcac554c9a518c6d` |
 
 ### compute/model-specs/openai.json
 
@@ -73,7 +80,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-image-2.5-flare` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `c23db8709aa26d33bc230c8079883074416abb373c4bd9d5a96d825fb1ea7132` |
+| `gpt-image-2.5-flare` | 未声明 / 未声明 | 非计价主数据 | `id`→[o-gpt-image-2-5-flare-v151](../SOURCES.md#o-gpt-image-2-5-flare-v151)、`spec.serviceType`→[o-gpt-image-2-5-flare-v151](../SOURCES.md#o-gpt-image-2-5-flare-v151) | [openai-models](../SOURCES.md#openai-models)、[o-gpt-image-2-5-flare-v151](../SOURCES.md#o-gpt-image-2-5-flare-v151)、[o-image-v151](../SOURCES.md#o-image-v151) | partial | `c23db8709aa26d33bc230c8079883074416abb373c4bd9d5a96d825fb1ea7132` |
 
 ## 下次更新核查
 
@@ -88,7 +95,7 @@
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

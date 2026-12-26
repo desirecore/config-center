@@ -17,6 +17,18 @@
 
 状态 `partial` 仅表示列出的字段已核实；不能推断整条配置、价格、账号权限或真实模型调用都已验收。`pending` 没有已核字段；`historical` 只作历史兼容参考。路由 tier/priority、产品标签和默认选择属于本仓策略，不伪装成官网数据。
 
+## 2026-12-26 批次 151 的逐项复核
+
+本节链接在 2026-12-26 读取，成功项记录官方 HTML、Markdown 或文本的原始响应正文摘要。早期页面壳和失败记录保留。 未执行付费调用。
+
+### mt-plan-v151
+
+[官方入口](https://docs.mthreads.com/kuaecloud/kuaecloud-doc-online/coding_plan/plan_overview/) · `fetched`。夸娥云编程套餐公开概览，列出支持的模型及工具。
+
+### mt-tools-v151
+
+[官方入口](https://docs.mthreads.com/kuaecloud/kuaecloud-doc-online/coding_plan/tools_config/) · `fetched`。夸娥云的 OpenAI 兼容入口及 GLM-4.7 示例，不能证明旧入口与新入口复用凭据。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -33,6 +45,26 @@
       "checkedAt": "2026-10-03",
       "contentSha256": "9e00ed825718527aa14241054147d5ee0db12e59cd630b0ae559df4678262a52",
       "resolvedUrl": "https://code.mthreads.com/"
+    },
+    {
+      "id": "mt-plan-v151",
+      "url": "https://docs.mthreads.com/kuaecloud/kuaecloud-doc-online/coding_plan/plan_overview/",
+      "resolvedUrl": "https://docs.mthreads.com/kuaecloud/kuaecloud-doc-online/coding_plan/plan_overview/",
+      "kind": "official-doc",
+      "scope": "夸娥云编程套餐公开概览，列出支持的模型及工具。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "1d5fe457621330c3cce7910b0577987ce78b32d685f0de37d68999364d29263e"
+    },
+    {
+      "id": "mt-tools-v151",
+      "url": "https://docs.mthreads.com/kuaecloud/kuaecloud-doc-online/coding_plan/tools_config/",
+      "resolvedUrl": "https://docs.mthreads.com/kuaecloud/kuaecloud-doc-online/coding_plan/tools_config/",
+      "kind": "official-doc",
+      "scope": "夸娥云的 OpenAI 兼容入口及 GLM-4.7 示例，不能证明旧入口与新入口复用凭据。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "d12401c39f08fd7bfb5d5c791b53efed92b0023564cbaa437a8c6e908ba73a30"
     }
   ]
 }

@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`qianfan-code-latest`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录于 2026-10-03 迁移。此次补证范围见下文，尚未实测账号。
+
+## 2026-12-26 字段复核
+
+调用名指向订阅管理中选择的模型，切换后约一分钟生效。保留动态绑定，不固化底层型号和费率。套餐已停售，存量账户有效期内可用。 [bd-plan-review-20261226](../SOURCES.md#bd-plan-review-20261226)、[bd-stop-plan-review-20261226](../SOURCES.md#bd-stop-plan-review-20261226)
 
 ## 适用接入面
 
@@ -29,7 +33,9 @@
     "chat",
     "reasoning",
     "code"
-  ]
+  ],
+  "description": "使用千帆控制台订阅管理中选择的模型，切换后约一分钟生效",
+  "displayName": "千帆 Coding Plan（控制台选型）"
 }
 ```
 <!-- source-details:end -->
@@ -38,7 +44,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qianfan-code-latest` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[baidu-plan](../SOURCES.md#baidu-plan) | [baidu-plan](../SOURCES.md#baidu-plan) | partial | `b1367b039635cffb0d171b63c2b70d58203a6ee8457639e32f6bfa34e24b12d8` |
+| `qianfan-code-latest` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[bd-plan-review-20261226](../SOURCES.md#bd-plan-review-20261226)、`serviceType`→[bd-plan-review-20261226](../SOURCES.md#bd-plan-review-20261226) | [baidu-plan](../SOURCES.md#baidu-plan)、[bd-plan-review-20261226](../SOURCES.md#bd-plan-review-20261226)、[bd-stop-plan-review-20261226](../SOURCES.md#bd-stop-plan-review-20261226) | partial | `84d32fbc3919037a935e9f0808d1a03ed43e6275c916ae6c45080628b9824fd0` |
 
 ## 下次更新核查
 
@@ -53,7 +59,7 @@
 {
   "formatVersion": 1,
   "supplier": "baidu",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

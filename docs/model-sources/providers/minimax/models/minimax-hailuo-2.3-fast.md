@@ -3,13 +3,21 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`MiniMax-Hailuo-2.3-Fast`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 
 ## 适用接入面
 
 - [compute/providers/minimax.json](../access/providers--minimax.md)
 - [compute/coding-plans/minimax-coding.json](../access/coding-plans--minimax-coding.md)
 - [compute/model-specs/minimax.json](../access/model-specs--minimax.md)
+
+## 2026-12-26 批次 151 复核
+
+**接入**　按量视频接口为异步任务。仅图生视频。768P 6 秒、10 秒和 1080P 6 秒分别为 1.35、2.25、2.31 元/条。不同分辨率、时长不可随意组合。 [mm-i2v-v151](../SOURCES.md#mm-i2v-v151) [mm-list-v151](../SOURCES.md#mm-list-v151) [mm-fees-v151](../SOURCES.md#mm-fees-v151)
+
+**套餐**　M Plan 公布视频权益，但没有把这个旧 ID 的逐日配额与当前档位逐项对应。旧 Token Plan 的自动续费权益保留，撤去未证实的固定额度或等级承诺，账号权限待核。 [mm-sub-v151](../SOURCES.md#mm-sub-v151) [mm-legacy-v151](../SOURCES.md#mm-legacy-v151) [mm-faq-v151](../SOURCES.md#mm-faq-v151) [mm-list-v151](../SOURCES.md#mm-list-v151)
+
+**共享规格**　仅图生视频，768P 最长 10 秒、1080P 最长 6 秒。各模式分别遵守官方任务接口限制。 [mm-i2v-v151](../SOURCES.md#mm-i2v-v151) [mm-t2v-v151](../SOURCES.md#mm-t2v-v151)
 
 ## 字段级来源记录
 
@@ -27,6 +35,7 @@
   "serviceType": [
     "video_gen"
   ],
+  "description": "海螺视频快速版本（仅图生视频），生成速度更快",
   "capabilities": [
     "video_generation",
     "image_to_video",
@@ -34,11 +43,15 @@
     "fast",
     "chinese_optimized"
   ],
-  "extra.maxVideoDuration": 10,
-  "extra.supportedResolutions": [
-    "768p",
-    "1080p"
-  ]
+  "extra": {
+    "maxVideoDuration": 10,
+    "supportedResolutions": [
+      "768p",
+      "1080p"
+    ],
+    "asyncMode": true,
+    "pricingNotes": "仅图生视频。768P 6 秒、10 秒和 1080P 6 秒分别为 1.35、2.25、2.31 元/条。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -47,7 +60,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-Hailuo-2.3-Fast` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [minimax-models](../SOURCES.md#minimax-models) | pending | `c0dcfe88ad19e56bd78ab48e5a8c5bbb5f9246f58926155991596192e6e0a7b6` |
+| `MiniMax-Hailuo-2.3-Fast` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、`extra.asyncMode`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、`extra.maxVideoDuration`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、`extra.supportedResolutions`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151) | [minimax-models](../SOURCES.md#minimax-models)、[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151)、[mm-fees-v151](../SOURCES.md#mm-fees-v151) | partial | `7e148729ff42f4ffcbdcf1d6c66a4675386f68b240f83ed3ffb7cd229b015b2e` |
 
 ### compute/coding-plans/minimax-coding.json
 
@@ -61,11 +74,13 @@
   "serviceType": [
     "video_gen"
   ],
+  "description": "MiniMax-Hailuo-2.3-Fast，存量订阅的可用性和额度以账号权益为准。",
   "capabilities": [
     "video_generation",
     "image_to_video",
     "fast"
-  ]
+  ],
+  "source": "preset"
 }
 ```
 <!-- source-details:end -->
@@ -74,7 +89,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-Hailuo-2.3-Fast` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [minimax-models](../SOURCES.md#minimax-models) | pending | `b49d69df3725862965a3f90670a2f6653758bc9c97e0561e0543c262902ce250` |
+| `MiniMax-Hailuo-2.3-Fast` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [minimax-models](../SOURCES.md#minimax-models)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151)、[mm-faq-v151](../SOURCES.md#mm-faq-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151) | pending | `e061d25082bcc8b8b0fdd280ca6cee802c9cf61317b0dcc325df364d8f878b70` |
 
 ### compute/model-specs/minimax.json
 
@@ -85,24 +100,18 @@
 <!-- source-details: {"config":"compute/model-specs/minimax.json","id":"MiniMax-Hailuo-2.3-Fast"} -->
 ```json
 {
-  "spec.serviceType": [
-    "video_gen"
-  ],
-  "spec.capabilities": [
-    "video_generation",
-    "image_to_video",
-    "camera_control",
-    "fast",
-    "chinese_optimized"
-  ],
-  "routing.tier": "lightweight",
-  "routing.routingPriority": 101,
-  "routing.eligibleForAgent": false,
-  "routing.reasoning": {
-    "supportedModes": [
-      "auto"
+  "spec": {
+    "capabilities": [
+      "video_generation",
+      "image_to_video",
+      "camera_control",
+      "fast",
+      "chinese_optimized"
     ],
-    "defaultMode": "auto"
+    "serviceType": [
+      "video_gen"
+    ],
+    "description": "仅图生视频，768P 最长 10 秒、1080P 最长 6 秒。"
   }
 }
 ```
@@ -112,7 +121,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-Hailuo-2.3-Fast` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [minimax-models](../SOURCES.md#minimax-models) | pending | `ac5e58a233b8b17193afc0b62cf7072715c39f00f6ad597138992015612784d7` |
+| `MiniMax-Hailuo-2.3-Fast` | 未声明 / 未声明 | 非计价主数据 | `id`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、`spec.description`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151) | [minimax-models](../SOURCES.md#minimax-models)、[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、[mm-t2v-v151](../SOURCES.md#mm-t2v-v151) | partial | `c50f1ba416c0db6dd2be1438bd30e8e7d4f9125557b7003d54c70a046ea140d1` |
 
 ## 下次更新核查
 
@@ -127,7 +136,7 @@
 {
   "formatVersion": 1,
   "supplier": "minimax",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

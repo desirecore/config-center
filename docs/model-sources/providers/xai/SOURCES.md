@@ -46,6 +46,34 @@
 
 [官方文档](https://docs.x.ai/developers/models/grok-4.7.md) → [最终地址](https://docs.grok.com/developers/models/grok-4.7.md)。Grok 4.7 原厂模型 ID、窗口、推理档位及标准和长上下文费率。
 
+## 批次 151 字段核查
+
+2026-12-26 读取下列官方资料。记录各模型的独立上限、计费单位和接入范围。只有单模型记录中列出的字段获得对应证明，本次未做账号调用。
+
+### x-old-v151
+
+[官方入口](https://docs.grok.com/developers/migration/may-15-retirement.md) · `fetched`。Grok 4.1 Fast 于 2026-05-15 停服并转向 Grok 4.3。
+
+### x-grok-4-1-fast-reasoning-v151
+
+[官方入口](https://docs.grok.com/developers/models/grok-4-1-fast-reasoning.md) · `unreadable`。候选型号地址 HTTP 404，未取得 grok-4-1-fast-reasoning 的独立参数，不能作为字段级证明。
+
+### x-grok-4-3-v151
+
+[官方入口](https://docs.grok.com/developers/models/grok-4.3.md) · `fetched`。grok-4-3 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### x-change-v151
+
+[官方入口](https://docs.grok.com/developers/release-notes.md) · `fetched`。xAI 型号发布与区域适用性，窗口和输出参数另查精确型号页。
+
+### x-grok-4-5-v151
+
+[官方入口](https://docs.grok.com/developers/models/grok-4.5.md) · `fetched`。grok-4.5 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### x-grok-4-7-v151
+
+[官方入口](https://docs.grok.com/developers/models/grok-4.7.md) · `fetched`。grok-4.7 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -122,6 +150,65 @@
       "checkedAt": "2026-12-26",
       "contentSha256": "d2da2a7c85d8f163c0276d3e1f0939347a2f59e12c93f16b921e3d9ac682978c",
       "resolvedUrl": "https://docs.grok.com/developers/models/grok-4.7.md"
+    },
+    {
+      "id": "x-old-v151",
+      "url": "https://docs.grok.com/developers/migration/may-15-retirement.md",
+      "kind": "official-doc",
+      "scope": "Grok 4.1 Fast 于 2026-05-15 停服并转向 Grok 4.3。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.grok.com/developers/migration/may-15-retirement.md",
+      "contentSha256": "16a3eebaacf357c83989af707f6596722666dc5b35d8777846def10588dcd00f"
+    },
+    {
+      "id": "x-grok-4-1-fast-reasoning-v151",
+      "url": "https://docs.grok.com/developers/models/grok-4-1-fast-reasoning.md",
+      "kind": "official-doc",
+      "scope": "候选型号地址 HTTP 404，未取得 grok-4-1-fast-reasoning 的独立参数，不能作为字段级证明。",
+      "retrieval": "unreadable",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.grok.com/developers/models/grok-4-1-fast-reasoning.md"
+    },
+    {
+      "id": "x-grok-4-3-v151",
+      "url": "https://docs.grok.com/developers/models/grok-4.3.md",
+      "kind": "official-doc",
+      "scope": "grok-4-3 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.grok.com/developers/models/grok-4.3.md",
+      "contentSha256": "9bcd456b37a6fa5bb1b1fed6acd53a2d8128e8f1b60d3eea76f44e3badc4ebc2"
+    },
+    {
+      "id": "x-change-v151",
+      "url": "https://docs.grok.com/developers/release-notes.md",
+      "kind": "official-doc",
+      "scope": "xAI 型号发布与区域适用性，窗口和输出参数另查精确型号页。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.grok.com/developers/release-notes.md",
+      "contentSha256": "3e1730795ae8258dc44cfc6d189abd0456e980e37d64db9ada79ff9674d1a221"
+    },
+    {
+      "id": "x-grok-4-5-v151",
+      "url": "https://docs.grok.com/developers/models/grok-4.5.md",
+      "kind": "official-doc",
+      "scope": "grok-4.5 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.grok.com/developers/models/grok-4.5.md",
+      "contentSha256": "e42169ea8e7393e69666b59a2a3f7fd7b83d218362f72bbe161f26b4c5362a1d"
+    },
+    {
+      "id": "x-grok-4-7-v151",
+      "url": "https://docs.grok.com/developers/models/grok-4.7.md",
+      "kind": "official-doc",
+      "scope": "grok-4.7 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.grok.com/developers/models/grok-4.7.md",
+      "contentSha256": "d2da2a7c85d8f163c0276d3e1f0939347a2f59e12c93f16b921e3d9ac682978c"
     }
   ]
 }

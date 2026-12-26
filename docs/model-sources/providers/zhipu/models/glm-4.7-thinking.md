@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`glm-4.7-thinking`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录于 2026-10-03 迁移。此次补证范围见下文，尚未实测账号。
+
+## 2026-12-26 字段复核
+
+GLM-4.7 的思考模式不证明存在带 thinking 后缀的独立 ID。型号页与 API 枚举未列该标识，保留待核。 [zhipu-glm-4-7-review-20261226](../SOURCES.md#zhipu-glm-4-7-review-20261226)、[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)
 
 ## 适用接入面
 
@@ -44,7 +48,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-4.7-thinking` | 200000 / 128000 | 非计价主数据 | 待核实 | [glm53](../SOURCES.md#glm53) | pending | `60eafbd64407f997aea54f8ae38eafecc813f3c1a6e60fa8ee6115b75ae1f12b` |
+| `glm-4.7-thinking` | 200000 / 128000 | 非计价主数据 | 待核实 | [glm53](../SOURCES.md#glm53)、[zhipu-glm-4-7-review-20261226](../SOURCES.md#zhipu-glm-4-7-review-20261226)、[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226) | pending | `60eafbd64407f997aea54f8ae38eafecc813f3c1a6e60fa8ee6115b75ae1f12b` |
 
 ## 下次更新核查
 
@@ -59,7 +63,7 @@
 {
   "formatVersion": 1,
   "supplier": "zhipu",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

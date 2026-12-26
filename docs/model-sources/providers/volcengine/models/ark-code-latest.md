@@ -3,7 +3,7 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`ark-code-latest`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
@@ -12,6 +12,10 @@
 ## 2026-12-26 批次 150 复核
 
 套餐 Auto 可在控制台切换模型，上下文、输出和模态由实际路由决定。未静态绑定特定原厂或费率。
+
+## 2026-12-26 批次 151 复核
+
+**套餐接入**  个人套餐 Auto 的模型由控制台管理，文档不承诺固定窗口、输出或输入模态，保留动态绑定。 [ark-cp-v151](../SOURCES.md#ark-cp-v151)
 
 ## 字段级来源记录
 
@@ -43,7 +47,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `ark-code-latest` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | [ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226) | partial | `27af0289ea85211c7a5d1be395dc1bf394ad9d92630c096cfc3712fb26550ef1` |
+| `ark-code-latest` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[ark-cp-v151](../SOURCES.md#ark-cp-v151) | [ark-cp-v151](../SOURCES.md#ark-cp-v151)、[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226) | partial | `27af0289ea85211c7a5d1be395dc1bf394ad9d92630c096cfc3712fb26550ef1` |
 
 ## 下次更新核查
 

@@ -5,6 +5,12 @@
 - 精确模型 ID：`mimo-v2.5-tts-voicedesign`。
 - 核验日期：2026-10-03；本轮重新读取官网，逐接入面只确认下表列出的字段；其余仍待核实。
 
+## 2026-12-26 字段复核
+
+**按量接口** 官方型号表中上下文和最大输出各为 8K，合并单元格覆盖三款合成型号。沿用本仓 8×1024 预算，未取得更精确整数。通过文本描述设计音色。未公开确认 TTS 单价。 [xm-list-review-20261226](../SOURCES.md#xm-list-review-20261226)、[xm-tts-cn-review-20261226](../SOURCES.md#xm-tts-cn-review-20261226)、[xm-price-review-20261226](../SOURCES.md#xm-price-review-20261226)
+
+**共享规格** 官方型号表中上下文和最大输出各为 8K，合并单元格覆盖三款合成型号。沿用本仓 8×1024 预算，未取得更精确整数。通过文本描述设计音色。未公开确认 TTS 单价。 [xm-list-review-20261226](../SOURCES.md#xm-list-review-20261226)、[xm-tts-cn-review-20261226](../SOURCES.md#xm-tts-cn-review-20261226)、[xm-price-review-20261226](../SOURCES.md#xm-price-review-20261226)
+
 ## 适用接入面
 
 - [compute/providers/xiaomi.json](../access/providers--xiaomi.md)
@@ -29,7 +35,9 @@
   "capabilities": [
     "tts",
     "voice_design"
-  ]
+  ],
+  "contextWindow": 8192,
+  "maxOutputTokens": 8192
 }
 ```
 <!-- source-details:end -->
@@ -38,7 +46,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mimo-v2.5-tts-voicedesign` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[xiaomi-models](../SOURCES.md#xiaomi-models) | [xiaomi-models](../SOURCES.md#xiaomi-models) | partial | `e32315265f593c73fcd7704fa0a650e6c9bbc007337f4f69d98ddff014fea637` |
+| `mimo-v2.5-tts-voicedesign` | 8192 / 8192 | CNY：未声明 / 未声明 | `modelName`→[xm-list-review-20261226](../SOURCES.md#xm-list-review-20261226)、`contextWindow`→[xm-list-review-20261226](../SOURCES.md#xm-list-review-20261226)、`maxOutputTokens`→[xm-list-review-20261226](../SOURCES.md#xm-list-review-20261226)、`serviceType`→[xm-tts-cn-review-20261226](../SOURCES.md#xm-tts-cn-review-20261226) | [xiaomi-models](../SOURCES.md#xiaomi-models)、[xm-list-review-20261226](../SOURCES.md#xm-list-review-20261226)、[xm-tts-cn-review-20261226](../SOURCES.md#xm-tts-cn-review-20261226)、[xm-price-review-20261226](../SOURCES.md#xm-price-review-20261226) | partial | `0f7915a6cb6fdaf7a5370a45a1ff55c781519e8535e6e513fd70ebcbec1bfcf6` |
 
 ### compute/model-specs/xiaomi.json
 
@@ -57,7 +65,8 @@
     "tts",
     "voice_design",
     "multilingual"
-  ]
+  ],
+  "spec.maxOutputTokens": 8192
 }
 ```
 <!-- source-details:end -->
@@ -66,7 +75,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mimo-v2.5-tts-voicedesign` | 8192 / 未声明 | 非计价主数据 | `id`→[xiaomi-models](../SOURCES.md#xiaomi-models) | [xiaomi-models](../SOURCES.md#xiaomi-models) | partial | `fb40eb73c466a68996ce72297a8f213ec0a002fedab07c48c8511fcc49c02f4b` |
+| `mimo-v2.5-tts-voicedesign` | 8192 / 8192 | 非计价主数据 | `id`→[xm-list-review-20261226](../SOURCES.md#xm-list-review-20261226)、`spec.contextWindow`→[xm-list-review-20261226](../SOURCES.md#xm-list-review-20261226)、`spec.maxOutputTokens`→[xm-list-review-20261226](../SOURCES.md#xm-list-review-20261226)、`spec.serviceType`→[xm-tts-cn-review-20261226](../SOURCES.md#xm-tts-cn-review-20261226) | [xiaomi-models](../SOURCES.md#xiaomi-models)、[xm-list-review-20261226](../SOURCES.md#xm-list-review-20261226)、[xm-tts-cn-review-20261226](../SOURCES.md#xm-tts-cn-review-20261226)、[xm-price-review-20261226](../SOURCES.md#xm-price-review-20261226) | partial | `ead383cc7c9ebd7c4ec56c06a0523ef7dcd6c09e8b561720e18dc61d512769da` |
 
 ## 下次更新核查
 
@@ -81,7 +90,7 @@
 {
   "formatVersion": 1,
   "supplier": "xiaomi",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -112,6 +112,42 @@ Large 4 推理档位及流中思考内容块的结构。
 
 [官方文档](https://docs.mistral.ai/models/mistral-large-3-25-12.md)。Large 3 的原厂固定版本和退役日期，当前型号页未将 mistral-large-latest 列为别名。
 
+## 批次 151 字段核查
+
+2026-12-26 读取下列官方资料。记录各模型的独立上限、计费单位和接入范围。只有单模型记录中列出的字段获得对应证明，本次未做账号调用。
+
+### m-code-v151
+
+[官方入口](https://docs.mistral.ai/models/codestral-25-08.md) · `fetched`。codestral-latest 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### m-large-v151
+
+[官方入口](https://docs.mistral.ai/models/mistral-large-3-25-12.md) · `fetched`。Large 3 固定型号的原厂规格与别名，未列出 mistral-large-latest，不证明当前浮动映射。
+
+### m-current-v151
+
+[官方入口](https://docs.mistral.ai/models/mistral-large-4-0.md) · `fetched`。Mistral Large 4 固定名称及别名范围。未推定旧 latest 标识的解析结果。
+
+### m-life-v151
+
+[官方入口](https://docs.mistral.ai/inference/model-lifecycle.md) · `fetched`。Mistral 浮动别名和固定名称的生命周期规则。
+
+### m-med-v151
+
+[官方入口](https://docs.mistral.ai/models/mistral-medium-3-5-26-04.md) · `fetched`。mistral-medium-3.5 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### m-think-v151
+
+[官方入口](https://docs.mistral.ai/inference/conversations/reasoning.md) · `fetched`。Mistral Medium 3.5 的原厂思考开关与片段格式。
+
+### m-small-v151
+
+[官方入口](https://docs.mistral.ai/models/mistral-small-4-0-26-03.md) · `fetched`。mistral-small-latest 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### m-json-v151
+
+[官方示例](https://docs.mistral.ai/inference/conversations/structured-output/json-mode.md) · `fetched`。原厂 JSON 模式示例中的完整模型 ID，示例未给出别名指向、窗口或费率。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -288,6 +324,86 @@ Large 4 推理档位及流中思考内容块的结构。
       "checkedAt": "2026-12-26",
       "contentSha256": "abb5c0dd7fb8025b85522a370a45ee384e1c470ba0d24f4811aedc7f2030d8d9",
       "resolvedUrl": "https://docs.mistral.ai/models/mistral-large-3-25-12.md"
+    },
+    {
+      "id": "m-code-v151",
+      "url": "https://docs.mistral.ai/models/codestral-25-08.md",
+      "kind": "official-doc",
+      "scope": "codestral-latest 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.mistral.ai/models/codestral-25-08.md",
+      "contentSha256": "af9d4aa1e96d30338b4201f07f1b3036c34d7c5335f882b0c9d1517f0be6ac4a"
+    },
+    {
+      "id": "m-large-v151",
+      "url": "https://docs.mistral.ai/models/mistral-large-3-25-12.md",
+      "kind": "official-doc",
+      "scope": "Large 3 固定型号的原厂规格与别名，未列出 mistral-large-latest，不证明当前浮动映射。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.mistral.ai/models/mistral-large-3-25-12.md",
+      "contentSha256": "abb5c0dd7fb8025b85522a370a45ee384e1c470ba0d24f4811aedc7f2030d8d9"
+    },
+    {
+      "id": "m-current-v151",
+      "url": "https://docs.mistral.ai/models/mistral-large-4-0.md",
+      "kind": "official-doc",
+      "scope": "Mistral Large 4 固定名称及别名范围。未推定旧 latest 标识的解析结果。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.mistral.ai/models/mistral-large-4-0.md",
+      "contentSha256": "78beecdef53cecd33075a873f609fcf996263aa1af9478c809dfb64c553dbd51"
+    },
+    {
+      "id": "m-life-v151",
+      "url": "https://docs.mistral.ai/inference/model-lifecycle.md",
+      "kind": "official-doc",
+      "scope": "Mistral 浮动别名和固定名称的生命周期规则。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.mistral.ai/inference/model-lifecycle.md",
+      "contentSha256": "f3dee053c2f3d9e4e347abd64af66b3cd64e6e2731a76f3475b39cd9966cc6f0"
+    },
+    {
+      "id": "m-med-v151",
+      "url": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04.md",
+      "kind": "official-doc",
+      "scope": "mistral-medium-3.5 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04.md",
+      "contentSha256": "f37c4563e8972ad7612a54ee0c021a29a1fc9c607a9beea7df1d3892a08ff8d3"
+    },
+    {
+      "id": "m-think-v151",
+      "url": "https://docs.mistral.ai/inference/conversations/reasoning.md",
+      "kind": "official-doc",
+      "scope": "Mistral Medium 3.5 的原厂思考开关与片段格式。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.mistral.ai/inference/conversations/reasoning.md",
+      "contentSha256": "12ad7f21139d5429a883c1a7e4496993e44519b295d4e8e24d6702507637166e"
+    },
+    {
+      "id": "m-small-v151",
+      "url": "https://docs.mistral.ai/models/mistral-small-4-0-26-03.md",
+      "kind": "official-doc",
+      "scope": "mistral-small-latest 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.mistral.ai/models/mistral-small-4-0-26-03.md",
+      "contentSha256": "495a49da8d29e78671a95085e32a9677611a88738ab4ee21144c18d770874dd0"
+    },
+    {
+      "id": "m-json-v151",
+      "url": "https://docs.mistral.ai/inference/conversations/structured-output/json-mode.md",
+      "kind": "official-doc",
+      "scope": "原厂 JSON 模式示例中的完整模型 ID，示例未给出别名指向、窗口或费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.mistral.ai/inference/conversations/structured-output/json-mode.md",
+      "contentSha256": "f16482d5bbd0614b1d6759ac0cd120dedbdecd5cb15f753a2befd9f78fc5c9fb"
     }
   ]
 }

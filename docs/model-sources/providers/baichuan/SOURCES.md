@@ -13,9 +13,21 @@
 
 ## 已知边界与核验说明
 
-本次官网正文读取失败。保留官网入口和配置快照，所有尚未核实字段明确 pending。
+2026-10-03 旧入口正文读取失败。保留官网入口和配置快照，所有尚未核实字段明确 pending。
 
 状态 `partial` 仅表示列出的字段已核实；不能推断整条配置、价格、账号权限或真实模型调用都已验收。`pending` 没有已核字段；`historical` 只作历史兼容参考。路由 tier/priority、产品标签和默认选择属于本仓策略，不伪装成官网数据。
+
+## 2026-12-26 批次 151 逐项复核
+
+医疗模型页只返回导航，公开价格表可读。对 M2、M3 与各自的 Plus 同时核实窗口与费用。单次输出上限未公开，不再把整个上下文填作最大输出。每千 token 价乘以 1000 得出每百万 token 价。
+
+### bc-prices-v151
+
+[官方入口](https://platform.baichuan-ai.com/prices) · `fetched`。四个独立型号的 32k 总窗口、按量人民币价和 Plus 自动医疗搜索的独立费用。
+
+### bc-med-v151
+
+[官方入口](https://platform.baichuan-ai.com/docs-v2/medical) · `shell`。医疗模型文档的可读部分只有导航，未用作输出上限、输入模态或采样参数证明。
 
 <!-- source-metadata:start -->
 ```json
@@ -33,6 +45,25 @@
       "checkedAt": "2026-10-03",
       "contentSha256": null,
       "resolvedUrl": null
+    },
+    {
+      "id": "bc-prices-v151",
+      "url": "https://platform.baichuan-ai.com/prices",
+      "resolvedUrl": "https://platform.baichuan-ai.com/prices",
+      "kind": "official-doc",
+      "scope": "四个独立型号的 32k 总窗口、按量人民币价和 Plus 自动医疗搜索的独立费用。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "64deb64b0a91f876ed3e36c4b1b468358ef57cb1edc5323ba0f915236d92d36a"
+    },
+    {
+      "id": "bc-med-v151",
+      "url": "https://platform.baichuan-ai.com/docs-v2/medical",
+      "resolvedUrl": "https://platform.baichuan-ai.com/docs-v2/medical",
+      "kind": "official-doc",
+      "scope": "医疗模型文档的可读部分只有导航，未用作输出上限、输入模态或采样参数证明。",
+      "retrieval": "shell",
+      "checkedAt": "2026-12-26"
     }
   ]
 }

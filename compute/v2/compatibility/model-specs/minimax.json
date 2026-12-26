@@ -66,12 +66,13 @@
       "spec": {
         "capabilities": [
           "video_generation",
-          "image_to_video"
+          "image_to_video",
+          "text_to_video"
         ],
         "serviceType": [
           "video_gen"
         ],
-        "description": "MiniMax H3 Max，使用原生视频 V2 API（/v1/video_generation_v2），不适用 Anthropic Messages",
+        "description": "视频 V2 极速模型，支持文生视频与多模态参考，480P 或 768P，5 至 15 秒。",
         "extra": {
           "maxVideoDuration": 15
         }
@@ -89,12 +90,13 @@
       "spec": {
         "capabilities": [
           "video_generation",
-          "image_to_video"
+          "image_to_video",
+          "text_to_video"
         ],
         "serviceType": [
           "video_gen"
         ],
-        "description": "MiniMax H3，使用原生视频 V2 API（/v1/video_generation_v2），不适用 Anthropic Messages",
+        "description": "视频 V2 模型，支持文生视频与多模态参考，768P 或 2K，4 至 15 秒。",
         "extra": {
           "maxVideoDuration": 15
         }
@@ -366,7 +368,7 @@
           "chat"
         ],
         "defaultTemperature": 1,
-        "description": "MiniMax 角色扮演对话模型，专为多轮角色对话设计"
+        "description": "M2-her，原厂已下线，仅供历史配置识别。"
       }
     },
     {
@@ -391,7 +393,7 @@
           "chat"
         ],
         "defaultTemperature": 0.1,
-        "description": "MiniMax 百万级长上下文文本模型，擅长长文档处理"
+        "description": "MiniMax-Text-01，训练上下文 100 万 token，公开权重支持最长 400 万 token 推理。历史预设采用保守预算。"
       }
     },
     {
@@ -412,7 +414,7 @@
         "serviceType": [
           "image_gen"
         ],
-        "description": "MiniMax 文生图/图生图模型，支持主题参考（角色一致性）"
+        "description": "文生图和图生图，提示词上限 1500 字符。"
       },
       "routing": {
         "tier": "balanced",
@@ -446,7 +448,7 @@
         "serviceType": [
           "image_gen"
         ],
-        "description": "MiniMax 文生图模型（Live 版），支持画风控制"
+        "description": "支持画风控制的图片生成，提示词上限 1500 字符。"
       }
     },
     {
@@ -1182,7 +1184,7 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "MiniMax 最新视频生成模型，支持 15 种运镜指令控制"
+        "description": "文生与图生视频，768P 最长 10 秒、1080P 最长 6 秒。"
       },
       "routing": {
         "tier": "balanced",
@@ -1218,7 +1220,7 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "海螺视频快速版本（仅图生视频），生成速度更快"
+        "description": "仅图生视频，768P 最长 10 秒、1080P 最长 6 秒。"
       },
       "routing": {
         "tier": "lightweight",
@@ -1252,7 +1254,7 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "导演级文生视频模型，精准运镜控制（历史版本）"
+        "description": "文生视频，支持运镜控制，720P、6 秒。"
       }
     },
     {
@@ -1274,7 +1276,7 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "海螺视频 02，原生 1080P 生成（历史版本）"
+        "description": "文生与图生视频，768P 最长 10 秒、1080P 最长 6 秒，图生视频还支持 512P。"
       }
     },
     {
@@ -1295,7 +1297,7 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "主体参考视频生成，基于参考图保持角色一致性"
+        "description": "主体参考视频，仅接受单个主体，720P、6 秒。"
       }
     },
     {
@@ -1317,7 +1319,7 @@
         "serviceType": [
           "music_gen"
         ],
-        "description": "MiniMax AI 音乐生成模型，支持音乐灵感描述和歌词输入；音乐付费 API 自2026-08-20起仅历史付费用户可继续使用，不向新用户开放；免费音乐接口已停止服务"
+        "description": "仅历史付费用户可用，支持歌词和纯音乐模式。非纯音乐歌词上限 3500 字符。"
       }
     },
     {
@@ -1339,7 +1341,7 @@
         "serviceType": [
           "music_gen"
         ],
-        "description": "MiniMax AI 音乐生成（2.5+ 版），音质提升；音乐付费 API 自2026-08-20起仅历史付费用户可继续使用，不向新用户开放；免费音乐接口已停止服务"
+        "description": "music-2.5+，原厂已下线，仅供历史配置识别。"
       }
     },
     {
@@ -1361,7 +1363,7 @@
         "serviceType": [
           "music_gen"
         ],
-        "description": "MiniMax AI 音乐生成（2.5 版）；音乐付费 API 自2026-08-20起仅历史付费用户可继续使用，不向新用户开放；免费音乐接口已停止服务"
+        "description": "music-2.5，原厂已下线，仅供历史配置识别。"
       }
     },
     {
@@ -1382,7 +1384,7 @@
         "serviceType": [
           "music_gen"
         ],
-        "description": "MiniMax AI 翻唱模型，基于参考音频生成翻唱版本；音乐付费 API 自2026-08-20起仅历史付费用户可继续使用，不向新用户开放；免费音乐接口已停止服务"
+        "description": "仅历史付费用户可用。参考音频 6 至 360 秒，最大 50 MB。"
       }
     },
     {

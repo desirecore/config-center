@@ -96,14 +96,13 @@
     },
     {
       "modelName": "kimi-for-coding",
-      "displayName": "Kimi For Coding (Auto)",
+      "displayName": "Kimi Code K2.8 Preview",
       "serviceType": [
         "chat",
         "reasoning"
       ],
-      "description": "Kimi Code 稳定路由 ID，自动映射到 Kimi Code 当前模型，262K 上下文",
-      "contextWindow": 262144,
-      "maxOutputTokens": 32768,
+      "description": "Kimi Code 套餐当前的 K2.8 Preview，最多 1048576 上下文，支持图像、视频与推理强度选择。",
+      "contextWindow": 1048576,
       "capabilities": [
         "chat",
         "reasoning",
@@ -111,9 +110,21 @@
         "tool_use",
         "agent",
         "long_context",
-        "vision"
+        "vision",
+        "video_understanding"
       ],
-      "source": "preset"
+      "source": "preset",
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "none",
+            "low",
+            "high",
+            "max"
+          ],
+          "defaultEffort": "max"
+        }
+      }
     },
     {
       "modelName": "k3.2-flash",

@@ -43,6 +43,58 @@
 
 状态 `partial` 仅表示列出的字段已核实；不能推断整条配置、价格、账号权限或真实模型调用都已验收。`pending` 没有已核字段；`historical` 只作历史兼容参考。路由 tier/priority、产品标签和默认选择属于本仓策略，不伪装成官网数据。
 
+## 批次 151 字段核查
+
+2026-12-26 读取下列官方资料。记录各模型的独立上限、计费单位和接入范围。只有单模型记录中列出的字段获得对应证明，本次未做账号调用。
+
+### c-models-v151
+
+[官方入口](https://docs.cohere.com/docs/models.md) · `fetched`。Cohere 当前型号、输入、上下文、最大输出与原生端点。窗口和输出为 k 简写时保守按十进制登记。
+
+### c-compat-v151
+
+[官方入口](https://docs.cohere.com/docs/compatibility-api.md) · `fetched`。OpenAI 兼容 API 的 Chat 协议与限制。未推定兼容端点有独立的更高额度。
+
+### c-command-v151
+
+[官方入口](https://docs.cohere.com/docs/command-a.md) · `fetched`。command-a-03-2025 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### c-rate-v151
+
+[官方入口](https://docs.cohere.com/docs/how-does-cohere-pricing-work.md) · `fetched`。Cohere 生成模型按输入及输出 token 独立计价，实际结算请核对账户。
+
+### c-a-cost-v151
+
+[官方入口](https://cohere.com/blog/command-a) · `fetched`。Command A 发布时的 API 价格，不能证明当前兼容接入的账单。
+
+### c-plus-v151
+
+[官方入口](https://docs.cohere.com/docs/command-a-plus.md) · `fetched`。command-a-plus-05-2026 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### c-r7b-v151
+
+[官方入口](https://docs.cohere.com/docs/command-r7b.md) · `fetched`。command-r7b-12-2024 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### c-pricing-v151
+
+[官方入口](https://cohere.com/pricing) · `fetched`。公开价目表和部署费用。未从硬件或旧版 R+ 价格推算 Command R7B 当前费率。
+
+### c-r7b-cost-v151
+
+[官方入口](https://cohere.com/blog/command-r7b) → [实际地址](https://cohere.com/command) · `fetched`。原始发布地址已跳转到产品页，未从跳转后的正文核实当前单价。
+
+### c-north-mini-v151
+
+[官方入口](https://docs.cohere.com/docs/north-mini-code-1.0.md) · `fetched`。north-mini-code-1-0 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### c-north-small-v151
+
+[官方入口](https://docs.cohere.com/docs/north-small-translate-1.0.md) · `fetched`。north-small-translate-1-0 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### c-rerank-v151
+
+[官方入口](https://docs.cohere.com/docs/rerank.md) · `fetched`。原生 Rerank 模型的版本、输入和 API 边界，不能推定 Chat 兼容协议支持重排。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -119,6 +171,126 @@
       "checkedAt": "2026-10-03",
       "contentSha256": "3104fc5e8efbc7f218ecf70b7202985b9ba9ca9c2aa7979d8a38dc05198694c4",
       "resolvedUrl": "https://docs.cohere.com/docs/north-small-translate-1.0.md"
+    },
+    {
+      "id": "c-models-v151",
+      "url": "https://docs.cohere.com/docs/models.md",
+      "kind": "official-doc",
+      "scope": "Cohere 当前型号、输入、上下文、最大输出与原生端点。窗口和输出为 k 简写时保守按十进制登记。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.cohere.com/docs/models.md",
+      "contentSha256": "8d429cf4ea006694804d88ab1261c4c6db66a1beb878019530d6b9eb922f814c"
+    },
+    {
+      "id": "c-compat-v151",
+      "url": "https://docs.cohere.com/docs/compatibility-api.md",
+      "kind": "official-doc",
+      "scope": "OpenAI 兼容 API 的 Chat 协议与限制。未推定兼容端点有独立的更高额度。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.cohere.com/docs/compatibility-api.md",
+      "contentSha256": "acba5639b657c0b9ecb99eb95d05937d2084de3cc0695ea719573814fea1135d"
+    },
+    {
+      "id": "c-command-v151",
+      "url": "https://docs.cohere.com/docs/command-a.md",
+      "kind": "official-doc",
+      "scope": "command-a-03-2025 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.cohere.com/docs/command-a.md",
+      "contentSha256": "1013ea88591ba31fbd97f6f67cfce7cb74b9cdb346a674fa23c7c44ec4f0895e"
+    },
+    {
+      "id": "c-rate-v151",
+      "url": "https://docs.cohere.com/docs/how-does-cohere-pricing-work.md",
+      "kind": "official-doc",
+      "scope": "Cohere 生成模型按输入及输出 token 独立计价，实际结算请核对账户。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.cohere.com/docs/how-does-cohere-pricing-work.md",
+      "contentSha256": "cea1e077f141784ea2203b9dafa1b76399d3c3fdfbcfd214d5122448ecaa7454"
+    },
+    {
+      "id": "c-a-cost-v151",
+      "url": "https://cohere.com/blog/command-a",
+      "kind": "official-doc",
+      "scope": "Command A 发布时的 API 价格，不能证明当前兼容接入的账单。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://cohere.com/blog/command-a",
+      "contentSha256": "f842d3c4fb34c927d026ea7d023665e84f80dfbafca14143e830e58fb46d2568"
+    },
+    {
+      "id": "c-plus-v151",
+      "url": "https://docs.cohere.com/docs/command-a-plus.md",
+      "kind": "official-doc",
+      "scope": "command-a-plus-05-2026 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.cohere.com/docs/command-a-plus.md",
+      "contentSha256": "42f400f11cab679e9fc0e5f5894043c34f11f58de401ad9b855ea0adbf45bb86"
+    },
+    {
+      "id": "c-r7b-v151",
+      "url": "https://docs.cohere.com/docs/command-r7b.md",
+      "kind": "official-doc",
+      "scope": "command-r7b-12-2024 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.cohere.com/docs/command-r7b.md",
+      "contentSha256": "d63238ef72524c8b6afbd10e603ee6e0e381d383442e0feb8740aafcd6c69798"
+    },
+    {
+      "id": "c-pricing-v151",
+      "url": "https://cohere.com/pricing",
+      "kind": "official-doc",
+      "scope": "公开价目表和部署费用。未从硬件或旧版 R+ 价格推算 Command R7B 当前费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://cohere.com/pricing",
+      "contentSha256": "b8d2c7c9b3f08e556e1531b0f4195216776d8e36097f8fc5ebd3228dadaf9199"
+    },
+    {
+      "id": "c-r7b-cost-v151",
+      "url": "https://cohere.com/blog/command-r7b",
+      "kind": "official-doc",
+      "scope": "原始发布地址已跳转到产品页，未从跳转后的正文核实当前单价。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://cohere.com/command",
+      "contentSha256": "41b8c4df236302cddba913f925edb604c1a893b0a6185843990935bfe0c4c67a"
+    },
+    {
+      "id": "c-north-mini-v151",
+      "url": "https://docs.cohere.com/docs/north-mini-code-1.0.md",
+      "kind": "official-doc",
+      "scope": "north-mini-code-1-0 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.cohere.com/docs/north-mini-code-1.0.md",
+      "contentSha256": "66cee226de9633607f7b9c341732a650509940b85f85952b19d10335f75ba7b3"
+    },
+    {
+      "id": "c-north-small-v151",
+      "url": "https://docs.cohere.com/docs/north-small-translate-1.0.md",
+      "kind": "official-doc",
+      "scope": "north-small-translate-1-0 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.cohere.com/docs/north-small-translate-1.0.md",
+      "contentSha256": "f712445a19ccc633bc1fc5c6e492e2fd02c1d87b9bc87ff39940509dd94f1655"
+    },
+    {
+      "id": "c-rerank-v151",
+      "url": "https://docs.cohere.com/docs/rerank.md",
+      "kind": "official-doc",
+      "scope": "原生 Rerank 模型的版本、输入和 API 边界，不能推定 Chat 兼容协议支持重排。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.cohere.com/docs/rerank.md",
+      "contentSha256": "a58806502fc7cecd3d915270515fa293952ca4237494e60ca62891b07fc57024"
     }
   ]
 }

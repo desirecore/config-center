@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`gpt-oss-120b`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**共享规格**　原厂列出 131072 窗口和 131072 输出，修正原有 128000 和 16384。开放权重的实际部署限制另计，未恢复已下架的免费托管路由。 [o-gpt-oss-120b-v151](../SOURCES.md#o-gpt-oss-120b-v151)
 
 ## 适用接入面
 
@@ -22,8 +26,8 @@
 <!-- source-details: {"config":"compute/model-specs/openai.json","id":"gpt-oss-120b"} -->
 ```json
 {
-  "spec.contextWindow": 128000,
-  "spec.maxOutputTokens": 16384,
+  "spec.contextWindow": 131072,
+  "spec.maxOutputTokens": 131072,
   "spec.serviceType": [
     "chat"
   ],
@@ -32,7 +36,15 @@
     "code",
     "reasoning",
     "tool_use"
-  ]
+  ],
+  "spec.description": "OpenAI gpt-oss-120b 开放权重推理模型，部署端的可用窗口和输出上限需单独确认",
+  "match": {
+    "exact": [
+      "gpt-oss-120b",
+      "openai/gpt-oss-120b:free",
+      "gpt-oss-120b:free"
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -41,7 +53,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-oss-120b` | 128000 / 16384 | 非计价主数据 | 待核实 | [openai-models](../SOURCES.md#openai-models), [openai-gpt-oss-120b-tools](../SOURCES.md#openai-gpt-oss-120b-tools) | pending | `7b3895ebd43e215f2a8c9b0bbc968d698f3053df2dc24c8c756648de94b74762` |
+| `gpt-oss-120b` | 131072 / 131072 | 非计价主数据 | `id`→[o-gpt-oss-120b-v151](../SOURCES.md#o-gpt-oss-120b-v151)、`spec.contextWindow`→[o-gpt-oss-120b-v151](../SOURCES.md#o-gpt-oss-120b-v151)、`spec.maxOutputTokens`→[o-gpt-oss-120b-v151](../SOURCES.md#o-gpt-oss-120b-v151) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-oss-120b-tools](../SOURCES.md#openai-gpt-oss-120b-tools)、[o-gpt-oss-120b-v151](../SOURCES.md#o-gpt-oss-120b-v151) | partial | `0ac9dd2e7d46daaee432438c5d9d2199002d91690b97f2c507808d196b9f2557` |
 
 - 2026-10-05 工具调用核对：`spec.capabilities` 增加 `tool_use`。官网型号页 Supported features 列有 function_calling；OpenAI 直连只有 Responses 端点为 Supported（Chat Completions 为 Not supported），其他托管平台另核。依据：[openai-gpt-oss-120b-tools](../SOURCES.md#openai-gpt-oss-120b-tools)。本次只核对工具调用一项，其余标签仍是本仓产品标签，核验状态不变。
 
@@ -58,7 +70,7 @@
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

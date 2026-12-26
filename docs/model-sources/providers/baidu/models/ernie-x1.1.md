@@ -3,24 +3,30 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`ernie-x1.1`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录于 2026-10-03 迁移。此次补证范围见下文，尚未实测账号。
+
+## 2026-12-26 字段复核
+
+**按量接口** 国内按量 API 已于 2026-09-29 退役。移出该入口预设并加入 tombstones，历史报价保留在原记录中。 [bd-retire-review-20261226](../SOURCES.md#bd-retire-review-20261226)、[bd-catalog-review-20261226](../SOURCES.md#bd-catalog-review-20261226)
+
+**共享规格** 千帆按量接口于 2026-09-29 退役。保留历史解析，不把旧规格作为可用性证明。 [bd-retire-review-20261226](../SOURCES.md#bd-retire-review-20261226)
 
 ## 适用接入面
 
-- [compute/providers/baidu.json](../access/providers--baidu.md)
+- 历史按量接入 [compute/providers/baidu.json](../access/providers--baidu.md)
 - [compute/model-specs/baidu.json](../access/model-specs--baidu.md)
 
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
-### compute/providers/baidu.json
+### 历史记录 compute/providers/baidu.json
 
 [查看配置](../../../../../compute/providers/baidu.json) · [接入面说明](../access/providers--baidu.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+退役前配置详情（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/baidu.json","id":"ernie-x1.1"} -->
+<!-- historical-source-details: {"config":"compute/providers/baidu.json","id":"ernie-x1.1"} -->
 ```json
 {
   "contextWindow": 65536,
@@ -40,9 +46,9 @@
   "outputPrice": 4
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/baidu.json -->
+<!-- historical-source-config: compute/providers/baidu.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -82,7 +88,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `ernie-x1.1` | 65536 / 65536 | 非计价主数据 | 待核实 | [baidu-models](../SOURCES.md#baidu-models), [qianfan-function-calling](../SOURCES.md#qianfan-function-calling) | pending | `bcc423916c3c70990d5f616a2c2c8ddf3c305c1d8f7a37334f096bd549022b69` |
+| `ernie-x1.1` | 65536 / 65536 | 非计价主数据 | `id`→[bd-retire-review-20261226](../SOURCES.md#bd-retire-review-20261226) | [baidu-models](../SOURCES.md#baidu-models)、[qianfan-function-calling](../SOURCES.md#qianfan-function-calling)、[bd-retire-review-20261226](../SOURCES.md#bd-retire-review-20261226) | historical | `bcc423916c3c70990d5f616a2c2c8ddf3c305c1d8f7a37334f096bd549022b69` |
 
 - 2026-10-05 工具调用核对：`spec.capabilities` 增加 `tool_use`。千帆 Function calling 文档「支持模型范围」的 ERNIE 系列列有 ernie-x1.1。依据：[qianfan-function-calling](../SOURCES.md#qianfan-function-calling)。本次只核对工具调用一项，其余标签仍是本仓产品标签，核验状态不变。
 
@@ -99,7 +105,7 @@
 {
   "formatVersion": 1,
   "supplier": "baidu",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

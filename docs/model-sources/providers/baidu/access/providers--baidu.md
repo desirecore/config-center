@@ -16,9 +16,19 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/baidu.json -->
-<!-- source-config-fingerprint: b72869de848e1fe3dfebd68468e2c1305501298a6343b9a7ee28267c859ebd78 -->
+<!-- source-config-fingerprint: 5fe545258dbd87eb7a73546239359d7fffe3351d4226ece92329b1897dc16d7a -->
+
+## 2026-12-26 复核
+
+[退役表](../SOURCES.md#bd-retire-review-20261226) 与 [国内型号表](../SOURCES.md#bd-catalog-review-20261226) 已交叉核对。5 个旧型号及两条已退役预览别名登记在本入口的 tombstones，现行三款型号只允许手动选择。原有线上协议不暴露推理强度调节。
 
 ## 关联模型
+
+- [`ernie-5.1`](../models/ernie-5.1.md)
+- [`ernie-light-dt-1.0`](../models/ernie-light-dt-1.0.md)
+- [`ernie-5.5-flash-preview`](../models/ernie-5.5-flash-preview.md)
+
+## 退役记录
 
 - [`ernie-5.0-thinking-latest`](../models/ernie-5.0-thinking-latest.md)
 - [`ernie-5.0`](../models/ernie-5.0.md)
@@ -37,7 +47,7 @@
 {
   "formatVersion": 1,
   "supplier": "baidu",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -5,6 +5,10 @@
 - 精确模型 ID：`gemini-3.1-pro-preview`。
 - 核验日期：2026-10-03；本轮增量复核仅覆盖明确列出的字段，其余接入面和参数保持各自状态。
 
+## 2026-12-26 批次 151 核查
+
+**共享规格**　收窄 3.1 Pro Preview 的 family，保留精确型号匹配，防止为 Flash-Lite 误填 Pro 参数。型号页列输入上限 1048576 和输出上限 65536。 [g-31pro-v151](../SOURCES.md#g-31pro-v151)
+
 ## 适用接入面
 
 - [compute/providers/google.json](../access/providers--google.md)
@@ -79,7 +83,12 @@
     "tool_use"
   ],
   "spec.supportsReasoning": true,
-  "spec.defaultTemperature": 1
+  "spec.defaultTemperature": 1,
+  "match": {
+    "exact": [
+      "gemini-3.1-pro-preview"
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -88,7 +97,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-3.1-pro-preview` | 1048576 / 65536 | 非计价主数据 | `id`→[google-models](../SOURCES.md#google-models)；`spec.maxOutputTokens`→[gemini-3-1-pro-preview-limits](../SOURCES.md#gemini-3-1-pro-preview-limits) |[google-models](../SOURCES.md#google-models)；[gemini-3-1-pro-preview-limits](../SOURCES.md#gemini-3-1-pro-preview-limits) | partial | `956b2a0f20fd0a6a949cef14361095fb5e913353878890549110db469e0aa77d` |
+| `gemini-3.1-pro-preview` | 1048576 / 65536 | 非计价主数据 | `id`→[g-31pro-v151](../SOURCES.md#g-31pro-v151)、`spec.maxOutputTokens`→[g-31pro-v151](../SOURCES.md#g-31pro-v151) | [google-models](../SOURCES.md#google-models)、[gemini-3-1-pro-preview-limits](../SOURCES.md#gemini-3-1-pro-preview-limits)、[g-31pro-v151](../SOURCES.md#g-31pro-v151) | partial | `57a6c750c238a8c6c69a18a5f17f22c6edebb0e2fa61f7e9ee32f5d3e87b16c2` |
 
 ## 本轮补充核验
 
@@ -111,7 +120,7 @@
 {
   "formatVersion": 1,
   "supplier": "google",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

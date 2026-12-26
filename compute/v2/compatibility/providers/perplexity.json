@@ -19,7 +19,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "Perplexity 旗舰搜索增强模型，内置实时联网搜索和引用",
+      "description": "Sonar Pro 兼容入口，原厂同步和流式请求按型号逐步转交 Agent API，异步请求已停止。",
       "contextWindow": 200000,
       "maxOutputTokens": 8192,
       "capabilities": [
@@ -28,15 +28,8 @@
         "reasoning",
         "citation"
       ],
-      "inputPrice": 3,
-      "outputPrice": 15,
       "extra": {
-        "requestPricingPer1k": {
-          "low": 6,
-          "medium": 10,
-          "high": 14
-        },
-        "pricingNotes": "Total Sonar API cost includes token costs plus a request fee based on search context size."
+        "pricingNotes": "Sonar 转发后的单价、工具费用和各档请求费尚未逐项公布。按实际账单结算，未预填固定费用。"
       }
     },
     {
@@ -45,7 +38,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "Perplexity 深度推理模型，内置联网搜索和深度思考",
+      "description": "Sonar Reasoning Pro 兼容入口，原厂同步和流式请求按型号逐步转交 Agent API，异步请求已停止。",
       "contextWindow": 128000,
       "maxOutputTokens": 8192,
       "capabilities": [
@@ -54,15 +47,8 @@
         "reasoning",
         "deep_thinking"
       ],
-      "inputPrice": 2,
-      "outputPrice": 8,
       "extra": {
-        "requestPricingPer1k": {
-          "low": 6,
-          "medium": 10,
-          "high": 14
-        },
-        "pricingNotes": "Total Sonar API cost includes token costs plus a request fee based on search context size."
+        "pricingNotes": "Sonar 转发后的单价、工具费用和各档请求费尚未逐项公布。按实际账单结算，未预填固定费用。"
       }
     },
     {
@@ -71,7 +57,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "Perplexity 轻量搜索模型，低成本联网搜索",
+      "description": "Sonar 兼容入口，原厂同步和流式请求按型号逐步转交 Agent API，异步请求已停止。",
       "contextWindow": 128000,
       "maxOutputTokens": 4096,
       "capabilities": [
@@ -80,15 +66,8 @@
         "citation",
         "fast"
       ],
-      "inputPrice": 1,
-      "outputPrice": 1,
       "extra": {
-        "requestPricingPer1k": {
-          "low": 5,
-          "medium": 8,
-          "high": 12
-        },
-        "pricingNotes": "Total Sonar API cost includes token costs plus a request fee based on search context size."
+        "pricingNotes": "Sonar 转发后的单价、工具费用和各档请求费尚未逐项公布。按实际账单结算，未预填固定费用。"
       }
     }
   ]

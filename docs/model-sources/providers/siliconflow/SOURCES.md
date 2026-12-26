@@ -17,6 +17,22 @@
 
 状态 `partial` 仅表示列出的字段已核实；不能推断整条配置、价格、账号权限或真实模型调用都已验收。`pending` 没有已核字段；`historical` 只作历史兼容参考。路由 tier/priority、产品标签和默认选择属于本仓策略，不伪装成官网数据。
 
+## 2026-12-26 批次 151 逐项复核
+
+仅按硅基流动国内托管入口判断可用性，不由此推断 Qwen 原厂的生命周期。撤下两条已停服记录后，保留向量入口并提供当前在售的 Qwen 聊天选项。
+
+### sf-end-v151
+
+[官方入口](https://docs.siliconflow.cn/docs/release-notes/overview) · `fetched`。2026-04-22 和 2026-05-15 两批模型停服清单，核对精确托管 ID。
+
+### sf-price-v151
+
+[官方入口](https://www.siliconflow.cn/pricing) · `fetched`。国内可用模型价格表，BAAI/bge-m3 免费，Pro 独立标价。Qwen3.8-27B 输入与输出按每百万 token 计价。
+
+### sf-live-v151
+
+[官方入口](https://www.siliconflow.cn/models) · `fetched`。硅基流动模型中心公布的 Qwen3.8-27B 精确标识、256K 上下文、图片、视频、工具和思考能力。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -33,6 +49,36 @@
       "checkedAt": "2026-10-03",
       "contentSha256": "aaad9fc65c3be42daaca8f935a4c969478c58f7043ef4bf0644d5c18a447e918",
       "resolvedUrl": "https://www.siliconflow.cn/models"
+    },
+    {
+      "id": "sf-end-v151",
+      "url": "https://docs.siliconflow.cn/docs/release-notes/overview",
+      "resolvedUrl": "https://docs.siliconflow.cn/docs/release-notes/overview",
+      "kind": "official-doc",
+      "scope": "2026-04-22 和 2026-05-15 两批模型停服清单，核对精确托管 ID。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "b23933efb82e0f0b967d58933f4b3ffb89fadb94b3276e27dc47f1cdbbb7a357"
+    },
+    {
+      "id": "sf-price-v151",
+      "url": "https://www.siliconflow.cn/pricing",
+      "resolvedUrl": "https://www.siliconflow.cn/pricing",
+      "kind": "official-doc",
+      "scope": "国内可用模型价格表，BAAI/bge-m3 免费，Pro 独立标价。Qwen3.8-27B 输入与输出按每百万 token 计价。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "040c4913e84467e159f372f34baf2d5b7d10cf34f2cb56b7f9d0bd77d9e4d63a"
+    },
+    {
+      "id": "sf-live-v151",
+      "url": "https://www.siliconflow.cn/models",
+      "resolvedUrl": "https://www.siliconflow.cn/models",
+      "kind": "official-doc",
+      "scope": "硅基流动模型中心公布的 Qwen3.8-27B 精确标识、256K 上下文、图片、视频、工具和思考能力。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "93399f1e70655e51eacd69802e9dd6fa78429f822a567a5400552fa0eee5a459"
     }
   ]
 }

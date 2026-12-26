@@ -8,15 +8,15 @@
 
 无该类记录。
 
-## 未取得可读官网证据（1 条）
+## 未取得可读官网证据（0 条）
+
+无该类记录。
+
+## 入口有读取记录，但本条模型无字段证明（1 条）
 
 | 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
 | --- | --- | --- | --- |
-| [`deepseek-v3`](../../model-sources/providers/infini/models/deepseek-v3.md) | [`compute/coding-plans/infini-coding.json`](../../../compute/coding-plans/infini-coding.json) | `contextWindow`、`maxOutputTokens`、`modelName` | [infini](../../model-sources/providers/infini/SOURCES.md#infini)：unreadable |
-
-## 入口有读取记录，但本条模型无字段证明（0 条）
-
-无该类记录。
+| [`deepseek-v3`](../../model-sources/providers/infini/models/deepseek-v3.md) | [`compute/coding-plans/infini-coding.json`](../../../compute/coding-plans/infini-coding.json) | `contextWindow`、`maxOutputTokens`、`modelName` | [infini-mod-v151](../../model-sources/providers/infini/SOURCES.md#infini-mod-v151)：fetched；[infini-deepseek-v151](../../model-sources/providers/infini/SOURCES.md#infini-deepseek-v151)：fetched；[infini-code-v151](../../model-sources/providers/infini/SOURCES.md#infini-code-v151)：fetched；[infini](../../model-sources/providers/infini/SOURCES.md#infini)：unreadable |
 
 ## 仅确认 ID，参数来源未登记（0 条）
 

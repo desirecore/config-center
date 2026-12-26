@@ -13,7 +13,11 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/model-specs/baichuan.json -->
-<!-- source-config-fingerprint: 0aebb6601b46c9ab5f8fefe52aa28ccf3f67d53f2ede7274d1d8e10ffc936f0b -->
+<!-- source-config-fingerprint: 1be5b4bc3d504c4c8004021049316b1ca5e0696cd44628356abfcd98c23e2bd0 -->
+
+## 2026-12-26 变更
+
+去掉无法从公开资料确认的 235B 和全系多模态概括，按官网 32k 记录总窗口。
 
 ## 关联模型
 
@@ -33,7 +37,7 @@
 {
   "formatVersion": 1,
   "supplier": "baichuan",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

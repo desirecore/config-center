@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`qwen3.8-max-preview`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录于 2026-10-03 迁移。此次补证范围见下文，尚未实测账号。
+
+## 2026-12-26 字段复核
+
+百炼于 2026-08-05 将旧预览入口转发到正式版。规格仅供历史解析，不据此确认旧窗口、采样值或当前可用性。 [ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226)
 
 ## 适用接入面
 
@@ -42,7 +46,7 @@
   "spec.defaultTopP": 0.95,
   "routing.tier": "flagship",
   "routing.routingPriority": 40,
-  "routing.eligibleForAgent": true,
+  "routing.eligibleForAgent": false,
   "routing.reasoning": {
     "supportedModes": [
       "auto",
@@ -59,11 +63,13 @@
 ```
 <!-- source-details:end -->
 
+已退役型号保留历史匹配。V1 规格同步关闭自动路由资格，防止仅识别旧投影的客户端继续将它作为候选。
+
 <!-- source-config: compute/model-specs/qwen.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.8-max-preview` | 1000000 / 65536 | 非计价主数据 | `id`→[qwen-token-plan](../SOURCES.md#qwen-token-plan) | [qwen-token-plan](../SOURCES.md#qwen-token-plan) | partial | `a83b7c3fa8a4774a7245df8edcb8521cf4355ff939b76934039affe695cb6db8` |
+| `qwen3.8-max-preview` | 1000000 / 65536 | 非计价主数据 | `id`→[ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226) | [qwen-token-plan](../SOURCES.md#qwen-token-plan)、[ali-model-depreciation-review-20261226](../SOURCES.md#ali-model-depreciation-review-20261226) | historical | `21b08e361fb83368c348f6f1f728f44fe102670600e76736bc5a96a2bc8e6d7e` |
 
 ## 下次更新核查
 
@@ -78,7 +84,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -18,6 +18,10 @@
 <!-- source-config: compute/providers/anthropic-claude.json -->
 <!-- source-config-fingerprint: 9e31624db1bc71c15ce7b841fba444c1aae51c25cf21d7df8f9bfee373aa0771 -->
 
+## 2026-12-26 批次 151
+
+根据 [Claude Code 配置页](../SOURCES.md#a-code-models-v151) 核对 Fable 5.1、Opus 5、Sonnet 5 的 1M 默认窗口与推理档位。Sonnet 5.5 默认档更新为 medium，具体可用性仍依赖套餐和组织策略。
+
 ## 关联模型
 
 - [`claude-haiku-5-5`](../models/claude-haiku-5-5.md)
@@ -39,7 +43,7 @@
 {
   "formatVersion": 1,
   "supplier": "anthropic",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

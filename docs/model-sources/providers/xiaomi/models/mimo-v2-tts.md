@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`mimo-v2-tts`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录于 2026-10-03 迁移。此次补证范围见下文，尚未实测账号。
+
+## 2026-12-26 字段复核
+
+官方曾将该型号转至 mimo-v2.5-tts，原始 ID 在北京时间 2026-06-30 00:00 正式失效。仅作历史解析，未把继任型号的上下文与能力反写到该规格。 [xm-retire-review-20261226](../SOURCES.md#xm-retire-review-20261226)
 
 ## 适用接入面
 
@@ -38,7 +42,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mimo-v2-tts` | 8192 / 未声明 | 非计价主数据 | 待核实 | [xiaomi](../SOURCES.md#xiaomi) | pending | `759ef66cee4029d8d9fe25a3c12fdf286674c3b6da712275ae3c5a2df8340bd8` |
+| `mimo-v2-tts` | 8192 / 未声明 | 非计价主数据 | `id`→[xm-retire-review-20261226](../SOURCES.md#xm-retire-review-20261226) | [xiaomi](../SOURCES.md#xiaomi)、[xm-retire-review-20261226](../SOURCES.md#xm-retire-review-20261226) | historical | `759ef66cee4029d8d9fe25a3c12fdf286674c3b6da712275ae3c5a2df8340bd8` |
 
 ## 下次更新核查
 
@@ -53,7 +57,7 @@
 {
   "formatVersion": 1,
   "supplier": "xiaomi",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

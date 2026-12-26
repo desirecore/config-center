@@ -3,11 +3,15 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`doubao-seedance-2.0-fast`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
 - [compute/model-specs/volcengine.json](../access/model-specs--volcengine.md)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格**  官方模型表确认精确别名 doubao-seedance-2-0-fast-260128，系列教程列明首尾帧、文生视频和图生视频。短名仅供本地匹配，未新增视频入口。 [ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-vidref-v151](../SOURCES.md#ark-vidref-v151)
 
 ## 字段级来源记录
 
@@ -52,7 +56,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seedance-2.0-fast` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `c741ec5f9c71a16c3dd130ea3580779094e8848a117af4a8bdb116ea3d7184be` |
+| `doubao-seedance-2.0-fast` | 未声明 / 未声明 | 非计价主数据 | `match.exact.0`→[ark-table-v151](../SOURCES.md#ark-table-v151)、`spec.capabilities.1`→[ark-vidref-v151](../SOURCES.md#ark-vidref-v151)、`spec.capabilities.2`→[ark-vidref-v151](../SOURCES.md#ark-vidref-v151)、`spec.capabilities.6`→[ark-vidref-v151](../SOURCES.md#ark-vidref-v151) | [ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-vidref-v151](../SOURCES.md#ark-vidref-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | partial | `c741ec5f9c71a16c3dd130ea3580779094e8848a117af4a8bdb116ea3d7184be` |
 
 ## 下次更新核查
 
@@ -67,7 +71,7 @@
 {
   "formatVersion": 1,
   "supplier": "volcengine",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

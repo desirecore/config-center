@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`glm-5v-turbo`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录于 2026-10-03 迁移。此次补证范围见下文，尚未实测账号。
+
+## 2026-12-26 字段复核
+
+**按量接口** 型号页列出 200K 窗口和 128K 输出。窗口按十进制换算。国内每百万 token 的输入、输出、缓存命中价（元）依次为低于 32K 为 5/22/1.2，达到后为 7/26/1.8。缓存存储仅限时免费。Anthropic 协议的 131072 仅保留为既有预算。 [zhipu-5v-review-20261226](../SOURCES.md#zhipu-5v-review-20261226)、[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、[zhipu-cn-api-review-20261226](../SOURCES.md#zhipu-cn-api-review-20261226)
+
+**共享规格** 型号页列出 200K 窗口和 128K 输出。窗口按十进制换算。共享输出按十进制记 128000。 [zhipu-5v-review-20261226](../SOURCES.md#zhipu-5v-review-20261226)、[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)
 
 ## 适用接入面
 
@@ -59,6 +65,13 @@
       "outputPrice": 26,
       "cacheHitPrice": 1.8
     }
+  ],
+  "extra.cacheStoragePrice": 0,
+  "extra.inputModalities": [
+    "image",
+    "video",
+    "file",
+    "text"
   ]
 }
 ```
@@ -68,7 +81,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5v-turbo` | 200000 / 131072 | CNY：5 / 22 | `modelName`→[glm-pricing](../SOURCES.md#glm-pricing) | [glm-pricing](../SOURCES.md#glm-pricing) | partial | `3f6fb8c4655444565b7b55989ea463ffbda1d3ff5fa6036ce6a28226c7d03de2` |
+| `glm-5v-turbo` | 200000 / 131072 | CNY：5 / 22 | `modelName`→[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、`contextWindow`→[zhipu-5v-review-20261226](../SOURCES.md#zhipu-5v-review-20261226)、`inputPrice`→[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、`outputPrice`→[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、`extra.cacheHitPrice`→[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、`extra.cacheStoragePrice`→[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、`extra.pricingTiers`→[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、`extra.inputModalities`→[zhipu-5v-review-20261226](../SOURCES.md#zhipu-5v-review-20261226) | [glm-pricing](../SOURCES.md#glm-pricing)、[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、[zhipu-5v-review-20261226](../SOURCES.md#zhipu-5v-review-20261226)、[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、[zhipu-cn-api-review-20261226](../SOURCES.md#zhipu-cn-api-review-20261226) | partial | `3f6fb8c4655444565b7b55989ea463ffbda1d3ff5fa6036ce6a28226c7d03de2` |
 
 ### compute/model-specs/zhipu.json
 
@@ -107,7 +120,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5v-turbo` | 200000 / 128000 | 非计价主数据 | `id`→[glm-pricing](../SOURCES.md#glm-pricing) | [glm-pricing](../SOURCES.md#glm-pricing) | partial | `ed725e26eeade7a3cd34906ab09403a2e02fae7ec72903827275df531a1f7af6` |
+| `glm-5v-turbo` | 200000 / 128000 | 非计价主数据 | `id`→[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、`spec.contextWindow`→[zhipu-5v-review-20261226](../SOURCES.md#zhipu-5v-review-20261226)、`spec.maxOutputTokens`→[zhipu-5v-review-20261226](../SOURCES.md#zhipu-5v-review-20261226)、`spec.supportsReasoning`→[zhipu-5v-review-20261226](../SOURCES.md#zhipu-5v-review-20261226) | [glm-pricing](../SOURCES.md#glm-pricing)、[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、[zhipu-5v-review-20261226](../SOURCES.md#zhipu-5v-review-20261226) | partial | `ed725e26eeade7a3cd34906ab09403a2e02fae7ec72903827275df531a1f7af6` |
 
 ## 下次更新核查
 
@@ -122,7 +135,7 @@
 {
   "formatVersion": 1,
   "supplier": "zhipu",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

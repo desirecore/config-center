@@ -20,7 +20,11 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/xiaomi.json -->
-<!-- source-config-fingerprint: 8dfd5d6caf656b4ad0267a407ef64d3905ab2998c8ccba1dc5a5e2021ea8d4f6 -->
+<!-- source-config-fingerprint: d548445a05225c42555d8cf6645fd9887c624009b08b657a000a729f25e152ed -->
+
+## 2026-12-26 复核
+
+[官方下线记录](../SOURCES.md#xm-retire-review-20261226) 明确四个 MiMo V2 ID 已失效，补入本接入的 tombstones。V2.5 系列语音合成仍在 API 型号表中。
 
 ## 关联模型
 

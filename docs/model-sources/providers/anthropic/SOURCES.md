@@ -143,6 +143,50 @@ Fable 5.2 的 1M/128K 仍是官网简写，沿本仓十进制记录为 1000000/1
 
 [官方文档](https://code.claude.com/docs/en/model-config.md)。Claude Code 对 5.6 的版本建议和组织限制，不能据此保证本客户端订阅调用。
 
+## 批次 151 字段核查
+
+2026-12-26 读取下列官方资料。记录各模型的独立上限、计费单位和接入范围。只有单模型记录中列出的字段获得对应证明，本次未做账号调用。
+
+### a-code-models-v151
+
+[官方入口](https://code.claude.com/docs/en/model-config.md) · `fetched`。Claude Code 订阅的模型选择、别名、默认上下文和 effort 表，组织或个人设置可能覆盖默认值。
+
+### a-fable-5-1-v151
+
+[官方入口](https://platform.claude.com/docs/en/models/fable-5-1/overview.md) · `fetched`。claude-fable-5-1 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### a-opus-4-7-v151
+
+[官方入口](https://platform.claude.com/docs/en/models/opus-4-7/overview.md) · `fetched`。claude-opus-4-7 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### a-retire-archive-v151
+
+[官方入口](https://platform.claude.com/docs/en/release-notes/overview.md) · `fetched`。原厂发布记录，Sonnet 4.5 的长窗口测试结束和 Opus 4.7、4.8 采样限制。
+
+### a-opus-4-8-v151
+
+[官方入口](https://platform.claude.com/docs/en/models/opus-4-8/overview.md) · `fetched`。claude-opus-4-8 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### a-opus-5-v151
+
+[官方入口](https://platform.claude.com/docs/en/models/opus-5/overview.md) · `fetched`。claude-opus-5 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### a-overview-v151
+
+[官方入口](https://platform.claude.com/docs/en/about-claude/models/overview.md) → [实际地址](https://platform.claude.com/docs/en/models/overview.md) · `fetched`。原厂按代际发布的型号表，用于区分真实 ID 和本仓家族兜底键。
+
+### a-retirement-v151
+
+[官方入口](https://platform.claude.com/docs/en/about-claude/model-deprecations.md) · `fetched`。Claude 型号生命周期，Sonnet 4.5 的日期快照与无日期版本均包括在退役范围。
+
+### a-sonnet-4-6-v151
+
+[官方入口](https://platform.claude.com/docs/en/models/sonnet-4-6/overview.md) · `fetched`。claude-sonnet-4-6 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
+### a-sonnet-5-v151
+
+[官方入口](https://platform.claude.com/docs/en/models/sonnet-5/overview.md) · `fetched`。claude-sonnet-5 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -389,6 +433,106 @@ Fable 5.2 的 1M/128K 仍是官网简写，沿本仓十进制记录为 1000000/1
       "checkedAt": "2026-12-26",
       "contentSha256": "98edd75bbee36199df565ef3368bd9ff7a6fff6c1e658252e2d61026a74ee6c3",
       "resolvedUrl": "https://code.claude.com/docs/en/model-config.md"
+    },
+    {
+      "id": "a-code-models-v151",
+      "url": "https://code.claude.com/docs/en/model-config.md",
+      "kind": "official-doc",
+      "scope": "Claude Code 订阅的模型选择、别名、默认上下文和 effort 表，组织或个人设置可能覆盖默认值。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://code.claude.com/docs/en/model-config.md",
+      "contentSha256": "98edd75bbee36199df565ef3368bd9ff7a6fff6c1e658252e2d61026a74ee6c3"
+    },
+    {
+      "id": "a-fable-5-1-v151",
+      "url": "https://platform.claude.com/docs/en/models/fable-5-1/overview.md",
+      "kind": "official-doc",
+      "scope": "claude-fable-5-1 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.claude.com/docs/en/models/fable-5-1/overview.md",
+      "contentSha256": "92727ba3120c0cdf5a5ed7c1c3e06e7fb637d5690779d57790cd6ab594d72676"
+    },
+    {
+      "id": "a-opus-4-7-v151",
+      "url": "https://platform.claude.com/docs/en/models/opus-4-7/overview.md",
+      "kind": "official-doc",
+      "scope": "claude-opus-4-7 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.claude.com/docs/en/models/opus-4-7/overview.md",
+      "contentSha256": "7575cd7fd39fa61a1bf213693e0bd45b222dd258e904ec1b6f4fb6261d3f5315"
+    },
+    {
+      "id": "a-retire-archive-v151",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview.md",
+      "kind": "official-doc",
+      "scope": "原厂发布记录，Sonnet 4.5 的长窗口测试结束和 Opus 4.7、4.8 采样限制。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.claude.com/docs/en/release-notes/overview.md",
+      "contentSha256": "40b6a1c1e0985e42fcc75faf8f9c5151072ba744b7f9458b2292a4ff51ebc00f"
+    },
+    {
+      "id": "a-opus-4-8-v151",
+      "url": "https://platform.claude.com/docs/en/models/opus-4-8/overview.md",
+      "kind": "official-doc",
+      "scope": "claude-opus-4-8 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.claude.com/docs/en/models/opus-4-8/overview.md",
+      "contentSha256": "ae26216a3725e398f905acd44a666605546b6f2ec8c338a93b22bd4edcebe800"
+    },
+    {
+      "id": "a-opus-5-v151",
+      "url": "https://platform.claude.com/docs/en/models/opus-5/overview.md",
+      "kind": "official-doc",
+      "scope": "claude-opus-5 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.claude.com/docs/en/models/opus-5/overview.md",
+      "contentSha256": "9bac1d78231d2f17b852dfdc3a95e2080c2ae38c08605187dcf44bb4426c8784"
+    },
+    {
+      "id": "a-overview-v151",
+      "url": "https://platform.claude.com/docs/en/about-claude/models/overview.md",
+      "kind": "official-doc",
+      "scope": "原厂按代际发布的型号表，用于区分真实 ID 和本仓家族兜底键。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.claude.com/docs/en/models/overview.md",
+      "contentSha256": "1eb4d520c2aee253ca3a435bf01e12d55302697659980238385c2e110e6e439b"
+    },
+    {
+      "id": "a-retirement-v151",
+      "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md",
+      "kind": "official-doc",
+      "scope": "Claude 型号生命周期，Sonnet 4.5 的日期快照与无日期版本均包括在退役范围。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md",
+      "contentSha256": "4a5b122a9ea5b3587fa1dd1af34bdeb5ef9741c3aa0aaa10249f3fd7bfcd53b3"
+    },
+    {
+      "id": "a-sonnet-4-6-v151",
+      "url": "https://platform.claude.com/docs/en/models/sonnet-4-6/overview.md",
+      "kind": "official-doc",
+      "scope": "claude-sonnet-4-6 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.claude.com/docs/en/models/sonnet-4-6/overview.md",
+      "contentSha256": "05d9a1198f4aa246eaf7a0e804b538c369892a022198614e20ca0d17add3704b"
+    },
+    {
+      "id": "a-sonnet-5-v151",
+      "url": "https://platform.claude.com/docs/en/models/sonnet-5/overview.md",
+      "kind": "official-doc",
+      "scope": "claude-sonnet-5 单型号官方正文，核对身份、服务能力和已列明的上限。实际账号权限另验。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://platform.claude.com/docs/en/models/sonnet-5/overview.md",
+      "contentSha256": "6a43e2b62b6f8b7f6858661bdce5c2bd39384b4e5c8ac31f8a00c7eda2750add"
     }
   ]
 }

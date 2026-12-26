@@ -3,7 +3,7 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`MiniMax-Hailuo-2.3`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 
 ## 适用接入面
 
@@ -14,6 +14,14 @@
 ## 2026-12-26 默认用途复核
 
 文生视频的 768P 可选 6 秒或 10 秒，1080P 仅可选 6 秒。配置里的最长时长只适用于支持该时长的分辨率，不能任意组合。
+
+## 2026-12-26 批次 151 复核
+
+**套餐**　M Plan 公布视频权益，但没有把这个旧 ID 的逐日配额与当前档位逐项对应。旧 Token Plan 的自动续费权益保留，撤去未证实的固定额度或等级承诺，账号权限待核。 [mm-sub-v151](../SOURCES.md#mm-sub-v151) [mm-legacy-v151](../SOURCES.md#mm-legacy-v151) [mm-faq-v151](../SOURCES.md#mm-faq-v151) [mm-list-v151](../SOURCES.md#mm-list-v151)
+
+**共享规格**　文生与图生视频，768P 最长 10 秒、1080P 最长 6 秒。各模式分别遵守官方任务接口限制。 [mm-i2v-v151](../SOURCES.md#mm-i2v-v151) [mm-t2v-v151](../SOURCES.md#mm-t2v-v151)
+
+**接入**　补充按量视频的时长、分辨率与单次收费说明。1080P 仅支持 6 秒，不能与最长 10 秒组合。 [mm-i2v-v151](../SOURCES.md#mm-i2v-v151) [mm-fees-v151](../SOURCES.md#mm-fees-v151)
 
 ## 字段级来源记录
 
@@ -31,6 +39,7 @@
   "serviceType": [
     "video_gen"
   ],
+  "description": "MiniMax 最新视频生成模型，支持文生视频和图生视频，支持 15 种运镜指令控制",
   "capabilities": [
     "video_generation",
     "text_to_video",
@@ -39,7 +48,6 @@
     "chinese_optimized",
     "high_quality"
   ],
-  "description": "MiniMax 最新视频生成模型，支持文生视频和图生视频，支持 15 种运镜指令控制",
   "extra": {
     "maxVideoDuration": 10,
     "supportedResolutions": [
@@ -47,7 +55,8 @@
       "1080p"
     ],
     "maxPromptLength": 2000,
-    "asyncMode": true
+    "asyncMode": true,
+    "pricingNotes": "768P 6 秒、10 秒和 1080P 6 秒分别为 2、4、3.50 元/条。"
   }
 }
 ```
@@ -57,7 +66,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-Hailuo-2.3` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[minimax-video-20261226](../SOURCES.md#minimax-video-20261226)、`extra.maxVideoDuration`→[minimax-video-20261226](../SOURCES.md#minimax-video-20261226)、`extra.supportedResolutions`→[minimax-i2v-20261226](../SOURCES.md#minimax-i2v-20261226) | [minimax-video-20261226](../SOURCES.md#minimax-video-20261226)、[minimax-i2v-20261226](../SOURCES.md#minimax-i2v-20261226)、[minimax-hailuo](../SOURCES.md#minimax-hailuo) | partial | `1d1c5bc34172b924fd749fe4b84bbd3591ed4594332d482d791f349a761cdcd9` |
+| `MiniMax-Hailuo-2.3` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、`extra.maxVideoDuration`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、`extra.supportedResolutions`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151) | [minimax-video-20261226](../SOURCES.md#minimax-video-20261226)、[minimax-i2v-20261226](../SOURCES.md#minimax-i2v-20261226)、[minimax-hailuo](../SOURCES.md#minimax-hailuo)、[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、[mm-fees-v151](../SOURCES.md#mm-fees-v151) | partial | `b1087f38ac72cdeea337c7389025b5c39501f1cf54711307e8d4df6898282527` |
 
 ### compute/coding-plans/minimax-coding.json
 
@@ -71,12 +80,14 @@
   "serviceType": [
     "video_gen"
   ],
+  "description": "MiniMax-Hailuo-2.3，存量订阅的可用性和额度以账号权益为准。",
   "capabilities": [
     "video_generation",
     "text_to_video",
     "image_to_video",
     "camera_control"
-  ]
+  ],
+  "source": "preset"
 }
 ```
 <!-- source-details:end -->
@@ -85,7 +96,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-Hailuo-2.3` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[minimax-hailuo](../SOURCES.md#minimax-hailuo) | [minimax-hailuo](../SOURCES.md#minimax-hailuo) | partial | `67e9631b20839098e8d124a37e9defdaea080b0b9c447aa146d340892485f958` |
+| `MiniMax-Hailuo-2.3` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[minimax-hailuo](../SOURCES.md#minimax-hailuo) | [minimax-hailuo](../SOURCES.md#minimax-hailuo)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151)、[mm-faq-v151](../SOURCES.md#mm-faq-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151) | partial | `650ddb21f9787ba0f2afc4f56034fd29fc6f71f072d3ab24b99e3179dc1fe3dd` |
 
 ### compute/model-specs/minimax.json
 
@@ -96,25 +107,19 @@
 <!-- source-details: {"config":"compute/model-specs/minimax.json","id":"MiniMax-Hailuo-2.3"} -->
 ```json
 {
-  "spec.serviceType": [
-    "video_gen"
-  ],
-  "spec.capabilities": [
-    "video_generation",
-    "text_to_video",
-    "image_to_video",
-    "camera_control",
-    "chinese_optimized",
-    "high_quality"
-  ],
-  "routing.tier": "balanced",
-  "routing.routingPriority": 102,
-  "routing.eligibleForAgent": false,
-  "routing.reasoning": {
-    "supportedModes": [
-      "auto"
+  "spec": {
+    "capabilities": [
+      "video_generation",
+      "text_to_video",
+      "image_to_video",
+      "camera_control",
+      "chinese_optimized",
+      "high_quality"
     ],
-    "defaultMode": "auto"
+    "serviceType": [
+      "video_gen"
+    ],
+    "description": "文生与图生视频，768P 最长 10 秒、1080P 最长 6 秒。"
   }
 }
 ```
@@ -124,7 +129,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-Hailuo-2.3` | 未声明 / 未声明 | 非计价主数据 | `id`→[minimax-hailuo](../SOURCES.md#minimax-hailuo) | [minimax-hailuo](../SOURCES.md#minimax-hailuo) | partial | `496d4d43fc6907da077d142f30cf22a94f779010ecaa44f61608362f25ac3a89` |
+| `MiniMax-Hailuo-2.3` | 未声明 / 未声明 | 非计价主数据 | `id`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、`spec.description`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151) | [minimax-hailuo](../SOURCES.md#minimax-hailuo)、[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、[mm-t2v-v151](../SOURCES.md#mm-t2v-v151) | partial | `8b20c60a70889c7d0dbbc663f4e94a3870bd4d306d79ecf145b504f778b52e30` |
 
 ## 下次更新核查
 

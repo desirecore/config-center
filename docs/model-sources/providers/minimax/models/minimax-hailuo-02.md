@@ -3,7 +3,7 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`MiniMax-Hailuo-02`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 
 ## 适用接入面
 
@@ -13,6 +13,12 @@
 ## 2026-12-26 默认用途复核
 
 文生视频的 768P 可选 6 秒或 10 秒，1080P 仅可选 6 秒。配置里的最长时长只适用于支持该时长的分辨率，不能任意组合。02 的 512P 仅适用于图生视频。
+
+## 2026-12-26 批次 151 复核
+
+**共享规格**　文生与图生视频，768P 最长 10 秒、1080P 最长 6 秒，图生视频还支持 512P。各模式分别遵守官方任务接口限制。 [mm-i2v-v151](../SOURCES.md#mm-i2v-v151) [mm-t2v-v151](../SOURCES.md#mm-t2v-v151)
+
+**接入**　补充按量视频的时长、分辨率与单次收费说明。1080P 仅支持 6 秒，不能与最长 10 秒组合。 [mm-i2v-v151](../SOURCES.md#mm-i2v-v151) [mm-fees-v151](../SOURCES.md#mm-fees-v151)
 
 ## 字段级来源记录
 
@@ -30,13 +36,13 @@
   "serviceType": [
     "video_gen"
   ],
+  "description": "海螺视频 02，原生 1080P 生成，指令跟随能力强（历史版本）",
   "capabilities": [
     "video_generation",
     "text_to_video",
     "image_to_video",
     "chinese_optimized"
   ],
-  "description": "海螺视频 02，原生 1080P 生成，指令跟随能力强（历史版本）",
   "extra": {
     "maxVideoDuration": 10,
     "supportedResolutions": [
@@ -45,7 +51,8 @@
       "1080p"
     ],
     "asyncMode": true,
-    "legacy": true
+    "legacy": true,
+    "pricingNotes": "768P 6 秒、10 秒和 1080P 6 秒分别为 2、4、3.50 元/条。图生视频 512P 6 秒、10 秒分别为 0.60、1 元/条。"
   }
 }
 ```
@@ -55,7 +62,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-Hailuo-02` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[minimax-video-20261226](../SOURCES.md#minimax-video-20261226)、`extra.maxVideoDuration`→[minimax-video-20261226](../SOURCES.md#minimax-video-20261226)、`extra.supportedResolutions`→[minimax-i2v-20261226](../SOURCES.md#minimax-i2v-20261226) | [minimax-video-20261226](../SOURCES.md#minimax-video-20261226)、[minimax-i2v-20261226](../SOURCES.md#minimax-i2v-20261226)、[minimax-hailuo](../SOURCES.md#minimax-hailuo) | partial | `f0319ac78d4b71315b8cf74ec6a8190270bc918994300bf6f75ea4568b85d9b9` |
+| `MiniMax-Hailuo-02` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、`extra.maxVideoDuration`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、`extra.supportedResolutions`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151) | [minimax-video-20261226](../SOURCES.md#minimax-video-20261226)、[minimax-i2v-20261226](../SOURCES.md#minimax-i2v-20261226)、[minimax-hailuo](../SOURCES.md#minimax-hailuo)、[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、[mm-fees-v151](../SOURCES.md#mm-fees-v151) | partial | `f83fb49183a570a44accaacd39c08d15e12c6d0cc77c045b6ac7f4728036dfab` |
 
 ### compute/model-specs/minimax.json
 
@@ -66,15 +73,18 @@
 <!-- source-details: {"config":"compute/model-specs/minimax.json","id":"MiniMax-Hailuo-02"} -->
 ```json
 {
-  "spec.serviceType": [
-    "video_gen"
-  ],
-  "spec.capabilities": [
-    "video_generation",
-    "text_to_video",
-    "image_to_video",
-    "chinese_optimized"
-  ]
+  "spec": {
+    "capabilities": [
+      "video_generation",
+      "text_to_video",
+      "image_to_video",
+      "chinese_optimized"
+    ],
+    "serviceType": [
+      "video_gen"
+    ],
+    "description": "文生与图生视频，768P 最长 10 秒、1080P 最长 6 秒，图生视频还支持 512P。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -83,7 +93,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-Hailuo-02` | 未声明 / 未声明 | 非计价主数据 | `id`→[minimax-hailuo](../SOURCES.md#minimax-hailuo) | [minimax-hailuo](../SOURCES.md#minimax-hailuo) | partial | `40ee8bbe7bea40c153ed318c49127df56afaa9f53652219e10a60526b275c643` |
+| `MiniMax-Hailuo-02` | 未声明 / 未声明 | 非计价主数据 | `id`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、`spec.description`→[mm-i2v-v151](../SOURCES.md#mm-i2v-v151) | [minimax-hailuo](../SOURCES.md#minimax-hailuo)、[mm-i2v-v151](../SOURCES.md#mm-i2v-v151)、[mm-t2v-v151](../SOURCES.md#mm-t2v-v151) | partial | `e99e623943538f12f0d592798b1299fe8ca620ea4383a2174832862aff11694e` |
 
 ## 下次更新核查
 

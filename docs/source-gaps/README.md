@@ -5,15 +5,15 @@
 供应商官网入口均已登记；“没有找到供应商官网”目前没有已登记案例。能明确单列的是官网入口读取失败/页面壳、未取得型号专属规格或身份揭示证据，以及缺少字段级证明。不能把这些情况混为“没有官网”。
 
 - 未登记官方入口：**0 条**。
-- 未取得可读官网证据：**45 条**。
-- 入口有读取记录，但本条模型无字段证明：**126 条**。
-- 仅确认 ID，参数来源未登记：**121 条**。
-- 已有部分参数证明，仍需区分未证明字段：**413 条**。
-- 历史身份/参数不证明当前可用性：**3 条**。
+- 未取得可读官网证据：**0 条**。
+- 入口有读取记录，但本条模型无字段证明：**62 条**。
+- 仅确认 ID，参数来源未登记：**47 条**。
+- 已有部分参数证明，仍需区分未证明字段：**548 条**。
+- 历史身份/参数不证明当前可用性：**43 条**。
 
-总计 708 条：前四类需要补证；partial 类逐条列出已有数据中尚未登记证明的关键字段，不能全部当作数据已核；historical 另列。
+总计 700 条：前四类需要补证；partial 类逐条列出已有数据中尚未登记证明的关键字段，不能全部当作数据已核；historical 另列。
 
-其中 292 条尚无 ID 以外的参数证明，涉及 115 条接入和 177 条共享规格。仅凭缺证不能认定参数错误。
+其中 109 条尚无 ID 以外的参数证明，涉及 55 条接入和 54 条共享规格。仅凭缺证不能认定参数错误。
 
 ## 默认用途优先复核
 
@@ -43,36 +43,36 @@
 
 | 供应商清单 | 未登记入口 | 入口不可读 | 无字段证明 | 仅 ID | 参数部分已核 | 历史 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [alibaba](providers/alibaba.md) | 0 | 0 | 4 | 11 | 111 | 2 |
-| [anthropic](providers/anthropic.md) | 0 | 0 | 6 | 3 | 18 | 0 |
-| [baichuan](providers/baichuan.md) | 0 | 8 | 0 | 0 | 0 | 0 |
-| [baidu](providers/baidu.md) | 0 | 0 | 5 | 13 | 2 | 0 |
-| [cohere](providers/cohere.md) | 0 | 0 | 0 | 9 | 8 | 0 |
-| [deepseek](providers/deepseek.md) | 0 | 0 | 3 | 3 | 5 | 0 |
+| [alibaba](providers/alibaba.md) | 0 | 0 | 2 | 8 | 113 | 5 |
+| [anthropic](providers/anthropic.md) | 0 | 0 | 2 | 0 | 24 | 1 |
+| [baichuan](providers/baichuan.md) | 0 | 0 | 0 | 0 | 8 | 0 |
+| [baidu](providers/baidu.md) | 0 | 0 | 1 | 7 | 9 | 4 |
+| [cohere](providers/cohere.md) | 0 | 0 | 0 | 0 | 17 | 0 |
+| [deepseek](providers/deepseek.md) | 0 | 0 | 0 | 0 | 9 | 2 |
 | [desirecore](providers/desirecore.md) | 0 | 0 | 1 | 0 | 0 | 0 |
 | [github-copilot](providers/github-copilot.md) | 0 | 0 | 0 | 0 | 0 | 0 |
-| [google](providers/google.md) | 0 | 0 | 2 | 8 | 41 | 0 |
-| [infini](providers/infini.md) | 0 | 1 | 0 | 0 | 0 | 0 |
-| [kling](providers/kling.md) | 0 | 11 | 0 | 0 | 0 | 0 |
+| [google](providers/google.md) | 0 | 0 | 0 | 0 | 50 | 1 |
+| [infini](providers/infini.md) | 0 | 0 | 1 | 0 | 0 | 0 |
+| [kling](providers/kling.md) | 0 | 0 | 4 | 4 | 3 | 0 |
 | [kwai](providers/kwai.md) | 0 | 0 | 1 | 0 | 0 | 0 |
-| [minimax](providers/minimax.md) | 0 | 0 | 9 | 18 | 36 | 0 |
-| [mistral](providers/mistral.md) | 0 | 0 | 3 | 1 | 9 | 0 |
-| [moonshot](providers/moonshot.md) | 0 | 0 | 14 | 0 | 15 | 0 |
-| [moorethread](providers/moorethread.md) | 0 | 1 | 0 | 0 | 0 | 0 |
-| [ollama](providers/ollama.md) | 0 | 0 | 1 | 0 | 0 | 0 |
-| [openai](providers/openai.md) | 0 | 0 | 25 | 11 | 66 | 0 |
+| [minimax](providers/minimax.md) | 0 | 0 | 1 | 6 | 53 | 3 |
+| [mistral](providers/mistral.md) | 0 | 0 | 0 | 1 | 12 | 0 |
+| [moonshot](providers/moonshot.md) | 0 | 0 | 0 | 0 | 17 | 5 |
+| [moorethread](providers/moorethread.md) | 0 | 0 | 1 | 0 | 0 | 0 |
+| [ollama](providers/ollama.md) | 0 | 0 | 0 | 0 | 1 | 0 |
+| [openai](providers/openai.md) | 0 | 0 | 5 | 1 | 87 | 9 |
 | [openrouter](providers/openrouter.md) | 0 | 0 | 0 | 0 | 43 | 0 |
-| [perplexity](providers/perplexity.md) | 0 | 0 | 4 | 2 | 0 | 0 |
-| [siliconflow](providers/siliconflow.md) | 0 | 0 | 3 | 0 | 0 | 0 |
-| [stability](providers/stability.md) | 0 | 0 | 3 | 0 | 0 | 0 |
+| [perplexity](providers/perplexity.md) | 0 | 0 | 0 | 6 | 0 | 0 |
+| [siliconflow](providers/siliconflow.md) | 0 | 0 | 0 | 0 | 2 | 0 |
+| [stability](providers/stability.md) | 0 | 0 | 0 | 0 | 2 | 0 |
 | [stealth](providers/stealth.md) | 0 | 0 | 0 | 0 | 0 | 1 |
-| [tencent](providers/tencent.md) | 0 | 0 | 8 | 4 | 5 | 0 |
-| [typesafe](providers/typesafe.md) | 0 | 0 | 0 | 3 | 3 | 0 |
-| [volcengine](providers/volcengine.md) | 0 | 24 | 18 | 9 | 22 | 0 |
-| [xai](providers/xai.md) | 0 | 0 | 3 | 1 | 4 | 0 |
-| [xiaomi](providers/xiaomi.md) | 0 | 0 | 8 | 7 | 9 | 0 |
-| [xunfei](providers/xunfei.md) | 0 | 0 | 2 | 0 | 2 | 0 |
-| [zhipu](providers/zhipu.md) | 0 | 0 | 3 | 18 | 14 | 0 |
+| [tencent](providers/tencent.md) | 0 | 0 | 4 | 4 | 6 | 3 |
+| [typesafe](providers/typesafe.md) | 0 | 0 | 0 | 0 | 6 | 0 |
+| [volcengine](providers/volcengine.md) | 0 | 0 | 34 | 8 | 28 | 3 |
+| [xai](providers/xai.md) | 0 | 0 | 0 | 0 | 7 | 1 |
+| [xiaomi](providers/xiaomi.md) | 0 | 0 | 4 | 0 | 15 | 5 |
+| [xunfei](providers/xunfei.md) | 0 | 0 | 0 | 0 | 4 | 0 |
+| [zhipu](providers/zhipu.md) | 0 | 0 | 1 | 2 | 32 | 0 |
 
 最新实际重检候选与统一复核说明见 [2026-12-26 来源重检](../source-rechecks/2026-12-26/README.md)。本目录计数仍依据原已登记字段证明，候选未自动提高原核验状态。
 

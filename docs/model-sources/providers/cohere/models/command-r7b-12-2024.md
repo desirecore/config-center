@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`command-r7b-12-2024`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**原厂接入**　Cohere 的 Chat 目录确认128k 窗口与 4k 输出，按十进制保留兼容接入预算。发布旧链接跳转至产品页，当前价格正文未列出本型号的独立费率。原费率仅作历史估算。兼容 API 独立限额、采样默认值待核。 [c-models-v151](../SOURCES.md#c-models-v151) [c-compat-v151](../SOURCES.md#c-compat-v151) [c-r7b-v151](../SOURCES.md#c-r7b-v151) [c-rate-v151](../SOURCES.md#c-rate-v151) [c-pricing-v151](../SOURCES.md#c-pricing-v151) [c-r7b-cost-v151](../SOURCES.md#c-r7b-cost-v151)
+
+**共享规格**　原厂 Chat 型号表明确128k 窗口与 4k 输出，k 按十进制取 1000。未从示例推断默认温度。 [c-models-v151](../SOURCES.md#c-models-v151) [c-r7b-v151](../SOURCES.md#c-r7b-v151)
 
 ## 适用接入面
 
@@ -39,7 +45,8 @@
   "defaultTopP": 0.75,
   "inputPrice": 0.0375,
   "outputPrice": 0.15,
-  "extra.pricingNotes": "Prices are per 1M tokens."
+  "extra.pricingNotes": "Cohere Command R7B 发布时的美元费率，按每百万输入和输出 token 分别估算。当前账户结算价待核。",
+  "description": "Cohere 小型高速对话模型，适合高吞吐、低延迟场景"
 }
 ```
 <!-- source-details:end -->
@@ -48,7 +55,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `command-r7b-12-2024` | 128000 / 4000 | USD：0.0375 / 0.15 | `modelName`→[cohere-models](../SOURCES.md#cohere-models) | [cohere-models](../SOURCES.md#cohere-models) | partial | `0b51e6c9831229781c89b72cae23fb95533aa2ebaa0c06db2dd21225710d356e` |
+| `command-r7b-12-2024` | 128000 / 4000 | USD：0.0375 / 0.15 | `modelName`→[c-models-v151](../SOURCES.md#c-models-v151)、`contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-compat-v151](../SOURCES.md#c-compat-v151)、[c-r7b-v151](../SOURCES.md#c-r7b-v151)、[c-rate-v151](../SOURCES.md#c-rate-v151)、[c-pricing-v151](../SOURCES.md#c-pricing-v151)、[c-r7b-cost-v151](../SOURCES.md#c-r7b-cost-v151) | partial | `47004e3a7465dc6eb9a04a208d1723d0762c65f55394616e13d3452a2c439520` |
 
 ### compute/model-specs/cohere.json
 
@@ -80,7 +87,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `command-r7b-12-2024` | 128000 / 4000 | 非计价主数据 | `id`→[cohere-models](../SOURCES.md#cohere-models) | [cohere-models](../SOURCES.md#cohere-models) | partial | `d099504d0bbed341d961b706e024f785b3a25f0a030ed0f47797e5768d155d1b` |
+| `command-r7b-12-2024` | 128000 / 4000 | 非计价主数据 | `id`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-r7b-v151](../SOURCES.md#c-r7b-v151) | partial | `d099504d0bbed341d961b706e024f785b3a25f0a030ed0f47797e5768d155d1b` |
 
 ## 下次更新核查
 
@@ -95,7 +102,7 @@
 {
   "formatVersion": 1,
   "supplier": "cohere",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

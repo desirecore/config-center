@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`command-a-03-2025`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**原厂接入**　Cohere 的 Chat 目录确认256k 窗口与 8k 输出，按十进制保留兼容接入预算。每百万 token 输入 2.50、输出 10 美元见发布公告，最新账户价格未另证。兼容 API 独立限额、采样默认值待核。 [c-models-v151](../SOURCES.md#c-models-v151) [c-compat-v151](../SOURCES.md#c-compat-v151) [c-command-v151](../SOURCES.md#c-command-v151) [c-rate-v151](../SOURCES.md#c-rate-v151) [c-a-cost-v151](../SOURCES.md#c-a-cost-v151)
+
+**共享规格**　原厂 Chat 型号表明确256k 窗口与 8k 输出，k 按十进制取 1000。未从示例推断默认温度。 [c-models-v151](../SOURCES.md#c-models-v151) [c-command-v151](../SOURCES.md#c-command-v151)
 
 ## 适用接入面
 
@@ -39,7 +45,8 @@
   "defaultTopP": 0.75,
   "inputPrice": 2.5,
   "outputPrice": 10,
-  "extra.pricingNotes": "Prices are per 1M tokens."
+  "extra.pricingNotes": "Cohere Command A 发布时的美元费率，按每百万输入和输出 token 分别估算。当前账户结算价待核。",
+  "description": "Cohere Command A 文本模型，256K 上下文，支持 RAG 和工具调用"
 }
 ```
 <!-- source-details:end -->
@@ -48,7 +55,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `command-a-03-2025` | 256000 / 8000 | USD：2.5 / 10 | `modelName`→[cohere-models](../SOURCES.md#cohere-models) | [cohere-models](../SOURCES.md#cohere-models) | partial | `4db4e4c6797c90558e9427f34561eb910fa86627dca5459db5de273332045886` |
+| `command-a-03-2025` | 256000 / 8000 | USD：2.5 / 10 | `modelName`→[c-models-v151](../SOURCES.md#c-models-v151)、`contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-compat-v151](../SOURCES.md#c-compat-v151)、[c-command-v151](../SOURCES.md#c-command-v151)、[c-rate-v151](../SOURCES.md#c-rate-v151)、[c-a-cost-v151](../SOURCES.md#c-a-cost-v151) | partial | `ba9a23b35bc7fbb34c19f0d7898a60973beff1ad261e9171775bf2e0b8e6e5e2` |
 
 ### compute/model-specs/cohere.json
 
@@ -80,7 +87,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `command-a-03-2025` | 256000 / 8000 | 非计价主数据 | `id`→[cohere-models](../SOURCES.md#cohere-models) | [cohere-models](../SOURCES.md#cohere-models) | partial | `8ba57e678a3465ac6e202d39af63ada73b440f1e028de9e93f435975e897a55c` |
+| `command-a-03-2025` | 256000 / 8000 | 非计价主数据 | `id`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-command-v151](../SOURCES.md#c-command-v151) | partial | `8ba57e678a3465ac6e202d39af63ada73b440f1e028de9e93f435975e897a55c` |
 
 ## 下次更新核查
 
@@ -95,7 +102,7 @@
 {
   "formatVersion": 1,
   "supplier": "cohere",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -5,6 +5,10 @@
 - 精确模型 ID：`mistral-large-latest`。
 - 首次记录于 2026-10-03，迁移时未提高核验状态。2026-12-26 的复核仅覆盖下列字段。
 
+## 2026-12-26 批次 151 核查
+
+**共享规格**　官方 JSON 模式示例确认该 ID。Large 3、Large 4 型号页未证实其当前指向。256000 窗口、默认采样及旧价格待核，不能据浮动名称推定版本。 [m-json-v151](../SOURCES.md#m-json-v151) [m-large-v151](../SOURCES.md#m-large-v151) [m-current-v151](../SOURCES.md#m-current-v151) [m-life-v151](../SOURCES.md#m-life-v151)
+
 ## 2026-12-26 批次 150 核查
 
 原厂标明固定型号 `mistral-large-2512` 于 2027-04-30 退役。当前型号页没有把 `mistral-large-latest` 列为别名，其独立解析结果待验，暂不据此下架或添加强制日期。[mistral-large-v150](../SOURCES.md#mistral-large-v150)
@@ -83,7 +87,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mistral-large-latest` | 256000 / 未声明 | 非计价主数据 | 待核实 | [mistral-models](../SOURCES.md#mistral-models) | pending | `d6c0702472de17f66f49109510b3ec5fdc3da291252c3c20bf8b02c7a72ecaeb` |
+| `mistral-large-latest` | 256000 / 未声明 | 非计价主数据 | `id`→[m-json-v151](../SOURCES.md#m-json-v151) | [m-json-v151](../SOURCES.md#m-json-v151)、 [mistral-models](../SOURCES.md#mistral-models)、[m-large-v151](../SOURCES.md#m-large-v151)、[m-current-v151](../SOURCES.md#m-current-v151)、[m-life-v151](../SOURCES.md#m-life-v151) | partial | `d6c0702472de17f66f49109510b3ec5fdc3da291252c3c20bf8b02c7a72ecaeb` |
 
 ## 下次更新核查
 

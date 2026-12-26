@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`gemini-3.1-flash-image`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**共享规格**　型号页分别列出最大输入 131072 与最大输出 32768。V2 记录独立输入，V1 保留输出，未假定总窗口。仅登记规格。 [g-gemini-3-1-flash-image-v151](../SOURCES.md#g-gemini-3-1-flash-image-v151)
 
 ## 适用接入面
 
@@ -22,7 +26,6 @@
 <!-- source-details: {"config":"compute/model-specs/google.json","id":"gemini-3.1-flash-image"} -->
 ```json
 {
-  "spec.contextWindow": 131072,
   "spec.maxOutputTokens": 32768,
   "spec.serviceType": [
     "image_gen"
@@ -31,7 +34,16 @@
     "image_generation",
     "image_editing",
     "text_rendering"
-  ]
+  ],
+  "spec.description": "Gemini 3.1 Flash Image（Nano Banana 2），支持文本生成图像与图像编辑",
+  "match": {
+    "exact": [
+      "gemini-3.1-flash-image"
+    ],
+    "patterns": [
+      "gemini-3.1-flash-image*"
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -40,7 +52,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-3.1-flash-image` | 131072 / 32768 | 非计价主数据 | `id`→[google-models](../SOURCES.md#google-models) | [google-models](../SOURCES.md#google-models) | partial | `b4dafff1ad4b5d79f71001965eaf9f6de6e72f3b783e742ed2880c8429eba5b4` |
+| `gemini-3.1-flash-image` | 未声明 / 32768 | 非计价主数据 | `id`→[g-gemini-3-1-flash-image-v151](../SOURCES.md#g-gemini-3-1-flash-image-v151)、`spec.maxOutputTokens`→[g-gemini-3-1-flash-image-v151](../SOURCES.md#g-gemini-3-1-flash-image-v151)、`spec.serviceType`→[g-gemini-3-1-flash-image-v151](../SOURCES.md#g-gemini-3-1-flash-image-v151) | [google-models](../SOURCES.md#google-models)、[g-gemini-3-1-flash-image-v151](../SOURCES.md#g-gemini-3-1-flash-image-v151) | partial | `b72b93c480f8daf01acb798e90a44765c155027a11619eee0f876e34a9ff4447` |
 
 ## 下次更新核查
 
@@ -55,7 +67,7 @@
 {
   "formatVersion": 1,
   "supplier": "google",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

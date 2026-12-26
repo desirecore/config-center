@@ -41,8 +41,8 @@
       "serviceType": [
         "chat"
       ],
-      "description": "GPT-6.1 Terra，ChatGPT/Codex 订阅模型；实际可用性与额度以账户为准，未执行订阅账号调用验收",
-      "contextWindow": 1050000,
+      "description": "GPT-6.1 Terra，Codex 默认窗口 500000，订阅额度与实际可用性取决于账号",
+      "contextWindow": 500000,
       "maxOutputTokens": 128000,
       "capabilities": [
         "chat",
@@ -61,7 +61,7 @@
             "xhigh",
             "max"
           ],
-          "defaultEffort": "medium"
+          "defaultEffort": "low"
         }
       },
       "source": "preset"
@@ -72,8 +72,8 @@
       "serviceType": [
         "chat"
       ],
-      "description": "GPT-6.1 Sol，面向复杂编程、电脑使用和专业工作，1.05M 上下文；工具调用使用 Responses API",
-      "contextWindow": 1050000,
+      "description": "GPT-6.1 Sol，Codex 默认窗口 500000，订阅额度与实际可用性取决于账号",
+      "contextWindow": 500000,
       "maxOutputTokens": 128000,
       "capabilities": [
         "chat",
@@ -93,7 +93,7 @@
             "xhigh",
             "max"
           ],
-          "defaultEffort": "medium"
+          "defaultEffort": "low"
         }
       },
       "source": "preset"
@@ -104,8 +104,8 @@
       "serviceType": [
         "chat"
       ],
-      "description": "ChatGPT 订阅额度计费，兼顾复杂编程、智能体工作流与成本的 GPT-6 模型；1.05M 上下文",
-      "contextWindow": 1050000,
+      "description": "GPT-6 Sol，Codex 默认窗口 272000，订阅额度与实际可用性取决于账号",
+      "contextWindow": 272000,
       "maxOutputTokens": 128000,
       "capabilities": [
         "chat",
@@ -136,8 +136,8 @@
       "serviceType": [
         "chat"
       ],
-      "description": "ChatGPT 订阅额度计费，面向明确任务和高吞吐场景的 GPT-6 轻量模型；1.05M 上下文",
-      "contextWindow": 1050000,
+      "description": "GPT-6 Luna，Codex 默认窗口 272000，订阅额度与实际可用性取决于账号",
+      "contextWindow": 272000,
       "maxOutputTokens": 128000,
       "capabilities": [
         "chat",
@@ -168,8 +168,8 @@
       "serviceType": [
         "chat"
       ],
-      "description": "ChatGPT 订阅额度计费，面向复杂推理、编程和长程智能体任务，1.05M 上下文",
-      "contextWindow": 1050000,
+      "description": "GPT-6 Astra，Codex 默认窗口 272000，订阅额度与实际可用性取决于账号",
+      "contextWindow": 272000,
       "maxOutputTokens": 128000,
       "capabilities": [
         "chat",
@@ -189,7 +189,7 @@
             "xhigh",
             "max"
           ],
-          "defaultEffort": "medium"
+          "defaultEffort": "low"
         }
       },
       "source": "preset"
@@ -232,7 +232,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "ChatGPT 订阅额度计费，GPT-5.6 家族中最快最省成本的档位，272K 上下文",
+      "description": "GPT-5.6 Luna，Codex 默认窗口 272000，订阅额度与实际可用性取决于账号",
       "contextWindow": 272000,
       "maxOutputTokens": 128000,
       "capabilities": [

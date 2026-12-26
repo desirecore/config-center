@@ -46,7 +46,6 @@
         "maxOutputTokens": 32768,
         "capabilities": [
           "chat",
-          "reasoning",
           "code",
           "tool_use"
         ],
@@ -54,7 +53,7 @@
           "chat"
         ],
         "defaultTemperature": 1,
-        "description": "讯飞星火最强通用模型，支持推理、代码和工具调用"
+        "description": "讯飞星火 4.0 Ultra，X1.5 快思考模式，支持函数调用"
       }
     }
   ]

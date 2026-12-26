@@ -451,7 +451,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": null,
         "supportsReasoning": true,
         "description": "Anthropic 当前最强通用模型，适合复杂推理和智能体编码任务",
         "constraints": {
@@ -470,7 +469,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning",
             "description",
             "extra"
@@ -733,7 +731,7 @@
       },
       "facts": {
         "contextWindow": 1000000,
-        "maxOutputTokens": 64000,
+        "maxOutputTokens": 128000,
         "capabilities": [
           "chat",
           "reasoning",
@@ -787,7 +785,7 @@
         "canonicalModelId": "claude-sonnet-4-5"
       },
       "facts": {
-        "contextWindow": 1000000,
+        "contextWindow": 200000,
         "maxOutputTokens": 64000,
         "capabilities": [
           "chat",
@@ -801,11 +799,13 @@
         ],
         "defaultTemperature": 1,
         "supportsReasoning": true,
-        "description": "Anthropic 主力模型，长文本与代码任务表现优异"
+        "description": "Claude Sonnet 4.5，1M 测试窗口已撤回，原厂 API 已于 2026-11-30 停服"
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "checkedAt": "2026-12-26",
+        "evidence": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md"
       },
       "metadata": {
         "recordedExtra": {},
@@ -829,6 +829,12 @@
             "patterns": [
               "claude-sonnet-4-5*"
             ]
+          }
+        },
+        "recordedFacts": {
+          "retirementNotice": {
+            "date": "2026-11-30",
+            "source": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md"
           }
         }
       }
@@ -886,7 +892,6 @@
       },
       "facts": {
         "contextWindow": 32000,
-        "maxOutputTokens": 32000,
         "capabilities": [
           "chat",
           "reasoning",
@@ -900,7 +905,7 @@
           "chat"
         ],
         "defaultTemperature": 0.3,
-        "description": "百川智能M3-Plus医疗增强模型，235B参数，幻觉率仅2.6%"
+        "description": "Baichuan-M3-Plus，32K 上下文"
       },
       "routing": {},
       "lifecycle": {
@@ -911,7 +916,6 @@
         "projection": {
           "specKeys": [
             "contextWindow",
-            "maxOutputTokens",
             "capabilities",
             "serviceType",
             "defaultTemperature",
@@ -939,7 +943,6 @@
       },
       "facts": {
         "contextWindow": 32000,
-        "maxOutputTokens": 32000,
         "capabilities": [
           "chat",
           "reasoning",
@@ -952,7 +955,7 @@
           "chat"
         ],
         "defaultTemperature": 0.3,
-        "description": "百川智能M3新一代开源医疗增强模型，235B参数"
+        "description": "Baichuan-M3，32K 上下文"
       },
       "routing": {},
       "lifecycle": {
@@ -963,7 +966,6 @@
         "projection": {
           "specKeys": [
             "contextWindow",
-            "maxOutputTokens",
             "capabilities",
             "serviceType",
             "defaultTemperature",
@@ -991,7 +993,6 @@
       },
       "facts": {
         "contextWindow": 32000,
-        "maxOutputTokens": 32000,
         "capabilities": [
           "chat",
           "reasoning",
@@ -1003,7 +1004,7 @@
           "chat"
         ],
         "defaultTemperature": 0.3,
-        "description": "百川智能M2-Plus旗舰模型，最强推理和创作能力"
+        "description": "Baichuan-M2-Plus，32K 上下文"
       },
       "routing": {},
       "lifecycle": {
@@ -1014,7 +1015,6 @@
         "projection": {
           "specKeys": [
             "contextWindow",
-            "maxOutputTokens",
             "capabilities",
             "serviceType",
             "defaultTemperature",
@@ -1042,7 +1042,6 @@
       },
       "facts": {
         "contextWindow": 32000,
-        "maxOutputTokens": 32000,
         "capabilities": [
           "chat",
           "reasoning",
@@ -1053,7 +1052,7 @@
           "chat"
         ],
         "defaultTemperature": 0.3,
-        "description": "百川智能M2高性能通用模型"
+        "description": "Baichuan-M2，32K 上下文"
       },
       "routing": {},
       "lifecycle": {
@@ -1064,7 +1063,6 @@
         "projection": {
           "specKeys": [
             "contextWindow",
-            "maxOutputTokens",
             "capabilities",
             "serviceType",
             "defaultTemperature",
@@ -1109,7 +1107,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -1135,6 +1133,12 @@
             "patterns": [
               "ernie-5.0-thinking*"
             ]
+          }
+        },
+        "recordedFacts": {
+          "originRetirement": {
+            "date": "2026-10-29",
+            "source": "https://cloud.baidu.com/doc/qianfan/s/zmh4stou3"
           }
         }
       }
@@ -1162,7 +1166,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -1185,6 +1189,12 @@
             "exact": [
               "ernie-5.0"
             ]
+          }
+        },
+        "recordedFacts": {
+          "originRetirement": {
+            "date": "2026-10-29",
+            "source": "https://cloud.baidu.com/doc/qianfan/s/zmh4stou3"
           }
         }
       }
@@ -1213,7 +1223,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -1239,6 +1249,12 @@
             "patterns": [
               "ernie-4.5-turbo-128k*"
             ]
+          }
+        },
+        "recordedFacts": {
+          "originRetirement": {
+            "date": "2026-10-29",
+            "source": "https://cloud.baidu.com/doc/qianfan/s/zmh4stou3"
           }
         }
       }
@@ -1291,6 +1307,12 @@
               "ernie-4.5-turbo-20260402"
             ]
           }
+        },
+        "recordedFacts": {
+          "originRetirement": {
+            "date": "2026-10-29",
+            "source": "https://cloud.baidu.com/doc/qianfan/s/zmh4stou3"
+          }
         }
       }
     },
@@ -1320,7 +1342,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -1348,6 +1370,12 @@
               "ernie-x1*"
             ]
           }
+        },
+        "recordedFacts": {
+          "originRetirement": {
+            "date": "2026-09-29",
+            "source": "https://cloud.baidu.com/doc/qianfan/s/zmh4stou3"
+          }
         }
       }
     },
@@ -1365,7 +1393,8 @@
         "serviceType": [
           "rerank"
         ],
-        "description": "Rerank 4 Fast"
+        "description": "Rerank 4 Fast",
+        "contextWindow": 32000
       },
       "routing": {},
       "lifecycle": {
@@ -1377,7 +1406,8 @@
           "specKeys": [
             "capabilities",
             "serviceType",
-            "description"
+            "description",
+            "contextWindow"
           ],
           "extraKeys": []
         },
@@ -1471,7 +1501,8 @@
         "serviceType": [
           "rerank"
         ],
-        "description": "Rerank 4 Pro"
+        "description": "Rerank 4 Pro",
+        "contextWindow": 32000
       },
       "routing": {},
       "lifecycle": {
@@ -1483,7 +1514,8 @@
           "specKeys": [
             "capabilities",
             "serviceType",
-            "description"
+            "description",
+            "contextWindow"
           ],
           "extraKeys": []
         },
@@ -1632,7 +1664,7 @@
         "serviceType": [
           "chat"
         ],
-        "description": "Cohere North Mini Code 1.0，原厂API精确ID为north-mini-code-1-0；north-mini-code仅保留本仓历史配置匹配，不声明原厂接受该简称"
+        "description": "Cohere North Mini Code 1.0，原厂模型名 north-mini-code-1.0，短名仅供既有配置匹配"
       },
       "routing": {},
       "lifecycle": {
@@ -1657,7 +1689,8 @@
           "match": {
             "exact": [
               "north-mini-code-1-0",
-              "north-mini-code"
+              "north-mini-code",
+              "north-mini-code-1.0"
             ]
           }
         }
@@ -1677,7 +1710,9 @@
           "chat",
           "multilingual"
         ],
-        "description": "Cohere原厂机器翻译模型，支持50多种语言；官网窗口与输出为16k简写，本轮不猜测精确整数。只登记共享规格，原生接入与账号权限需独立验证"
+        "description": "Cohere North Small Translate 1.0，原厂模型名 north-small-translate-1.0，面向 50 多种语言的文本翻译",
+        "contextWindow": 16000,
+        "maxOutputTokens": 16000
       },
       "routing": {},
       "lifecycle": {
@@ -1689,7 +1724,9 @@
           "specKeys": [
             "serviceType",
             "capabilities",
-            "description"
+            "description",
+            "contextWindow",
+            "maxOutputTokens"
           ],
           "extraKeys": []
         },
@@ -1699,7 +1736,8 @@
           "family": "north-small-translate-1-0",
           "match": {
             "exact": [
-              "north-small-translate-1-0"
+              "north-small-translate-1-0",
+              "north-small-translate-1.0"
             ]
           }
         }
@@ -2086,18 +2124,18 @@
         "capabilities": [
           "chat",
           "code",
-          "reasoning",
           "multilingual",
           "tool_use"
         ],
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1
+        "defaultTemperature": 1,
+        "supportsReasoning": false
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -2107,7 +2145,8 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature"
+            "defaultTemperature",
+            "supportsReasoning"
           ],
           "extraKeys": []
         },
@@ -2116,8 +2155,8 @@
           "displayName": "DeepSeek Chat",
           "family": "deepseek-chat",
           "match": {
-            "patterns": [
-              "deepseek-chat*"
+            "exact": [
+              "deepseek-chat"
             ]
           }
         }
@@ -2148,7 +2187,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -2168,8 +2207,8 @@
           "displayName": "DeepSeek Reasoner",
           "family": "deepseek-reasoner",
           "match": {
-            "patterns": [
-              "deepseek-reasoner*"
+            "exact": [
+              "deepseek-reasoner"
             ]
           }
         }
@@ -2436,12 +2475,12 @@
         ],
         "defaultTemperature": 1,
         "supportsReasoning": true,
-        "description": "DeepSeek V4 Flash 实验性视觉版本，支持文本与图像输入，文本能力与 V4 Flash 一致"
+        "description": "DeepSeek V4 Flash 视觉实验版，原厂已下线，旧 API ID 转发至 deepseek-flash。"
       },
       "routing": {
         "tier": "lightweight",
         "routingPriority": 35,
-        "eligibleForAgent": true,
+        "eligibleForAgent": false,
         "defaultReference": false,
         "reasoning": {
           "supportedModes": [
@@ -2653,7 +2692,7 @@
         "serviceType": [
           "asr"
         ],
-        "description": "gemini-3.5-transcribe-live，官方模型目录；原生音频协议需客户端适配"
+        "description": "Gemini 3.5 Transcribe Live，流式语音转写，接入需适配 Live API"
       },
       "routing": {},
       "lifecycle": {
@@ -2694,7 +2733,7 @@
         "serviceType": [
           "asr"
         ],
-        "description": "gemini-3.5-transcribe，官方模型目录；原生音频协议需客户端适配"
+        "description": "Gemini 3.5 Transcribe，单次最长 1 小时，启用说话人区分或逐词时间戳时限 30 分钟"
       },
       "routing": {},
       "lifecycle": {
@@ -2737,7 +2776,9 @@
         "serviceType": [
           "realtime_voice"
         ],
-        "description": "gemini-3.8-live-extended-thinking，官方模型目录；原生音频协议需客户端适配"
+        "description": "gemini-3.8-live-extended-thinking，官方模型目录；原生音频协议需客户端适配",
+        "maxInputTokens": 131072,
+        "maxOutputTokens": 65536
       },
       "routing": {},
       "lifecycle": {
@@ -2749,7 +2790,8 @@
           "specKeys": [
             "capabilities",
             "serviceType",
-            "description"
+            "description",
+            "maxOutputTokens"
           ],
           "extraKeys": []
         },
@@ -2779,7 +2821,9 @@
         "serviceType": [
           "realtime_voice"
         ],
-        "description": "gemini-3.8-live，官方模型目录；原生音频协议需客户端适配"
+        "description": "gemini-3.8-live，官方模型目录；原生音频协议需客户端适配",
+        "maxInputTokens": 131072,
+        "maxOutputTokens": 65536
       },
       "routing": {},
       "lifecycle": {
@@ -2791,7 +2835,8 @@
           "specKeys": [
             "capabilities",
             "serviceType",
-            "description"
+            "description",
+            "maxOutputTokens"
           ],
           "extraKeys": []
         },
@@ -2821,7 +2866,9 @@
         "serviceType": [
           "tts"
         ],
-        "description": "gemini-3.8-flash-lite-tts，官方模型目录；原生音频协议需客户端适配"
+        "description": "gemini-3.8-flash-lite-tts，官方模型目录；原生音频协议需客户端适配",
+        "maxInputTokens": 8192,
+        "maxOutputTokens": 16384
       },
       "routing": {},
       "lifecycle": {
@@ -2833,7 +2880,8 @@
           "specKeys": [
             "capabilities",
             "serviceType",
-            "description"
+            "description",
+            "maxOutputTokens"
           ],
           "extraKeys": []
         },
@@ -3140,7 +3188,6 @@
         "canonicalModelId": "gemini-3.1-flash-lite-image"
       },
       "facts": {
-        "contextWindow": 65536,
         "maxOutputTokens": 4096,
         "capabilities": [
           "chat",
@@ -3153,7 +3200,8 @@
           "image_gen"
         ],
         "supportsReasoning": true,
-        "description": "Nano Banana 2 Lite，Google 面向高吞吐图像生成与编辑的轻量模型"
+        "description": "Nano Banana 2 Lite，Google 面向高吞吐图像生成与编辑的轻量模型",
+        "maxInputTokens": 65536
       },
       "routing": {},
       "lifecycle": {
@@ -3163,7 +3211,6 @@
         "recordedExtra": {},
         "projection": {
           "specKeys": [
-            "contextWindow",
             "maxOutputTokens",
             "capabilities",
             "serviceType",
@@ -3268,7 +3315,6 @@
         "canonicalModelId": "gemini-3.1-flash-image"
       },
       "facts": {
-        "contextWindow": 131072,
         "maxOutputTokens": 32768,
         "capabilities": [
           "image_generation",
@@ -3278,7 +3324,8 @@
         "serviceType": [
           "image_gen"
         ],
-        "description": "Google Nano Banana 2，最新文生图与编辑模型"
+        "description": "Gemini 3.1 Flash Image（Nano Banana 2），支持文本生成图像与图像编辑",
+        "maxInputTokens": 131072
       },
       "routing": {},
       "lifecycle": {
@@ -3288,7 +3335,6 @@
         "recordedExtra": {},
         "projection": {
           "specKeys": [
-            "contextWindow",
             "maxOutputTokens",
             "capabilities",
             "serviceType",
@@ -3299,7 +3345,7 @@
         "sourceFile": "compute/model-specs/google.json",
         "legacyIdentity": {
           "displayName": "Gemini 3.1 Flash Image (Nano Banana 2)",
-          "family": "gemini-3.1",
+          "family": "gemini-3.1-flash-image",
           "match": {
             "exact": [
               "gemini-3.1-flash-image"
@@ -3354,7 +3400,12 @@
         "sourceFile": "compute/model-specs/google.json",
         "legacyIdentity": {
           "displayName": "Gemini 3.1 Pro",
-          "family": "gemini-3.1"
+          "family": "gemini-3.1-pro-preview",
+          "match": {
+            "exact": [
+              "gemini-3.1-pro-preview"
+            ]
+          }
         }
       }
     },
@@ -3547,11 +3598,13 @@
           "fast"
         ],
         "defaultTemperature": 1,
-        "description": "Google Gemini 3.1 Flash-Lite Preview，低成本高吞吐多模态模型"
+        "description": "Gemini 3.1 Flash-Lite Preview，已于 2026-05-25 停服，保留预览版历史规格"
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "checkedAt": "2026-12-26",
+        "evidence": "https://aistudio.google.com/docs/deprecations.md"
       },
       "metadata": {
         "recordedExtra": {},
@@ -3569,14 +3622,17 @@
         "sourceFile": "compute/model-specs/google.json",
         "legacyIdentity": {
           "displayName": "Gemini 3.1 Flash-Lite Preview",
-          "family": "gemini-3.1",
+          "family": "gemini-3.1-flash-lite-preview",
           "match": {
             "exact": [
               "gemini-3.1-flash-lite-preview"
-            ],
-            "patterns": [
-              "gemini-3.1-flash-lite*"
             ]
+          }
+        },
+        "recordedFacts": {
+          "retirementNotice": {
+            "date": "2026-05-25",
+            "source": "https://aistudio.google.com/docs/deprecations.md"
           }
         }
       }
@@ -3596,7 +3652,8 @@
         "serviceType": [
           "embedding"
         ],
-        "description": "Google 文本嵌入模型，768 维度"
+        "description": "Google Cloud 文本嵌入模型，最大输入 2048 token，最多 768 维，需使用对应的云端预测接口",
+        "maxInputTokens": 2048
       },
       "routing": {},
       "lifecycle": {
@@ -3989,7 +4046,7 @@
           "video_generation",
           "image_to_video"
         ],
-        "description": "可灵 3.0，通过现有 /v1/videos/text2video 任务 API 的 model_name 调用"
+        "description": "可灵 3.0，支持文生视频、图生视频，最长 15 秒"
       },
       "routing": {},
       "lifecycle": {
@@ -4033,7 +4090,7 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "可灵最新视频生成模型，高性价比"
+        "description": "可灵 2.5 Turbo，最长 10 秒，最高 1080p"
       },
       "routing": {},
       "lifecycle": {
@@ -4079,7 +4136,7 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "可灵高品质视频生成，支持 4K 分辨率"
+        "description": "可灵 2.5 Turbo Pro 历史配置，独立视频模型 ID 待核实"
       },
       "routing": {},
       "lifecycle": {
@@ -4122,7 +4179,7 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "可灵文生视频旗舰模型"
+        "description": "可灵 V2 历史配置，视频接口的独立 ID 待核实"
       },
       "routing": {},
       "lifecycle": {
@@ -4165,7 +4222,7 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "可灵最高品质视频生成，支持 4K 分辨率"
+        "description": "可灵 2.0 Master，文生视频和图生视频，最长 10 秒，最高 1080p"
       },
       "routing": {},
       "lifecycle": {
@@ -4293,12 +4350,13 @@
       "facts": {
         "capabilities": [
           "video_generation",
-          "image_to_video"
+          "image_to_video",
+          "text_to_video"
         ],
         "serviceType": [
           "video_gen"
         ],
-        "description": "MiniMax H3 Max，使用原生视频 V2 API（/v1/video_generation_v2），不适用 Anthropic Messages"
+        "description": "视频 V2 极速模型，支持文生视频与多模态参考，480P 或 768P，5 至 15 秒。"
       },
       "routing": {},
       "lifecycle": {
@@ -4340,12 +4398,13 @@
       "facts": {
         "capabilities": [
           "video_generation",
-          "image_to_video"
+          "image_to_video",
+          "text_to_video"
         ],
         "serviceType": [
           "video_gen"
         ],
-        "description": "MiniMax H3，使用原生视频 V2 API（/v1/video_generation_v2），不适用 Anthropic Messages"
+        "description": "视频 V2 模型，支持文生视频与多模态参考，768P 或 2K，4 至 15 秒。"
       },
       "routing": {},
       "lifecycle": {
@@ -4909,11 +4968,11 @@
           "chat"
         ],
         "defaultTemperature": 1,
-        "description": "MiniMax 角色扮演对话模型，专为多轮角色对话设计"
+        "description": "M2-her，原厂已下线，仅供历史配置识别。"
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -4957,7 +5016,7 @@
           "chat"
         ],
         "defaultTemperature": 0.1,
-        "description": "MiniMax 百万级长上下文文本模型，擅长长文档处理"
+        "description": "MiniMax-Text-01，训练上下文 100 万 token，公开权重支持最长 400 万 token 推理。历史预设采用保守预算。"
       },
       "routing": {},
       "lifecycle": {
@@ -5003,7 +5062,7 @@
         "serviceType": [
           "image_gen"
         ],
-        "description": "MiniMax 文生图/图生图模型，支持主题参考（角色一致性）"
+        "description": "文生图和图生图，提示词上限 1500 字符。"
       },
       "routing": {
         "tier": "balanced",
@@ -5058,7 +5117,7 @@
         "serviceType": [
           "image_gen"
         ],
-        "description": "MiniMax 文生图模型（Live 版），支持画风控制"
+        "description": "支持画风控制的图片生成，提示词上限 1500 字符。"
       },
       "routing": {},
       "lifecycle": {
@@ -5972,7 +6031,7 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "MiniMax 最新视频生成模型，支持 15 种运镜指令控制"
+        "description": "文生与图生视频，768P 最长 10 秒、1080P 最长 6 秒。"
       },
       "routing": {
         "tier": "balanced",
@@ -6028,7 +6087,7 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "海螺视频快速版本（仅图生视频），生成速度更快"
+        "description": "仅图生视频，768P 最长 10 秒、1080P 最长 6 秒。"
       },
       "routing": {
         "tier": "lightweight",
@@ -6084,7 +6143,7 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "导演级文生视频模型，精准运镜控制（历史版本）"
+        "description": "文生视频，支持运镜控制，720P、6 秒。"
       },
       "routing": {},
       "lifecycle": {
@@ -6128,7 +6187,7 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "海螺视频 02，原生 1080P 生成（历史版本）"
+        "description": "文生与图生视频，768P 最长 10 秒、1080P 最长 6 秒，图生视频还支持 512P。"
       },
       "routing": {},
       "lifecycle": {
@@ -6171,7 +6230,7 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "主体参考视频生成，基于参考图保持角色一致性"
+        "description": "主体参考视频，仅接受单个主体，720P、6 秒。"
       },
       "routing": {},
       "lifecycle": {
@@ -6215,7 +6274,7 @@
         "serviceType": [
           "music_gen"
         ],
-        "description": "MiniMax AI 音乐生成模型，支持音乐灵感描述和歌词输入；音乐付费 API 自2026-08-20起仅历史付费用户可继续使用，不向新用户开放；免费音乐接口已停止服务"
+        "description": "仅历史付费用户可用，支持歌词和纯音乐模式。非纯音乐歌词上限 3500 字符。"
       },
       "routing": {},
       "lifecycle": {
@@ -6259,7 +6318,7 @@
         "serviceType": [
           "music_gen"
         ],
-        "description": "MiniMax AI 音乐生成（2.5+ 版），音质提升；音乐付费 API 自2026-08-20起仅历史付费用户可继续使用，不向新用户开放；免费音乐接口已停止服务"
+        "description": "music-2.5+，原厂已下线，仅供历史配置识别。"
       },
       "routing": {},
       "lifecycle": {
@@ -6303,7 +6362,7 @@
         "serviceType": [
           "music_gen"
         ],
-        "description": "MiniMax AI 音乐生成（2.5 版）；音乐付费 API 自2026-08-20起仅历史付费用户可继续使用，不向新用户开放；免费音乐接口已停止服务"
+        "description": "music-2.5，原厂已下线，仅供历史配置识别。"
       },
       "routing": {},
       "lifecycle": {
@@ -6346,7 +6405,7 @@
         "serviceType": [
           "music_gen"
         ],
-        "description": "MiniMax AI 翻唱模型，基于参考音频生成翻唱版本；音乐付费 API 自2026-08-20起仅历史付费用户可继续使用，不向新用户开放；免费音乐接口已停止服务"
+        "description": "仅历史付费用户可用。参考音频 6 至 360 秒，最大 50 MB。"
       },
       "routing": {},
       "lifecycle": {
@@ -7045,6 +7104,12 @@
         "legacyIdentity": {
           "displayName": "Kimi K2.5",
           "family": "kimi-k2.5"
+        },
+        "recordedFacts": {
+          "moonshotApiShutdown": {
+            "month": "2026-08",
+            "source": "https://platform.kimi.com/docs/changelog.md"
+          }
         }
       }
     },
@@ -7072,7 +7137,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -7090,7 +7155,12 @@
         "sourceFile": "compute/model-specs/moonshot.json",
         "legacyIdentity": {
           "displayName": "Kimi K2 Thinking",
-          "family": "kimi-k2-thinking"
+          "family": "kimi-k2-thinking",
+          "match": {
+            "exact": [
+              "kimi-k2-thinking"
+            ]
+          }
         }
       }
     },
@@ -7119,7 +7189,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -7137,7 +7207,12 @@
         "sourceFile": "compute/model-specs/moonshot.json",
         "legacyIdentity": {
           "displayName": "Kimi K2",
-          "family": "kimi-k2"
+          "family": "kimi-k2",
+          "match": {
+            "exact": [
+              "kimi-k2"
+            ]
+          }
         }
       }
     },
@@ -7161,7 +7236,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -7178,7 +7253,12 @@
         "sourceFile": "compute/model-specs/moonshot.json",
         "legacyIdentity": {
           "displayName": "Moonshot v1 8K",
-          "family": "moonshot-v1"
+          "family": "moonshot-v1-8k",
+          "match": {
+            "exact": [
+              "moonshot-v1-8k"
+            ]
+          }
         }
       }
     },
@@ -7203,7 +7283,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -7220,7 +7300,12 @@
         "sourceFile": "compute/model-specs/moonshot.json",
         "legacyIdentity": {
           "displayName": "Moonshot v1 32K",
-          "family": "moonshot-v1"
+          "family": "moonshot-v1-32k",
+          "match": {
+            "exact": [
+              "moonshot-v1-32k"
+            ]
+          }
         }
       }
     },
@@ -7245,7 +7330,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -7262,7 +7347,12 @@
         "sourceFile": "compute/model-specs/moonshot.json",
         "legacyIdentity": {
           "displayName": "Moonshot v1 128K",
-          "family": "moonshot-v1"
+          "family": "moonshot-v1-128k",
+          "match": {
+            "exact": [
+              "moonshot-v1-128k"
+            ]
+          }
         }
       }
     },
@@ -7775,7 +7865,6 @@
         "canonicalModelId": "gpt-image-2"
       },
       "facts": {
-        "contextWindow": 400000,
         "capabilities": [
           "image_generation",
           "image_editing",
@@ -7784,7 +7873,7 @@
         "serviceType": [
           "image_gen"
         ],
-        "description": "OpenAI GPT Image 2 文生图模型，支持高质量图片生成与编辑，400K 上下文"
+        "description": "GPT Image 2 图像生成与编辑，支持文本和图像输入、图像输出"
       },
       "routing": {},
       "lifecycle": {
@@ -7794,7 +7883,6 @@
         "recordedExtra": {},
         "projection": {
           "specKeys": [
-            "contextWindow",
             "capabilities",
             "serviceType",
             "description"
@@ -8068,7 +8156,8 @@
           "chat"
         ],
         "defaultTemperature": 1,
-        "supportsReasoning": true
+        "supportsReasoning": true,
+        "maxInputTokens": 272000
       },
       "routing": {},
       "lifecycle": {
@@ -8124,7 +8213,8 @@
           "chat"
         ],
         "defaultTemperature": 1,
-        "supportsReasoning": true
+        "supportsReasoning": true,
+        "maxInputTokens": 272000
       },
       "routing": {},
       "lifecycle": {
@@ -8183,7 +8273,8 @@
         "serviceType": [
           "fast"
         ],
-        "defaultTemperature": 1
+        "defaultTemperature": 1,
+        "maxInputTokens": 272000
       },
       "routing": {},
       "lifecycle": {
@@ -9198,11 +9289,13 @@
         "serviceType": [
           "image_gen"
         ],
-        "description": "OpenAI 高质量文生图模型"
+        "description": "DALL·E 3 已停服，仅保留历史图像模型规格"
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "checkedAt": "2026-12-26",
+        "evidence": "https://developers.openai.com/api/docs/deprecations.md"
       },
       "metadata": {
         "recordedExtra": {},
@@ -9222,6 +9315,12 @@
             "exact": [
               "dall-e-3"
             ]
+          }
+        },
+        "recordedFacts": {
+          "retirementNotice": {
+            "date": "2026-05-12",
+            "source": "https://developers.openai.com/api/docs/deprecations.md"
           }
         }
       }
@@ -9246,7 +9345,7 @@
           "omni"
         ],
         "defaultTemperature": 0.7,
-        "description": "OpenAI 全能实时模型，支持语音 + 文本 + 视觉"
+        "description": "GPT-4o Realtime 旧标识，原厂公告 2027-01-20 停服，当前未预设直连"
       },
       "routing": {},
       "lifecycle": {
@@ -9295,11 +9394,13 @@
           "realtime_voice"
         ],
         "defaultTemperature": 0.7,
-        "description": "OpenAI 实时语音交互模型（预览版）"
+        "description": "GPT-4o Realtime Preview 已停服，仅保留历史规格"
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "checkedAt": "2026-12-26",
+        "evidence": "https://developers.openai.com/api/docs/deprecations.md"
       },
       "metadata": {
         "recordedExtra": {},
@@ -9326,6 +9427,12 @@
               "gpt-4o-realtime-preview*"
             ]
           }
+        },
+        "recordedFacts": {
+          "retirementNotice": {
+            "date": "2026-05-07",
+            "source": "https://developers.openai.com/api/docs/deprecations.md"
+          }
         }
       }
     },
@@ -9336,8 +9443,8 @@
         "canonicalModelId": "gpt-oss-120b"
       },
       "facts": {
-        "contextWindow": 128000,
-        "maxOutputTokens": 16384,
+        "contextWindow": 131072,
+        "maxOutputTokens": 131072,
         "capabilities": [
           "chat",
           "code",
@@ -9347,7 +9454,7 @@
         "serviceType": [
           "chat"
         ],
-        "description": "OpenAI 开源 120B 模型（通过 OpenRouter 提供，:free 层）"
+        "description": "OpenAI gpt-oss-120b 开放权重推理模型，部署端的可用窗口和输出上限需单独确认"
       },
       "routing": {},
       "lifecycle": {
@@ -9400,7 +9507,8 @@
         "serviceType": [
           "chat"
         ],
-        "supportsReasoning": true
+        "supportsReasoning": true,
+        "maxInputTokens": 922000
       },
       "routing": {
         "tier": "flagship",
@@ -9463,7 +9571,7 @@
           "chat"
         ],
         "supportsReasoning": true,
-        "description": "GPT-5.6 Sol 的 Pro 固定推理变体，由上游以 reasoning.mode=pro 提供"
+        "description": "GPT-5.6 Sol Pro 为历史平台标识，未证实可直接作为原厂模型 ID。保留本仓兼容预算。"
       },
       "routing": {},
       "lifecycle": {
@@ -9519,7 +9627,8 @@
         "serviceType": [
           "chat"
         ],
-        "supportsReasoning": true
+        "supportsReasoning": true,
+        "maxInputTokens": 922000
       },
       "routing": {
         "tier": "balanced",
@@ -9582,7 +9691,7 @@
           "chat"
         ],
         "supportsReasoning": true,
-        "description": "GPT-5.6 Terra 的 Pro 固定推理变体，由上游以 reasoning.mode=pro 提供"
+        "description": "GPT-5.6 Terra Pro 为历史平台标识，未证实可直接作为原厂模型 ID。保留本仓兼容预算。"
       },
       "routing": {},
       "lifecycle": {
@@ -9638,7 +9747,8 @@
         "serviceType": [
           "chat"
         ],
-        "supportsReasoning": true
+        "supportsReasoning": true,
+        "maxInputTokens": 922000
       },
       "routing": {
         "tier": "lightweight",
@@ -9702,7 +9812,7 @@
           "chat"
         ],
         "supportsReasoning": true,
-        "description": "GPT-5.6 Luna 的 Pro 固定推理变体，由上游以 reasoning.mode=pro 提供"
+        "description": "GPT-5.6 Luna Pro 为历史平台标识，未证实可直接作为原厂模型 ID。保留本仓兼容预算。"
       },
       "routing": {},
       "lifecycle": {
@@ -9819,7 +9929,7 @@
       "routing": {
         "tier": "lightweight",
         "routingPriority": 30,
-        "eligibleForAgent": true,
+        "eligibleForAgent": false,
         "defaultReference": false,
         "reasoning": {
           "supportedModes": [
@@ -9829,7 +9939,9 @@
         }
       },
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "checkedAt": "2026-12-26",
+        "evidence": "https://learn.chatgpt.com/docs/models.md"
       },
       "metadata": {
         "recordedExtra": {},
@@ -9843,7 +9955,13 @@
         },
         "sourceFile": "compute/model-specs/openai.json",
         "legacyIdentity": {
-          "displayName": "GPT-5.3 Codex Spark（Pro 专属）"
+          "displayName": "GPT-5.3 Codex Spark（订阅已退役）"
+        },
+        "recordedFacts": {
+          "retirementNotice": {
+            "date": "2026-09-14",
+            "source": "https://learn.chatgpt.com/docs/models.md"
+          }
         }
       }
     },
@@ -10761,7 +10879,7 @@
       "routing": {
         "tier": "flagship",
         "routingPriority": 40,
-        "eligibleForAgent": true,
+        "eligibleForAgent": false,
         "defaultReference": false,
         "reasoning": {
           "supportedModes": [
@@ -10777,7 +10895,7 @@
         }
       },
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -10805,6 +10923,12 @@
             "patterns": [
               "qwen3.8-max-preview*"
             ]
+          }
+        },
+        "recordedFacts": {
+          "originRetirement": {
+            "date": "2026-08-05",
+            "source": "https://help.aliyun.com/zh/model-studio/model-depreciation.md"
           }
         }
       }
@@ -11005,7 +11129,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -11027,6 +11151,12 @@
             "patterns": [
               "qwen-turbo*"
             ]
+          }
+        },
+        "recordedFacts": {
+          "originRetirement": {
+            "date": "2026-10-10",
+            "source": "https://help.aliyun.com/zh/model-studio/model-depreciation.md"
           }
         }
       }
@@ -11058,7 +11188,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -11077,6 +11207,12 @@
         "legacyIdentity": {
           "displayName": "Qwen3 Max",
           "family": "qwen3-max"
+        },
+        "recordedFacts": {
+          "originRetirement": {
+            "date": "2026-10-10",
+            "source": "https://help.aliyun.com/zh/model-studio/model-depreciation.md"
+          }
         }
       }
     },
@@ -12540,7 +12676,7 @@
         "serviceType": [
           "music_gen"
         ],
-        "description": "Stable Audio 3.0，通过原生 /v2beta/audio/stable-audio API 提供，不使用 Stability 图像协议"
+        "description": "Stable Audio 3.0，原厂模型名 stable-audio-3，支持最长 6 分钟的音频生成。未配置音频接入。"
       },
       "routing": {},
       "lifecycle": {
@@ -12563,7 +12699,8 @@
           "family": "stable-audio-3.0",
           "match": {
             "exact": [
-              "stable-audio-3.0"
+              "stable-audio-3.0",
+              "stable-audio-3"
             ]
           }
         },
@@ -12587,7 +12724,7 @@
         "serviceType": [
           "image_gen"
         ],
-        "description": "Stability AI 旗舰文生图模型，支持多种分辨率和风格"
+        "description": "Stable Diffusion 3.5 Large 图像模型。Stability AI 的原厂图像端点已停止，独立部署需单独确认。"
       },
       "routing": {},
       "lifecycle": {
@@ -12609,10 +12746,8 @@
           "family": "stable-diffusion-3",
           "match": {
             "exact": [
-              "stable-diffusion-3.5-large"
-            ],
-            "patterns": [
-              "stable-diffusion-3.5*"
+              "stable-diffusion-3.5-large",
+              "sd3.5-large"
             ]
           }
         }
@@ -12769,7 +12904,7 @@
         ],
         "defaultTemperature": 0.9,
         "supportsReasoning": true,
-        "description": "腾讯混元 Hy3 正式版，295B MoE（21B active），支持可配置推理强度"
+        "description": "腾讯混元 Hy3，TokenHub 公告于北京时间 2026-12-30 零点下线，符合条件的请求将转发至 hy4-flash"
       },
       "routing": {},
       "lifecycle": {
@@ -12801,7 +12936,12 @@
           }
         },
         "recordedFacts": {
-          "releasedAt": "2026-07-06"
+          "releasedAt": "2026-07-06",
+          "tokenHubRetirement": {
+            "effectiveAt": "2026-12-30T00:00:00+08:00",
+            "conditionalRedirect": "hy4-flash",
+            "source": "https://cloud.tencent.com/announce/detail/2602"
+          }
         }
       }
     },
@@ -12825,7 +12965,7 @@
         ],
         "defaultTemperature": 1,
         "supportsReasoning": true,
-        "description": "腾讯混元 Hy3 预览版，高效 MoE 模型"
+        "description": "腾讯混元 Hy3 预览版，TokenHub 已于 2026-08-31 下线，旧 ID 可能转发至 Hy3"
       },
       "routing": {},
       "lifecycle": {
@@ -12855,6 +12995,13 @@
             "patterns": [
               "hy3-preview*"
             ]
+          }
+        },
+        "recordedFacts": {
+          "tokenHubRetirement": {
+            "effectiveAt": "2026-08-31T00:00:00+08:00",
+            "conditionalRedirect": "hy3",
+            "source": "https://cloud.tencent.com/announce/detail/2391"
           }
         }
       }
@@ -13260,7 +13407,7 @@
           "vision"
         ],
         "description": "火山方舟豆包 Seed 2.1 Pro，生产级 Coding、Agent 与多模态旗舰模型",
-        "contextWindow": 256000,
+        "contextWindow": 262144,
         "maxOutputTokens": 262144,
         "capabilities": [
           "chat",
@@ -14470,11 +14617,11 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "Seedance 1.5 Pro 音画同生，12秒视频，多参考图输入（即将下线）"
+        "description": "Seedance 1.5 Pro，保留历史匹配，方舟 doubao-seedance-1-5-pro-251215 已于 2026-09-21 停止服务"
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -14499,6 +14646,13 @@
               "doubao-seedance-1-5*"
             ]
           }
+        },
+        "recordedFacts": {
+          "arkSnapshotShutdown": {
+            "apiModelId": "doubao-seedance-1-5-pro-251215",
+            "effectiveAt": "2026-09-21T06:00:00Z",
+            "source": "https://docs.volcengine.com/docs/zh/ark/model-deprecation-notice.md"
+          }
         }
       }
     },
@@ -14518,11 +14672,11 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "Seedance 1.0 Pro 文生视频/图生视频，支持首尾帧控制"
+        "description": "Seedance 1.0 Pro，保留历史匹配，方舟 doubao-seedance-1-0-pro-250528 已于 2026-11-24 停止服务"
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -14547,6 +14701,13 @@
               "doubao-seedance-1-0-pro*"
             ]
           }
+        },
+        "recordedFacts": {
+          "arkSnapshotShutdown": {
+            "apiModelId": "doubao-seedance-1-0-pro-250528",
+            "effectiveAt": "2026-11-24T06:00:00Z",
+            "source": "https://docs.volcengine.com/docs/zh/ark/model-deprecation-notice.md"
+          }
         }
       }
     },
@@ -14566,11 +14727,11 @@
         "serviceType": [
           "video_gen"
         ],
-        "description": "Seedance 1.0 Pro 快速版，图生视频-首帧，5秒 720P 仅需 10 秒"
+        "description": "Seedance 1.0 Pro Fast，保留历史匹配，方舟 doubao-seedance-1-0-pro-fast-251015 已于 2026-11-24 停止服务"
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -14595,6 +14756,13 @@
               "doubao-seedance-1-0-pro-fast*"
             ]
           }
+        },
+        "recordedFacts": {
+          "arkSnapshotShutdown": {
+            "apiModelId": "doubao-seedance-1-0-pro-fast-251015",
+            "effectiveAt": "2026-11-24T06:00:00Z",
+            "source": "https://docs.volcengine.com/docs/zh/ark/model-deprecation-notice.md"
+          }
         }
       }
     },
@@ -14605,8 +14773,8 @@
         "canonicalModelId": "doubao-seed-2.1-turbo"
       },
       "facts": {
-        "contextWindow": 256000,
-        "maxOutputTokens": 128000,
+        "contextWindow": 262144,
+        "maxOutputTokens": 262144,
         "capabilities": [
           "chat",
           "reasoning",
@@ -14891,7 +15059,6 @@
       },
       "facts": {
         "contextWindow": 500000,
-        "maxOutputTokens": 450000,
         "capabilities": [
           "chat",
           "reasoning",
@@ -14921,7 +15088,6 @@
         "projection": {
           "specKeys": [
             "contextWindow",
-            "maxOutputTokens",
             "capabilities",
             "serviceType",
             "supportsReasoning",
@@ -15028,7 +15194,9 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "checkedAt": "2026-12-26",
+        "evidence": "https://docs.grok.com/developers/migration/may-15-retirement.md"
       },
       "metadata": {
         "recordedExtra": {},
@@ -15047,6 +15215,12 @@
         "legacyIdentity": {
           "displayName": "Grok 4.1 Fast",
           "family": "grok-4"
+        },
+        "recordedFacts": {
+          "retirementNotice": {
+            "date": "2026-05-15",
+            "source": "https://docs.grok.com/developers/migration/may-15-retirement.md"
+          }
         }
       }
     },
@@ -15442,7 +15616,7 @@
       "routing": {
         "tier": "flagship",
         "routingPriority": 50,
-        "eligibleForAgent": true,
+        "eligibleForAgent": false,
         "defaultReference": false,
         "reasoning": {
           "supportedModes": [
@@ -15514,7 +15688,7 @@
       "routing": {
         "tier": "lightweight",
         "routingPriority": 40,
-        "eligibleForAgent": true,
+        "eligibleForAgent": false,
         "defaultReference": false,
         "reasoning": {
           "supportedModes": [
@@ -15587,7 +15761,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -15615,7 +15789,11 @@
           }
         },
         "recordedFacts": {
-          "retiredAt": "2026-06-30"
+          "retiredAt": "2026-06-30",
+          "originRetirement": {
+            "date": "2026-06-30",
+            "source": "https://mimo.mi.com/docs/zh-CN/updates/deprecate"
+          }
         }
       }
     },
@@ -15645,7 +15823,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -15673,7 +15851,11 @@
           }
         },
         "recordedFacts": {
-          "retiredAt": "2026-06-30"
+          "retiredAt": "2026-06-30",
+          "originRetirement": {
+            "date": "2026-06-30",
+            "source": "https://mimo.mi.com/docs/zh-CN/updates/deprecate"
+          }
         }
       }
     },
@@ -15702,7 +15884,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -15726,6 +15908,12 @@
             "patterns": [
               "mimo-v2-flash*"
             ]
+          }
+        },
+        "recordedFacts": {
+          "originRetirement": {
+            "date": "2026-06-30",
+            "source": "https://mimo.mi.com/docs/zh-CN/updates/deprecate"
           }
         }
       }
@@ -15959,7 +16147,8 @@
           "tts",
           "voice_clone"
         ],
-        "description": "小米 MiMo 声音复刻合成"
+        "description": "小米 MiMo 声音复刻合成",
+        "maxOutputTokens": 8192
       },
       "routing": {},
       "lifecycle": {
@@ -15972,7 +16161,8 @@
             "contextWindow",
             "capabilities",
             "serviceType",
-            "description"
+            "description",
+            "maxOutputTokens"
           ],
           "extraKeys": []
         },
@@ -16004,7 +16194,8 @@
         "serviceType": [
           "tts"
         ],
-        "description": "小米 MiMo 自定义音色设计合成"
+        "description": "小米 MiMo 自定义音色设计合成",
+        "maxOutputTokens": 8192
       },
       "routing": {},
       "lifecycle": {
@@ -16017,7 +16208,8 @@
             "contextWindow",
             "capabilities",
             "serviceType",
-            "description"
+            "description",
+            "maxOutputTokens"
           ],
           "extraKeys": []
         },
@@ -16052,7 +16244,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -16073,6 +16265,12 @@
             "exact": [
               "mimo-v2-tts"
             ]
+          }
+        },
+        "recordedFacts": {
+          "originRetirement": {
+            "date": "2026-06-30",
+            "source": "https://mimo.mi.com/docs/zh-CN/updates/deprecate"
           }
         }
       }
@@ -16142,7 +16340,6 @@
         "maxOutputTokens": 32768,
         "capabilities": [
           "chat",
-          "reasoning",
           "code",
           "tool_use"
         ],
@@ -16150,7 +16347,7 @@
           "chat"
         ],
         "defaultTemperature": 1,
-        "description": "讯飞星火最强通用模型，支持推理、代码和工具调用"
+        "description": "讯飞星火 4.0 Ultra，X1.5 快思考模式，支持函数调用"
       },
       "routing": {},
       "lifecycle": {
@@ -16480,7 +16677,7 @@
       },
       "facts": {
         "contextWindow": 1048576,
-        "maxOutputTokens": 32768,
+        "maxOutputTokens": 128000,
         "capabilities": [
           "reasoning",
           "deep_thinking",
@@ -18743,7 +18940,7 @@
         "serviceType": [
           "decision"
         ],
-        "description": "TypeSafe LTSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。"
+        "description": "TypeSafe Jev，默认每请求 64k、每问题 32k，支持 Choice、Score、Noul 与 Box。"
       },
       "routing": {},
       "lifecycle": {
@@ -18785,7 +18982,7 @@
         "serviceType": [
           "decision"
         ],
-        "description": "TypeSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。"
+        "description": "TypeSafe Jev，默认每请求 64k、每问题 32k，支持 Choice、Score、Noul 与 Box。"
       },
       "routing": {},
       "lifecycle": {
@@ -18826,7 +19023,7 @@
         "serviceType": [
           "decision"
         ],
-        "description": "TypeSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。"
+        "description": "TypeSafe Jev，默认每请求 64k、每问题 32k，支持 Choice、Score、Noul。"
       },
       "routing": {},
       "lifecycle": {
@@ -20240,6 +20437,224 @@
           }
         }
       }
+    },
+    {
+      "modelRef": "baidu:ernie-5.1",
+      "identity": {
+        "vendor": "baidu",
+        "canonicalModelId": "ernie-5.1"
+      },
+      "facts": {
+        "contextWindow": 131072,
+        "maxInputTokens": 121856,
+        "maxOutputTokens": 65536,
+        "serviceType": [
+          "chat",
+          "reasoning"
+        ],
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "tool_use",
+          "long_context"
+        ],
+        "supportsReasoning": true,
+        "description": "文心 ERNIE 5.1，支持文本生成、思考与函数调用"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "projection": {
+          "specKeys": [
+            "contextWindow",
+            "maxOutputTokens",
+            "serviceType",
+            "capabilities",
+            "supportsReasoning",
+            "description"
+          ],
+          "extraKeys": []
+        },
+        "sourceFile": "compute/model-specs/baidu.json",
+        "legacyIdentity": {
+          "displayName": "文心 ERNIE 5.1",
+          "match": {
+            "exact": [
+              "ernie-5.1"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "modelRef": "baidu:ernie-light-dt-1.0",
+      "identity": {
+        "vendor": "baidu",
+        "canonicalModelId": "ernie-light-dt-1.0"
+      },
+      "facts": {
+        "contextWindow": 1000000,
+        "maxInputTokens": 1000000,
+        "maxOutputTokens": 131072,
+        "serviceType": [
+          "chat",
+          "reasoning"
+        ],
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "tool_use",
+          "long_context"
+        ],
+        "supportsReasoning": true,
+        "description": "文心 ERNIE Light DT 1.0，支持文本生成、思考与函数调用"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "projection": {
+          "specKeys": [
+            "contextWindow",
+            "maxOutputTokens",
+            "serviceType",
+            "capabilities",
+            "supportsReasoning",
+            "description"
+          ],
+          "extraKeys": []
+        },
+        "sourceFile": "compute/model-specs/baidu.json",
+        "legacyIdentity": {
+          "displayName": "文心 ERNIE Light DT 1.0",
+          "match": {
+            "exact": [
+              "ernie-light-dt-1.0"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "modelRef": "baidu:ernie-5.5-flash-preview",
+      "identity": {
+        "vendor": "baidu",
+        "canonicalModelId": "ernie-5.5-flash-preview"
+      },
+      "facts": {
+        "contextWindow": 1000000,
+        "maxInputTokens": 1000000,
+        "maxOutputTokens": 1000000,
+        "serviceType": [
+          "chat",
+          "reasoning"
+        ],
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "tool_use",
+          "long_context"
+        ],
+        "supportsReasoning": true,
+        "description": "文心 ERNIE 5.5 Flash Preview，支持文本生成、思考与函数调用",
+        "constraints": {
+          "samplingParametersDeprecated": true
+        }
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "projection": {
+          "specKeys": [
+            "contextWindow",
+            "maxOutputTokens",
+            "serviceType",
+            "capabilities",
+            "supportsReasoning",
+            "description",
+            "extra"
+          ],
+          "extraKeys": [
+            "samplingParametersDeprecated"
+          ]
+        },
+        "sourceFile": "compute/model-specs/baidu.json",
+        "legacyIdentity": {
+          "displayName": "文心 ERNIE 5.5 Flash Preview",
+          "match": {
+            "exact": [
+              "ernie-5.5-flash-preview"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "modelRef": "google:gemini-3.1-flash-lite",
+      "identity": {
+        "vendor": "google",
+        "canonicalModelId": "gemini-3.1-flash-lite"
+      },
+      "facts": {
+        "maxInputTokens": 1048576,
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "vision",
+          "video_understanding",
+          "audio_understanding",
+          "code",
+          "tool_use",
+          "long_context",
+          "fast"
+        ],
+        "serviceType": [
+          "fast"
+        ],
+        "supportsReasoning": true,
+        "description": "Gemini 3.1 Flash-Lite 正式版，支持多模态输入、结构化输出和工具调用，默认 minimal 思考",
+        "constraints": {
+          "thinkingOnly": true
+        }
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "projection": {
+          "specKeys": [
+            "maxOutputTokens",
+            "capabilities",
+            "serviceType",
+            "supportsReasoning",
+            "description",
+            "extra"
+          ],
+          "extraKeys": [
+            "thinkingOnly"
+          ]
+        },
+        "sourceFile": "compute/model-specs/google.json",
+        "legacyIdentity": {
+          "displayName": "Gemini 3.1 Flash-Lite",
+          "match": {
+            "exact": [
+              "gemini-3.1-flash-lite"
+            ]
+          }
+        }
+      }
     }
   ],
   "accesses": [
@@ -20617,7 +21032,7 @@
                 "xhigh",
                 "max"
               ],
-              "defaultEffort": "high"
+              "defaultEffort": "medium"
             },
             "thinkingRoundTrip": {
               "enabled": true,
@@ -20638,7 +21053,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Claude Sonnet 5.5",
-              "description": "Claude Sonnet 5.5，速度与智能平衡，1M 上下文，默认 high effort，自适应思考",
+              "description": "Claude Sonnet 5.5，Claude Code 默认 medium，组织策略和个人设置可能覆盖",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -21621,7 +22036,7 @@
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -21629,7 +22044,14 @@
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "按全流程节点消耗的 token 总数计费。自动触发的医疗搜索另收 0.03 元/次。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -21638,7 +22060,7 @@
           "metadata": {
             "attributes": {
               "displayName": "百川 M3-Plus",
-              "description": "百川智能M3-Plus医疗增强模型，235B参数，幻觉率仅2.6%，API价格较前代下降70%"
+              "description": "Baichuan-M3-Plus，32K 上下文，调用自动触发医疗搜索并单独计费"
             },
             "recordedExtra": {},
             "projection": {
@@ -21648,7 +22070,6 @@
                 "serviceType",
                 "description",
                 "contextWindow",
-                "maxOutputTokens",
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
@@ -21656,7 +22077,9 @@
                 "defaultTopP",
                 "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "pricingNotes"
+              ]
             },
             "sourceRecord": "compute/providers/baichuan.json#Baichuan-M3-Plus"
           }
@@ -21684,7 +22107,7 @@
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -21692,7 +22115,7 @@
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -21701,7 +22124,7 @@
           "metadata": {
             "attributes": {
               "displayName": "百川 M3",
-              "description": "百川智能M3新一代开源医疗增强模型，235B参数"
+              "description": "Baichuan-M3，32K 上下文"
             },
             "recordedExtra": {},
             "projection": {
@@ -21711,7 +22134,6 @@
                 "serviceType",
                 "description",
                 "contextWindow",
-                "maxOutputTokens",
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
@@ -21747,7 +22169,7 @@
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -21755,7 +22177,14 @@
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "按全流程节点消耗的 token 总数计费。自动触发的医疗搜索另收 0.03 元/次。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -21764,7 +22193,7 @@
           "metadata": {
             "attributes": {
               "displayName": "百川 M2-Plus",
-              "description": "百川智能M2-Plus旗舰模型，最强推理和创作能力"
+              "description": "Baichuan-M2-Plus，32K 上下文，调用自动触发医疗搜索并单独计费"
             },
             "recordedExtra": {},
             "projection": {
@@ -21774,7 +22203,6 @@
                 "serviceType",
                 "description",
                 "contextWindow",
-                "maxOutputTokens",
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
@@ -21782,7 +22210,9 @@
                 "defaultTopP",
                 "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "pricingNotes"
+              ]
             },
             "sourceRecord": "compute/providers/baichuan.json#Baichuan-M2-Plus"
           }
@@ -21810,7 +22240,7 @@
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -21818,7 +22248,7 @@
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -21827,7 +22257,7 @@
           "metadata": {
             "attributes": {
               "displayName": "百川 M2",
-              "description": "百川智能M2模型，高性能通用模型"
+              "description": "Baichuan-M2，32K 上下文"
             },
             "recordedExtra": {},
             "projection": {
@@ -21837,7 +22267,6 @@
                 "serviceType",
                 "description",
                 "contextWindow",
-                "maxOutputTokens",
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
@@ -21878,65 +22307,79 @@
         "services": [
           "chat",
           "reasoning"
+        ],
+        "tombstones": [
+          "ernie-x1.1",
+          "ernie-5.0-thinking-latest",
+          "ernie-5.0",
+          "ernie-4.5-turbo-128k",
+          "ernie-4.5-turbo-20260402",
+          "ernie-x1.1-preview",
+          "ernie-5.0-thinking-preview"
         ]
       },
       "models": [
         {
-          "apiModelId": "ernie-5.0-thinking-latest",
-          "modelRef": "baidu:ernie-5.0-thinking-latest",
+          "apiModelId": "ernie-5.1",
+          "modelRef": "baidu:ernie-5.1",
           "binding": {
             "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
+            "reason": "official-exact-model-identity"
           },
           "overrides": {},
           "request": {},
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 6,
+              "amount": 4,
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 24,
+              "amount": 18,
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingTiers",
               "amount": [
                 {
                   "maxInputTokens": 32768,
-                  "inputPrice": 6,
-                  "outputPrice": 24
+                  "inputPrice": 4,
+                  "outputPrice": 18
                 },
                 {
                   "maxInputTokens": 131072,
-                  "inputPrice": 10,
-                  "outputPrice": 40
+                  "inputPrice": 6,
+                  "outputPrice": 22
                 }
               ],
               "currency": "CNY",
               "unit": "tiered-source-unit",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "千帆国内在线推理按量原价，人民币每百万 token。输入不超过 32K 时为 4/18 元，超过 32K 至 128K 时为 6/22 元。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
-            "status": "unknown"
+            "status": "active"
           },
           "metadata": {
             "attributes": {
-              "displayName": "文心 ERNIE 5.0",
-              "description": "百度最新旗舰模型，支持深度推理、多模态和工具调用，119K输入/64K输出"
+              "displayName": "文心 ERNIE 5.1",
+              "description": "文心 ERNIE 5.1，支持文本生成、思考与函数调用"
             },
-            "recordedExtra": {
-              "thinkingMaxTokens": 60000
-            },
+            "recordedExtra": {},
             "projection": {
               "modelKeys": [
                 "modelName",
@@ -21952,277 +22395,62 @@
               ],
               "extraKeys": [
                 "pricingTiers",
-                "thinkingMaxTokens"
+                "pricingNotes"
               ]
             },
-            "sourceRecord": "compute/providers/baidu.json#ernie-5.0-thinking-latest"
+            "sourceRecord": "compute/providers/baidu.json#ernie-5.1"
           }
         },
         {
-          "apiModelId": "ernie-5.0",
-          "modelRef": "baidu:ernie-5.0",
+          "apiModelId": "ernie-light-dt-1.0",
+          "modelRef": "baidu:ernie-light-dt-1.0",
           "binding": {
             "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.7,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/baidu.json#ernie-5.0",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 6,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 24,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.pricingTiers",
-              "amount": [
-                {
-                  "maxInputTokens": 32768,
-                  "inputPrice": 6,
-                  "outputPrice": 24
-                },
-                {
-                  "maxInputTokens": 131072,
-                  "inputPrice": 10,
-                  "outputPrice": 40
-                }
-              ],
-              "currency": "CNY",
-              "unit": "tiered-source-unit",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "文心 ERNIE 5.0 非思考",
-              "description": "百度 ERNIE 5.0 旗舰模型，128K 上下文，119K 最大输入，最大输出 65,536 token"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
-                "extra"
-              ],
-              "extraKeys": [
-                "pricingTiers"
-              ]
-            },
-            "sourceRecord": "compute/providers/baidu.json#ernie-5.0"
-          }
-        },
-        {
-          "apiModelId": "ernie-4.5-turbo-128k",
-          "modelRef": "baidu:ernie-4.5-turbo-128k",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/baidu.json#ernie-4.5-turbo-128k",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 0.8,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 3.2,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.cacheHitPrice",
-              "amount": 0.2,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "文心 ERNIE 4.5 Turbo",
-              "description": "百度高性价比长上下文模型，128K 窗口，最大输出 12,288 token"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
-                "extra"
-              ],
-              "extraKeys": [
-                "cacheHitPrice"
-              ]
-            },
-            "sourceRecord": "compute/providers/baidu.json#ernie-4.5-turbo-128k"
-          }
-        },
-        {
-          "apiModelId": "ernie-4.5-turbo-20260402",
-          "modelRef": "baidu:ernie-4.5-turbo-20260402",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/baidu.json#ernie-4.5-turbo-20260402",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 0.8,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 3.2,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.cacheHitPrice",
-              "amount": 0.2,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "文心 ERNIE 4.5 Turbo 20260402",
-              "description": "百度 ERNIE 4.5 Turbo 20260402 快照，128K 上下文，最大输出 12,288 token"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
-                "extra"
-              ],
-              "extraKeys": [
-                "cacheHitPrice"
-              ]
-            },
-            "sourceRecord": "compute/providers/baidu.json#ernie-4.5-turbo-20260402"
-          }
-        },
-        {
-          "apiModelId": "ernie-x1.1",
-          "modelRef": "baidu:ernie-x1.1",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
+            "reason": "official-exact-model-identity"
           },
           "overrides": {},
           "request": {},
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 1,
+              "amount": 8,
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 4,
+              "amount": 28,
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cacheHitPrice",
+              "amount": 0.8,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "千帆国内在线推理按量原价，人民币每百万 token。缓存命中每百万 token 为 0.8 元。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
-            "status": "unknown"
+            "status": "active"
           },
           "metadata": {
             "attributes": {
-              "displayName": "文心 ERNIE X1.1",
-              "description": "百度 ERNIE X1.1 深度思考模型，64K 上下文，最大输出 65,536 token"
+              "displayName": "文心 ERNIE Light DT 1.0",
+              "description": "文心 ERNIE Light DT 1.0，支持文本生成、思考与函数调用"
             },
-            "recordedExtra": {
-              "thinkingMaxTokens": 65536
-            },
+            "recordedExtra": {},
             "projection": {
               "modelKeys": [
                 "modelName",
@@ -22237,10 +22465,108 @@
                 "extra"
               ],
               "extraKeys": [
-                "thinkingMaxTokens"
+                "cacheHitPrice",
+                "pricingNotes"
               ]
             },
-            "sourceRecord": "compute/providers/baidu.json#ernie-x1.1"
+            "sourceRecord": "compute/providers/baidu.json#ernie-light-dt-1.0"
+          }
+        },
+        {
+          "apiModelId": "ernie-5.5-flash-preview",
+          "modelRef": "baidu:ernie-5.5-flash-preview",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {},
+          "request": {
+            "constraints": {
+              "samplingParametersDeprecated": true
+            }
+          },
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 2,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 8,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cacheHitPrice",
+              "amount": 0.2,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingTiers",
+              "amount": [
+                {
+                  "condition": "peak",
+                  "inputPrice": 2,
+                  "outputPrice": 8,
+                  "cacheHitPrice": 0.2
+                },
+                {
+                  "condition": "idle",
+                  "inputPrice": 1,
+                  "outputPrice": 4,
+                  "cacheHitPrice": 0.1
+                }
+              ],
+              "currency": "CNY",
+              "unit": "tiered-source-unit",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "千帆国内在线推理按量原价，人民币每百万 token。08:00 至 22:00 的输入、输出、缓存命中为 2/8/0.2 元，其余时段为 1/4/0.1 元。深度思考活动折扣依账单另计。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "文心 ERNIE 5.5 Flash Preview",
+              "description": "文心 ERNIE 5.5 Flash Preview，支持文本生成、思考与函数调用"
+            },
+            "recordedExtra": {},
+            "projection": {
+              "modelKeys": [
+                "modelName",
+                "displayName",
+                "serviceType",
+                "description",
+                "contextWindow",
+                "maxOutputTokens",
+                "capabilities",
+                "inputPrice",
+                "outputPrice",
+                "extra"
+              ],
+              "extraKeys": [
+                "samplingParametersDeprecated",
+                "cacheHitPrice",
+                "pricingTiers",
+                "pricingNotes"
+              ]
+            },
+            "sourceRecord": "compute/providers/baidu.json#ernie-5.5-flash-preview"
           }
         }
       ],
@@ -22484,7 +22810,7 @@
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "Prices are per 1M tokens.",
+              "amount": "Cohere Command A 发布时的美元费率，按每百万输入和输出 token 分别估算。当前账户结算价待核。",
               "currency": "USD",
               "unit": "annotation",
               "verification": "inherited-not-reverified"
@@ -22556,7 +22882,7 @@
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "Prices are per 1M tokens.",
+              "amount": "Cohere Command R7B 发布时的美元费率，按每百万输入和输出 token 分别估算。当前账户结算价待核。",
               "currency": "USD",
               "unit": "annotation",
               "verification": "inherited-not-reverified"
@@ -25656,7 +25982,8 @@
           "gemini-3.1-flash-lite-preview",
           "gemini-2.5-pro",
           "gemini-2.5-flash",
-          "gemini-4-argon"
+          "gemini-4-argon",
+          "text-embedding-005"
         ]
       },
       "models": [
@@ -26219,45 +26546,17 @@
         },
         {
           "apiModelId": "gemini-3.1-flash-lite",
-          "modelRef": null,
+          "modelRef": "google:gemini-3.1-flash-lite",
           "binding": {
-            "kind": "access-local",
-            "reason": "精确身份未证实；保留接入本地字段，禁止normalized/stripped/family制造原厂绑定。"
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
           },
           "overrides": {
-            "serviceType": {
-              "value": [
-                "fast"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/google.json#gemini-3.1-flash-lite",
-              "verification": "inherited-not-reverified"
-            },
             "contextWindow": {
               "value": 1048576,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/google.json#gemini-3.1-flash-lite",
-              "verification": "inherited-not-reverified"
-            },
-            "maxOutputTokens": {
-              "value": 65536,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/google.json#gemini-3.1-flash-lite",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "code",
-                "vision",
-                "ultra_long_context",
-                "tool_use",
-                "fast"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/google.json#gemini-3.1-flash-lite",
-              "verification": "inherited-not-reverified"
+              "reason": "直连沿用原有规划窗口，原厂仅给出独立输入和输出上限",
+              "evidence": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "defaultTemperature": {
               "value": 1,
@@ -26272,7 +26571,20 @@
               "verification": "inherited-not-reverified"
             }
           },
-          "request": {},
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "minimal",
+                "low",
+                "medium",
+                "high"
+              ],
+              "defaultEffort": "minimal"
+            },
+            "constraints": {
+              "thinkingOnly": true
+            }
+          },
           "billing": [
             {
               "sourceKey": "inputPrice",
@@ -26335,7 +26647,9 @@
               ],
               "extraKeys": [
                 "audioInputPrice",
-                "cachePricing"
+                "cachePricing",
+                "reasoning",
+                "thinkingOnly"
               ]
             },
             "sourceRecord": "compute/providers/google.json#gemini-3.1-flash-lite",
@@ -26512,50 +26826,6 @@
               ]
             },
             "sourceRecord": "compute/providers/google.json#gemini-3-flash-preview"
-          }
-        },
-        {
-          "apiModelId": "text-embedding-005",
-          "modelRef": "google:text-embedding-005",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 0.1,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Text Embedding 005",
-              "description": "Google 文本嵌入模型，768维度"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "capabilities",
-                "inputPrice",
-                "extra"
-              ],
-              "extraKeys": []
-            },
-            "sourceRecord": "compute/providers/google.json#text-embedding-005"
           }
         },
         {
@@ -26948,18 +27218,23 @@
           "metadata": {
             "attributes": {
               "displayName": "可灵 3.0",
-              "description": "可灵 3.0，官方 legacy /v1/videos/text2video 协议已支持该 model_name"
+              "description": "可灵 3.0，支持文生视频、图生视频，最长 15 秒"
             },
-            "recordedExtra": {},
+            "recordedExtra": {
+              "maxVideoDuration": 15
+            },
             "projection": {
               "modelKeys": [
                 "modelName",
                 "displayName",
                 "serviceType",
                 "capabilities",
-                "description"
+                "description",
+                "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "maxVideoDuration"
+              ]
             },
             "sourceRecord": "compute/providers/kling.json#kling-v3",
             "adapterReadiness": {
@@ -26994,22 +27269,14 @@
           },
           "overrides": {},
           "request": {},
-          "billing": [
-            {
-              "sourceKey": "extra.pricePerGeneration",
-              "amount": 1.5,
-              "currency": "CNY",
-              "unit": "generation",
-              "verification": "inherited-not-reverified"
-            }
-          ],
+          "billing": [],
           "lifecycle": {
             "status": "unknown"
           },
           "metadata": {
             "attributes": {
               "displayName": "可灵 V2.5 Turbo",
-              "description": "可灵最新视频生成模型，高性价比"
+              "description": "可灵 2.5 Turbo，最长 10 秒，最高 1080p"
             },
             "recordedExtra": {
               "maxVideoDuration": 10,
@@ -27029,8 +27296,7 @@
               ],
               "extraKeys": [
                 "maxVideoDuration",
-                "supportedResolutions",
-                "pricePerGeneration"
+                "supportedResolutions"
               ]
             },
             "sourceRecord": "compute/providers/kling.json#kling-v2-5-turbo",
@@ -27066,44 +27332,25 @@
           },
           "overrides": {},
           "request": {},
-          "billing": [
-            {
-              "sourceKey": "extra.pricePerGeneration",
-              "amount": 2.5,
-              "currency": "CNY",
-              "unit": "generation",
-              "verification": "inherited-not-reverified"
-            }
-          ],
+          "billing": [],
           "lifecycle": {
             "status": "unknown"
           },
           "metadata": {
             "attributes": {
               "displayName": "可灵 V2.5 Turbo Pro",
-              "description": "可灵高品质视频生成"
+              "description": "可灵 2.5 Turbo Pro 历史配置，独立视频模型 ID 待核实"
             },
-            "recordedExtra": {
-              "maxVideoDuration": 10,
-              "supportedResolutions": [
-                "1080p",
-                "4k"
-              ]
-            },
+            "recordedExtra": {},
             "projection": {
               "modelKeys": [
                 "modelName",
                 "displayName",
                 "serviceType",
                 "description",
-                "capabilities",
-                "extra"
+                "capabilities"
               ],
-              "extraKeys": [
-                "maxVideoDuration",
-                "supportedResolutions",
-                "pricePerGeneration"
-              ]
+              "extraKeys": []
             },
             "sourceRecord": "compute/providers/kling.json#kling-v2-5-turbo-pro",
             "adapterReadiness": {
@@ -27145,28 +27392,18 @@
           "metadata": {
             "attributes": {
               "displayName": "可灵 V2",
-              "description": "可灵文生视频旗舰模型"
+              "description": "可灵 V2 历史配置，视频接口的独立 ID 待核实"
             },
-            "recordedExtra": {
-              "maxVideoDuration": 10,
-              "supportedResolutions": [
-                "720p",
-                "1080p"
-              ]
-            },
+            "recordedExtra": {},
             "projection": {
               "modelKeys": [
                 "modelName",
                 "displayName",
                 "serviceType",
                 "description",
-                "capabilities",
-                "extra"
+                "capabilities"
               ],
-              "extraKeys": [
-                "maxVideoDuration",
-                "supportedResolutions"
-              ]
+              "extraKeys": []
             },
             "sourceRecord": "compute/providers/kling.json#kling-v2",
             "adapterReadiness": {
@@ -27208,13 +27445,12 @@
           "metadata": {
             "attributes": {
               "displayName": "可灵 V2 Master",
-              "description": "可灵最高品质视频生成"
+              "description": "可灵 2.0 Master，文生视频和图生视频，最长 10 秒，最高 1080p"
             },
             "recordedExtra": {
               "maxVideoDuration": 10,
               "supportedResolutions": [
-                "1080p",
-                "4k"
+                "1080p"
               ]
             },
             "projection": {
@@ -28122,7 +28358,15 @@
           },
           "overrides": {},
           "request": {},
-          "billing": [],
+          "billing": [
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "768P 6 秒、10 秒和 1080P 6 秒分别为 2、4、3.50 元/条。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
           "lifecycle": {
             "status": "unknown"
           },
@@ -28153,7 +28397,8 @@
                 "maxVideoDuration",
                 "supportedResolutions",
                 "maxPromptLength",
-                "asyncMode"
+                "asyncMode",
+                "pricingNotes"
               ]
             },
             "sourceRecord": "compute/providers/minimax.json#MiniMax-Hailuo-2.3"
@@ -28168,7 +28413,15 @@
           },
           "overrides": {},
           "request": {},
-          "billing": [],
+          "billing": [
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "仅图生视频。768P 6 秒、10 秒和 1080P 6 秒分别为 1.35、2.25、2.31 元/条。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
           "lifecycle": {
             "status": "unknown"
           },
@@ -28197,7 +28450,8 @@
               "extraKeys": [
                 "maxVideoDuration",
                 "supportedResolutions",
-                "asyncMode"
+                "asyncMode",
+                "pricingNotes"
               ]
             },
             "sourceRecord": "compute/providers/minimax.json#MiniMax-Hailuo-2.3-Fast"
@@ -28212,7 +28466,15 @@
           },
           "overrides": {},
           "request": {},
-          "billing": [],
+          "billing": [
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "720P 6 秒每条 3 元。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
           "lifecycle": {
             "status": "unknown",
             "legacy": true
@@ -28242,7 +28504,8 @@
                 "maxVideoDuration",
                 "supportedResolutions",
                 "asyncMode",
-                "legacy"
+                "legacy",
+                "pricingNotes"
               ]
             },
             "sourceRecord": "compute/providers/minimax.json#T2V-01-Director"
@@ -28257,7 +28520,15 @@
           },
           "overrides": {},
           "request": {},
-          "billing": [],
+          "billing": [
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "768P 6 秒、10 秒和 1080P 6 秒分别为 2、4、3.50 元/条。图生视频 512P 6 秒、10 秒分别为 0.60、1 元/条。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
           "lifecycle": {
             "status": "unknown",
             "legacy": true
@@ -28289,7 +28560,8 @@
                 "maxVideoDuration",
                 "supportedResolutions",
                 "asyncMode",
-                "legacy"
+                "legacy",
+                "pricingNotes"
               ]
             },
             "sourceRecord": "compute/providers/minimax.json#MiniMax-Hailuo-02"
@@ -28304,7 +28576,15 @@
           },
           "overrides": {},
           "request": {},
-          "billing": [],
+          "billing": [
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "720P 6 秒每条 4.50 元。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
           "lifecycle": {
             "status": "unknown"
           },
@@ -28314,7 +28594,11 @@
               "description": "主体参考视频生成模型，基于参考图保持角色一致性"
             },
             "recordedExtra": {
-              "asyncMode": true
+              "asyncMode": true,
+              "maxVideoDuration": 6,
+              "supportedResolutions": [
+                "720p"
+              ]
             },
             "projection": {
               "modelKeys": [
@@ -28326,7 +28610,10 @@
                 "extra"
               ],
               "extraKeys": [
-                "asyncMode"
+                "asyncMode",
+                "maxVideoDuration",
+                "supportedResolutions",
+                "pricingNotes"
               ]
             },
             "sourceRecord": "compute/providers/minimax.json#S2V-01"
@@ -29124,7 +29411,15 @@
           "kimi-k2-thinking",
           "kimi-k2-thinking-turbo",
           "kimi-latest",
-          "kimi-thinking-preview"
+          "kimi-thinking-preview",
+          "moonshot-v1-8k",
+          "moonshot-v1-32k",
+          "moonshot-v1-128k",
+          "moonshot-v1-8k-vision-preview",
+          "moonshot-v1-32k-vision-preview",
+          "moonshot-v1-128k-vision-preview",
+          "kimi-k2.5",
+          "moonshot-v1-auto"
         ]
       },
       "models": [
@@ -29446,12 +29741,6 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/moonshot.json#kimi-k2.7-code",
               "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 0.95,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#kimi-k2.7-code",
-              "verification": "inherited-not-reverified"
             }
           },
           "request": {
@@ -29459,6 +29748,10 @@
               "default": "enabled",
               "disableSupported": false,
               "preserveReasoningContent": true
+            },
+            "constraints": {
+              "forcedToolChoiceUnsupported": true,
+              "samplingParametersDeprecated": true
             }
           },
           "billing": [
@@ -29492,7 +29785,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Kimi K2.7 Code",
-              "description": "月之暗面 Kimi K2.7 Code，当前最强 Coding 模型，256K 上下文，支持文本/图片/视频输入，始终启用思考模式"
+              "description": "kimi-k2.7-code，仅历史账号可用，官方预计 2026 年 12 月底下线。"
             },
             "recordedExtra": {
               "supportedImageFormats": [
@@ -29524,15 +29817,15 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
                 "thinking",
                 "cacheHitPrice",
                 "supportedImageFormats",
-                "supportedVideoFormats"
+                "supportedVideoFormats",
+                "forcedToolChoiceUnsupported",
+                "samplingParametersDeprecated"
               ]
             },
             "sourceRecord": "compute/providers/moonshot.json#kimi-k2.7-code"
@@ -29584,18 +29877,6 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/moonshot.json#kimi-k2.7-code-highspeed",
               "verification": "inherited-not-reverified"
-            },
-            "defaultTemperature": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#kimi-k2.7-code-highspeed",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 0.95,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#kimi-k2.7-code-highspeed",
-              "verification": "inherited-not-reverified"
             }
           },
           "request": {
@@ -29603,6 +29884,10 @@
               "default": "enabled",
               "disableSupported": false,
               "preserveReasoningContent": true
+            },
+            "constraints": {
+              "forcedToolChoiceUnsupported": true,
+              "samplingParametersDeprecated": true
             }
           },
           "billing": [
@@ -29636,7 +29921,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Kimi K2.7 Code HighSpeed",
-              "description": "月之暗面 Kimi K2.7 Code 高速版，与 K2.7 Code 参数一致，输出速度约 180 Tokens/s，短上下文可达 260 Tokens/s"
+              "description": "kimi-k2.7-code-highspeed，仅历史账号可用，官方预计 2026 年 12 月底下线。"
             },
             "recordedExtra": {
               "supportedImageFormats": [
@@ -29668,15 +29953,15 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
                 "thinking",
                 "cacheHitPrice",
                 "supportedImageFormats",
-                "supportedVideoFormats"
+                "supportedVideoFormats",
+                "forcedToolChoiceUnsupported",
+                "samplingParametersDeprecated"
               ]
             },
             "sourceRecord": "compute/providers/moonshot.json#kimi-k2.7-code-highspeed",
@@ -29722,18 +30007,16 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/moonshot.json#kimi-k2.6",
               "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 0.95,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#kimi-k2.6",
-              "verification": "inherited-not-reverified"
             }
           },
           "request": {
             "thinking": {
               "default": "enabled",
               "disabledTemperature": 0.6
+            },
+            "constraints": {
+              "forcedToolChoiceUnsupported": true,
+              "samplingParametersDeprecated": true
             }
           },
           "billing": [
@@ -29767,7 +30050,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Kimi K2.6",
-              "description": "月之暗面 Kimi K2.6，多模态模型，长程代码编写与 Agent 自主执行能力增强，256K 上下文，支持思考/非思考模式"
+              "description": "kimi-k2.6，仅历史账号可用，官方预计 2026 年 12 月底下线。"
             },
             "recordedExtra": {
               "supportedImageFormats": [
@@ -29799,666 +30082,18 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
                 "thinking",
                 "cacheHitPrice",
                 "supportedImageFormats",
-                "supportedVideoFormats"
+                "supportedVideoFormats",
+                "forcedToolChoiceUnsupported",
+                "samplingParametersDeprecated"
               ]
             },
             "sourceRecord": "compute/providers/moonshot.json#kimi-k2.6"
-          }
-        },
-        {
-          "apiModelId": "kimi-k2.5",
-          "modelRef": "moonshot:kimi-k2.5",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat",
-                "reasoning"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#kimi-k2.5",
-              "verification": "inherited-not-reverified"
-            },
-            "contextWindow": {
-              "value": 262144,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#kimi-k2.5",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "deep_thinking",
-                "code",
-                "tool_use",
-                "agent",
-                "long_context",
-                "vision",
-                "video_understanding",
-                "image_understanding"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#kimi-k2.5",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 0.95,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#kimi-k2.5",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {
-            "thinking": {
-              "default": "enabled",
-              "disabledTemperature": 0.6
-            }
-          },
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 4,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 21,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.cacheHitPrice",
-              "amount": 0.7,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Kimi K2.5",
-              "description": "月之暗面 Kimi K2.5，原生多模态模型，256K 上下文，支持思考/非思考模式"
-            },
-            "recordedExtra": {
-              "supportedImageFormats": [
-                "png",
-                "jpeg",
-                "webp",
-                "gif"
-              ],
-              "supportedVideoFormats": [
-                "mp4",
-                "mpeg",
-                "mov",
-                "avi",
-                "x-flv",
-                "mpg",
-                "webm",
-                "wmv",
-                "3gpp"
-              ]
-            },
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
-                "extra"
-              ],
-              "extraKeys": [
-                "thinking",
-                "cacheHitPrice",
-                "supportedImageFormats",
-                "supportedVideoFormats"
-              ]
-            },
-            "sourceRecord": "compute/providers/moonshot.json#kimi-k2.5"
-          }
-        },
-        {
-          "apiModelId": "moonshot-v1-8k",
-          "modelRef": "moonshot:moonshot-v1-8k",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#moonshot-v1-8k",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 2,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 10,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Moonshot V1 8K",
-              "description": "月之暗面 Moonshot V1 生成模型，8K 上下文"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
-                "extra"
-              ],
-              "extraKeys": []
-            },
-            "sourceRecord": "compute/providers/moonshot.json#moonshot-v1-8k"
-          }
-        },
-        {
-          "apiModelId": "moonshot-v1-32k",
-          "modelRef": "moonshot:moonshot-v1-32k",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#moonshot-v1-32k",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 5,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 20,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Moonshot V1 32K",
-              "description": "月之暗面 Moonshot V1 生成模型，32K 上下文"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
-                "extra"
-              ],
-              "extraKeys": []
-            },
-            "sourceRecord": "compute/providers/moonshot.json#moonshot-v1-32k"
-          }
-        },
-        {
-          "apiModelId": "moonshot-v1-128k",
-          "modelRef": "moonshot:moonshot-v1-128k",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#moonshot-v1-128k",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 10,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 30,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Moonshot V1 128K",
-              "description": "月之暗面 Moonshot V1 生成模型，128K 上下文"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
-                "extra"
-              ],
-              "extraKeys": []
-            },
-            "sourceRecord": "compute/providers/moonshot.json#moonshot-v1-128k"
-          }
-        },
-        {
-          "apiModelId": "moonshot-v1-8k-vision-preview",
-          "modelRef": null,
-          "binding": {
-            "kind": "access-local",
-            "reason": "视觉变体不能继承文本8K family；无已证精确绑定时保留接入局部窗口和模态。"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "vision"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#moonshot-v1-8k-vision-preview",
-              "verification": "inherited-not-reverified"
-            },
-            "contextWindow": {
-              "value": 8192,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#moonshot-v1-8k-vision-preview",
-              "verification": "inherited-not-reverified"
-            },
-            "maxOutputTokens": {
-              "value": 4096,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#moonshot-v1-8k-vision-preview",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "vision",
-                "image_understanding"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#moonshot-v1-8k-vision-preview",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTemperature": {
-              "value": 0,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#moonshot-v1-8k-vision-preview",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#moonshot-v1-8k-vision-preview",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 2,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 10,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Moonshot V1 8K Vision Preview",
-              "description": "月之暗面 Moonshot V1 视觉模型，理解图片内容并输出文本，8K 上下文"
-            },
-            "recordedExtra": {
-              "supportedImageFormats": [
-                "png",
-                "jpeg",
-                "webp",
-                "gif"
-              ]
-            },
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
-                "extra"
-              ],
-              "extraKeys": [
-                "supportedImageFormats"
-              ]
-            },
-            "sourceRecord": "compute/providers/moonshot.json#moonshot-v1-8k-vision-preview",
-            "automaticRouting": false
-          }
-        },
-        {
-          "apiModelId": "moonshot-v1-32k-vision-preview",
-          "modelRef": null,
-          "binding": {
-            "kind": "access-local",
-            "reason": "视觉变体不能继承文本8K family；无已证精确绑定时保留接入局部窗口和模态。"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "vision"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#moonshot-v1-32k-vision-preview",
-              "verification": "inherited-not-reverified"
-            },
-            "contextWindow": {
-              "value": 32768,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#moonshot-v1-32k-vision-preview",
-              "verification": "inherited-not-reverified"
-            },
-            "maxOutputTokens": {
-              "value": 4096,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#moonshot-v1-32k-vision-preview",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "vision",
-                "image_understanding",
-                "long_context"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#moonshot-v1-32k-vision-preview",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTemperature": {
-              "value": 0,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#moonshot-v1-32k-vision-preview",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#moonshot-v1-32k-vision-preview",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 5,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 20,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Moonshot V1 32K Vision Preview",
-              "description": "月之暗面 Moonshot V1 视觉模型，理解图片内容并输出文本，32K 上下文"
-            },
-            "recordedExtra": {
-              "supportedImageFormats": [
-                "png",
-                "jpeg",
-                "webp",
-                "gif"
-              ]
-            },
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
-                "extra"
-              ],
-              "extraKeys": [
-                "supportedImageFormats"
-              ]
-            },
-            "sourceRecord": "compute/providers/moonshot.json#moonshot-v1-32k-vision-preview",
-            "automaticRouting": false
-          }
-        },
-        {
-          "apiModelId": "moonshot-v1-128k-vision-preview",
-          "modelRef": null,
-          "binding": {
-            "kind": "access-local",
-            "reason": "视觉变体不能继承文本8K family；无已证精确绑定时保留接入局部窗口和模态。"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "vision"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#moonshot-v1-128k-vision-preview",
-              "verification": "inherited-not-reverified"
-            },
-            "contextWindow": {
-              "value": 131072,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#moonshot-v1-128k-vision-preview",
-              "verification": "inherited-not-reverified"
-            },
-            "maxOutputTokens": {
-              "value": 4096,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#moonshot-v1-128k-vision-preview",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "vision",
-                "image_understanding",
-                "long_context"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#moonshot-v1-128k-vision-preview",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTemperature": {
-              "value": 0,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#moonshot-v1-128k-vision-preview",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#moonshot-v1-128k-vision-preview",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 10,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 30,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Moonshot V1 128K Vision Preview",
-              "description": "月之暗面 Moonshot V1 视觉模型，理解图片内容并输出文本，128K 上下文"
-            },
-            "recordedExtra": {
-              "supportedImageFormats": [
-                "png",
-                "jpeg",
-                "webp",
-                "gif"
-              ]
-            },
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
-                "extra"
-              ],
-              "extraKeys": [
-                "supportedImageFormats"
-              ]
-            },
-            "sourceRecord": "compute/providers/moonshot.json#moonshot-v1-128k-vision-preview",
-            "automaticRouting": false
           }
         }
       ],
@@ -30510,9 +30145,9 @@
             },
             "contextWindow": {
               "value": 131072,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/ollama.json#llama3.1:70b",
-              "verification": "inherited-not-reverified"
+              "reason": "Ollama 模型权重的最大上下文，部署可用上限另由 num_ctx 与显存决定",
+              "evidence": "https://ollama.com/library/llama3.1:70b/blobs/de20d2cf2dc4",
+              "verification": "officially-verified-access-contract"
             },
             "maxOutputTokens": {
               "value": 8192,
@@ -30552,7 +30187,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Llama 3.1 70B",
-              "description": "本地运行的 Llama 3.1 70B"
+              "description": "Llama 3.1 70B，本地部署窗口取决于服务器的 num_ctx 和可用显存。"
             },
             "recordedExtra": {},
             "projection": {
@@ -30630,7 +30265,26 @@
             "kind": "exact",
             "reason": "official-exact-model-identity"
           },
-          "overrides": {},
+          "overrides": {
+            "contextWindow": {
+              "value": 500000,
+              "reason": "Codex 模型目录默认窗口，按订阅接入独立配置",
+              "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+              "verification": "officially-verified-access-contract"
+            },
+            "maxInputTokens": {
+              "value": null,
+              "reason": "Codex 未给出独立输入上限",
+              "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+              "verification": "unknown-access-contract"
+            },
+            "maxOutputTokens": {
+              "value": 128000,
+              "reason": "订阅单次输出上限未单列，保留原有规划预算",
+              "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+              "verification": "local-policy-not-vendor-limit-proof"
+            }
+          },
           "request": {
             "reasoning": {
               "supportedEfforts": [
@@ -30640,7 +30294,7 @@
                 "xhigh",
                 "max"
               ],
-              "defaultEffort": "medium"
+              "defaultEffort": "low"
             }
           },
           "billing": [],
@@ -30650,7 +30304,7 @@
           "metadata": {
             "attributes": {
               "displayName": "GPT-6.1 Terra",
-              "description": "GPT-6.1 Terra，ChatGPT/Codex 订阅模型；实际可用性与额度以账户为准，未执行订阅账号调用验收",
+              "description": "GPT-6.1 Terra，Codex 默认窗口 500000，订阅额度与实际可用性取决于账号",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -30694,6 +30348,24 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/openai-codex.json#gpt-6.1-sol",
               "verification": "inherited-not-reverified"
+            },
+            "contextWindow": {
+              "value": 500000,
+              "reason": "Codex 模型目录默认窗口，按订阅接入独立配置",
+              "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+              "verification": "officially-verified-access-contract"
+            },
+            "maxInputTokens": {
+              "value": null,
+              "reason": "Codex 未给出独立输入上限",
+              "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+              "verification": "unknown-access-contract"
+            },
+            "maxOutputTokens": {
+              "value": 128000,
+              "reason": "订阅单次输出上限未单列，保留原有规划预算",
+              "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
           "request": {
@@ -30705,7 +30377,7 @@
                 "xhigh",
                 "max"
               ],
-              "defaultEffort": "medium"
+              "defaultEffort": "low"
             }
           },
           "billing": [],
@@ -30715,7 +30387,7 @@
           "metadata": {
             "attributes": {
               "displayName": "GPT-6.1 Sol",
-              "description": "GPT-6.1 Sol，面向复杂编程、电脑使用和专业工作，1.05M 上下文；工具调用使用 Responses API",
+              "description": "GPT-6.1 Sol，Codex 默认窗口 500000，订阅额度与实际可用性取决于账号",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -30759,6 +30431,24 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/openai-codex.json#gpt-6-sol",
               "verification": "inherited-not-reverified"
+            },
+            "contextWindow": {
+              "value": 272000,
+              "reason": "Codex 模型目录默认窗口，按订阅接入独立配置",
+              "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+              "verification": "officially-verified-access-contract"
+            },
+            "maxInputTokens": {
+              "value": null,
+              "reason": "Codex 未给出独立输入上限",
+              "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+              "verification": "unknown-access-contract"
+            },
+            "maxOutputTokens": {
+              "value": 128000,
+              "reason": "订阅单次输出上限未单列，保留原有规划预算",
+              "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
           "request": {
@@ -30780,7 +30470,7 @@
           "metadata": {
             "attributes": {
               "displayName": "GPT-6 Sol",
-              "description": "ChatGPT 订阅额度计费，兼顾复杂编程、智能体工作流与成本的 GPT-6 模型；1.05M 上下文",
+              "description": "GPT-6 Sol，Codex 默认窗口 272000，订阅额度与实际可用性取决于账号",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -30824,6 +30514,24 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/openai-codex.json#gpt-6-luna",
               "verification": "inherited-not-reverified"
+            },
+            "contextWindow": {
+              "value": 272000,
+              "reason": "Codex 模型目录默认窗口，按订阅接入独立配置",
+              "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+              "verification": "officially-verified-access-contract"
+            },
+            "maxInputTokens": {
+              "value": null,
+              "reason": "Codex 未给出独立输入上限",
+              "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+              "verification": "unknown-access-contract"
+            },
+            "maxOutputTokens": {
+              "value": 128000,
+              "reason": "订阅单次输出上限未单列，保留原有规划预算",
+              "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
           "request": {
@@ -30845,7 +30553,7 @@
           "metadata": {
             "attributes": {
               "displayName": "GPT-6 Luna",
-              "description": "ChatGPT 订阅额度计费，面向明确任务和高吞吐场景的 GPT-6 轻量模型；1.05M 上下文",
+              "description": "GPT-6 Luna，Codex 默认窗口 272000，订阅额度与实际可用性取决于账号",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -30875,7 +30583,26 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {},
+          "overrides": {
+            "contextWindow": {
+              "value": 272000,
+              "reason": "Codex 模型目录默认窗口，按订阅接入独立配置",
+              "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+              "verification": "officially-verified-access-contract"
+            },
+            "maxInputTokens": {
+              "value": null,
+              "reason": "Codex 未给出独立输入上限",
+              "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+              "verification": "unknown-access-contract"
+            },
+            "maxOutputTokens": {
+              "value": 128000,
+              "reason": "订阅单次输出上限未单列，保留原有规划预算",
+              "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+              "verification": "local-policy-not-vendor-limit-proof"
+            }
+          },
           "request": {
             "reasoning": {
               "supportedEfforts": [
@@ -30885,7 +30612,7 @@
                 "xhigh",
                 "max"
               ],
-              "defaultEffort": "medium"
+              "defaultEffort": "low"
             }
           },
           "billing": [],
@@ -30895,7 +30622,7 @@
           "metadata": {
             "attributes": {
               "displayName": "GPT-6 Astra",
-              "description": "ChatGPT 订阅额度计费，面向复杂推理、编程和长程智能体任务，1.05M 上下文",
+              "description": "GPT-6 Astra，Codex 默认窗口 272000，订阅额度与实际可用性取决于账号",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -30985,9 +30712,21 @@
           "overrides": {
             "contextWindow": {
               "value": 272000,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openai-codex.json#gpt-5.6-luna",
-              "verification": "inherited-not-reverified"
+              "reason": "Codex 模型目录默认窗口，按订阅接入独立配置",
+              "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+              "verification": "officially-verified-access-contract"
+            },
+            "maxInputTokens": {
+              "value": null,
+              "reason": "Codex 未给出独立输入上限",
+              "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+              "verification": "unknown-access-contract"
+            },
+            "maxOutputTokens": {
+              "value": 128000,
+              "reason": "订阅单次输出上限未单列，保留原有规划预算",
+              "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
           "request": {
@@ -31009,7 +30748,7 @@
           "metadata": {
             "attributes": {
               "displayName": "GPT-5.6 Luna",
-              "description": "ChatGPT 订阅额度计费，GPT-5.6 家族中最快最省成本的档位，272K 上下文",
+              "description": "GPT-5.6 Luna，Codex 默认窗口 272000，订阅额度与实际可用性取决于账号",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -31549,7 +31288,7 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -31557,35 +31296,35 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.imageInputPrice",
               "amount": 8,
               "currency": "USD",
               "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.textCachedInputPrice",
               "amount": 1.25,
               "currency": "USD",
               "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.imageCachedInputPrice",
               "amount": 2,
               "currency": "USD",
               "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "Text input $5/M tokens, image input $8/M tokens, image output $30/M tokens; quality supports low, medium, high, xhigh, max, auto.",
+              "amount": "OpenAI Standard 每百万 token 文本输入 5、图像输入 8、图像输出 30 美元。文本和图像缓存价仅适用于通过 Responses API 生成的图像，Image API 不享受该折扣。",
               "currency": "USD",
               "unit": "annotation",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -31655,7 +31394,7 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -31663,35 +31402,35 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.imageInputPrice",
               "amount": 8,
               "currency": "USD",
               "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.textCachedInputPrice",
               "amount": 1.25,
               "currency": "USD",
               "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.imageCachedInputPrice",
               "amount": 2,
               "currency": "USD",
               "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "Text input $5/M tokens, image input $8/M tokens, image output $30/M tokens; quality supports low, medium, high, xhigh, max, auto.",
+              "amount": "OpenAI Standard 每百万 token 文本输入 5、图像输入 8、图像输出 30 美元。文本和图像缓存价仅适用于通过 Responses API 生成的图像，Image API 不享受该折扣。",
               "currency": "USD",
               "unit": "annotation",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -32821,7 +32560,7 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -32829,35 +32568,35 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.imageInputPrice",
               "amount": 8,
               "currency": "USD",
               "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.textCachedInputPrice",
               "amount": 1.25,
               "currency": "USD",
               "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.imageCachedInputPrice",
               "amount": 2,
               "currency": "USD",
               "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "Text input is $5/M tokens, image input is $8/M tokens, image output is $30/M tokens.",
+              "amount": "OpenAI Standard 每百万 token 文本输入 5、图像输入 8、图像输出 30 美元。文本和图像缓存价仅适用于通过 Responses API 生成的图像，Image API 不享受该折扣。",
               "currency": "USD",
               "unit": "annotation",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -33258,14 +32997,14 @@
               "amount": 0.034,
               "currency": "USD",
               "unit": "minute",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
               "amount": "OpenAI lists this model at $0.034 per minute.",
               "currency": "USD",
               "unit": "annotation",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -39066,35 +38805,8 @@
           "request": {},
           "billing": [
             {
-              "sourceKey": "inputPrice",
-              "amount": 3,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 15,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.requestPricingPer1k",
-              "amount": {
-                "low": 6,
-                "medium": 10,
-                "high": 14
-              },
-              "currency": "USD",
-              "unit": "thousand-requests",
-              "verification": "inherited-not-reverified"
-            },
-            {
               "sourceKey": "extra.pricingNotes",
-              "amount": "Total Sonar API cost includes token costs plus a request fee based on search context size.",
+              "amount": "Sonar 转发后的单价、工具费用和各档请求费尚未逐项公布。按实际账单结算，未预填固定费用。",
               "currency": "USD",
               "unit": "annotation",
               "verification": "inherited-not-reverified"
@@ -39106,7 +38818,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Sonar Pro",
-              "description": "Perplexity 旗舰搜索增强模型，内置实时联网搜索和引用"
+              "description": "Sonar Pro 兼容入口，原厂同步和流式请求按型号逐步转交 Agent API，异步请求已停止。"
             },
             "recordedExtra": {},
             "projection": {
@@ -39118,12 +38830,9 @@
                 "contextWindow",
                 "maxOutputTokens",
                 "capabilities",
-                "inputPrice",
-                "outputPrice",
                 "extra"
               ],
               "extraKeys": [
-                "requestPricingPer1k",
                 "pricingNotes"
               ]
             },
@@ -39141,35 +38850,8 @@
           "request": {},
           "billing": [
             {
-              "sourceKey": "inputPrice",
-              "amount": 2,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 8,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.requestPricingPer1k",
-              "amount": {
-                "low": 6,
-                "medium": 10,
-                "high": 14
-              },
-              "currency": "USD",
-              "unit": "thousand-requests",
-              "verification": "inherited-not-reverified"
-            },
-            {
               "sourceKey": "extra.pricingNotes",
-              "amount": "Total Sonar API cost includes token costs plus a request fee based on search context size.",
+              "amount": "Sonar 转发后的单价、工具费用和各档请求费尚未逐项公布。按实际账单结算，未预填固定费用。",
               "currency": "USD",
               "unit": "annotation",
               "verification": "inherited-not-reverified"
@@ -39181,7 +38863,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Sonar Reasoning Pro",
-              "description": "Perplexity 深度推理模型，内置联网搜索和深度思考"
+              "description": "Sonar Reasoning Pro 兼容入口，原厂同步和流式请求按型号逐步转交 Agent API，异步请求已停止。"
             },
             "recordedExtra": {},
             "projection": {
@@ -39193,12 +38875,9 @@
                 "contextWindow",
                 "maxOutputTokens",
                 "capabilities",
-                "inputPrice",
-                "outputPrice",
                 "extra"
               ],
               "extraKeys": [
-                "requestPricingPer1k",
                 "pricingNotes"
               ]
             },
@@ -39216,35 +38895,8 @@
           "request": {},
           "billing": [
             {
-              "sourceKey": "inputPrice",
-              "amount": 1,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 1,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.requestPricingPer1k",
-              "amount": {
-                "low": 5,
-                "medium": 8,
-                "high": 12
-              },
-              "currency": "USD",
-              "unit": "thousand-requests",
-              "verification": "inherited-not-reverified"
-            },
-            {
               "sourceKey": "extra.pricingNotes",
-              "amount": "Total Sonar API cost includes token costs plus a request fee based on search context size.",
+              "amount": "Sonar 转发后的单价、工具费用和各档请求费尚未逐项公布。按实际账单结算，未预填固定费用。",
               "currency": "USD",
               "unit": "annotation",
               "verification": "inherited-not-reverified"
@@ -39256,7 +38908,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Sonar",
-              "description": "Perplexity 轻量搜索模型，低成本联网搜索"
+              "description": "Sonar 兼容入口，原厂同步和流式请求按型号逐步转交 Agent API，异步请求已停止。"
             },
             "recordedExtra": {},
             "projection": {
@@ -39268,12 +38920,9 @@
                 "contextWindow",
                 "maxOutputTokens",
                 "capabilities",
-                "inputPrice",
-                "outputPrice",
                 "extra"
               ],
               "extraKeys": [
-                "requestPricingPer1k",
                 "pricingNotes"
               ]
             },
@@ -39302,50 +38951,75 @@
         "services": [
           "chat",
           "embedding"
+        ],
+        "tombstones": [
+          "Qwen/Qwen3-Coder-480B-A35B-Instruct",
+          "Qwen/Qwen3-235B-A22B-Instruct-2507"
         ]
       },
       "models": [
         {
-          "apiModelId": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
-          "modelRef": "qwen:qwen3-coder-480b",
+          "apiModelId": "Qwen/Qwen3.8-27B",
+          "modelRef": null,
           "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
+            "kind": "access-local",
+            "reason": "独立托管合同，未绑定原厂规格。"
           },
           "overrides": {
-            "defaultTopP": {
-              "value": 0.7,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/siliconflow.json#Qwen/Qwen3-Coder-480B-A35B-Instruct",
-              "verification": "inherited-not-reverified"
+            "serviceType": {
+              "value": [
+                "chat"
+              ],
+              "reason": "硅基流动国内模型目录列明的独立托管参数",
+              "evidence": "https://www.siliconflow.cn/models",
+              "verification": "officially-verified-access-contract"
+            },
+            "contextWindow": {
+              "value": 262144,
+              "reason": "硅基流动国内模型目录列明的独立托管参数",
+              "evidence": "https://www.siliconflow.cn/models",
+              "verification": "officially-verified-access-contract"
+            },
+            "capabilities": {
+              "value": [
+                "chat",
+                "vision",
+                "video_understanding",
+                "tool_use",
+                "reasoning",
+                "long_context"
+              ],
+              "reason": "硅基流动国内模型目录列明的独立托管参数",
+              "evidence": "https://www.siliconflow.cn/models",
+              "verification": "officially-verified-access-contract"
             }
           },
           "request": {},
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 8,
+              "amount": 3,
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 16,
+              "amount": 12,
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
-            "status": "unknown"
+            "status": "active"
           },
           "metadata": {
             "attributes": {
-              "displayName": "Qwen3 Coder 480B (硅基)",
-              "description": "Qwen3-Coder-480B-A35B-Instruct，480B MoE（35B 激活），原生 256K 上下文，可通过外推扩展至 1M，面向 Agentic Coding"
+              "displayName": "Qwen3.8 27B（硅基流动）",
+              "description": "硅基流动国内托管，支持文本、图片与视频输入，默认开启思考。"
             },
             "recordedExtra": {},
             "projection": {
@@ -39355,80 +39029,14 @@
                 "serviceType",
                 "description",
                 "contextWindow",
-                "maxOutputTokens",
                 "capabilities",
                 "inputPrice",
-                "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
-                "extra"
+                "outputPrice"
               ],
               "extraKeys": []
             },
-            "sourceRecord": "compute/providers/siliconflow.json#Qwen/Qwen3-Coder-480B-A35B-Instruct"
-          }
-        },
-        {
-          "apiModelId": "Qwen/Qwen3-235B-A22B-Instruct-2507",
-          "modelRef": "qwen:qwen3-235b",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.7,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/siliconflow.json#Qwen/Qwen3-235B-A22B-Instruct-2507",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 2.5,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 10,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Qwen3 235B (硅基)",
-              "description": "Qwen3-235B-A22B-Instruct-2507，235B MoE（22B 激活）通用指令模型，262K 上下文"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
-                "extra"
-              ],
-              "extraKeys": []
-            },
-            "sourceRecord": "compute/providers/siliconflow.json#Qwen/Qwen3-235B-A22B-Instruct-2507"
+            "sourceRecord": "compute/providers/siliconflow.json#Qwen/Qwen3.8-27B",
+            "automaticRouting": false
           }
         },
         {
@@ -39477,7 +39085,7 @@
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -39485,7 +39093,7 @@
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -39533,7 +39141,7 @@
       "connection": {
         "id": "provider-stability-001",
         "provider": "stability",
-        "label": "Stability SDXL",
+        "label": "Stability AI 图像服务（已退役）",
         "baseUrl": "https://api.stability.ai/v2beta",
         "apiFormat": "stability-rest-api",
         "apiKeyRef": "stability",
@@ -39541,83 +39149,14 @@
         "enabled": false,
         "status": "unconfigured",
         "priceCurrency": "USD",
-        "services": [
-          "image_gen"
+        "services": [],
+        "tombstones": [
+          "stable-diffusion-3.5-large",
+          "sd3.5-large",
+          "sd3-large"
         ]
       },
-      "models": [
-        {
-          "apiModelId": "stable-diffusion-3.5-large",
-          "modelRef": "stability:stable-diffusion-3.5-large",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Stable Diffusion 3.5 Large",
-              "description": "Stability AI 旗舰文生图模型"
-            },
-            "recordedExtra": {
-              "supportedImageSizes": [
-                "1024x1024",
-                "1152x896",
-                "896x1152",
-                "1216x832",
-                "832x1216"
-              ],
-              "supportedStyles": [
-                "photographic",
-                "digital-art",
-                "anime",
-                "comic-book"
-              ]
-            },
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "capabilities",
-                "extra"
-              ],
-              "extraKeys": [
-                "supportedImageSizes",
-                "supportedStyles"
-              ]
-            },
-            "sourceRecord": "compute/providers/stability.json#stable-diffusion-3.5-large",
-            "adapterReadiness": {
-              "checkedAt": "2026-10-03",
-              "evidence": [
-                {
-                  "path": "packages/agent-service/src/media/adapters/registry.ts",
-                  "sha256": "1140465675400f18de1eda59f12406c4c798db71da13c5db204a3f2970165829",
-                  "assertion": "getImageAdapter/getVideoAdapter仅返回对应provider slug的映射，无通用fallback；SUPPORTED列表由该映射的Object.keys生成。"
-                },
-                {
-                  "path": "packages/agent-service/src/builtin-tools/generate-image.ts",
-                  "assertion": "execute实际findProvider后以found.provider.provider取getAdapter；undefined立即return失败，不进入buildSubmit/proxy。"
-                }
-              ],
-              "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
-            }
-          },
-          "protocol": {
-            "state": "unsupported",
-            "reason": "no-registered-image_gen-provider-adapter",
-            "apiFormat": "stability-rest-api",
-            "adapterId": "required-adapter:image_gen:stability"
-          }
-        }
-      ],
+      "models": [],
       "metadata": {
         "sourceFile": "compute/providers/stability.json"
       }
@@ -40031,6 +39570,12 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/volcengine.json#doubao-seed-2.1-pro",
               "verification": "inherited-not-reverified"
+            },
+            "maxInputTokens": {
+              "value": 262144,
+              "reason": "方舟按量 260628 日期版本的单独输入上限为 256K，按每 K 1024 token 换算。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/model-list.md",
+              "verification": "officially-verified-access-contract"
             }
           },
           "request": {
@@ -40043,7 +39588,7 @@
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -40051,21 +39596,21 @@
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.cacheHitPrice",
               "amount": 1.2,
               "currency": "CNY",
               "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.cacheStoragePricePerMillionTokenHour",
               "amount": 0.017,
               "currency": "CNY",
               "unit": "million-token-hour",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -40124,12 +39669,6 @@
               "evidence": "compute/providers/volcengine.json#doubao-seed-2.1-turbo",
               "verification": "inherited-not-reverified"
             },
-            "maxOutputTokens": {
-              "value": 262144,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/volcengine.json#doubao-seed-2.1-turbo",
-              "verification": "inherited-not-reverified"
-            },
             "capabilities": {
               "value": [
                 "chat",
@@ -40157,6 +39696,12 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/volcengine.json#doubao-seed-2.1-turbo",
               "verification": "inherited-not-reverified"
+            },
+            "maxInputTokens": {
+              "value": 262144,
+              "reason": "方舟按量 260628 日期版本的单独输入上限为 256K，按每 K 1024 token 换算。",
+              "evidence": "https://docs.volcengine.com/docs/zh/ark/model-list.md",
+              "verification": "officially-verified-access-contract"
             }
           },
           "request": {
@@ -40169,7 +39714,7 @@
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -40177,21 +39722,21 @@
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.cacheHitPrice",
               "amount": 0.6,
               "currency": "CNY",
               "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.cacheStoragePricePerMillionTokenHour",
               "amount": 0.017,
               "currency": "CNY",
               "unit": "million-token-hour",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -42296,7 +41841,11 @@
         ],
         "tombstones": [
           "mimo-v2.5-pro",
-          "mimo-v2.5"
+          "mimo-v2.5",
+          "mimo-v2-pro",
+          "mimo-v2-flash",
+          "mimo-v2-omni",
+          "mimo-v2-tts"
         ]
       },
       "models": [
@@ -42674,7 +42223,9 @@
                 "serviceType",
                 "description",
                 "capabilities",
-                "extra"
+                "extra",
+                "contextWindow",
+                "maxOutputTokens"
               ],
               "extraKeys": [
                 "voices",
@@ -42766,7 +42317,9 @@
                 "serviceType",
                 "description",
                 "capabilities",
-                "extra"
+                "extra",
+                "contextWindow",
+                "maxOutputTokens"
               ],
               "extraKeys": [
                 "audioFormats",
@@ -42854,7 +42407,9 @@
                 "serviceType",
                 "description",
                 "capabilities",
-                "extra"
+                "extra",
+                "contextWindow",
+                "maxOutputTokens"
               ],
               "extraKeys": [
                 "audioFormats",
@@ -43034,8 +42589,7 @@
         "status": "unconfigured",
         "priceCurrency": "CNY",
         "services": [
-          "chat",
-          "reasoning"
+          "chat"
         ],
         "tombstones": [
           "spark-x"
@@ -43073,7 +42627,7 @@
           "metadata": {
             "attributes": {
               "displayName": "讯飞星火 4.0 Ultra",
-              "description": "讯飞星火最强通用模型，支持推理、代码和工具调用"
+              "description": "讯飞星火 4.0 Ultra，X1.5 快思考模式，支持函数调用"
             },
             "recordedExtra": {},
             "projection": {
@@ -44799,8 +44353,8 @@
           },
           "metadata": {
             "attributes": {
-              "displayName": "Auto (自动路由)",
-              "description": "千帆 Coding Plan 自动路由模型，后端自动选择最优模型",
+              "displayName": "千帆 Coding Plan（控制台选型）",
+              "description": "使用千帆控制台订阅管理中选择的模型，切换后约一分钟生效",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -44847,7 +44401,7 @@
           "metadata": {
             "attributes": {
               "displayName": "DeepSeek V3.2",
-              "description": "DeepSeek V3.2（千帆 Coding Plan 渠道），倍率 ×1",
+              "description": "DeepSeek V3.2，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -44901,7 +44455,7 @@
           "metadata": {
             "attributes": {
               "displayName": "DeepSeek V4 Flash",
-              "description": "DeepSeek V4 Flash（千帆 Coding Plan 渠道），倍率 ×1",
+              "description": "DeepSeek V4 Flash，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -44946,7 +44500,7 @@
           "metadata": {
             "attributes": {
               "displayName": "文心 ERNIE 4.5 Turbo",
-              "description": "百度 ERNIE 4.5 Turbo（千帆 Coding Plan 渠道）；套餐当前不支持图像理解",
+              "description": "文心 ERNIE 4.5 Turbo，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -44993,7 +44547,7 @@
           "metadata": {
             "attributes": {
               "displayName": "GLM-5",
-              "description": "智谱 GLM-5（千帆 Coding Plan 渠道）",
+              "description": "GLM-5，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -45087,7 +44641,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Kimi K2.5",
-              "description": "Kimi K2.5（千帆 Coding Plan 渠道）",
+              "description": "Kimi K2.5，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -45134,7 +44688,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Kimi K2.6",
-              "description": "Kimi K2.6（千帆 Coding Plan 渠道），倍率 ×5",
+              "description": "Kimi K2.6，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -45188,7 +44742,7 @@
           "metadata": {
             "attributes": {
               "displayName": "MiniMax M2.5",
-              "description": "MiniMax M2.5（千帆 Coding Plan 渠道）",
+              "description": "MiniMax M2.5，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -45243,7 +44797,7 @@
           "metadata": {
             "attributes": {
               "displayName": "MiniMax M2.7",
-              "description": "MiniMax M2.7（千帆 Coding Plan 渠道），倍率 ×2",
+              "description": "MiniMax M2.7，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -46327,7 +45881,14 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {},
+          "overrides": {
+            "maxOutputTokens": {
+              "value": 32768,
+              "reason": "保留百炼套餐既有输出预算，套餐独立上限待核",
+              "evidence": "compute/coding-plans/dashscope-token-plan.json#glm-5.2",
+              "verification": "local-policy-not-vendor-limit-proof"
+            }
+          },
           "request": {
             "reasoning": {
               "supportedEfforts": [
@@ -47762,7 +47323,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Speech 2.8 HD (Token Plan)",
-              "description": "MiniMax 最新高清语音合成，Token Plan Plus 及以上可用。Plus 4000字符/天，Max 11000字符/天",
+              "description": "speech-2.8-hd，存量订阅的可用性和额度以账号权益为准。",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -47808,7 +47369,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Speech 2.8 Turbo (Token Plan)",
-              "description": "MiniMax 快速语音合成，Token Plan Plus 及以上可用",
+              "description": "speech-2.8-turbo，存量订阅的可用性和额度以账号权益为准。",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -47852,7 +47413,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Image 01 (Token Plan)",
-              "description": "MiniMax 文生图/图生图，Token Plan Plus 及以上可用。Plus 50张/天，Max 120张/天",
+              "description": "image-01，存量订阅的可用性和额度以账号权益为准。",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -47897,7 +47458,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Image 01 Live (Token Plan)",
-              "description": "MiniMax 画风控制文生图，Token Plan Plus 及以上可用",
+              "description": "image-01-live，存量订阅的可用性和额度以账号权益为准。",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -47943,7 +47504,7 @@
           "metadata": {
             "attributes": {
               "displayName": "海螺视频 2.3 (Token Plan)",
-              "description": "海螺视频 2.3，文/图生视频，Token Plan Max 及以上可用。Max 2个/天",
+              "description": "MiniMax-Hailuo-2.3，存量订阅的可用性和额度以账号权益为准。",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -47988,7 +47549,7 @@
           "metadata": {
             "attributes": {
               "displayName": "海螺视频 2.3 快速版 (Token Plan)",
-              "description": "海螺视频快速版，Token Plan Max 及以上可用。Max 2个/天",
+              "description": "MiniMax-Hailuo-2.3-Fast，存量订阅的可用性和额度以账号权益为准。",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -48311,16 +47872,16 @@
               "verification": "inherited-not-reverified"
             },
             "contextWindow": {
-              "value": 262144,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/moonshot-coding.json#kimi-for-coding",
-              "verification": "inherited-not-reverified"
+              "value": 1048576,
+              "reason": "Kimi Code 公布的最高窗口，实际取决于套餐",
+              "evidence": "https://www.kimi.com/code/docs/en/kimi-code/models",
+              "verification": "officially-verified-access-contract"
             },
             "maxOutputTokens": {
-              "value": 32768,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/moonshot-coding.json#kimi-for-coding",
-              "verification": "inherited-not-reverified"
+              "value": null,
+              "reason": "套餐没有公布独立的最大输出值",
+              "verification": "unknown-access-contract",
+              "evidence": "https://www.kimi.com/code/docs/en/kimi-code/models"
             },
             "capabilities": {
               "value": [
@@ -48330,22 +47891,33 @@
                 "tool_use",
                 "agent",
                 "long_context",
-                "vision"
+                "vision",
+                "video_understanding"
               ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/moonshot-coding.json#kimi-for-coding",
+              "reason": "Kimi Code 已确认图像和视频，保留其他旧标签",
+              "evidence": "https://www.kimi.com/code/docs/en/kimi-code/models",
               "verification": "inherited-not-reverified"
             }
           },
-          "request": {},
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "none",
+                "low",
+                "high",
+                "max"
+              ],
+              "defaultEffort": "max"
+            }
+          },
           "billing": [],
           "lifecycle": {
             "status": "unknown"
           },
           "metadata": {
             "attributes": {
-              "displayName": "Kimi For Coding (Auto)",
-              "description": "Kimi Code 稳定路由 ID，自动映射到 Kimi Code 当前模型，262K 上下文",
+              "displayName": "Kimi Code K2.8 Preview",
+              "description": "Kimi Code 套餐当前的 K2.8 Preview，最多 1048576 上下文，支持图像、视频与推理强度选择。",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -48356,11 +47928,13 @@
                 "serviceType",
                 "description",
                 "contextWindow",
-                "maxOutputTokens",
                 "capabilities",
-                "source"
+                "source",
+                "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "reasoning"
+              ]
             },
             "sourceRecord": "compute/coding-plans/moonshot-coding.json#kimi-for-coding",
             "automaticRouting": false
@@ -49971,7 +49545,7 @@
           "metadata": {
             "attributes": {
               "displayName": "GLM-5.2 (Coding)",
-              "description": "智谱 GLM-5.2 Coding Plan 版本，官方最新可用模型，1M 上下文，128K 最大输出",
+              "description": "GLM-5.2 (Coding)，国际 Coding Plan 历史配置，当前可用性以账号为准",
               "source": "preset"
             },
             "recordedExtra": {
@@ -50047,7 +49621,7 @@
           "metadata": {
             "attributes": {
               "displayName": "GLM-5-Turbo (Coding)",
-              "description": "智谱 GLM-5-Turbo Coding Plan 版本，官方可用高阶模型，200K 上下文，128K 最大输出",
+              "description": "GLM-5-Turbo (Coding)，国际 Coding Plan 历史配置，当前可用性以账号为准",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -50114,7 +49688,7 @@
           "metadata": {
             "attributes": {
               "displayName": "GLM-4.7 (Coding)",
-              "description": "智谱 GLM-4.7 Coding Plan 版本，官方可用模型，200K 上下文，128K 最大输出",
+              "description": "GLM-4.7 (Coding)，国际 Coding Plan 历史配置，当前可用性以账号为准",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -50266,7 +49840,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Jev 1.16",
-              "description": "TypeSafe LTSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。"
+              "description": "TypeSafe 结构化决策，客户端用于 Choice、Score 与 Noul。默认每请求 64k、每问题 32k。"
             },
             "recordedExtra": {},
             "projection": {
@@ -50331,7 +49905,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Jev 1.14",
-              "description": "TypeSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。"
+              "description": "TypeSafe 结构化决策，客户端用于 Choice、Score 与 Noul。默认每请求 64k、每问题 32k。"
             },
             "recordedExtra": {},
             "projection": {
@@ -50396,7 +49970,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Jev 1.13",
-              "description": "TypeSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。"
+              "description": "TypeSafe 结构化决策，客户端用于 Choice、Score 与 Noul。默认每请求 64k、每问题 32k。"
             },
             "recordedExtra": {},
             "projection": {
@@ -50441,10 +50015,10 @@
         "description": "Anthropic Claude 系列模型规格。参数来源：config-center compute/providers/anthropic.json。"
       },
       "baichuan.json": {
-        "description": "百川智能 Baichuan 系列模型规格。参数来源：config-center compute/providers/baichuan.json。M3/M2 系列为医疗增强大模型，235B 参数，支持多模态。"
+        "description": "百川 M2 与 M3 系列规格。32k 按十进制换算，仅登记上下文总量。"
       },
       "baidu.json": {
-        "description": "百度文心 ERNIE 系列模型规格。参数来源：config-center compute/providers/baidu.json。ernie-x1.1 为纯推理模型，defaultTemperature 为 null；ernie-5.0-thinking-latest 同时支持 chat 和 reasoning。"
+        "description": "百度文心 ERNIE 精确规格。已退役的按量 API 型号保留历史记录，各套餐独立核对。"
       },
       "cohere.json": {
         "description": "Cohere 系列模型规格。参数来源：config-center compute/providers/cohere.json。包含对话、Embedding 和 Rerank 三类服务。"

@@ -3,11 +3,15 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`kimi-for-coding`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 
 ## 适用接入面
 
 - [compute/coding-plans/moonshot-coding.json](../access/coding-plans--moonshot-coding.md)
+
+## 2026-12-26 批次 151 复核
+
+**套餐**　Kimi Code 当前将此滚动 ID 映射到 K2.8 Preview。最大窗口 1048576，支持图像和视频。推理支持 low、high、max，默认 max，none 请求可关闭思考。套餐未列独立输出上限，撤去 32768，保留动态绑定。 [kimi-code-current-v151](../SOURCES.md#kimi-code-current-v151)
 
 ## 字段级来源记录
 
@@ -22,12 +26,12 @@
 <!-- source-details: {"config":"compute/coding-plans/moonshot-coding.json","id":"kimi-for-coding"} -->
 ```json
 {
-  "contextWindow": 262144,
-  "maxOutputTokens": 32768,
   "serviceType": [
     "chat",
     "reasoning"
   ],
+  "description": "Kimi Code 套餐当前的 K2.8 Preview，最多 1048576 上下文，支持图像、视频与推理强度选择。",
+  "contextWindow": 1048576,
   "capabilities": [
     "chat",
     "reasoning",
@@ -35,8 +39,21 @@
     "tool_use",
     "agent",
     "long_context",
-    "vision"
-  ]
+    "vision",
+    "video_understanding"
+  ],
+  "source": "preset",
+  "extra": {
+    "reasoning": {
+      "supportedEfforts": [
+        "none",
+        "low",
+        "high",
+        "max"
+      ],
+      "defaultEffort": "max"
+    }
+  }
 }
 ```
 <!-- source-details:end -->
@@ -45,7 +62,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kimi-for-coding` | 262144 / 32768 | 套餐：未声明 / 未声明 | 待核实 | [kimi-k3](../SOURCES.md#kimi-k3) | pending | `9a0967df274982fd1139ea173469fddcaee3f5300f6ed5b5e3c23d76b937ba22` |
+| `kimi-for-coding` | 1048576 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[kimi-code-current-v151](../SOURCES.md#kimi-code-current-v151)、`contextWindow`→[kimi-code-current-v151](../SOURCES.md#kimi-code-current-v151)、`extra.reasoning`→[kimi-code-current-v151](../SOURCES.md#kimi-code-current-v151) | [kimi-k3](../SOURCES.md#kimi-k3)、[kimi-code-current-v151](../SOURCES.md#kimi-code-current-v151) | partial | `a3531fb137528cde9ff62efa04159c02546e95b39c51b8a54a0728fec79dba78` |
 
 ## 下次更新核查
 
@@ -60,7 +77,7 @@
 {
   "formatVersion": 1,
   "supplier": "moonshot",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

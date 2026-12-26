@@ -3,12 +3,18 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`Baichuan-M2-Plus`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 
 ## 适用接入面
 
 - [compute/providers/baichuan.json](../access/providers--baichuan.md)
 - [compute/model-specs/baichuan.json](../access/model-specs--baichuan.md)
+
+## 2026-12-26 批次 151 复核
+
+**接入**　国内按量输入与输出每百万 token 为 10/30 元。自动触发的医疗搜索另按每次 0.03 元计费。未将 32k 窗口解释为单次最大输出。 [bc-prices-v151](../SOURCES.md#bc-prices-v151) [bc-med-v151](../SOURCES.md#bc-med-v151)
+
+**共享规格**　官方按 32k 登记总窗口，保守取十进制 32000。独立最大输出未公布，移除原先与上下文相等的输出值。 [bc-prices-v151](../SOURCES.md#bc-prices-v151) [bc-med-v151](../SOURCES.md#bc-med-v151)
 
 ## 字段级来源记录
 
@@ -23,11 +29,11 @@
 <!-- source-details: {"config":"compute/providers/baichuan.json","id":"Baichuan-M2-Plus"} -->
 ```json
 {
-  "contextWindow": 32000,
-  "maxOutputTokens": 32000,
   "serviceType": [
     "chat"
   ],
+  "description": "Baichuan-M2-Plus，32K 上下文，调用自动触发医疗搜索并单独计费",
+  "contextWindow": 32000,
   "capabilities": [
     "chat",
     "reasoning",
@@ -35,10 +41,13 @@
     "multilingual",
     "long_context"
   ],
+  "inputPrice": 10,
+  "outputPrice": 30,
   "defaultTemperature": 0.3,
   "defaultTopP": 0.85,
-  "inputPrice": 10,
-  "outputPrice": 30
+  "extra": {
+    "pricingNotes": "按全流程节点消耗的 token 总数计费。自动触发的医疗搜索另收 0.03 元/次。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -47,7 +56,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `Baichuan-M2-Plus` | 32000 / 32000 | CNY：10 / 30 | 待核实 | [baichuan](../SOURCES.md#baichuan) | pending | `42620951a14c63e42f177900a5bc6db14a96cf019f1a3b04e4fa7a905fc14bd9` |
+| `Baichuan-M2-Plus` | 32000 / 未声明 | CNY：10 / 30 | `modelName`→[bc-prices-v151](../SOURCES.md#bc-prices-v151)、`contextWindow`→[bc-prices-v151](../SOURCES.md#bc-prices-v151)、`inputPrice`→[bc-prices-v151](../SOURCES.md#bc-prices-v151)、`outputPrice`→[bc-prices-v151](../SOURCES.md#bc-prices-v151) | [baichuan](../SOURCES.md#baichuan)、[bc-prices-v151](../SOURCES.md#bc-prices-v151)、[bc-med-v151](../SOURCES.md#bc-med-v151) | partial | `1c84ced6d99d238fa1dfa93794928496490964112bba1fbe15d32732f99d01f0` |
 
 ### compute/model-specs/baichuan.json
 
@@ -58,19 +67,21 @@
 <!-- source-details: {"config":"compute/model-specs/baichuan.json","id":"Baichuan-M2-Plus"} -->
 ```json
 {
-  "spec.contextWindow": 32000,
-  "spec.maxOutputTokens": 32000,
-  "spec.serviceType": [
-    "chat"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "reasoning",
-    "code",
-    "multilingual",
-    "long_context"
-  ],
-  "spec.defaultTemperature": 0.3
+  "spec": {
+    "contextWindow": 32000,
+    "capabilities": [
+      "chat",
+      "reasoning",
+      "code",
+      "multilingual",
+      "long_context"
+    ],
+    "serviceType": [
+      "chat"
+    ],
+    "defaultTemperature": 0.3,
+    "description": "Baichuan-M2-Plus，32K 上下文"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -79,7 +90,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `Baichuan-M2-Plus` | 32000 / 32000 | 非计价主数据 | 待核实 | [baichuan](../SOURCES.md#baichuan) | pending | `02f51d509c7d8953ebbc33f59a79900db71d8d3c7660f5da0bf4c85be60f4905` |
+| `Baichuan-M2-Plus` | 32000 / 未声明 | 非计价主数据 | `id`→[bc-prices-v151](../SOURCES.md#bc-prices-v151)、`spec.contextWindow`→[bc-prices-v151](../SOURCES.md#bc-prices-v151) | [baichuan](../SOURCES.md#baichuan)、[bc-prices-v151](../SOURCES.md#bc-prices-v151)、[bc-med-v151](../SOURCES.md#bc-med-v151) | partial | `a48f862b81e844ed4b5ec222a2c86a7354906286bff6313e254a18bb63302ab6` |
 
 ## 下次更新核查
 
@@ -94,7 +105,7 @@
 {
   "formatVersion": 1,
   "supplier": "baichuan",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

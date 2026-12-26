@@ -5,6 +5,10 @@
 - 精确模型 ID：`north-mini-code-1-0`。
 - 核验日期：2026-10-03；本轮实读原厂型号表与独立说明，规范精确身份；其余未核参数保持边界。
 
+## 2026-12-26 批次 151 核查
+
+**共享规格**　North Mini Code 当前目录给出 north-mini-code-1.0，256k 窗口和 64k 输出按十进制取值。补充点号精确别名，保留本地连字符键及旧短名。 [c-models-v151](../SOURCES.md#c-models-v151) [c-north-mini-v151](../SOURCES.md#c-north-mini-v151)
+
 ## 适用接入面
 
 - [compute/model-specs/cohere.json](../access/model-specs--cohere.md)
@@ -31,7 +35,15 @@
     "chat",
     "code",
     "tool_use"
-  ]
+  ],
+  "spec.description": "Cohere North Mini Code 1.0，原厂模型名 north-mini-code-1.0，短名仅供既有配置匹配",
+  "match": {
+    "exact": [
+      "north-mini-code-1-0",
+      "north-mini-code",
+      "north-mini-code-1.0"
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -40,7 +52,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `north-mini-code-1-0` | 256000 / 64000 | 非计价主数据 | `id`→[cohere-models](../SOURCES.md#cohere-models) | [cohere-models](../SOURCES.md#cohere-models) | partial | `67111742bda27c80bbccdd4244d8a24122e4d75207d31de60aa4e6f538118894` |
+| `north-mini-code-1-0` | 256000 / 64000 | 非计价主数据 | `spec.contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-north-mini-v151](../SOURCES.md#c-north-mini-v151) | partial | `adade23d03439a93c66562198a59621a847ea51ecb40db47d0b13ca3c8545ed0` |
 
 ## 下次更新核查
 
@@ -55,7 +67,7 @@
 {
   "formatVersion": 1,
   "supplier": "cohere",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

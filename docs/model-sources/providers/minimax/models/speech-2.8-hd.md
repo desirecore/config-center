@@ -3,7 +3,7 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`speech-2.8-hd`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 - 2026-11-02 补核语音合成接口、输出格式、采样率与预置音色，只读官网正文，未做账号调用；`speech` 中的协议名与版本号是本仓约定，`defaultVoice` 与音色子集是本仓选择。
 
 ## 适用接入面
@@ -15,6 +15,10 @@
 ## 2026-12-26 复核
 
 同步 HTTP 接口限制为少于 10000 字符，本仓最大值为 9999。按量格式取当前语音规格与官网支持格式的交集，PCM 对应客户端 pcm16le。汉字按两个计费字符计算，其余计量规则以[官方价格表](../SOURCES.md#minimax-billing-20261226)为准。客户端使用 24000 Hz 单声道 PCM，默认音色见[系统音色列表](../SOURCES.md#minimax-voices-20261226)。此次未测试付费调用。
+
+## 2026-12-26 批次 151 复核
+
+**套餐**　M Plan 公布语音权益，但没有把这个旧 ID 的逐日配额与当前档位逐项对应。旧 Token Plan 的自动续费权益保留，撤去未证实的固定额度或等级承诺，账号权限待核。 [mm-sub-v151](../SOURCES.md#mm-sub-v151) [mm-legacy-v151](../SOURCES.md#mm-legacy-v151) [mm-faq-v151](../SOURCES.md#mm-faq-v151) [mm-speech-v151](../SOURCES.md#mm-speech-v151)
 
 ## 字段级来源记录
 
@@ -73,12 +77,14 @@
   "serviceType": [
     "tts"
   ],
+  "description": "speech-2.8-hd，存量订阅的可用性和额度以账号权益为准。",
   "capabilities": [
     "tts",
     "multilingual",
     "emotion_control",
     "voice_clone"
-  ]
+  ],
+  "source": "preset"
 }
 ```
 <!-- source-details:end -->
@@ -87,7 +93,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `speech-2.8-hd` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[minimax-models](../SOURCES.md#minimax-models) | [minimax-models](../SOURCES.md#minimax-models) | partial | `925434054404483c427688a95dd87f5dc1222d28690ede4c6daa29ab83ad61b5` |
+| `speech-2.8-hd` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[minimax-models](../SOURCES.md#minimax-models) | [minimax-models](../SOURCES.md#minimax-models)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151)、[mm-faq-v151](../SOURCES.md#mm-faq-v151)、[mm-speech-v151](../SOURCES.md#mm-speech-v151) | partial | `a47ade047a29ff33b507b67723d29a6323082ae90c8e2153a03987f4d117d6be` |
 
 ### compute/model-specs/minimax.json
 

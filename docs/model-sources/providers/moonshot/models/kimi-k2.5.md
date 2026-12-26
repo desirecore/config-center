@@ -3,12 +3,18 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`kimi-k2.5`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 
 ## 适用接入面
 
 - [compute/providers/moonshot.json](../access/providers--moonshot.md)
 - [compute/model-specs/moonshot.json](../access/model-specs--moonshot.md)
+
+## 2026-12-26 批次 151 复核
+
+**接入**　官方 2026 年 8 月更新明确该 API 型号已下线并会返回 404。移出原厂预设并登记旧 ID，其他套餐或平台单独判断。 [kimi-state-v151](../SOURCES.md#kimi-state-v151) [kimi-events-v151](../SOURCES.md#kimi-events-v151)
+
+**共享规格**　原厂直连已下线，其他供应商仍可能托管。K2.5 模型卡支持思考模式，权重最大位置数 262144。保留共享旧预算 256000，单独的平台窗口和输出不据此放大。 [kimi-k25-model-v151](../SOURCES.md#kimi-k25-model-v151) [kimi-k25-config-v151](../SOURCES.md#kimi-k25-config-v151) [kimi-state-v151](../SOURCES.md#kimi-state-v151) [kimi-cost-v151](../SOURCES.md#kimi-cost-v151)
 
 ## 字段级来源记录
 
@@ -20,7 +26,7 @@
 
 当前配置详情（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/moonshot.json","id":"kimi-k2.5"} -->
+<!-- historical-source-details: {"config":"compute/providers/moonshot.json","id":"kimi-k2.5"} -->
 ```json
 {
   "contextWindow": 262144,
@@ -48,9 +54,9 @@
   "extra.cacheHitPrice": 0.7
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/moonshot.json -->
+<!-- historical-source-config: compute/providers/moonshot.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -65,22 +71,24 @@
 <!-- source-details: {"config":"compute/model-specs/moonshot.json","id":"kimi-k2.5"} -->
 ```json
 {
-  "spec.contextWindow": 256000,
-  "spec.maxOutputTokens": 32768,
-  "spec.serviceType": [
-    "chat"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "reasoning",
-    "code",
-    "tool_use",
-    "agent",
-    "long_context",
-    "vision"
-  ],
-  "spec.supportsReasoning": true,
-  "spec.defaultTemperature": 1
+  "spec": {
+    "contextWindow": 256000,
+    "maxOutputTokens": 32768,
+    "capabilities": [
+      "chat",
+      "reasoning",
+      "code",
+      "tool_use",
+      "agent",
+      "long_context",
+      "vision"
+    ],
+    "serviceType": [
+      "chat"
+    ],
+    "defaultTemperature": 1,
+    "supportsReasoning": true
+  }
 }
 ```
 <!-- source-details:end -->
@@ -89,7 +97,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kimi-k2.5` | 256000 / 32768 | 非计价主数据 | 待核实 | [kimi-k3](../SOURCES.md#kimi-k3) | pending | `a0b1f089cec067813b19347e664fa4c96bc609472ff86f249eacaf38e5142385` |
+| `kimi-k2.5` | 256000 / 32768 | 非计价主数据 | `id`→[kimi-state-v151](../SOURCES.md#kimi-state-v151)、`spec.supportsReasoning`→[kimi-k25-model-v151](../SOURCES.md#kimi-k25-model-v151) | [kimi-k3](../SOURCES.md#kimi-k3)、[kimi-k25-model-v151](../SOURCES.md#kimi-k25-model-v151)、[kimi-k25-config-v151](../SOURCES.md#kimi-k25-config-v151)、[kimi-state-v151](../SOURCES.md#kimi-state-v151)、[kimi-cost-v151](../SOURCES.md#kimi-cost-v151) | partial | `a0b1f089cec067813b19347e664fa4c96bc609472ff86f249eacaf38e5142385` |
 
 ## 下次更新核查
 
@@ -104,7 +112,7 @@
 {
   "formatVersion": 1,
   "supplier": "moonshot",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

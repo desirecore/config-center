@@ -14,6 +14,10 @@
 - [compute/providers/minimax.json（历史）](../access/providers--minimax.md)
 - [compute/model-specs/minimax.json](../access/model-specs--minimax.md)
 
+## 2026-12-26 批次 151 复核
+
+**共享规格**　官方历史清单已标下线。保留旧 ID 用于历史识别，不能用存量付费音乐通知推定其他旧型号仍开放。 [mm-list-v151](../SOURCES.md#mm-list-v151)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -52,15 +56,18 @@
 <!-- source-details: {"config":"compute/model-specs/minimax.json","id":"music-2.5"} -->
 ```json
 {
-  "spec.serviceType": [
-    "music_gen"
-  ],
-  "spec.capabilities": [
-    "music_generation",
-    "lyrics_input",
-    "instrumental",
-    "chinese_optimized"
-  ]
+  "spec": {
+    "capabilities": [
+      "music_generation",
+      "lyrics_input",
+      "instrumental",
+      "chinese_optimized"
+    ],
+    "serviceType": [
+      "music_gen"
+    ],
+    "description": "music-2.5，原厂已下线，仅供历史配置识别。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -69,7 +76,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `music-2.5` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [minimax-models](../SOURCES.md#minimax-models) | pending | `a9f239a10625695efe56c9d634711db41ee983d8e98a676329bd6be930f4227f` |
+| `music-2.5` | 未声明 / 未声明 | 非计价主数据 | 仅历史兼容 | [minimax-models](../SOURCES.md#minimax-models)、[mm-list-v151](../SOURCES.md#mm-list-v151) | historical | `6e28bdd622363a6650654ff40276661e87af05a328405cd8faa9131f6666865a` |
 
 ## 下次更新核查
 

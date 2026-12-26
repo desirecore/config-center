@@ -5,6 +5,10 @@
 - 精确模型 ID：`tts-1`。
 - 首次记录于 2026-10-03，迁移时未提高核验状态。2026-12-26 的复核仅覆盖下列字段。
 
+## 2026-12-26 批次 151 核查
+
+**共享规格**　型号页确认 Speech 语音合成接口，按字符计费，原厂将于 2027-01-06 停服。共享规格只登记服务类型，不写入价格。 [o-tts-1-v151](../SOURCES.md#o-tts-1-v151) [o-deprecations-v151](../SOURCES.md#o-deprecations-v151)
+
 ## 2026-12-26 批次 150 核查
 
 按输入字符计费，每百万字符 15 美元。V2 用 `million-characters`，V1 移除按 token 解释的 `inputPrice`，通过现有 `extra.pricePerMillionCharacters` 及计费说明列出费用。[openai-tts-1-v150](../SOURCES.md#openai-tts-1-v150)
@@ -73,7 +77,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `tts-1` | 未声明 / 未声明 | 非计价主数据 | `id`→[openai-tts-1-v150](../SOURCES.md#openai-tts-1-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-speech-migration-v150](../SOURCES.md#openai-speech-migration-v150)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-tts-1-v150](../SOURCES.md#openai-tts-1-v150) | partial | `d9a0b98b0d4f3d52a949199ef3845e7a3592b22d3456d5ce99c7e9918f6e8f8d` |
+| `tts-1` | 未声明 / 未声明 | 非计价主数据 | `id`→[o-tts-1-v151](../SOURCES.md#o-tts-1-v151)、`spec.serviceType`→[o-tts-1-v151](../SOURCES.md#o-tts-1-v151) | [openai-models](../SOURCES.md#openai-models)、[openai-speech-migration-v150](../SOURCES.md#openai-speech-migration-v150)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-tts-1-v150](../SOURCES.md#openai-tts-1-v150)、[o-tts-1-v151](../SOURCES.md#o-tts-1-v151)、[o-deprecations-v151](../SOURCES.md#o-deprecations-v151) | partial | `d9a0b98b0d4f3d52a949199ef3845e7a3592b22d3456d5ce99c7e9918f6e8f8d` |
 
 ## 下次更新核查
 

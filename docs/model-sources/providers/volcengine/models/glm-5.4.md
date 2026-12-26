@@ -6,6 +6,10 @@
 
 个人版套餐列明 1024K 窗口、128K 最大输出，支持文本、图片、视频输入。K 参照同平台 256K 对应 262144 的口径换算。本仓预算按套餐标称上限和已有共享规格取较小值。套餐不继承按量费率，独立工具、采样、思考回放与账号权益待验。
 
+## 2026-12-26 批次 151 复核
+
+**套餐接入**  个人套餐仅列 1024K 窗口和 128K 输出。当前数值为跨端点保守预算，未把它们作为官方整数上限。 [ark-cp-v151](../SOURCES.md#ark-cp-v151)
+
 ## 字段级来源记录
 
 ### compute/coding-plans/volcengine-coding.json
@@ -39,7 +43,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5.4` | 1000000 / 128000 | 套餐：未声明 / 未声明 | `modelName`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | [ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226) | partial | `f2ee1dacebc1174ba5b4a1a7e644214cc90bcb3ac233095fb4ccc809a2b0bff5` |
+| `glm-5.4` | 1000000 / 128000 | 套餐：未声明 / 未声明 | `modelName`→[ark-cp-v151](../SOURCES.md#ark-cp-v151) | [ark-cp-v151](../SOURCES.md#ark-cp-v151)、[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226) | partial | `f2ee1dacebc1174ba5b4a1a7e644214cc90bcb3ac233095fb4ccc809a2b0bff5` |
 
 <!-- source-metadata:start -->
 ```json

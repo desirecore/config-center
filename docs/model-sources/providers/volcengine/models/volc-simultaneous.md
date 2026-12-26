@@ -3,7 +3,7 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`volc-simultaneous`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
@@ -13,6 +13,10 @@
 ## 2026-12-26 批次 150 复核
 
 方舟同声传译通过 WebSocket 在 `/api/v3/realtime` 使用 clasi 服务和会话事件。官方模型示例为 doubao-clasi 系列占位符，未确认本仓 `volc-simultaneous` 的精确上游 ID，也没有验证通用 Chat Completions 可承载该工作流。默认映射、鉴权和实时音频会话需独立验收。[ark-sim-api-20261226](../SOURCES.md#ark-sim-api-20261226)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格和接入**  方舟实时同传要求 clasi WebSocket，旧 doubao-clasi-s2t-241215 已关停。未找到此短名的上游 ID，默认用途映射仍待端到端验证。 [volc-sim-v151](../SOURCES.md#volc-sim-v151)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)
 
 ## 字段级来源记录
 
@@ -43,7 +47,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `volc-simultaneous` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models)、[ark-sim-api-20261226](../SOURCES.md#ark-sim-api-20261226) | pending | `f17575f711397767a93f8119a3a43b654de2b44defc5c2f74acc7e6b24a24607` |
+| `volc-simultaneous` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [volc-sim-v151](../SOURCES.md#volc-sim-v151)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-sim-api-20261226](../SOURCES.md#ark-sim-api-20261226) | pending | `f17575f711397767a93f8119a3a43b654de2b44defc5c2f74acc7e6b24a24607` |
 
 ### compute/model-specs/volcengine.json
 
@@ -70,7 +74,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `volc-simultaneous` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models)、[ark-sim-api-20261226](../SOURCES.md#ark-sim-api-20261226) | pending | `b50ab2732cda30b882d6d58a8af583b007d2077fafdf03f909f5ca6ba4be1b3b` |
+| `volc-simultaneous` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [volc-sim-v151](../SOURCES.md#volc-sim-v151)、[ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-sim-api-20261226](../SOURCES.md#ark-sim-api-20261226) | pending | `b50ab2732cda30b882d6d58a8af583b007d2077fafdf03f909f5ca6ba4be1b3b` |
 
 ## 下次更新核查
 

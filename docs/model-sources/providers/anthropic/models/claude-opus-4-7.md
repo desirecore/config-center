@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`claude-opus-4-7`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**共享规格**　原厂 1M 窗口、128K 输出按十进制取 1000000 和 128000。支持自适应思考，非默认采样参数会引发 400。移除原有空温度值。 [a-opus-4-7-v151](../SOURCES.md#a-opus-4-7-v151) [a-retire-archive-v151](../SOURCES.md#a-retire-archive-v151)
 
 ## 适用接入面
 
@@ -35,9 +39,14 @@
     "tool_use"
   ],
   "spec.supportsReasoning": true,
-  "spec.defaultTemperature": null,
   "spec.extra.adaptiveThinking": true,
-  "spec.extra.samplingParametersDeprecated": true
+  "spec.extra.samplingParametersDeprecated": true,
+  "spec.description": "Anthropic 当前最强通用模型，适合复杂推理和智能体编码任务",
+  "match": {
+    "patterns": [
+      "claude-opus-4-7*"
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -46,7 +55,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `claude-opus-4-7` | 1000000 / 128000 | 非计价主数据 | 待核实 | [claude-models](../SOURCES.md#claude-models) | pending | `7e73e1d7ba286775b92316d273b78c61049702fedf594dc3f24d9bc9cd26c172` |
+| `claude-opus-4-7` | 1000000 / 128000 | 非计价主数据 | `id`→[a-opus-4-7-v151](../SOURCES.md#a-opus-4-7-v151)、`spec.contextWindow`→[a-opus-4-7-v151](../SOURCES.md#a-opus-4-7-v151)、`spec.maxOutputTokens`→[a-opus-4-7-v151](../SOURCES.md#a-opus-4-7-v151)、`spec.supportsReasoning`→[a-opus-4-7-v151](../SOURCES.md#a-opus-4-7-v151)、`spec.extra.adaptiveThinking`→[a-opus-4-7-v151](../SOURCES.md#a-opus-4-7-v151)、`spec.extra.samplingParametersDeprecated`→[a-retire-archive-v151](../SOURCES.md#a-retire-archive-v151) | [claude-models](../SOURCES.md#claude-models)、[a-opus-4-7-v151](../SOURCES.md#a-opus-4-7-v151)、[a-retire-archive-v151](../SOURCES.md#a-retire-archive-v151) | partial | `4ce11fde3dc34f4c3bed42ad14c06b72572a07d280a439b081679229fb9a290f` |
 
 ## 下次更新核查
 
@@ -61,7 +70,7 @@
 {
   "formatVersion": 1,
   "supplier": "anthropic",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

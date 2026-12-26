@@ -5,6 +5,10 @@
 - 精确模型 ID：`north-small-translate-1-0`。
 - 核验日期：2026-10-03；本轮实读原厂型号表与独立说明，规范精确身份；其余未核参数保持边界。
 
+## 2026-12-26 批次 151 核查
+
+**共享规格**　North Small Translate 的原厂模型 ID 为 north-small-translate-1.0。新增精确匹配，目录窗口与最大输出均为 16k，按十进制取 16000。 [c-models-v151](../SOURCES.md#c-models-v151) [c-north-small-v151](../SOURCES.md#c-north-small-v151)
+
 ## 适用接入面
 
 - [compute/model-specs/cohere.json](../access/model-specs--cohere.md)
@@ -28,7 +32,16 @@
   "spec.capabilities": [
     "chat",
     "multilingual"
-  ]
+  ],
+  "spec.contextWindow": 16000,
+  "spec.maxOutputTokens": 16000,
+  "spec.description": "Cohere North Small Translate 1.0，原厂模型名 north-small-translate-1.0，面向 50 多种语言的文本翻译",
+  "match": {
+    "exact": [
+      "north-small-translate-1-0",
+      "north-small-translate-1.0"
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -37,7 +50,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `north-small-translate-1-0` | 未声明 / 未声明 | 非计价主数据 | `id`→[cohere-models](../SOURCES.md#cohere-models)；`id`→[north-translate-doc](../SOURCES.md#north-translate-doc) | [cohere-models](../SOURCES.md#cohere-models)；[north-translate-doc](../SOURCES.md#north-translate-doc) | partial | `a3ca2ed7f61b7cabca2e413574994827a8e9c515d25d1e40740e0a077e2e76b5` |
+| `north-small-translate-1-0` | 16000 / 16000 | 非计价主数据 | `spec.contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151) | [cohere-models](../SOURCES.md#cohere-models)、[north-translate-doc](../SOURCES.md#north-translate-doc)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-north-small-v151](../SOURCES.md#c-north-small-v151) | partial | `29a5bd988c7fdf2eef714c055db07f0ee72c1ede2ff087ef499047297d0af66a` |
 
 ## 下次更新核查
 
@@ -52,7 +65,7 @@
 {
   "formatVersion": 1,
   "supplier": "cohere",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

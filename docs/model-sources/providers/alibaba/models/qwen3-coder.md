@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`qwen3-coder`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录于 2026-10-03 迁移。此次补证范围见下文，尚未实测账号。
+
+## 2026-12-26 字段复核
+
+本仓短名和免费路由别名无法唯一定位原厂版本。百炼历史列表中的 Plus、Next 和 480B 均不能证明此记录的具体窗口与输出。 [ali-qwen-coder-review-20261226](../SOURCES.md#ali-qwen-coder-review-20261226)、[ali-newly-released-models-review-20261226](../SOURCES.md#ali-newly-released-models-review-20261226)
 
 ## 适用接入面
 
@@ -43,7 +47,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3-coder` | 262144 / 65536 | 非计价主数据 | 待核实 | [qwen-pricing](../SOURCES.md#qwen-pricing) | pending | `8c0b5c39fbb499a9bc9429d4ee7fa1aa6ff6a43ae8bb24bdba48c2493cc4c5bd` |
+| `qwen3-coder` | 262144 / 65536 | 非计价主数据 | 待核实 | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen-coder-review-20261226](../SOURCES.md#ali-qwen-coder-review-20261226)、[ali-newly-released-models-review-20261226](../SOURCES.md#ali-newly-released-models-review-20261226) | pending | `8c0b5c39fbb499a9bc9429d4ee7fa1aa6ff6a43ae8bb24bdba48c2493cc4c5bd` |
 
 ## 下次更新核查
 
@@ -58,7 +62,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

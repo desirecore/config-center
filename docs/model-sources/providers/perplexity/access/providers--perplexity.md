@@ -18,6 +18,10 @@
 <!-- source-config: compute/providers/perplexity.json -->
 <!-- source-config-fingerprint: 2e86809aa786094beabf698af599985f4ffcd34fec8f78c33c29ae9968081397 -->
 
+## 2026-12-26 批次 151
+
+[官方迁移文档](../SOURCES.md#p-mark-v151) 说明同步和流式 Chat Completions 仍可提交，按型号逐步改写到 Agent API。保留旧地址，不向 Agent API 发送 Sonar ID。移除三项预设的旧 token 和请求报价，未确认的费用不视为零。
+
 ## 关联模型
 
 - [`sonar-pro`](../models/sonar-pro.md)
@@ -35,7 +39,7 @@
 {
   "formatVersion": 1,
   "supplier": "perplexity",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -211,7 +211,7 @@
       "routing": {
         "tier": "flagship",
         "routingPriority": 50,
-        "eligibleForAgent": true,
+        "eligibleForAgent": false,
         "defaultReference": false,
         "reasoning": {
           "supportedModes": [
@@ -261,7 +261,7 @@
       "routing": {
         "tier": "lightweight",
         "routingPriority": 40,
-        "eligibleForAgent": true,
+        "eligibleForAgent": false,
         "defaultReference": false,
         "reasoning": {
           "supportedModes": [
@@ -533,7 +533,8 @@
           "tts",
           "voice_clone"
         ],
-        "description": "小米 MiMo 声音复刻合成"
+        "description": "小米 MiMo 声音复刻合成",
+        "maxOutputTokens": 8192
       }
     },
     {
@@ -555,7 +556,8 @@
         "serviceType": [
           "tts"
         ],
-        "description": "小米 MiMo 自定义音色设计合成"
+        "description": "小米 MiMo 自定义音色设计合成",
+        "maxOutputTokens": 8192
       }
     },
     {

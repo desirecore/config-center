@@ -5,6 +5,12 @@
 核验日期：2026-12-18。原厂文档列出此固定版本，未实际验证账号调用。
 默认上下文分别为每请求 64k、每问题 32k，未公开单独输出上限。能力标签 decision 为本仓接入分类，当前提供方作为通用决策模型供结构化选择、判断和评分等消费；不进入聊天自动路由。
 
+## 2026-12-26 批次 151 复核
+
+**共享规格**　默认 state 加全部问题限 64k，state 加单个问题限 32k。支持 Box。双重预算仅写入规格说明，不能用单一窗口或输出数值代替。客户端支持的题型仍需按协议单独验收。 [jev-contract-v151](../SOURCES.md#jev-contract-v151) [jev-api-v151](../SOURCES.md#jev-api-v151)
+
+**接入**　调用范围按客户端当前支持的结构化问题类型收窄，不将原厂可选长上下文当作默认。按全球标准价登记，2026-12-31 UTC 前的首发优惠仅适用于 1.16。 [jev-contract-v151](../SOURCES.md#jev-contract-v151) [jev-api-v151](../SOURCES.md#jev-api-v151)
+
 ### compute/model-specs/typesafe.json
 
 [查看配置](../../../../../compute/model-specs/typesafe.json) · [接入面说明](../access/model-specs--typesafe.md)
@@ -12,13 +18,15 @@
 <!-- source-details: {"config":"compute/model-specs/typesafe.json","id":"jev-1.14.0"} -->
 ```json
 {
-  "spec.serviceType": [
-    "decision"
-  ],
-  "spec.capabilities": [
-    "decision"
-  ],
-  "spec.description": "TypeSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。"
+  "spec": {
+    "capabilities": [
+      "decision"
+    ],
+    "serviceType": [
+      "decision"
+    ],
+    "description": "TypeSafe Jev，默认每请求 64k、每问题 32k，支持 Choice、Score、Noul 与 Box。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -27,7 +35,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `jev-1.14.0` | 未声明 / 未声明 | 非计价主数据 | `id`→[typesafe-models](../SOURCES.md#typesafe-models) | [typesafe-models](../SOURCES.md#typesafe-models)、[typesafe-system-one](../SOURCES.md#typesafe-system-one) | partial | `cb51e7d2b621a3765391a92cc53024ec2a0f7e58b95517130efe601b6371f60d` |
+| `jev-1.14.0` | 未声明 / 未声明 | 非计价主数据 | `id`→[jev-contract-v151](../SOURCES.md#jev-contract-v151)、`spec.description`→[jev-contract-v151](../SOURCES.md#jev-contract-v151) | [typesafe-models](../SOURCES.md#typesafe-models)、[typesafe-system-one](../SOURCES.md#typesafe-system-one)、[jev-contract-v151](../SOURCES.md#jev-contract-v151)、[jev-api-v151](../SOURCES.md#jev-api-v151) | partial | `7acde328a935e1341853cce1ca7fdc422376338e5be6cc7cf3cc99e32b5d937e` |
 
 ### compute/providers/typesafe.json
 
@@ -36,16 +44,18 @@
 <!-- source-details: {"config":"compute/providers/typesafe.json","id":"jev-1.14.0"} -->
 ```json
 {
-  "serviceType": [
-    "decision"
-  ],
   "capabilities": [
     "decision"
   ],
-  "description": "TypeSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。",
+  "serviceType": [
+    "decision"
+  ],
+  "description": "TypeSafe 结构化决策，客户端用于 Choice、Score 与 Noul。默认每请求 64k、每问题 32k。",
   "inputPrice": 0.042,
   "outputPrice": 0,
-  "extra.pricingNotes": "官方标准价为美元/百万输入 tokens 0.042，输出免费。"
+  "extra": {
+    "pricingNotes": "官方标准价为美元/百万输入 tokens 0.042，输出免费。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -54,14 +64,14 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `jev-1.14.0` | 未声明 / 未声明 | USD：0.042 / 0 | `modelName`→[typesafe-models](../SOURCES.md#typesafe-models)、`inputPrice`→[typesafe-models](../SOURCES.md#typesafe-models)、`outputPrice`→[typesafe-models](../SOURCES.md#typesafe-models) | [typesafe-models](../SOURCES.md#typesafe-models)、[typesafe-system-one](../SOURCES.md#typesafe-system-one) | partial | `257e3e594d82f9788408f6fcadbee2d7183d15490f816eed5a16b362241befb1` |
+| `jev-1.14.0` | 未声明 / 未声明 | USD：0.042 / 0 | `modelName`→[jev-contract-v151](../SOURCES.md#jev-contract-v151)、`inputPrice`→[jev-contract-v151](../SOURCES.md#jev-contract-v151)、`outputPrice`→[jev-contract-v151](../SOURCES.md#jev-contract-v151) | [typesafe-models](../SOURCES.md#typesafe-models)、[typesafe-system-one](../SOURCES.md#typesafe-system-one)、[jev-contract-v151](../SOURCES.md#jev-contract-v151)、[jev-api-v151](../SOURCES.md#jev-api-v151) | partial | `fb9566307bb830ba1fdcc01bf748983abcce02a53fd7ace73256ed09a8cb06bc` |
 
 <!-- source-metadata:start -->
 ```json
 {
   "formatVersion": 1,
   "supplier": "typesafe",
-  "checkedAt": "2026-12-18",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

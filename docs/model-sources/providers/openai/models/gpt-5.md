@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`gpt-5`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**共享规格**　原厂标为已停服，只保留历史匹配。型号页确认窗口 400000、最大输出 128000。独立最大输入为 272000。 [o-gpt-5-v151](../SOURCES.md#o-gpt-5-v151) [o-deprecations-v151](../SOURCES.md#o-deprecations-v151)
 
 ## 适用接入面
 
@@ -79,7 +83,7 @@ OpenAI API 将 `gpt-5` 与 `gpt-5-2025-08-07` 的停服日列为 2026-12-11。�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5` | 400000 / 128000 | 非计价主数据 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `483f421e0f4abf5c5f062978835cb07288268407beacf98e6a364a33df1eff22` |
+| `gpt-5` | 400000 / 128000 | 非计价主数据 | `id`→[o-gpt-5-v151](../SOURCES.md#o-gpt-5-v151)、`spec.contextWindow`→[o-gpt-5-v151](../SOURCES.md#o-gpt-5-v151)、`spec.maxOutputTokens`→[o-gpt-5-v151](../SOURCES.md#o-gpt-5-v151)、`spec.supportsReasoning`→[o-gpt-5-v151](../SOURCES.md#o-gpt-5-v151) | [openai-models](../SOURCES.md#openai-models)、[o-gpt-5-v151](../SOURCES.md#o-gpt-5-v151)、[o-deprecations-v151](../SOURCES.md#o-deprecations-v151) | historical | `483f421e0f4abf5c5f062978835cb07288268407beacf98e6a364a33df1eff22` |
 
 ## 下次更新核查
 
@@ -94,7 +98,7 @@ OpenAI API 将 `gpt-5` 与 `gpt-5-2025-08-07` 的停服日列为 2026-12-11。�
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

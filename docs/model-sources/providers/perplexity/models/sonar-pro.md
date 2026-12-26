@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`sonar-pro`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**原厂接入**　Sonar Chat Completions 自 2026-09-27 结束原支持，同步和流式仍逐步转发，异步停止。原厂建议迁移到 Agent API 的 fast 档，未取得旧 ID 转发后独立费率，撤下原固定报价。 [p-mark-v151](../SOURCES.md#p-mark-v151) [p-how-v151](../SOURCES.md#p-how-v151) [p-price-v151](../SOURCES.md#p-price-v151)
+
+**共享规格**　Sonar Chat Completions 自 2026-09-27 结束原支持，同步和流式仍逐步转发，异步停止。仅确认历史 Chat 入口和迁移关系，窗口及输出保留为兼容预算，不能套用 Agent API 参数。 [p-mark-v151](../SOURCES.md#p-mark-v151) [p-how-v151](../SOURCES.md#p-how-v151) [p-price-v151](../SOURCES.md#p-price-v151)
 
 ## 适用接入面
 
@@ -34,9 +40,8 @@
     "reasoning",
     "citation"
   ],
-  "inputPrice": 3,
-  "outputPrice": 15,
-  "extra.pricingNotes": "Total Sonar API cost includes token costs plus a request fee based on search context size."
+  "extra.pricingNotes": "Sonar 转发后的单价、工具费用和各档请求费尚未逐项公布。按实际账单结算，未预填固定费用。",
+  "description": "Sonar Pro 兼容入口，原厂同步和流式请求按型号逐步转交 Agent API，异步请求已停止。"
 }
 ```
 <!-- source-details:end -->
@@ -45,7 +50,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `sonar-pro` | 200000 / 8192 | USD：3 / 15 | 待核实 | [perplexity](../SOURCES.md#perplexity) | pending | `2cc4bd973047d00f734e5ef7ec62baca0f83c8e34db26ef26283161610504be1` |
+| `sonar-pro` | 200000 / 8192 | USD：未声明 / 未声明 | `modelName`→[p-mark-v151](../SOURCES.md#p-mark-v151) | [perplexity](../SOURCES.md#perplexity)、[p-mark-v151](../SOURCES.md#p-mark-v151)、[p-how-v151](../SOURCES.md#p-how-v151)、[p-price-v151](../SOURCES.md#p-price-v151) | partial | `49a3437406f01652f5c84cf2111266fcbcd43eabc2de4fd54511944a34b05b24` |
 
 ### compute/model-specs/perplexity.json
 
@@ -75,7 +80,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `sonar-pro` | 200000 / 8192 | 非计价主数据 | 待核实 | [perplexity](../SOURCES.md#perplexity) | pending | `333bdfa39e2d5f1c07040e470408ed5a1efd68bc22d31a2ee524465cd84ca8d9` |
+| `sonar-pro` | 200000 / 8192 | 非计价主数据 | `id`→[p-mark-v151](../SOURCES.md#p-mark-v151) | [perplexity](../SOURCES.md#perplexity)、[p-mark-v151](../SOURCES.md#p-mark-v151)、[p-how-v151](../SOURCES.md#p-how-v151)、[p-price-v151](../SOURCES.md#p-price-v151) | partial | `333bdfa39e2d5f1c07040e470408ed5a1efd68bc22d31a2ee524465cd84ca8d9` |
 
 ## 下次更新核查
 
@@ -90,7 +95,7 @@
 {
   "formatVersion": 1,
   "supplier": "perplexity",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

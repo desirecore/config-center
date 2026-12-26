@@ -3,12 +3,18 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`music-cover`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 
 ## 适用接入面
 
 - [compute/providers/minimax.json](../access/providers--minimax.md)
 - [compute/model-specs/minimax.json](../access/model-specs--minimax.md)
+
+## 2026-12-26 批次 151 复核
+
+**接入**　预处理接口允许时长 6 至 360 秒、最大 50 MB，列举 mp3、wav、flac。仅历史付费用户可用。 [mm-cover-v151](../SOURCES.md#mm-cover-v151) [mm-list-v151](../SOURCES.md#mm-list-v151)
+
+**共享规格**　原厂参考音频要求为 6 至 360 秒，文件不超过 50 MB。音乐服务保留存量付费权限。 [mm-cover-v151](../SOURCES.md#mm-cover-v151) [mm-list-v151](../SOURCES.md#mm-list-v151)
 
 ## 字段级来源记录
 
@@ -26,11 +32,21 @@
   "serviceType": [
     "music_gen"
   ],
+  "description": "MiniMax AI 翻唱模型，基于参考音频生成翻唱版本，支持修改歌词；音乐付费 API 自2026-08-20起仅历史付费用户可继续使用，不向新用户开放；免费音乐接口已停止服务",
   "capabilities": [
     "music_generation",
     "cover",
     "chinese_optimized"
-  ]
+  ],
+  "extra": {
+    "maxAudioDuration": 360,
+    "maxAudioSize": "50MB",
+    "supportedFormats": [
+      "mp3",
+      "wav",
+      "flac"
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -39,7 +55,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `music-cover` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[minimax-models](../SOURCES.md#minimax-models) | [minimax-models](../SOURCES.md#minimax-models) | partial | `8d8dce1753537e6b54fa2a57e27d01c631b394d9d2eac56e654ed166b7e369b4` |
+| `music-cover` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[mm-cover-v151](../SOURCES.md#mm-cover-v151)、`extra.maxAudioDuration`→[mm-cover-v151](../SOURCES.md#mm-cover-v151)、`extra.maxAudioSize`→[mm-cover-v151](../SOURCES.md#mm-cover-v151)、`extra.supportedFormats`→[mm-cover-v151](../SOURCES.md#mm-cover-v151) | [minimax-models](../SOURCES.md#minimax-models)、[mm-cover-v151](../SOURCES.md#mm-cover-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151) | partial | `8d8dce1753537e6b54fa2a57e27d01c631b394d9d2eac56e654ed166b7e369b4` |
 
 ### compute/model-specs/minimax.json
 
@@ -50,14 +66,17 @@
 <!-- source-details: {"config":"compute/model-specs/minimax.json","id":"music-cover"} -->
 ```json
 {
-  "spec.serviceType": [
-    "music_gen"
-  ],
-  "spec.capabilities": [
-    "music_generation",
-    "cover",
-    "chinese_optimized"
-  ]
+  "spec": {
+    "capabilities": [
+      "music_generation",
+      "cover",
+      "chinese_optimized"
+    ],
+    "serviceType": [
+      "music_gen"
+    ],
+    "description": "仅历史付费用户可用。参考音频 6 至 360 秒，最大 50 MB。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -66,7 +85,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `music-cover` | 未声明 / 未声明 | 非计价主数据 | `id`→[minimax-models](../SOURCES.md#minimax-models) | [minimax-models](../SOURCES.md#minimax-models) | partial | `e44603a346bbb131fd057c84c7b2747716da5887c268811d5599856d567db1a6` |
+| `music-cover` | 未声明 / 未声明 | 非计价主数据 | `id`→[mm-cover-v151](../SOURCES.md#mm-cover-v151)、`spec.description`→[mm-cover-v151](../SOURCES.md#mm-cover-v151) | [minimax-models](../SOURCES.md#minimax-models)、[mm-cover-v151](../SOURCES.md#mm-cover-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151) | partial | `411e62491790a5f8e463cf5e98b621a4769bcd5651e9a646d6a79bd8fcd0ff06` |
 
 ## 下次更新核查
 
@@ -81,7 +100,7 @@
 {
   "formatVersion": 1,
   "supplier": "minimax",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

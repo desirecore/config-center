@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`rerank-v4.0-fast`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**共享规格**　原厂 Rerank v4 型号表给出 32k 输入上下文，保守按十进制取 32000。未将 v5 的明文整数套用于本型号。仅保留原生重排规格，不加入 Chat 兼容接口。 [c-models-v151](../SOURCES.md#c-models-v151) [c-rerank-v151](../SOURCES.md#c-rerank-v151)
 
 ## 适用接入面
 
@@ -28,7 +32,14 @@
   "spec.capabilities": [
     "rerank",
     "multilingual"
-  ]
+  ],
+  "spec.contextWindow": 32000,
+  "spec.description": "Rerank 4 Fast",
+  "match": {
+    "exact": [
+      "rerank-v4.0-fast"
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -37,7 +48,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `rerank-v4.0-fast` | 未声明 / 未声明 | 非计价主数据 | `id`→[cohere-models](../SOURCES.md#cohere-models) | [cohere-models](../SOURCES.md#cohere-models) | partial | `171b079b8ff550ba4e61aef9c6e27cab203fb200e35d5593e3a568f1b29cd406` |
+| `rerank-v4.0-fast` | 32000 / 未声明 | 非计价主数据 | `id`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.serviceType`→[c-models-v151](../SOURCES.md#c-models-v151) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-rerank-v151](../SOURCES.md#c-rerank-v151) | partial | `e7f8e6a693c7f79e8db44cbb26a254ca8312335989fdae988e747790a9ee965c` |
 
 ## 下次更新核查
 
@@ -52,7 +63,7 @@
 {
   "formatVersion": 1,
   "supplier": "cohere",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

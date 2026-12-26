@@ -3,11 +3,15 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`deepseek-v3`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
 - [compute/coding-plans/infini-coding.json](../access/coding-plans--infini-coding.md)
+
+## 2026-12-26 批次 151 复核
+
+**套餐接入**  公开 GenStudio 接入指南只确认普通 /maas/v1，未证实旧 Coding Plan 的 deepseek-v3、128000 窗口或 8192 输出。 [infini-mod-v151](../SOURCES.md#infini-mod-v151)、[infini-deepseek-v151](../SOURCES.md#infini-deepseek-v151)、[infini-code-v151](../SOURCES.md#infini-code-v151)
 
 ## 字段级来源记录
 
@@ -41,7 +45,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-v3` | 128000 / 8192 | 套餐：未声明 / 未声明 | 待核实 | [infini](../SOURCES.md#infini) | pending | `a57f345eac4899609deadff3264d38ed6265392a5f31cf66b88a60c67f5be07b` |
+| `deepseek-v3` | 128000 / 8192 | 套餐：未声明 / 未声明 | 待核实 | [infini-mod-v151](../SOURCES.md#infini-mod-v151)、[infini-deepseek-v151](../SOURCES.md#infini-deepseek-v151)、[infini-code-v151](../SOURCES.md#infini-code-v151)、[infini](../SOURCES.md#infini) | pending | `a57f345eac4899609deadff3264d38ed6265392a5f31cf66b88a60c67f5be07b` |
 
 ## 下次更新核查
 
@@ -56,7 +60,7 @@
 {
   "formatVersion": 1,
   "supplier": "infini",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -2,7 +2,7 @@
 
 [总索引](../../README.md) · [官网证据与边界](SOURCES.md) · [数据闭环核查](AUDIT.md)
 
-本目录包含 14 个单模型文件、3 个单接入面文件。核验日期与状态来自迁移前记录。
+本目录包含 17 个单模型文件、3 个单接入面文件。各型号分别登记核验日期与边界。
 
 ## 接入面
 
@@ -11,6 +11,10 @@
 - [compute/model-specs/baidu.json](access/model-specs--baidu.md)
 
 ## 模型
+
+- [`ernie-5.1`](models/ernie-5.1.md)
+- [`ernie-light-dt-1.0`](models/ernie-light-dt-1.0.md)
+- [`ernie-5.5-flash-preview`](models/ernie-5.5-flash-preview.md)
 
 - [`deepseek-v3.2`](models/deepseek-v3.2.md)
 - [`deepseek-v4-flash`](models/deepseek-v4-flash.md)

@@ -16,7 +16,11 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/xunfei.json -->
-<!-- source-config-fingerprint: e7a7a73843f27ab120c010871d3bc851fc1b121ff9bb9809bcaf2fd1caa65afb -->
+<!-- source-config-fingerprint: 93724654a52fa94d91081fcb62052627ff6d6fd96ec8915007d085c61b92d93b -->
+
+## 2026-12-26 复核
+
+[v1 HTTP 说明](../SOURCES.md#xf-http-review-20261226) 将 Ultra 列为非思考模型。撤下独立深度推理声明，保留 chat 与函数调用能力，不更改 X2 接口。
 
 ## 关联模型
 
@@ -33,7 +37,7 @@
 {
   "formatVersion": 1,
   "supplier": "xunfei",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

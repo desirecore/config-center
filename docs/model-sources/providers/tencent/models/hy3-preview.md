@@ -3,11 +3,15 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`hy3-preview`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
 - [compute/model-specs/tencent.json](../access/model-specs--tencent.md)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格**  TokenHub 于 2026 年 8 月 31 日下线此预览型号并将后付费请求切至 Hy3。旧套餐仍可能接受转发名，保留历史识别。 [te3preview-v151](../SOURCES.md#te3preview-v151)、[teplan-v151](../SOURCES.md#teplan-v151)
 
 ## 字段级来源记录
 
@@ -22,19 +26,22 @@
 <!-- source-details: {"config":"compute/model-specs/tencent.json","id":"hy3-preview"} -->
 ```json
 {
-  "spec.contextWindow": 262144,
-  "spec.serviceType": [
-    "chat"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "reasoning",
-    "code",
-    "multilingual",
-    "tool_use"
-  ],
-  "spec.supportsReasoning": true,
-  "spec.defaultTemperature": 1
+  "spec": {
+    "contextWindow": 262144,
+    "capabilities": [
+      "chat",
+      "reasoning",
+      "code",
+      "multilingual",
+      "tool_use"
+    ],
+    "serviceType": [
+      "chat"
+    ],
+    "defaultTemperature": 1,
+    "supportsReasoning": true,
+    "description": "腾讯混元 Hy3 预览版，TokenHub 已于 2026-08-31 下线，旧 ID 可能转发至 Hy3"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -43,7 +50,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `hy3-preview` | 262144 / 未声明 | 非计价主数据 | 待核实 | [tencent](../SOURCES.md#tencent) | pending | `ab824f7c3367e887a1b3573189efb3dc145cdab1ec28b4318690cdc03e1b529b` |
+| `hy3-preview` | 262144 / 未声明 | 非计价主数据 | `id`→[te3preview-v151](../SOURCES.md#te3preview-v151) | [te3preview-v151](../SOURCES.md#te3preview-v151)、[teplan-v151](../SOURCES.md#teplan-v151)、[tencent](../SOURCES.md#tencent) | historical | `e6df018ef18450d925b6c6941a5a10910a2b8fac18d44ec7492b45ff54ffad47` |
 
 ## 下次更新核查
 
@@ -58,7 +65,7 @@
 {
   "formatVersion": 1,
   "supplier": "tencent",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

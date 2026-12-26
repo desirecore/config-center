@@ -1,10 +1,10 @@
 {
-  "specs": 348,
+  "specs": 352,
   "accesses": 43,
-  "models": 360,
+  "models": 348,
   "bindings": {
-    "exact": 331,
-    "access-local": 20,
+    "exact": 322,
+    "access-local": 17,
     "dynamic": 9
   },
   "overrides": [
@@ -238,33 +238,6 @@
       "value": 0.85,
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/baichuan.json#Baichuan-M2",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-baidu-001",
-      "apiModelId": "ernie-5.0",
-      "field": "defaultTopP",
-      "value": 0.7,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/baidu.json#ernie-5.0",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-baidu-001",
-      "apiModelId": "ernie-4.5-turbo-128k",
-      "field": "defaultTopP",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/baidu.json#ernie-4.5-turbo-128k",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-baidu-001",
-      "apiModelId": "ernie-4.5-turbo-20260402",
-      "field": "defaultTopP",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/baidu.json#ernie-4.5-turbo-20260402",
       "verification": "inherited-not-reverified"
     },
     {
@@ -781,48 +754,11 @@
     {
       "accessId": "provider-google-001",
       "apiModelId": "gemini-3.1-flash-lite",
-      "field": "serviceType",
-      "value": [
-        "fast"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/google.json#gemini-3.1-flash-lite",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-google-001",
-      "apiModelId": "gemini-3.1-flash-lite",
       "field": "contextWindow",
       "value": 1048576,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/google.json#gemini-3.1-flash-lite",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-google-001",
-      "apiModelId": "gemini-3.1-flash-lite",
-      "field": "maxOutputTokens",
-      "value": 65536,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/google.json#gemini-3.1-flash-lite",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-google-001",
-      "apiModelId": "gemini-3.1-flash-lite",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "code",
-        "vision",
-        "ultra_long_context",
-        "tool_use",
-        "fast"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/google.json#gemini-3.1-flash-lite",
-      "verification": "inherited-not-reverified"
+      "reason": "直连沿用原有规划窗口，原厂仅给出独立输入和输出上限",
+      "evidence": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite.md",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-google-001",
@@ -1022,15 +958,6 @@
     },
     {
       "accessId": "provider-moonshot-001",
-      "apiModelId": "kimi-k2.7-code",
-      "field": "defaultTopP",
-      "value": 0.95,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#kimi-k2.7-code",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
       "apiModelId": "kimi-k2.7-code-highspeed",
       "field": "serviceType",
       "value": [
@@ -1082,24 +1009,6 @@
     },
     {
       "accessId": "provider-moonshot-001",
-      "apiModelId": "kimi-k2.7-code-highspeed",
-      "field": "defaultTemperature",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#kimi-k2.7-code-highspeed",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "kimi-k2.7-code-highspeed",
-      "field": "defaultTopP",
-      "value": 0.95,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#kimi-k2.7-code-highspeed",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
       "apiModelId": "kimi-k2.6",
       "field": "serviceType",
       "value": [
@@ -1137,274 +1046,6 @@
       ],
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/moonshot.json#kimi-k2.6",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "kimi-k2.6",
-      "field": "defaultTopP",
-      "value": 0.95,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#kimi-k2.6",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "kimi-k2.5",
-      "field": "serviceType",
-      "value": [
-        "chat",
-        "reasoning"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#kimi-k2.5",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "kimi-k2.5",
-      "field": "contextWindow",
-      "value": 262144,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#kimi-k2.5",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "kimi-k2.5",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "deep_thinking",
-        "code",
-        "tool_use",
-        "agent",
-        "long_context",
-        "vision",
-        "video_understanding",
-        "image_understanding"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#kimi-k2.5",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "kimi-k2.5",
-      "field": "defaultTopP",
-      "value": 0.95,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#kimi-k2.5",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "moonshot-v1-8k",
-      "field": "defaultTopP",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#moonshot-v1-8k",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "moonshot-v1-32k",
-      "field": "defaultTopP",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#moonshot-v1-32k",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "moonshot-v1-128k",
-      "field": "defaultTopP",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#moonshot-v1-128k",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "moonshot-v1-8k-vision-preview",
-      "field": "serviceType",
-      "value": [
-        "vision"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#moonshot-v1-8k-vision-preview",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "moonshot-v1-8k-vision-preview",
-      "field": "contextWindow",
-      "value": 8192,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#moonshot-v1-8k-vision-preview",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "moonshot-v1-8k-vision-preview",
-      "field": "maxOutputTokens",
-      "value": 4096,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#moonshot-v1-8k-vision-preview",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "moonshot-v1-8k-vision-preview",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "vision",
-        "image_understanding"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#moonshot-v1-8k-vision-preview",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "moonshot-v1-8k-vision-preview",
-      "field": "defaultTemperature",
-      "value": 0,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#moonshot-v1-8k-vision-preview",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "moonshot-v1-8k-vision-preview",
-      "field": "defaultTopP",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#moonshot-v1-8k-vision-preview",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "moonshot-v1-32k-vision-preview",
-      "field": "serviceType",
-      "value": [
-        "vision"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#moonshot-v1-32k-vision-preview",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "moonshot-v1-32k-vision-preview",
-      "field": "contextWindow",
-      "value": 32768,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#moonshot-v1-32k-vision-preview",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "moonshot-v1-32k-vision-preview",
-      "field": "maxOutputTokens",
-      "value": 4096,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#moonshot-v1-32k-vision-preview",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "moonshot-v1-32k-vision-preview",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "vision",
-        "image_understanding",
-        "long_context"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#moonshot-v1-32k-vision-preview",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "moonshot-v1-32k-vision-preview",
-      "field": "defaultTemperature",
-      "value": 0,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#moonshot-v1-32k-vision-preview",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "moonshot-v1-32k-vision-preview",
-      "field": "defaultTopP",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#moonshot-v1-32k-vision-preview",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "moonshot-v1-128k-vision-preview",
-      "field": "serviceType",
-      "value": [
-        "vision"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#moonshot-v1-128k-vision-preview",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "moonshot-v1-128k-vision-preview",
-      "field": "contextWindow",
-      "value": 131072,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#moonshot-v1-128k-vision-preview",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "moonshot-v1-128k-vision-preview",
-      "field": "maxOutputTokens",
-      "value": 4096,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#moonshot-v1-128k-vision-preview",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "moonshot-v1-128k-vision-preview",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "vision",
-        "image_understanding",
-        "long_context"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#moonshot-v1-128k-vision-preview",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "moonshot-v1-128k-vision-preview",
-      "field": "defaultTemperature",
-      "value": 0,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#moonshot-v1-128k-vision-preview",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "moonshot-v1-128k-vision-preview",
-      "field": "defaultTopP",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#moonshot-v1-128k-vision-preview",
       "verification": "inherited-not-reverified"
     },
     {
@@ -1423,9 +1064,9 @@
       "apiModelId": "llama3.1:70b",
       "field": "contextWindow",
       "value": 131072,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/ollama.json#llama3.1:70b",
-      "verification": "inherited-not-reverified"
+      "reason": "Ollama 模型权重的最大上下文，部署可用上限另由 num_ctx 与显存决定",
+      "evidence": "https://ollama.com/library/llama3.1:70b/blobs/de20d2cf2dc4",
+      "verification": "officially-verified-access-contract"
     },
     {
       "accessId": "provider-local-ollama",
@@ -1470,6 +1111,33 @@
     },
     {
       "accessId": "provider-openai-codex-plan-001",
+      "apiModelId": "gpt-6.1-terra",
+      "field": "contextWindow",
+      "value": 500000,
+      "reason": "Codex 模型目录默认窗口，按订阅接入独立配置",
+      "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-openai-codex-plan-001",
+      "apiModelId": "gpt-6.1-terra",
+      "field": "maxInputTokens",
+      "value": null,
+      "reason": "Codex 未给出独立输入上限",
+      "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+      "verification": "unknown-access-contract"
+    },
+    {
+      "accessId": "provider-openai-codex-plan-001",
+      "apiModelId": "gpt-6.1-terra",
+      "field": "maxOutputTokens",
+      "value": 128000,
+      "reason": "订阅单次输出上限未单列，保留原有规划预算",
+      "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-openai-codex-plan-001",
       "apiModelId": "gpt-6.1-sol",
       "field": "capabilities",
       "value": [
@@ -1484,6 +1152,33 @@
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/openai-codex.json#gpt-6.1-sol",
       "verification": "inherited-not-reverified"
+    },
+    {
+      "accessId": "provider-openai-codex-plan-001",
+      "apiModelId": "gpt-6.1-sol",
+      "field": "contextWindow",
+      "value": 500000,
+      "reason": "Codex 模型目录默认窗口，按订阅接入独立配置",
+      "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-openai-codex-plan-001",
+      "apiModelId": "gpt-6.1-sol",
+      "field": "maxInputTokens",
+      "value": null,
+      "reason": "Codex 未给出独立输入上限",
+      "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+      "verification": "unknown-access-contract"
+    },
+    {
+      "accessId": "provider-openai-codex-plan-001",
+      "apiModelId": "gpt-6.1-sol",
+      "field": "maxOutputTokens",
+      "value": 128000,
+      "reason": "订阅单次输出上限未单列，保留原有规划预算",
+      "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-openai-codex-plan-001",
@@ -1504,6 +1199,33 @@
     },
     {
       "accessId": "provider-openai-codex-plan-001",
+      "apiModelId": "gpt-6-sol",
+      "field": "contextWindow",
+      "value": 272000,
+      "reason": "Codex 模型目录默认窗口，按订阅接入独立配置",
+      "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-openai-codex-plan-001",
+      "apiModelId": "gpt-6-sol",
+      "field": "maxInputTokens",
+      "value": null,
+      "reason": "Codex 未给出独立输入上限",
+      "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+      "verification": "unknown-access-contract"
+    },
+    {
+      "accessId": "provider-openai-codex-plan-001",
+      "apiModelId": "gpt-6-sol",
+      "field": "maxOutputTokens",
+      "value": 128000,
+      "reason": "订阅单次输出上限未单列，保留原有规划预算",
+      "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-openai-codex-plan-001",
       "apiModelId": "gpt-6-luna",
       "field": "capabilities",
       "value": [
@@ -1521,6 +1243,60 @@
     },
     {
       "accessId": "provider-openai-codex-plan-001",
+      "apiModelId": "gpt-6-luna",
+      "field": "contextWindow",
+      "value": 272000,
+      "reason": "Codex 模型目录默认窗口，按订阅接入独立配置",
+      "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-openai-codex-plan-001",
+      "apiModelId": "gpt-6-luna",
+      "field": "maxInputTokens",
+      "value": null,
+      "reason": "Codex 未给出独立输入上限",
+      "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+      "verification": "unknown-access-contract"
+    },
+    {
+      "accessId": "provider-openai-codex-plan-001",
+      "apiModelId": "gpt-6-luna",
+      "field": "maxOutputTokens",
+      "value": 128000,
+      "reason": "订阅单次输出上限未单列，保留原有规划预算",
+      "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-openai-codex-plan-001",
+      "apiModelId": "gpt-6-astra",
+      "field": "contextWindow",
+      "value": 272000,
+      "reason": "Codex 模型目录默认窗口，按订阅接入独立配置",
+      "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-openai-codex-plan-001",
+      "apiModelId": "gpt-6-astra",
+      "field": "maxInputTokens",
+      "value": null,
+      "reason": "Codex 未给出独立输入上限",
+      "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+      "verification": "unknown-access-contract"
+    },
+    {
+      "accessId": "provider-openai-codex-plan-001",
+      "apiModelId": "gpt-6-astra",
+      "field": "maxOutputTokens",
+      "value": 128000,
+      "reason": "订阅单次输出上限未单列，保留原有规划预算",
+      "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-openai-codex-plan-001",
       "apiModelId": "gpt-reserve",
       "field": "contextWindow",
       "value": 272000,
@@ -1533,9 +1309,27 @@
       "apiModelId": "gpt-5.6-luna",
       "field": "contextWindow",
       "value": 272000,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openai-codex.json#gpt-5.6-luna",
-      "verification": "inherited-not-reverified"
+      "reason": "Codex 模型目录默认窗口，按订阅接入独立配置",
+      "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-openai-codex-plan-001",
+      "apiModelId": "gpt-5.6-luna",
+      "field": "maxInputTokens",
+      "value": null,
+      "reason": "Codex 未给出独立输入上限",
+      "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+      "verification": "unknown-access-contract"
+    },
+    {
+      "accessId": "provider-openai-codex-plan-001",
+      "apiModelId": "gpt-5.6-luna",
+      "field": "maxOutputTokens",
+      "value": 128000,
+      "reason": "订阅单次输出上限未单列，保留原有规划预算",
+      "evidence": "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-openai-codex-plan-001",
@@ -3386,21 +3180,39 @@
     },
     {
       "accessId": "provider-siliconflow-001",
-      "apiModelId": "Qwen/Qwen3-Coder-480B-A35B-Instruct",
-      "field": "defaultTopP",
-      "value": 0.7,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/siliconflow.json#Qwen/Qwen3-Coder-480B-A35B-Instruct",
-      "verification": "inherited-not-reverified"
+      "apiModelId": "Qwen/Qwen3.8-27B",
+      "field": "serviceType",
+      "value": [
+        "chat"
+      ],
+      "reason": "硅基流动国内模型目录列明的独立托管参数",
+      "evidence": "https://www.siliconflow.cn/models",
+      "verification": "officially-verified-access-contract"
     },
     {
       "accessId": "provider-siliconflow-001",
-      "apiModelId": "Qwen/Qwen3-235B-A22B-Instruct-2507",
-      "field": "defaultTopP",
-      "value": 0.7,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/siliconflow.json#Qwen/Qwen3-235B-A22B-Instruct-2507",
-      "verification": "inherited-not-reverified"
+      "apiModelId": "Qwen/Qwen3.8-27B",
+      "field": "contextWindow",
+      "value": 262144,
+      "reason": "硅基流动国内模型目录列明的独立托管参数",
+      "evidence": "https://www.siliconflow.cn/models",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-siliconflow-001",
+      "apiModelId": "Qwen/Qwen3.8-27B",
+      "field": "capabilities",
+      "value": [
+        "chat",
+        "vision",
+        "video_understanding",
+        "tool_use",
+        "reasoning",
+        "long_context"
+      ],
+      "reason": "硅基流动国内模型目录列明的独立托管参数",
+      "evidence": "https://www.siliconflow.cn/models",
+      "verification": "officially-verified-access-contract"
     },
     {
       "accessId": "provider-siliconflow-001",
@@ -3489,6 +3301,15 @@
     },
     {
       "accessId": "provider-volcengine-001",
+      "apiModelId": "doubao-seed-2.1-pro",
+      "field": "maxInputTokens",
+      "value": 262144,
+      "reason": "方舟按量 260628 日期版本的单独输入上限为 256K，按每 K 1024 token 换算。",
+      "evidence": "https://docs.volcengine.com/docs/zh/ark/model-list.md",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-001",
       "apiModelId": "doubao-seed-2.1-turbo",
       "field": "serviceType",
       "value": [
@@ -3496,15 +3317,6 @@
         "reasoning",
         "vision"
       ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/volcengine.json#doubao-seed-2.1-turbo",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-volcengine-001",
-      "apiModelId": "doubao-seed-2.1-turbo",
-      "field": "maxOutputTokens",
-      "value": 262144,
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/volcengine.json#doubao-seed-2.1-turbo",
       "verification": "inherited-not-reverified"
@@ -3545,6 +3357,15 @@
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/volcengine.json#doubao-seed-2.1-turbo",
       "verification": "inherited-not-reverified"
+    },
+    {
+      "accessId": "provider-volcengine-001",
+      "apiModelId": "doubao-seed-2.1-turbo",
+      "field": "maxInputTokens",
+      "value": 262144,
+      "reason": "方舟按量 260628 日期版本的单独输入上限为 256K，按每 K 1024 token 换算。",
+      "evidence": "https://docs.volcengine.com/docs/zh/ark/model-list.md",
+      "verification": "officially-verified-access-contract"
     },
     {
       "accessId": "provider-volcengine-001",
@@ -4766,6 +4587,15 @@
     },
     {
       "accessId": "provider-dashscope-token-plan-001",
+      "apiModelId": "glm-5.2",
+      "field": "maxOutputTokens",
+      "value": 32768,
+      "reason": "保留百炼套餐既有输出预算，套餐独立上限待核",
+      "evidence": "compute/coding-plans/dashscope-token-plan.json#glm-5.2",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-dashscope-token-plan-001",
       "apiModelId": "qwen3.8-max",
       "field": "serviceType",
       "value": [
@@ -5372,19 +5202,19 @@
       "accessId": "provider-moonshot-coding-001",
       "apiModelId": "kimi-for-coding",
       "field": "contextWindow",
-      "value": 262144,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/moonshot-coding.json#kimi-for-coding",
-      "verification": "inherited-not-reverified"
+      "value": 1048576,
+      "reason": "Kimi Code 公布的最高窗口，实际取决于套餐",
+      "evidence": "https://www.kimi.com/code/docs/en/kimi-code/models",
+      "verification": "officially-verified-access-contract"
     },
     {
       "accessId": "provider-moonshot-coding-001",
       "apiModelId": "kimi-for-coding",
       "field": "maxOutputTokens",
-      "value": 32768,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/moonshot-coding.json#kimi-for-coding",
-      "verification": "inherited-not-reverified"
+      "value": null,
+      "reason": "套餐没有公布独立的最大输出值",
+      "verification": "unknown-access-contract",
+      "evidence": "https://www.kimi.com/code/docs/en/kimi-code/models"
     },
     {
       "accessId": "provider-moonshot-coding-001",
@@ -5397,10 +5227,11 @@
         "tool_use",
         "agent",
         "long_context",
-        "vision"
+        "vision",
+        "video_understanding"
       ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/moonshot-coding.json#kimi-for-coding",
+      "reason": "Kimi Code 已确认图像和视频，保留其他旧标签",
+      "evidence": "https://www.kimi.com/code/docs/en/kimi-code/models",
       "verification": "inherited-not-reverified"
     },
     {

@@ -178,7 +178,7 @@
       "id": "glm-5.2",
       "spec": {
         "contextWindow": 1048576,
-        "maxOutputTokens": 32768,
+        "maxOutputTokens": 128000,
         "capabilities": [
           "reasoning",
           "deep_thinking",

@@ -24,11 +24,11 @@
   "models": [
     {
       "modelName": "qianfan-code-latest",
-      "displayName": "Auto (自动路由)",
+      "displayName": "千帆 Coding Plan（控制台选型）",
       "serviceType": [
         "chat"
       ],
-      "description": "千帆 Coding Plan 自动路由模型，后端自动选择最优模型",
+      "description": "使用千帆控制台订阅管理中选择的模型，切换后约一分钟生效",
       "capabilities": [
         "chat",
         "reasoning",
@@ -42,7 +42,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "DeepSeek V3.2（千帆 Coding Plan 渠道），倍率 ×1",
+      "description": "DeepSeek V3.2，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
       "capabilities": [
         "chat",
         "reasoning",
@@ -57,7 +57,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "DeepSeek V4 Flash（千帆 Coding Plan 渠道），倍率 ×1",
+      "description": "DeepSeek V4 Flash，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
       "capabilities": [
         "chat",
         "reasoning",
@@ -72,7 +72,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "百度 ERNIE 4.5 Turbo（千帆 Coding Plan 渠道）；套餐当前不支持图像理解",
+      "description": "文心 ERNIE 4.5 Turbo，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
       "capabilities": [
         "chat",
         "code",
@@ -86,7 +86,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "智谱 GLM-5（千帆 Coding Plan 渠道）",
+      "description": "GLM-5，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
       "capabilities": [
         "chat",
         "reasoning",
@@ -117,7 +117,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "Kimi K2.5（千帆 Coding Plan 渠道）",
+      "description": "Kimi K2.5，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
       "capabilities": [
         "chat",
         "reasoning",
@@ -134,7 +134,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "Kimi K2.6（千帆 Coding Plan 渠道），倍率 ×5",
+      "description": "Kimi K2.6，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
       "capabilities": [
         "chat",
         "reasoning",
@@ -150,7 +150,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "MiniMax M2.5（千帆 Coding Plan 渠道）",
+      "description": "MiniMax M2.5，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
       "capabilities": [
         "chat",
         "reasoning",
@@ -165,7 +165,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "MiniMax M2.7（千帆 Coding Plan 渠道），倍率 ×2",
+      "description": "MiniMax M2.7，旧版千帆 Coding Plan 兼容记录，是否可用以存量账号为准",
       "capabilities": [
         "chat",
         "reasoning",

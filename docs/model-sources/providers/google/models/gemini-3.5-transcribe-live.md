@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`gemini-3.5-transcribe-live`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**共享规格**　更新日志明确该 ID 的实时语音转写和语音编辑。旧型号页现转向 Gemini Transcribe Live 1，未继承新版输入输出限额，未推定原版已关闭。 [g-change-v151](../SOURCES.md#g-change-v151) [g-deprecations-v151](../SOURCES.md#g-deprecations-v151) [g-gemini-3-5-transcribe-live-v151](../SOURCES.md#g-gemini-3-5-transcribe-live-v151)
 
 ## 适用接入面
 
@@ -28,7 +32,13 @@
   "spec.capabilities": [
     "asr",
     "realtime"
-  ]
+  ],
+  "spec.description": "Gemini 3.5 Transcribe Live，流式语音转写，接入需适配 Live API",
+  "match": {
+    "exact": [
+      "gemini-3.5-transcribe-live"
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -37,7 +47,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-3.5-transcribe-live` | 未声明 / 未声明 | 非计价主数据 | `id`→[google-models](../SOURCES.md#google-models) | [google-models](../SOURCES.md#google-models) | partial | `7f6905e778e382ae48d6529c5df7cc015a591184883c2815831b9830e0bdd3fd` |
+| `gemini-3.5-transcribe-live` | 未声明 / 未声明 | 非计价主数据 | `id`→[g-change-v151](../SOURCES.md#g-change-v151)、`spec.serviceType`→[g-change-v151](../SOURCES.md#g-change-v151) | [google-models](../SOURCES.md#google-models)、[g-change-v151](../SOURCES.md#g-change-v151)、[g-deprecations-v151](../SOURCES.md#g-deprecations-v151)、[g-gemini-3-5-transcribe-live-v151](../SOURCES.md#g-gemini-3-5-transcribe-live-v151) | partial | `c9f1710f74fbf40e6bc4aa2228baa699ebd54c8d2bef25e3907ae3527566530f` |
 
 ## 下次更新核查
 
@@ -52,7 +62,7 @@
 {
   "formatVersion": 1,
   "supplier": "google",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -74,7 +74,7 @@
   "spec.defaultTemperature": 1,
   "routing.tier": "flagship",
   "routing.routingPriority": 50,
-  "routing.eligibleForAgent": true,
+  "routing.eligibleForAgent": false,
   "routing.reasoning": {
     "supportedModes": [
       "auto",
@@ -91,11 +91,13 @@
 ```
 <!-- source-details:end -->
 
+2026-12-26 批次 151 同步关闭历史规格在 V1 中的自动路由资格。
+
 <!-- source-config: compute/model-specs/xiaomi.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mimo-v2.5-pro` | 1000000 / 131072 | 非计价主数据 | `id`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`spec.contextWindow`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`spec.maxOutputTokens`→[xiaomi-models](../SOURCES.md#xiaomi-models) | [xiaomi-models](../SOURCES.md#xiaomi-models) | partial | `b7fb772af4eb3e1490c6525fb34555491e7d5537708d1f52458290f9b365a287` |
+| `mimo-v2.5-pro` | 1000000 / 131072 | 非计价主数据 | `id`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`spec.contextWindow`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`spec.maxOutputTokens`→[xiaomi-models](../SOURCES.md#xiaomi-models) | [xiaomi-models](../SOURCES.md#xiaomi-models) | partial | `9630464062f3e5b4d15d9d40e0118245e7b23ae7235d06a39d7a03bb81f16864` |
 
 ## 下次更新核查
 

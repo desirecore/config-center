@@ -3,12 +3,16 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`kling-v2-5-turbo`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
 - [compute/providers/kling.json](../access/providers--kling.md)
 - [compute/model-specs/kling.json](../access/model-specs--kling.md)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格和接入**  官方视频表确认 ID，支持 5 或 10 秒、720p 或 1080p。国际站按秒报价无法证明中国区固定每次 1.5 元，撤去该金额。 [kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-25-v151](../SOURCES.md#kling-25-v151)、[kling-price-v151](../SOURCES.md#kling-price-v151)
 
 ## 字段级来源记录
 
@@ -26,17 +30,20 @@
   "serviceType": [
     "video_gen"
   ],
+  "description": "可灵 2.5 Turbo，最长 10 秒，最高 1080p",
   "capabilities": [
     "video_generation",
     "chinese_optimized",
     "high_quality",
     "fast"
   ],
-  "extra.maxVideoDuration": 10,
-  "extra.supportedResolutions": [
-    "720p",
-    "1080p"
-  ]
+  "extra": {
+    "maxVideoDuration": 10,
+    "supportedResolutions": [
+      "720p",
+      "1080p"
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -45,7 +52,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kling-v2-5-turbo` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [kling](../SOURCES.md#kling) | pending | `00b00d9b2b83b93e91ae61329895c7bfaefe81155de48e732cdff64892cb2e2a` |
+| `kling-v2-5-turbo` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[kling-map-v151](../SOURCES.md#kling-map-v151)、`extra.maxVideoDuration`→[kling-map-v151](../SOURCES.md#kling-map-v151)、`extra.supportedResolutions`→[kling-map-v151](../SOURCES.md#kling-map-v151) | [kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-25-v151](../SOURCES.md#kling-25-v151)、[kling-price-v151](../SOURCES.md#kling-price-v151)、[kling](../SOURCES.md#kling) | partial | `30a7d73d439a0c0dc7def8623e4f8ecbda71337e58afaa5a7db796acf64f30f9` |
 
 ### compute/model-specs/kling.json
 
@@ -56,15 +63,18 @@
 <!-- source-details: {"config":"compute/model-specs/kling.json","id":"kling-v2-5-turbo"} -->
 ```json
 {
-  "spec.serviceType": [
-    "video_gen"
-  ],
-  "spec.capabilities": [
-    "video_generation",
-    "chinese_optimized",
-    "high_quality",
-    "fast"
-  ]
+  "spec": {
+    "capabilities": [
+      "video_generation",
+      "chinese_optimized",
+      "high_quality",
+      "fast"
+    ],
+    "serviceType": [
+      "video_gen"
+    ],
+    "description": "可灵 2.5 Turbo，最长 10 秒，最高 1080p"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -73,7 +83,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kling-v2-5-turbo` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [kling](../SOURCES.md#kling) | pending | `260bdee07eff1aff77e32c2c95393ca0a90ae014c9ee28ecc921884f16f18699` |
+| `kling-v2-5-turbo` | 未声明 / 未声明 | 非计价主数据 | `id`→[kling-map-v151](../SOURCES.md#kling-map-v151) | [kling-map-v151](../SOURCES.md#kling-map-v151)、[kling-25-v151](../SOURCES.md#kling-25-v151)、[kling-price-v151](../SOURCES.md#kling-price-v151)、[kling](../SOURCES.md#kling) | partial | `63513c174bccaa3b5b2f8af697cbaacd89de8a3136e4c2b015d8692e19eff97a` |
 
 ## 下次更新核查
 
@@ -88,7 +98,7 @@
 {
   "formatVersion": 1,
   "supplier": "kling",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

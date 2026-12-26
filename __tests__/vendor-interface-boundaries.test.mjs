@@ -43,13 +43,13 @@ test('MiniMax M2.x output limit follows the official max_tokens cap and retired 
   assert.equal(her.contextWindow, undefined)
   assert.equal(her.maxOutputTokens, undefined)
 })
-test('North canonical IDs match official API IDs without broad alias inheritance', () => {
+test('North versioned API IDs match exactly alongside legacy configuration names', () => {
   const rows = read('compute/model-specs/cohere.json').specs
   assert.equal(rows.some((r) => r.id === 'north-mini-code'), false)
   const mini = rows.find((r) => r.id === 'north-mini-code-1-0')
-  assert.deepEqual(mini.match.exact, ['north-mini-code-1-0', 'north-mini-code'])
+  assert.deepEqual(mini.match.exact, ['north-mini-code-1-0', 'north-mini-code', 'north-mini-code-1.0'])
   assert.equal(mini.match.patterns, undefined)
   assert.equal(mini.spec.supportsReasoning, undefined)
-  assert.deepEqual(rows.find((r) => r.id === 'north-small-translate-1-0').match.exact, ['north-small-translate-1-0'])
+  assert.deepEqual(rows.find((r) => r.id === 'north-small-translate-1-0').match.exact, ['north-small-translate-1-0', 'north-small-translate-1.0'])
   assert.equal(read('compute/providers/cohere.json').models.some((r) => r.modelName.startsWith('north-')), false)
 })

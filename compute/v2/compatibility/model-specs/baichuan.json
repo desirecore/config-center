@@ -1,5 +1,5 @@
 {
-  "description": "百川智能 Baichuan 系列模型规格。参数来源：config-center compute/providers/baichuan.json。M3/M2 系列为医疗增强大模型，235B 参数，支持多模态。",
+  "description": "百川 M2 与 M3 系列规格。32k 按十进制换算，仅登记上下文总量。",
   "specs": [
     {
       "displayName": "百川 M3-Plus",
@@ -12,7 +12,6 @@
       "id": "Baichuan-M3-Plus",
       "spec": {
         "contextWindow": 32000,
-        "maxOutputTokens": 32000,
         "capabilities": [
           "chat",
           "reasoning",
@@ -26,7 +25,7 @@
           "chat"
         ],
         "defaultTemperature": 0.3,
-        "description": "百川智能M3-Plus医疗增强模型，235B参数，幻觉率仅2.6%"
+        "description": "Baichuan-M3-Plus，32K 上下文"
       }
     },
     {
@@ -40,7 +39,6 @@
       "id": "Baichuan-M3",
       "spec": {
         "contextWindow": 32000,
-        "maxOutputTokens": 32000,
         "capabilities": [
           "chat",
           "reasoning",
@@ -53,7 +51,7 @@
           "chat"
         ],
         "defaultTemperature": 0.3,
-        "description": "百川智能M3新一代开源医疗增强模型，235B参数"
+        "description": "Baichuan-M3，32K 上下文"
       }
     },
     {
@@ -67,7 +65,6 @@
       "id": "Baichuan-M2-Plus",
       "spec": {
         "contextWindow": 32000,
-        "maxOutputTokens": 32000,
         "capabilities": [
           "chat",
           "reasoning",
@@ -79,7 +76,7 @@
           "chat"
         ],
         "defaultTemperature": 0.3,
-        "description": "百川智能M2-Plus旗舰模型，最强推理和创作能力"
+        "description": "Baichuan-M2-Plus，32K 上下文"
       }
     },
     {
@@ -93,7 +90,6 @@
       "id": "Baichuan-M2",
       "spec": {
         "contextWindow": 32000,
-        "maxOutputTokens": 32000,
         "capabilities": [
           "chat",
           "reasoning",
@@ -104,7 +100,7 @@
           "chat"
         ],
         "defaultTemperature": 0.3,
-        "description": "百川智能M2高性能通用模型"
+        "description": "Baichuan-M2，32K 上下文"
       }
     }
   ]

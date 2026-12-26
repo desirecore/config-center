@@ -3,7 +3,7 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`doubao-seed-1.6-flash`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
@@ -13,6 +13,12 @@
 ## 2026-12-26 批次 150 复核
 
 按量渠道的日期快照 1-6-flash-250715 于 3 月 31 日，250615、250828 于 9 月 21 日 下线。原公告对应具体版本，尚未确认本配置短名的实际映射、当前可用性或计价，保留 pending。[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226)
+
+## 2026-12-26 批次 151 复核
+
+**按量接入**  方舟下线表列出 1-6-flash-250615、250715、250828。未证实当前接入短名会路由至哪个版本，旧费率、调用资格待验。 [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)
+
+**共享规格**  方舟下线表列出 1-6-flash-250615、250715、250828。未证实该短名固定映射到公告快照，不能据替换型号回填共享窗口与输出。 [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)
 
 ## 字段级来源记录
 
@@ -51,7 +57,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-1.6-flash` | 256000 / 16000 | CNY：0.15 / 1.5 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `0149131b7325ed471f4a78e5514ff387f042ce5a48414c7f68558dc946abe43e` |
+| `doubao-seed-1.6-flash` | 256000 / 16000 | CNY：0.15 / 1.5 | 待核实 | [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `0149131b7325ed471f4a78e5514ff387f042ce5a48414c7f68558dc946abe43e` |
 
 ### compute/model-specs/volcengine.json
 
@@ -83,7 +89,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-1.6-flash` | 256000 / 16000 | 非计价主数据 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `741e3d542cb1c65f18dc55e7501f9c01857cfa66ed59c231634baddd8a25c327` |
+| `doubao-seed-1.6-flash` | 256000 / 16000 | 非计价主数据 | 待核实 | [ark-eosmd-v151](../SOURCES.md#ark-eosmd-v151)、[ark-table-v151](../SOURCES.md#ark-table-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `741e3d542cb1c65f18dc55e7501f9c01857cfa66ed59c231634baddd8a25c327` |
 
 ## 下次更新核查
 

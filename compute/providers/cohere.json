@@ -14,6 +14,9 @@
     "embedding",
     "rerank"
   ],
+  "tombstones": [
+    "rerank-v3.5"
+  ],
   "models": [
     {
       "modelName": "embed-v5.0-fast",
@@ -97,7 +100,7 @@
       "defaultTemperature": 0.3,
       "defaultTopP": 0.75,
       "extra": {
-        "pricingNotes": "Prices are per 1M tokens."
+        "pricingNotes": "Cohere Command A 发布时的美元费率，按每百万输入和输出 token 分别估算。当前账户结算价待核。"
       }
     },
     {
@@ -121,7 +124,7 @@
       "defaultTemperature": 0.3,
       "defaultTopP": 0.75,
       "extra": {
-        "pricingNotes": "Prices are per 1M tokens."
+        "pricingNotes": "Cohere Command R7B 发布时的美元费率，按每百万输入和输出 token 分别估算。当前账户结算价待核。"
       }
     },
     {
@@ -144,8 +147,5 @@
         "pricingNotes": "Embedding models are priced by embedded tokens; price is per 1M tokens. Compatibility API 不接受 dimensions 参数；返回默认维度，多维度选择需原生 Embed API。"
       }
     }
-  ],
-  "tombstones": [
-    "rerank-v3.5"
   ]
 }

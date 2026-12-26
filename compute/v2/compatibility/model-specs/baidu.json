@@ -1,5 +1,5 @@
 {
-  "description": "百度文心 ERNIE 系列模型规格。参数来源：config-center compute/providers/baidu.json。ernie-x1.1 为纯推理模型，defaultTemperature 为 null；ernie-5.0-thinking-latest 同时支持 chat 和 reasoning。",
+  "description": "百度文心 ERNIE 精确规格。已退役的按量 API 型号保留历史记录，各套餐独立核对。",
   "specs": [
     {
       "displayName": "文心 ERNIE 5.0",
@@ -140,6 +140,84 @@
         "defaultTemperature": null,
         "supportsReasoning": true,
         "description": "百度 ERNIE X1.1 深度思考推理模型，64K 上下文"
+      }
+    },
+    {
+      "displayName": "文心 ERNIE 5.1",
+      "match": {
+        "exact": [
+          "ernie-5.1"
+        ]
+      },
+      "id": "ernie-5.1",
+      "spec": {
+        "contextWindow": 131072,
+        "maxOutputTokens": 65536,
+        "serviceType": [
+          "chat",
+          "reasoning"
+        ],
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "tool_use",
+          "long_context"
+        ],
+        "supportsReasoning": true,
+        "description": "文心 ERNIE 5.1，支持文本生成、思考与函数调用"
+      }
+    },
+    {
+      "displayName": "文心 ERNIE Light DT 1.0",
+      "match": {
+        "exact": [
+          "ernie-light-dt-1.0"
+        ]
+      },
+      "id": "ernie-light-dt-1.0",
+      "spec": {
+        "contextWindow": 1000000,
+        "maxOutputTokens": 131072,
+        "serviceType": [
+          "chat",
+          "reasoning"
+        ],
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "tool_use",
+          "long_context"
+        ],
+        "supportsReasoning": true,
+        "description": "文心 ERNIE Light DT 1.0，支持文本生成、思考与函数调用"
+      }
+    },
+    {
+      "displayName": "文心 ERNIE 5.5 Flash Preview",
+      "match": {
+        "exact": [
+          "ernie-5.5-flash-preview"
+        ]
+      },
+      "id": "ernie-5.5-flash-preview",
+      "spec": {
+        "contextWindow": 1000000,
+        "maxOutputTokens": 1000000,
+        "serviceType": [
+          "chat",
+          "reasoning"
+        ],
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "tool_use",
+          "long_context"
+        ],
+        "supportsReasoning": true,
+        "description": "文心 ERNIE 5.5 Flash Preview，支持文本生成、思考与函数调用",
+        "extra": {
+          "samplingParametersDeprecated": true
+        }
       }
     }
   ]

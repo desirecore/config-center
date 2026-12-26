@@ -5,6 +5,10 @@
 - 精确模型 ID：`gpt-6.1-terra`。
 - 核验日期：2026-10-28；仅下表列出的字段取得官网证明，未进行收费 API 或订阅账号调用。
 
+## 2026-12-26 批次 151 核查
+
+**Codex 订阅**　官方 Codex 固定版本清单列默认窗口 500000，默认推理 low。仅开放客户端能表达的 low 至 max 交集，128000 是本仓输出预算，未核实账号硬上限。 [o-git-v151](../SOURCES.md#o-git-v151) [o-code-v151](../SOURCES.md#o-code-v151)
+
 ## 2026-12-26 批次 150 核查
 
 原厂 API 窗口 1050000，最大输出 128000。Standard 基础价每百万 token 输入 1 美元、输出 5 美元、缓存读 0.05 美元。本次核对不涉及订阅、批处理或特殊服务档位。[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)
@@ -83,8 +87,8 @@ Terra 原厂 API 明确窗口 1050000、最大输入 922000、最大输出 12800
   "serviceType": [
     "chat"
   ],
-  "description": "GPT-6.1 Terra，ChatGPT/Codex 订阅模型；实际可用性与额度以账户为准，未执行订阅账号调用验收",
-  "contextWindow": 1050000,
+  "description": "GPT-6.1 Terra，Codex 默认窗口 500000，订阅额度与实际可用性取决于账号",
+  "contextWindow": 500000,
   "maxOutputTokens": 128000,
   "capabilities": [
     "chat",
@@ -103,7 +107,7 @@ Terra 原厂 API 明确窗口 1050000、最大输入 922000、最大输出 12800
         "xhigh",
         "max"
       ],
-      "defaultEffort": "medium"
+      "defaultEffort": "low"
     }
   },
   "source": "preset"
@@ -115,7 +119,7 @@ Terra 原厂 API 明确窗口 1050000、最大输入 922000、最大输出 12800
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6.1-terra` | 1050000 / 128000 | USD：未声明 / 未声明 | `modelName`→[openai-terra61-codex](../SOURCES.md#openai-terra61-codex) | [openai-terra61-codex](../SOURCES.md#openai-terra61-codex) | partial | `76d5a9c2a279cd82b2c750f86bbcaf5e0bbd21cbafe58e3c3fdf121fa41bf64d` |
+| `gpt-6.1-terra` | 500000 / 128000 | USD：未声明 / 未声明 | `modelName`→[o-git-v151](../SOURCES.md#o-git-v151)、`contextWindow`→[o-git-v151](../SOURCES.md#o-git-v151)、`extra.reasoning.defaultEffort`→[o-git-v151](../SOURCES.md#o-git-v151) | [openai-terra61-codex](../SOURCES.md#openai-terra61-codex)、[o-git-v151](../SOURCES.md#o-git-v151)、[o-code-v151](../SOURCES.md#o-code-v151) | partial | `ea3beced0f82920447e1b81bd7f6ca4cf2e8ec24d335acc9bd4d6e0fd8e75c43` |
 
 ### compute/providers/openai.json
 

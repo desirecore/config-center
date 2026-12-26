@@ -30,7 +30,7 @@ export function reviewDeadlines(catalog, reviews, routes, today) {
   }
   for (const review of reviews) {
     const access = catalog.accesses.find(a => a.id === review.accessId)
-    if (!['计价', '停售'].includes(review.kind) || !review.action?.trim() ||
+    if (!['计价', '停售', '复核'].includes(review.kind) || !review.action?.trim() ||
         !Array.isArray(review.models) || !review.models.length) throw new Error('Incomplete supplier review')
     for (const id of review.models) {
       if (!access?.models.some(m => m.apiModelId === id)) throw new Error(`Stale supplier review: ${review.accessId}/${id}`)

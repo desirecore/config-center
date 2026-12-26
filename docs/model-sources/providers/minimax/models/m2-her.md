@@ -3,12 +3,16 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`M2-her`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 - 2026-10-18 补核：官网模型列表已标为下线，直连接入面已移除并写入 tombstones；规格中与官网矛盾的窗口和输出数值改为未声明，见下方「2026-10-18 下线与参数复核」。
 
 ## 适用接入面
 
 - [compute/model-specs/minimax.json](../access/model-specs--minimax.md)
+
+## 2026-12-26 批次 151 复核
+
+**共享规格**　官方历史清单已标下线。保留旧 ID 用于历史识别，不能用存量付费音乐通知推定其他旧型号仍开放。 [mm-list-v151](../SOURCES.md#mm-list-v151)
 
 ## 字段级来源记录
 
@@ -23,14 +27,17 @@
 <!-- source-details: {"config":"compute/model-specs/minimax.json","id":"M2-her"} -->
 ```json
 {
-  "spec.serviceType": [
-    "chat"
-  ],
-  "spec.capabilities": [
-    "chat",
-    "roleplay"
-  ],
-  "spec.defaultTemperature": 1
+  "spec": {
+    "capabilities": [
+      "chat",
+      "roleplay"
+    ],
+    "serviceType": [
+      "chat"
+    ],
+    "defaultTemperature": 1,
+    "description": "M2-her，原厂已下线，仅供历史配置识别。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -39,7 +46,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `M2-her` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [minimax-models](../SOURCES.md#minimax-models)；[minimax-model-list](../SOURCES.md#minimax-model-list)；[minimax-text-chat](../SOURCES.md#minimax-text-chat) | pending | `91c0e189025a45e5a2c49511266cfa4df39ffd9256f43b73b30bbe9f8a9050fe` |
+| `M2-her` | 未声明 / 未声明 | 非计价主数据 | `id`→[mm-list-v151](../SOURCES.md#mm-list-v151) | [minimax-models](../SOURCES.md#minimax-models)、[minimax-model-list](../SOURCES.md#minimax-model-list)、[minimax-text-chat](../SOURCES.md#minimax-text-chat)、[mm-list-v151](../SOURCES.md#mm-list-v151) | historical | `cffd44db0594692a61d2940ca06de617ec3cfacb6f79d4742fd686366efe9692` |
 
 ## 2026-10-18 下线与参数复核
 
@@ -61,7 +68,7 @@
 {
   "formatVersion": 1,
   "supplier": "minimax",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

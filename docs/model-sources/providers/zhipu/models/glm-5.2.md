@@ -5,6 +5,12 @@
 - 精确模型 ID：`glm-5.2`。
 - 核验日期：2026-10-03；本轮增量核验下列字段；未列字段及其他接入面的状态保持独立。
 
+## 2026-12-26 字段复核
+
+**共享规格** 官方列 1M 上下文和 128K 输出。共享输出从 32768 更正为十进制 128000，1M 的既有换算与服务商各自预算保持原值。 [zhipu-glm-5-2-review-20261226](../SOURCES.md#zhipu-glm-5-2-review-20261226)、[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)
+
+**订阅接入** 国际套餐切换指南未再次确认 5.2 的当前订阅权限。此前长上下文别名和套餐规划预算保留，未因原厂规格更新扩大。 [zhipu-coding-review-20261226](../SOURCES.md#zhipu-coding-review-20261226)、[zhipu-plan-review-20261226](../SOURCES.md#zhipu-plan-review-20261226)
+
 ## 适用接入面
 
 - [compute/providers/zhipu.json](../access/providers--zhipu.md)
@@ -105,7 +111,8 @@
       "none"
     ],
     "defaultEffort": "max"
-  }
+  },
+  "description": "GLM-5.2 (Coding)，国际 Coding Plan 历史配置，当前可用性以账号为准"
 }
 ```
 <!-- source-details:end -->
@@ -114,7 +121,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5.2` | 1000000 / 131072 | 套餐：未声明 / 未声明 | `extra.reasoning.supportedEfforts`→[glm52-intl-api](../SOURCES.md#glm52-intl-api)；`extra.reasoning.defaultEffort`→[glm52-intl-api](../SOURCES.md#glm52-intl-api) | [glm52-intl-api](../SOURCES.md#glm52-intl-api) | partial | `bae8a97306a4ccbf5961c877d671cccd391e0bdba93c64f20dd4fb7c73696239` |
+| `glm-5.2` | 1000000 / 131072 | 套餐：未声明 / 未声明 | `extra.reasoning.supportedEfforts`→[glm52-intl-api](../SOURCES.md#glm52-intl-api)、`extra.reasoning.defaultEffort`→[glm52-intl-api](../SOURCES.md#glm52-intl-api) | [glm52-intl-api](../SOURCES.md#glm52-intl-api)、[zhipu-coding-review-20261226](../SOURCES.md#zhipu-coding-review-20261226)、[zhipu-plan-review-20261226](../SOURCES.md#zhipu-plan-review-20261226) | partial | `2a3d429c7c4e6bca743a8e7c5c91cd23047bf1bd48a583d9356634cca63304eb` |
 
 ### compute/model-specs/zhipu.json
 
@@ -126,7 +133,7 @@
 ```json
 {
   "spec.contextWindow": 1048576,
-  "spec.maxOutputTokens": 32768,
+  "spec.maxOutputTokens": 128000,
   "spec.serviceType": [
     "chat"
   ],
@@ -162,7 +169,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5.2` | 1048576 / 32768 | 非计价主数据 | `id`→[glm53](../SOURCES.md#glm53) | [glm53](../SOURCES.md#glm53) | partial | `0ec480a9cc2984161ac129d087c28b3c9a561d55b7b595c16d9b0ffb4a5cadf5` |
+| `glm-5.2` | 1048576 / 128000 | 非计价主数据 | `id`→[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、`spec.maxOutputTokens`→[zhipu-glm-5-2-review-20261226](../SOURCES.md#zhipu-glm-5-2-review-20261226)、`spec.supportsReasoning`→[zhipu-glm-5-2-review-20261226](../SOURCES.md#zhipu-glm-5-2-review-20261226) | [glm53](../SOURCES.md#glm53)、[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、[zhipu-glm-5-2-review-20261226](../SOURCES.md#zhipu-glm-5-2-review-20261226) | partial | `b511b3e04fc1556ddf9f543faac4968badc226d3566c5529511c3b672ec355af` |
 
 官方明确默认 max：none/minimal 跳过思考，low/medium 映射 high，xhigh 映射 max。仅迁移客户端不读取的旧字段到已支持的 extra.reasoning。
 
@@ -181,7 +188,7 @@
 {
   "formatVersion": 1,
   "supplier": "zhipu",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

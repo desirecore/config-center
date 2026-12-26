@@ -3,11 +3,17 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`tc-code-latest`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
 - [compute/coding-plans/tencent-token.json](../access/coding-plans--tencent-token.md)
+
+## 2026-12-26 批次 151 复核
+
+**旧套餐**  腾讯云 OpenClaw 官方示例同时列出旧域名、OpenAI 协议和此 Auto ID。示例上下文与零价占位不代表平台硬限制或免费。 [old-auto-v151](../SOURCES.md#old-auto-v151)、[teprice-v151](../SOURCES.md#teprice-v151)
+
+**TokenHub 套餐**  当前通用个人套餐明确 Auto ID，额度按套餐档位抵扣。实际路由、输入输出限制与工具回放依赖账号。 [teplan-v151](../SOURCES.md#teplan-v151)、[teprice-v151](../SOURCES.md#teprice-v151)
 
 ## 字段级来源记录
 
@@ -39,7 +45,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `tc-code-latest` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [tencent](../SOURCES.md#tencent), [tencent-token-plan-doc](../SOURCES.md#tencent-token-plan-doc), [tokenhub-model-list](../SOURCES.md#tokenhub-model-list) | pending | `2d1b66426d85dad1936fac50182749e2858aa17d2d7acbb371ebe16ff6e8ce4f` |
+| `tc-code-latest` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[old-auto-v151](../SOURCES.md#old-auto-v151) | [old-auto-v151](../SOURCES.md#old-auto-v151)、[teprice-v151](../SOURCES.md#teprice-v151)、[tencent](../SOURCES.md#tencent)、[tencent-token-plan-doc](../SOURCES.md#tencent-token-plan-doc)、[tokenhub-model-list](../SOURCES.md#tokenhub-model-list) | partial | `2d1b66426d85dad1936fac50182749e2858aa17d2d7acbb371ebe16ff6e8ce4f` |
 
 - 2026-10-05 工具调用核对：`capabilities` 增加 `tool_use`。Token Plan 文档把 tc-code-latest 列为 Auto 智能路由的 Model ID，套餐适配 Claude Code、OpenCode 等编程工具；TokenHub 模型列表里套餐当前可用型号的能力支持均含 Function Calling。别名本身没有单独的能力表，依据是套餐文档。依据：[tencent-token-plan-doc](../SOURCES.md#tencent-token-plan-doc)、[tokenhub-model-list](../SOURCES.md#tokenhub-model-list)。本次只核对工具调用一项，其余标签仍是本仓产品标签，核验状态不变。
 
@@ -73,7 +79,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `tc-code-latest` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[tx-plan-20261226](../SOURCES.md#tx-plan-20261226) | [tx-plan-20261226](../SOURCES.md#tx-plan-20261226) | partial | `1edcba4d69a5258fac6e75870776783aec87a7f66922119b555dde5587b47797` |
+| `tc-code-latest` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[teplan-v151](../SOURCES.md#teplan-v151) | [teplan-v151](../SOURCES.md#teplan-v151)、[teprice-v151](../SOURCES.md#teprice-v151)、[tx-plan-20261226](../SOURCES.md#tx-plan-20261226) | partial | `1edcba4d69a5258fac6e75870776783aec87a7f66922119b555dde5587b47797` |
 
 ## 下次更新核查
 

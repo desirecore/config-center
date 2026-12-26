@@ -135,6 +135,58 @@ Hy4 与 Hy4.1 Flash 的 ID、上下文、独立输入输出上限、视觉、思
 
 Hy4 与 Hy4.1 Flash 的默认思考和推理档位，以及工具调用轮回填 reasoning_content 的要求。
 
+## 2026-12-26 批次 151 的逐项复核
+
+本节所列摘要取自官网网页读取器本次返回的正文行，去除行号、首尾空白和空行，保留链接文字后以 LF 拼接，按 UTF-8 计算 SHA-256。历史型号和迁移公告按具体接入面解释。 未执行付费调用。
+
+### legacy-v151
+
+[官方入口](https://cloud.tencent.com/document/api/1729/105701) · `fetched`。旧混元对话接口使用示例和模型限定。接口级说明不能证明所有日期快照的独立参数。
+
+### old-auto-v151
+
+[官方入口](https://cloud.tencent.com/document/product/1823/130062) · `fetched`。腾讯云 OpenClaw 官方配置示例列出旧域名、OpenAI 兼容协议和 Auto ID。示例数值不表示平台上限。
+
+### teplan-v151
+
+[官方入口](https://cloud.tencent.com/document/product/1823/130060) · `fetched`。TokenHub 个人套餐支持范围、通用套餐的 Auto、Hy4 及 Flash 名称与路由。
+
+### teprice-v151
+
+[官方入口](https://cloud.tencent.com/document/product/1823/133811) · `fetched`。通用个人套餐 Auto 按包型扣积分，Hy4 和 Flash 有独立计量和优惠说明。
+
+### temodels-v151
+
+[官方入口](https://cloud.tencent.com/document/product/1823/130051) · `fetched`。TokenHub 当前模型表，Hy3 的思考能力、256k 窗口、192k 输入、128k 输出。
+
+### te3ret-v151
+
+[官方入口](https://cloud.tencent.com/announce/detail/2602) · `fetched`。2026 年 12 月 30 日北京时间零点，TokenHub 的 Hy3 将对符合条件的用户改用 hy4-flash，未达条件可能报错。
+
+### te3preview-v151
+
+[官方入口](https://cloud.tencent.com/announce/detail/2391) · `fetched`。TokenHub 的 hy3-preview 于 8 月 31 日下线，后付费入口自动切换到 Hy3。
+
+### tereleases-v151
+
+[官方入口](https://cloud.tencent.com/document/product/1729/97765) · `fetched`。腾讯云产品动态，7 月 6 日支持 Hy3。
+
+### migration-v151
+
+[官方入口](https://cloud.tencent.com/document/product/1823/131382) · `fetched`。旧混元平台与 TokenHub 迁移边界，不支持的旧模型名称。
+
+### tedates-v151
+
+[官方入口](https://cloud.tencent.com/announce/detail/2301) · `fetched`。旧版混元下线通知。个人套餐短 ID 不足以证明旧按量日期版本的全部参数。
+
+### teapi-v151
+
+[官方入口](https://cloud.tencent.com/document/product/1823/130078) · `fetched`。TokenHub 协议支持表中的视觉型号和日期后缀。
+
+### adp-vision-v151
+
+[官方入口](https://cloud.tencent.com/announce/detail/2328) · `fetched`。腾讯云智能体开发平台的视觉模型迁移。仅核对历史名称，不能证明按量接口参数。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -321,6 +373,126 @@ Hy4 与 Hy4.1 Flash 的默认思考和推理档位，以及工具调用轮回填
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://cloud.tencent.com/document/product/1823/131208",
       "contentSha256": "f66b6265263ed7f426cb36476ac9b467b1edee05a410786cdb2176bbce339d40"
+    },
+    {
+      "id": "legacy-v151",
+      "url": "https://cloud.tencent.com/document/api/1729/105701",
+      "resolvedUrl": "https://cloud.tencent.com/document/api/1729/105701",
+      "kind": "official-doc",
+      "scope": "旧混元对话接口使用示例和模型限定。接口级说明不能证明所有日期快照的独立参数。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "b6dd582383516234d78db53f7d94f43aef22e9c8d0cf472d720e906c9158ef43"
+    },
+    {
+      "id": "old-auto-v151",
+      "url": "https://cloud.tencent.com/document/product/1823/130062",
+      "resolvedUrl": "https://cloud.tencent.com/document/product/1823/130062",
+      "kind": "official-doc",
+      "scope": "腾讯云 OpenClaw 官方配置示例列出旧域名、OpenAI 兼容协议和 Auto ID。示例数值不表示平台上限。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "efb69646de78b3b1178586a9b65d2b58ac81174957d24e264ba58af98e34b66f"
+    },
+    {
+      "id": "teplan-v151",
+      "url": "https://cloud.tencent.com/document/product/1823/130060",
+      "resolvedUrl": "https://cloud.tencent.com/document/product/1823/130060",
+      "kind": "official-doc",
+      "scope": "TokenHub 个人套餐支持范围、通用套餐的 Auto、Hy4 及 Flash 名称与路由。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "bafbdebf4466b5ed2afcf0d44c4001940ca4d105bcc384c7040a0706b93b9d4e"
+    },
+    {
+      "id": "teprice-v151",
+      "url": "https://cloud.tencent.com/document/product/1823/133811",
+      "resolvedUrl": "https://cloud.tencent.com/document/product/1823/133811",
+      "kind": "official-doc",
+      "scope": "通用个人套餐 Auto 按包型扣积分，Hy4 和 Flash 有独立计量和优惠说明。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "c8292f01a71eb47d84181dbeee5971b70039af1d43dcd35f43e8de0f46365e59"
+    },
+    {
+      "id": "temodels-v151",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "resolvedUrl": "https://cloud.tencent.com/document/product/1823/130051",
+      "kind": "official-doc",
+      "scope": "TokenHub 当前模型表，Hy3 的思考能力、256k 窗口、192k 输入、128k 输出。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "81cd4dbcfed37fbe992bf3aa90979701283116b44017d9286a5316d7c518b821"
+    },
+    {
+      "id": "te3ret-v151",
+      "url": "https://cloud.tencent.com/announce/detail/2602",
+      "resolvedUrl": "https://cloud.tencent.com/announce/detail/2602",
+      "kind": "official-announcement",
+      "scope": "2026 年 12 月 30 日北京时间零点，TokenHub 的 Hy3 将对符合条件的用户改用 hy4-flash，未达条件可能报错。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "b415aed9d10ea544748562fc7629a63816ce821f79bb576b60e2f4d507e740cf"
+    },
+    {
+      "id": "te3preview-v151",
+      "url": "https://cloud.tencent.com/announce/detail/2391",
+      "resolvedUrl": "https://cloud.tencent.com/announce/detail/2391",
+      "kind": "official-announcement",
+      "scope": "TokenHub 的 hy3-preview 于 8 月 31 日下线，后付费入口自动切换到 Hy3。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "a02f8c529ca7079fa1910e389e2f09a86d83a4b44e677946cf50c889b3e6e70e"
+    },
+    {
+      "id": "tereleases-v151",
+      "url": "https://cloud.tencent.com/document/product/1729/97765",
+      "resolvedUrl": "https://cloud.tencent.com/document/product/1823/130675",
+      "kind": "official-doc",
+      "scope": "腾讯云产品动态，7 月 6 日支持 Hy3。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "40b4f0d89acc15efcbda4b6945d292b428370716806e1b51149ee2c3fd9bb806"
+    },
+    {
+      "id": "migration-v151",
+      "url": "https://cloud.tencent.com/document/product/1823/131382",
+      "resolvedUrl": "https://cloud.tencent.com/document/product/1823/131382",
+      "kind": "official-doc",
+      "scope": "旧混元平台与 TokenHub 迁移边界，不支持的旧模型名称。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "253f294a3f1b4565418ef6081458a6cf6b68ad03e92ee93d811f500bb9245d52"
+    },
+    {
+      "id": "tedates-v151",
+      "url": "https://cloud.tencent.com/announce/detail/2301",
+      "resolvedUrl": "https://cloud.tencent.com/announce/detail/2301",
+      "kind": "official-announcement",
+      "scope": "旧版混元下线通知。个人套餐短 ID 不足以证明旧按量日期版本的全部参数。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "0fe4cf86e2167f2b73e36128f0bafcb064b5f8e96b6b683cc068fb1fe1bfc2b4"
+    },
+    {
+      "id": "teapi-v151",
+      "url": "https://cloud.tencent.com/document/product/1823/130078",
+      "resolvedUrl": "https://cloud.tencent.com/document/product/1823/130078",
+      "kind": "official-doc",
+      "scope": "TokenHub 协议支持表中的视觉型号和日期后缀。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "41e05e8002b671f8034e7fc0dd3816dc315b92d7836489e2d6b8e98a90c25349"
+    },
+    {
+      "id": "adp-vision-v151",
+      "url": "https://cloud.tencent.com/announce/detail/2328",
+      "resolvedUrl": "https://cloud.tencent.com/announce/detail/2328",
+      "kind": "official-announcement",
+      "scope": "腾讯云智能体开发平台的视觉模型迁移。仅核对历史名称，不能证明按量接口参数。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "d99af2972e098d38b28fd1c6e7f5bd9b3b839578847a4b93f7c53fffff2e044b"
     }
   ]
 }

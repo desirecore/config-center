@@ -12,21 +12,20 @@
 
 无该类记录。
 
-## 入口有读取记录，但本条模型无字段证明（3 条）
+## 入口有读取记录，但本条模型无字段证明（0 条）
 
-| 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
-| --- | --- | --- | --- |
-| [`BAAI/bge-m3`](../../model-sources/providers/siliconflow/models/baai--bge-m3.md) | [`compute/providers/siliconflow.json`](../../../compute/providers/siliconflow.json) | `contextWindow`、`inputPrice`、`maxOutputTokens`、`modelName`、`outputPrice` | [siliconflow](../../model-sources/providers/siliconflow/SOURCES.md#siliconflow)：fetched |
-| [`Qwen/Qwen3-235B-A22B-Instruct-2507`](../../model-sources/providers/siliconflow/models/qwen--qwen3-235b-a22b-instruct-2507.md) | [`compute/providers/siliconflow.json`](../../../compute/providers/siliconflow.json) | `contextWindow`、`defaultTemperature`、`defaultTopP`、`inputPrice`、`maxOutputTokens`、`modelName`、`outputPrice` | [siliconflow](../../model-sources/providers/siliconflow/SOURCES.md#siliconflow)：fetched |
-| [`Qwen/Qwen3-Coder-480B-A35B-Instruct`](../../model-sources/providers/siliconflow/models/qwen--qwen3-coder-480b-a35b-instruct.md) | [`compute/providers/siliconflow.json`](../../../compute/providers/siliconflow.json) | `contextWindow`、`defaultTemperature`、`defaultTopP`、`inputPrice`、`maxOutputTokens`、`modelName`、`outputPrice` | [siliconflow](../../model-sources/providers/siliconflow/SOURCES.md#siliconflow)：fetched |
+无该类记录。
 
 ## 仅确认 ID，参数来源未登记（0 条）
 
 无该类记录。
 
-## 已有部分参数证明，仍需区分未证明字段（0 条）
+## 已有部分参数证明，仍需区分未证明字段（2 条）
 
-无该类记录。
+| 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
+| --- | --- | --- | --- |
+| [`BAAI/bge-m3`](../../model-sources/providers/siliconflow/models/baai--bge-m3.md) | [`compute/providers/siliconflow.json`](../../../compute/providers/siliconflow.json) | `contextWindow`、`maxOutputTokens`、`outputPrice` | [siliconflow](../../model-sources/providers/siliconflow/SOURCES.md#siliconflow)：fetched；[sf-price-v151](../../model-sources/providers/siliconflow/SOURCES.md#sf-price-v151)：fetched；[sf-live-v151](../../model-sources/providers/siliconflow/SOURCES.md#sf-live-v151)：fetched |
+| [`Qwen/Qwen3.8-27B`](../../model-sources/providers/siliconflow/models/qwen--qwen3.8-27b.md) | [`compute/providers/siliconflow.json`](../../../compute/providers/siliconflow.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [sf-live-v151](../../model-sources/providers/siliconflow/SOURCES.md#sf-live-v151)：fetched；[sf-price-v151](../../model-sources/providers/siliconflow/SOURCES.md#sf-price-v151)：fetched |
 
 ## 历史身份/参数不证明当前可用性（0 条）
 

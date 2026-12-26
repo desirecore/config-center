@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`dall-e-3`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
+
+## 2026-12-26 批次 151 核查
+
+**共享规格**　原厂已于 2026-05-12 停止提供 DALL·E 3。仅保留图像生成的历史匹配，不恢复直连。 [o-dall-e-3-v151](../SOURCES.md#o-dall-e-3-v151) [o-deprecations-v151](../SOURCES.md#o-deprecations-v151)
 
 ## 适用接入面
 
@@ -28,7 +32,13 @@
   "spec.capabilities": [
     "image_generation",
     "text_rendering"
-  ]
+  ],
+  "spec.description": "DALL·E 3 已停服，仅保留历史图像模型规格",
+  "match": {
+    "exact": [
+      "dall-e-3"
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -37,7 +47,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `dall-e-3` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `e3cf1bb3e7c0ddd22ca967d5e8c48a9d90cde6b7e7a54dbe1d4a34f6324f98e5` |
+| `dall-e-3` | 未声明 / 未声明 | 非计价主数据 | `id`→[o-dall-e-3-v151](../SOURCES.md#o-dall-e-3-v151)、`spec.serviceType`→[o-dall-e-3-v151](../SOURCES.md#o-dall-e-3-v151) | [openai-models](../SOURCES.md#openai-models)、[o-dall-e-3-v151](../SOURCES.md#o-dall-e-3-v151)、[o-deprecations-v151](../SOURCES.md#o-deprecations-v151) | historical | `6dc28dfd88628dccebba8db460022496cd8fdaffb2a3d5247aa255a0f62213b1` |
 
 ## 下次更新核查
 
@@ -52,7 +62,7 @@
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

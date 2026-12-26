@@ -19,6 +19,18 @@ X2 的 65536 是最大输入，不是已公开的总窗口；本仓 contextWindo
 
 状态 `partial` 仅表示列出的字段已核实；不能推断整条配置、价格、账号权限或真实模型调用都已验收。`pending` 没有已核字段；`historical` 只作历史兼容参考。路由 tier/priority、产品标签和默认选择属于本仓策略，不伪装成官网数据。
 
+## 2026-12-26 旧记录逐项复核
+
+本轮仅更新 v1 HTTP 的 4.0Ultra。独立 X2 接入保持原配置。
+
+### xf-http-review-20261226
+
+[官方原文](https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html)（`fetched`）。星火 v1 HTTP 的 Ultra 调用名、非思考后端、采样与输出参数、内置插件及函数调用。
+
+### xf-index-review-20261226
+
+[官方原文](https://www.xfyun.cn/doc/spark/Web.html)（`fetched`）。星火 WebSocket 参数用于识别协议差异，不外推到 v1 HTTP。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -35,6 +47,26 @@ X2 的 65536 是最大输入，不是已公开的总窗口；本仓 contextWindo
       "checkedAt": "2026-10-03",
       "contentSha256": "324d06b132ff4ab16a0543157467283dc789153303cf456b44af45d1fc6f1548",
       "resolvedUrl": "https://www.xfyun.cn/doc/spark/X1http.html"
+    },
+    {
+      "id": "xf-http-review-20261226",
+      "url": "https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html",
+      "resolvedUrl": "https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html",
+      "kind": "official-doc",
+      "scope": "星火 v1 HTTP 的 Ultra 调用名、非思考后端、采样与输出参数、内置插件及函数调用。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "32ce01143a421ca74dddf837e07af13c2e334e5b2fdfe0ec3592a0181a4e242e"
+    },
+    {
+      "id": "xf-index-review-20261226",
+      "url": "https://www.xfyun.cn/doc/spark/Web.html",
+      "resolvedUrl": "https://www.xfyun.cn/doc/spark/Web.html",
+      "kind": "official-doc",
+      "scope": "星火 WebSocket 参数用于识别协议差异，不外推到 v1 HTTP。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "33b8b565f6d1fe3e3cda65ea339d1a49dbc3ce85abcbb86f2c82b89a1eb26baa"
     }
   ]
 }

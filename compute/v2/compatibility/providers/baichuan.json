@@ -19,9 +19,8 @@
       "serviceType": [
         "chat"
       ],
-      "description": "百川智能M3-Plus医疗增强模型，235B参数，幻觉率仅2.6%，API价格较前代下降70%",
+      "description": "Baichuan-M3-Plus，32K 上下文，调用自动触发医疗搜索并单独计费",
       "contextWindow": 32000,
-      "maxOutputTokens": 32000,
       "capabilities": [
         "chat",
         "reasoning",
@@ -35,7 +34,9 @@
       "outputPrice": 9,
       "defaultTemperature": 0.3,
       "defaultTopP": 0.85,
-      "extra": {}
+      "extra": {
+        "pricingNotes": "按全流程节点消耗的 token 总数计费。自动触发的医疗搜索另收 0.03 元/次。"
+      }
     },
     {
       "modelName": "Baichuan-M3",
@@ -43,9 +44,8 @@
       "serviceType": [
         "chat"
       ],
-      "description": "百川智能M3新一代开源医疗增强模型，235B参数",
+      "description": "Baichuan-M3，32K 上下文",
       "contextWindow": 32000,
-      "maxOutputTokens": 32000,
       "capabilities": [
         "chat",
         "reasoning",
@@ -66,9 +66,8 @@
       "serviceType": [
         "chat"
       ],
-      "description": "百川智能M2-Plus旗舰模型，最强推理和创作能力",
+      "description": "Baichuan-M2-Plus，32K 上下文，调用自动触发医疗搜索并单独计费",
       "contextWindow": 32000,
-      "maxOutputTokens": 32000,
       "capabilities": [
         "chat",
         "reasoning",
@@ -80,7 +79,9 @@
       "outputPrice": 30,
       "defaultTemperature": 0.3,
       "defaultTopP": 0.85,
-      "extra": {}
+      "extra": {
+        "pricingNotes": "按全流程节点消耗的 token 总数计费。自动触发的医疗搜索另收 0.03 元/次。"
+      }
     },
     {
       "modelName": "Baichuan-M2",
@@ -88,9 +89,8 @@
       "serviceType": [
         "chat"
       ],
-      "description": "百川智能M2模型，高性能通用模型",
+      "description": "Baichuan-M2，32K 上下文",
       "contextWindow": 32000,
-      "maxOutputTokens": 32000,
       "capabilities": [
         "chat",
         "reasoning",

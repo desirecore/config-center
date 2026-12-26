@@ -3,7 +3,7 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`image-01`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 历史迁移日期为 2026-10-03。本批只复核下列字段。
 
 ## 适用接入面
 
@@ -14,6 +14,12 @@
 ## 2026-12-26 复核
 
 国内按量接口每张 0.025 元。套餐配额仍待独立复核。
+
+## 2026-12-26 批次 151 复核
+
+**套餐**　M Plan 公布图片权益，但没有把这个旧 ID 的逐日配额与当前档位逐项对应。旧 Token Plan 的自动续费权益保留，撤去未证实的固定额度或等级承诺，账号权限待核。 [mm-sub-v151](../SOURCES.md#mm-sub-v151) [mm-legacy-v151](../SOURCES.md#mm-legacy-v151) [mm-faq-v151](../SOURCES.md#mm-faq-v151) [mm-list-v151](../SOURCES.md#mm-list-v151)
+
+**共享规格**　文生图接口列出精确 ID，提示词最多 1500 字符。图生图合同单独允许主题参考。不把按量价格写入原厂规格。 [mm-t2i-v151](../SOURCES.md#mm-t2i-v151) [mm-i2i-v151](../SOURCES.md#mm-i2i-v151) [mm-list-v151](../SOURCES.md#mm-list-v151)
 
 ## 字段级来源记录
 
@@ -79,10 +85,12 @@
   "serviceType": [
     "image_gen"
   ],
+  "description": "image-01，存量订阅的可用性和额度以账号权益为准。",
   "capabilities": [
     "image_generation",
     "subject_reference"
-  ]
+  ],
+  "source": "preset"
 }
 ```
 <!-- source-details:end -->
@@ -91,7 +99,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `image-01` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[minimax-models](../SOURCES.md#minimax-models) | [minimax-models](../SOURCES.md#minimax-models) | partial | `998850a3fd732aac58766b1f0295c4123c32a055cae21b774fc64abac44119ce` |
+| `image-01` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[minimax-models](../SOURCES.md#minimax-models) | [minimax-models](../SOURCES.md#minimax-models)、[mm-sub-v151](../SOURCES.md#mm-sub-v151)、[mm-legacy-v151](../SOURCES.md#mm-legacy-v151)、[mm-faq-v151](../SOURCES.md#mm-faq-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151) | partial | `f993b496afb27347f1c0313af45b61eb6525c3392a5a90245a85ddb2eae87a98` |
 
 ### compute/model-specs/minimax.json
 
@@ -102,22 +110,16 @@
 <!-- source-details: {"config":"compute/model-specs/minimax.json","id":"image-01"} -->
 ```json
 {
-  "spec.serviceType": [
-    "image_gen"
-  ],
-  "spec.capabilities": [
-    "image_generation",
-    "subject_reference",
-    "chinese_optimized"
-  ],
-  "routing.tier": "balanced",
-  "routing.routingPriority": 113,
-  "routing.eligibleForAgent": false,
-  "routing.reasoning": {
-    "supportedModes": [
-      "auto"
+  "spec": {
+    "capabilities": [
+      "image_generation",
+      "subject_reference",
+      "chinese_optimized"
     ],
-    "defaultMode": "auto"
+    "serviceType": [
+      "image_gen"
+    ],
+    "description": "文生图和图生图，提示词上限 1500 字符。"
   }
 }
 ```
@@ -127,7 +129,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `image-01` | 未声明 / 未声明 | 非计价主数据 | `id`→[minimax-models](../SOURCES.md#minimax-models) | [minimax-models](../SOURCES.md#minimax-models) | partial | `1a92120bd165c0b646c70a101b3f15c5069e9f35e4a788564d241a3e88b11a40` |
+| `image-01` | 未声明 / 未声明 | 非计价主数据 | `id`→[mm-t2i-v151](../SOURCES.md#mm-t2i-v151)、`spec.description`→[mm-t2i-v151](../SOURCES.md#mm-t2i-v151) | [minimax-models](../SOURCES.md#minimax-models)、[mm-t2i-v151](../SOURCES.md#mm-t2i-v151)、[mm-i2i-v151](../SOURCES.md#mm-i2i-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151) | partial | `32637eba0bcb646137278e6183f5ffa062184a3bc5ebb247403574c52ede6aed` |
 
 ## 下次更新核查
 

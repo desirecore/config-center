@@ -3,11 +3,15 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`kwai-coder`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
 ## 适用接入面
 
 - [compute/coding-plans/kwai-coding.json](../access/coding-plans--kwai-coding.md)
+
+## 2026-12-26 批次 151 复核
+
+**套餐接入**  国内指南确认 wanqing 的 /api/gateway/coding/v1，示例为 kat-coder-air-v1 等，未证实 kwai-coder 别名。活动页 404 不构成退役证明。 [kwai-code-v151](../SOURCES.md#kwai-code-v151)、[kwai-open-v151](../SOURCES.md#kwai-open-v151)、[kwai-plan-v151](../SOURCES.md#kwai-plan-v151)
 
 ## 字段级来源记录
 
@@ -37,7 +41,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `kwai-coder` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [kwai-current](../SOURCES.md#kwai-current) | pending | `a7fd011b64ff8af96ed9786ef4170cc6315474bda70685510959ac636d68c733` |
+| `kwai-coder` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [kwai-code-v151](../SOURCES.md#kwai-code-v151)、[kwai-open-v151](../SOURCES.md#kwai-open-v151)、[kwai-plan-v151](../SOURCES.md#kwai-plan-v151)、[kwai-current](../SOURCES.md#kwai-current) | pending | `a7fd011b64ff8af96ed9786ef4170cc6315474bda70685510959ac636d68c733` |
 
 ## 下次更新核查
 
@@ -52,7 +56,7 @@
 {
   "formatVersion": 1,
   "supplier": "kwai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

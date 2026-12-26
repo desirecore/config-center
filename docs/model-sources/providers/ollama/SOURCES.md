@@ -24,6 +24,22 @@
 
 状态 `partial` 仅表示列出的字段已核实；不能推断整条配置、价格、账号权限或真实模型调用都已验收。`pending` 没有已核字段；`historical` 只作历史兼容参考。路由 tier/priority、产品标签和默认选择属于本仓策略，不伪装成官网数据。
 
+## 2026-12-26 批次 151 逐项复核
+
+模型权重窗口与实际本地服务器分配的窗口分开，未读取用户部署。
+
+### ollama-70b-v151
+
+[官方入口](https://ollama.com/library/llama3.1:70b) · `fetched`。精确 70B 标签、模型大小、工具能力。
+
+### ollama-weight-v151
+
+[官方入口](https://ollama.com/library/llama3.1:70b/blobs/de20d2cf2dc4) · `fetched`。70B 模型页链接的具体权重信息，llama.context_length 为 131072。
+
+### ollama-runtime-v151
+
+[官方入口](https://docs.ollama.com/context-length) · `fetched`。默认运行窗口取决于硬件和配置，不能直接由模型权重推断。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -50,6 +66,36 @@
       "checkedAt": "2026-10-05",
       "contentSha256": "1621196d2098f28ef6e16f9320276e30b3c5363b237796cc1dbd76168094a259",
       "resolvedUrl": "https://ollama.com/library/llama3.1:70b"
+    },
+    {
+      "id": "ollama-70b-v151",
+      "url": "https://ollama.com/library/llama3.1:70b",
+      "resolvedUrl": "https://ollama.com/library/llama3.1:70b",
+      "kind": "official-doc",
+      "scope": "精确 70B 标签、模型大小、工具能力。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "4f2f6171f4bb0ba464ea6332ae8df9d42643e7f16dbf31487883344251eb0ca6"
+    },
+    {
+      "id": "ollama-weight-v151",
+      "url": "https://ollama.com/library/llama3.1:70b/blobs/de20d2cf2dc4",
+      "resolvedUrl": "https://ollama.com/library/llama3.1:70b/blobs/de20d2cf2dc4",
+      "kind": "official-doc",
+      "scope": "70B 模型页链接的具体权重信息，llama.context_length 为 131072。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "59dc7b39789e5bc60e25411fe1a021c3e8ecf333dc65f908b35970d5bee5c7dc"
+    },
+    {
+      "id": "ollama-runtime-v151",
+      "url": "https://docs.ollama.com/context-length",
+      "resolvedUrl": "https://docs.ollama.com/context-length",
+      "kind": "official-doc",
+      "scope": "默认运行窗口取决于硬件和配置，不能直接由模型权重推断。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "ef42639a3ebe7b00bec37caf13b20c60e4ddc3ce57a2d37fb8f6cef7e40d1ff1"
     }
   ]
 }

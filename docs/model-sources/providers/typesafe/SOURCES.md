@@ -18,6 +18,18 @@
 
 原厂型号页面列出三个固定版本及移动别名。每请求与每问题分别存在 64k / 32k 的默认预算，当前目录保留双重限制的文字证据，单一 contextWindow 和 maxOutputTokens 均不赋猜测值。三个型号的标准输入价格一致，输出免费。1.16 首发优惠截止 2026-12-31 UTC，按标准价存储并备注临时优惠。System One 文本结构化决策为当前客户端的实际接入范围，图片资产和 Box 不作为这里的客户端能力声明。
 
+## 2026-12-26 批次 151 逐项复核
+
+每请求和每问题是两种独立限制。保留原厂 64k 与 32k 记法，不写成一个通用聊天窗口，也不将需额外请求头的 262k 选项作为默认。
+
+### jev-contract-v151
+
+[官方入口](https://docs.typesafe.ai/models) · `fetched`。三款固定版本的双重上下文限制、题型区别、图像输入、标准价及首发优惠。
+
+### jev-api-v151
+
+[官方入口](https://docs.typesafe.ai/api/system-one) · `fetched`。System One 请求方式。原厂的可用题型与客户端当前调用范围独立。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -42,6 +54,26 @@
       "retrieval": "fetched",
       "checkedAt": "2026-12-18",
       "resolvedUrl": "https://docs.typesafe.ai/api/system-one"
+    },
+    {
+      "id": "jev-contract-v151",
+      "url": "https://docs.typesafe.ai/models",
+      "resolvedUrl": "https://docs.typesafe.ai/models",
+      "kind": "official-doc",
+      "scope": "三款固定版本的双重上下文限制、题型区别、图像输入、标准价及首发优惠。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "6542eb85d6599c13228950b6278eef9b90b7294ecaafcc4d968c652f89eab04f"
+    },
+    {
+      "id": "jev-api-v151",
+      "url": "https://docs.typesafe.ai/api/system-one",
+      "resolvedUrl": "https://docs.typesafe.ai/api/system-one",
+      "kind": "official-doc",
+      "scope": "System One 请求方式。原厂的可用题型与客户端当前调用范围独立。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "496247185b7773f79af847a2b5182d09c2dbe9e6bbaf876a2193de1714601820"
     }
   ]
 }

@@ -100,7 +100,7 @@
       "defaultTemperature": 0.3,
       "defaultTopP": 0.75,
       "extra": {
-        "pricingNotes": "Prices are per 1M tokens."
+        "pricingNotes": "Cohere Command A 发布时的美元费率，按每百万输入和输出 token 分别估算。当前账户结算价待核。"
       }
     },
     {
@@ -124,7 +124,7 @@
       "defaultTemperature": 0.3,
       "defaultTopP": 0.75,
       "extra": {
-        "pricingNotes": "Prices are per 1M tokens."
+        "pricingNotes": "Cohere Command R7B 发布时的美元费率，按每百万输入和输出 token 分别估算。当前账户结算价待核。"
       }
     },
     {
