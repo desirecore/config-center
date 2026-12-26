@@ -63,7 +63,7 @@
           ],
           "defaultEffort": "max"
         },
-        "pricingNotes": "国际 Coding Plan 使用套餐额度，国内按量价表不适用。"
+        "pricingNotes": "国际 Coding Plan 按输入、缓存输入、输出 token 加权后除以 10000 扣积分。发布的标准倍率为 6.9 / 1.7 / 24。非高峰模型用量按标准积分的 50% 抵扣，峰时为工作日 14:00–18:00（UTC+8）。"
       },
       "source": "preset"
     },
@@ -104,7 +104,8 @@
             "max"
           ],
           "defaultEffort": "max"
-        }
+        },
+        "pricingNotes": "国际 Coding Plan 按输入、缓存输入、输出 token 加权后除以 10000 扣积分。发布的标准倍率为 2.3 / 0.56 / 8。2026-11-24 至 2027-01-31 活动期间分别为 1.15 / 0.28 / 4。非高峰模型用量按标准积分的 50% 抵扣，峰时为工作日 14:00–18:00（UTC+8）。"
       },
       "source": "preset"
     },
@@ -136,7 +137,8 @@
           "defaultEffort": "max"
         },
         "adaptiveThinking": true,
-        "thinkingOnly": true
+        "thinkingOnly": true,
+        "pricingNotes": "国际 Coding Plan 按输入、缓存输入、输出 token 加权后除以 10000 扣积分。发布的标准倍率为 4.6 / 1.1 / 16。非高峰模型用量按标准积分的 50% 抵扣，峰时为工作日 14:00–18:00（UTC+8）。"
       },
       "source": "preset"
     }
