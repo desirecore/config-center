@@ -18,6 +18,10 @@
     "tts",
     "asr"
   ],
+  "tombstones": [
+    "mimo-v2.5-pro",
+    "mimo-v2.5"
+  ],
   "models": [
     {
       "modelName": "mimo-v2.6-pro",
@@ -142,28 +146,6 @@
       "extra": {}
     },
     {
-      "modelName": "mimo-v2.5-pro",
-      "displayName": "MiMo-V2.5-Pro",
-      "serviceType": [
-        "chat",
-        "reasoning"
-      ],
-      "description": "小米 MiMo-V2.5-Pro，1M 上下文，1T MoE 参数，计划于 2026-10-21 下线",
-      "contextWindow": 1000000,
-      "maxOutputTokens": 131072,
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "tool_use",
-        "code"
-      ],
-      "extra": {
-        "cachedInputPrice": 0.025
-      },
-      "inputPrice": 3,
-      "outputPrice": 6
-    },
-    {
       "modelName": "mimo-v2.5-tts",
       "displayName": "MiMo-V2.5-TTS",
       "serviceType": [
@@ -177,17 +159,48 @@
       ],
       "extra": {
         "voices": [
-          {"id": "mimo_default", "label": "MiMo 默认"},
-          {"id": "冰糖", "label": "冰糖"},
-          {"id": "茉莉", "label": "茉莉"},
-          {"id": "苏打", "label": "苏打"},
-          {"id": "白桦", "label": "白桦"},
-          {"id": "Mia", "label": "Mia"},
-          {"id": "Chloe", "label": "Chloe"},
-          {"id": "Milo", "label": "Milo"},
-          {"id": "Dean", "label": "Dean"}
+          {
+            "id": "mimo_default",
+            "label": "MiMo 默认"
+          },
+          {
+            "id": "冰糖",
+            "label": "冰糖"
+          },
+          {
+            "id": "茉莉",
+            "label": "茉莉"
+          },
+          {
+            "id": "苏打",
+            "label": "苏打"
+          },
+          {
+            "id": "白桦",
+            "label": "白桦"
+          },
+          {
+            "id": "Mia",
+            "label": "Mia"
+          },
+          {
+            "id": "Chloe",
+            "label": "Chloe"
+          },
+          {
+            "id": "Milo",
+            "label": "Milo"
+          },
+          {
+            "id": "Dean",
+            "label": "Dean"
+          }
         ],
-        "audioFormats": ["wav", "mp3", "pcm16le"],
+        "audioFormats": [
+          "wav",
+          "mp3",
+          "pcm16le"
+        ],
         "sampleRate": 24000,
         "endpoint": "/chat/completions",
         "authHeader": "api-key"
@@ -220,7 +233,10 @@
         "voice_design"
       ],
       "extra": {
-        "audioFormats": ["mp3", "wav"],
+        "audioFormats": [
+          "mp3",
+          "wav"
+        ],
         "sampleRate": 24000,
         "endpoint": "/chat/completions",
         "authHeader": "api-key"
@@ -238,7 +254,10 @@
         "voice_clone"
       ],
       "extra": {
-        "audioFormats": ["mp3", "wav"],
+        "audioFormats": [
+          "mp3",
+          "wav"
+        ],
         "sampleRate": 24000,
         "endpoint": "/chat/completions",
         "authHeader": "api-key"
