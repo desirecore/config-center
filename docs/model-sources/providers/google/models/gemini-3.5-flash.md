@@ -5,6 +5,10 @@
 - 精确模型 ID：`gemini-3.5-flash`。
 - 首次核验于 2026-10-03，2026-12-26 仅复核下文列出的变更。
 
+## 2026-12-26 批次 150 核查
+
+已单列转发目标 [`gemini-3.6-flash`](gemini-3.6-flash.md) 的预设和费率。本 ID 的价格字段仅为历史快照，已在配置中标明。[google-deprecations-20261226](../SOURCES.md#google-deprecations-20261226)
+
 ## 适用接入面
 
 - [compute/providers/google.json](../access/providers--google.md)
@@ -42,7 +46,7 @@
   "extra.cachePricing": {
     "inputCacheRead": 0.75
   },
-  "extra.pricingNotes": "Standard paid tier text/image/video price; audio input uses a separate Google pricing row.",
+  "extra.pricingNotes": "Google API 已转发至 gemini-3.6-flash。此兼容 ID 的价格为历史快照，转发后的实际结算待核实。",
   "extra.reasoning": {
     "supportedEfforts": [
       "minimal",
@@ -63,7 +67,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-3.5-flash` | 1048576 / 65536 | USD：1.5 / 9 | `modelName`→[google-models](../SOURCES.md#google-models)；`maxOutputTokens`→[gemini-3-5-flash-limits](../SOURCES.md#gemini-3-5-flash-limits)；`extra.thinkingOnly`→[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)；`extra.samplingParametersDeprecated`→[google-flash-params-20261226](../SOURCES.md#google-flash-params-20261226)；`extra.reasoning.defaultEffort`→[google-flash35-guide-20261226](../SOURCES.md#google-flash35-guide-20261226)；`extra.reasoning.supportedEfforts`→[google-flash35-guide-20261226](../SOURCES.md#google-flash35-guide-20261226) |[google-models](../SOURCES.md#google-models)；[gemini-3-5-flash-limits](../SOURCES.md#gemini-3-5-flash-limits)；[google-flash35-20261226](../SOURCES.md#google-flash35-20261226)；[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)；[google-flash-params-20261226](../SOURCES.md#google-flash-params-20261226)；[google-flash35-guide-20261226](../SOURCES.md#google-flash35-guide-20261226)；[google-changelog-20261226](../SOURCES.md#google-changelog-20261226)；[google-deprecations-20261226](../SOURCES.md#google-deprecations-20261226) | partial | `5959f8620d79f5bc1272204254f71fa0a84568d3339c2fd105a98773c0fc324e` |
+| `gemini-3.5-flash` | 1048576 / 65536 | USD：1.5 / 9 | `modelName`→[google-models](../SOURCES.md#google-models)、`maxOutputTokens`→[gemini-3-5-flash-limits](../SOURCES.md#gemini-3-5-flash-limits)、`extra.thinkingOnly`→[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)、`extra.samplingParametersDeprecated`→[google-flash-params-20261226](../SOURCES.md#google-flash-params-20261226)、`extra.reasoning.defaultEffort`→[google-flash35-guide-20261226](../SOURCES.md#google-flash35-guide-20261226)、`extra.reasoning.supportedEfforts`→[google-flash35-guide-20261226](../SOURCES.md#google-flash35-guide-20261226) | [google-models](../SOURCES.md#google-models)、[gemini-3-5-flash-limits](../SOURCES.md#gemini-3-5-flash-limits)、[google-flash35-20261226](../SOURCES.md#google-flash35-20261226)、[google-thinking-20261226](../SOURCES.md#google-thinking-20261226)、[google-flash-params-20261226](../SOURCES.md#google-flash-params-20261226)、[google-flash35-guide-20261226](../SOURCES.md#google-flash35-guide-20261226)、[google-changelog-20261226](../SOURCES.md#google-changelog-20261226)、[google-deprecations-20261226](../SOURCES.md#google-deprecations-20261226) | partial | `9535caf47a12cc0c386238cf48e018994b783b7dabe05c649bb665f22dfa3ad2` |
 
 ### compute/model-specs/google.json
 

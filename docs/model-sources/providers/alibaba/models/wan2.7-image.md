@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`wan2.7-image`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录日期为 2026-10-03。本次仅复核下列字段，未实测账号。
+
+## 2026-12-26 复核
+
+图像生成模型，北京按量原价每张 0.2 元。未核对所有可选尺寸、任务路径和账号权限。 [ali-wan2-7-image-20261226](../SOURCES.md#ali-wan2-7-image-20261226)
+
+Token Plan 个人版表列出该 ID 和图片生成。套餐独立限额未从按量接口推定。 [ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226)
 
 ## 适用接入面
 
@@ -39,7 +45,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `wan2.7-image` | 未声明 / 未声明 | CNY：未声明 / 未声明 | 待核实 | [qwen-models](../SOURCES.md#qwen-models) | pending | `f9f60e10e376176462649edb9b542e14a3bd407cef49ea24dc07f0ca4e928422` |
+| `wan2.7-image` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[ali-wan2-7-image-20261226](../SOURCES.md#ali-wan2-7-image-20261226)、`serviceType`→[ali-wan2-7-image-20261226](../SOURCES.md#ali-wan2-7-image-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-wan2-7-image-20261226](../SOURCES.md#ali-wan2-7-image-20261226) | partial | `f9f60e10e376176462649edb9b542e14a3bd407cef49ea24dc07f0ca4e928422` |
 
 ### compute/coding-plans/dashscope-token-plan.json
 
@@ -65,7 +71,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `wan2.7-image` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [qwen-models](../SOURCES.md#qwen-models) | pending | `8f40d359e7ae38bad346c9170d0e5251d5c7f0e7b4c67245044bd46d12c32446` |
+| `wan2.7-image` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226)、`serviceType`→[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226) | partial | `8f40d359e7ae38bad346c9170d0e5251d5c7f0e7b4c67245044bd46d12c32446` |
 
 ### compute/model-specs/qwen.json
 
@@ -100,7 +106,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `wan2.7-image` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [qwen-models](../SOURCES.md#qwen-models) | pending | `f276801e9eeed2e2ab289fd4ae55d03c7786732b7f32f2112d3cc0c4ef1fd217` |
+| `wan2.7-image` | 未声明 / 未声明 | 非计价主数据 | `id`→[ali-wan2-7-image-20261226](../SOURCES.md#ali-wan2-7-image-20261226)、`spec.serviceType`→[ali-wan2-7-image-20261226](../SOURCES.md#ali-wan2-7-image-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-wan2-7-image-20261226](../SOURCES.md#ali-wan2-7-image-20261226) | partial | `f276801e9eeed2e2ab289fd4ae55d03c7786732b7f32f2112d3cc0c4ef1fd217` |
 
 ## 下次更新核查
 
@@ -115,7 +121,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

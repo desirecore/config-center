@@ -3,7 +3,15 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`tts-1-hd`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 首次记录于 2026-10-03，迁移时未提高核验状态。2026-12-26 的复核仅覆盖下列字段。
+
+## 2026-12-26 批次 150 核查
+
+按输入字符计费，每百万字符 30 美元。V2 用 `million-characters`，V1 移除按 token 解释的 `inputPrice`，通过现有 `extra.pricePerMillionCharacters` 及计费说明列出费用。[openai-tts-1-hd-v150](../SOURCES.md#openai-tts-1-hd-v150)
+
+推荐的实时语音工作流需要 Realtime API，不能向 `/v1/audio/speech` 发送实时模型 ID。[openai-speech-migration-v150](../SOURCES.md#openai-speech-migration-v150)
+
+原厂公告停服日为 2027-01-06。本批在直连接入记录日期，保留预设至后续切换核查。[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)
 
 ## 适用接入面
 
@@ -12,7 +20,7 @@
 
 ## 字段级来源记录
 
-各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
+表中输入、输出两列只记录按 token 的报价。语音的计价单位与金额见上面的批次记录和下方配置详情。partial 仅确认列出的字段，账号调用待验。
 
 ### compute/providers/openai.json
 
@@ -29,7 +37,9 @@
   "capabilities": [
     "tts"
   ],
-  "inputPrice": 30
+  "description": "高清语音合成。OpenAI API 将于 2027-01-06 停服，迁移到实时语音需更换调用协议",
+  "extra.pricePerMillionCharacters": 30,
+  "extra.pricingNotes": "OpenAI Speech API 按文本字符计费，每百万字符 30 美元。"
 }
 ```
 <!-- source-details:end -->
@@ -38,7 +48,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `tts-1-hd` | 未声明 / 未声明 | USD：30 / 未声明 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `530a53d762e5320e20de873ecff12f605f497d0a9bdc0f872219875362edce68` |
+| `tts-1-hd` | 未声明 / 未声明 | USD：未声明 / 未声明 | `modelName`→[openai-tts-1-hd-v150](../SOURCES.md#openai-tts-1-hd-v150)、`extra.pricePerMillionCharacters`→[openai-tts-1-hd-v150](../SOURCES.md#openai-tts-1-hd-v150)、`extra.pricingNotes`→[openai-tts-1-hd-v150](../SOURCES.md#openai-tts-1-hd-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-speech-migration-v150](../SOURCES.md#openai-speech-migration-v150)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-tts-1-hd-v150](../SOURCES.md#openai-tts-1-hd-v150) | partial | `b83f8338d3a619c44133108159b3abd4467d200cdbdce96446d3c082c889c5f8` |
 
 ### compute/model-specs/openai.json
 
@@ -63,7 +73,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `tts-1-hd` | 未声明 / 未声明 | 非计价主数据 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `9f1c92fd2c9a5c898a881d6055ca6b054defb4e40f61e7973d44f0fb4b21c39f` |
+| `tts-1-hd` | 未声明 / 未声明 | 非计价主数据 | `id`→[openai-tts-1-hd-v150](../SOURCES.md#openai-tts-1-hd-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-speech-migration-v150](../SOURCES.md#openai-speech-migration-v150)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-tts-1-hd-v150](../SOURCES.md#openai-tts-1-hd-v150) | partial | `9f1c92fd2c9a5c898a881d6055ca6b054defb4e40f61e7973d44f0fb4b21c39f` |
 
 ## 下次更新核查
 
@@ -78,7 +88,7 @@
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

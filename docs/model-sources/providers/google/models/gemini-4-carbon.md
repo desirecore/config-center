@@ -13,6 +13,10 @@
 
 2026-12-12 复核实际生效价格。Google Standard 自 2026-12-01 起采用 USD 4 / 20 / 0.20 每百万 token（输入 / 输出 / 隐式缓存读），前值 2 / 10 / 0.10 为历史价格。原厂窗口、同步输出预算及 OpenRouter 费率分别维护。2027-01-12 的缓存新规仍为未来合同。[google-pricing-20261212](../SOURCES.md#google-pricing-20261212) [google-changelog-20261212](../SOURCES.md#google-changelog-20261212)
 
+## 2027-01-12 缓存变更预告
+
+2026-12-26 复核 Google API 的 [Gemini 4 缓存写入公告](../SOURCES.md#google-cache-writes-v150)。2027-01-12 起，新写入缓存的 token 按服务档基础输入价的 1.25 倍计，缓存读维持 0.05 倍。自动缓存默认开启，读折扣资格默认至少 5 分钟。可逐次关闭新写入。该变更不涉及 Batch，未提前调整现行配置，也不推及 OpenRouter。
+
 ## 字段级来源记录
 
 ### compute/model-specs/google.json

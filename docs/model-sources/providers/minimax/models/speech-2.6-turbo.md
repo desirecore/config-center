@@ -11,6 +11,10 @@
 - [compute/providers/minimax.json](../access/providers--minimax.md)
 - [compute/model-specs/minimax.json](../access/model-specs--minimax.md)
 
+## 2026-12-26 复核
+
+同步 HTTP 接口限制为少于 10000 字符，本仓最大值为 9999。按量格式取当前语音规格与官网支持格式的交集，PCM 对应客户端 pcm16le。汉字按两个计费字符计算，其余计量规则以[官方价格表](../SOURCES.md#minimax-billing-20261226)为准。客户端使用 24000 Hz 单声道 PCM，默认音色见[系统音色列表](../SOURCES.md#minimax-voices-20261226)。此次未测试付费调用。
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -33,7 +37,19 @@
     "emotion_control",
     "fast",
     "chinese_optimized"
-  ]
+  ],
+  "description": "MiniMax 快速语音合成模型（2.6 版），低延迟响应",
+  "extra": {
+    "maxTextLength": 9999,
+    "supportedFormats": [
+      "mp3",
+      "wav",
+      "pcm",
+      "flac"
+    ],
+    "pricePerMillionCharacters": 200,
+    "pricingNotes": "按量计费每万字符 2.00 元，汉字按两个字符计。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -42,7 +58,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `speech-2.6-turbo` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[minimax-models](../SOURCES.md#minimax-models) | [minimax-models](../SOURCES.md#minimax-models) | partial | `9c6a34232a66045823dd4836fbc1de0ca623ca041b687a6c8b5ab7e3cbbece8c` |
+| `speech-2.6-turbo` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[minimax-t2a-20261226](../SOURCES.md#minimax-t2a-20261226)、`extra.maxTextLength`→[minimax-t2a-20261226](../SOURCES.md#minimax-t2a-20261226)、`extra.pricePerMillionCharacters`→[minimax-billing-20261226](../SOURCES.md#minimax-billing-20261226) | [minimax-t2a-20261226](../SOURCES.md#minimax-t2a-20261226)、[minimax-billing-20261226](../SOURCES.md#minimax-billing-20261226)、[minimax-models](../SOURCES.md#minimax-models)、[minimax-voices-20261226](../SOURCES.md#minimax-voices-20261226) | partial | `6c42a5dd5b6e5b7b0ca7c6572fcf701252eb392c5d147be66aa6dc5176f58d50` |
 
 ### compute/model-specs/minimax.json
 
@@ -180,7 +196,7 @@
 {
   "formatVersion": 1,
   "supplier": "minimax",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

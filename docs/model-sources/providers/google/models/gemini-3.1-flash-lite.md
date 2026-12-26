@@ -5,6 +5,12 @@
 - 精确模型 ID：`gemini-3.1-flash-lite`。
 - 核验日期：2026-10-03；本轮增量复核仅覆盖明确列出的字段，其余接入面和参数保持各自状态。
 
+## 2026-12-26 批次 150 核查
+
+Google API 公告将于 2027-05-07 关闭稳定版 `gemini-3.1-flash-lite`，建议迁移到 [Gemini 3.5 Flash-Lite](gemini-3.5-flash-lite.md)。此前下线的 Preview 是另一个 ID。[google-deprecations-20261226](../SOURCES.md#google-deprecations-20261226)
+
+Standard 每百万 token 文本、图片和视频输入 0.25 美元，音频输入 0.50 美元，输出 1.50 美元。两类输入的缓存读分别为 0.025 和 0.05 美元，缓存存储每百万 token 每小时 1 美元。此前的缓存读数值 0.125 和 0.25 对应 Batch 未命中缓存的输入费率，本批已更正。[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)
+
 ## 适用接入面
 
 - [compute/providers/google.json](../access/providers--google.md)
@@ -40,10 +46,13 @@
   "defaultTopP": 0.95,
   "inputPrice": 0.25,
   "outputPrice": 1.5,
+  "extra.audioInputPrice": 0.5,
   "extra.cachePricing": {
-    "inputCacheRead": 0.125,
-    "audioInputCacheRead": 0.25
-  }
+    "inputCacheRead": 0.025,
+    "audioInputCacheRead": 0.05,
+    "storagePerMillionTokensPerHour": 1
+  },
+  "description": "Google Gemini 3.1 Flash-Lite 稳定版，低成本高吞吐多模态模型，替代已关闭的 Preview 版本。Google API 将于 2027-05-07 停服，建议改用 Gemini 3.5 Flash-Lite"
 }
 ```
 <!-- source-details:end -->
@@ -52,13 +61,9 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-3.1-flash-lite` | 1048576 / 65536 | USD：0.25 / 1.5 | `modelName`→[google-models](../SOURCES.md#google-models)；`maxOutputTokens`→[gemini-3-1-flash-lite-limits](../SOURCES.md#gemini-3-1-flash-lite-limits) |[google-models](../SOURCES.md#google-models)；[gemini-3-1-flash-lite-limits](../SOURCES.md#gemini-3-1-flash-lite-limits) | partial | `0bc291abaf42630b9129274538fa483184805ef0060a1a6edc8064aa0df059fa` |
+| `gemini-3.1-flash-lite` | 1048576 / 65536 | USD：0.25 / 1.5 | `modelName`→[google-deprecations-20261226](../SOURCES.md#google-deprecations-20261226)、`maxOutputTokens`→[gemini-3-1-flash-lite-limits](../SOURCES.md#gemini-3-1-flash-lite-limits)、`inputPrice`→[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、`outputPrice`→[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、`extra.audioInputPrice`→[google-pricing-20261226](../SOURCES.md#google-pricing-20261226)、`extra.cachePricing`→[google-pricing-20261226](../SOURCES.md#google-pricing-20261226) | [google-models](../SOURCES.md#google-models)、[gemini-3-1-flash-lite-limits](../SOURCES.md#gemini-3-1-flash-lite-limits)、[google-deprecations-20261226](../SOURCES.md#google-deprecations-20261226)、[google-pricing-20261226](../SOURCES.md#google-pricing-20261226) | partial | `45c05b6cc1af2d01dc87ae36bedb87b5e7bfbb941f802b6eaf5fb3c7bb1c8258` |
 
-## 本轮补充核验
-
-实际读取该模型页：Input token limit 1048576、Output token limit 65536。仅将输出字段标为已核；contextWindow 是既有窗口配置，本轮不将 input limit 误当 input+output 总窗口证明。价格、effort、采样与账号权限仍独立待核。
-
-## 本轮补充核验
+## 早期输出上限核查
 
 实际读取该模型页：Input token limit 1048576、Output token limit 65536。仅将输出字段标为已核；contextWindow 是既有窗口配置，本轮不将 input limit 误当 input+output 总窗口证明。价格、effort、采样与账号权限仍独立待核。
 
@@ -75,7 +80,7 @@
 {
   "formatVersion": 1,
   "supplier": "google",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

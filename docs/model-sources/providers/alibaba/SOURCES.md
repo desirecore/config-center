@@ -170,6 +170,214 @@ Qwen3.7 Max 官网给出 1000000 上下文、131072 最大输出和北京 12/36 
 
 [官网原文](https://help.aliyun.com/zh/model-studio/deepseek-v4-1-flash-1214)（`unreadable`）。尝试查找 DeepSeek 1214 规格的入口返回 404 错误正文，不用作参数依据。
 
+## 2026-12-26 存量型号和套餐复核
+
+价格取北京在线按量原价。套餐以各自型号表和 FAQ 为准，Token Plan 个人版与团队版分别核对。原厂能力、接口支持与本仓自动路由资格分开记录。正式停服和未来公告分别处理。
+
+### ali-model-pricing-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/model-pricing)。北京按量原价与阶梯规则。K 为 1000，按请求全部输入决定整单价格，按张、按秒和按 token 的单位分别处理。
+
+### ali-model-depreciation-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/model-depreciation)。区分已下线清单和预告日期。只按精确 ID 和适用地域处理，不把按量 API 的公告直接套用到套餐。
+
+### ali-voice-cloning-user-guide-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/voice-cloning-user-guide)。CosyVoice 音色复刻用途、音频格式、最短连续人声和推荐时长。
+
+### ali-voice-clone-design-http-api-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/voice-clone-design-http-api)。音色复刻的专用路径、地域与 voice-enrollment 请求，区别本地服务键和上游模型名。
+
+### ali-text-embedding-synchronous-api-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/text-embedding-synchronous-api)。文本向量同步接口表。核对北京输入长度和维度，单条文本与批次条数分开。
+
+### ali-embedding-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/embedding)。文本向量化说明。核对北京单条输入长度与定价，和同步 API 参考的差异保留待核。
+
+### ali-rerank-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/rerank)。重排序请求的单文档、总输入和文档条数限制。
+
+### ali-coding-plan-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/coding-plan)。旧 Coding Plan 当前明确列出的模型及图片输入边界。
+
+### ali-coding-plan-faq-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/coding-plan-faq)。旧 Coding Plan 的独立上下文与思考上限，未用思考预算替代单次输出。
+
+### ali-token-plan-personal-overview-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/token-plan-personal-overview)。Token Plan 个人版当前可选模型及能力列。
+
+### ali-token-plan-team-overview-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/token-plan-team-overview)。Token Plan 团队版当前可选模型及能力列，未将团队专属权限外推到个人版。
+
+### ali-qwen-max-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwen-max)。qwen-max 型号页。总窗口 32768，单次输出上限 8192。最大输入 30720，实际输出受剩余窗口约束。
+
+### ali-qwen-plus-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwen-plus)。qwen-plus 型号页。总窗口 1000000，单次输出上限 32768。非思考与思考的输入上限分别为 997952、995904，思维链上限 81920。
+
+### ali-qwen3-5-plus-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwen3-5-plus)。qwen3.5-plus 型号页。总窗口 1000000，单次输出上限 65536。非思考与思考的输入上限分别为 991808、983616，思维链上限 81920。按量接口公告的停服日为 2027-01-19，旧套餐另查。[ali-model-depreciation-20261226](#ali-model-depreciation-20261226)
+
+### ali-qwen3-6-plus-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwen3-6-plus)。qwen3.6-plus 型号页。总窗口 1000000，单次输出上限 65536。非思考与思考的输入上限分别为 991808、983616，思维链上限 81920。
+
+### ali-qwen3-6-flash-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwen3-6-flash)。qwen3.6-flash 型号页。总窗口 1000000，单次输出上限 65536。非思考与思考的输入上限分别为 991808、983616，思维链上限 131072。北京按量基础价每百万 token 输入 1.2 元，输出 7.2 元。超过 256000 输入后为 4.8/28.8 元。 [ali-model-pricing-20261226](#ali-model-pricing-20261226)
+
+### ali-qwen3-7-max-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwen3-7-max)。qwen3.7-max 型号页。总窗口 1000000，单次输出上限 131072。非思考与思考的输入上限分别为 991808、983616，思维链上限 262144。北京按量基础价每百万 token 输入 12 元，输出 36 元。
+
+### ali-qwen3-7-plus-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwen3-7-plus)。qwen3.7-plus 型号页。总窗口 1000000，单次输出上限 131072。非思考与思考的输入上限分别为 991808、983616，思维链上限 262144。共享规格和北京按量输出从 65536 上调，保留两种套餐的既有 65536 规划预算。北京按量基础价每百万 token 输入 2 元，输出 8 元。超过 256000 输入后为 6/24 元。两档隐式缓存命中分别为 0.4、1.2 元，不与显式缓存合并。 [ali-model-pricing-20261226](#ali-model-pricing-20261226)
+
+### ali-qwen3-8-max-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwen3-8-max)。qwen3.8-max 型号页。总窗口 1000000，单次输出上限 131072。非思考与思考的输入上限分别为 991808、983616，思维链上限 262144。北京按量基础价每百万 token 输入 12 元，输出 36 元。
+
+### ali-qwen3-8-flash-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwen3-8-flash)。qwen3.8-flash 型号页。总窗口 1000000，单次输出上限 131072。非思考与思考的输入上限分别为 991808、983616，思维链上限 262144。北京按量基础价每百万 token 输入 0.8 元，输出 2.7 元。
+
+### ali-qwen-long-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwen-long)。qwen-long 型号页。总窗口 10000000，单次输出上限 8192。最大输入 10000000，实际输出受剩余窗口约束。此前单次输出 32768 已改为 8192。北京按量基础价每百万 token 输入 0.5 元，输出 2 元。
+
+### ali-qwen3-vl-plus-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwen3-vl-plus)。qwen3-vl-plus 型号页。总窗口 262144，单次输出上限 32768。非思考与思考的输入上限分别为 260096、258048，思维链上限 81920。北京支持图文和视频输入、函数调用和结构化输出，不支持联网搜索。北京按量基础价每百万 token 输入 1 元，输出 10 元。按输入 32000、128000、256000 三档，整单适用 1/10、1.5/15、3/30 元，输出含思考和回答。计费表未说明超过 256000 输入的处理方式。 [ali-model-pricing-20261226](#ali-model-pricing-20261226)
+
+### ali-qwen3-5-27b-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwen3-5-27b)。qwen3.5-27b 型号页。总窗口 262144，单次输出上限 65536。非思考与思考的输入上限分别为 260096、258048，思维链上限 81920。共享规格按明文窗口修正，V2 的独立输入上限采用两种模式的较小值。
+
+### ali-qwen3-5-35b-a3b-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwen3-5-35b-a3b)。qwen3.5-35b-a3b 型号页。总窗口 262144，单次输出上限 65536。非思考与思考的输入上限分别为 260096、258048，思维链上限 81920。共享规格按明文窗口修正，V2 的独立输入上限采用两种模式的较小值。
+
+### ali-qwen-mt-plus-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwen-mt-plus)。qwen-mt-plus 型号页。文本翻译支持 92 种语言。总窗口 16384，输入和输出各自上限为 8192。北京按量每百万 token 输入 1.8 元，输出 5.4 元。工具、结构化输出和缓存均不支持。增量流式行为待核。
+
+### ali-qwen3-8-omni-flash-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwen3-8-omni-flash)。qwen3.8-omni-flash 型号页。非实时模型支持文本、图像、音视频输入，输出文本。1M 窗口按十进制记 1000000，非思考、思考的输入上限为 991808、983616，最大输出 131072。
+
+### ali-qwen3-rerank-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwen3-rerank)。qwen3-rerank 型号页。每次请求总量上限 120000，对应本仓的窗口字段。该值按查询长度乘文档数再加各文档长度之和计算。模型目录另列 30000，不能按单篇 120000 使用。查询与单篇文档各限 4000，最多 500 篇。北京每百万输入 token 为 0.5 元。
+
+### ali-qwen3-7-text-rerank-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwen3-7-text-rerank)。qwen3.7-text-rerank 型号页。北京每百万输入 token 为 0.5 元。型号页列出 32768 目录窗口，API 文档另列每篇 30000、最多 500 篇及建议总量 120000。保留各数字的独立含义，不补通用聊天预算。[ali-rerank-20261226](#ali-rerank-20261226)
+
+### ali-qwen3-7-text-embedding-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwen3-7-text-embedding)。qwen3.7-text-embedding 型号页。北京同步文本向量输入每百万 token 为 0.5 元。型号页列最大输入 131072，同步接口按每条文本最多 128000、每次 20 条处理。[ali-text-embedding-synchronous-api-20261226](#ali-text-embedding-synchronous-api-20261226)
+
+### ali-qwen3-7-text-embedding-flash-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwen3-7-text-embedding-flash)。qwen3.7-text-embedding-flash 型号页。北京同步文本向量输入每百万 token 为 0.125 元。型号页列最大输入 131072，同步接口按每条文本最多 128000、每次 20 条处理。[ali-text-embedding-synchronous-api-20261226](#ali-text-embedding-synchronous-api-20261226)
+
+### ali-text-embedding-v3-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/text-embedding-v3)。text-embedding-v3 型号页。北京同步文本向量输入每百万 token 为 0.5 元。向量指南列单条上限 8192。总价表另有免费额度用尽后不可调用的提示，未取得停服公告，保留按量入口并单独标记可用性待核。[ali-model-pricing-20261226](#ali-model-pricing-20261226)
+
+### ali-text-embedding-v4-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/text-embedding-v4)。text-embedding-v4 型号页。北京同步文本向量输入每百万 token 为 0.5 元。同步 API 参考列 8192，另一个向量指南列 33000，保留较小的 8192，未把该值作为所有接口共同上限。[ali-embedding-20261226](#ali-embedding-20261226)
+
+### ali-cosyvoice-v2-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/cosyvoice-v2)。cosyvoice-v2 型号页。语音合成模型。音色、输出格式与实际可用权限尚待核实。
+
+### ali-wan2-7-image-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/wan2-7-image)。wan2.7-image 型号页。图像生成模型，北京按量原价每张 0.2 元。未核对所有可选尺寸、任务路径和账号权限。
+
+### ali-wan2-7-image-pro-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/wan2-7-image-pro)。wan2.7-image-pro 型号页。图像生成模型，北京按量原价每张 0.5 元。未核对所有可选尺寸、任务路径和账号权限。
+
+### ali-wan2-6-t2i-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/wan2-6-t2i)。wan2.6-t2i 型号页。图像生成模型，北京按量原价每张 0.2 元。未核对所有可选尺寸、任务路径和账号权限。
+
+### ali-wan2-2-t2i-flash-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/wan2-2-t2i-flash)。wan2.2-t2i-flash 型号页。图像生成模型，北京按量原价每张 0.14 元。未核对所有可选尺寸、任务路径和账号权限。
+
+### ali-wan2-2-t2i-plus-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/wan2-2-t2i-plus)。wan2.2-t2i-plus 型号页。图像生成模型，北京按量原价每张 0.2 元。未核对所有可选尺寸、任务路径和账号权限。
+
+### ali-qwen-image-2-0-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwen-image-2-0)。qwen-image-2.0 型号页。图像生成模型，北京按量原价每张 0.2 元。未核对所有可选尺寸、任务路径和账号权限。
+
+### ali-qwen-image-2-0-pro-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwen-image-2-0-pro)。qwen-image-2.0-pro 型号页。图像生成模型，北京按量原价每张 0.5 元。未核对所有可选尺寸、任务路径和账号权限。
+
+### ali-qwen-image-3-0-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwen-image-3-0)。qwen-image-3.0 型号页。支持图像生成。北京按量输入每张 0.02 元，1K 和 2K 输出均为每张 0.18 元。
+
+### ali-qwen-image-3-0-pro-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/qwen-image-3-0-pro)。qwen-image-3.0-pro 型号页。支持图像生成。北京按量输入每张 0.02 元，1K 和 2K 输出分别为每张 0.25 元和 0.5 元。
+
+### ali-wan3-0-video-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/wan3-0-video)。wan3.0-video 型号页。支持文本、图片、视频、音频输入及视频生成，分辨率 480P、720P、1080P，最长 30 秒。标准版帧率值未单独核实。
+
+### ali-wan3-0-video-prime-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/wan3-0-video-prime)。wan3.0-video-prime 型号页。支持文本、图片、视频、音频输入及视频生成，分辨率 480P、720P、1080P，最长 30 秒。Prime 列明帧率 30 fps。
+
+### ali-wan2-6-t2v-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/wan2-6-t2v)。wan2.6-t2v 型号页。文生视频，原厂支持最高 15 秒。本仓保留 10 秒的较小任务预算。北京按量生成 720P 和 1080P 分别为每秒 0.6 元和 1 元。
+
+### ali-happyhorse-1-0-t2v-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/happyhorse-1-0-t2v)。happyhorse-1.0-t2v 型号页。文生视频模型。北京按量 720P、1080P 每秒分别为 0.9、1.6 元。
+
+### ali-happyhorse-1-0-i2v-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/happyhorse-1-0-i2v)。happyhorse-1.0-i2v 型号页。图生视频模型。北京按量 720P、1080P 每秒分别为 0.9、1.6 元。
+
+### ali-happyhorse-1-0-r2v-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/happyhorse-1-0-r2v)。happyhorse-1.0-r2v 型号页。参考生视频模型。北京按量 720P、1080P 每秒分别为 0.9、1.6 元。
+
+### ali-happyhorse-1-1-t2v-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/happyhorse-1-1-t2v)。happyhorse-1.1-t2v 型号页。文生视频模型。北京按量 480P、720P、1080P 每秒分别为 0.45、0.9、1.2 元，套餐另计。
+
+### ali-happyhorse-1-1-i2v-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/happyhorse-1-1-i2v)。happyhorse-1.1-i2v 型号页。图生视频模型。北京按量 480P、720P、1080P 每秒分别为 0.45、0.9、1.2 元，套餐另计。
+
+### ali-happyhorse-1-1-r2v-20261226
+
+[官方文档](https://help.aliyun.com/zh/model-studio/happyhorse-1-1-r2v)。happyhorse-1.1-r2v 型号页。参考生视频模型。北京按量 480P、720P、1080P 每秒分别为 0.45、0.9、1.2 元，套餐另计。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -456,6 +664,516 @@ Qwen3.7 Max 官网给出 1000000 上下文、131072 最大输出和北京 12/36 
       "checkedAt": "2026-12-26",
       "contentSha256": null,
       "resolvedUrl": "https://help.aliyun.com/zh/model-studio/deepseek-v4-1-flash-1214"
+    },
+    {
+      "id": "ali-model-pricing-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "kind": "official-doc",
+      "scope": "北京按量原价与阶梯规则。K 为 1000，按请求全部输入决定整单价格，按张、按秒和按 token 的单位分别处理。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "f7756afee769615d028b437fb7e24e0c3ec73f3cdcf9caf1d6576d4b9d34e8ab"
+    },
+    {
+      "id": "ali-model-depreciation-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "kind": "official-doc",
+      "scope": "区分已下线清单和预告日期。只按精确 ID 和适用地域处理，不把按量 API 的公告直接套用到套餐。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "2b77cbc10819ab83f5adb87d45c298279fe031f1d14f334cf3ad6694e7b6e154"
+    },
+    {
+      "id": "ali-voice-cloning-user-guide-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/voice-cloning-user-guide",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/voice-cloning-user-guide",
+      "kind": "official-doc",
+      "scope": "CosyVoice 音色复刻用途、音频格式、最短连续人声和推荐时长。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "8d6939ea39a14ac5ac21afc04231ae1d553f9441babc38ae053aa65e6649082f"
+    },
+    {
+      "id": "ali-voice-clone-design-http-api-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/voice-clone-design-http-api",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/voice-clone-design-http-api",
+      "kind": "official-doc",
+      "scope": "音色复刻的专用路径、地域与 voice-enrollment 请求，区别本地服务键和上游模型名。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "3ae6b1f2a87fabac5025e2df76e8420f7bffca5cf7b9c09240b8c7d46ccd2b79"
+    },
+    {
+      "id": "ali-text-embedding-synchronous-api-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/text-embedding-synchronous-api",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/text-embedding-synchronous-api",
+      "kind": "official-doc",
+      "scope": "文本向量同步接口表。核对北京输入长度和维度，单条文本与批次条数分开。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "a0a87ad4753767a62b263b982c3bc3698520f06ae12aedbfca2c9dd3585bc35e"
+    },
+    {
+      "id": "ali-embedding-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/embedding",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/embedding",
+      "kind": "official-doc",
+      "scope": "文本向量化说明。核对北京单条输入长度与定价，和同步 API 参考的差异保留待核。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "4c39fb6b4593e5288fb00c464efe4035402fd0a6af6796cb240b80ba42dbf5d1"
+    },
+    {
+      "id": "ali-rerank-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/rerank",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/rerank",
+      "kind": "official-doc",
+      "scope": "重排序请求的单文档、总输入和文档条数限制。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "693ff00814f6ea8ebf60ae8a80065c633a40fd0d5274cb24ea15162febd1239a"
+    },
+    {
+      "id": "ali-coding-plan-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/coding-plan",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/coding-plan",
+      "kind": "official-doc",
+      "scope": "旧 Coding Plan 当前明确列出的模型及图片输入边界。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "9ed268844b9074a69128112d840513d39f0adac7476485e98fb271fda0f381d5"
+    },
+    {
+      "id": "ali-coding-plan-faq-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/coding-plan-faq",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/coding-plan-faq",
+      "kind": "official-doc",
+      "scope": "旧 Coding Plan 的独立上下文与思考上限，未用思考预算替代单次输出。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "ce9b983ee5f2e672d35a02147b3294ef905e8128d27da58069950f36ef4f1906"
+    },
+    {
+      "id": "ali-token-plan-personal-overview-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
+      "kind": "official-doc",
+      "scope": "Token Plan 个人版当前可选模型及能力列。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "5d8b9bc4a16edd9dc05a625cf4fe772f3224969db7bc157ecd6fcf85fcc7c86c"
+    },
+    {
+      "id": "ali-token-plan-team-overview-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-team-overview",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/token-plan-team-overview",
+      "kind": "official-doc",
+      "scope": "Token Plan 团队版当前可选模型及能力列，未将团队专属权限外推到个人版。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "dfc2edc7706b4abb37c25fc26421872d4928ae389767fd491d65e5eed2e04850"
+    },
+    {
+      "id": "ali-qwen-max-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-max",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen-max",
+      "kind": "official-doc",
+      "scope": "qwen-max 型号页。总窗口 32768，单次输出上限 8192。最大输入 30720，实际输出受剩余窗口约束。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "ccc3771f3eda9e3fe4f3e30698bfe9553931465dc58d4aba3300ab4bd2ec079f"
+    },
+    {
+      "id": "ali-qwen-plus-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-plus",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen-plus",
+      "kind": "official-doc",
+      "scope": "qwen-plus 型号页。总窗口 1000000，单次输出上限 32768。非思考与思考的输入上限分别为 997952、995904，思维链上限 81920。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "2d9504713b44a5618f8e3f5ebfccf1a0021b05dc63eb47250ff20bae8f9c1b79"
+    },
+    {
+      "id": "ali-qwen3-5-plus-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-5-plus",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen3-5-plus",
+      "kind": "official-doc",
+      "scope": "qwen3.5-plus 型号页。总窗口 1000000，单次输出上限 65536。非思考与思考的输入上限分别为 991808、983616，思维链上限 81920。按量接口公告的停服日为 2027-01-19，旧套餐另查。[ali-model-depreciation-20261226](#ali-model-depreciation-20261226)",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "b19476824d4ff58b14d70429fff7df12e1ddf7cd6e650bf1d1e47569eae49181"
+    },
+    {
+      "id": "ali-qwen3-6-plus-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-6-plus",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen3-6-plus",
+      "kind": "official-doc",
+      "scope": "qwen3.6-plus 型号页。总窗口 1000000，单次输出上限 65536。非思考与思考的输入上限分别为 991808、983616，思维链上限 81920。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "b03de6d0440737059f74fa6f00302e3fb130d12d0af4f29e94926d90d9dcc5b6"
+    },
+    {
+      "id": "ali-qwen3-6-flash-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-6-flash",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen3-6-flash",
+      "kind": "official-doc",
+      "scope": "qwen3.6-flash 型号页。总窗口 1000000，单次输出上限 65536。非思考与思考的输入上限分别为 991808、983616，思维链上限 131072。北京按量基础价每百万 token 输入 1.2 元，输出 7.2 元。超过 256000 输入后为 4.8/28.8 元。 [ali-model-pricing-20261226](#ali-model-pricing-20261226)",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "300db20916afd4b0d231c75ce71dc74a743469e7a87f1e33640721568c6901fc"
+    },
+    {
+      "id": "ali-qwen3-7-max-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-7-max",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen3-7-max",
+      "kind": "official-doc",
+      "scope": "qwen3.7-max 型号页。总窗口 1000000，单次输出上限 131072。非思考与思考的输入上限分别为 991808、983616，思维链上限 262144。北京按量基础价每百万 token 输入 12 元，输出 36 元。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "8acae7ad215e86efd56ad63f2831d4077bda4598e2ccca322e5021aebf2603bd"
+    },
+    {
+      "id": "ali-qwen3-7-plus-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-7-plus",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen3-7-plus",
+      "kind": "official-doc",
+      "scope": "qwen3.7-plus 型号页。总窗口 1000000，单次输出上限 131072。非思考与思考的输入上限分别为 991808、983616，思维链上限 262144。共享规格和北京按量输出从 65536 上调，保留两种套餐的既有 65536 规划预算。北京按量基础价每百万 token 输入 2 元，输出 8 元。超过 256000 输入后为 6/24 元。两档隐式缓存命中分别为 0.4、1.2 元，不与显式缓存合并。 [ali-model-pricing-20261226](#ali-model-pricing-20261226)",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "5f78c04b391c6e91ee49e8bd2c2caee65b3cee1c5f4953b9bf28d9f1cf0daa46"
+    },
+    {
+      "id": "ali-qwen3-8-max-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-8-max",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen3-8-max",
+      "kind": "official-doc",
+      "scope": "qwen3.8-max 型号页。总窗口 1000000，单次输出上限 131072。非思考与思考的输入上限分别为 991808、983616，思维链上限 262144。北京按量基础价每百万 token 输入 12 元，输出 36 元。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "aea40577200539a614afcac9855d119b94dbd0483164f54095406a4844ee226e"
+    },
+    {
+      "id": "ali-qwen3-8-flash-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-8-flash",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen3-8-flash",
+      "kind": "official-doc",
+      "scope": "qwen3.8-flash 型号页。总窗口 1000000，单次输出上限 131072。非思考与思考的输入上限分别为 991808、983616，思维链上限 262144。北京按量基础价每百万 token 输入 0.8 元，输出 2.7 元。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "749aeda3524995a0d2dac679e6d2282e552f185adf6c8ea47c6db2dde8481d48"
+    },
+    {
+      "id": "ali-qwen-long-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-long",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen-long",
+      "kind": "official-doc",
+      "scope": "qwen-long 型号页。总窗口 10000000，单次输出上限 8192。最大输入 10000000，实际输出受剩余窗口约束。此前单次输出 32768 已改为 8192。北京按量基础价每百万 token 输入 0.5 元，输出 2 元。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "93b77b0be6b9c96d66483a614fe5f50bea4fdf90af2761b87d543995b0a1bb74"
+    },
+    {
+      "id": "ali-qwen3-vl-plus-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-vl-plus",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen3-vl-plus",
+      "kind": "official-doc",
+      "scope": "qwen3-vl-plus 型号页。总窗口 262144，单次输出上限 32768。非思考与思考的输入上限分别为 260096、258048，思维链上限 81920。北京支持图文和视频输入、函数调用和结构化输出，不支持联网搜索。北京按量基础价每百万 token 输入 1 元，输出 10 元。按输入 32000、128000、256000 三档，整单适用 1/10、1.5/15、3/30 元，输出含思考和回答。计费表未说明超过 256000 输入的处理方式。 [ali-model-pricing-20261226](#ali-model-pricing-20261226)",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "2c7186bd0bcfd34b07489bb6bf9859481f0fae87bf8139a1a25bce32972eeaba"
+    },
+    {
+      "id": "ali-qwen3-5-27b-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-5-27b",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen3-5-27b",
+      "kind": "official-doc",
+      "scope": "qwen3.5-27b 型号页。总窗口 262144，单次输出上限 65536。非思考与思考的输入上限分别为 260096、258048，思维链上限 81920。共享规格按明文窗口修正，V2 的独立输入上限采用两种模式的较小值。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "01729164dda0a2840533b574cf9448dc5235f570587ddb0f0b4f0346e12d88d8"
+    },
+    {
+      "id": "ali-qwen3-5-35b-a3b-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-5-35b-a3b",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen3-5-35b-a3b",
+      "kind": "official-doc",
+      "scope": "qwen3.5-35b-a3b 型号页。总窗口 262144，单次输出上限 65536。非思考与思考的输入上限分别为 260096、258048，思维链上限 81920。共享规格按明文窗口修正，V2 的独立输入上限采用两种模式的较小值。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "01a114d6fb1adf2d2b039a2a6880a73969c069ce8b1ba4bbddf0a2d55c136c59"
+    },
+    {
+      "id": "ali-qwen-mt-plus-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-mt-plus",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen-mt-plus",
+      "kind": "official-doc",
+      "scope": "qwen-mt-plus 型号页。文本翻译支持 92 种语言。总窗口 16384，输入和输出各自上限为 8192。北京按量每百万 token 输入 1.8 元，输出 5.4 元。工具、结构化输出和缓存均不支持。增量流式行为待核。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "52402a6d2b139481ab180c3f9c121fece05e7b4e28bc4def4b85181a4577b8b4"
+    },
+    {
+      "id": "ali-qwen3-8-omni-flash-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-8-omni-flash",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen3-8-omni-flash",
+      "kind": "official-doc",
+      "scope": "qwen3.8-omni-flash 型号页。非实时模型支持文本、图像、音视频输入，输出文本。1M 窗口按十进制记 1000000，非思考、思考的输入上限为 991808、983616，最大输出 131072。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "4da102567d010467994bda6c8f01eae0fbdcfdb41a5f98b731fa0fc7108e5a5d"
+    },
+    {
+      "id": "ali-qwen3-rerank-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-rerank",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen3-rerank",
+      "kind": "official-doc",
+      "scope": "qwen3-rerank 型号页。每次请求总量上限 120000，对应本仓的窗口字段。该值按查询长度乘文档数再加各文档长度之和计算。模型目录另列 30000，不能按单篇 120000 使用。查询与单篇文档各限 4000，最多 500 篇。北京每百万输入 token 为 0.5 元。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "679a28f231c1c32dec7474e27208f918465b96c22bb25f1a9696041a038c09fb"
+    },
+    {
+      "id": "ali-qwen3-7-text-rerank-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-7-text-rerank",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen3-7-text-rerank",
+      "kind": "official-doc",
+      "scope": "qwen3.7-text-rerank 型号页。北京每百万输入 token 为 0.5 元。型号页列出 32768 目录窗口，API 文档另列每篇 30000、最多 500 篇及建议总量 120000。保留各数字的独立含义，不补通用聊天预算。[ali-rerank-20261226](#ali-rerank-20261226)",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "9d626e360aa9ba45a0cadb76673f51209efeec4d2743c333d38c36293f9c889e"
+    },
+    {
+      "id": "ali-qwen3-7-text-embedding-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-7-text-embedding",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen3-7-text-embedding",
+      "kind": "official-doc",
+      "scope": "qwen3.7-text-embedding 型号页。北京同步文本向量输入每百万 token 为 0.5 元。型号页列最大输入 131072，同步接口按每条文本最多 128000、每次 20 条处理。[ali-text-embedding-synchronous-api-20261226](#ali-text-embedding-synchronous-api-20261226)",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "73c1bbb5c03e1780f9ff347a9370e9fceced748c977e799ccabc23bc66cb6b61"
+    },
+    {
+      "id": "ali-qwen3-7-text-embedding-flash-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-7-text-embedding-flash",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen3-7-text-embedding-flash",
+      "kind": "official-doc",
+      "scope": "qwen3.7-text-embedding-flash 型号页。北京同步文本向量输入每百万 token 为 0.125 元。型号页列最大输入 131072，同步接口按每条文本最多 128000、每次 20 条处理。[ali-text-embedding-synchronous-api-20261226](#ali-text-embedding-synchronous-api-20261226)",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "fe900d04c7f0236f78f8c190ab543bd68d2bcc22cf5cc4938acac3462e78a3ab"
+    },
+    {
+      "id": "ali-text-embedding-v3-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/text-embedding-v3",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/text-embedding-v3",
+      "kind": "official-doc",
+      "scope": "text-embedding-v3 型号页。北京同步文本向量输入每百万 token 为 0.5 元。向量指南列单条上限 8192。总价表另有免费额度用尽后不可调用的提示，未取得停服公告，保留按量入口并单独标记可用性待核。[ali-model-pricing-20261226](#ali-model-pricing-20261226)",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "93b771e7b902cae65655bf529f0f42de1daa53ccfc8b9418ceb59694a35b125e"
+    },
+    {
+      "id": "ali-text-embedding-v4-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/text-embedding-v4",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/text-embedding-v4",
+      "kind": "official-doc",
+      "scope": "text-embedding-v4 型号页。北京同步文本向量输入每百万 token 为 0.5 元。同步 API 参考列 8192，另一个向量指南列 33000，保留较小的 8192，未把该值作为所有接口共同上限。[ali-embedding-20261226](#ali-embedding-20261226)",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "a8c7f95abb45b89e614a6df531a7f504f1c5e74e2ca305cd442bc50939b292e9"
+    },
+    {
+      "id": "ali-cosyvoice-v2-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/cosyvoice-v2",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/cosyvoice-v2",
+      "kind": "official-doc",
+      "scope": "cosyvoice-v2 型号页。语音合成模型。音色、输出格式与实际可用权限尚待核实。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "988c220dfaf4135e94bfbbef72a7e557f77be3a082c711b6e2ecf8af0240c026"
+    },
+    {
+      "id": "ali-wan2-7-image-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/wan2-7-image",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/wan2-7-image",
+      "kind": "official-doc",
+      "scope": "wan2.7-image 型号页。图像生成模型，北京按量原价每张 0.2 元。未核对所有可选尺寸、任务路径和账号权限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "2ed760d9d7db215064e22033c2659ca8bc593ee394c4ff82b87f4343c5c94360"
+    },
+    {
+      "id": "ali-wan2-7-image-pro-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/wan2-7-image-pro",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/wan2-7-image-pro",
+      "kind": "official-doc",
+      "scope": "wan2.7-image-pro 型号页。图像生成模型，北京按量原价每张 0.5 元。未核对所有可选尺寸、任务路径和账号权限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "7866248a59bc7c67f42c8a87d4a59041106253ef9846c5e8ab7b8b14eebde4a3"
+    },
+    {
+      "id": "ali-wan2-6-t2i-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/wan2-6-t2i",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/wan2-6-t2i",
+      "kind": "official-doc",
+      "scope": "wan2.6-t2i 型号页。图像生成模型，北京按量原价每张 0.2 元。未核对所有可选尺寸、任务路径和账号权限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "1758f21e404428a759427466c2d7a30b786870e1ff9b3cc1b45eec174e7f3ba0"
+    },
+    {
+      "id": "ali-wan2-2-t2i-flash-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/wan2-2-t2i-flash",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/wan2-2-t2i-flash",
+      "kind": "official-doc",
+      "scope": "wan2.2-t2i-flash 型号页。图像生成模型，北京按量原价每张 0.14 元。未核对所有可选尺寸、任务路径和账号权限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "296252cb69d893e2f9525c451c688b5db3977d0a888fb64becdce8cc84537429"
+    },
+    {
+      "id": "ali-wan2-2-t2i-plus-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/wan2-2-t2i-plus",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/wan2-2-t2i-plus",
+      "kind": "official-doc",
+      "scope": "wan2.2-t2i-plus 型号页。图像生成模型，北京按量原价每张 0.2 元。未核对所有可选尺寸、任务路径和账号权限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "747acd3ac63cc57e767517801121c69760fe600fe1eac01010c47877e551b776"
+    },
+    {
+      "id": "ali-qwen-image-2-0-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-image-2-0",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen-image-2-0",
+      "kind": "official-doc",
+      "scope": "qwen-image-2.0 型号页。图像生成模型，北京按量原价每张 0.2 元。未核对所有可选尺寸、任务路径和账号权限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "da66624a84fa9b75129990db702f724f3fccb71b59511cf8d4bf2f0aaaa5ec7d"
+    },
+    {
+      "id": "ali-qwen-image-2-0-pro-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-image-2-0-pro",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen-image-2-0-pro",
+      "kind": "official-doc",
+      "scope": "qwen-image-2.0-pro 型号页。图像生成模型，北京按量原价每张 0.5 元。未核对所有可选尺寸、任务路径和账号权限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "6a76b5e49008a28b42864be6364eb93b2978e3164dc781da5338f1507fc7dbad"
+    },
+    {
+      "id": "ali-qwen-image-3-0-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-image-3-0",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen-image-3-0",
+      "kind": "official-doc",
+      "scope": "qwen-image-3.0 型号页。支持图像生成。北京按量输入每张 0.02 元，1K 和 2K 输出均为每张 0.18 元。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "f3e6602c8a830d86e5014dd66a12065de04341e87eaaacccafa605a5bd645e50"
+    },
+    {
+      "id": "ali-qwen-image-3-0-pro-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-image-3-0-pro",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen-image-3-0-pro",
+      "kind": "official-doc",
+      "scope": "qwen-image-3.0-pro 型号页。支持图像生成。北京按量输入每张 0.02 元，1K 和 2K 输出分别为每张 0.25 元和 0.5 元。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "1ee4e486861df896430dbcff57359729c17db7365a93a2476672558eff2e04ec"
+    },
+    {
+      "id": "ali-wan3-0-video-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/wan3-0-video",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/wan3-0-video",
+      "kind": "official-doc",
+      "scope": "wan3.0-video 型号页。支持文本、图片、视频、音频输入及视频生成，分辨率 480P、720P、1080P，最长 30 秒。标准版帧率值未单独核实。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "6f7f86af6f5b7296a4dab01e4ec2007098db5759d1a63c6ad2a527dc777959b6"
+    },
+    {
+      "id": "ali-wan3-0-video-prime-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/wan3-0-video-prime",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/wan3-0-video-prime",
+      "kind": "official-doc",
+      "scope": "wan3.0-video-prime 型号页。支持文本、图片、视频、音频输入及视频生成，分辨率 480P、720P、1080P，最长 30 秒。Prime 列明帧率 30 fps。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "807d07c2935fd61c00a5e9e80d7837367abd942ae1ee08bc816bca0f6889fd18"
+    },
+    {
+      "id": "ali-wan2-6-t2v-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/wan2-6-t2v",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/wan2-6-t2v",
+      "kind": "official-doc",
+      "scope": "wan2.6-t2v 型号页。文生视频，原厂支持最高 15 秒。本仓保留 10 秒的较小任务预算。北京按量生成 720P 和 1080P 分别为每秒 0.6 元和 1 元。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "5e84d9cece0370eceb00e5aae623636c12ffb2d0829ab33bdb1fed7f6c381b7d"
+    },
+    {
+      "id": "ali-happyhorse-1-0-t2v-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/happyhorse-1-0-t2v",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/happyhorse-1-0-t2v",
+      "kind": "official-doc",
+      "scope": "happyhorse-1.0-t2v 型号页。文生视频模型。北京按量 720P、1080P 每秒分别为 0.9、1.6 元。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "37d59adbfd88d3c2ef595a20fda5ab7f77b000d1aa30e743158cd2bdd4500131"
+    },
+    {
+      "id": "ali-happyhorse-1-0-i2v-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/happyhorse-1-0-i2v",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/happyhorse-1-0-i2v",
+      "kind": "official-doc",
+      "scope": "happyhorse-1.0-i2v 型号页。图生视频模型。北京按量 720P、1080P 每秒分别为 0.9、1.6 元。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "9fcb6865b89b03929374c692dcca23805776913b38164bb9715a5bae67b30932"
+    },
+    {
+      "id": "ali-happyhorse-1-0-r2v-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/happyhorse-1-0-r2v",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/happyhorse-1-0-r2v",
+      "kind": "official-doc",
+      "scope": "happyhorse-1.0-r2v 型号页。参考生视频模型。北京按量 720P、1080P 每秒分别为 0.9、1.6 元。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "f9fcef09cf8f5dac8e7be122134fd5e7b94ff02fa19f65e2684cdb13c2b4071d"
+    },
+    {
+      "id": "ali-happyhorse-1-1-t2v-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/happyhorse-1-1-t2v",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/happyhorse-1-1-t2v",
+      "kind": "official-doc",
+      "scope": "happyhorse-1.1-t2v 型号页。文生视频模型。北京按量 480P、720P、1080P 每秒分别为 0.45、0.9、1.2 元，套餐另计。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "ee2003c07c13c36764c53e8fe2a99dcfe3a983d925c1e3c925247b8a54d33359"
+    },
+    {
+      "id": "ali-happyhorse-1-1-i2v-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/happyhorse-1-1-i2v",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/happyhorse-1-1-i2v",
+      "kind": "official-doc",
+      "scope": "happyhorse-1.1-i2v 型号页。图生视频模型。北京按量 480P、720P、1080P 每秒分别为 0.45、0.9、1.2 元，套餐另计。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "12d179dd2c09fd93921f061ad6e5958ad92ba4958bb44cb0a31bec6288b32032"
+    },
+    {
+      "id": "ali-happyhorse-1-1-r2v-20261226",
+      "url": "https://help.aliyun.com/zh/model-studio/happyhorse-1-1-r2v",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/happyhorse-1-1-r2v",
+      "kind": "official-doc",
+      "scope": "happyhorse-1.1-r2v 型号页。参考生视频模型。北京按量 480P、720P、1080P 每秒分别为 0.45、0.9、1.2 元，套餐另计。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "99997fcecaaaa1b6e8919983a896650aabf69603a4644866e9742511af625867"
     }
   ]
 }

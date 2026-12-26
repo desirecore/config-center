@@ -5,7 +5,7 @@ import { isDeepStrictEqual } from 'node:util'
 
 const ROOT = fileURLToPath(new URL('../', import.meta.url))
 const OFFICIAL_HOSTS = {
-  tavily: ['docs.tavily.com'], brave: ['api.search.brave.com', 'brave.com'],
+  tavily: ['docs.tavily.com'], brave: ['api.search.brave.com', 'api-dashboard.search.brave.com', 'brave.com'],
   serper: ['serper.dev'], 'doubao-search-global': ['www.volcengine.com', 'docs.volcengine.com'],
   'configured-vision-openai': ['developers.openai.com', 'platform.openai.com'],
   'configured-vision-anthropic': ['platform.claude.com', 'docs.anthropic.com'],

@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`text-embedding-3-small`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 首次记录于 2026-10-03，迁移时未提高核验状态。2026-12-26 的复核仅覆盖下列字段。
+
+## 2026-12-26 批次 150 核查
+
+原厂嵌入请求每百万输入 token 0.02 美元。该型号页未单列窗口，保留既有窗口及其原核验范围。[openai-text-embedding-3-small-v150](../SOURCES.md#openai-text-embedding-3-small-v150)
 
 ## 适用接入面
 
@@ -31,7 +35,8 @@
     "text_embedding",
     "semantic_search"
   ],
-  "inputPrice": 0.02
+  "inputPrice": 0.02,
+  "description": "轻量文本向量化模型，1536 维"
 }
 ```
 <!-- source-details:end -->
@@ -40,7 +45,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `text-embedding-3-small` | 8192 / 未声明 | USD：0.02 / 未声明 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `492c68d7e6bb6a013813ffaddf804f19c531b0a19d141d93585a4ea1a4763f9a` |
+| `text-embedding-3-small` | 8192 / 未声明 | USD：0.02 / 未声明 | `modelName`→[openai-text-embedding-3-small-v150](../SOURCES.md#openai-text-embedding-3-small-v150)、`inputPrice`→[openai-text-embedding-3-small-v150](../SOURCES.md#openai-text-embedding-3-small-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-text-embedding-3-small-v150](../SOURCES.md#openai-text-embedding-3-small-v150) | partial | `492c68d7e6bb6a013813ffaddf804f19c531b0a19d141d93585a4ea1a4763f9a` |
 
 ### compute/model-specs/openai.json
 
@@ -67,7 +72,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `text-embedding-3-small` | 8192 / 未声明 | 非计价主数据 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `9047608ab8629ce50f1902ce8ac44bee650f828593574f84b2a1097785a8d062` |
+| `text-embedding-3-small` | 8192 / 未声明 | 非计价主数据 | `id`→[openai-text-embedding-3-small-v150](../SOURCES.md#openai-text-embedding-3-small-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-text-embedding-3-small-v150](../SOURCES.md#openai-text-embedding-3-small-v150) | partial | `9047608ab8629ce50f1902ce8ac44bee650f828593574f84b2a1097785a8d062` |
 
 ## 下次更新核查
 
@@ -82,7 +87,7 @@
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`qwen3.7-max`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录日期为 2026-10-03。本次仅复核下列字段，未实测账号。
+
+## 2026-12-26 复核
+
+总窗口 1000000，单次输出上限 131072。非思考与思考的输入上限分别为 991808、983616，思维链上限 262144。北京按量基础价每百万 token 输入 12 元，输出 36 元。 [ali-qwen3-7-max-20261226](../SOURCES.md#ali-qwen3-7-max-20261226)
+
+Token Plan 个人版表列出该 ID 和推理模型、文本生成。套餐独立限额未从按量接口推定。 [ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226)
 
 ## 适用接入面
 
@@ -51,7 +57,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.7-max` | 1000000 / 131072 | CNY：12 / 36 | `contextWindow`→[qwen37-max](../SOURCES.md#qwen37-max), `extra.cacheHitPrice`→[qwen37-max](../SOURCES.md#qwen37-max), `inputPrice`→[qwen37-max](../SOURCES.md#qwen37-max), `maxOutputTokens`→[qwen37-max](../SOURCES.md#qwen37-max), `modelName`→[qwen-pricing](../SOURCES.md#qwen-pricing), `outputPrice`→[qwen37-max](../SOURCES.md#qwen37-max) | [qwen-pricing](../SOURCES.md#qwen-pricing), [qwen37-max](../SOURCES.md#qwen37-max) | partial | `1e7cb930a7686fb53d7e4f4bbc76b6ee54b3981b2f151124692361accd03011e` |
+| `qwen3.7-max` | 1000000 / 131072 | CNY：12 / 36 | `contextWindow`→[ali-qwen3-7-max-20261226](../SOURCES.md#ali-qwen3-7-max-20261226)、`extra.cacheHitPrice`→[ali-qwen3-7-max-20261226](../SOURCES.md#ali-qwen3-7-max-20261226)、`inputPrice`→[ali-qwen3-7-max-20261226](../SOURCES.md#ali-qwen3-7-max-20261226)、`maxOutputTokens`→[ali-qwen3-7-max-20261226](../SOURCES.md#ali-qwen3-7-max-20261226)、`modelName`→[ali-qwen3-7-max-20261226](../SOURCES.md#ali-qwen3-7-max-20261226)、`outputPrice`→[ali-qwen3-7-max-20261226](../SOURCES.md#ali-qwen3-7-max-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing), [qwen37-max](../SOURCES.md#qwen37-max)、[ali-qwen3-7-max-20261226](../SOURCES.md#ali-qwen3-7-max-20261226) | partial | `1e7cb930a7686fb53d7e4f4bbc76b6ee54b3981b2f151124692361accd03011e` |
 
 ### compute/coding-plans/dashscope-token-plan.json
 
@@ -83,7 +89,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.7-max` | 1000000 / 131072 | 套餐：未声明 / 未声明 | `contextWindow`→[qwen37-max](../SOURCES.md#qwen37-max), `maxOutputTokens`→[qwen37-max](../SOURCES.md#qwen37-max), `modelName`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing), [qwen37-max](../SOURCES.md#qwen37-max) | partial | `0b9278497ce60aac05088e34b4b4f32494973d170fd1daa3040960dbe876b1ef` |
+| `qwen3.7-max` | 1000000 / 131072 | 套餐：未声明 / 未声明 | `contextWindow`→[qwen37-max](../SOURCES.md#qwen37-max)、`maxOutputTokens`→[qwen37-max](../SOURCES.md#qwen37-max)、`modelName`→[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226)、`serviceType`→[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing), [qwen37-max](../SOURCES.md#qwen37-max)、[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226) | partial | `0b9278497ce60aac05088e34b4b4f32494973d170fd1daa3040960dbe876b1ef` |
 
 ### compute/model-specs/qwen.json
 
@@ -117,7 +123,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.7-max` | 1000000 / 131072 | 非计价主数据 | `id`→[qwen-pricing](../SOURCES.md#qwen-pricing), `spec.contextWindow`→[qwen37-max](../SOURCES.md#qwen37-max), `spec.maxOutputTokens`→[qwen37-max](../SOURCES.md#qwen37-max) | [qwen-pricing](../SOURCES.md#qwen-pricing), [qwen37-max](../SOURCES.md#qwen37-max) | partial | `9b7ee439bfd8c4c970d31439fdb871a73974a47bfac9e814425110f9f590b38d` |
+| `qwen3.7-max` | 1000000 / 131072 | 非计价主数据 | `id`→[ali-qwen3-7-max-20261226](../SOURCES.md#ali-qwen3-7-max-20261226)、`spec.contextWindow`→[ali-qwen3-7-max-20261226](../SOURCES.md#ali-qwen3-7-max-20261226)、`spec.maxOutputTokens`→[ali-qwen3-7-max-20261226](../SOURCES.md#ali-qwen3-7-max-20261226)、`spec.supportsReasoning`→[ali-qwen3-7-max-20261226](../SOURCES.md#ali-qwen3-7-max-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing), [qwen37-max](../SOURCES.md#qwen37-max)、[ali-qwen3-7-max-20261226](../SOURCES.md#ali-qwen3-7-max-20261226) | partial | `9b7ee439bfd8c4c970d31439fdb871a73974a47bfac9e814425110f9f590b38d` |
 
 ## 下次更新核查
 
@@ -132,7 +138,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -16,7 +16,11 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/dashscope.json -->
-<!-- source-config-fingerprint: 755801bb657691a1a393aebdc8a5278a16da1e063af2dbfa28a4f1168cb81116 -->
+<!-- source-config-fingerprint: feb844b7e51f79fbbc1a240f3b1ca9bd978f97a9593fc00593a6ad413cf4035f -->
+
+## 2026-12-26 接入调整
+
+按[下线清单](../SOURCES.md#ali-model-depreciation-20261226)撤下 [Qwen3 VL Flash](../models/qwen3-vl-flash.md) 和 [Qwen Omni Turbo](../models/qwen-omni-turbo.md)，在本接入登记主 ID 和北京版本快照。其余接入没有使用 omni 服务，Qwen3.8 Omni Flash 仍以 chat、vision 接入。端点、认证和币种未改。
 
 ## 关联模型
 
@@ -37,7 +41,6 @@
 - [`qwen3.6-flash`](../models/qwen3.6-flash.md)
 - [`qwen-long`](../models/qwen-long.md)
 - [`qwen3-vl-plus`](../models/qwen3-vl-plus.md)
-- [`qwen3-vl-flash`](../models/qwen3-vl-flash.md)
 - [`text-embedding-v3`](../models/text-embedding-v3.md)
 - [`text-embedding-v4`](../models/text-embedding-v4.md)
 - [`qwen3-rerank`](../models/qwen3-rerank.md)
@@ -54,7 +57,6 @@
 - [`wan3.0-video`](../models/wan3.0-video.md)
 - [`wan2.6-t2v`](../models/wan2.6-t2v.md)
 - [`cosyvoice-clone`](../models/cosyvoice-clone.md)
-- [`qwen-omni-turbo`](../models/qwen-omni-turbo.md)
 - [`qwen-mt-plus`](../models/qwen-mt-plus.md)
 - [`happyhorse-1.0-t2v`](../models/happyhorse-1.0-t2v.md)
 - [`happyhorse-1.0-i2v`](../models/happyhorse-1.0-i2v.md)
@@ -71,7 +73,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

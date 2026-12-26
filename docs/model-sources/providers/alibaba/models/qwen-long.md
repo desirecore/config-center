@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`qwen-long`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录日期为 2026-10-03。本次仅复核下列字段，未实测账号。
+
+## 2026-12-26 复核
+
+总窗口 10000000，单次输出上限 8192。最大输入 10000000，实际输出受剩余窗口约束。此前单次输出 32768 已改为 8192。北京按量基础价每百万 token 输入 0.5 元，输出 2 元。 [ali-qwen-long-20261226](../SOURCES.md#ali-qwen-long-20261226)
+
+百炼按量 API 公告列入 2027-03-01 计划下线名单，2026-12-30 停止新购，时间以实际变更为准。此处仅记录预告，不延伸到套餐。 [ali-model-depreciation-20261226](../SOURCES.md#ali-model-depreciation-20261226)
 
 ## 适用接入面
 
@@ -24,7 +30,7 @@
 ```json
 {
   "contextWindow": 10000000,
-  "maxOutputTokens": 32768,
+  "maxOutputTokens": 8192,
   "serviceType": [
     "chat"
   ],
@@ -36,7 +42,8 @@
   "defaultTemperature": 1,
   "defaultTopP": 0.8,
   "inputPrice": 0.5,
-  "outputPrice": 2
+  "outputPrice": 2,
+  "description": "通义千问 Long，支持 1000 万上下文，适合超长文档处理"
 }
 ```
 <!-- source-details:end -->
@@ -45,7 +52,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen-long` | 10000000 / 32768 | CNY：0.5 / 2 | `modelName`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `cb05834da608977c47a02e1369356ddbed2b94b105d510011903e24b8f7a8f62` |
+| `qwen-long` | 10000000 / 8192 | CNY：0.5 / 2 | `modelName`→[ali-qwen-long-20261226](../SOURCES.md#ali-qwen-long-20261226)、`contextWindow`→[ali-qwen-long-20261226](../SOURCES.md#ali-qwen-long-20261226)、`maxOutputTokens`→[ali-qwen-long-20261226](../SOURCES.md#ali-qwen-long-20261226)、`inputPrice`→[ali-qwen-long-20261226](../SOURCES.md#ali-qwen-long-20261226)、`outputPrice`→[ali-qwen-long-20261226](../SOURCES.md#ali-qwen-long-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen-long-20261226](../SOURCES.md#ali-qwen-long-20261226) | partial | `63048c172ab4cce853e4136a61fc832aca580ace24e0c550a8b5b61bd6658a6c` |
 
 ### compute/model-specs/qwen.json
 
@@ -57,7 +64,7 @@
 ```json
 {
   "spec.contextWindow": 10000000,
-  "spec.maxOutputTokens": 32768,
+  "spec.maxOutputTokens": 8192,
   "spec.serviceType": [
     "chat"
   ],
@@ -75,7 +82,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen-long` | 10000000 / 32768 | 非计价主数据 | `id`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `bd3587befc52032616c6560571c761a08fbadff008dd475da9c75be98ba6836b` |
+| `qwen-long` | 10000000 / 8192 | 非计价主数据 | `id`→[ali-qwen-long-20261226](../SOURCES.md#ali-qwen-long-20261226)、`spec.contextWindow`→[ali-qwen-long-20261226](../SOURCES.md#ali-qwen-long-20261226)、`spec.maxOutputTokens`→[ali-qwen-long-20261226](../SOURCES.md#ali-qwen-long-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen-long-20261226](../SOURCES.md#ali-qwen-long-20261226) | partial | `6c2c21aaf870d424b2e21ad0136aa49343548699c3ce832c6fcea3cfcacee7f3` |
 
 ## 下次更新核查
 
@@ -90,7 +97,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

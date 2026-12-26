@@ -1,6 +1,9 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
+import { cpSync, mkdtempSync, readFileSync, realpathSync, rmSync, writeFileSync } from 'node:fs'
+import { spawnSync } from 'node:child_process'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
 import { selectNodeVersions, selectPackageReleases, verifyRecommended } from '../scripts/update-runtime-catalog.mjs'
 
 const now = '2026-10-03T12:00:00Z'
@@ -19,6 +22,38 @@ test('Node snapshot caps each major and excludes future/pre-release entries', ()
   const rows = ['v26.10.0', 'v26.9.0', 'v26.8.2', 'v26.8.1', 'v24.21.0', 'v24.22.0-rc1', 'v15.0.0'].map(version => ({ version, date: '2026-09-30' }))
   rows.unshift({ version: 'v27.0.0', date: '2026-10-10' })
   assert.deepEqual(selectNodeVersions(rows, now).map(row => row.version), ['v26.10.0', 'v26.9.0', 'v26.8.2', 'v24.21.0'])
+})
+test('bundled Node retains one of three slots without reordering the official index', () => {
+  const rows = ['v26.15.1', 'v26.15.0', 'v26.14.0', 'v26.13.0', 'v26.13.0',
+    'v24.24.0', 'v24.23.0', 'v24.22.3', 'v24.22.2'].map(version => ({ version, date: '2026-09-30' }))
+  const versions = pin => selectNodeVersions(rows, now, pin).map(row => row.version)
+  assert.deepEqual(versions('v26.13.0'), ['v26.15.1', 'v26.15.0', 'v26.13.0', 'v24.24.0', 'v24.23.0', 'v24.22.3'])
+  assert.deepEqual(versions('v26.15.0'), ['v26.15.1', 'v26.15.0', 'v26.14.0', 'v24.24.0', 'v24.23.0', 'v24.22.3'])
+})
+test('missing, invalid, unpublished and prerelease Node pins fail closed', () => {
+  const rows = [{ version: 'v26.15.0', date: '2026-09-30' }, { version: 'v26.14.0', date: '2026-10-04' },
+    { version: 'v26.13.0', date: '2026-02-31' }, { version: 'v26.12.0-rc1', date: '2026-09-30' }]
+  for (const pin of ['v26.16.0', 'v26.14.0', 'v26.13.0', 'v26.12.0-rc1']) {
+    assert.throws(() => selectNodeVersions(rows, now, pin), /Recommended Node absent/)
+  }
+})
+test('anonymous GitHub rate limit cannot overwrite the offline catalog or fetch using local credentials', () => {
+  const dir = mkdtempSync(join(realpathSync(tmpdir()), 'runtime-rate-limit-'))
+  try {
+    cpSync(new URL('../runtimes/', import.meta.url), join(dir, 'runtimes'), { recursive: true })
+    const updater = join(dir, 'scripts/update-runtime-catalog.mjs')
+    cpSync(new URL('../scripts/update-runtime-catalog.mjs', import.meta.url), updater)
+    const snapshot = join(dir, 'runtimes/versions-fallback.json')
+    const original = readFileSync(snapshot, 'utf8')
+    const setup = join(dir, 'mock-fetch.cjs')
+    writeFileSync(setup, `globalThis.fetch = async url => new Response('', { status: new URL(url).hostname === 'api.github.com' ? 403 : 200 })`)
+    const result = spawnSync(process.execPath, ['--require', setup, updater, '--write'], {
+      cwd: dir, env: { PATH: dir }, encoding: 'utf8', timeout: 10000,
+    })
+    assert.equal(result.status, 1)
+    assert.match(result.stderr, /api\.github\.com.*HTTP 403/)
+    assert.equal(readFileSync(snapshot, 'utf8'), original)
+  } finally { rmSync(dir, { recursive: true, force: true }) }
 })
 test('recommended verifier rejects mismatched digest and cross-platform archive', () => {
   const r = JSON.parse(readFileSync(new URL('../runtimes/recommended.json', import.meta.url)))
@@ -39,6 +74,8 @@ test('recommended verifier rejects mismatched digest and cross-platform archive'
 test('each refreshed runtime catalog snapshot matches its documented fingerprint', async () => {
   const { createHash } = await import('node:crypto')
   const fallback = JSON.parse(readFileSync(new URL('../runtimes/versions-fallback.json', import.meta.url)))
+  const recommended = JSON.parse(readFileSync(new URL('../runtimes/recommended.json', import.meta.url)))
+  assert.deepEqual(selectNodeVersions(fallback.node, fallback.generatedAt, `v${recommended.node.version}`), fallback.node)
   for (const name of ['node', 'npm', 'pnpm', 'yarn']) {
     const rows = name === 'node' ? fallback.node : fallback.pkgManagers[name]
     const path = name === 'node' ? 'node-snapshot.md' : `package-managers/${name}-snapshot.md`

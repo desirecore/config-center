@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`qwen3.5-plus`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录日期为 2026-10-03。本次仅复核下列字段，未实测账号。
+
+## 2026-12-26 复核
+
+总窗口 1000000，单次输出上限 65536。非思考与思考的输入上限分别为 991808、983616，思维链上限 81920。按量接口公告的停服日为 2027-01-19，旧套餐另查。[ali-model-depreciation-20261226](../SOURCES.md#ali-model-depreciation-20261226) [ali-qwen3-5-plus-20261226](../SOURCES.md#ali-qwen3-5-plus-20261226)
+
+旧 Coding Plan 的专属上下文为 1000000。套餐 FAQ 中的思维链长度不作为单次输出上限。 [ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226)
 
 ## 适用接入面
 
@@ -44,7 +50,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.5-plus` | 1000000 / 65536 | 套餐：未声明 / 未声明 | `modelName`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `4afffb7ff798559948a916a9874265048a1ac2a5f612eee9b0acf599dba52f69` |
+| `qwen3.5-plus` | 1000000 / 65536 | 套餐：未声明 / 未声明 | `modelName`→[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226)、`contextWindow`→[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226) | partial | `4afffb7ff798559948a916a9874265048a1ac2a5f612eee9b0acf599dba52f69` |
 
 ### compute/model-specs/qwen.json
 
@@ -80,7 +86,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.5-plus` | 1000000 / 65536 | 非计价主数据 | `id`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `65379800316faa89e331dad915274bc6bbb4bf07b939590645fee65b62017537` |
+| `qwen3.5-plus` | 1000000 / 65536 | 非计价主数据 | `id`→[ali-qwen3-5-plus-20261226](../SOURCES.md#ali-qwen3-5-plus-20261226)、`spec.contextWindow`→[ali-qwen3-5-plus-20261226](../SOURCES.md#ali-qwen3-5-plus-20261226)、`spec.maxOutputTokens`→[ali-qwen3-5-plus-20261226](../SOURCES.md#ali-qwen3-5-plus-20261226)、`spec.supportsReasoning`→[ali-qwen3-5-plus-20261226](../SOURCES.md#ali-qwen3-5-plus-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen3-5-plus-20261226](../SOURCES.md#ali-qwen3-5-plus-20261226) | partial | `65379800316faa89e331dad915274bc6bbb4bf07b939590645fee65b62017537` |
 
 ## 下次更新核查
 
@@ -95,7 +101,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

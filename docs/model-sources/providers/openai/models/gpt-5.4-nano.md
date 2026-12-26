@@ -5,6 +5,12 @@
 - 精确模型 ID：`gpt-5.4-nano`。
 - 核验日期：2026-10-03；本轮增量核验下列字段；未列字段及其他接入面的状态保持独立。
 
+## 2026-12-26 批次 150 核查
+
+原厂 API 窗口 400000，最大输出 128000。Standard 每百万 token 输入 0.2 美元、输出 1.25 美元、缓存读 0.02 美元。本次核对不涉及订阅、批处理或特殊服务档位。[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150)
+
+原厂公告停服日为 2027-04-01。本批在直连接入记录日期，保留预设至后续切换核查。[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)
+
 ## 适用接入面
 
 - [compute/providers/openai.json](../access/providers--openai.md)
@@ -47,7 +53,8 @@
       "high",
       "xhigh"
     ]
-  }
+  },
+  "description": "OpenAI GPT-5.4 Nano，最低成本极速模型，400K 上下文，128K 最大输出。OpenAI API 将于 2027-04-01 停服"
 }
 ```
 <!-- source-details:end -->
@@ -56,7 +63,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5.4-nano` | 400000 / 128000 | USD：0.2 / 1.25 | `modelName`→[gpt-5-4-nano-api](../SOURCES.md#gpt-5-4-nano-api)；`contextWindow`→[gpt-5-4-nano-api](../SOURCES.md#gpt-5-4-nano-api)；`maxOutputTokens`→[gpt-5-4-nano-api](../SOURCES.md#gpt-5-4-nano-api)；`inputPrice`→[gpt-5-4-nano-api](../SOURCES.md#gpt-5-4-nano-api)；`outputPrice`→[gpt-5-4-nano-api](../SOURCES.md#gpt-5-4-nano-api)；`extra.reasoning.supportedEfforts`→[gpt-5-4-nano-api](../SOURCES.md#gpt-5-4-nano-api)；`extra.cachedInputPrice`→[gpt-5-4-nano-api](../SOURCES.md#gpt-5-4-nano-api) | [gpt-5-4-nano-api](../SOURCES.md#gpt-5-4-nano-api), [openai-gpt-5-4-nano-tools](../SOURCES.md#openai-gpt-5-4-nano-tools) | partial | `821b813acdd4c3ab2a7d8ba25980dd7123d9735e25ac1de4cd9a7f7026197465` |
+| `gpt-5.4-nano` | 400000 / 128000 | USD：0.2 / 1.25 | `modelName`→[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150)、`contextWindow`→[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150)、`maxOutputTokens`→[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150)、`inputPrice`→[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150)、`outputPrice`→[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150)、`extra.reasoning.supportedEfforts`→[gpt-5-4-nano-api](../SOURCES.md#gpt-5-4-nano-api)、`extra.cachedInputPrice`→[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150) | [gpt-5-4-nano-api](../SOURCES.md#gpt-5-4-nano-api)、[openai-gpt-5-4-nano-tools](../SOURCES.md#openai-gpt-5-4-nano-tools)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150) | partial | `58b41b47c089450ef5be5cb8ac841f65d626812ac11fb5ebd0785dbebabf8016` |
 
 - 2026-10-05 工具调用核对：`capabilities` 增加 `tool_use`。官网型号页 Supported features 列有 function_calling，Chat Completions 与 Responses 端点均为 Supported。依据：[openai-gpt-5-4-nano-tools](../SOURCES.md#openai-gpt-5-4-nano-tools)。本次只核对工具调用一项，其余标签仍是本仓产品标签，核验状态不变。
 
@@ -77,7 +84,7 @@
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```
@@ -101,6 +108,6 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5.4-nano` | 400000 / 128000 | 非计价主数据 | `id`→[gpt-5-4-nano-api](../SOURCES.md#gpt-5-4-nano-api)；`spec.contextWindow`→[gpt-5-4-nano-api](../SOURCES.md#gpt-5-4-nano-api)；`spec.maxOutputTokens`→[gpt-5-4-nano-api](../SOURCES.md#gpt-5-4-nano-api) | [gpt-5-4-nano-api](../SOURCES.md#gpt-5-4-nano-api) | partial | `f0253fa24e58c6c0ca971fa1e53fb87d5d140e843f09cfdab303b92ecf5e0664` |
+| `gpt-5.4-nano` | 400000 / 128000 | 非计价主数据 | `id`→[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150)、`spec.contextWindow`→[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150)、`spec.maxOutputTokens`→[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150) | [gpt-5-4-nano-api](../SOURCES.md#gpt-5-4-nano-api)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-5-4-nano-v150](../SOURCES.md#openai-gpt-5-4-nano-v150) | partial | `f0253fa24e58c6c0ca971fa1e53fb87d5d140e843f09cfdab303b92ecf5e0664` |
 
 生命周期独立证据：[官方退役公告](../SOURCES.md#openai-deprecations)列出的停止日为2027-04-01；2026-10-01公告deprecated，不代表2026-10-03已不可调用。

@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`happyhorse-1.1-i2v`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录日期为 2026-10-03。本次仅复核下列字段，未实测账号。
+
+## 2026-12-26 复核
+
+图生视频模型。北京按量 480P、720P、1080P 每秒分别为 0.45、0.9、1.2 元，套餐另计。 [ali-happyhorse-1-1-i2v-20261226](../SOURCES.md#ali-happyhorse-1-1-i2v-20261226)
+
+Token Plan 个人版表列出该 ID 和视频生成。套餐独立限额未从按量接口推定。 [ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226)
 
 ## 适用接入面
 
@@ -39,7 +45,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `happyhorse-1.1-i2v` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[qwen-models](../SOURCES.md#qwen-models) | [qwen-models](../SOURCES.md#qwen-models) | partial | `f43b5ed9d1e40261ce5a15d1edd3382c682a817be1a13b3fbf151f159e17c2f0` |
+| `happyhorse-1.1-i2v` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226)、`serviceType`→[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226) | partial | `f43b5ed9d1e40261ce5a15d1edd3382c682a817be1a13b3fbf151f159e17c2f0` |
 
 ### compute/model-specs/happyhorse.json
 
@@ -75,7 +81,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `happyhorse-1.1-i2v` | 未声明 / 未声明 | 非计价主数据 | `id`→[qwen-models](../SOURCES.md#qwen-models) | [qwen-models](../SOURCES.md#qwen-models) | partial | `0e4212a41493d2c5697351048fd6ced07985aab18fb909c8e79667b48dfe2b47` |
+| `happyhorse-1.1-i2v` | 未声明 / 未声明 | 非计价主数据 | `id`→[ali-happyhorse-1-1-i2v-20261226](../SOURCES.md#ali-happyhorse-1-1-i2v-20261226)、`spec.serviceType`→[ali-happyhorse-1-1-i2v-20261226](../SOURCES.md#ali-happyhorse-1-1-i2v-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-happyhorse-1-1-i2v-20261226](../SOURCES.md#ali-happyhorse-1-1-i2v-20261226) | partial | `0e4212a41493d2c5697351048fd6ced07985aab18fb909c8e79667b48dfe2b47` |
 
 ## 下次更新核查
 
@@ -90,7 +96,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

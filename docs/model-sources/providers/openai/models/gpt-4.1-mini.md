@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`gpt-4.1-mini`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 首次记录于 2026-10-03，迁移时未提高核验状态。2026-12-26 的复核仅覆盖下列字段。
+
+## 2026-12-26 批次 150 核查
+
+原厂 API 窗口 1047576，最大输出 32768。Standard 每百万 token 输入 0.4 美元、输出 1.6 美元、缓存读 0.1 美元。本次核对不涉及订阅、批处理或特殊服务档位。[openai-gpt-4-1-mini-v150](../SOURCES.md#openai-gpt-4-1-mini-v150)
+
+原厂公告停服日为 2027-01-14。本批在直连接入记录日期，保留预设至后续切换核查。[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)
 
 ## 适用接入面
 
@@ -38,7 +44,9 @@
   "defaultTemperature": 1,
   "defaultTopP": 1,
   "inputPrice": 0.4,
-  "outputPrice": 1.6
+  "outputPrice": 1.6,
+  "description": "OpenAI GPT-4.1 mini，1M 上下文，高性价比。OpenAI API 将于 2027-01-14 停服",
+  "extra.cachedInputPrice": 0.1
 }
 ```
 <!-- source-details:end -->
@@ -47,7 +55,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-4.1-mini` | 1047576 / 32768 | USD：0.4 / 1.6 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `6b52ec6993140f8e96e6f2a1131e8a2c73f04a81db2b86d1a390c68dee719806` |
+| `gpt-4.1-mini` | 1047576 / 32768 | USD：0.4 / 1.6 | `modelName`→[openai-gpt-4-1-mini-v150](../SOURCES.md#openai-gpt-4-1-mini-v150)、`contextWindow`→[openai-gpt-4-1-mini-v150](../SOURCES.md#openai-gpt-4-1-mini-v150)、`maxOutputTokens`→[openai-gpt-4-1-mini-v150](../SOURCES.md#openai-gpt-4-1-mini-v150)、`inputPrice`→[openai-gpt-4-1-mini-v150](../SOURCES.md#openai-gpt-4-1-mini-v150)、`outputPrice`→[openai-gpt-4-1-mini-v150](../SOURCES.md#openai-gpt-4-1-mini-v150)、`extra.cachedInputPrice`→[openai-gpt-4-1-mini-v150](../SOURCES.md#openai-gpt-4-1-mini-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-4-1-mini-v150](../SOURCES.md#openai-gpt-4-1-mini-v150) | partial | `45799f8972b94c3d2f78fe38c2803deea4ee1e2ae1e6df6e4564007368a3110e` |
 
 ### compute/model-specs/openai.json
 
@@ -79,7 +87,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-4.1-mini` | 1047576 / 32768 | 非计价主数据 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `4755a7febc56973c29e88e112b85c8568b8f873ea9e78304e868586473edba7b` |
+| `gpt-4.1-mini` | 1047576 / 32768 | 非计价主数据 | `id`→[openai-gpt-4-1-mini-v150](../SOURCES.md#openai-gpt-4-1-mini-v150)、`spec.contextWindow`→[openai-gpt-4-1-mini-v150](../SOURCES.md#openai-gpt-4-1-mini-v150)、`spec.maxOutputTokens`→[openai-gpt-4-1-mini-v150](../SOURCES.md#openai-gpt-4-1-mini-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-gpt-4-1-mini-v150](../SOURCES.md#openai-gpt-4-1-mini-v150) | partial | `4755a7febc56973c29e88e112b85c8568b8f873ea9e78304e868586473edba7b` |
 
 ## 下次更新核查
 
@@ -94,7 +102,7 @@
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

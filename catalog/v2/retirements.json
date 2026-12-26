@@ -19,6 +19,25 @@
       },
       "preserveCredentials": true,
       "vendorDomainShutdownConfirmed": false
+    },
+    {
+      "id": "config-center-tencent-hunyuan-legacy-retirement",
+      "kind": "product-access-retired",
+      "scope": "managed-provider",
+      "providerId": "provider-tencent-001",
+      "origin": {
+        "exactHost": "api.hunyuan.cloud.tencent.com",
+        "pathPrefix": "/v1"
+      },
+      "effectiveAt": "2026-09-29T16:00:00Z",
+      "reason": "腾讯云旧混元平台已公告停服。请在腾讯云 TokenHub 单独配置新密钥并选择当前模型。",
+      "evidence": {
+        "kind": "official-announcement",
+        "url": "https://cloud.tencent.com/announce/detail/2287",
+        "checkedAt": "2026-12-26"
+      },
+      "preserveCredentials": true,
+      "vendorDomainShutdownConfirmed": false
     }
   ]
 }

@@ -11,6 +11,10 @@
 - [compute/coding-plans/volcengine-coding.json](../access/coding-plans--volcengine-coding.md)
 - [compute/model-specs/volcengine.json](../access/model-specs--volcengine.md)
 
+## 2026-12-26 批次 150 复核
+
+方舟 Coding Plan 个人版于 2026-08-05 正式下线该套餐入口，已登记套餐墓碑。原记录仅供历史核对，其他渠道状态单独判断。[ark-cp-eos-20261226](../SOURCES.md#ark-cp-eos-20261226)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -49,13 +53,13 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | `doubao-seed-code` | 256000 / 32768 | CNY：1.2 / 8 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `1161bbe3aa651bc85ebca7ce073be1428017b9ce36786d7595d6ca9f63a3a51c` |
 
-### compute/coding-plans/volcengine-coding.json
+### 历史记录 compute/coding-plans/volcengine-coding.json
 
 [查看配置](../../../../../compute/coding-plans/volcengine-coding.json) · [接入面说明](../access/coding-plans--volcengine-coding.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+历史配置详情（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/coding-plans/volcengine-coding.json","id":"doubao-seed-code"} -->
+<!-- historical-source-details: {"config":"compute/coding-plans/volcengine-coding.json","id":"doubao-seed-code"} -->
 ```json
 {
   "serviceType": [
@@ -69,13 +73,13 @@
   ]
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/coding-plans/volcengine-coding.json -->
+<!-- historical-source-config: compute/coding-plans/volcengine-coding.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-code` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `d58ab6521d8eba0de4e7bce40bcc49ce5efcdd4a47a47ef06dbf44d12c2c7a94` |
+| 旧 `doubao-seed-code` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `d58ab6521d8eba0de4e7bce40bcc49ce5efcdd4a47a47ef06dbf44d12c2c7a94` |
 
 ### compute/model-specs/volcengine.json
 
@@ -121,7 +125,7 @@
 {
   "formatVersion": 1,
   "supplier": "volcengine",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -292,6 +292,22 @@ Carbon 与 Hydrogen 的上下文是统一 1048576（输入、思考与输出共�
 
 [官方文档](https://aistudio.google.com/docs/models/lyria-4.md)，2026-12-26 已读取正文，无跳转。Lyria 4 的输入类型、独立输入输出上限、音频格式、编辑和按次计费。
 
+## 批次 150 增量核查
+
+2026-12-26 读取型号页、[GenerateContent 迁移指南](#google-flash-params-20261226)、[思考说明](#google-thinking-20261226)、[定价表](#google-pricing-20261226) 与[转发公告](#google-deprecations-20261226)。Gemini 3.6 Flash 和 3.8 Flash 采用各自的直连 Standard 现价，明确 2027-01-01 的变更。3.5 和 3.7 兼容 ID 的实际结算金额须另行核对。
+
+### google-flash36-v150
+
+[官方文档](https://aistudio.google.com/docs/models/gemini-3.6-flash.md)。Gemini 3.6 Flash 稳定版的精确标识、模态、输入输出限制、工具和标准费率。
+
+[Google 停服表](#google-deprecations-20261226) 另列稳定版 Gemini 3.1 Flash-Lite 将于 2027-05-07 关闭。日期提示仅用于 Google 直连。对照 [Standard 计价](#google-pricing-20261226) 分别核查该型号的音频和其他输入，修正误用 Batch 输入价的缓存读费率。
+
+### google-cache-writes-v150
+
+[官方缓存公告](https://aistudio.google.com/docs/caching#gemini-4-caching-pricing-changes) 于 2026-12-26 读取。Gemini API 从 2027-01-12 起，Gemini 4 写入缓存的 token 按所属服务档基础输入价的 1.25 倍结算，读取维持 0.05 倍。默认启用，写入后默认至少保留 5 分钟的读折扣资格。可逐请求关闭新写入，已有前缀仍可查缓存。Batch 及 Gemini 3 和更早型号不适用。
+
+本次对 Carbon、Hydrogen、Neon 登记未来变更，未提前改价。缓存表包含 Helium，但新规段未逐项枚举模型 ID，Helium 单独确认。具体路由、实际账单及客户端是否支持退出选项待验。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -828,6 +844,26 @@ Carbon 与 Hydrogen 的上下文是统一 1048576（输入、思考与输出共�
       "checkedAt": "2026-12-26",
       "contentSha256": "f1e4b7ef29ce18d7f05ad30d3f1587ba0ee0e52fa62cd1400209f5298feedaaa",
       "resolvedUrl": "https://aistudio.google.com/docs/models/lyria-4.md"
+    },
+    {
+      "id": "google-flash36-v150",
+      "url": "https://aistudio.google.com/docs/models/gemini-3.6-flash.md",
+      "kind": "official-doc",
+      "scope": "Gemini 3.6 Flash 稳定版的精确标识、模态、输入输出限制、工具和标准费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "c23c0c5a3af6880b3ddec58b7de5692669c440b10e971827831151f264472f7b",
+      "resolvedUrl": "https://aistudio.google.com/docs/models/gemini-3.6-flash.md"
+    },
+    {
+      "id": "google-cache-writes-v150",
+      "url": "https://aistudio.google.com/docs/caching.md",
+      "kind": "official-doc",
+      "scope": "Gemini API 的 Gemini 4 隐式缓存于 2027-01-12 变更。核对写入、读取、默认 TTL、逐请求退出规则及 Batch 例外。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "8cbed79fa0a91b30ddc60b8d30f0be1661a29a6290326c5af6a56ccb51b0859a",
+      "resolvedUrl": "https://aistudio.google.com/docs/caching.md"
     }
   ]
 }

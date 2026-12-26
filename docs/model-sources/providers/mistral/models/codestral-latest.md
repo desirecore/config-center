@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`codestral-latest`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 首次记录于 2026-10-03，迁移时未提高核验状态。2026-12-26 的复核仅覆盖下列字段。
+
+## 2026-12-26 批次 150 核查
+
+Codestral 25.08 在原厂 API 支持 `codestral-2508`、`codestral-latest`，别名还包括 `codestral-25-08`。官方列出的退役日期为 2026-12-31。本批保留原厂预设及原费用，在接入说明中添加日期提醒。共享规格和独立托管入口不受此日期约束。[mistral-codestral-v150](../SOURCES.md#mistral-codestral-v150)
 
 ## 适用接入面
 
@@ -35,7 +39,8 @@
   "defaultTemperature": 0.7,
   "defaultTopP": 1,
   "inputPrice": 0.3,
-  "outputPrice": 0.9
+  "outputPrice": 0.9,
+  "description": "Mistral 专业代码模型，支持 Fill-in-the-Middle 补全。Mistral API 将于 2026-12-31 退役"
 }
 ```
 <!-- source-details:end -->
@@ -44,7 +49,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `codestral-latest` | 128000 / 32768 | USD：0.3 / 0.9 | `inputPrice`→[codestral2508](../SOURCES.md#codestral2508)；`outputPrice`→[codestral2508](../SOURCES.md#codestral2508) |[mistral-models](../SOURCES.md#mistral-models)；[codestral2508](../SOURCES.md#codestral2508) | partial | `397855b8de5225ea00ee1e7d78c003525a1be8c8116893637342c7a819ed3f69` |
+| `codestral-latest` | 128000 / 32768 | USD：0.3 / 0.9 | `inputPrice`→[codestral2508](../SOURCES.md#codestral2508)、`outputPrice`→[codestral2508](../SOURCES.md#codestral2508)、`modelName`→[mistral-codestral-v150](../SOURCES.md#mistral-codestral-v150) | [mistral-models](../SOURCES.md#mistral-models)、[codestral2508](../SOURCES.md#codestral2508)、[mistral-codestral-v150](../SOURCES.md#mistral-codestral-v150) | partial | `d5f583e405efef96c53dc55549255ef352173cb077917f1fd37070a937fd89ca` |
 
 ### compute/model-specs/mistral.json
 
@@ -73,7 +78,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `codestral-latest` | 128000 / 32768 | 非计价主数据 | 待核实 | [mistral-models](../SOURCES.md#mistral-models) | pending | `87bf44866d236d56f4982f922c0825c3a0c7e179e2ee90daf2d008c3b0c74af1` |
+| `codestral-latest` | 128000 / 32768 | 非计价主数据 | `id`→[mistral-codestral-v150](../SOURCES.md#mistral-codestral-v150) | [mistral-models](../SOURCES.md#mistral-models)、[mistral-codestral-v150](../SOURCES.md#mistral-codestral-v150) | partial | `87bf44866d236d56f4982f922c0825c3a0c7e179e2ee90daf2d008c3b0c74af1` |
 
 ## 本轮补充核验
 
@@ -92,7 +97,7 @@
 {
   "formatVersion": 1,
   "supplier": "mistral",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -3,7 +3,13 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`happyhorse-1.0-t2v`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录日期为 2026-10-03。本次仅复核下列字段，未实测账号。
+
+## 2026-12-26 复核
+
+百炼按量 API 公告列入 2027-03-01 计划下线名单，2026-12-30 停止新购，时间以实际变更为准。此处仅记录预告，不延伸到套餐。 [ali-model-depreciation-20261226](../SOURCES.md#ali-model-depreciation-20261226)
+
+文生视频模型。北京按量 720P、1080P 每秒分别为 0.9、1.6 元。 [ali-happyhorse-1-0-t2v-20261226](../SOURCES.md#ali-happyhorse-1-0-t2v-20261226)
 
 ## 适用接入面
 
@@ -45,7 +51,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `happyhorse-1.0-t2v` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `162a33a922cb4f6359459b6d7803ff4b49032be205bad249e652f7cfb4d3bf95` |
+| `happyhorse-1.0-t2v` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[ali-happyhorse-1-0-t2v-20261226](../SOURCES.md#ali-happyhorse-1-0-t2v-20261226)、`serviceType`→[ali-happyhorse-1-0-t2v-20261226](../SOURCES.md#ali-happyhorse-1-0-t2v-20261226)、`extra.supportedResolutions`→[ali-happyhorse-1-0-t2v-20261226](../SOURCES.md#ali-happyhorse-1-0-t2v-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-happyhorse-1-0-t2v-20261226](../SOURCES.md#ali-happyhorse-1-0-t2v-20261226) | partial | `162a33a922cb4f6359459b6d7803ff4b49032be205bad249e652f7cfb4d3bf95` |
 
 ### compute/model-specs/happyhorse.json
 
@@ -71,7 +77,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `happyhorse-1.0-t2v` | 未声明 / 未声明 | 非计价主数据 | `id`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `f735f65fed76fdd83e769b8347b81aa0ad03dd94a8ab3698787acb1011238e86` |
+| `happyhorse-1.0-t2v` | 未声明 / 未声明 | 非计价主数据 | `id`→[ali-happyhorse-1-0-t2v-20261226](../SOURCES.md#ali-happyhorse-1-0-t2v-20261226)、`spec.serviceType`→[ali-happyhorse-1-0-t2v-20261226](../SOURCES.md#ali-happyhorse-1-0-t2v-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-happyhorse-1-0-t2v-20261226](../SOURCES.md#ali-happyhorse-1-0-t2v-20261226) | partial | `f735f65fed76fdd83e769b8347b81aa0ad03dd94a8ab3698787acb1011238e86` |
 
 ## 下次更新核查
 
@@ -86,7 +92,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

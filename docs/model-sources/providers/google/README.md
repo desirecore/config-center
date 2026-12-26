@@ -2,7 +2,7 @@
 
 [总索引](../../README.md) · [官网证据与边界](SOURCES.md) · [数据闭环核查](AUDIT.md)
 
-本目录包含 37 个单模型文件、2 个单接入面文件。各记录的核验日期与状态分别保留，最新核查见 [2026-12-26 批次](SOURCES.md#2026-12-26-增量核查)。
+本目录包含 38 个单模型文件、2 个单接入面文件。各记录的核验日期与状态分别保留，最新核查见 [2026-12-26 批次](SOURCES.md#2026-12-26-增量核查)。
 
 ## 接入面
 
@@ -10,6 +10,8 @@
 - [compute/model-specs/google.json](access/model-specs--google.md)
 
 ## 模型
+
+- [`gemini-3.6-flash`](models/gemini-3.6-flash.md)
 
 - [`gemini-helium`](models/gemini-helium.md)
 - [`gemini-live-1`](models/gemini-live-1.md)

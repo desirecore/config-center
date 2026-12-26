@@ -3,24 +3,28 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`o3-mini`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 首次记录于 2026-10-03，迁移时未提高核验状态。2026-12-26 的复核仅覆盖下列字段。
+
+## 2026-12-26 批次 150 核查
+
+OpenAI 于 2026-10-23 停止提供 `o3-mini` 及 `o3-mini-2025-01-31`。两项均写入原厂 API 的 tombstones。保留共享规格用于历史匹配，以下直连参数和核验状态仅为原记录。[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226) [openai-o3-mini-v150](../SOURCES.md#openai-o3-mini-v150)
 
 ## 适用接入面
 
-- [compute/providers/openai.json](../access/providers--openai.md)
+- [OpenAI API 历史接入](../access/providers--openai.md)
 - [compute/model-specs/openai.json](../access/model-specs--openai.md)
 
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
-### compute/providers/openai.json
+### compute/providers/openai.json（历史预设）
 
 [查看配置](../../../../../compute/providers/openai.json) · [接入面说明](../access/providers--openai.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+停服前配置详情（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/openai.json","id":"o3-mini"} -->
+<!-- historical-details: {"config":"compute/providers/openai.json","id":"o3-mini"} -->
 ```json
 {
   "contextWindow": 200000,
@@ -38,9 +42,9 @@
   "outputPrice": 4.4
 }
 ```
-<!-- source-details:end -->
+<!-- historical-details:end -->
 
-<!-- source-config: compute/providers/openai.json -->
+<!-- historical-config: compute/providers/openai.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -76,7 +80,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `o3-mini` | 200000 / 100000 | 非计价主数据 | 待核实 | [openai-models](../SOURCES.md#openai-models) | pending | `5bc5f814b749c3fcc9de14716ef29f5a4ca38dfcdd7701882f8908e239316f9e` |
+| `o3-mini` | 200000 / 100000 | 非计价主数据 | `id`→[openai-o3-mini-v150](../SOURCES.md#openai-o3-mini-v150)、`spec.contextWindow`→[openai-o3-mini-v150](../SOURCES.md#openai-o3-mini-v150)、`spec.maxOutputTokens`→[openai-o3-mini-v150](../SOURCES.md#openai-o3-mini-v150)、`spec.supportsReasoning`→[openai-o3-mini-v150](../SOURCES.md#openai-o3-mini-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-o3-mini-v150](../SOURCES.md#openai-o3-mini-v150) | partial | `5bc5f814b749c3fcc9de14716ef29f5a4ca38dfcdd7701882f8908e239316f9e` |
 
 ## 下次更新核查
 
@@ -91,7 +95,7 @@
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

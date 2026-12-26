@@ -10,6 +10,10 @@ Google GenerateContent 接收文本、图像、视频、音频和文档，输出
 
 Standard 付费美元每百万 token 输入 3、输出 15、隐式缓存读 0.15。无免费层。Google 公告从 2027-01-12 调整 Gemini 4 缓存策略，本批使用现行费率。[google-changelog-20261212](../SOURCES.md#google-changelog-20261212)
 
+## 2027-01-12 缓存变更预告
+
+2026-12-26 复核 Google API 的 [Gemini 4 缓存写入公告](../SOURCES.md#google-cache-writes-v150)。2027-01-12 起，新写入缓存的 token 按服务档基础输入价的 1.25 倍计，缓存读维持 0.05 倍。自动缓存默认开启，读折扣资格默认至少 5 分钟。可逐次关闭新写入。该变更不涉及 Batch，未提前调整现行配置，也不推及 OpenRouter。
+
 ## 字段级来源记录
 
 ### compute/model-specs/google.json

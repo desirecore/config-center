@@ -21,6 +21,9 @@
     "image_gen",
     "video_gen"
   ],
+  "tombstones": [
+    "doubao-seedream-4-0-250828"
+  ],
   "models": [
     {
       "modelName": "doubao-seed-evolving",
@@ -681,18 +684,16 @@
       "extra": {}
     },
     {
-      "modelName": "doubao-seedream-4-0-250828",
+      "modelName": "doubao-seedream-4-0-260415",
       "displayName": "豆包 Seedream 4.0（文生图/图生图）",
       "serviceType": [
         "image_gen"
       ],
-      "description": "字节 Seedream 图像模型，支持文生图、图生图（img2img）、局部重绘与多图融合（最多 10 张参考图）；OpenAI 风格 /images/generations 同步返回",
+      "description": "豆包 Seedream 4.0，支持文生图、图生图和多图融合，客户端最多转发 10 张参考图",
       "capabilities": [
         "image_generation",
         "image_to_image",
-        "multi_image_fusion",
-        "chinese_optimized",
-        "high_quality"
+        "multi_image_fusion"
       ],
       "extra": {
         "endpoint": "/images/generations",
@@ -701,7 +702,8 @@
           "2K",
           "4K"
         ],
-        "maxFusionImages": 10
+        "maxFusionImages": 10,
+        "pricePerImage": 0.2
       }
     },
     {

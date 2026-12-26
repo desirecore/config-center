@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`mistral-medium-latest`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 首次记录于 2026-10-03，迁移时未提高核验状态。2026-12-26 的复核仅覆盖下列字段。
+
+## 2026-12-26 批次 150 核查
+
+Medium 3.5 在原厂 API 同时提供 `mistral-medium-3-5`、`mistral-medium-latest`。官方列出的退役日期为 2027-04-30。本批保留原厂预设及原费用，在接入说明中添加日期提醒。共享规格和独立托管入口不受此日期约束。[mistral-medium-v150](../SOURCES.md#mistral-medium-v150)
 
 ## 适用接入面
 
@@ -38,7 +42,8 @@
   "defaultTemperature": 0.7,
   "defaultTopP": 1,
   "inputPrice": 1.5,
-  "outputPrice": 7.5
+  "outputPrice": 7.5,
+  "description": "Mistral 前沿多模态模型，面向 Agentic 和 Coding 场景优化，256K 上下文。Mistral API 将于 2027-04-30 退役"
 }
 ```
 <!-- source-details:end -->
@@ -47,7 +52,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mistral-medium-latest` | 262144 / 未声明 | USD：1.5 / 7.5 | `inputPrice`→[mistral-medium](../SOURCES.md#mistral-medium), `outputPrice`→[mistral-medium](../SOURCES.md#mistral-medium) | [mistral-medium](../SOURCES.md#mistral-medium) | partial | `d43303bd80e02f6aa26dba0301f618350a408f576de4fc887b3a9e645dac2f3e` |
+| `mistral-medium-latest` | 262144 / 未声明 | USD：1.5 / 7.5 | `inputPrice`→[mistral-medium](../SOURCES.md#mistral-medium)、`outputPrice`→[mistral-medium](../SOURCES.md#mistral-medium)、`modelName`→[mistral-medium-v150](../SOURCES.md#mistral-medium-v150) | [mistral-medium](../SOURCES.md#mistral-medium)、[mistral-medium-v150](../SOURCES.md#mistral-medium-v150) | partial | `7fc48363ab0fc611eafa83ed067dd67e296a4e43177d378417a4a25e58842a3a` |
 
 ## 下次更新核查
 
@@ -62,7 +67,7 @@
 {
   "formatVersion": 1,
   "supplier": "mistral",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

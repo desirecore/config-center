@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`qwen3.5-27b`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录日期为 2026-10-03。本次仅复核下列字段，未实测账号。
+
+## 2026-12-26 复核
+
+总窗口 262144，单次输出上限 65536。非思考与思考的输入上限分别为 260096、258048，思维链上限 81920。共享规格按明文窗口修正，V2 的独立输入上限采用两种模式的较小值。 [ali-qwen3-5-27b-20261226](../SOURCES.md#ali-qwen3-5-27b-20261226)
 
 ## 适用接入面
 
@@ -22,7 +26,7 @@
 <!-- source-details: {"config":"compute/model-specs/qwen.json","id":"qwen3.5-27b"} -->
 ```json
 {
-  "spec.contextWindow": 131072,
+  "spec.contextWindow": 262144,
   "spec.maxOutputTokens": 65536,
   "spec.serviceType": [
     "chat"
@@ -34,7 +38,8 @@
     "vision",
     "tool_use"
   ],
-  "spec.defaultTemperature": 0.7
+  "spec.defaultTemperature": 0.7,
+  "spec.description": "Qwen3.5 27B Dense 模型，262144 token 上下文"
 }
 ```
 <!-- source-details:end -->
@@ -43,7 +48,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.5-27b` | 131072 / 65536 | 非计价主数据 | `id`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `2bed58cac57a2c2b4c0b18038cf06e98e9d6bb41ec6514c2d7290212b0b84d25` |
+| `qwen3.5-27b` | 262144 / 65536 | 非计价主数据 | `id`→[ali-qwen3-5-27b-20261226](../SOURCES.md#ali-qwen3-5-27b-20261226)、`spec.contextWindow`→[ali-qwen3-5-27b-20261226](../SOURCES.md#ali-qwen3-5-27b-20261226)、`spec.maxOutputTokens`→[ali-qwen3-5-27b-20261226](../SOURCES.md#ali-qwen3-5-27b-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen3-5-27b-20261226](../SOURCES.md#ali-qwen3-5-27b-20261226) | partial | `99d25cbf631d58a87e4706359c985280a0e8091c07928626f99e676dd65f67df` |
 
 ## 下次更新核查
 
@@ -58,7 +63,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

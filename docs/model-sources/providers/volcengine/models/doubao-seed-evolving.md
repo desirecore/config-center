@@ -7,6 +7,7 @@
 
 ## 适用接入面
 
+- [compute/coding-plans/volcengine-coding.json](../access/coding-plans--volcengine-coding.md)
 - [compute/providers/volcengine.json](../access/providers--volcengine.md)
 - [compute/model-specs/volcengine.json](../access/model-specs--volcengine.md)
 
@@ -17,6 +18,10 @@
 官网给出 1024K 上下文、1024K 最大输入、256K 最大思维链和 256K 最大输出。参照同平台 [2.2 Turbo 详情](../SOURCES.md#volcengine-turbo-20261226) 的二进制 K 换算。 窗口和最大输入按 1048576 登记，最大输出为 262144。
 
 火山方舟北京按量接口使用常规在线推理价，人民币每百万 token 非音频输入 3、缓存命中 0.15，音频输入 45、缓存命中 2.25，输出 15。缓存存储每百万 token 每小时 0.017 元。音视频输入转换、工具回放和实际账单待验。
+
+## 2026-12-26 批次 150 复核
+
+个人版套餐列明 1024K 窗口、256K 最大输出，支持文本、图片、视频输入。K 参照同平台 256K 对应 262144 的口径换算。仅按套餐明列模态登记，未继承按量渠道的音频能力。套餐不继承按量费率，独立工具、采样、思考回放与账号权益待验。
 
 ## 字段级来源记录
 
@@ -115,6 +120,36 @@
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
 | `doubao-seed-evolving` | 1048576 / 262144 | 非计价主数据 | `id`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、`spec.contextWindow`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、`spec.maxOutputTokens`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、`spec.capabilities`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、`spec.supportsReasoning`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226) | [volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226) | partial | `6ee7b5a4fce5b95972ea8b7af8eab1d6a56a2c5b4ac3a25d9486bf5df2eb5d8f` |
+
+### compute/coding-plans/volcengine-coding.json
+
+[查看配置](../../../../../compute/coding-plans/volcengine-coding.json) · [接入面说明](../access/coding-plans--volcengine-coding.md)
+
+<!-- source-details: {"config":"compute/coding-plans/volcengine-coding.json","id":"doubao-seed-evolving"} -->
+```json
+{
+  "serviceType": [
+    "chat"
+  ],
+  "description": "方舟 Coding Plan 个人版，豆包 Seed Evolving，按套餐额度抵扣。",
+  "contextWindow": 1048576,
+  "maxOutputTokens": 262144,
+  "capabilities": [
+    "chat",
+    "vision",
+    "video_understanding",
+    "long_context"
+  ],
+  "source": "preset"
+}
+```
+<!-- source-details:end -->
+
+<!-- source-config: compute/coding-plans/volcengine-coding.json -->
+
+| 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
+| --- | --- | --- | --- | --- | --- | --- |
+| `doubao-seed-evolving` | 1048576 / 262144 | 套餐：未声明 / 未声明 | `modelName`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、`contextWindow`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、`maxOutputTokens`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | [ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226) | partial | `a95ab16273028a1d0637a6e012798ff5ca891f2219bb9b6a371c2f18812bf931` |
 
 ## 下次更新核查
 

@@ -119,3 +119,12 @@ test('拒绝分层文档越级引用及跨供应商证据目录', () => fixture(
   writeFileSync(join(dir, 'SOURCES.md'), readFileSync(join(dir, 'SOURCES.md'), 'utf8').replace('"supplier":"openai"', '"supplier":"cohere"'))
   assert.ok(validateSources(f.root).errors.some((message) => message.includes('证据目录供应商不一致')))
 }))
+
+test('本地 Whisper 只接受 OpenAI 发布的精确模型卡', () => {
+  const card = 'https://huggingface.co/openai/whisper-large-v3'
+  assert.equal(sourceUrlError('openai', card), null)
+  assert.ok(sourceUrlError('openai', card.replace('openai/', 'other/')))
+  assert.ok(sourceUrlError('openai', card + '/discussions/1'))
+  assert.ok(sourceUrlError('openai', card + '-fork'))
+  assert.ok(sourceUrlError('google', card))
+})

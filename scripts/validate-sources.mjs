@@ -6,7 +6,7 @@ import { createHash } from 'node:crypto'
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 export const OFFICIAL_HOSTS = {
-  openai: ['developers.openai.com', 'platform.openai.com', 'learn.chatgpt.com', 'github.com'],
+  openai: ['developers.openai.com', 'platform.openai.com', 'learn.chatgpt.com', 'github.com', 'huggingface.co'],
   anthropic: ['platform.claude.com', 'docs.claude.com', 'code.claude.com', 'anthropic.com', 'www.anthropic.com'],
   'github-copilot': ['docs.github.com', 'github.com'],
   deepseek: ['api-docs.deepseek.com'],
@@ -43,6 +43,7 @@ export function sourceUrlError(supplier, value) {
   try { u = new URL(value) } catch { return '不是合法 URL' }
   if (u.protocol !== 'https:' || u.username || u.password) return '必须是无凭据的 HTTPS URL'
   if (!OFFICIAL_HOSTS[supplier]?.includes(u.hostname)) return `未登记为 ${supplier} 的官方域名`
+  if (u.hostname === 'huggingface.co' && u.pathname !== '/openai/whisper-large-v3') return '仅允许 OpenAI 的 Whisper Large V3 官方模型卡'
   if (u.hostname === 'github.com' && supplier === 'openai' && !u.pathname.startsWith('/openai/')) return 'GitHub 来源必须属于 openai 官方组织'
   if (/\/(?:article|articles|ask|community)\//i.test(u.pathname)) return '社区/用户文章不能作为官网主证据'
   if ([...u.searchParams.keys()].some((k) => /^(?:api[_-]?key|token|password|secret|access_token)$/i.test(k))) return '来源 URL 不得包含凭据参数'
@@ -59,7 +60,7 @@ const get = (row, path) => path.split('.').reduce((value, key) => value?.[key], 
 const dateValid = (value) => /^\d{4}-\d{2}-\d{2}$/.test(value ?? '') && !Number.isNaN(Date.parse(value)) && new Date(value).toISOString().slice(0, 10) === value
 const configSupplier = (config) => {
   const name = config.split('/').at(-1).replace(/\.json$/, '')
-  const aliases = { 'openai-codex': 'openai', 'local-whisper': 'openai', 'anthropic-claude': 'anthropic', dashscope: 'alibaba', qwen: 'alibaba', wan: 'alibaba', happyhorse: 'alibaba', 'dashscope-coding': 'alibaba', 'dashscope-token-plan': 'alibaba', 'zhipu-embedding': 'zhipu', 'tencent-token': 'tencent', 'xunfei-x2': 'xunfei', 'moorethread-coding': 'moorethread' }
+  const aliases = { 'openai-codex': 'openai', 'local-whisper': 'openai', 'anthropic-claude': 'anthropic', dashscope: 'alibaba', qwen: 'alibaba', wan: 'alibaba', happyhorse: 'alibaba', 'dashscope-coding': 'alibaba', 'dashscope-token-plan': 'alibaba', 'zhipu-embedding': 'zhipu', 'tencent-token': 'tencent', 'tencent-tokenhub': 'tencent', 'tencent-tokenhub-plan': 'tencent', 'xunfei-x2': 'xunfei', 'moorethread-coding': 'moorethread' }
   return aliases[name] ?? name.replace(/-coding$/, '')
 }
 

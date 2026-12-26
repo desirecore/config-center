@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`qwen3-rerank`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录日期为 2026-10-03。本次仅复核下列字段，未实测账号。
+
+## 2026-12-26 复核
+
+每次请求总量上限 120000，对应本仓的窗口字段。该值按查询长度乘文档数再加各文档长度之和计算。模型目录另列 30000，不能按单篇 120000 使用。查询与单篇文档各限 4000，最多 500 篇。北京每百万输入 token 为 0.5 元。 [ali-qwen3-rerank-20261226](../SOURCES.md#ali-qwen3-rerank-20261226)
 
 ## 适用接入面
 
@@ -32,7 +36,7 @@
     "semantic_reranking",
     "multilingual"
   ],
-  "inputPrice": 1
+  "inputPrice": 0.5
 }
 ```
 <!-- source-details:end -->
@@ -41,7 +45,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3-rerank` | 120000 / 未声明 | CNY：1 / 未声明 | `modelName`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `5ad8a7fe1476143704d3af9e062d5a00ac5578ae4342ba24c5685788de2d0160` |
+| `qwen3-rerank` | 120000 / 未声明 | CNY：0.5 / 未声明 | `modelName`→[ali-qwen3-rerank-20261226](../SOURCES.md#ali-qwen3-rerank-20261226)、`contextWindow`→[ali-qwen3-rerank-20261226](../SOURCES.md#ali-qwen3-rerank-20261226)、`serviceType`→[ali-qwen3-rerank-20261226](../SOURCES.md#ali-qwen3-rerank-20261226)、`inputPrice`→[ali-qwen3-rerank-20261226](../SOURCES.md#ali-qwen3-rerank-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen3-rerank-20261226](../SOURCES.md#ali-qwen3-rerank-20261226) | partial | `5f9130fd1dd782bde8f4b16b7d4219bb4d9a9a5247df67b62e64110634a78ee5` |
 
 ### compute/model-specs/qwen.json
 
@@ -69,7 +73,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3-rerank` | 120000 / 未声明 | 非计价主数据 | `id`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `848783e768d341bba881241a2d3cf68b120c008705c341fc17748d6138da3296` |
+| `qwen3-rerank` | 120000 / 未声明 | 非计价主数据 | `id`→[ali-qwen3-rerank-20261226](../SOURCES.md#ali-qwen3-rerank-20261226)、`spec.contextWindow`→[ali-qwen3-rerank-20261226](../SOURCES.md#ali-qwen3-rerank-20261226)、`spec.serviceType`→[ali-qwen3-rerank-20261226](../SOURCES.md#ali-qwen3-rerank-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen3-rerank-20261226](../SOURCES.md#ali-qwen3-rerank-20261226) | partial | `848783e768d341bba881241a2d3cf68b120c008705c341fc17748d6138da3296` |
 
 ## 下次更新核查
 
@@ -84,7 +88,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

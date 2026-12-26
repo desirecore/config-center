@@ -38,7 +38,13 @@
     "o3",
     "o3-2025-04-16",
     "o3-pro",
-    "o3-pro-2025-06-10"
+    "o3-pro-2025-06-10",
+    "gpt-4.1-nano",
+    "gpt-4.1-nano-2025-04-14",
+    "o3-mini",
+    "o3-mini-2025-01-31",
+    "o4-mini",
+    "o4-mini-2025-04-16"
   ],
   "models": [
     {
@@ -510,7 +516,7 @@
         "fast",
         "responses"
       ],
-      "description": "OpenAI GPT-5.4 Nano，最低成本极速模型，400K 上下文，128K 最大输出",
+      "description": "OpenAI GPT-5.4 Nano，最低成本极速模型，400K 上下文，128K 最大输出。OpenAI API 将于 2027-04-01 停服",
       "contextWindow": 400000,
       "maxOutputTokens": 128000,
       "capabilities": [
@@ -549,7 +555,7 @@
       "serviceType": [
         "image_gen"
       ],
-      "description": "OpenAI GPT Image 2 图像生成和编辑模型，支持文本输入、图像输入与图像输出",
+      "description": "OpenAI GPT Image 2 图像生成和编辑模型，支持文本输入、图像输入与图像输出。OpenAI API 将于 2027-02-10 停服",
       "capabilities": [
         "image_generation",
         "image_editing",
@@ -573,7 +579,7 @@
         "omni",
         "realtime_voice"
       ],
-      "description": "OpenAI 最新实时多模态语音模型，支持文本、图像和音频输入输出",
+      "description": "OpenAI Realtime 会话，支持文本、图像和音频输入，输出文本和音频",
       "contextWindow": 128000,
       "maxOutputTokens": 32000,
       "capabilities": [
@@ -666,7 +672,18 @@
       ],
       "inputPrice": 1.75,
       "outputPrice": 14,
-      "extra": {}
+      "extra": {
+        "cachedInputPrice": 0.175,
+        "reasoning": {
+          "supportedEfforts": [
+            "none",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ]
+        }
+      }
     },
     {
       "modelName": "gpt-5.2-pro",
@@ -674,7 +691,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "OpenAI GPT-5.2 Pro 专业版，最高性能",
+      "description": "OpenAI GPT-5.2 Pro，仅支持 Responses API",
       "contextWindow": 400000,
       "maxOutputTokens": 128000,
       "capabilities": [
@@ -687,7 +704,17 @@
       ],
       "inputPrice": 21,
       "outputPrice": 168,
-      "extra": {}
+      "extra": {
+        "responsesOnly": true,
+        "apiFormatOverride": "openai-responses",
+        "reasoning": {
+          "supportedEfforts": [
+            "medium",
+            "high",
+            "xhigh"
+          ]
+        }
+      }
     },
     {
       "modelName": "gpt-5.1",
@@ -695,7 +722,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "OpenAI GPT-5.1，400K 上下文，高性能旗舰",
+      "description": "OpenAI GPT-5.1，400K 上下文，高性能旗舰。OpenAI API 将于 2027-04-01 停服",
       "contextWindow": 400000,
       "maxOutputTokens": 128000,
       "capabilities": [
@@ -708,7 +735,17 @@
       ],
       "inputPrice": 1.25,
       "outputPrice": 10,
-      "extra": {}
+      "extra": {
+        "cachedInputPrice": 0.125,
+        "reasoning": {
+          "supportedEfforts": [
+            "none",
+            "low",
+            "medium",
+            "high"
+          ]
+        }
+      }
     },
     {
       "modelName": "gpt-4.1",
@@ -716,7 +753,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "OpenAI GPT-4.1，支持 1M 上下文，编码和指令遵循能力大幅提升",
+      "description": "OpenAI GPT-4.1，支持 1M 上下文，编码和指令遵循能力大幅提升。OpenAI API 将于 2027-01-14 停服",
       "contextWindow": 1047576,
       "maxOutputTokens": 32768,
       "capabilities": [
@@ -738,7 +775,8 @@
           "fallbackPriority": 8,
           "toolType": "web_search",
           "searchRequestPriceUsd": 0.01
-        }
+        },
+        "cachedInputPrice": 0.5
       }
     },
     {
@@ -747,7 +785,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "OpenAI GPT-4.1 mini，1M 上下文，高性价比",
+      "description": "OpenAI GPT-4.1 mini，1M 上下文，高性价比。OpenAI API 将于 2027-01-14 停服",
       "contextWindow": 1047576,
       "maxOutputTokens": 32768,
       "capabilities": [
@@ -768,30 +806,9 @@
           "fallbackPriority": 9,
           "toolType": "web_search",
           "searchRequestPriceUsd": 0.01
-        }
+        },
+        "cachedInputPrice": 0.1
       }
-    },
-    {
-      "modelName": "gpt-4.1-nano",
-      "displayName": "GPT-4.1 nano",
-      "serviceType": [
-        "fast"
-      ],
-      "description": "OpenAI GPT-4.1 nano，1M 上下文，极致性价比",
-      "contextWindow": 1047576,
-      "maxOutputTokens": 32768,
-      "capabilities": [
-        "chat",
-        "code",
-        "ultra_long_context",
-        "fast",
-        "tool_use"
-      ],
-      "inputPrice": 0.1,
-      "outputPrice": 0.4,
-      "defaultTemperature": 1,
-      "defaultTopP": 1,
-      "extra": {}
     },
     {
       "modelName": "gpt-4o",
@@ -799,7 +816,7 @@
       "serviceType": [
         "vision"
       ],
-      "description": "多模态模型，支持图像理解",
+      "description": "多模态模型，支持图像理解。OpenAI API 将于 2027-01-14 停服",
       "contextWindow": 128000,
       "maxOutputTokens": 16384,
       "capabilities": [
@@ -812,7 +829,9 @@
       "outputPrice": 10,
       "defaultTemperature": 1,
       "defaultTopP": 1,
-      "extra": {}
+      "extra": {
+        "cachedInputPrice": 1.25
+      }
     },
     {
       "modelName": "gpt-4o-mini",
@@ -820,7 +839,7 @@
       "serviceType": [
         "vision"
       ],
-      "description": "OpenAI GPT-4o mini，高性价比多模态模型",
+      "description": "OpenAI GPT-4o mini，高性价比多模态模型。OpenAI API 将于 2027-01-14 停服",
       "contextWindow": 128000,
       "maxOutputTokens": 16384,
       "capabilities": [
@@ -833,7 +852,9 @@
       "outputPrice": 0.6,
       "defaultTemperature": 1,
       "defaultTopP": 1,
-      "extra": {}
+      "extra": {
+        "cachedInputPrice": 0.075
+      }
     },
     {
       "modelName": "text-embedding-3-small",
@@ -871,11 +892,10 @@
       "serviceType": [
         "tts"
       ],
-      "description": "标准语音合成",
+      "description": "标准语音合成。OpenAI API 将于 2027-01-06 停服，迁移到实时语音需更换调用协议",
       "capabilities": [
         "tts"
       ],
-      "inputPrice": 15,
       "extra": {
         "voices": [
           "alloy",
@@ -890,7 +910,9 @@
           "opus",
           "aac",
           "flac"
-        ]
+        ],
+        "pricePerMillionCharacters": 15,
+        "pricingNotes": "OpenAI Speech API 按文本字符计费，每百万字符 15 美元。"
       }
     },
     {
@@ -899,11 +921,10 @@
       "serviceType": [
         "tts"
       ],
-      "description": "高清语音合成",
+      "description": "高清语音合成。OpenAI API 将于 2027-01-06 停服，迁移到实时语音需更换调用协议",
       "capabilities": [
         "tts"
       ],
-      "inputPrice": 30,
       "extra": {
         "voices": [
           "alloy",
@@ -918,7 +939,9 @@
           "opus",
           "aac",
           "flac"
-        ]
+        ],
+        "pricePerMillionCharacters": 30,
+        "pricingNotes": "OpenAI Speech API 按文本字符计费，每百万字符 30 美元。"
       }
     },
     {
@@ -957,7 +980,6 @@
         "asr",
         "multilingual"
       ],
-      "inputPrice": 0.006,
       "extra": {
         "maxAudioLength": 600,
         "supportedInputFormats": [
@@ -969,54 +991,8 @@
           "wav",
           "webm"
         ],
-        "streamingSupported": false
-      }
-    },
-    {
-      "modelName": "o3-mini",
-      "displayName": "o3-mini",
-      "serviceType": [
-        "responses"
-      ],
-      "description": "OpenAI o3-mini 推理模型，200K 上下文",
-      "contextWindow": 200000,
-      "maxOutputTokens": 100000,
-      "capabilities": [
-        "reasoning",
-        "math",
-        "code",
-        "fast"
-      ],
-      "inputPrice": 1.1,
-      "outputPrice": 4.4,
-      "extra": {}
-    },
-    {
-      "modelName": "o4-mini",
-      "displayName": "o4-mini",
-      "serviceType": [
-        "responses"
-      ],
-      "description": "OpenAI o4-mini 推理模型，200K 上下文，支持工具调用",
-      "contextWindow": 200000,
-      "maxOutputTokens": 100000,
-      "capabilities": [
-        "reasoning",
-        "math",
-        "code",
-        "tool_use",
-        "vision"
-      ],
-      "inputPrice": 1.1,
-      "outputPrice": 4.4,
-      "extra": {
-        "serverSideWebSearch": {
-          "enabled": true,
-          "dialect": "openai-responses",
-          "fallbackPriority": 10,
-          "toolType": "web_search",
-          "searchRequestPriceUsd": 0.01
-        }
+        "streamingSupported": false,
+        "pricingNotes": "OpenAI Whisper 按音频时长计费，每分钟 0.006 美元。"
       }
     },
     {

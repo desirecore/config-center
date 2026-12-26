@@ -48,6 +48,97 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | `hy4` | 1000000 / 64000 | 非计价主数据 | `id`→[tokenhub-models-20261116](../SOURCES.md#tokenhub-models-20261116)、`spec.contextWindow`→[tokenhub-models-20261116](../SOURCES.md#tokenhub-models-20261116)、`spec.maxOutputTokens`→[tokenhub-models-20261116](../SOURCES.md#tokenhub-models-20261116)、`spec.supportsReasoning`→[tokenhub-models-20261116](../SOURCES.md#tokenhub-models-20261116) | [tokenhub-models-20261116](../SOURCES.md#tokenhub-models-20261116) | partial | `f6e191a3d4df759577863d27d5c80fbed2cf87347ca52d486d3e276714ede778` |
 
+## 2026-12-26 批次 150 的 TokenHub 接入
+
+在独立的 TokenHub 按量和通用个人套餐分别添加此 ID。腾讯云 TokenHub 广州在线推理刊例价，人民币每百万 token。北京时间 2026-12-31 23:59:59 前按五折结算，之后恢复刊例价。 套餐仅核实型号名单，预算沿用平台表中的 1M 总窗口、960k 输入及 64k 输出，单独的套餐上限未核实。
+
+平台按量文档列出 high 与 no_think，默认 high。现有客户端不能表达 no_think，仅提供 high。套餐也采用 high 作为本仓保守选择。思考工具轮需要保留历史 reasoning_content。账户调用、流式回放与实际扣费待验。
+
+### compute/providers/tencent-tokenhub.json
+
+[查看配置](../../../../../compute/providers/tencent-tokenhub.json) · [接入面说明](../access/providers--tencent-tokenhub.md)
+
+<!-- source-details: {"config":"compute/providers/tencent-tokenhub.json","id":"hy4"} -->
+```json
+{
+  "serviceType": [
+    "chat",
+    "reasoning",
+    "vision"
+  ],
+  "description": "Hy4，腾讯云 TokenHub 按量 API，支持图片理解、推理和工具调用。",
+  "contextWindow": 1000000,
+  "maxOutputTokens": 64000,
+  "capabilities": [
+    "chat",
+    "reasoning",
+    "vision",
+    "tool_use",
+    "long_context"
+  ],
+  "inputPrice": 6,
+  "outputPrice": 18,
+  "extra": {
+    "reasoning": {
+      "supportedEfforts": [
+        "high"
+      ],
+      "defaultEffort": "high"
+    },
+    "cachedInputPrice": 0.3,
+    "pricingNotes": "腾讯云 TokenHub 广州在线推理刊例价，人民币每百万 token。北京时间 2026-12-31 23:59:59 前按五折结算，之后恢复刊例价。"
+  }
+}
+```
+<!-- source-details:end -->
+
+<!-- source-config: compute/providers/tencent-tokenhub.json -->
+
+| 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
+| --- | --- | --- | --- | --- | --- | --- |
+| `hy4` | 1000000 / 64000 | CNY：6 / 18 | `modelName`→[tx-models-20261226](../SOURCES.md#tx-models-20261226)、`contextWindow`→[tx-models-20261226](../SOURCES.md#tx-models-20261226)、`maxOutputTokens`→[tx-models-20261226](../SOURCES.md#tx-models-20261226)、`inputPrice`→[tx-price-20261226](../SOURCES.md#tx-price-20261226)、`outputPrice`→[tx-price-20261226](../SOURCES.md#tx-price-20261226)、`extra.cachedInputPrice`→[tx-price-20261226](../SOURCES.md#tx-price-20261226)、`extra.reasoning.defaultEffort`→[tx-thinking-20261226](../SOURCES.md#tx-thinking-20261226) | [tx-models-20261226](../SOURCES.md#tx-models-20261226)、[tx-price-20261226](../SOURCES.md#tx-price-20261226)、[tx-thinking-20261226](../SOURCES.md#tx-thinking-20261226) | partial | `d0092a5c8c808bb805cc49d1341f4520047f259a01720555d01c06ed1272d7a7` |
+
+### compute/coding-plans/tencent-tokenhub-plan.json
+
+[查看配置](../../../../../compute/coding-plans/tencent-tokenhub-plan.json) · [接入面说明](../access/coding-plans--tencent-tokenhub-plan.md)
+
+<!-- source-details: {"config":"compute/coding-plans/tencent-tokenhub-plan.json","id":"hy4"} -->
+```json
+{
+  "serviceType": [
+    "chat",
+    "reasoning",
+    "vision"
+  ],
+  "description": "Hy4，腾讯云通用 Token Plan 个人版，按套餐额度抵扣。",
+  "contextWindow": 1000000,
+  "maxOutputTokens": 64000,
+  "capabilities": [
+    "chat",
+    "reasoning",
+    "vision",
+    "tool_use",
+    "long_context"
+  ],
+  "source": "preset",
+  "extra": {
+    "reasoning": {
+      "supportedEfforts": [
+        "high"
+      ],
+      "defaultEffort": "high"
+    }
+  }
+}
+```
+<!-- source-details:end -->
+
+<!-- source-config: compute/coding-plans/tencent-tokenhub-plan.json -->
+
+| 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
+| --- | --- | --- | --- | --- | --- | --- |
+| `hy4` | 1000000 / 64000 | 套餐：未声明 / 未声明 | `modelName`→[tx-plan-20261226](../SOURCES.md#tx-plan-20261226) | [tx-plan-20261226](../SOURCES.md#tx-plan-20261226)、[tx-models-20261226](../SOURCES.md#tx-models-20261226)、[tx-thinking-20261226](../SOURCES.md#tx-thinking-20261226) | partial | `47f96ffc93e1a94b447b82f1e6478247586cfbf32834863d858fc9fc7979ecee` |
+
 ## 待核实项
 
 未列出字段仍为未核实；目录、编译和 Schema 校验不能替代账号调用。不同接入面的价格、限制与协议分别核对；未加入默认自动路由。
@@ -57,7 +148,7 @@
 {
   "formatVersion": 1,
   "supplier": "tencent",
-  "checkedAt": "2026-11-16",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

@@ -11,6 +11,10 @@
 - [compute/coding-plans/minimax-coding.json](../access/coding-plans--minimax-coding.md)
 - [compute/model-specs/minimax.json](../access/model-specs--minimax.md)
 
+## 2026-12-26 复核
+
+原厂明确此付费音乐服务仅向历史付费用户保留。预设保留兼容入口，不再承诺新套餐免费或固定日额度。套餐权限仍需用有效账号核实。 按量价格为 1 元每首，价格表未重新核实歌曲时长限制。
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -32,7 +36,29 @@
     "lyrics_input",
     "instrumental",
     "chinese_optimized"
-  ]
+  ],
+  "description": "仅限历史付费用户，新用户无法开通。MiniMax 歌曲生成，支持歌词与音乐灵感描述。",
+  "extra": {
+    "maxPromptLength": 2000,
+    "maxLyricsLength": 3500,
+    "outputFormats": [
+      "hex",
+      "url"
+    ],
+    "supportedLyricsStructures": [
+      "[Intro]",
+      "[Verse]",
+      "[Pre Chorus]",
+      "[Chorus]",
+      "[Interlude]",
+      "[Bridge]",
+      "[Outro]",
+      "[Hook]",
+      "[Solo]",
+      "[Inst]"
+    ],
+    "pricePerSongUpToFiveMinutes": 1
+  }
 }
 ```
 <!-- source-details:end -->
@@ -41,7 +67,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `music-2.6` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[minimax-models](../SOURCES.md#minimax-models) | [minimax-models](../SOURCES.md#minimax-models) | partial | `ab3b3e0464825912b40e2096896abe71fdf080abef3b8de5682de57df7ab8401` |
+| `music-2.6` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[minimax-music-20261226](../SOURCES.md#minimax-music-20261226)、`extra.pricePerSongUpToFiveMinutes`→[minimax-billing-20261226](../SOURCES.md#minimax-billing-20261226)、`extra.maxLyricsLength`→[minimax-music-20261226](../SOURCES.md#minimax-music-20261226)、`extra.maxPromptLength`→[minimax-music-20261226](../SOURCES.md#minimax-music-20261226) | [minimax-music-20261226](../SOURCES.md#minimax-music-20261226)、[minimax-billing-20261226](../SOURCES.md#minimax-billing-20261226)、[minimax-availability-20261226](../SOURCES.md#minimax-availability-20261226)、[minimax-models](../SOURCES.md#minimax-models) | partial | `37ba46d098edf71792cb3b5831826c1ecf451befacb9946df22258e500d69b9b` |
 
 ### compute/coding-plans/minimax-coding.json
 
@@ -59,7 +85,8 @@
     "music_generation",
     "lyrics_input",
     "instrumental"
-  ]
+  ],
+  "description": "MiniMax 歌曲生成，原厂音乐服务已停止向新用户开放。存量套餐的可用性和额度以账号为准。"
 }
 ```
 <!-- source-details:end -->
@@ -68,7 +95,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `music-2.6` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[minimax-models](../SOURCES.md#minimax-models) | [minimax-models](../SOURCES.md#minimax-models) | partial | `33b5ee5bedb785fe1ac432125064164248cad868b97532ab9111005b20d817f8` |
+| `music-2.6` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[minimax-models](../SOURCES.md#minimax-models) | [minimax-models](../SOURCES.md#minimax-models)、[minimax-availability-20261226](../SOURCES.md#minimax-availability-20261226) | partial | `5e545e14d0f3c9c1d5d761e3e742e78dbe46d97365d618108a8b4c090de6d680` |
 
 ### compute/model-specs/minimax.json
 
@@ -111,7 +138,7 @@
 {
   "formatVersion": 1,
   "supplier": "minimax",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

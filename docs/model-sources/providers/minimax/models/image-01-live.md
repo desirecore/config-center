@@ -11,6 +11,10 @@
 - [compute/coding-plans/minimax-coding.json](../access/coding-plans--minimax-coding.md)
 - [compute/model-specs/minimax.json](../access/model-specs--minimax.md)
 
+## 2026-12-26 复核
+
+国内按量接口每张 0.025 元。套餐配额仍待独立复核。
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -32,7 +36,33 @@
     "style_control",
     "subject_reference",
     "chinese_optimized"
-  ]
+  ],
+  "description": "MiniMax 文生图模型（Live 版），支持画风控制（漫画/元气/中世纪/水彩）",
+  "extra": {
+    "supportedAspectRatios": [
+      "1:1",
+      "16:9",
+      "9:16",
+      "4:3",
+      "3:4",
+      "3:2",
+      "2:3"
+    ],
+    "supportedStyles": [
+      "漫画",
+      "元气",
+      "中世纪",
+      "水彩"
+    ],
+    "maxPromptLength": 1500,
+    "maxBatchSize": 9,
+    "responseFormats": [
+      "url",
+      "base64"
+    ],
+    "urlExpiry": "24h",
+    "pricePerImage": 0.025
+  }
 }
 ```
 <!-- source-details:end -->
@@ -41,7 +71,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `image-01-live` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[minimax-models](../SOURCES.md#minimax-models) | [minimax-models](../SOURCES.md#minimax-models) | partial | `fa44a2001d65f5aebbbd9bed87337d5ab6ee57e0fb0c2d7a7379bdfa0ef0270a` |
+| `image-01-live` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[minimax-availability-20261226](../SOURCES.md#minimax-availability-20261226)、`extra.pricePerImage`→[minimax-billing-20261226](../SOURCES.md#minimax-billing-20261226) | [minimax-availability-20261226](../SOURCES.md#minimax-availability-20261226)、[minimax-billing-20261226](../SOURCES.md#minimax-billing-20261226)、[minimax-models](../SOURCES.md#minimax-models) | partial | `4c81330a0d0aa2737e9ce45675a65aa03f55248d6d6d9bc5d6e35b19a4cb2c3a` |
 
 ### compute/coding-plans/minimax-coding.json
 
@@ -111,7 +141,7 @@
 {
   "formatVersion": 1,
   "supplier": "minimax",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

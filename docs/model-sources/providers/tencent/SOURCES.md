@@ -63,6 +63,78 @@ TokenHub 官方模型列表明确 `hy4`、`hy4-flash`，均为 1M 总窗口、96
 
 TokenHub 的 Hy4.1 flash 行，沿用 hy4-flash 调用名。摘要为网页读取器提取的该行 UTF-8 文本，去掉行号和末尾换行。
 
+## 2026-12-26 批次 150 的 TokenHub 迁移
+
+批次 149 的 Hy4.1 Flash 核查只涉及共享规格和 OpenRouter。本轮单独核对旧平台停服、套餐下线与新平台接入。两条新接入默认禁用，均需单独填写凭据。官网未确认旧套餐域名整体关停，原地址和 Auto 保留作存量兼容。下线模型可能被转发并按其他型号结算。处理仅限腾讯渠道，其他渠道独立维护。
+
+2026-12-26 从官网正文读取下列资料。每项摘要覆盖网页读取器返回的可见正文行，去除行号、空行、首尾空白和链接编号，保留链接文字后按 LF 连接并计算 UTF-8 的 SHA-256。旧混元、旧套餐、新按量及新套餐的 models 请求在未携带凭据时均返回 401。此结果只表明需要鉴权，不能证明模型可调用，也不能证明已停服的旧接口恢复服务。
+
+### tx-old-api-20261226
+
+[腾讯云官方公告](https://cloud.tencent.com/announce/detail/2287) · 2026-12-26 · `fetched`
+
+腾讯云旧混元平台于北京时间 2026 年 9 月 30 日 00:00 停服，控制台与 API 同步关闭。
+
+### tx-old-hy-20261226
+
+[腾讯云官方公告](https://cloud.tencent.com/announce/detail/2301) · 2026-12-26 · `fetched`
+
+6 月 22 日起，个人套餐移除混元 2.0 的 Instruct、Think 和 Hunyuan T1、TurboS 四个旧型号。
+
+### tx-old-m25-20261226
+
+[腾讯云官方公告](https://cloud.tencent.com/announce/detail/2362) · 2026-12-26 · `fetched`
+
+8 月 7 日起，腾讯云 MiniMax M2.5 下线。个人通用套餐旧名切换至 Auto。
+
+### tx-old-kimi-20261226
+
+[腾讯云官方公告](https://cloud.tencent.com/announce/detail/2414) · 2026-12-26 · `fetched`
+
+8 月 31 日起，腾讯云 Kimi K2.5 下线。个人通用套餐旧名切换至 Auto。
+
+### tx-old-glm-20261226
+
+[腾讯云官方公告](https://cloud.tencent.com/announce/detail/2469) · 2026-12-26 · `fetched`
+
+10 月 9 日起，腾讯云 GLM 5、5.1 下线。Token Plan 重定向至 GLM 5.3。
+
+### tx-old-m27-20261226
+
+[腾讯云官方公告](https://cloud.tencent.com/announce/detail/2511) · 2026-12-26 · `fetched`
+
+11 月 17 日 23:59:59 起，腾讯云 MiniMax M2.7 下线，Token Plan 切换到 MiniMax M3。
+
+### tx-migration-20261226
+
+[腾讯云官方文档](https://cloud.tencent.com/document/product/1823/131382) · 2026-12-26 · `fetched`
+
+TokenHub 迁移需要新地址与 API Key，按量 OpenAI 兼容地址为 https://tokenhub.tencentmaas.com/v1。部分旧混元 ID 在新平台不再支持。
+
+### tx-plan-20261226
+
+[腾讯云官方文档](https://cloud.tencent.com/document/product/1823/130060) · 2026-12-26 · `fetched`
+
+通用 Token Plan 个人版四档支持 tc-code-latest、hy4、hy4-flash。OpenAI 接口地址为 https://tokenhub.tencentmaas.com/plan/v3。Hy 专属套餐的名单独立，不含 Auto。
+
+### tx-models-20261226
+
+[腾讯云官方文档](https://cloud.tencent.com/document/product/1823/130051) · 2026-12-26 · `fetched`
+
+Hy4 与 Hy4.1 Flash 的 ID、上下文、独立输入输出上限、视觉、思考与工具能力。
+
+### tx-price-20261226
+
+[腾讯云官方文档](https://cloud.tencent.com/document/product/1823/130055/) · 2026-12-26 · `fetched`
+
+广州在线推理按量人民币刊例价，按每百万 token 的输入、输出、缓存命中分别记录。Hy4 五折至北京时间 2026 年 12 月 31 日 23:59:59，之后恢复刊例价。
+
+### tx-thinking-20261226
+
+[腾讯云官方文档](https://cloud.tencent.com/document/product/1823/131208) · 2026-12-26 · `fetched`
+
+Hy4 与 Hy4.1 Flash 的默认思考和推理档位，以及工具调用轮回填 reasoning_content 的要求。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -139,6 +211,116 @@ TokenHub 的 Hy4.1 flash 行，沿用 hy4-flash 调用名。摘要为网页读�
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://cloud.tencent.com/document/product/1823/130051",
       "contentSha256": "36b9114cb7c74c0bf40dccb03237b0bc50f66d048c2781c0441d60bc6813d63f"
+    },
+    {
+      "id": "tx-old-api-20261226",
+      "url": "https://cloud.tencent.com/announce/detail/2287",
+      "kind": "official-announcement",
+      "scope": "腾讯云旧混元平台于北京时间 2026 年 9 月 30 日 00:00 停服，控制台与 API 同步关闭。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://cloud.tencent.com/announce/detail/2287",
+      "contentSha256": "2bc4c4b912eb0bfe1affead5e2f2f66845339aa2165cd14c6c6639e97269775b"
+    },
+    {
+      "id": "tx-old-hy-20261226",
+      "url": "https://cloud.tencent.com/announce/detail/2301",
+      "kind": "official-announcement",
+      "scope": "6 月 22 日起，个人套餐移除混元 2.0 的 Instruct、Think 和 Hunyuan T1、TurboS 四个旧型号。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://cloud.tencent.com/announce/detail/2301",
+      "contentSha256": "0fe4cf86e2167f2b73e36128f0bafcb064b5f8e96b6b683cc068fb1fe1bfc2b4"
+    },
+    {
+      "id": "tx-old-m25-20261226",
+      "url": "https://cloud.tencent.com/announce/detail/2362",
+      "kind": "official-announcement",
+      "scope": "8 月 7 日起，腾讯云 MiniMax M2.5 下线。个人通用套餐旧名切换至 Auto。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://cloud.tencent.com/announce/detail/2362",
+      "contentSha256": "b440058d774e7d757ac0bd28ef5ea389dcdb270d25e64a6ea6c19dc6a39e867f"
+    },
+    {
+      "id": "tx-old-kimi-20261226",
+      "url": "https://cloud.tencent.com/announce/detail/2414",
+      "kind": "official-announcement",
+      "scope": "8 月 31 日起，腾讯云 Kimi K2.5 下线。个人通用套餐旧名切换至 Auto。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://cloud.tencent.com/announce/detail/2414",
+      "contentSha256": "ceffe7e695d6e73f1a792ce3f691f41f63dcc46d19e9e49f857e3f0922299aaa"
+    },
+    {
+      "id": "tx-old-glm-20261226",
+      "url": "https://cloud.tencent.com/announce/detail/2469",
+      "kind": "official-announcement",
+      "scope": "10 月 9 日起，腾讯云 GLM 5、5.1 下线。Token Plan 重定向至 GLM 5.3。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://cloud.tencent.com/announce/detail/2469",
+      "contentSha256": "b28a2ce9c7ed97866bbadbad7532138bb33cf983c1421e5c1c1cd4e03d0d85c6"
+    },
+    {
+      "id": "tx-old-m27-20261226",
+      "url": "https://cloud.tencent.com/announce/detail/2511",
+      "kind": "official-announcement",
+      "scope": "11 月 17 日 23:59:59 起，腾讯云 MiniMax M2.7 下线，Token Plan 切换到 MiniMax M3。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://cloud.tencent.com/announce/detail/2511",
+      "contentSha256": "2e56d375353dcbdd159deada721f56cf0d2584885ec7966d405d9747daab4e10"
+    },
+    {
+      "id": "tx-migration-20261226",
+      "url": "https://cloud.tencent.com/document/product/1823/131382",
+      "kind": "official-doc",
+      "scope": "TokenHub 迁移需要新地址与 API Key，按量 OpenAI 兼容地址为 https://tokenhub.tencentmaas.com/v1。部分旧混元 ID 在新平台不再支持。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://cloud.tencent.com/document/product/1823/131382",
+      "contentSha256": "253f294a3f1b4565418ef6081458a6cf6b68ad03e92ee93d811f500bb9245d52"
+    },
+    {
+      "id": "tx-plan-20261226",
+      "url": "https://cloud.tencent.com/document/product/1823/130060",
+      "kind": "official-doc",
+      "scope": "通用 Token Plan 个人版四档支持 tc-code-latest、hy4、hy4-flash。OpenAI 接口地址为 https://tokenhub.tencentmaas.com/plan/v3。Hy 专属套餐的名单独立，不含 Auto。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://cloud.tencent.com/document/product/1823/130060",
+      "contentSha256": "bafbdebf4466b5ed2afcf0d44c4001940ca4d105bcc384c7040a0706b93b9d4e"
+    },
+    {
+      "id": "tx-models-20261226",
+      "url": "https://cloud.tencent.com/document/product/1823/130051",
+      "kind": "official-doc",
+      "scope": "Hy4 与 Hy4.1 Flash 的 ID、上下文、独立输入输出上限、视觉、思考与工具能力。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://cloud.tencent.com/document/product/1823/130051",
+      "contentSha256": "81cd4dbcfed37fbe992bf3aa90979701283116b44017d9286a5316d7c518b821"
+    },
+    {
+      "id": "tx-price-20261226",
+      "url": "https://cloud.tencent.com/document/product/1823/130055/",
+      "kind": "official-doc",
+      "scope": "广州在线推理按量人民币刊例价，按每百万 token 的输入、输出、缓存命中分别记录。Hy4 五折至北京时间 2026 年 12 月 31 日 23:59:59，之后恢复刊例价。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://cloud.tencent.com/document/product/1823/130055/",
+      "contentSha256": "7c02c6a02fc926ed3f028731126f80a055e285f998adf8c8a4b7ae254a437fe5"
+    },
+    {
+      "id": "tx-thinking-20261226",
+      "url": "https://cloud.tencent.com/document/product/1823/131208",
+      "kind": "official-doc",
+      "scope": "Hy4 与 Hy4.1 Flash 的默认思考和推理档位，以及工具调用轮回填 reasoning_content 的要求。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://cloud.tencent.com/document/product/1823/131208",
+      "contentSha256": "f66b6265263ed7f426cb36476ac9b467b1edee05a410786cdb2176bbce339d40"
     }
   ]
 }

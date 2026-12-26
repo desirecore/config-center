@@ -40,6 +40,10 @@ providers/<supplier>/
 
 批次 149 新增 17 条共享规格、16 条接入，移出 17 条已停服、转发或平台撤下的预置。各渠道的限制、计费、兼容性与待验项见[本轮核查](../source-rechecks/2026-12-26/README.md)。
 
+## 2026-12-26 批次 150
+
+按原厂和套餐清理 33 条预设，增加 17 条接入、6 条精确规格，迁移默认语音合成并修复计价单位。详见[批次 150 核查记录](../source-rechecks/2026-12-26/v150.md)和[默认用途待核清单](../source-gaps/README.md#默认用途优先复核)。
+
 ## 供应商导航
 
 | 供应商 | 模型文件 | 接入面文件 |
@@ -53,7 +57,7 @@ providers/<supplier>/
 | [DeepSeek](providers/deepseek/README.md) | 9 | 2 |
 | [DesireCore](providers/desirecore/README.md) | 1 | 1 |
 | [GitHub Copilot](providers/github-copilot/README.md) | 0 | 1 |
-| [Google Gemini](providers/google/README.md) | 37 | 2 |
+| [Google Gemini](providers/google/README.md) | 38 | 2 |
 | [无问芯穹](providers/infini/README.md) | 1 | 1 |
 | [可灵](providers/kling/README.md) | 6 | 2 |
 | [快手 StreamLake Coding](providers/kwai/README.md) | 1 | 1 |
@@ -68,8 +72,8 @@ providers/<supplier>/
 | [硅基流动](providers/siliconflow/README.md) | 3 | 1 |
 | [Stability AI](providers/stability/README.md) | 2 | 2 |
 | [匿名模型历史兼容](providers/stealth/README.md) | 1 | 1 |
-| [腾讯混元](providers/tencent/README.md) | 21 | 3 |
-| [火山引擎](providers/volcengine/README.md) | 39 | 3 |
+| [腾讯混元](providers/tencent/README.md) | 21 | 5 |
+| [火山引擎](providers/volcengine/README.md) | 48 | 3 |
 | [xAI](providers/xai/README.md) | 7 | 2 |
 | [小米 MiMo](providers/xiaomi/README.md) | 15 | 2 |
 | [讯飞星火](providers/xunfei/README.md) | 2 | 2 |

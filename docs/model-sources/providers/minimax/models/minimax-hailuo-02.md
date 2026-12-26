@@ -10,6 +10,10 @@
 - [compute/providers/minimax.json](../access/providers--minimax.md)
 - [compute/model-specs/minimax.json](../access/model-specs--minimax.md)
 
+## 2026-12-26 默认用途复核
+
+文生视频的 768P 可选 6 秒或 10 秒，1080P 仅可选 6 秒。配置里的最长时长只适用于支持该时长的分辨率，不能任意组合。02 的 512P 仅适用于图生视频。
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -32,12 +36,17 @@
     "image_to_video",
     "chinese_optimized"
   ],
-  "extra.maxVideoDuration": 10,
-  "extra.supportedResolutions": [
-    "512p",
-    "768p",
-    "1080p"
-  ]
+  "description": "海螺视频 02，原生 1080P 生成，指令跟随能力强（历史版本）",
+  "extra": {
+    "maxVideoDuration": 10,
+    "supportedResolutions": [
+      "512p",
+      "768p",
+      "1080p"
+    ],
+    "asyncMode": true,
+    "legacy": true
+  }
 }
 ```
 <!-- source-details:end -->
@@ -46,7 +55,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-Hailuo-02` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[minimax-hailuo](../SOURCES.md#minimax-hailuo) | [minimax-hailuo](../SOURCES.md#minimax-hailuo) | partial | `f0319ac78d4b71315b8cf74ec6a8190270bc918994300bf6f75ea4568b85d9b9` |
+| `MiniMax-Hailuo-02` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[minimax-video-20261226](../SOURCES.md#minimax-video-20261226)、`extra.maxVideoDuration`→[minimax-video-20261226](../SOURCES.md#minimax-video-20261226)、`extra.supportedResolutions`→[minimax-i2v-20261226](../SOURCES.md#minimax-i2v-20261226) | [minimax-video-20261226](../SOURCES.md#minimax-video-20261226)、[minimax-i2v-20261226](../SOURCES.md#minimax-i2v-20261226)、[minimax-hailuo](../SOURCES.md#minimax-hailuo) | partial | `f0319ac78d4b71315b8cf74ec6a8190270bc918994300bf6f75ea4568b85d9b9` |
 
 ### compute/model-specs/minimax.json
 
@@ -89,7 +98,7 @@
 {
   "formatVersion": 1,
   "supplier": "minimax",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

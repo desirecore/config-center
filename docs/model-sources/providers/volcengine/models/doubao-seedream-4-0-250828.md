@@ -9,7 +9,11 @@
 
 - [compute/providers/volcengine.json](../access/providers--volcengine.md)
 
-## 字段级来源记录
+## 2026-12-26 移出预设
+
+[第十批停服公告](../SOURCES.md#ark-eos-20261226) 标明此版本已于 2026-11-24 14:00（北京时间）下线，存量接入点会转到新版。转发目标的两种有效 ID 见[当前型号](./doubao-seedream-4-0-260415.md)。以下仅保留原始预设快照。
+
+## 历史来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
@@ -19,7 +23,7 @@
 
 当前配置详情（不是全部官网确认值；routing 是本仓策略）：
 
-<!-- source-details: {"config":"compute/providers/volcengine.json","id":"doubao-seedream-4-0-250828"} -->
+<!-- historical-source-details: {"config":"compute/providers/volcengine.json","id":"doubao-seedream-4-0-250828"} -->
 ```json
 {
   "serviceType": [
@@ -34,9 +38,9 @@
   ]
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/volcengine.json -->
+<!-- historical-source-config: compute/providers/volcengine.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |

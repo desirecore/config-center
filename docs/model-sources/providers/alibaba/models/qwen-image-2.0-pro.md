@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`qwen-image-2.0-pro`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 原始记录日期为 2026-10-03。本次仅复核下列字段，未实测账号。
+
+## 2026-12-26 复核
+
+图像生成模型，北京按量原价每张 0.5 元。未核对所有可选尺寸、任务路径和账号权限。 [ali-qwen-image-2-0-pro-20261226](../SOURCES.md#ali-qwen-image-2-0-pro-20261226)
 
 ## 适用接入面
 
@@ -39,7 +43,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen-image-2.0-pro` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `6ab49641c0c7433aa6e60d05b25c659d9b9459155df56feda21174f689c9499c` |
+| `qwen-image-2.0-pro` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[ali-qwen-image-2-0-pro-20261226](../SOURCES.md#ali-qwen-image-2-0-pro-20261226)、`serviceType`→[ali-qwen-image-2-0-pro-20261226](../SOURCES.md#ali-qwen-image-2-0-pro-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen-image-2-0-pro-20261226](../SOURCES.md#ali-qwen-image-2-0-pro-20261226) | partial | `6ab49641c0c7433aa6e60d05b25c659d9b9459155df56feda21174f689c9499c` |
 
 ### compute/model-specs/qwen.json
 
@@ -66,7 +70,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen-image-2.0-pro` | 未声明 / 未声明 | 非计价主数据 | `id`→[qwen-pricing](../SOURCES.md#qwen-pricing) | [qwen-pricing](../SOURCES.md#qwen-pricing) | partial | `d0b8e9fc76040803985bc291eae44b70f1e3524a83ddcd2448e3d3950d37f335` |
+| `qwen-image-2.0-pro` | 未声明 / 未声明 | 非计价主数据 | `id`→[ali-qwen-image-2-0-pro-20261226](../SOURCES.md#ali-qwen-image-2-0-pro-20261226)、`spec.serviceType`→[ali-qwen-image-2-0-pro-20261226](../SOURCES.md#ali-qwen-image-2-0-pro-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen-image-2-0-pro-20261226](../SOURCES.md#ali-qwen-image-2-0-pro-20261226) | partial | `d0b8e9fc76040803985bc291eae44b70f1e3524a83ddcd2448e3d3950d37f335` |
 
 ## 下次更新核查
 
@@ -81,7 +85,7 @@
 {
   "formatVersion": 1,
   "supplier": "alibaba",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

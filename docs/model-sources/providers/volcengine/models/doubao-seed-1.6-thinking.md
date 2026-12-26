@@ -10,6 +10,10 @@
 - [compute/providers/volcengine.json](../access/providers--volcengine.md)
 - [compute/model-specs/volcengine.json](../access/model-specs--volcengine.md)
 
+## 2026-12-26 批次 150 复核
+
+按量渠道的日期快照 1-6-thinking-250615、250715 于 3 月 31 日 下线。原公告对应具体版本，尚未确认本配置短名的实际映射、当前可用性或计价，保留 pending。[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -47,7 +51,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-1.6-thinking` | 256000 / 16000 | CNY：0.8 / 8 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `c527f408573fc7291c8e42245f64c014e8adb0acfac0f899bf57b3b0a61e27e8` |
+| `doubao-seed-1.6-thinking` | 256000 / 16000 | CNY：0.8 / 8 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `c527f408573fc7291c8e42245f64c014e8adb0acfac0f899bf57b3b0a61e27e8` |
 
 ### compute/model-specs/volcengine.json
 
@@ -80,7 +84,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-1.6-thinking` | 256000 / 16000 | 非计价主数据 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `43d679cc3f45c674933c54f4149c98c78947cbe92e3ac77c2d1b344d1c68302b` |
+| `doubao-seed-1.6-thinking` | 256000 / 16000 | 非计价主数据 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models)、[ark-names-eos-20261226](../SOURCES.md#ark-names-eos-20261226) | pending | `43d679cc3f45c674933c54f4149c98c78947cbe92e3ac77c2d1b344d1c68302b` |
 
 ## 下次更新核查
 
@@ -95,7 +99,7 @@
 {
   "formatVersion": 1,
   "supplier": "volcengine",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

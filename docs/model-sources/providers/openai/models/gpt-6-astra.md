@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`gpt-6-astra`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 首次记录于 2026-10-03，迁移时未提高核验状态。2026-12-26 的复核仅覆盖下列字段。
+
+## 2026-12-26 批次 150 核查
+
+原厂 API 窗口 1050000，最大输出 128000。Standard 基础价每百万 token 输入 10 美元、输出 50 美元、缓存读 1 美元。本次核对不涉及订阅、批处理或特殊服务档位。[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)
 
 ## 适用接入面
 
@@ -95,7 +99,8 @@
     "defaultEffort": "medium"
   },
   "extra.cachedInputPrice": 1,
-  "extra.pricingNotes": "Prices are per 1M tokens. Cache writes cost $12.50. Above 272K input tokens, input and cache rates are 2x and output rates are 1.5x for the full request."
+  "extra.pricingNotes": "Prices are per 1M tokens. Cache writes cost $12.50. Above 272K input tokens, input and cache rates are 2x and output rates are 1.5x for the full request.",
+  "description": "OpenAI GPT-6 Astra，面向复杂推理、编程和长程智能体任务，1.05M 上下文，128K 最大输出"
 }
 ```
 <!-- source-details:end -->
@@ -104,7 +109,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6-astra` | 1050000 / 128000 | USD：10 / 50 | `modelName`→[openai-models](../SOURCES.md#openai-models) | [openai-models](../SOURCES.md#openai-models) | partial | `bcb8c3cc3c3cb4cb972f27881fc2fc7a54e0dc04c36c827f3e85ddecdb98cacc` |
+| `gpt-6-astra` | 1050000 / 128000 | USD：10 / 50 | `modelName`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`contextWindow`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`maxOutputTokens`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`inputPrice`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`outputPrice`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`extra.cachedInputPrice`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150) | partial | `bcb8c3cc3c3cb4cb972f27881fc2fc7a54e0dc04c36c827f3e85ddecdb98cacc` |
 
 ### compute/model-specs/openai.json
 
@@ -153,7 +158,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6-astra` | 1050000 / 128000 | 非计价主数据 | `id`→[openai-models](../SOURCES.md#openai-models) | [openai-models](../SOURCES.md#openai-models) | partial | `11483d9d9822c28148540e5b3aac06614fc2fec0ceb63c16ecd3b8c22e7adfdf` |
+| `gpt-6-astra` | 1050000 / 128000 | 非计价主数据 | `id`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`spec.contextWindow`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`spec.maxOutputTokens`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`spec.supportsReasoning`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150) | partial | `11483d9d9822c28148540e5b3aac06614fc2fec0ceb63c16ecd3b8c22e7adfdf` |
 
 ## 下次更新核查
 
@@ -168,7 +173,7 @@
 {
   "formatVersion": 1,
   "supplier": "openai",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

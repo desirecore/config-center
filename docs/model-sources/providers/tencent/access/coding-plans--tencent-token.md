@@ -16,11 +16,18 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/coding-plans/tencent-token.json -->
-<!-- source-config-fingerprint: 6516f8be7a3126929f849b4cb85ae7888f95a6a3455228a3d53fff0eb76427cf -->
+<!-- source-config-fingerprint: 424745b10c9a31302fe2a1dc74565b0fbb4cfc92f9c513080e0e8ef39bd3ed05 -->
 
-## 关联模型
+## 2026-12-26 迁移
+
+保留存量地址和 `tc-code-latest`，旧域名的账号可用性仍待实测。移出九条停服或转发的预置，并登记 GLM、MiniMax 的四个额外别名。[tx-plan-20261226](../SOURCES.md#tx-plan-20261226) · [新通用个人套餐](coding-plans--tencent-tokenhub-plan.md)
+
+## 兼容入口
 
 - [`tc-code-latest`](../models/tc-code-latest.md)
+
+## 已移出预设
+
 - [`hunyuan-2.0-instruct`](../models/hunyuan-2.0-instruct.md)
 - [`hunyuan-2.0-thinking`](../models/hunyuan-2.0-thinking.md)
 - [`hunyuan-t1`](../models/hunyuan-t1.md)
@@ -42,7 +49,7 @@
 {
   "formatVersion": 1,
   "supplier": "tencent",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

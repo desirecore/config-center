@@ -4,7 +4,12 @@
 
 迁移时包含 19 个单模型文件、3 个单接入面文件，核验日期与状态原样保留。2026-11-16 增补 Hy4、Hy4 Flash 后共 21 个单模型文件；新增字段的核验范围见独立记录。
 
+2026-12-26 新增 TokenHub 按量与通用个人套餐，合计 5 个接入面文件，保留旧记录。
+
 ## 接入面
+
+- [TokenHub 按量](access/providers--tencent-tokenhub.md)
+- [TokenHub 通用个人套餐](access/coding-plans--tencent-tokenhub-plan.md)
 
 - [compute/providers/tencent.json](access/providers--tencent.md)
 - [compute/coding-plans/tencent-token.json](access/coding-plans--tencent-token.md)

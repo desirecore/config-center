@@ -7,8 +7,15 @@
 
 ## 适用接入面
 
+- [compute/coding-plans/volcengine-coding.json](../access/coding-plans--volcengine-coding.md)
 - [compute/providers/volcengine.json](../access/providers--volcengine.md)
 - [compute/model-specs/volcengine.json](../access/model-specs--volcengine.md)
+
+## 2026-12-26 批次 150 复核
+
+按量接入只核对常规在线推理输入不超过 32K 的非音频基础费率。更高阶梯、音频与缓存另计，短名与日期快照的映射仍待验。[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)
+
+个人版套餐列明 256K 窗口、128K 最大输出，支持文本、图片、视频及音频输入。K 参照同平台 256K 对应 262144 的口径换算。套餐不继承按量费率，独立工具、采样、思考回放与账号权益待验。
 
 ## 字段级来源记录
 
@@ -18,16 +25,15 @@
 
 [查看配置](../../../../../compute/providers/volcengine.json) · [接入面说明](../access/providers--volcengine.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
-
 <!-- source-details: {"config":"compute/providers/volcengine.json","id":"doubao-seed-2.0-mini"} -->
 ```json
 {
-  "contextWindow": 256000,
-  "maxOutputTokens": 128000,
   "serviceType": [
     "chat"
   ],
+  "description": "火山引擎豆包 Seed 2.0 全模态轻量模型，256K上下文，低延迟高并发，支持全模态理解",
+  "contextWindow": 256000,
+  "maxOutputTokens": 128000,
   "capabilities": [
     "chat",
     "reasoning",
@@ -40,27 +46,29 @@
     "video_understanding",
     "fast"
   ],
-  "defaultTemperature": 1,
-  "defaultTopP": 0.7,
   "inputPrice": 0.2,
   "outputPrice": 2,
-  "extra.pricingTiers": [
-    {
-      "maxInputTokens": 32000,
-      "inputPrice": 0.2,
-      "outputPrice": 2
-    },
-    {
-      "maxInputTokens": 128000,
-      "inputPrice": 0.4,
-      "outputPrice": 4
-    },
-    {
-      "maxInputTokens": 256000,
-      "inputPrice": 0.8,
-      "outputPrice": 8
-    }
-  ]
+  "defaultTemperature": 1,
+  "defaultTopP": 0.7,
+  "extra": {
+    "pricingTiers": [
+      {
+        "maxInputTokens": 32000,
+        "inputPrice": 0.2,
+        "outputPrice": 2
+      },
+      {
+        "maxInputTokens": 128000,
+        "inputPrice": 0.4,
+        "outputPrice": 4
+      },
+      {
+        "maxInputTokens": 256000,
+        "inputPrice": 0.8,
+        "outputPrice": 8
+      }
+    ]
+  }
 }
 ```
 <!-- source-details:end -->
@@ -69,7 +77,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-2.0-mini` | 256000 / 128000 | CNY：0.2 / 2 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `d23c0d95874871e1df52a7127488107dfbb7e6823434ab4906fe1429ae720e9d` |
+| `doubao-seed-2.0-mini` | 256000 / 128000 | CNY：0.2 / 2 | `inputPrice`→[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)、`outputPrice`→[ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226) | [ark-text-fees-20261226](../SOURCES.md#ark-text-fees-20261226)、[ark-api-list-20261226](../SOURCES.md#ark-api-list-20261226)、[volcengine-models](../SOURCES.md#volcengine-models) | partial | `d23c0d95874871e1df52a7127488107dfbb7e6823434ab4906fe1429ae720e9d` |
 
 ### compute/model-specs/volcengine.json
 
@@ -106,7 +114,38 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-2.0-mini` | 256000 / 32000 | 非计价主数据 | 待核实 | [volcengine-models](../SOURCES.md#volcengine-models) | pending | `ed4e6b530891073e23b5a274d02fea972188c593ff3c951b1ae43d872c05b732` |
+| `doubao-seed-2.0-mini` | 256000 / 32000 | 非计价主数据 | `id`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | [volcengine-models](../SOURCES.md#volcengine-models)、[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | partial | `ed4e6b530891073e23b5a274d02fea972188c593ff3c951b1ae43d872c05b732` |
+
+### compute/coding-plans/volcengine-coding.json
+
+[查看配置](../../../../../compute/coding-plans/volcengine-coding.json) · [接入面说明](../access/coding-plans--volcengine-coding.md)
+
+<!-- source-details: {"config":"compute/coding-plans/volcengine-coding.json","id":"doubao-seed-2.0-mini"} -->
+```json
+{
+  "serviceType": [
+    "chat"
+  ],
+  "description": "方舟 Coding Plan 个人版，豆包 Seed 2.0 Mini，按套餐额度抵扣。",
+  "contextWindow": 262144,
+  "maxOutputTokens": 131072,
+  "capabilities": [
+    "chat",
+    "vision",
+    "video_understanding",
+    "audio_understanding",
+    "long_context"
+  ],
+  "source": "preset"
+}
+```
+<!-- source-details:end -->
+
+<!-- source-config: compute/coding-plans/volcengine-coding.json -->
+
+| 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
+| --- | --- | --- | --- | --- | --- | --- |
+| `doubao-seed-2.0-mini` | 262144 / 131072 | 套餐：未声明 / 未声明 | `modelName`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、`contextWindow`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、`maxOutputTokens`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | [ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226) | partial | `3758cca8d56eac03269edee1ef45cb3752327164f27ed962b299a3b8dc1614ce` |
 
 ## 下次更新核查
 
@@ -121,7 +160,7 @@
 {
   "formatVersion": 1,
   "supplier": "volcengine",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

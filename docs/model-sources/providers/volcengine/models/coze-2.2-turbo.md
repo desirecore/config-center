@@ -1,0 +1,71 @@
+# coze-2.2-turbo 模型来源与接入记录
+
+[供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
+
+## 2026-12-26 批次 150 复核
+
+个人版套餐列明 1024K 窗口、256K 最大输出，支持文本、图片、视频及音频输入。K 参照同平台 256K 对应 262144 的口径换算。套餐使用独立短名，共享规格只保留精确身份，不继承日期快照、家族参数或自动路由。套餐不继承按量费率，独立工具、采样、思考回放与账号权益待验。
+
+## 字段级来源记录
+
+### compute/model-specs/volcengine.json
+
+[查看配置](../../../../../compute/model-specs/volcengine.json) · [接入面说明](../access/model-specs--volcengine.md)
+
+<!-- source-details: {"config":"compute/model-specs/volcengine.json","id":"coze-2.2-turbo"} -->
+```json
+{
+  "spec": {
+    "description": "Coze 2.2 Turbo，方舟套餐独立标识，仅用于精确匹配。"
+  }
+}
+```
+<!-- source-details:end -->
+
+<!-- source-config: compute/model-specs/volcengine.json -->
+
+| 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
+| --- | --- | --- | --- | --- | --- | --- |
+| `coze-2.2-turbo` | 未声明 / 未声明 | 非计价主数据 | `id`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | [ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | partial | `5b1e794312b05b7ec8585f8156bc4cbb3f278a87731895a158b69f2585889fb9` |
+
+### compute/coding-plans/volcengine-coding.json
+
+[查看配置](../../../../../compute/coding-plans/volcengine-coding.json) · [接入面说明](../access/coding-plans--volcengine-coding.md)
+
+<!-- source-details: {"config":"compute/coding-plans/volcengine-coding.json","id":"coze-2.2-turbo"} -->
+```json
+{
+  "serviceType": [
+    "chat"
+  ],
+  "description": "方舟 Coding Plan 个人版，Coze 2.2 Turbo，按套餐额度抵扣。",
+  "contextWindow": 1048576,
+  "maxOutputTokens": 262144,
+  "capabilities": [
+    "chat",
+    "vision",
+    "video_understanding",
+    "audio_understanding",
+    "long_context"
+  ],
+  "source": "preset"
+}
+```
+<!-- source-details:end -->
+
+<!-- source-config: compute/coding-plans/volcengine-coding.json -->
+
+| 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
+| --- | --- | --- | --- | --- | --- | --- |
+| `coze-2.2-turbo` | 1048576 / 262144 | 套餐：未声明 / 未声明 | `modelName`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、`contextWindow`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、`maxOutputTokens`→[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226) | [ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226) | partial | `826b4eef70eebb28850d204dd934ddbe04d2bcc3f72eb3cf77b23429c3a7bd7b` |
+
+<!-- source-metadata:start -->
+```json
+{
+  "formatVersion": 1,
+  "supplier": "volcengine",
+  "checkedAt": "2026-12-26",
+  "sourceCatalog": "../SOURCES.md"
+}
+```
+<!-- source-metadata:end -->

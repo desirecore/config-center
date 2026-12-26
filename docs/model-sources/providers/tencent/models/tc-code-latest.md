@@ -43,6 +43,38 @@
 
 - 2026-10-05 工具调用核对：`capabilities` 增加 `tool_use`。Token Plan 文档把 tc-code-latest 列为 Auto 智能路由的 Model ID，套餐适配 Claude Code、OpenCode 等编程工具；TokenHub 模型列表里套餐当前可用型号的能力支持均含 Function Calling。别名本身没有单独的能力表，依据是套餐文档。依据：[tencent-token-plan-doc](../SOURCES.md#tencent-token-plan-doc)、[tokenhub-model-list](../SOURCES.md#tokenhub-model-list)。本次只核对工具调用一项，其余标签仍是本仓产品标签，核验状态不变。
 
+## 2026-12-26 批次 150 的 TokenHub 接入
+
+新接入面向通用 Token Plan 个人版，四档均列出此 ID。平台自动分发，规格上限、费用和具体工具能力随实际所选型号与账号而异。旧套餐记录仅供已有配置继续使用，新入口需要单独配置凭据。
+
+### compute/coding-plans/tencent-tokenhub-plan.json
+
+[查看配置](../../../../../compute/coding-plans/tencent-tokenhub-plan.json) · [接入面说明](../access/coding-plans--tencent-tokenhub-plan.md)
+
+<!-- source-details: {"config":"compute/coding-plans/tencent-tokenhub-plan.json","id":"tc-code-latest"} -->
+```json
+{
+  "serviceType": [
+    "chat"
+  ],
+  "description": "腾讯云通用 Token Plan 个人版 Auto，由平台选择模型，实际额度抵扣取决于路由。",
+  "capabilities": [
+    "chat",
+    "reasoning",
+    "code",
+    "tool_use"
+  ],
+  "source": "preset"
+}
+```
+<!-- source-details:end -->
+
+<!-- source-config: compute/coding-plans/tencent-tokenhub-plan.json -->
+
+| 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
+| --- | --- | --- | --- | --- | --- | --- |
+| `tc-code-latest` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | `modelName`→[tx-plan-20261226](../SOURCES.md#tx-plan-20261226) | [tx-plan-20261226](../SOURCES.md#tx-plan-20261226) | partial | `1edcba4d69a5258fac6e75870776783aec87a7f66922119b555dde5587b47797` |
+
 ## 下次更新核查
 
 - 对照官网核查精确 ID／别名、是否仍列出、上下文／输入／输出限制及单位。
@@ -56,7 +88,7 @@
 {
   "formatVersion": 1,
   "supplier": "tencent",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

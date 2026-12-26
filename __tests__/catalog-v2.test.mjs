@@ -191,7 +191,7 @@ test('implemented Responses format handles explicit override and mandatory Respo
  assert.ok(resolveEffectiveModel(spec,{...model,request:{apiFormatOverride:'unimplemented-native-api'}},options).blockedReasons.includes('unknown-adapter'));
  const listed = catalog.accesses.flatMap(access => access.models.filter(row => row.request.responsesOnly));
  assert.deepEqual(listed.map(row => row.apiModelId).sort(), [
-  'gpt-5.4-pro', 'gpt-5.5-pro', 'gpt-6.1-sol', 'gpt-6.1-terra',
+  'gpt-5.2-pro', 'gpt-5.4-pro', 'gpt-5.5-pro', 'gpt-6.1-sol', 'gpt-6.1-terra',
   'gpt-6.2-astra', 'gpt-6.2-sol', 'gpt-6.3-astra',
  ]);
  for (const row of listed) assert.equal(row.metadata.recordedExtra.responsesOnly, undefined);

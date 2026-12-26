@@ -3,7 +3,11 @@
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
 - 精确模型 ID：`mistral-large-latest`。
-- 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
+- 首次记录于 2026-10-03，迁移时未提高核验状态。2026-12-26 的复核仅覆盖下列字段。
+
+## 2026-12-26 批次 150 核查
+
+原厂标明固定型号 `mistral-large-2512` 于 2027-04-30 退役。当前型号页没有把 `mistral-large-latest` 列为别名，其独立解析结果待验，暂不据此下架或添加强制日期。[mistral-large-v150](../SOURCES.md#mistral-large-v150)
 
 ## 适用接入面
 
@@ -94,7 +98,7 @@
 {
   "formatVersion": 1,
   "supplier": "mistral",
-  "checkedAt": "2026-10-03",
+  "checkedAt": "2026-12-26",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

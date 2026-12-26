@@ -902,6 +902,76 @@
           "defaultMode": "high"
         }
       }
+    },
+    {
+      "displayName": "豆包 Seedream 4.0",
+      "family": "doubao-seedream-4-0-260415",
+      "match": {
+        "exact": [
+          "doubao-seedream-4-0-260415",
+          "doubao-seedream-4-0-20260415"
+        ]
+      },
+      "id": "doubao-seedream-4-0-260415",
+      "spec": {
+        "serviceType": [
+          "image_gen"
+        ],
+        "capabilities": [
+          "image_generation",
+          "image_to_image",
+          "multi_image_fusion"
+        ],
+        "description": "豆包 Seedream 4.0，支持文本、单图或多图输入及组图生成"
+      }
+    },
+    {
+      "displayName": "豆包 Seed 2.2 Turbo",
+      "match": {
+        "exact": [
+          "doubao-seed-2.2-turbo"
+        ]
+      },
+      "id": "doubao-seed-2.2-turbo",
+      "spec": {
+        "description": "豆包 Seed 2.2 Turbo，方舟套餐独立标识，仅用于精确匹配。"
+      }
+    },
+    {
+      "displayName": "Coze 2.2 Turbo",
+      "match": {
+        "exact": [
+          "coze-2.2-turbo"
+        ]
+      },
+      "id": "coze-2.2-turbo",
+      "spec": {
+        "description": "Coze 2.2 Turbo，方舟套餐独立标识，仅用于精确匹配。"
+      }
+    },
+    {
+      "displayName": "豆包 Seed 2.1 Lite",
+      "match": {
+        "exact": [
+          "doubao-seed-2.1-lite"
+        ]
+      },
+      "id": "doubao-seed-2.1-lite",
+      "spec": {
+        "description": "豆包 Seed 2.1 Lite，方舟套餐独立标识，仅用于精确匹配。"
+      }
+    },
+    {
+      "displayName": "DeepSeek V4.1 Flash Economy",
+      "match": {
+        "exact": [
+          "deepseek-v4.1-flash-economy"
+        ]
+      },
+      "id": "deepseek-v4.1-flash-economy",
+      "spec": {
+        "description": "DeepSeek V4.1 Flash Economy，方舟套餐独立标识，仅用于精确匹配。"
+      }
     }
   ]
 }
