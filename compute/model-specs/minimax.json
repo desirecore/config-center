@@ -163,7 +163,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
         "description": "MiniMax M3 全模态基础模型，100 万上下文"
       },
