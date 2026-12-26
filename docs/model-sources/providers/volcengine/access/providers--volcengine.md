@@ -28,8 +28,16 @@ Seed 2.0 Lite、Mini 的按量请求使用[260428 长期支持版](../SOURCES.md
 
 按量保留通用、图片和视频生成，撤下 22 条。停止声明向量、复刻、实时语音、同传和翻译服务。下线和停止新购的精确日期版本、旧预设与其请求别名分别纳入本入口的 tombstones。移出预设不等于供应商对全部型号停服。 [ark-eos-v154](../SOURCES.md#ark-eos-v154)、[ark-registry-v152](../SOURCES.md#ark-registry-v152)
 
+## 2026-12-27 视频生成
+
+[方舟视频文档](../SOURCES.md#ark-video-v163) 支持四个 2.6、2.5 日期版本。直连视频列表优先列出 2.6 标准和 Flash 版，保留 2.0 精确 ID。选择具体型号时还需确认账号已开通。
+
 ## 关联模型
 
+- [`doubao-seedance-2-6-261215`](../models/doubao-seedance-2-6-261215.md)
+- [`doubao-seedance-2-6-flash-261215`](../models/doubao-seedance-2-6-flash-261215.md)
+- [`doubao-seedance-2-5-260628`](../models/doubao-seedance-2-5-260628.md)
+- [`doubao-seedance-2-5-flash-261115`](../models/doubao-seedance-2-5-flash-261115.md)
 - [`doubao-seed-2-2-turbo-261215`](../models/doubao-seed-2-2-turbo-261215.md)
 - [`doubao-seed-evolving`](../models/doubao-seed-evolving.md)
 - [`doubao-seedream-4-0-260415`](../models/doubao-seedream-4-0-260415.md)

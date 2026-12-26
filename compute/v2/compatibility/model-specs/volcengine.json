@@ -534,6 +534,218 @@
       }
     },
     {
+      "displayName": "豆包 Seedance 2.6",
+      "family": "doubao-seedance-2",
+      "match": {
+        "exact": [
+          "doubao-seedance-2-6-261215"
+        ]
+      },
+      "id": "doubao-seedance-2-6-261215",
+      "spec": {
+        "capabilities": [
+          "video_generation",
+          "text_to_video",
+          "image_to_video",
+          "first_last_frame",
+          "reference_to_video",
+          "multi_image",
+          "reference_video",
+          "reference_audio",
+          "audio_generation",
+          "video_editing",
+          "video_extension"
+        ],
+        "serviceType": [
+          "video_gen"
+        ],
+        "description": "豆包 Seedance 2.6 支持文生视频、首尾帧、多模态参考、编辑及延长，可生成有声视频。时长 4 至 30 秒或自动，最高 4K。",
+        "extra": {
+          "maxVideoDuration": 30,
+          "fps": 24,
+          "supportedResolutions": [
+            "720p",
+            "1080p",
+            "4K"
+          ],
+          "maxReferenceImages": 30,
+          "maxReferenceVideos": 10,
+          "maxReferenceAudios": 10
+        }
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 124,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto"
+          ],
+          "defaultMode": "auto"
+        }
+      }
+    },
+    {
+      "displayName": "豆包 Seedance 2.6 Flash",
+      "family": "doubao-seedance-2",
+      "match": {
+        "exact": [
+          "doubao-seedance-2-6-flash-261215"
+        ]
+      },
+      "id": "doubao-seedance-2-6-flash-261215",
+      "spec": {
+        "capabilities": [
+          "video_generation",
+          "text_to_video",
+          "image_to_video",
+          "first_last_frame",
+          "reference_to_video",
+          "multi_image",
+          "reference_video",
+          "reference_audio",
+          "audio_generation",
+          "video_editing",
+          "video_extension"
+        ],
+        "serviceType": [
+          "video_gen"
+        ],
+        "description": "豆包 Seedance 2.6 Flash 支持文生视频、首尾帧、多模态参考、编辑及延长，可生成有声视频。时长 4 至 30 秒或自动，最高 1080p。",
+        "extra": {
+          "maxVideoDuration": 30,
+          "fps": 24,
+          "supportedResolutions": [
+            "480p",
+            "720p",
+            "1080p"
+          ],
+          "maxReferenceImages": 10,
+          "maxReferenceVideos": 5,
+          "maxReferenceAudios": 5
+        }
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 123,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto"
+          ],
+          "defaultMode": "auto"
+        }
+      }
+    },
+    {
+      "displayName": "豆包 Seedance 2.5",
+      "family": "doubao-seedance-2",
+      "match": {
+        "exact": [
+          "doubao-seedance-2-5-260628"
+        ]
+      },
+      "id": "doubao-seedance-2-5-260628",
+      "spec": {
+        "capabilities": [
+          "video_generation",
+          "text_to_video",
+          "image_to_video",
+          "first_last_frame",
+          "reference_to_video",
+          "multi_image",
+          "reference_video",
+          "reference_audio",
+          "audio_generation",
+          "video_editing",
+          "video_extension"
+        ],
+        "serviceType": [
+          "video_gen"
+        ],
+        "description": "豆包 Seedance 2.5 支持文生视频、首尾帧、多模态参考、编辑及延长，可生成有声视频。时长 4 至 30 秒或自动，最高 4K。",
+        "extra": {
+          "maxVideoDuration": 30,
+          "fps": 24,
+          "supportedResolutions": [
+            "480p",
+            "720p",
+            "1080p",
+            "4K"
+          ],
+          "maxReferenceImages": 30,
+          "maxReferenceVideos": 10,
+          "maxReferenceAudios": 10
+        }
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 122,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto"
+          ],
+          "defaultMode": "auto"
+        }
+      }
+    },
+    {
+      "displayName": "豆包 Seedance 2.5 Flash",
+      "family": "doubao-seedance-2",
+      "match": {
+        "exact": [
+          "doubao-seedance-2-5-flash-261115"
+        ]
+      },
+      "id": "doubao-seedance-2-5-flash-261115",
+      "spec": {
+        "capabilities": [
+          "video_generation",
+          "text_to_video",
+          "image_to_video",
+          "first_last_frame",
+          "reference_to_video",
+          "multi_image",
+          "reference_video",
+          "reference_audio",
+          "audio_generation",
+          "video_editing",
+          "video_extension"
+        ],
+        "serviceType": [
+          "video_gen"
+        ],
+        "description": "豆包 Seedance 2.5 Flash 支持文生视频、首尾帧、多模态参考、编辑及延长，可生成有声视频。时长 4 至 30 秒或自动，最高 720p。",
+        "extra": {
+          "maxVideoDuration": 30,
+          "fps": 24,
+          "supportedResolutions": [
+            "480p",
+            "720p"
+          ],
+          "maxReferenceImages": 10,
+          "maxReferenceVideos": 5,
+          "maxReferenceAudios": 5
+        }
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 121,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto"
+          ],
+          "defaultMode": "auto"
+        }
+      }
+    },
+    {
       "displayName": "Seedance 2.0",
       "family": "doubao-seedance-2",
       "match": {

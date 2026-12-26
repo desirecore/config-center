@@ -2,7 +2,7 @@
 
 [总索引](../../README.md) · [官网证据与边界](SOURCES.md) · [数据闭环核查](AUDIT.md)
 
-本目录包含 50 个单模型文件、3 个单接入面文件。核验日期与状态见各型号页。
+本目录包含 54 个单模型文件、3 个单接入面文件。核验日期与状态见各型号页。
 
 [批次 154 保留型号和升级影响](../../../source-rechecks/2026-12-26/v154/README.md) · [现行字段缺口](../../../source-gaps/providers/volcengine.md)
 
@@ -13,6 +13,11 @@
 - [compute/model-specs/volcengine.json](access/model-specs--volcengine.md)
 
 ## 模型
+
+- [`doubao-seedance-2-6-261215`](models/doubao-seedance-2-6-261215.md)
+- [`doubao-seedance-2-6-flash-261215`](models/doubao-seedance-2-6-flash-261215.md)
+- [`doubao-seedance-2-5-260628`](models/doubao-seedance-2-5-260628.md)
+- [`doubao-seedance-2-5-flash-261115`](models/doubao-seedance-2-5-flash-261115.md)
 
 - [`doubao-seed-2-0-lite-260215`](models/doubao-seed-2-0-lite-260215.md)
 - [`doubao-seed-2-0-mini-260215`](models/doubao-seed-2-0-mini-260215.md)

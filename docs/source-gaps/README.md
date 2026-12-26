@@ -8,10 +8,10 @@
 - 未取得可读官网证据：**0 条**。
 - 入口有读取记录，但本条模型无字段证明：**0 条**。
 - 仅确认 ID，参数来源未登记：**0 条**。
-- 已有部分参数证明，仍需区分未证明字段：**510 条**。
+- 已有部分参数证明，仍需区分未证明字段：**524 条**。
 - 历史身份/参数不证明当前可用性：**116 条**。
 
-总计 626 条：前四类需要补证；partial 类逐条列出已有数据中尚未登记证明的关键字段，不能全部当作数据已核；historical 另列。
+总计 640 条：前四类需要补证；partial 类逐条列出已有数据中尚未登记证明的关键字段，不能全部当作数据已核；historical 另列。
 
 其中 0 条尚无 ID 以外的参数证明，涉及 0 条接入和 0 条共享规格。仅凭缺证不能认定参数错误。
 
@@ -42,7 +42,7 @@
 
 | 供应商清单 | 未登记入口 | 入口不可读 | 无字段证明 | 仅 ID | 参数部分已核 | 历史 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [alibaba](providers/alibaba.md) | 0 | 0 | 0 | 0 | 100 | 17 |
+| [alibaba](providers/alibaba.md) | 0 | 0 | 0 | 0 | 104 | 17 |
 | [anthropic](providers/anthropic.md) | 0 | 0 | 0 | 0 | 26 | 1 |
 | [baichuan](providers/baichuan.md) | 0 | 0 | 0 | 0 | 8 | 0 |
 | [baidu](providers/baidu.md) | 0 | 0 | 0 | 0 | 7 | 5 |
@@ -54,7 +54,7 @@
 | [infini](providers/infini.md) | 0 | 0 | 0 | 0 | 0 | 0 |
 | [kling](providers/kling.md) | 0 | 0 | 0 | 0 | 7 | 2 |
 | [kwai](providers/kwai.md) | 0 | 0 | 0 | 0 | 0 | 0 |
-| [minimax](providers/minimax.md) | 0 | 0 | 0 | 0 | 53 | 10 |
+| [minimax](providers/minimax.md) | 0 | 0 | 0 | 0 | 55 | 10 |
 | [mistral](providers/mistral.md) | 0 | 0 | 0 | 0 | 9 | 2 |
 | [moonshot](providers/moonshot.md) | 0 | 0 | 0 | 0 | 12 | 7 |
 | [moorethread](providers/moorethread.md) | 0 | 0 | 0 | 0 | 1 | 0 |
@@ -67,7 +67,7 @@
 | [stealth](providers/stealth.md) | 0 | 0 | 0 | 0 | 0 | 1 |
 | [tencent](providers/tencent.md) | 0 | 0 | 0 | 0 | 9 | 8 |
 | [typesafe](providers/typesafe.md) | 0 | 0 | 0 | 0 | 6 | 0 |
-| [volcengine](providers/volcengine.md) | 0 | 0 | 0 | 0 | 20 | 25 |
+| [volcengine](providers/volcengine.md) | 0 | 0 | 0 | 0 | 28 | 25 |
 | [xai](providers/xai.md) | 0 | 0 | 0 | 0 | 7 | 1 |
 | [xiaomi](providers/xiaomi.md) | 0 | 0 | 0 | 0 | 14 | 8 |
 | [xunfei](providers/xunfei.md) | 0 | 0 | 0 | 0 | 4 | 0 |

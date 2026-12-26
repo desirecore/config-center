@@ -412,6 +412,12 @@
 
 [官方来源](https://docs.volcengine.com/docs/zh/ark/model-pricing.md) · 2026-12-26 · `fetched`。北京按量视频计价表，Seedance 按具体日期版、分辨率、输入模式和生成时长或相应 token 计费。
 
+## 2026-12-27 视频生成
+
+### ark-video-v163
+
+[官方来源](https://docs.volcengine.com/docs/ark/seedance-2-5-and-2-6?lang=zh) · 2026-12-27 · `fetched`。方舟直连的 Seedance 2.6 和 2.5 各有标准及 Flash 两个日期版本。复核精确 ID、视频模式、分辨率、帧率、时长及各类参考素材数量。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1286,6 +1292,15 @@
       "checkedAt": "2026-12-26",
       "scope": "北京按量视频计价表，Seedance 按具体日期版、分辨率、输入模式和生成时长或相应 token 计费。",
       "contentSha256": "8044ffcf5df0405c0946ad02ae8e427e05564b497d9a4611590afaed3b072e1a"
+    },
+    {
+      "id": "ark-video-v163",
+      "url": "https://docs.volcengine.com/docs/ark/seedance-2-5-and-2-6?lang=zh",
+      "resolvedUrl": "https://docs.volcengine.com/docs/ark/seedance-2-5-and-2-6?lang=zh",
+      "kind": "official-doc",
+      "checkedAt": "2026-12-27",
+      "retrieval": "fetched",
+      "scope": "方舟直连的 Seedance 2.6 和 2.5 各有标准及 Flash 两个日期版本。复核精确 ID、视频模式、分辨率、帧率、时长及各类参考素材数量。"
     }
   ]
 }

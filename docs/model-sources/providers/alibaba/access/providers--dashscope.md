@@ -37,8 +37,13 @@
 
 旧客户端的图像适配器未注册这个接入的直连协议。根预设移除 image_gen 服务声明，图像型号保留官方字段并退出旧版用途选择。见[图像回退核查](../../../../source-rechecks/2026-12-26/v161.md)。
 
+## 2026-12-27 视频生成
+
+[万相 2.7 文生视频](../models/wan2.7-t2v.md) 可使用已有按量异步接口。[HappyWan](../SOURCES.md#ali-happywan-v163) 需要专属业务空间域名，当前公共域名接入保持原有 Wan 3.0 和新增的万相 2.7。
+
 ## 关联模型
 
+- [`wan2.7-t2v`](../models/wan2.7-t2v.md)
 - [`qwen4-35b-a3b`](../models/qwen4-35b-a3b.md)
 
 - [`qwen4-max`](../models/qwen4-max.md)

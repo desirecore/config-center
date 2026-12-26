@@ -4,7 +4,7 @@
 
 迁移时包含 66 个单模型文件、6 个单接入面文件，核验日期与状态原样保留。2026-11-16 增补 Qwen4-Max 与独立预览规格后共 68 个单模型文件；新增字段的核验范围见独立记录。
 
-截至 2026-12-26 共 72 个单模型文件。
+截至 2026-12-27 共 75 个单模型文件。
 
 ## 接入面
 
@@ -16,6 +16,10 @@
 - [compute/model-specs/wan.json](access/model-specs--wan.md)
 
 ## 模型
+
+- [`happywan`](models/happywan.md)
+- [`happywan-prime`](models/happywan-prime.md)
+- [`wan2.7-t2v`](models/wan2.7-t2v.md)
 
 - [`deepseek-v4.1-flash-1214`](models/deepseek-v4.1-flash-1214.md)
 - [`glm-5.4`](models/glm-5.4.md)
