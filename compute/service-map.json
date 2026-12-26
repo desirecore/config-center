@@ -8,7 +8,7 @@
     "providerId": "provider-deepseek-001"
   },
   "fast": {
-    "modelName": "gpt-5.4-nano",
+    "modelName": "gpt-6-luna",
     "providerId": "provider-openai-001"
   },
   "embedding": {

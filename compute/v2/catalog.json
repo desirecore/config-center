@@ -2415,11 +2415,20 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "evidence": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+        "checkedAt": "2026-12-26"
       },
       "metadata": {
         "recordedExtra": {},
-        "sourceFile": "compute/model-specs/happyhorse.json"
+        "sourceFile": "compute/model-specs/happyhorse.json",
+        "recordedFacts": {
+          "presetWithdrawal": {
+            "date": "2026-12-26",
+            "serviceEnds": "2027-03-01",
+            "source": "https://help.aliyun.com/zh/model-studio/model-depreciation"
+          }
+        }
       }
     },
     {
@@ -2477,11 +2486,20 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "evidence": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+        "checkedAt": "2026-12-26"
       },
       "metadata": {
         "recordedExtra": {},
-        "sourceFile": "compute/model-specs/happyhorse.json"
+        "sourceFile": "compute/model-specs/happyhorse.json",
+        "recordedFacts": {
+          "presetWithdrawal": {
+            "date": "2026-12-26",
+            "serviceEnds": "2027-03-01",
+            "source": "https://help.aliyun.com/zh/model-studio/model-depreciation"
+          }
+        }
       }
     },
     {
@@ -2541,11 +2559,20 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "evidence": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+        "checkedAt": "2026-12-26"
       },
       "metadata": {
         "recordedExtra": {},
-        "sourceFile": "compute/model-specs/happyhorse.json"
+        "sourceFile": "compute/model-specs/happyhorse.json",
+        "recordedFacts": {
+          "presetWithdrawal": {
+            "date": "2026-12-26",
+            "serviceEnds": "2027-03-01",
+            "source": "https://help.aliyun.com/zh/model-studio/model-depreciation"
+          }
+        }
       }
     },
     {
@@ -4389,11 +4416,20 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "evidence": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04.md",
+        "checkedAt": "2026-12-26"
       },
       "metadata": {
         "recordedExtra": {},
-        "sourceFile": "compute/model-specs/mistral.json"
+        "sourceFile": "compute/model-specs/mistral.json",
+        "recordedFacts": {
+          "presetWithdrawal": {
+            "date": "2026-12-26",
+            "serviceEnds": "2027-04-30",
+            "source": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04.md"
+          }
+        }
       }
     },
     {
@@ -5310,11 +5346,20 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "evidence": "https://developers.openai.com/api/docs/deprecations.md",
+        "checkedAt": "2026-12-26"
       },
       "metadata": {
         "recordedExtra": {},
-        "sourceFile": "compute/model-specs/openai.json"
+        "sourceFile": "compute/model-specs/openai.json",
+        "recordedFacts": {
+          "presetWithdrawal": {
+            "date": "2026-12-26",
+            "serviceEnds": "2027-02-10",
+            "source": "https://developers.openai.com/api/docs/deprecations.md"
+          }
+        }
       }
     },
     {
@@ -5466,11 +5511,20 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "evidence": "https://developers.openai.com/api/docs/deprecations.md",
+        "checkedAt": "2026-12-26"
       },
       "metadata": {
         "recordedExtra": {},
-        "sourceFile": "compute/model-specs/openai.json"
+        "sourceFile": "compute/model-specs/openai.json",
+        "recordedFacts": {
+          "presetWithdrawal": {
+            "date": "2026-12-26",
+            "serviceEnds": "2027-04-01",
+            "source": "https://developers.openai.com/api/docs/deprecations.md"
+          }
+        }
       }
     },
     {
@@ -6192,14 +6246,20 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "deprecated",
-        "retiredAt": "2027-02-26",
-        "evidence": "https://developers.openai.com/api/docs/deprecations",
-        "checkedAt": "2026-11-01"
+        "status": "historical",
+        "evidence": "https://developers.openai.com/api/docs/deprecations.md",
+        "checkedAt": "2026-12-26"
       },
       "metadata": {
         "recordedExtra": {},
-        "sourceFile": "compute/model-specs/openai.json"
+        "sourceFile": "compute/model-specs/openai.json",
+        "recordedFacts": {
+          "presetWithdrawal": {
+            "date": "2026-12-26",
+            "serviceEnds": "2027-02-26",
+            "source": "https://developers.openai.com/api/docs/deprecations.md"
+          }
+        }
       }
     },
     {
@@ -6798,14 +6858,20 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "deprecated",
-        "retiredAt": "2027-04-01",
-        "evidence": "https://developers.openai.com/api/docs/deprecations",
-        "checkedAt": "2026-10-03"
+        "status": "historical",
+        "evidence": "https://developers.openai.com/api/docs/deprecations.md",
+        "checkedAt": "2026-12-26"
       },
       "metadata": {
         "recordedExtra": {},
-        "sourceFile": "compute/model-specs/openai.json"
+        "sourceFile": "compute/model-specs/openai.json",
+        "recordedFacts": {
+          "presetWithdrawal": {
+            "date": "2026-12-26",
+            "serviceEnds": "2027-04-01",
+            "source": "https://developers.openai.com/api/docs/deprecations.md"
+          }
+        }
       }
     },
     {
@@ -7682,11 +7748,20 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "evidence": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+        "checkedAt": "2026-12-26"
       },
       "metadata": {
         "recordedExtra": {},
-        "sourceFile": "compute/model-specs/qwen.json"
+        "sourceFile": "compute/model-specs/qwen.json",
+        "recordedFacts": {
+          "presetWithdrawal": {
+            "date": "2026-12-26",
+            "serviceEnds": "2027-03-01",
+            "source": "https://help.aliyun.com/zh/model-studio/model-depreciation"
+          }
+        }
       }
     },
     {
@@ -7713,11 +7788,20 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "evidence": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+        "checkedAt": "2026-12-26"
       },
       "metadata": {
         "recordedExtra": {},
-        "sourceFile": "compute/model-specs/qwen.json"
+        "sourceFile": "compute/model-specs/qwen.json",
+        "recordedFacts": {
+          "presetWithdrawal": {
+            "date": "2026-12-26",
+            "serviceEnds": "2027-03-01",
+            "source": "https://help.aliyun.com/zh/model-studio/model-depreciation"
+          }
+        }
       }
     },
     {
@@ -8033,11 +8117,20 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "evidence": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+        "checkedAt": "2026-12-26"
       },
       "metadata": {
         "recordedExtra": {},
-        "sourceFile": "compute/model-specs/qwen.json"
+        "sourceFile": "compute/model-specs/qwen.json",
+        "recordedFacts": {
+          "presetWithdrawal": {
+            "date": "2026-12-26",
+            "serviceEnds": "2027-03-01",
+            "source": "https://help.aliyun.com/zh/model-studio/model-depreciation"
+          }
+        }
       }
     },
     {
@@ -8058,11 +8151,20 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "evidence": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+        "checkedAt": "2026-12-26"
       },
       "metadata": {
         "recordedExtra": {},
-        "sourceFile": "compute/model-specs/qwen.json"
+        "sourceFile": "compute/model-specs/qwen.json",
+        "recordedFacts": {
+          "presetWithdrawal": {
+            "date": "2026-12-26",
+            "serviceEnds": "2027-03-01",
+            "source": "https://help.aliyun.com/zh/model-studio/model-depreciation"
+          }
+        }
       }
     },
     {
@@ -8109,11 +8211,20 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "evidence": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+        "checkedAt": "2026-12-26"
       },
       "metadata": {
         "recordedExtra": {},
-        "sourceFile": "compute/model-specs/qwen.json"
+        "sourceFile": "compute/model-specs/qwen.json",
+        "recordedFacts": {
+          "presetWithdrawal": {
+            "date": "2026-12-26",
+            "serviceEnds": "2027-03-01",
+            "source": "https://help.aliyun.com/zh/model-studio/model-depreciation"
+          }
+        }
       }
     },
     {
@@ -13619,7 +13730,7 @@
           "fast"
         ],
         "supportsReasoning": true,
-        "description": "Gemini 3.1 Flash-Lite 正式版，支持多模态输入、结构化输出和工具调用，默认 minimal 思考",
+        "description": "Gemini 3.1 Flash-Lite 正式版，支持多模态输入、结构化输出和工具调用，默认 minimal 思考。Google API 最早可能停服日期为 2027-05-07，确切日期以公告为准。",
         "constraints": {
           "thinkingOnly": true
         }
@@ -15569,7 +15680,15 @@
           "qwen-omni-turbo",
           "qwen-omni-turbo-2025-01-19",
           "qwen-omni-turbo-2025-03-26",
-          "qwen-omni-turbo-latest"
+          "qwen-omni-turbo-latest",
+          "qwen-long",
+          "qwen3-vl-plus",
+          "wan2.6-t2i",
+          "wan2.2-t2i-plus",
+          "wan2.6-t2v",
+          "happyhorse-1.0-t2v",
+          "happyhorse-1.0-i2v",
+          "happyhorse-1.0-r2v"
         ]
       },
       "models": [
@@ -16221,125 +16340,6 @@
           }
         },
         {
-          "apiModelId": "qwen-long",
-          "modelRef": "qwen:qwen-long",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.8,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/dashscope.json#qwen-long",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 0.5,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 2,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "阿里云 qwen-long",
-              "description": "通义千问 Long，支持 1000 万上下文，适合超长文档处理"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/dashscope.json#qwen-long",
-            "retirementNotice": {
-              "date": "2027-03-01",
-              "source": "https://help.aliyun.com/zh/model-studio/model-depreciation"
-            }
-          }
-        },
-        {
-          "apiModelId": "qwen3-vl-plus",
-          "modelRef": "qwen:qwen3-vl-plus",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 1,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 10,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.pricingTiers",
-              "amount": [
-                {
-                  "maxInputTokens": 32000,
-                  "inputPrice": 1,
-                  "outputPrice": 10,
-                  "thinkingOutputPrice": 10
-                },
-                {
-                  "maxInputTokens": 128000,
-                  "inputPrice": 1.5,
-                  "outputPrice": 15,
-                  "thinkingOutputPrice": 15
-                },
-                {
-                  "maxInputTokens": 256000,
-                  "inputPrice": 3,
-                  "outputPrice": 30,
-                  "thinkingOutputPrice": 30
-                }
-              ],
-              "currency": "CNY",
-              "unit": "tiered-source-unit",
-              "verification": "officially-verified-access-contract"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "阿里云 Qwen3-VL-Plus",
-              "description": "通义千问3代视觉模型Plus版，支持图像理解"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/dashscope.json#qwen3-vl-plus",
-            "retirementNotice": {
-              "date": "2027-03-01",
-              "source": "https://help.aliyun.com/zh/model-studio/model-depreciation"
-            }
-          }
-        },
-        {
           "apiModelId": "text-embedding-v3",
           "modelRef": "qwen:text-embedding-v3",
           "binding": {
@@ -16625,126 +16625,6 @@
                 }
               ],
               "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
-            }
-          },
-          "protocol": {
-            "state": "unsupported",
-            "reason": "no-registered-image_gen-provider-adapter",
-            "apiFormat": "openai-completions",
-            "adapterId": "required-adapter:image_gen:dashscope"
-          }
-        },
-        {
-          "apiModelId": "wan2.6-t2i",
-          "modelRef": "qwen:wan2.6-t2i",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "通义万相 2.6 文生图",
-              "description": "万相 2.6 文生图专用模型，稳定可靠，支持 prompt_extend 智能改写"
-            },
-            "recordedExtra": {
-              "endpoint": "/services/aigc/image-generation/generation",
-              "asyncHeader": "X-DashScope-Async",
-              "taskQueryEndpoint": "/tasks",
-              "supportedImageSizes": [
-                "1024*1024",
-                "1280*1280",
-                "720*1280",
-                "1280*720",
-                "768*1152",
-                "1152*768"
-              ],
-              "maxN": 4,
-              "supportsNegativePrompt": true,
-              "supportsPromptExtend": true
-            },
-            "sourceRecord": "compute/providers/dashscope.json#wan2.6-t2i",
-            "adapterReadiness": {
-              "checkedAt": "2026-10-03",
-              "evidence": [
-                {
-                  "path": "packages/agent-service/src/media/adapters/registry.ts",
-                  "sha256": "1140465675400f18de1eda59f12406c4c798db71da13c5db204a3f2970165829",
-                  "assertion": "getImageAdapter/getVideoAdapter仅返回对应provider slug的映射，无通用fallback；SUPPORTED列表由该映射的Object.keys生成。"
-                },
-                {
-                  "path": "packages/agent-service/src/builtin-tools/generate-image.ts",
-                  "assertion": "execute实际findProvider后以found.provider.provider取getAdapter；undefined立即return失败，不进入buildSubmit/proxy。"
-                }
-              ],
-              "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
-            },
-            "retirementNotice": {
-              "date": "2027-03-01",
-              "source": "https://help.aliyun.com/zh/model-studio/model-depreciation"
-            }
-          },
-          "protocol": {
-            "state": "unsupported",
-            "reason": "no-registered-image_gen-provider-adapter",
-            "apiFormat": "openai-completions",
-            "adapterId": "required-adapter:image_gen:dashscope"
-          }
-        },
-        {
-          "apiModelId": "wan2.2-t2i-plus",
-          "modelRef": "qwen:wan2.2-t2i-plus",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "通义万相 2.2 Plus",
-              "description": "万相 2.2 增强版，画质与速度平衡"
-            },
-            "recordedExtra": {
-              "endpoint": "/services/aigc/image-generation/generation",
-              "asyncHeader": "X-DashScope-Async",
-              "taskQueryEndpoint": "/tasks",
-              "supportedImageSizes": [
-                "1024*1024",
-                "720*1280",
-                "1280*720"
-              ],
-              "maxN": 4,
-              "supportsNegativePrompt": true
-            },
-            "sourceRecord": "compute/providers/dashscope.json#wan2.2-t2i-plus",
-            "adapterReadiness": {
-              "checkedAt": "2026-10-03",
-              "evidence": [
-                {
-                  "path": "packages/agent-service/src/media/adapters/registry.ts",
-                  "sha256": "1140465675400f18de1eda59f12406c4c798db71da13c5db204a3f2970165829",
-                  "assertion": "getImageAdapter/getVideoAdapter仅返回对应provider slug的映射，无通用fallback；SUPPORTED列表由该映射的Object.keys生成。"
-                },
-                {
-                  "path": "packages/agent-service/src/builtin-tools/generate-image.ts",
-                  "assertion": "execute实际findProvider后以found.provider.provider取getAdapter；undefined立即return失败，不进入buildSubmit/proxy。"
-                }
-              ],
-              "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
-            },
-            "retirementNotice": {
-              "date": "2027-03-01",
-              "source": "https://help.aliyun.com/zh/model-studio/model-depreciation"
             }
           },
           "protocol": {
@@ -17199,41 +17079,6 @@
           }
         },
         {
-          "apiModelId": "wan2.6-t2v",
-          "modelRef": "qwen:wan2.6-t2v",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "通义万相 2.6 文生视频",
-              "description": "万相 2.6 文生视频模型，支持文生视频和图生视频"
-            },
-            "recordedExtra": {
-              "maxVideoDuration": 10,
-              "supportedResolutions": [
-                "720p",
-                "1080p"
-              ],
-              "endpoint": "/services/aigc/video-generation/generation",
-              "asyncHeader": "X-DashScope-Async",
-              "taskQueryEndpoint": "/tasks"
-            },
-            "sourceRecord": "compute/providers/dashscope.json#wan2.6-t2v",
-            "retirementNotice": {
-              "date": "2027-03-01",
-              "source": "https://help.aliyun.com/zh/model-studio/model-depreciation"
-            }
-          }
-        },
-        {
           "apiModelId": "cosyvoice-clone",
           "modelRef": "qwen:cosyvoice-clone",
           "binding": {
@@ -17331,183 +17176,6 @@
             },
             "sourceRecord": "compute/providers/dashscope.json#qwen-mt-plus",
             "automaticRouting": false
-          }
-        },
-        {
-          "apiModelId": "happyhorse-1.0-t2v",
-          "modelRef": "happyhorse:happyhorse-1.0-t2v",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "capabilities": {
-              "value": [
-                "video_generation",
-                "text_to_video",
-                "chinese_optimized",
-                "high_quality"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/dashscope.json#happyhorse-1.0-t2v",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {
-            "constraints": {
-              "mediaGeneration": {
-                "kind": "video",
-                "protocol": "dashscope-happyhorse-video",
-                "protocolVersion": "1",
-                "modes": [
-                  "text-to-video"
-                ]
-              }
-            }
-          },
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "快乐马 1.0 文生视频",
-              "description": "阿里 HappyHorse 文生视频，原生音视频联合生成，最长 15s，支持多语种口型"
-            },
-            "recordedExtra": {
-              "endpoint": "/services/aigc/video-generation/video-synthesis",
-              "asyncHeader": "X-DashScope-Async",
-              "taskQueryEndpoint": "/tasks",
-              "maxVideoDuration": 15,
-              "supportedResolutions": [
-                "720P",
-                "1080P"
-              ]
-            },
-            "sourceRecord": "compute/providers/dashscope.json#happyhorse-1.0-t2v",
-            "retirementNotice": {
-              "date": "2027-03-01",
-              "source": "https://help.aliyun.com/zh/model-studio/model-depreciation"
-            }
-          }
-        },
-        {
-          "apiModelId": "happyhorse-1.0-i2v",
-          "modelRef": "happyhorse:happyhorse-1.0-i2v",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "capabilities": {
-              "value": [
-                "video_generation",
-                "image_to_video",
-                "chinese_optimized"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/dashscope.json#happyhorse-1.0-i2v",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {
-            "constraints": {
-              "mediaGeneration": {
-                "kind": "video",
-                "protocol": "dashscope-happyhorse-video",
-                "protocolVersion": "1",
-                "modes": [
-                  "image-to-video"
-                ]
-              }
-            }
-          },
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "快乐马 1.0 图生视频",
-              "description": "阿里 HappyHorse 图生视频（首帧），宽高比自动跟随输入首帧"
-            },
-            "recordedExtra": {
-              "endpoint": "/services/aigc/video-generation/video-synthesis",
-              "asyncHeader": "X-DashScope-Async",
-              "taskQueryEndpoint": "/tasks",
-              "maxVideoDuration": 15,
-              "supportedResolutions": [
-                "720P",
-                "1080P"
-              ]
-            },
-            "sourceRecord": "compute/providers/dashscope.json#happyhorse-1.0-i2v",
-            "retirementNotice": {
-              "date": "2027-03-01",
-              "source": "https://help.aliyun.com/zh/model-studio/model-depreciation"
-            }
-          }
-        },
-        {
-          "apiModelId": "happyhorse-1.0-r2v",
-          "modelRef": "happyhorse:happyhorse-1.0-r2v",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "capabilities": {
-              "value": [
-                "video_generation",
-                "reference_to_video",
-                "multi_image",
-                "chinese_optimized"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/dashscope.json#happyhorse-1.0-r2v",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {
-            "constraints": {
-              "mediaGeneration": {
-                "kind": "video",
-                "protocol": "dashscope-happyhorse-video",
-                "protocolVersion": "1",
-                "modes": [
-                  "reference-to-video"
-                ],
-                "capabilities": {
-                  "maxReferenceImages": 9
-                }
-              }
-            }
-          },
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "快乐马 1.0 参考生视频",
-              "description": "阿里 HappyHorse 参考生视频，支持最多 9 张参考图（多主体/元素一致性）"
-            },
-            "recordedExtra": {
-              "endpoint": "/services/aigc/video-generation/video-synthesis",
-              "asyncHeader": "X-DashScope-Async",
-              "taskQueryEndpoint": "/tasks",
-              "maxReferenceImages": 9,
-              "maxVideoDuration": 15,
-              "supportedResolutions": [
-                "720P",
-                "1080P"
-              ]
-            },
-            "sourceRecord": "compute/providers/dashscope.json#happyhorse-1.0-r2v",
-            "retirementNotice": {
-              "date": "2027-03-01",
-              "source": "https://help.aliyun.com/zh/model-studio/model-depreciation"
-            }
           }
         },
         {
@@ -18483,15 +18151,11 @@
           "metadata": {
             "attributes": {
               "displayName": "Gemini 3.1 Flash-Lite",
-              "description": "Google Gemini 3.1 Flash-Lite 稳定版，低成本高吞吐多模态模型，替代已关闭的 Preview 版本。Google API 将于 2027-05-07 停服，建议改用 Gemini 3.5 Flash-Lite"
+              "description": "Google Gemini 3.1 Flash-Lite 稳定版，低成本高吞吐多模态模型，替代已关闭的 Preview 版本。Google API 最早可能于 2027-05-07 停服，确切日期以公告为准"
             },
             "recordedExtra": {},
             "sourceRecord": "compute/providers/google.json#gemini-3.1-flash-lite",
-            "automaticRouting": false,
-            "retirementNotice": {
-              "date": "2027-05-07",
-              "source": "https://aistudio.google.com/docs/deprecations.md"
-            }
+            "automaticRouting": false
           }
         },
         {
@@ -20241,7 +19905,11 @@
         "tombstones": [
           "codestral-latest",
           "codestral-2508",
-          "codestral-25-08"
+          "codestral-25-08",
+          "mistral-medium-3-5",
+          "mistral-medium-3-5-26-04",
+          "mistral-medium-3.5",
+          "mistral-medium-latest"
         ]
       },
       "models": [
@@ -20308,107 +19976,6 @@
             },
             "recordedExtra": {},
             "sourceRecord": "compute/providers/mistral.json#mistral-large-4"
-          }
-        },
-        {
-          "apiModelId": "mistral-medium-3-5",
-          "modelRef": "mistral:mistral-medium-3.5",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 1.5,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 7.5,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Mistral Medium 3.5",
-              "description": "Mistral Medium 3.5，官方 API ID mistral-medium-3-5，256K 上下文。Mistral API 将于 2027-04-30 退役"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/mistral.json#mistral-medium-3-5",
-            "retirementNotice": {
-              "date": "2027-04-30",
-              "source": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04.md"
-            }
-          }
-        },
-        {
-          "apiModelId": "mistral-medium-latest",
-          "modelRef": "mistral:mistral-medium-3.5",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "code",
-                "vision",
-                "tool_use",
-                "agent",
-                "long_context"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/mistral.json#mistral-medium-latest",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 1.5,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 7.5,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Mistral Medium 3.5",
-              "description": "Mistral 前沿多模态模型，面向 Agentic 和 Coding 场景优化，256K 上下文。Mistral API 将于 2027-04-30 退役"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/mistral.json#mistral-medium-latest",
-            "retirementNotice": {
-              "date": "2027-04-30",
-              "source": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04.md"
-            }
           }
         },
         {
@@ -21568,7 +21135,14 @@
           "gpt-4o-2024-11-20",
           "gpt-4o-mini",
           "gpt-4o-mini-2024-07-18",
-          "gpt-4o-2024-05-13"
+          "gpt-4o-2024-05-13",
+          "gpt-5.4-nano",
+          "gpt-5.4-nano-2026-03-17",
+          "gpt-image-2",
+          "gpt-image-2-2026-04-21",
+          "gpt-5.1",
+          "gpt-5.1-2025-11-13",
+          "whisper-1"
         ]
       },
       "models": [
@@ -22691,208 +22265,6 @@
           }
         },
         {
-          "apiModelId": "gpt-5.4-nano",
-          "modelRef": "openai:gpt-5.4-nano",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "fast",
-                "responses"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openai.json#gpt-5.4-nano",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "code",
-                "fast",
-                "long_context",
-                "tool_use"
-              ],
-              "reason": "保留原接入标签；2026-10-05 按官网补 tool_use，其余标签未重新核验。",
-              "evidence": "https://developers.openai.com/api/docs/models/gpt-5.4-nano.md",
-              "verification": "tool-use-officially-verified-other-tags-inherited"
-            }
-          },
-          "request": {
-            "serverSideWebSearch": {
-              "enabled": true,
-              "dialect": "openai-responses",
-              "fallbackPriority": 6,
-              "toolType": "web_search"
-            },
-            "reasoning": {
-              "supportedEfforts": [
-                "none",
-                "low",
-                "medium",
-                "high",
-                "xhigh"
-              ]
-            }
-          },
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 0.2,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 1.25,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.cachedInputPrice",
-              "amount": 0.02,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.serverSideWebSearch.searchRequestPriceUsd",
-              "amount": 0.01,
-              "currency": "USD",
-              "unit": "search-request",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "GPT-5.4 Nano",
-              "description": "OpenAI GPT-5.4 Nano，最低成本极速模型，400K 上下文，128K 最大输出。OpenAI API 将于 2027-04-01 停服"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/openai.json#gpt-5.4-nano",
-            "retirementNotice": {
-              "date": "2027-04-01",
-              "source": "https://developers.openai.com/api/docs/deprecations.md"
-            }
-          }
-        },
-        {
-          "apiModelId": "gpt-image-2",
-          "modelRef": "openai:gpt-image-2",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "capabilities": {
-              "value": [
-                "image_generation",
-                "image_editing",
-                "text_rendering",
-                "vision"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openai.json#gpt-image-2",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 5,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 30,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.imageInputPrice",
-              "amount": 8,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.textCachedInputPrice",
-              "amount": 1.25,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.imageCachedInputPrice",
-              "amount": 2,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.pricingNotes",
-              "amount": "OpenAI Standard 每百万 token 文本输入 5、图像输入 8、图像输出 30 美元。文本和图像缓存价仅适用于通过 Responses API 生成的图像，Image API 不享受该折扣。",
-              "currency": "USD",
-              "unit": "annotation",
-              "verification": "officially-verified-access-contract"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "GPT Image 2",
-              "description": "OpenAI GPT Image 2 图像生成和编辑模型，支持文本输入、图像输入与图像输出。OpenAI API 将于 2027-02-10 停服"
-            },
-            "recordedExtra": {
-              "snapshot": "gpt-image-2-2026-04-21"
-            },
-            "sourceRecord": "compute/providers/openai.json#gpt-image-2",
-            "adapterReadiness": {
-              "checkedAt": "2026-10-03",
-              "evidence": [
-                {
-                  "path": "packages/agent-service/src/media/adapters/registry.ts",
-                  "sha256": "1140465675400f18de1eda59f12406c4c798db71da13c5db204a3f2970165829",
-                  "assertion": "getImageAdapter/getVideoAdapter仅返回对应provider slug的映射，无通用fallback；SUPPORTED列表由该映射的Object.keys生成。"
-                },
-                {
-                  "path": "packages/agent-service/src/builtin-tools/generate-image.ts",
-                  "assertion": "execute实际findProvider后以found.provider.provider取getAdapter；undefined立即return失败，不进入buildSubmit/proxy。"
-                }
-              ],
-              "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
-            },
-            "retirementNotice": {
-              "date": "2027-02-10",
-              "source": "https://developers.openai.com/api/docs/deprecations.md"
-            }
-          },
-          "protocol": {
-            "state": "unsupported",
-            "reason": "no-registered-image_gen-provider-adapter",
-            "apiFormat": "openai-completions",
-            "adapterId": "required-adapter:image_gen:openai"
-          }
-        },
-        {
           "apiModelId": "gpt-realtime-2.1",
           "modelRef": "openai:gpt-realtime-2.1",
           "binding": {
@@ -23341,65 +22713,6 @@
           }
         },
         {
-          "apiModelId": "gpt-5.1",
-          "modelRef": "openai:gpt-5.1",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {
-            "reasoning": {
-              "supportedEfforts": [
-                "none",
-                "low",
-                "medium",
-                "high"
-              ]
-            }
-          },
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 1.25,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 10,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.cachedInputPrice",
-              "amount": 0.125,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "verification": "officially-verified-access-contract"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "GPT-5.1",
-              "description": "OpenAI GPT-5.1，400K 上下文，高性能旗舰。OpenAI API 将于 2027-04-01 停服"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/openai.json#gpt-5.1",
-            "retirementNotice": {
-              "date": "2027-04-01",
-              "source": "https://developers.openai.com/api/docs/deprecations.md"
-            }
-          }
-        },
-        {
           "apiModelId": "text-embedding-3-small",
           "modelRef": "openai:text-embedding-3-small",
           "binding": {
@@ -23500,60 +22813,6 @@
               "streamingSupported": true
             },
             "sourceRecord": "compute/providers/openai.json#gpt-transcribe"
-          }
-        },
-        {
-          "apiModelId": "whisper-1",
-          "modelRef": "openai:whisper-1",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 0.006,
-              "currency": "USD",
-              "unit": "minute",
-              "verification": "officially-verified-access-contract",
-              "direction": "input"
-            },
-            {
-              "sourceKey": "extra.pricingNotes",
-              "amount": "OpenAI Whisper 按音频时长计费，每分钟 0.006 美元。",
-              "currency": "USD",
-              "unit": "annotation",
-              "verification": "officially-verified-access-contract"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Whisper",
-              "description": "通用语音识别。OpenAI 已标记弃用，将于 2027-02-26 停服，新配置请选 GPT Transcribe"
-            },
-            "recordedExtra": {
-              "maxAudioLength": 600,
-              "supportedInputFormats": [
-                "mp3",
-                "mp4",
-                "mpeg",
-                "mpga",
-                "m4a",
-                "wav",
-                "webm"
-              ],
-              "streamingSupported": false
-            },
-            "sourceRecord": "compute/providers/openai.json#whisper-1",
-            "retirementNotice": {
-              "date": "2027-02-26",
-              "source": "https://developers.openai.com/api/docs/deprecations.md"
-            }
           }
         },
         {
@@ -23792,7 +23051,8 @@
           "openai/gpt-oss-120b:free",
           "qwen/qwen3-coder:free",
           "baidu/ernie-5.5-flash-preview:free",
-          "tencent/hy4-preview"
+          "tencent/hy4-preview",
+          "mistralai/mistral-medium-3-5"
         ]
       },
       "models": [
@@ -24253,78 +23513,6 @@
             },
             "recordedExtra": {},
             "sourceRecord": "compute/providers/openrouter.json#cohere/command-a-plus",
-            "automaticRouting": false
-          }
-        },
-        {
-          "apiModelId": "mistralai/mistral-medium-3-5",
-          "modelRef": null,
-          "binding": {
-            "kind": "access-local",
-            "reason": "聚合平台请求ID有独立托管合同；没有该精确ID已证alias时保留接入本地数值/能力，不通过剥前缀绑定原厂。"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openrouter.json#mistralai/mistral-medium-3-5",
-              "verification": "inherited-not-reverified"
-            },
-            "contextWindow": {
-              "value": 262144,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openrouter.json#mistralai/mistral-medium-3-5",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "vision",
-                "tool_use",
-                "reasoning"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openrouter.json#mistralai/mistral-medium-3-5",
-              "verification": "inherited-not-reverified"
-            },
-            "maxOutputTokens": {
-              "value": 209715,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openrouter.json#mistralai/mistral-medium-3-5",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 1.5,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 7.5,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Mistral: Mistral Medium 3.5",
-              "description": "OpenRouter 官方公共目录模型，接入参数与计价以该平台为准"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/openrouter.json#mistralai/mistral-medium-3-5",
             "automaticRouting": false
           }
         },
@@ -34262,5 +33450,5 @@
     "authority": "catalog/v2/catalog.json",
     "verification": "migration-preserves-existing-evidence"
   },
-  "digest": "82171737666fef11f1ad169349ede89d309f7480d790dc3da18038945f602773"
+  "digest": "e7d2eca6fe405ae64ec554696d8ece1262b25293c48f4cf9528eae1f69bc8161"
 }
