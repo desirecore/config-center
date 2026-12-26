@@ -1058,6 +1058,55 @@
         "description": "Lyria 4，根据文本和纯器乐参考音频生成或编辑 48 kHz 立体声音乐",
         "supportsReasoning": false
       }
+    },
+    {
+      "displayName": "Gemini 3.6 Flash",
+      "family": "gemini-3.6-flash",
+      "match": {
+        "exact": [
+          "gemini-3.6-flash"
+        ]
+      },
+      "id": "gemini-3.6-flash",
+      "spec": {
+        "contextWindow": 1048576,
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "vision",
+          "audio_understanding",
+          "video_understanding",
+          "tool_use",
+          "long_context",
+          "code"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "Gemini 3.6 Flash，支持图像、音频、视频输入和函数调用，默认 medium 推理",
+        "extra": {
+          "thinkingOnly": true,
+          "samplingParametersDeprecated": true
+        }
+      },
+      "routing": {
+        "tier": "balanced",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "defaultMode": "medium"
+        }
+      }
     }
   ]
 }

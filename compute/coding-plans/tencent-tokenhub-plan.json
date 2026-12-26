@@ -1,0 +1,97 @@
+{
+  "id": "provider-tencent-tokenhub-plan-001",
+  "provider": "tencent-tokenhub-plan",
+  "brandGroup": "tencent-tokenhub",
+  "label": "腾讯云 TokenHub 通用 Token Plan（个人版）",
+  "baseUrl": "https://tokenhub.tencentmaas.com/plan/v3",
+  "apiFormat": "openai-completions",
+  "apiKeyRef": "tencent-tokenhub-plan",
+  "apiKeyVerified": false,
+  "enabled": false,
+  "status": "unconfigured",
+  "accessMode": "token-plan",
+  "services": [
+    "chat",
+    "reasoning",
+    "vision"
+  ],
+  "codingPlan": {
+    "quotas": {},
+    "usageTracking": {
+      "method": "none"
+    }
+  },
+  "models": [
+    {
+      "modelName": "tc-code-latest",
+      "displayName": "Auto (自动路由)",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "腾讯云通用 Token Plan 个人版 Auto，由平台选择模型，实际额度抵扣取决于路由。",
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "code",
+        "tool_use"
+      ],
+      "source": "preset"
+    },
+    {
+      "modelName": "hy4",
+      "displayName": "Tencent Hy4 (Token Plan)",
+      "serviceType": [
+        "chat",
+        "reasoning",
+        "vision"
+      ],
+      "description": "Hy4，腾讯云通用 Token Plan 个人版，按套餐额度抵扣。",
+      "contextWindow": 1000000,
+      "maxOutputTokens": 64000,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context"
+      ],
+      "source": "preset",
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "high"
+          ],
+          "defaultEffort": "high"
+        }
+      }
+    },
+    {
+      "modelName": "hy4-flash",
+      "displayName": "Tencent Hy4.1 Flash (Token Plan)",
+      "serviceType": [
+        "chat",
+        "reasoning",
+        "vision"
+      ],
+      "description": "Hy4.1 Flash，腾讯云通用 Token Plan 个人版，按套餐额度抵扣。",
+      "contextWindow": 1000000,
+      "maxOutputTokens": 64000,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision",
+        "tool_use",
+        "long_context"
+      ],
+      "source": "preset",
+      "extra": {
+        "reasoning": {
+          "supportedEfforts": [
+            "high"
+          ],
+          "defaultEffort": "high"
+        }
+      }
+    }
+  ]
+}

@@ -60,7 +60,7 @@
         "chat"
       ],
       "defaultTemperature": 1,
-      "description": "Mistral Medium 3.5，官方 API ID mistral-medium-3-5，256K 上下文",
+      "description": "Mistral Medium 3.5，官方 API ID mistral-medium-3-5，256K 上下文。Mistral API 将于 2027-04-30 退役",
       "inputPrice": 1.5,
       "outputPrice": 7.5
     },
@@ -70,7 +70,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "Mistral 前沿多模态模型，面向 Agentic 和 Coding 场景优化，256K 上下文",
+      "description": "Mistral 前沿多模态模型，面向 Agentic 和 Coding 场景优化，256K 上下文。Mistral API 将于 2027-04-30 退役",
       "contextWindow": 262144,
       "capabilities": [
         "chat",
@@ -139,7 +139,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "Mistral 专业代码模型，支持 Fill-in-the-Middle 补全",
+      "description": "Mistral 专业代码模型，支持 Fill-in-the-Middle 补全。Mistral API 将于 2026-12-31 退役",
       "contextWindow": 128000,
       "maxOutputTokens": 32768,
       "capabilities": [
