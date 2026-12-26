@@ -57,6 +57,25 @@
       },
       "preserveCredentials": true,
       "vendorDomainShutdownConfirmed": false
+    },
+    {
+      "id": "config-center-infini-personal-coding-retirement",
+      "kind": "product-access-retired",
+      "scope": "managed-provider",
+      "providerId": "provider-infini-coding-001",
+      "origin": {
+        "exactHost": "cloud.infini-ai.com",
+        "pathPrefix": "/maas/coding/v1"
+      },
+      "effectiveAt": "2026-06-26T15:59:59Z",
+      "reason": "无问芯穹已停止个人用户的 Infini 编码套餐服务。仅移除此受管入口，保留原凭据。",
+      "evidence": {
+        "kind": "official-announcement",
+        "url": "https://content.cloud.infini-ai.com/platform-web-prod/assets/js/main.ebcab7ee.js",
+        "checkedAt": "2026-12-26"
+      },
+      "preserveCredentials": true,
+      "vendorDomainShutdownConfirmed": false
     }
   ]
 }

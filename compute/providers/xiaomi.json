@@ -24,7 +24,9 @@
     "mimo-v2-pro",
     "mimo-v2-flash",
     "mimo-v2-omni",
-    "mimo-v2-tts"
+    "mimo-v2-tts",
+    "mimo-x-flash-preview",
+    "mimo-x-pro-preview"
   ],
   "models": [
     {
@@ -117,42 +119,6 @@
         "cachedInputPrice": 0.25,
         "thinkingDefault": true,
         "pricingNotes": "CNY per 1M tokens on the Xiaomi MiMo API; UltraSpeed requires custom rate limits."
-      }
-    },
-    {
-      "modelName": "mimo-x-flash-preview",
-      "displayName": "MiMo-X-Flash Preview",
-      "serviceType": [
-        "chat",
-        "vision"
-      ],
-      "description": "MiMo-X-Flash Preview，桌面邀测型号，开放平台调用权限、窗口与图像支持待核",
-      "contextWindow": 1000000,
-      "capabilities": [
-        "chat",
-        "vision"
-      ],
-      "extra": {
-        "deprecated": true,
-        "deprecationNotice": "MiMo-X 预览型号仅限获邀内测。请确认账号具有相应接口权限，桌面邀测资格不保证开放平台可用。"
-      }
-    },
-    {
-      "modelName": "mimo-x-pro-preview",
-      "displayName": "MiMo-X-Pro Preview",
-      "serviceType": [
-        "chat",
-        "vision"
-      ],
-      "description": "MiMo-X-Pro Preview，桌面邀测型号，开放平台调用权限、窗口与图像支持待核",
-      "contextWindow": 1000000,
-      "capabilities": [
-        "chat",
-        "vision"
-      ],
-      "extra": {
-        "deprecated": true,
-        "deprecationNotice": "MiMo-X 预览型号仅限获邀内测。请确认账号具有相应接口权限，桌面邀测资格不保证开放平台可用。"
       }
     },
     {

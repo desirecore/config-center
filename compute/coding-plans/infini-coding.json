@@ -2,7 +2,7 @@
   "id": "provider-infini-coding-001",
   "provider": "infini",
   "brandGroup": "infini",
-  "label": "无问芯穹 Token (Coding) Plan",
+  "label": "无问芯穹个人 Coding Plan（已停服）",
   "baseUrl": "https://cloud.infini-ai.com/maas/coding/v1",
   "apiFormat": "openai-completions",
   "apiKeyRef": "",
@@ -10,10 +10,7 @@
   "enabled": false,
   "status": "unconfigured",
   "accessMode": "coding-plan",
-  "services": [
-    "chat",
-    "reasoning"
-  ],
+  "services": [],
   "codingPlan": {
     "quotas": {},
     "usageTracking": {
@@ -21,21 +18,8 @@
       "consoleUrl": "https://cloud.infini-ai.com/console"
     }
   },
-  "models": [
-    {
-      "modelName": "deepseek-v3",
-      "displayName": "DeepSeek V3 (芯穹 Coding)",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "无问芯穹旧套餐兼容标识，调用前请在服务列表核对实际模型 ID 与限额。",
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "multilingual"
-      ],
-      "source": "preset"
-    }
-  ]
+  "tombstones": [
+    "deepseek-v3"
+  ],
+  "models": []
 }
