@@ -16,7 +16,7 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/openai.json -->
-<!-- source-config-fingerprint: 0cb44b3927feafa86717502250e49be6c68746b2155a3eb2a633eb616ea62df6 -->
+<!-- source-config-fingerprint: bc2e4a6b40028d9e0fed55950b335485bf35f5b6053b6f34080f8d4f2d0c983e -->
 
 ## 2026-12-26 批次 155
 
@@ -37,6 +37,10 @@
 - [`gpt-image-2`](../models/gpt-image-2.md) · 2027-02-10 · [官方依据](../SOURCES.md#openai-eos-v160)
 - [`gpt-5.1`](../models/gpt-5.1.md) · 2027-04-01 · [官方依据](../SOURCES.md#openai-eos-v160)
 - [`whisper-1`](../models/whisper-1.md) · 2027-02-26 · [官方依据](../SOURCES.md#openai-eos-v160)
+
+## 批次 161 图像接入兼容
+
+旧客户端的图像适配器未注册这个接入的直连协议。根预设移除 image_gen 服务声明，图像型号保留官方字段并退出旧版用途选择。见[图像回退核查](../../../../source-rechecks/2026-12-26/v161.md)。
 
 ## 关联模型
 

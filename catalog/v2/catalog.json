@@ -23085,7 +23085,6 @@
           "tts",
           "asr",
           "vision",
-          "image_gen",
           "video_gen",
           "voice_clone",
           "translation"
@@ -23144,7 +23143,9 @@
               "displayName": "qwen-image-3.0",
               "description": "qwen-image-3.0"
             },
-            "recordedExtra": {},
+            "recordedExtra": {
+              "verified": false
+            },
             "projection": {
               "modelKeys": [
                 "modelName",
@@ -23155,7 +23156,8 @@
                 "extra"
               ],
               "extraKeys": [
-                "pricingNotes"
+                "pricingNotes",
+                "verified"
               ]
             },
             "sourceRecord": "compute/providers/dashscope.json#qwen-image-3.0",
@@ -23173,6 +23175,9 @@
                 }
               ],
               "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
+            },
+            "compatibilityValues": {
+              "serviceType": []
             }
           },
           "protocol": {
@@ -23208,7 +23213,9 @@
               "displayName": "qwen-image-3.0-pro",
               "description": "qwen-image-3.0-pro"
             },
-            "recordedExtra": {},
+            "recordedExtra": {
+              "verified": false
+            },
             "projection": {
               "modelKeys": [
                 "modelName",
@@ -23219,7 +23226,8 @@
                 "extra"
               ],
               "extraKeys": [
-                "pricingNotes"
+                "pricingNotes",
+                "verified"
               ]
             },
             "sourceRecord": "compute/providers/dashscope.json#qwen-image-3.0-pro",
@@ -23237,6 +23245,9 @@
                 }
               ],
               "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
+            },
+            "compatibilityValues": {
+              "serviceType": []
             }
           },
           "protocol": {
@@ -24220,7 +24231,8 @@
               },
               "maxN": 4,
               "supportsThinkingMode": true,
-              "supportsColorPalette": true
+              "supportsColorPalette": true,
+              "verified": false
             },
             "projection": {
               "modelKeys": [
@@ -24239,7 +24251,8 @@
                 "sizeShortcuts",
                 "maxN",
                 "supportsThinkingMode",
-                "supportsColorPalette"
+                "supportsColorPalette",
+                "verified"
               ]
             },
             "sourceRecord": "compute/providers/dashscope.json#wan2.7-image-pro",
@@ -24257,6 +24270,9 @@
                 }
               ],
               "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
+            },
+            "compatibilityValues": {
+              "serviceType": []
             }
           },
           "protocol": {
@@ -24296,7 +24312,8 @@
                 "1792*1024"
               ],
               "maxN": 4,
-              "supportsThinkingMode": true
+              "supportsThinkingMode": true,
+              "verified": false
             },
             "projection": {
               "modelKeys": [
@@ -24313,7 +24330,8 @@
                 "taskQueryEndpoint",
                 "supportedImageSizes",
                 "maxN",
-                "supportsThinkingMode"
+                "supportsThinkingMode",
+                "verified"
               ]
             },
             "sourceRecord": "compute/providers/dashscope.json#wan2.7-image",
@@ -24331,6 +24349,9 @@
                 }
               ],
               "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
+            },
+            "compatibilityValues": {
+              "serviceType": []
             }
           },
           "protocol": {
@@ -24368,7 +24389,8 @@
                 "1280*720"
               ],
               "maxN": 4,
-              "supportsNegativePrompt": true
+              "supportsNegativePrompt": true,
+              "verified": false
             },
             "projection": {
               "modelKeys": [
@@ -24385,7 +24407,8 @@
                 "taskQueryEndpoint",
                 "supportedImageSizes",
                 "maxN",
-                "supportsNegativePrompt"
+                "supportsNegativePrompt",
+                "verified"
               ]
             },
             "sourceRecord": "compute/providers/dashscope.json#wan2.2-t2i-flash",
@@ -24403,6 +24426,9 @@
                 }
               ],
               "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
+            },
+            "compatibilityValues": {
+              "serviceType": []
             }
           },
           "protocol": {
@@ -24441,7 +24467,8 @@
                 "1664*928",
                 "928*1664"
               ],
-              "maxN": 4
+              "maxN": 4,
+              "verified": false
             },
             "projection": {
               "modelKeys": [
@@ -24457,7 +24484,8 @@
                 "asyncHeader",
                 "taskQueryEndpoint",
                 "supportedImageSizes",
-                "maxN"
+                "maxN",
+                "verified"
               ]
             },
             "sourceRecord": "compute/providers/dashscope.json#qwen-image-2.0-pro",
@@ -24475,6 +24503,9 @@
                 }
               ],
               "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
+            },
+            "compatibilityValues": {
+              "serviceType": []
             }
           },
           "protocol": {
@@ -24512,7 +24543,8 @@
                 "1280*1280",
                 "2048*2048"
               ],
-              "maxN": 4
+              "maxN": 4,
+              "verified": false
             },
             "projection": {
               "modelKeys": [
@@ -24528,7 +24560,8 @@
                 "asyncHeader",
                 "taskQueryEndpoint",
                 "supportedImageSizes",
-                "maxN"
+                "maxN",
+                "verified"
               ]
             },
             "sourceRecord": "compute/providers/dashscope.json#qwen-image-2.0",
@@ -24546,6 +24579,9 @@
                 }
               ],
               "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
+            },
+            "compatibilityValues": {
+              "serviceType": []
             }
           },
           "protocol": {
@@ -29763,7 +29799,6 @@
           "asr",
           "vision",
           "responses",
-          "image_gen",
           "omni",
           "realtime_voice",
           "simultaneous_interpret",
@@ -30085,7 +30120,9 @@
               "displayName": "GPT Image 2.5 Sunburst",
               "description": "图像生成与编辑模型，适合对编辑精度要求高的任务"
             },
-            "recordedExtra": {},
+            "recordedExtra": {
+              "verified": false
+            },
             "projection": {
               "modelKeys": [
                 "modelName",
@@ -30101,7 +30138,8 @@
                 "imageInputPrice",
                 "textCachedInputPrice",
                 "imageCachedInputPrice",
-                "pricingNotes"
+                "pricingNotes",
+                "verified"
               ]
             },
             "sourceRecord": "compute/providers/openai.json#gpt-image-2.5-sunburst",
@@ -30119,6 +30157,9 @@
                 }
               ],
               "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
+            },
+            "compatibilityValues": {
+              "serviceType": []
             }
           },
           "protocol": {
@@ -30191,7 +30232,9 @@
               "displayName": "GPT Image 2.5 Flare",
               "description": "快速图像生成与编辑模型，适合日常高质量出图"
             },
-            "recordedExtra": {},
+            "recordedExtra": {
+              "verified": false
+            },
             "projection": {
               "modelKeys": [
                 "modelName",
@@ -30207,7 +30250,8 @@
                 "imageInputPrice",
                 "textCachedInputPrice",
                 "imageCachedInputPrice",
-                "pricingNotes"
+                "pricingNotes",
+                "verified"
               ]
             },
             "sourceRecord": "compute/providers/openai.json#gpt-image-2.5-flare",
@@ -30225,6 +30269,9 @@
                 }
               ],
               "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
+            },
+            "compatibilityValues": {
+              "serviceType": []
             }
           },
           "protocol": {

@@ -14,6 +14,10 @@
 - [compute/providers/dashscope.json](../access/providers--dashscope.md)
 - [compute/model-specs/qwen.json](../access/model-specs--qwen.md)
 
+## 批次 161 客户端接入
+
+原厂的图像能力与计价已分别记录。当前旧版客户端缺少此直连接入的图像适配器，因此从默认用途候选及同入口的旧图像回退中排除。
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -27,13 +31,12 @@
 <!-- source-details: {"config":"compute/providers/dashscope.json","id":"qwen-image-2.0"} -->
 ```json
 {
-  "serviceType": [
-    "image_gen"
-  ],
+  "serviceType": [],
   "capabilities": [
     "image_generation",
     "chinese_optimized"
-  ]
+  ],
+  "extra.verified": false
 }
 ```
 <!-- source-details:end -->
@@ -42,7 +45,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen-image-2.0` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[ali-qwen-image-2-0-20261226](../SOURCES.md#ali-qwen-image-2-0-20261226)、`serviceType`→[ali-qwen-image-2-0-20261226](../SOURCES.md#ali-qwen-image-2-0-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen-image-2-0-20261226](../SOURCES.md#ali-qwen-image-2-0-20261226) | partial | `8a7e0b00931998d0e8bb4fdd5508074ed03e3e2d5c5747cd5b87c49b1519b973` |
+| `qwen-image-2.0` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[ali-qwen-image-2-0-20261226](../SOURCES.md#ali-qwen-image-2-0-20261226)、`capabilities.0`→[ali-qwen-image-2-0-20261226](../SOURCES.md#ali-qwen-image-2-0-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen-image-2-0-20261226](../SOURCES.md#ali-qwen-image-2-0-20261226) | partial | `50b801606ea3864fbe9d620b0eb70dcd5024f3f557dc102700f0d36f79c5da20` |
 
 ### compute/model-specs/qwen.json
 

@@ -678,7 +678,7 @@ describe('真实数据全量校验', () => {
     assert.ok(spec.spec.capabilities.includes('vision'))
   })
 
-  it('GPT Image 2.5 双型号应使用图像生成接入，并与 GPT Image 2 精确区分', () => {
+  it('GPT Image 2.5 规格保留图像能力和费率，旧版直连不提供图像用途', () => {
     const provider = JSON.parse(readFileSync(join(ROOT, 'compute', 'providers', 'openai.json'), 'utf8'))
     const specs = JSON.parse(readFileSync(join(ROOT, 'compute', 'model-specs', 'openai.json'), 'utf8')).specs
     for (const id of ['gpt-image-2.5-sunburst', 'gpt-image-2.5-flare']) {
@@ -686,7 +686,9 @@ describe('真实数据全量校验', () => {
       const spec = specs.find((item) => item.id === id)
       assert.ok(model, `OpenAI Provider 缺少 ${id}`)
       assert.ok(spec, `model-specs 缺少 ${id}`)
-      assert.deepEqual(model.serviceType, ['image_gen'])
+      assert.deepEqual(model.serviceType, [])
+      assert.equal(model.extra.verified, false)
+      assert.deepEqual(spec.spec.serviceType, ['image_gen'])
       assert.deepEqual(spec.match.exact, [id])
       assert.equal(model.inputPrice, 5)
       assert.equal(model.extra.imageInputPrice, 8)

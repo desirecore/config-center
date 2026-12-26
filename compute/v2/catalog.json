@@ -15659,7 +15659,6 @@
           "tts",
           "asr",
           "vision",
-          "image_gen",
           "video_gen",
           "voice_clone",
           "translation"
@@ -15718,7 +15717,9 @@
               "displayName": "qwen-image-3.0",
               "description": "qwen-image-3.0"
             },
-            "recordedExtra": {},
+            "recordedExtra": {
+              "verified": false
+            },
             "sourceRecord": "compute/providers/dashscope.json#qwen-image-3.0",
             "adapterReadiness": {
               "checkedAt": "2026-10-03",
@@ -15734,6 +15735,9 @@
                 }
               ],
               "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
+            },
+            "compatibilityValues": {
+              "serviceType": []
             }
           },
           "protocol": {
@@ -15769,7 +15773,9 @@
               "displayName": "qwen-image-3.0-pro",
               "description": "qwen-image-3.0-pro"
             },
-            "recordedExtra": {},
+            "recordedExtra": {
+              "verified": false
+            },
             "sourceRecord": "compute/providers/dashscope.json#qwen-image-3.0-pro",
             "adapterReadiness": {
               "checkedAt": "2026-10-03",
@@ -15785,6 +15791,9 @@
                 }
               ],
               "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
+            },
+            "compatibilityValues": {
+              "serviceType": []
             }
           },
           "protocol": {
@@ -16552,7 +16561,8 @@
               },
               "maxN": 4,
               "supportsThinkingMode": true,
-              "supportsColorPalette": true
+              "supportsColorPalette": true,
+              "verified": false
             },
             "sourceRecord": "compute/providers/dashscope.json#wan2.7-image-pro",
             "adapterReadiness": {
@@ -16569,6 +16579,9 @@
                 }
               ],
               "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
+            },
+            "compatibilityValues": {
+              "serviceType": []
             }
           },
           "protocol": {
@@ -16608,7 +16621,8 @@
                 "1792*1024"
               ],
               "maxN": 4,
-              "supportsThinkingMode": true
+              "supportsThinkingMode": true,
+              "verified": false
             },
             "sourceRecord": "compute/providers/dashscope.json#wan2.7-image",
             "adapterReadiness": {
@@ -16625,6 +16639,9 @@
                 }
               ],
               "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
+            },
+            "compatibilityValues": {
+              "serviceType": []
             }
           },
           "protocol": {
@@ -16662,7 +16679,8 @@
                 "1280*720"
               ],
               "maxN": 4,
-              "supportsNegativePrompt": true
+              "supportsNegativePrompt": true,
+              "verified": false
             },
             "sourceRecord": "compute/providers/dashscope.json#wan2.2-t2i-flash",
             "adapterReadiness": {
@@ -16679,6 +16697,9 @@
                 }
               ],
               "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
+            },
+            "compatibilityValues": {
+              "serviceType": []
             }
           },
           "protocol": {
@@ -16717,7 +16738,8 @@
                 "1664*928",
                 "928*1664"
               ],
-              "maxN": 4
+              "maxN": 4,
+              "verified": false
             },
             "sourceRecord": "compute/providers/dashscope.json#qwen-image-2.0-pro",
             "adapterReadiness": {
@@ -16734,6 +16756,9 @@
                 }
               ],
               "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
+            },
+            "compatibilityValues": {
+              "serviceType": []
             }
           },
           "protocol": {
@@ -16771,7 +16796,8 @@
                 "1280*1280",
                 "2048*2048"
               ],
-              "maxN": 4
+              "maxN": 4,
+              "verified": false
             },
             "sourceRecord": "compute/providers/dashscope.json#qwen-image-2.0",
             "adapterReadiness": {
@@ -16788,6 +16814,9 @@
                 }
               ],
               "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
+            },
+            "compatibilityValues": {
+              "serviceType": []
             }
           },
           "protocol": {
@@ -20877,7 +20906,6 @@
           "asr",
           "vision",
           "responses",
-          "image_gen",
           "omni",
           "realtime_voice",
           "simultaneous_interpret",
@@ -21158,7 +21186,9 @@
               "displayName": "GPT Image 2.5 Sunburst",
               "description": "图像生成与编辑模型，适合对编辑精度要求高的任务"
             },
-            "recordedExtra": {},
+            "recordedExtra": {
+              "verified": false
+            },
             "sourceRecord": "compute/providers/openai.json#gpt-image-2.5-sunburst",
             "adapterReadiness": {
               "checkedAt": "2026-10-03",
@@ -21174,6 +21204,9 @@
                 }
               ],
               "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
+            },
+            "compatibilityValues": {
+              "serviceType": []
             }
           },
           "protocol": {
@@ -21246,7 +21279,9 @@
               "displayName": "GPT Image 2.5 Flare",
               "description": "快速图像生成与编辑模型，适合日常高质量出图"
             },
-            "recordedExtra": {},
+            "recordedExtra": {
+              "verified": false
+            },
             "sourceRecord": "compute/providers/openai.json#gpt-image-2.5-flare",
             "adapterReadiness": {
               "checkedAt": "2026-10-03",
@@ -21262,6 +21297,9 @@
                 }
               ],
               "floorDecision": "没有实现/正式发布证据，不填猜测版本。候选展示保留，出站及自动路由禁止，适配验收后再解除。"
+            },
+            "compatibilityValues": {
+              "serviceType": []
             }
           },
           "protocol": {
@@ -33131,5 +33169,5 @@
     "authority": "catalog/v2/catalog.json",
     "verification": "migration-preserves-existing-evidence"
   },
-  "digest": "64a919c955dc4a71467d962af32b1454faa26c061cdcdd1228459c3a96024e02"
+  "digest": "78399a9787055d36c0579c147c295cb3ed2fefa2036b9e9a8395851053204156"
 }

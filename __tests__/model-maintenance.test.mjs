@@ -50,6 +50,41 @@ test('Seedream 4.0 按新 ID 发布，长日期兼容名不与停服型号共用
   assert.equal(profile.capabilities.maxForwardedReferenceImages, row.extra.maxFusionImages)
 })
 
+test('旧图像入口只推荐已支持的按量端点，清退型号仍保留精确墓碑', () => {
+  for (const [slug, retired, disabled] of [
+    ['openai', ['gpt-image-2', 'gpt-image-2-2026-04-21'], 2],
+    ['dashscope', ['wan2.6-t2i', 'wan2.2-t2i-plus'], 7],
+  ]) {
+    const legacy = provider(slug)
+    const access = catalog.accesses.find(a => a.id === legacy.id)
+    assert.ok(!legacy.services.includes('image_gen'))
+    assert.ok(!legacy.models.some(m => [m.serviceType].flat().includes('image_gen')))
+    for (const id of retired) {
+      assert.ok(legacy.tombstones.includes(id))
+      assert.ok(!legacy.models.some(m => m.modelName === id))
+    }
+    const unavailable = access.models.filter(m => m.protocol?.adapterId === `required-adapter:image_gen:${slug}`)
+    assert.equal(unavailable.length, disabled)
+    for (const model of unavailable) {
+      const record = legacy.models.find(m => m.modelName === model.apiModelId)
+      assert.deepEqual(record.serviceType, [])
+      assert.equal(record.extra.verified, false)
+      assert.equal(model.protocol.state, 'unsupported')
+      assert.ok(catalog.specs.find(s => s.modelRef === model.modelRef).facts.serviceType.includes('image_gen'))
+    }
+  }
+  const minimax = provider('minimax')
+  assert.deepEqual(routes.image_gen, { modelName: 'image-01', providerId: minimax.id })
+  assert.equal(minimax.mediaBaseUrl, 'https://api.minimaxi.com/v1')
+  for (const [slug, modelId] of [['minimax', 'image-01'], ['volcengine', 'doubao-seedream-4-0-260415']]) {
+    const available = provider(slug)
+    const row = available.models.find(m => m.modelName === modelId)
+    assert.ok(available.services.includes('image_gen'))
+    assert.ok([row.serviceType].flat().includes('image_gen'))
+    assert.notEqual(row.extra?.verified, false)
+  }
+})
+
 test('停服与调价提示按精确接入和 UTC 日期检查，不修改价格或默认值', () => {
   const original = JSON.stringify([catalog, reviews, routes])
   const events = reviewDeadlines(catalog, reviews, routes, '2026-12-26')

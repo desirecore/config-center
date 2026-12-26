@@ -17,6 +17,10 @@ Token Plan 个人版表列出该 ID 和图片生成。套餐独立限额未从�
 - [compute/coding-plans/dashscope-token-plan.json](../access/coding-plans--dashscope-token-plan.md)
 - [compute/model-specs/qwen.json](../access/model-specs--qwen.md)
 
+## 批次 161 客户端接入
+
+原厂的图像能力与计价已分别记录。当前旧版客户端缺少此直连接入的图像适配器，因此从默认用途候选及同入口的旧图像回退中排除。
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -30,15 +34,14 @@ Token Plan 个人版表列出该 ID 和图片生成。套餐独立限额未从�
 <!-- source-details: {"config":"compute/providers/dashscope.json","id":"qwen-image-3.0-pro"} -->
 ```json
 {
-  "serviceType": [
-    "image_gen"
-  ],
+  "serviceType": [],
   "capabilities": [
     "image_generation",
     "image_editing",
     "text_rendering"
   ],
-  "extra.pricingNotes": "按图片计费，北京：输入 0.02 元/张；Pro 输出 1K 0.25 元、2K 0.5 元；普通版输出 0.18 元/张。"
+  "extra.pricingNotes": "按图片计费，北京：输入 0.02 元/张；Pro 输出 1K 0.25 元、2K 0.5 元；普通版输出 0.18 元/张。",
+  "extra.verified": false
 }
 ```
 <!-- source-details:end -->
@@ -47,7 +50,7 @@ Token Plan 个人版表列出该 ID 和图片生成。套餐独立限额未从�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen-image-3.0-pro` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[ali-qwen-image-3-0-pro-20261226](../SOURCES.md#ali-qwen-image-3-0-pro-20261226)、`serviceType`→[ali-qwen-image-3-0-pro-20261226](../SOURCES.md#ali-qwen-image-3-0-pro-20261226)、`extra.pricingNotes`→[ali-model-pricing-20261226](../SOURCES.md#ali-model-pricing-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-qwen-image-3-0-pro-20261226](../SOURCES.md#ali-qwen-image-3-0-pro-20261226)、[ali-model-pricing-20261226](../SOURCES.md#ali-model-pricing-20261226) | partial | `ae0851c081b3dbbc129ce9289b73627d680ae182f8898838ca6a86199892d1f4` |
+| `qwen-image-3.0-pro` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[ali-qwen-image-3-0-pro-20261226](../SOURCES.md#ali-qwen-image-3-0-pro-20261226)、`extra.pricingNotes`→[ali-model-pricing-20261226](../SOURCES.md#ali-model-pricing-20261226)、`capabilities.0`→[ali-qwen-image-3-0-pro-20261226](../SOURCES.md#ali-qwen-image-3-0-pro-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-qwen-image-3-0-pro-20261226](../SOURCES.md#ali-qwen-image-3-0-pro-20261226)、[ali-model-pricing-20261226](../SOURCES.md#ali-model-pricing-20261226) | partial | `569131c5c2204c61da37097b3b5a975d021ffc3ad99d5ce60142a4ceeee9ad1d` |
 
 ### compute/coding-plans/dashscope-token-plan.json
 
