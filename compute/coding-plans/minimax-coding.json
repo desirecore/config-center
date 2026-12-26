@@ -185,7 +185,7 @@
       "serviceType": [
         "music_gen"
       ],
-      "description": "MiniMax AI 音乐生成，所有 Token Plan 套餐免费使用（100 首/天，≤5分钟/首）",
+      "description": "MiniMax 歌曲生成，原厂音乐服务已停止向新用户开放。存量套餐的可用性和额度以账号为准。",
       "capabilities": [
         "music_generation",
         "lyrics_input",
