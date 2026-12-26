@@ -382,7 +382,8 @@
           "1080p"
         ],
         "maxPromptLength": 2000,
-        "asyncMode": true
+        "asyncMode": true,
+        "pricingNotes": "768P 6 秒、10 秒和 1080P 6 秒分别为 2、4、3.50 元/条。"
       }
     },
     {
@@ -405,7 +406,8 @@
           "768p",
           "1080p"
         ],
-        "asyncMode": true
+        "asyncMode": true,
+        "pricingNotes": "仅图生视频。768P 6 秒、10 秒和 1080P 6 秒分别为 1.35、2.25、2.31 元/条。"
       }
     },
     {
@@ -427,7 +429,8 @@
           "720p"
         ],
         "asyncMode": true,
-        "legacy": true
+        "legacy": true,
+        "pricingNotes": "720P 6 秒每条 3 元。"
       }
     },
     {
@@ -451,7 +454,8 @@
           "1080p"
         ],
         "asyncMode": true,
-        "legacy": true
+        "legacy": true,
+        "pricingNotes": "768P 6 秒、10 秒和 1080P 6 秒分别为 2、4、3.50 元/条。图生视频 512P 6 秒、10 秒分别为 0.60、1 元/条。"
       }
     },
     {
@@ -467,7 +471,12 @@
         "chinese_optimized"
       ],
       "extra": {
-        "asyncMode": true
+        "asyncMode": true,
+        "maxVideoDuration": 6,
+        "supportedResolutions": [
+          "720p"
+        ],
+        "pricingNotes": "720P 6 秒每条 4.50 元。"
       }
     },
     {

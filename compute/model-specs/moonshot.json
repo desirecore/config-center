@@ -253,6 +253,11 @@
     {
       "displayName": "Kimi K2 Thinking",
       "family": "kimi-k2-thinking",
+      "match": {
+        "exact": [
+          "kimi-k2-thinking"
+        ]
+      },
       "id": "kimi-k2-thinking",
       "spec": {
         "contextWindow": 256000,
@@ -274,6 +279,11 @@
     {
       "displayName": "Kimi K2",
       "family": "kimi-k2",
+      "match": {
+        "exact": [
+          "kimi-k2"
+        ]
+      },
       "id": "kimi-k2",
       "spec": {
         "contextWindow": 256000,
@@ -295,7 +305,12 @@
     },
     {
       "displayName": "Moonshot v1 8K",
-      "family": "moonshot-v1",
+      "family": "moonshot-v1-8k",
+      "match": {
+        "exact": [
+          "moonshot-v1-8k"
+        ]
+      },
       "id": "moonshot-v1-8k",
       "spec": {
         "contextWindow": 8192,
@@ -312,7 +327,12 @@
     },
     {
       "displayName": "Moonshot v1 32K",
-      "family": "moonshot-v1",
+      "family": "moonshot-v1-32k",
+      "match": {
+        "exact": [
+          "moonshot-v1-32k"
+        ]
+      },
       "id": "moonshot-v1-32k",
       "spec": {
         "contextWindow": 32768,
@@ -330,7 +350,12 @@
     },
     {
       "displayName": "Moonshot v1 128K",
-      "family": "moonshot-v1",
+      "family": "moonshot-v1-128k",
+      "match": {
+        "exact": [
+          "moonshot-v1-128k"
+        ]
+      },
       "id": "moonshot-v1-128k",
       "spec": {
         "contextWindow": 131072,

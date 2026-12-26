@@ -17,7 +17,7 @@
         "serviceType": [
           "decision"
         ],
-        "description": "TypeSafe LTSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。"
+        "description": "TypeSafe Jev，默认每请求 64k、每问题 32k，支持 Choice、Score、Noul 与 Box。"
       }
     },
     {
@@ -36,7 +36,7 @@
         "serviceType": [
           "decision"
         ],
-        "description": "TypeSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。"
+        "description": "TypeSafe Jev，默认每请求 64k、每问题 32k，支持 Choice、Score、Noul 与 Box。"
       }
     },
     {
@@ -55,7 +55,7 @@
         "serviceType": [
           "decision"
         ],
-        "description": "TypeSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。"
+        "description": "TypeSafe Jev，默认每请求 64k、每问题 32k，支持 Choice、Score、Noul。"
       }
     }
   ]

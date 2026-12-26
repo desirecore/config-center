@@ -25,7 +25,7 @@
       "serviceType": [
         "decision"
       ],
-      "description": "TypeSafe LTSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。",
+      "description": "TypeSafe 结构化决策，客户端用于 Choice、Score 与 Noul。默认每请求 64k、每问题 32k。",
       "inputPrice": 0.042,
       "outputPrice": 0,
       "extra": {
@@ -41,7 +41,7 @@
       "serviceType": [
         "decision"
       ],
-      "description": "TypeSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。",
+      "description": "TypeSafe 结构化决策，客户端用于 Choice、Score 与 Noul。默认每请求 64k、每问题 32k。",
       "inputPrice": 0.042,
       "outputPrice": 0,
       "extra": {
@@ -57,7 +57,7 @@
       "serviceType": [
         "decision"
       ],
-      "description": "TypeSafe 固定版本决策模型，适用于 Choice、Score 与 Noul。",
+      "description": "TypeSafe 结构化决策，客户端用于 Choice、Score 与 Noul。默认每请求 64k、每问题 32k。",
       "inputPrice": 0.042,
       "outputPrice": 0,
       "extra": {

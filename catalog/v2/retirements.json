@@ -38,6 +38,25 @@
       },
       "preserveCredentials": true,
       "vendorDomainShutdownConfirmed": false
+    },
+    {
+      "id": "config-center-stability-image-retirement",
+      "kind": "product-access-retired",
+      "scope": "managed-provider",
+      "providerId": "provider-stability-001",
+      "origin": {
+        "exactHost": "api.stability.ai",
+        "pathPrefix": "/v2beta"
+      },
+      "effectiveAt": "2026-12-11T04:59:00Z",
+      "reason": "Stability AI 已退役该图像 API。保留凭据及历史规格，不影响独立部署。",
+      "evidence": {
+        "kind": "official-announcement",
+        "url": "https://docs.stability.ai/release-notes",
+        "checkedAt": "2026-12-26"
+      },
+      "preserveCredentials": true,
+      "vendorDomainShutdownConfirmed": false
     }
   ]
 }
