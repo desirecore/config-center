@@ -1495,7 +1495,14 @@
           "supportsThinking": true,
           "thinkingDefault": true
         },
-        "sourceFile": "compute/model-specs/deepseek.json"
+        "sourceFile": "compute/model-specs/deepseek.json",
+        "recordedFacts": {
+          "deepseekApiRedirect": {
+            "date": "2026-09-10",
+            "target": "deepseek-flash",
+            "source": "https://api-docs.deepseek.com/zh-cn/updates/"
+          }
+        }
       }
     },
     {
@@ -1600,7 +1607,12 @@
         },
         "sourceFile": "compute/model-specs/deepseek.json",
         "recordedFacts": {
-          "releasedAt": "2026-08-21"
+          "releasedAt": "2026-08-21",
+          "deepseekApiRedirect": {
+            "date": "2026-09-10",
+            "target": "deepseek-flash",
+            "source": "https://api-docs.deepseek.com/zh-cn/updates/"
+          }
         }
       }
     },
@@ -1873,9 +1885,12 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
-        "description": "Gemini 3.8 Flash，稳定版，支持多模态输入和 1M 上下文"
+        "description": "Gemini 3.8 Flash，稳定版，支持多模态输入和 1M 上下文",
+        "constraints": {
+          "thinkingOnly": true,
+          "samplingParametersDeprecated": true
+        }
       },
       "routing": {
         "tier": "balanced",
@@ -1923,9 +1938,12 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
-        "description": "Gemini 3.7 Flash，稳定版，支持多模态输入和 1M 上下文"
+        "description": "Gemini 3.7 Flash 兼容标识，Google API 自动转发至 gemini-3.8-flash",
+        "constraints": {
+          "thinkingOnly": true,
+          "samplingParametersDeprecated": true
+        }
       },
       "routing": {
         "tier": "balanced",
@@ -1947,7 +1965,14 @@
       },
       "metadata": {
         "recordedExtra": {},
-        "sourceFile": "compute/model-specs/google.json"
+        "sourceFile": "compute/model-specs/google.json",
+        "recordedFacts": {
+          "googleApiRedirect": {
+            "date": "2026-10-08",
+            "target": "gemini-3.8-flash",
+            "source": "https://aistudio.google.com/docs/changelog.md"
+          }
+        }
       }
     },
     {
@@ -1973,9 +1998,12 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
-        "description": "Gemini 3.5 Flash-Lite，稳定版，支持多模态输入和 1M 上下文"
+        "description": "Gemini 3.5 Flash-Lite，稳定版，支持多模态输入和 1M 上下文",
+        "constraints": {
+          "thinkingOnly": true,
+          "samplingParametersDeprecated": true
+        }
       },
       "routing": {
         "tier": "lightweight",
@@ -1985,11 +2013,12 @@
         "reasoning": {
           "supportedModes": [
             "auto",
+            "minimal",
             "low",
             "medium",
             "high"
           ],
-          "defaultMode": "medium"
+          "defaultMode": "minimal"
         }
       },
       "lifecycle": {
@@ -2057,9 +2086,12 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
-        "description": "Google Gemini 3.5 Flash，全模态高性价比模型，100 万上下文"
+        "description": "Gemini 3.5 Flash 兼容标识，Google API 自动转发至 gemini-3.6-flash",
+        "constraints": {
+          "thinkingOnly": true,
+          "samplingParametersDeprecated": true
+        }
       },
       "routing": {},
       "lifecycle": {
@@ -2067,7 +2099,14 @@
       },
       "metadata": {
         "recordedExtra": {},
-        "sourceFile": "compute/model-specs/google.json"
+        "sourceFile": "compute/model-specs/google.json",
+        "recordedFacts": {
+          "googleApiRedirect": {
+            "date": "2026-10-08",
+            "target": "gemini-3.6-flash",
+            "source": "https://aistudio.google.com/docs/changelog.md"
+          }
+        }
       }
     },
     {
@@ -2890,7 +2929,15 @@
       },
       "metadata": {
         "recordedExtra": {},
-        "sourceFile": "compute/model-specs/minimax.json"
+        "sourceFile": "compute/model-specs/minimax.json",
+        "recordedFacts": {
+          "minimaxApiRetirement": {
+            "date": "2026-11-18",
+            "planRedirect": "MiniMax-M3.1-Flash",
+            "planRedirectDate": "2026-10-19",
+            "source": "https://platform.minimax.cn/docs/faq/models.md"
+          }
+        }
       }
     },
     {
@@ -2922,7 +2969,15 @@
       },
       "metadata": {
         "recordedExtra": {},
-        "sourceFile": "compute/model-specs/minimax.json"
+        "sourceFile": "compute/model-specs/minimax.json",
+        "recordedFacts": {
+          "minimaxApiRetirement": {
+            "date": "2026-11-18",
+            "planRedirect": "MiniMax-M3.1-Flash",
+            "planRedirectDate": "2026-10-19",
+            "source": "https://platform.minimax.cn/docs/faq/models.md"
+          }
+        }
       }
     },
     {
@@ -2981,7 +3036,15 @@
       },
       "metadata": {
         "recordedExtra": {},
-        "sourceFile": "compute/model-specs/minimax.json"
+        "sourceFile": "compute/model-specs/minimax.json",
+        "recordedFacts": {
+          "minimaxApiRetirement": {
+            "date": "2026-11-18",
+            "planRedirect": "MiniMax-M3.1-Flash",
+            "planRedirectDate": "2026-10-19",
+            "source": "https://platform.minimax.cn/docs/faq/models.md"
+          }
+        }
       }
     },
     {
@@ -3012,7 +3075,15 @@
       },
       "metadata": {
         "recordedExtra": {},
-        "sourceFile": "compute/model-specs/minimax.json"
+        "sourceFile": "compute/model-specs/minimax.json",
+        "recordedFacts": {
+          "minimaxApiRetirement": {
+            "date": "2026-11-18",
+            "planRedirect": "MiniMax-M3.1-Flash",
+            "planRedirectDate": "2026-10-19",
+            "source": "https://platform.minimax.cn/docs/faq/models.md"
+          }
+        }
       }
     },
     {
@@ -4144,7 +4215,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -4171,7 +4242,7 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -4223,7 +4294,10 @@
           "chat"
         ],
         "supportsReasoning": true,
-        "description": "Mistral Large 4（Public Preview），原厂文档窗口为 1M 简写、精确整数及输出上限未取得证明；原厂高强度思考返回 chunk 数组，本接入暂使用 none"
+        "description": "Mistral Large 4，始终推理，支持图像理解与工具调用",
+        "constraints": {
+          "thinkingOnly": true
+        }
       },
       "routing": {
         "tier": "flagship",
@@ -4233,10 +4307,11 @@
         "reasoning": {
           "supportedModes": [
             "auto",
-            "off",
+            "low",
+            "medium",
             "high"
           ],
-          "defaultMode": "off"
+          "defaultMode": "high"
         }
       },
       "lifecycle": {
@@ -8553,7 +8628,9 @@
         "canonicalModelId": "doubao-seed-evolving"
       },
       "facts": {
-        "contextWindow": 1000000,
+        "contextWindow": 1048576,
+        "maxInputTokens": 1048576,
+        "maxOutputTokens": 262144,
         "capabilities": [
           "chat",
           "reasoning",
@@ -8561,22 +8638,27 @@
           "vision",
           "tool_use",
           "agent",
-          "long_context"
+          "long_context",
+          "video_understanding",
+          "audio_understanding"
         ],
         "serviceType": [
           "chat",
           "reasoning"
         ],
         "supportsReasoning": true,
-        "description": "Seed 系列持续迭代模型，通过固定 ID 获取最新版本，2026-09-09 更新"
+        "description": "Seed 系列滚动模型，2026-12-16 起支持音频输入，可理解图像、视频和音频"
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "active"
       },
       "metadata": {
         "recordedExtra": {},
-        "sourceFile": "compute/model-specs/volcengine.json"
+        "sourceFile": "compute/model-specs/volcengine.json",
+        "knownContract": {
+          "maxThinkingTokens": 262144
+        }
       }
     },
     {
@@ -9722,7 +9804,7 @@
         "canonicalModelId": "grok-4.20-0309-reasoning"
       },
       "facts": {
-        "contextWindow": 2000000,
+        "contextWindow": 1000000,
         "maxOutputTokens": 16384,
         "capabilities": [
           "chat",
@@ -9995,7 +10077,7 @@
         }
       },
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -10045,7 +10127,7 @@
         }
       },
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -11052,7 +11134,7 @@
           "chat"
         ],
         "supportsReasoning": true,
-        "description": "腾讯混元 HY4 Flash，面向高效多模态理解与长上下文任务",
+        "description": "腾讯混元 Hy4.1 Flash，TokenHub 继续使用 hy4-flash，支持图像理解和工具调用",
         "maxInputTokens": 960000
       },
       "routing": {},
@@ -12254,6 +12336,764 @@
         "recordedExtra": {},
         "sourceFile": "compute/model-specs/typesafe.json"
       }
+    },
+    {
+      "modelRef": "anthropic:claude-opus-5-6",
+      "identity": {
+        "vendor": "anthropic",
+        "canonicalModelId": "claude-opus-5-6"
+      },
+      "facts": {
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "tool_use",
+          "long_context"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "Claude Opus 5.6，面向长程编程与知识工作，始终开启自适应思考",
+        "constraints": {
+          "thinkingOnly": true,
+          "samplingParametersDeprecated": true,
+          "forcedToolChoiceUnsupported": true
+        }
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultMode": "medium"
+        }
+      },
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "sourceFile": "compute/model-specs/anthropic.json",
+        "recordedFacts": {
+          "releasedAt": "2026-12-21"
+        }
+      },
+      "protocolProfiles": [
+        {
+          "apiFormats": [
+            "anthropic-messages"
+          ],
+          "request": {
+            "adaptiveThinking": true
+          }
+        }
+      ]
+    },
+    {
+      "modelRef": "anthropic:claude-sonnet-5-6",
+      "identity": {
+        "vendor": "anthropic",
+        "canonicalModelId": "claude-sonnet-5-6"
+      },
+      "facts": {
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "tool_use",
+          "long_context"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "Claude Sonnet 5.6，面向编程、分析与工具调用，始终开启自适应思考",
+        "constraints": {
+          "thinkingOnly": true,
+          "samplingParametersDeprecated": true,
+          "forcedToolChoiceUnsupported": true
+        }
+      },
+      "routing": {
+        "tier": "balanced",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultMode": "medium"
+        }
+      },
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "sourceFile": "compute/model-specs/anthropic.json",
+        "recordedFacts": {
+          "releasedAt": "2026-12-21"
+        }
+      },
+      "protocolProfiles": [
+        {
+          "apiFormats": [
+            "anthropic-messages"
+          ],
+          "request": {
+            "adaptiveThinking": true
+          }
+        }
+      ]
+    },
+    {
+      "modelRef": "openai:gpt-6.2-cyber",
+      "identity": {
+        "vendor": "openai",
+        "canonicalModelId": "gpt-6.2-cyber"
+      },
+      "facts": {
+        "contextWindow": 1050000,
+        "maxInputTokens": 922000,
+        "maxOutputTokens": 128000,
+        "capabilities": [
+          "reasoning",
+          "structured_output",
+          "long_context"
+        ],
+        "serviceType": [
+          "reasoning"
+        ],
+        "supportsReasoning": true,
+        "description": "GPT-6.2 Cyber，面向获批组织的文本推理模型，需专属访问权限"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "sourceFile": "compute/model-specs/openai.json",
+        "recordedFacts": {
+          "releasedAt": "2026-12-21"
+        }
+      }
+    },
+    {
+      "modelRef": "openai:gpt-live-1.2",
+      "identity": {
+        "vendor": "openai",
+        "canonicalModelId": "gpt-live-1.2"
+      },
+      "facts": {
+        "capabilities": [
+          "omni",
+          "audio_understanding",
+          "video_understanding"
+        ],
+        "serviceType": [
+          "omni"
+        ],
+        "description": "GPT-Live-1.2，通过 Live API 支持实时双向语音、文本和视频输入"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "sourceFile": "compute/model-specs/openai.json",
+        "recordedFacts": {
+          "releasedAt": "2026-12-18"
+        }
+      }
+    },
+    {
+      "modelRef": "mistral:mistral-5-flash",
+      "identity": {
+        "vendor": "mistral",
+        "canonicalModelId": "mistral-5-flash"
+      },
+      "facts": {
+        "contextWindow": 1000000,
+        "maxInputTokens": 1000000,
+        "maxOutputTokens": 256000,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "vision",
+          "tool_use",
+          "long_context"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "Mistral 5 Flash 公开预览版，支持图文输入、结构化输出和函数调用"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "sourceFile": "compute/model-specs/mistral.json"
+      }
+    },
+    {
+      "modelRef": "mistral:mistral-5-nano",
+      "identity": {
+        "vendor": "mistral",
+        "canonicalModelId": "mistral-5-nano"
+      },
+      "facts": {
+        "contextWindow": 1000000,
+        "maxInputTokens": 1000000,
+        "maxOutputTokens": 256000,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "vision",
+          "tool_use",
+          "long_context"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "Mistral 5 Nano 公开预览版，支持图文输入、结构化输出和函数调用"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "sourceFile": "compute/model-specs/mistral.json"
+      }
+    },
+    {
+      "modelRef": "google:gemini-helium",
+      "identity": {
+        "vendor": "google",
+        "canonicalModelId": "gemini-helium"
+      },
+      "facts": {
+        "contextWindow": 1048576,
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "vision",
+          "tool_use",
+          "long_context",
+          "code",
+          "video_understanding",
+          "audio_understanding"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "Gemini Helium，支持多模态输入、编程和工具调用，输入、思考与输出共享 1048576 token 窗口",
+        "constraints": {
+          "thinkingOnly": true,
+          "samplingParametersDeprecated": true
+        }
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "minimal",
+            "low",
+            "medium",
+            "high",
+            "xhigh"
+          ],
+          "defaultMode": "high"
+        }
+      },
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "sourceFile": "compute/model-specs/google.json"
+      }
+    },
+    {
+      "modelRef": "google:gemini-live-1",
+      "identity": {
+        "vendor": "google",
+        "canonicalModelId": "gemini-live-1"
+      },
+      "facts": {
+        "maxInputTokens": 131072,
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "omni",
+          "vision",
+          "audio_understanding",
+          "video_understanding",
+          "tool_use"
+        ],
+        "serviceType": [
+          "omni"
+        ],
+        "description": "Gemini Live 1，支持文本、图像、音频及视频输入，实时输出语音及转写文本",
+        "supportsReasoning": true
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "sourceFile": "compute/model-specs/google.json"
+      }
+    },
+    {
+      "modelRef": "google:gemini-live-duplex-1",
+      "identity": {
+        "vendor": "google",
+        "canonicalModelId": "gemini-live-duplex-1"
+      },
+      "facts": {
+        "capabilities": [
+          "omni",
+          "audio_understanding",
+          "video_understanding",
+          "tool_use"
+        ],
+        "serviceType": [
+          "omni"
+        ],
+        "description": "Gemini Live Duplex 1，通过 Live Interactions API 处理连续音视频，支持全双工语音和实时转写",
+        "supportsReasoning": true
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "sourceFile": "compute/model-specs/google.json"
+      }
+    },
+    {
+      "modelRef": "google:gemini-decision-2",
+      "identity": {
+        "vendor": "google",
+        "canonicalModelId": "gemini-decision-2"
+      },
+      "facts": {
+        "maxInputTokens": 262144,
+        "maxOutputTokens": 0,
+        "capabilities": [
+          "decision",
+          "vision",
+          "audio_understanding",
+          "video_understanding"
+        ],
+        "serviceType": [
+          "decision"
+        ],
+        "description": "Gemini Decision 2，通过 Decisions API 对多模态输入执行判断、选择或评分，返回概率及置信度",
+        "supportsReasoning": false
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "sourceFile": "compute/model-specs/google.json"
+      }
+    },
+    {
+      "modelRef": "google:lyria-4",
+      "identity": {
+        "vendor": "google",
+        "canonicalModelId": "lyria-4"
+      },
+      "facts": {
+        "maxInputTokens": 1048576,
+        "maxOutputTokens": 65536,
+        "capabilities": [
+          "music_generation",
+          "instrumental"
+        ],
+        "serviceType": [
+          "music_gen"
+        ],
+        "description": "Lyria 4，根据文本和纯器乐参考音频生成或编辑 48 kHz 立体声音乐",
+        "supportsReasoning": false
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "sourceFile": "compute/model-specs/google.json"
+      }
+    },
+    {
+      "modelRef": "deepseek:deepseek-v4.1-flash-1214",
+      "identity": {
+        "vendor": "deepseek",
+        "canonicalModelId": "deepseek-v4.1-flash-1214"
+      },
+      "facts": {
+        "contextWindow": 1000000,
+        "maxOutputTokens": 384000,
+        "capabilities": [
+          "chat",
+          "code",
+          "reasoning",
+          "deep_thinking",
+          "vision",
+          "multilingual",
+          "tool_use"
+        ],
+        "serviceType": [
+          "chat",
+          "reasoning",
+          "vision"
+        ],
+        "supportsReasoning": true,
+        "description": "DeepSeek V4.1 Flash 2026-12-14 快照，支持图像理解与工具调用"
+      },
+      "routing": {
+        "tier": "lightweight",
+        "routingPriority": 35,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "high",
+            "max"
+          ],
+          "defaultMode": "high"
+        }
+      },
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {
+          "supportsThinking": true,
+          "thinkingDefault": true
+        },
+        "sourceFile": "compute/model-specs/deepseek.json",
+        "recordedFacts": {
+          "releasedAt": "2026-12-14"
+        }
+      }
+    },
+    {
+      "modelRef": "minimax:MiniMax-M4-Highspeed",
+      "identity": {
+        "vendor": "minimax",
+        "canonicalModelId": "MiniMax-M4-Highspeed"
+      },
+      "facts": {
+        "contextWindow": 1000000,
+        "maxOutputTokens": 262144,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "vision",
+          "tool_use",
+          "long_context",
+          "code",
+          "video_understanding"
+        ],
+        "serviceType": [
+          "fast"
+        ],
+        "supportsReasoning": true,
+        "description": "MiniMax M4 高速版，支持图像和视频输入，仅开放按量 API",
+        "constraints": {
+          "thinkingOnly": true
+        }
+      },
+      "routing": {
+        "tier": "flagship",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultMode": "max"
+        }
+      },
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "sourceFile": "compute/model-specs/minimax.json"
+      },
+      "protocolProfiles": [
+        {
+          "apiFormats": [
+            "anthropic-messages"
+          ],
+          "request": {
+            "adaptiveThinking": true
+          }
+        }
+      ]
+    },
+    {
+      "modelRef": "minimax:MiniMax-Internal-Model",
+      "identity": {
+        "vendor": "minimax",
+        "canonicalModelId": "MiniMax-Internal-Model"
+      },
+      "facts": {
+        "contextWindow": 1000000,
+        "maxOutputTokens": 262144,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "vision",
+          "tool_use",
+          "long_context",
+          "code",
+          "video_understanding"
+        ],
+        "serviceType": [
+          "chat"
+        ],
+        "supportsReasoning": true,
+        "description": "MiniMax 内部模型，支持文本、图片和视频输入，多轮会话须保留思考签名",
+        "constraints": {
+          "thinkingOnly": true
+        }
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active",
+        "selectable": false
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "sourceFile": "compute/model-specs/minimax.json"
+      },
+      "protocolProfiles": [
+        {
+          "apiFormats": [
+            "anthropic-messages"
+          ],
+          "request": {
+            "adaptiveThinking": true
+          }
+        }
+      ]
+    },
+    {
+      "modelRef": "moonshot:kimi-k3.2-flash",
+      "identity": {
+        "vendor": "moonshot",
+        "canonicalModelId": "kimi-k3.2-flash"
+      },
+      "facts": {
+        "contextWindow": 1048576,
+        "maxOutputTokens": 1048576,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "tool_use",
+          "long_context",
+          "video_understanding"
+        ],
+        "serviceType": [
+          "reasoning"
+        ],
+        "supportsReasoning": true,
+        "description": "Kimi K3.2 Flash，强制思考，支持图片、视频与工具调用",
+        "constraints": {
+          "thinkingOnly": true,
+          "samplingParametersDeprecated": true
+        }
+      },
+      "routing": {
+        "tier": "balanced",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "defaultMode": "max"
+        }
+      },
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "sourceFile": "compute/model-specs/moonshot.json"
+      }
+    },
+    {
+      "modelRef": "volcengine:doubao-seed-2-2-turbo-261215",
+      "identity": {
+        "vendor": "volcengine",
+        "canonicalModelId": "doubao-seed-2-2-turbo-261215"
+      },
+      "facts": {
+        "contextWindow": 1048576,
+        "maxInputTokens": 1048576,
+        "maxOutputTokens": 262144,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "tool_use",
+          "agent",
+          "long_context",
+          "video_understanding",
+          "audio_understanding"
+        ],
+        "serviceType": [
+          "chat",
+          "reasoning",
+          "vision"
+        ],
+        "supportsReasoning": true,
+        "description": "豆包 Seed 2.2 Turbo，火山方舟多模态推理与工具调用模型，支持图像、视频和音频输入"
+      },
+      "routing": {
+        "tier": "balanced",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "off",
+            "low",
+            "high",
+            "max"
+          ],
+          "defaultMode": "high"
+        }
+      },
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "sourceFile": "compute/model-specs/volcengine.json",
+        "knownContract": {
+          "maxThinkingTokens": 262144
+        }
+      }
+    },
+    {
+      "modelRef": "volcengine:coze-2-2-turbo-261215",
+      "identity": {
+        "vendor": "volcengine",
+        "canonicalModelId": "coze-2-2-turbo-261215"
+      },
+      "facts": {
+        "contextWindow": 1048576,
+        "maxInputTokens": 1048576,
+        "maxOutputTokens": 262144,
+        "capabilities": [
+          "chat",
+          "reasoning",
+          "code",
+          "vision",
+          "tool_use",
+          "agent",
+          "long_context",
+          "video_understanding",
+          "audio_understanding"
+        ],
+        "serviceType": [
+          "chat",
+          "reasoning",
+          "vision"
+        ],
+        "supportsReasoning": true,
+        "description": "Coze 2.2 Turbo，火山方舟多模态推理与工具调用模型，支持图像、视频和音频输入"
+      },
+      "routing": {
+        "tier": "balanced",
+        "routingPriority": 50,
+        "eligibleForAgent": false,
+        "defaultReference": false,
+        "reasoning": {
+          "supportedModes": [
+            "auto",
+            "off",
+            "low",
+            "high",
+            "max"
+          ],
+          "defaultMode": "high"
+        }
+      },
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "sourceFile": "compute/model-specs/volcengine.json",
+        "knownContract": {
+          "maxThinkingTokens": 262144
+        }
+      }
     }
   ],
   "accesses": [
@@ -13166,7 +14006,7 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -13174,18 +14014,18 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.cachePricing",
               "amount": {
                 "write5m": 2.5,
                 "write1h": 4,
-                "read": 0.2
+                "read": 0.1
               },
               "currency": "USD",
               "unit": "compound-source-units",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.serverSideWebSearch.searchRequestPriceUsd",
@@ -16334,7 +17174,9 @@
         ],
         "tombstones": [
           "deepseek-chat",
-          "deepseek-reasoner"
+          "deepseek-reasoner",
+          "deepseek-v4-flash",
+          "deepseek-v4-flash-vision-exp"
         ]
       },
       "models": [
@@ -16385,7 +17227,7 @@
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -16393,14 +17235,14 @@
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.cacheHitPrice",
               "amount": 0.02,
               "currency": "CNY",
               "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingTiers",
@@ -16420,23 +17262,23 @@
               ],
               "currency": "CNY",
               "unit": "tiered-source-unit",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "空闲时段为北京时间工作日 09:00-12:00、14:00-18:00 之外的时段；高峰时段价格为输入 2 元、输出 8 元、缓存命中输入 0.04 元/百万 tokens。",
+              "amount": "人民币每百万 token，基础价取空闲时段。北京时间周一至周五 09:00–12:00、14:00–18:00 为高峰，周末及中国法定节假日全天按空闲价。",
               "currency": "CNY",
               "unit": "annotation",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
-            "status": "unknown"
+            "status": "active"
           },
           "metadata": {
             "attributes": {
               "displayName": "DeepSeek V4.1 Flash",
-              "description": "DeepSeek V4.1 Flash，支持文本与图像输入，1M 上下文，最大输出 384K，并发上限 2500"
+              "description": "DeepSeek-V4.1-Flash-1214，支持文本与图像输入，1M 上下文，最大输出 384K，并发上限 2500"
             },
             "recordedExtra": {
               "concurrencyLimit": 2500,
@@ -16450,179 +17292,6 @@
               }
             },
             "sourceRecord": "compute/providers/deepseek.json#deepseek-flash"
-          }
-        },
-        {
-          "apiModelId": "deepseek-v4-flash-vision-exp",
-          "modelRef": "deepseek:deepseek-v4-flash-vision-exp",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "capabilities": {
-              "value": [
-                "chat",
-                "code",
-                "reasoning",
-                "deep_thinking",
-                "vision",
-                "long_context",
-                "multilingual",
-                "tool_use"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/deepseek.json#deepseek-v4-flash-vision-exp",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/deepseek.json#deepseek-v4-flash-vision-exp",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {
-            "reasoning": {
-              "supportedEfforts": [
-                "low",
-                "high",
-                "max"
-              ],
-              "defaultEffort": "high"
-            }
-          },
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 1.008,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 2.016,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.cacheHitPrice",
-              "amount": 0.02016,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "DeepSeek V4 Flash Vision Exp",
-              "description": "DeepSeek V4 Flash 实验性视觉版本，支持文本与图像输入，文本能力与 V4 Flash 一致，1M 上下文，并发上限 2500"
-            },
-            "recordedExtra": {
-              "concurrencyLimit": 2500,
-              "supportsThinking": true,
-              "thinkingDefault": true,
-              "features": {
-                "jsonOutput": true,
-                "toolCalls": true,
-                "chatPrefixCompletion": "beta",
-                "fimCompletion": false
-              }
-            },
-            "sourceRecord": "compute/providers/deepseek.json#deepseek-v4-flash-vision-exp"
-          }
-        },
-        {
-          "apiModelId": "deepseek-v4-flash",
-          "modelRef": "deepseek:deepseek-v4-flash",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "capabilities": {
-              "value": [
-                "chat",
-                "code",
-                "reasoning",
-                "deep_thinking",
-                "long_context",
-                "multilingual",
-                "tool_use"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/deepseek.json#deepseek-v4-flash",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/deepseek.json#deepseek-v4-flash",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {
-            "reasoning": {
-              "supportedEfforts": [
-                "low",
-                "high",
-                "max"
-              ],
-              "defaultEffort": "high"
-            }
-          },
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 1.008,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 2.016,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.cacheHitPrice",
-              "amount": 0.02016,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "DeepSeek V4 Flash",
-              "description": "DeepSeek V4 Flash，284B 总参数 / 13B 激活 MoE，1M 上下文，默认思考模式，支持非思考模式，并发上限 2500"
-            },
-            "recordedExtra": {
-              "concurrencyLimit": 2500,
-              "supportsThinking": true,
-              "thinkingDefault": true,
-              "features": {
-                "jsonOutput": true,
-                "toolCalls": true,
-                "chatPrefixCompletion": "beta",
-                "fimCompletion": "non-thinking-only"
-              }
-            },
-            "sourceRecord": "compute/providers/deepseek.json#deepseek-v4-flash"
           }
         },
         {
@@ -16668,35 +17337,62 @@
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 3.132,
+              "amount": 4.5,
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 6.264,
+              "amount": 13.5,
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.cacheHitPrice",
-              "amount": 0.0261,
+              "amount": 0.15,
               "currency": "CNY",
               "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingTiers",
+              "amount": [
+                {
+                  "condition": "idle",
+                  "inputPrice": 4.5,
+                  "outputPrice": 13.5,
+                  "cacheHitPrice": 0.15
+                },
+                {
+                  "condition": "peak",
+                  "inputPrice": 9,
+                  "outputPrice": 27,
+                  "cacheHitPrice": 0.3
+                }
+              ],
+              "currency": "CNY",
+              "unit": "tiered-source-unit",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "人民币每百万 token，基础价取空闲时段。北京时间周一至周五 09:00–12:00、14:00–18:00 为高峰，周末及中国法定节假日全天按空闲价。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
-            "status": "unknown"
+            "status": "active"
           },
           "metadata": {
             "attributes": {
               "displayName": "DeepSeek V4 Pro",
-              "description": "DeepSeek V4 Pro，1.6T 总参数 / 49B 激活 MoE，1M 上下文，默认思考模式，支持非思考模式，并发上限 500"
+              "description": "DeepSeek-V4-Pro-0813，文本推理，1M 上下文，最大输出 384K，并发上限 500"
             },
             "recordedExtra": {
               "concurrencyLimit": 500,
@@ -16783,13 +17479,14 @@
         "tombstones": [
           "gemini-3.1-flash-lite-preview",
           "gemini-2.5-pro",
-          "gemini-2.5-flash"
+          "gemini-2.5-flash",
+          "gemini-4-argon"
         ]
       },
       "models": [
         {
-          "apiModelId": "gemini-4-argon",
-          "modelRef": "google:gemini-4-argon",
+          "apiModelId": "gemini-4-carbon",
+          "modelRef": "google:gemini-4-carbon",
           "binding": {
             "kind": "exact",
             "reason": "official-exact-model-identity"
@@ -16798,7 +17495,7 @@
             "maxOutputTokens": {
               "value": 32768,
               "reason": "safe-common-limit-for-generateContent-without-continuation",
-              "evidence": "https://ai.google.dev/gemini-api/docs/generate-content/long-decode",
+              "evidence": "https://aistudio.google.com/docs/long-decode.md?generate-content=true",
               "verification": "officially-verified-access-contract"
             }
           },
@@ -16841,7 +17538,7 @@
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "Gemini API Standard USD/百万 tokens，2026-12-01 生效。无免费层；当前仅隐式缓存。原生直连保守使用非流式 REST 32768 输出，不启用 long decode。Google 公告自 2026-12-15 转发至 Carbon 并按 Carbon 费率结算。",
+              "amount": "Gemini API Standard USD/百万 tokens，2026-12-01 生效。无免费层；当前仅隐式缓存。原生直连保守使用非流式 REST 32768 输出，不启用 long decode。",
               "currency": "USD",
               "unit": "annotation",
               "verification": "officially-verified-access-contract"
@@ -16852,11 +17549,11 @@
           },
           "metadata": {
             "attributes": {
-              "displayName": "Gemini 4 Argon",
-              "description": "Gemini 4 Argon，共享 1048576 token 窗口；单次流式输出 65536，非流式 REST 32768；百万输出需要额外 long decode 流程"
+              "displayName": "Gemini 4 Carbon",
+              "description": "Gemini 4 Carbon，面向编程、复杂推理与多模态长上下文任务"
             },
             "recordedExtra": {},
-            "sourceRecord": "compute/providers/google.json#gemini-4-argon"
+            "sourceRecord": "compute/providers/google.json#gemini-4-carbon"
           }
         },
         {
@@ -16911,12 +17608,6 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/google.json#gemini-3.8-flash",
               "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 0.95,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/google.json#gemini-3.8-flash",
-              "verification": "inherited-not-reverified"
             }
           },
           "request": {
@@ -16927,6 +17618,10 @@
                 "high"
               ],
               "defaultEffort": "medium"
+            },
+            "constraints": {
+              "thinkingOnly": true,
+              "samplingParametersDeprecated": true
             }
           },
           "billing": [
@@ -16996,12 +17691,6 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/google.json#gemini-3.7-flash",
               "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 0.95,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/google.json#gemini-3.7-flash",
-              "verification": "inherited-not-reverified"
             }
           },
           "request": {
@@ -17012,6 +17701,10 @@
                 "high"
               ],
               "defaultEffort": "medium"
+            },
+            "constraints": {
+              "thinkingOnly": true,
+              "samplingParametersDeprecated": true
             }
           },
           "billing": [
@@ -17054,7 +17747,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Gemini 3.7 Flash",
-              "description": "Google 稳定版 Flash，面向日常编程和多步工具调用，1M 上下文"
+              "description": "Gemini 3.7 Flash 兼容标识，Google API 自动转发至 gemini-3.8-flash"
             },
             "recordedExtra": {},
             "sourceRecord": "compute/providers/google.json#gemini-3.7-flash"
@@ -17090,15 +17783,23 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/google.json#gemini-3.5-flash-lite",
               "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 0.95,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/google.json#gemini-3.5-flash-lite",
-              "verification": "inherited-not-reverified"
             }
           },
-          "request": {},
+          "request": {
+            "constraints": {
+              "thinkingOnly": true,
+              "samplingParametersDeprecated": true
+            },
+            "reasoning": {
+              "supportedEfforts": [
+                "minimal",
+                "low",
+                "medium",
+                "high"
+              ],
+              "defaultEffort": "minimal"
+            }
+          },
           "billing": [
             {
               "sourceKey": "inputPrice",
@@ -17159,15 +17860,23 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/google.json#gemini-3.5-flash",
               "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 0.95,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/google.json#gemini-3.5-flash",
-              "verification": "inherited-not-reverified"
             }
           },
-          "request": {},
+          "request": {
+            "constraints": {
+              "thinkingOnly": true,
+              "samplingParametersDeprecated": true
+            },
+            "reasoning": {
+              "supportedEfforts": [
+                "minimal",
+                "low",
+                "medium",
+                "high"
+              ],
+              "defaultEffort": "medium"
+            }
+          },
           "billing": [
             {
               "sourceKey": "inputPrice",
@@ -17208,7 +17917,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Gemini 3.5 Flash",
-              "description": "Google Gemini 3.5 Flash 稳定版，高速多模态模型，1M 上下文"
+              "description": "Gemini 3.5 Flash 兼容标识，Google API 自动转发至 gemini-3.6-flash"
             },
             "recordedExtra": {},
             "sourceRecord": "compute/providers/google.json#gemini-3.5-flash"
@@ -17543,78 +18252,6 @@
           }
         },
         {
-          "apiModelId": "gemini-4-carbon",
-          "modelRef": "google:gemini-4-carbon",
-          "binding": {
-            "kind": "exact",
-            "reason": "official-exact-model-identity"
-          },
-          "overrides": {
-            "maxOutputTokens": {
-              "value": 32768,
-              "reason": "safe-common-limit-for-generateContent-without-continuation",
-              "evidence": "https://aistudio.google.com/docs/long-decode.md?generate-content=true",
-              "verification": "officially-verified-access-contract"
-            }
-          },
-          "request": {
-            "constraints": {
-              "samplingParametersDeprecated": true
-            },
-            "reasoning": {
-              "supportedEfforts": [
-                "low",
-                "medium",
-                "high"
-              ],
-              "defaultEffort": "medium"
-            }
-          },
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 4,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 20,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.cachedInputPrice",
-              "amount": 0.2,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.pricingNotes",
-              "amount": "Gemini API Standard USD/百万 tokens，2026-12-01 生效。无免费层；当前仅隐式缓存。原生直连保守使用非流式 REST 32768 输出，不启用 long decode。",
-              "currency": "USD",
-              "unit": "annotation",
-              "verification": "officially-verified-access-contract"
-            }
-          ],
-          "lifecycle": {
-            "status": "active"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Gemini 4 Carbon",
-              "description": "Gemini 4 Carbon，面向编程、复杂推理与多模态长上下文任务"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/google.json#gemini-4-carbon"
-          }
-        },
-        {
           "apiModelId": "gemini-4-neon",
           "modelRef": "google:gemini-4-neon",
           "binding": {
@@ -17678,6 +18315,73 @@
             },
             "recordedExtra": {},
             "sourceRecord": "compute/providers/google.json#gemini-4-neon"
+          }
+        },
+        {
+          "apiModelId": "gemini-helium",
+          "modelRef": "google:gemini-helium",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {},
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "minimal",
+                "low",
+                "medium",
+                "high"
+              ],
+              "defaultEffort": "high"
+            },
+            "constraints": {
+              "thinkingOnly": true,
+              "samplingParametersDeprecated": true
+            }
+          },
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 1.5,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 7.5,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.075,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "Gemini API Standard 付费层，美元/百万 token。输出包含思考，仅支持隐式缓存。单次输出上限 65536，续传长输出另需适配。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "Gemini Helium",
+              "description": "Gemini Helium，支持多模态输入、编程和工具调用，输入、思考与输出共享 1048576 token 窗口"
+            },
+            "recordedExtra": {},
+            "sourceRecord": "compute/providers/google.json#gemini-helium"
           }
         }
       ],
@@ -18050,7 +18754,15 @@
           "MiniMax-M2.1",
           "MiniMax-M2.1-highspeed",
           "MiniMax-M2",
-          "M2-her"
+          "M2-her",
+          "MiniMax-M2.7",
+          "MiniMax-M2.7-highspeed",
+          "MiniMax-M2.5",
+          "MiniMax-M2.5-highspeed",
+          "music-2.5+",
+          "music-2.5",
+          "Music-2.5+",
+          "Music-2.5"
         ]
       },
       "models": [
@@ -18238,254 +18950,6 @@
             },
             "recordedExtra": {},
             "sourceRecord": "compute/providers/minimax.json#MiniMax-M3"
-          }
-        },
-        {
-          "apiModelId": "MiniMax-M2.7",
-          "modelRef": "minimax:MiniMax-M2.7",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.95,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/minimax.json#MiniMax-M2.7",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 2.1,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 8.4,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.cacheReadPrice",
-              "amount": 0.42,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.cacheWritePrice",
-              "amount": 2.625,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "MiniMax M2.7",
-              "description": "MiniMax 新一代旗舰模型，擅长复杂 Agent、软件工程与专业办公任务；官网通知：2026-10-19 起不再向新用户开放，2026-11-18 正式下线，存量用户可调用至下线日"
-            },
-            "recordedExtra": {
-              "outputSpeedTps": 60
-            },
-            "sourceRecord": "compute/providers/minimax.json#MiniMax-M2.7"
-          }
-        },
-        {
-          "apiModelId": "MiniMax-M2.7-highspeed",
-          "modelRef": "minimax:MiniMax-M2.7-highspeed",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.95,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/minimax.json#MiniMax-M2.7-highspeed",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 4.2,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 16.8,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.cacheReadPrice",
-              "amount": 0.42,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.cacheWritePrice",
-              "amount": 2.625,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "MiniMax M2.7 高速版",
-              "description": "MiniMax M2.7 极速版，效果一致，输出更快，适合低延迟场景；官网通知：2026-10-19 起不再向新用户开放，2026-11-18 正式下线，存量用户可调用至下线日"
-            },
-            "recordedExtra": {
-              "outputSpeedTps": 100
-            },
-            "sourceRecord": "compute/providers/minimax.json#MiniMax-M2.7-highspeed"
-          }
-        },
-        {
-          "apiModelId": "MiniMax-M2.5",
-          "modelRef": "minimax:MiniMax-M2.5",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.95,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/minimax.json#MiniMax-M2.5",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 2.1,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 8.4,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.cacheReadPrice",
-              "amount": 0.21,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.cacheWritePrice",
-              "amount": 2.625,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "MiniMax M2.5",
-              "description": "MiniMax M2.5，204.8K 上下文，支持深度推理和工具调用；官网通知：2026-10-19 起不再向新用户开放，2026-11-18 正式下线，存量用户可调用至下线日"
-            },
-            "recordedExtra": {
-              "outputSpeedTps": 60
-            },
-            "sourceRecord": "compute/providers/minimax.json#MiniMax-M2.5"
-          }
-        },
-        {
-          "apiModelId": "MiniMax-M2.5-highspeed",
-          "modelRef": "minimax:MiniMax-M2.5-highspeed",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.95,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/minimax.json#MiniMax-M2.5-highspeed",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 4.2,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 16.8,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.cacheReadPrice",
-              "amount": 0.21,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.cacheWritePrice",
-              "amount": 2.625,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "MiniMax M2.5 高速版",
-              "description": "MiniMax M2.5 高速推理版本(100TPS)，适合低延迟场景；官网通知：2026-10-19 起不再向新用户开放，2026-11-18 正式下线，存量用户可调用至下线日"
-            },
-            "recordedExtra": {
-              "outputSpeedTps": 100
-            },
-            "sourceRecord": "compute/providers/minimax.json#MiniMax-M2.5-highspeed"
           }
         },
         {
@@ -19109,76 +19573,6 @@
           }
         },
         {
-          "apiModelId": "music-2.5+",
-          "modelRef": "minimax:music-2.5+",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "extra.pricePerSongUpToFiveMinutes",
-              "amount": 1,
-              "currency": "CNY",
-              "unit": "song-up-to-five-minutes",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "MiniMax Music 2.5+",
-              "description": "MiniMax AI 音乐生成模型（2.5+ 版），音质提升；音乐付费 API 自2026-08-20起仅历史付费用户可继续使用，不向新用户开放；免费音乐接口已停止服务"
-            },
-            "recordedExtra": {
-              "outputFormats": [
-                "hex",
-                "url"
-              ]
-            },
-            "sourceRecord": "compute/providers/minimax.json#music-2.5+"
-          }
-        },
-        {
-          "apiModelId": "music-2.5",
-          "modelRef": "minimax:music-2.5",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "extra.pricePerSongUpToFiveMinutes",
-              "amount": 1,
-              "currency": "CNY",
-              "unit": "song-up-to-five-minutes",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "MiniMax Music 2.5",
-              "description": "MiniMax AI 音乐生成模型（2.5 版）；音乐付费 API 自2026-08-20起仅历史付费用户可继续使用，不向新用户开放；免费音乐接口已停止服务"
-            },
-            "recordedExtra": {
-              "outputFormats": [
-                "hex",
-                "url"
-              ]
-            },
-            "sourceRecord": "compute/providers/minimax.json#music-2.5"
-          }
-        },
-        {
           "apiModelId": "music-cover",
           "modelRef": "minimax:music-cover",
           "binding": {
@@ -19277,6 +19671,76 @@
             "recordedExtra": {},
             "sourceRecord": "compute/providers/minimax.json#MiniMax-M4"
           }
+        },
+        {
+          "apiModelId": "MiniMax-M4-Highspeed",
+          "modelRef": "minimax:MiniMax-M4-Highspeed",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {},
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ],
+              "defaultEffort": "max"
+            },
+            "adaptiveThinking": true,
+            "constraints": {
+              "thinkingOnly": true,
+              "samplingParametersDeprecated": true,
+              "forcedToolChoiceUnsupported": true
+            }
+          },
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 10,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 40,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cacheReadPrice",
+              "amount": 0.6,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "MiniMax 国内按量高速版，人民币每百万 token。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "MiniMax M4 Highspeed",
+              "description": "MiniMax M4 高速版，支持图像和视频输入，仅开放按量 API"
+            },
+            "recordedExtra": {},
+            "sourceRecord": "compute/providers/minimax.json#MiniMax-M4-Highspeed"
+          }
         }
       ],
       "metadata": {
@@ -19320,14 +19784,20 @@
           "request": {
             "reasoning": {
               "supportedEfforts": [
-                "none"
-              ]
+                "low",
+                "medium",
+                "high"
+              ],
+              "defaultEffort": "high"
+            },
+            "constraints": {
+              "thinkingOnly": true
             }
           },
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 1.36,
+              "amount": 0.7,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
@@ -19335,7 +19805,7 @@
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 4.18,
+              "amount": 2.1,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
@@ -19343,14 +19813,14 @@
             },
             {
               "sourceKey": "extra.cachedInputPrice",
-              "amount": 0.14,
+              "amount": 0.07,
               "currency": "USD",
               "unit": "million-tokens",
               "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "USD/百万 tokens 标准原价；发布后两周五折活动已结束。原厂窗口只取得 1M 简写，精确整数与输出上限保持未知；高强度思考返回 thinking/text chunk 数组，当前直连接入暂只暴露 none，未进行账号调用验收。",
+              "amount": "Mistral Standard，美元/百万 token。区域推理、Batch 与 Priority 另计。",
               "currency": "USD",
               "unit": "annotation",
               "verification": "officially-verified-access-contract"
@@ -19362,7 +19832,7 @@
           "metadata": {
             "attributes": {
               "displayName": "Mistral Large 4",
-              "description": "Mistral Large 4（Public Preview），原厂文档窗口为 1M 简写、精确整数及输出上限未取得证明；原厂高强度思考返回 chunk 数组，本接入暂使用 none"
+              "description": "Mistral Large 4，默认 high，最低 low，原厂流式思考块的显示待验"
             },
             "recordedExtra": {},
             "sourceRecord": "compute/providers/mistral.json#mistral-large-4"
@@ -20874,7 +21344,9 @@
           "gpt-5.4",
           "gpt-5.4-mini",
           "gpt-5.3-codex-spark",
-          "gpt-5.5"
+          "gpt-5.5",
+          "gpt-5.6-sol",
+          "gpt-5.6-terra"
         ]
       },
       "models": [
@@ -21132,88 +21604,6 @@
             },
             "recordedExtra": {},
             "sourceRecord": "compute/providers/openai-codex.json#gpt-reserve"
-          }
-        },
-        {
-          "apiModelId": "gpt-5.6-sol",
-          "modelRef": "openai:gpt-5.6-sol",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "contextWindow": {
-              "value": 272000,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openai-codex.json#gpt-5.6-sol",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {
-            "reasoning": {
-              "supportedEfforts": [
-                "low",
-                "medium",
-                "high",
-                "xhigh",
-                "max"
-              ],
-              "defaultEffort": "low"
-            }
-          },
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "GPT-5.6 Sol",
-              "description": "ChatGPT 订阅额度计费，新一代旗舰模型，复杂编程/计算机操作/网络安全能力最强，272K 上下文",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/openai-codex.json#gpt-5.6-sol"
-          }
-        },
-        {
-          "apiModelId": "gpt-5.6-terra",
-          "modelRef": "openai:gpt-5.6-terra",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "contextWindow": {
-              "value": 272000,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openai-codex.json#gpt-5.6-terra",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {
-            "reasoning": {
-              "supportedEfforts": [
-                "low",
-                "medium",
-                "high",
-                "xhigh",
-                "max"
-              ],
-              "defaultEffort": "medium"
-            }
-          },
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "GPT-5.6 Terra",
-              "description": "ChatGPT 订阅额度计费，均衡型模型，日常工作性能对齐 GPT-5.5 且成本更低，272K 上下文",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/openai-codex.json#gpt-5.6-terra"
           }
         },
         {
@@ -24107,7 +24497,9 @@
         "tombstones": [
           "stealth/ox-alpha",
           "openai/gpt-oss-120b:free",
-          "qwen/qwen3-coder:free"
+          "qwen/qwen3-coder:free",
+          "baidu/ernie-5.5-flash-preview:free",
+          "tencent/hy4-preview"
         ]
       },
       "models": [
@@ -24132,11 +24524,21 @@
               "verification": "officially-verified-access-contract"
             }
           },
-          "request": {},
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "high"
+              ],
+              "defaultEffort": "high"
+            },
+            "constraints": {
+              "thinkingOnly": true
+            }
+          },
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 1.36,
+              "amount": 0.7,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
@@ -24144,7 +24546,7 @@
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 4.18,
+              "amount": 2.1,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
@@ -24152,14 +24554,14 @@
             },
             {
               "sourceKey": "extra.cachedInputPrice",
-              "amount": 0.14,
+              "amount": 0.07,
               "currency": "USD",
               "unit": "million-tokens",
               "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "OpenRouter 官方 Models API 2026-10-28 快照；USD/token 乘 1000000；窗口与输出是该平台独立托管合同，不反写原厂或订阅接入。",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。",
               "currency": "USD",
               "unit": "annotation",
               "verification": "officially-verified-access-contract"
@@ -24196,7 +24598,7 @@
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 2,
+              "amount": 4,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
@@ -24204,7 +24606,7 @@
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 10,
+              "amount": 20,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
@@ -24212,14 +24614,14 @@
             },
             {
               "sourceKey": "extra.cachedInputPrice",
-              "amount": 0.1,
+              "amount": 0.2,
               "currency": "USD",
               "unit": "million-tokens",
               "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "OpenRouter 官方 Models API 2026-10-28 快照；USD/token 乘 1000000；窗口与输出是该平台独立托管合同，不反写原厂或订阅接入。",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。OpenRouter 仍列出 Vertex 端点，Google API 的转发安排另计。",
               "currency": "USD",
               "unit": "annotation",
               "verification": "officially-verified-access-contract"
@@ -24256,7 +24658,7 @@
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 2,
+              "amount": 0.3,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
@@ -24264,7 +24666,7 @@
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 10,
+              "amount": 8,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
@@ -24272,14 +24674,14 @@
             },
             {
               "sourceKey": "extra.cachedInputPrice",
-              "amount": 0.2,
+              "amount": 0.15,
               "currency": "USD",
               "unit": "million-tokens",
               "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "OpenRouter 官方 Models API 2026-10-28 快照；USD/token 乘 1000000；窗口与输出是该平台独立托管合同，不反写原厂或订阅接入。",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。",
               "currency": "USD",
               "unit": "annotation",
               "verification": "officially-verified-access-contract"
@@ -24316,7 +24718,7 @@
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 0.15,
+              "amount": 0.075,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
@@ -24324,7 +24726,7 @@
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 0.6,
+              "amount": 0.3,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
@@ -24332,14 +24734,14 @@
             },
             {
               "sourceKey": "extra.cachedInputPrice",
-              "amount": 0.015,
+              "amount": 0.0075,
               "currency": "USD",
               "unit": "million-tokens",
               "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "OpenRouter 官方 Models API 2026-10-28 快照；USD/token 乘 1000000；窗口与输出是该平台独立托管合同，不反写原厂或订阅接入。",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。UTC 15:00 至次日 01:00 输入/输出/缓存读为 0.075/0.3/0.0075，其他时段为 0.15/0.6/0.015。",
               "currency": "USD",
               "unit": "annotation",
               "verification": "officially-verified-access-contract"
@@ -24511,7 +24913,7 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -24519,7 +24921,21 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.15,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -24651,19 +25067,33 @@
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 0.75,
+              "amount": 0.825,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 3.75,
+              "amount": 4.125,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.0825,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -24727,7 +25157,7 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -24735,7 +25165,21 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.06,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -24787,7 +25231,7 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -24795,7 +25239,21 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.016,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -24844,7 +25302,7 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -24852,7 +25310,21 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.5,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -24911,26 +25383,33 @@
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 0.3,
+              "amount": 0.05,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 1.2,
+              "amount": 0.24,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.018,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "USD per 1M tokens; OpenRouter access-specific pricing.",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。",
               "currency": "USD",
               "unit": "annotation",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -24943,69 +25422,6 @@
             },
             "recordedExtra": {},
             "sourceRecord": "compute/providers/openrouter.json#deepseek/deepseek-v4.1-flash"
-          }
-        },
-        {
-          "apiModelId": "tencent/hy4-preview",
-          "modelRef": "tencent:hy4-preview",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "capabilities": {
-              "value": [
-                "chat",
-                "tool_use",
-                "reasoning"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openrouter.json#tencent/hy4-preview",
-              "verification": "inherited-not-reverified"
-            },
-            "maxOutputTokens": {
-              "value": 64000,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openrouter.json#tencent/hy4-preview",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 0.834,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 2.501,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.pricingNotes",
-              "amount": "USD per 1M tokens; OpenRouter access-specific pricing.",
-              "currency": "USD",
-              "unit": "annotation",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Tencent: Hy4 preview",
-              "description": "OpenRouter 官方公共目录模型；接入参数与计价以该平台为准"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/openrouter.json#tencent/hy4-preview"
           }
         },
         {
@@ -25036,8 +25452,8 @@
               "verification": "inherited-not-reverified"
             },
             "maxOutputTokens": {
-              "value": 943717,
-              "reason": "本次OpenRouter官方API原样返回独立context_length和top_provider.max_completion_tokens；接入值保留，不复制到原厂规格。顶层目录窗口与top_provider路由窗口不同，二者不得合并。",
+              "value": 943718,
+              "reason": "OpenRouter Models 的 top_provider 输出上限，实际路由可能更小",
               "evidence": "https://openrouter.ai/api/v1/models",
               "verification": "officially-verified-access-contract"
             }
@@ -25046,26 +25462,33 @@
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 0.15,
+              "amount": 0.075,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 0.5,
+              "amount": 0.25,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.015,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "USD per 1M tokens; OpenRouter access-specific pricing.",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。",
               "currency": "USD",
               "unit": "annotation",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -25103,26 +25526,33 @@
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 1.4,
+              "amount": 0.45,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 4.4,
+              "amount": 2,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "USD per 1M tokens; OpenRouter access-specific pricing.",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。缓存读 0 仅适用于公开目录所列的 Cloudflare 报价，其他端点另计。",
               "currency": "USD",
               "unit": "annotation",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -25175,26 +25605,33 @@
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 2.7,
+              "amount": 0.192,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 13.5,
+              "amount": 15.9,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.182,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "USD per 1M tokens; OpenRouter access-specific pricing.",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。",
               "currency": "USD",
               "unit": "annotation",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -25239,7 +25676,7 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -25247,14 +25684,28 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.1,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cacheWritePrice",
+              "amount": 2.5,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "USD per 1M tokens; OpenRouter access-specific pricing.",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。缓存写入按 5 分钟计，1 小时为 4。",
               "currency": "USD",
               "unit": "annotation",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -25299,7 +25750,7 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -25307,14 +25758,28 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.2,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cacheWritePrice",
+              "amount": 5,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "USD per 1M tokens; OpenRouter access-specific pricing.",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。缓存写入按 5 分钟计，1 小时为 8。",
               "currency": "USD",
               "unit": "annotation",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -25357,7 +25822,7 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -25365,14 +25830,28 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.1,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cacheWritePrice",
+              "amount": 2.5,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "USD per 1M tokens; OpenRouter access-specific pricing.",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。长上下文分界 min_prompt_tokens=272000，输入/输出/缓存读/写为 4/15/0.2/5。",
               "currency": "USD",
               "unit": "annotation",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -25410,10 +25889,10 @@
               "verification": "inherited-not-reverified"
             },
             "maxOutputTokens": {
-              "value": 16384,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openrouter.json#openrouter/auto",
-              "verification": "inherited-not-reverified"
+              "value": 65536,
+              "reason": "OpenRouter 动态路由的公开输出预算，具体限制随实际模型变化",
+              "evidence": "https://openrouter.ai/api/v1/models",
+              "verification": "officially-verified-access-contract"
             },
             "capabilities": {
               "value": [
@@ -25554,94 +26033,6 @@
             },
             "recordedExtra": {},
             "sourceRecord": "compute/providers/openrouter.json#baidu/ernie-light-dt-1.0-intl"
-          }
-        },
-        {
-          "apiModelId": "baidu/ernie-5.5-flash-preview:free",
-          "modelRef": null,
-          "binding": {
-            "kind": "access-local",
-            "reason": "official-openrouter-only-identity-no-native-contract-inheritance"
-          },
-          "overrides": {
-            "contextWindow": {
-              "value": 1024000,
-              "reason": "independent-openrouter-hosted-contract",
-              "evidence": "https://openrouter.ai/api/v1/models",
-              "verification": "officially-verified-access-contract"
-            },
-            "maxOutputTokens": {
-              "value": 921600,
-              "reason": "independent-openrouter-hosted-contract",
-              "evidence": "https://openrouter.ai/api/v1/models",
-              "verification": "officially-verified-access-contract"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "tool_use",
-                "long_context"
-              ],
-              "reason": "independent-openrouter-hosted-contract",
-              "evidence": "https://openrouter.ai/api/v1/models",
-              "verification": "officially-verified-access-contract"
-            },
-            "serviceType": {
-              "value": [
-                "chat"
-              ],
-              "reason": "independent-openrouter-hosted-contract",
-              "evidence": "https://openrouter.ai/api/v1/models",
-              "verification": "officially-verified-access-contract"
-            }
-          },
-          "request": {
-            "reasoning": {
-              "supportedEfforts": [
-                "high"
-              ],
-              "defaultEffort": "high"
-            },
-            "constraints": {
-              "thinkingOnly": true
-            }
-          },
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 0,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 0,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.pricingNotes",
-              "amount": "OpenRouter 官方 Models API 2026-11-16 快照；USD/token × 1000000；窗口、输出、effort 与计价属于独立托管合同，不反写原厂或订阅。 此为平台专属精确 ID；未绑定原厂规格、不参与自动路由，不推断百度国内端点可用。 当前平台明确 prompt/completion 均为 0；不据此承诺持续免费或账号额度。",
-              "currency": "USD",
-              "unit": "annotation",
-              "verification": "officially-verified-access-contract"
-            }
-          ],
-          "lifecycle": {
-            "status": "active"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "ERNIE-5.5-Flash-Preview (free)",
-              "description": "ERNIE-5.5-Flash-Preview (free)，OpenRouter 独立托管入口；参数与美元计价以平台目录为准"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/openrouter.json#baidu/ernie-5.5-flash-preview:free"
           }
         },
         {
@@ -25954,7 +26345,7 @@
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 2,
+              "amount": 4,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
@@ -25962,7 +26353,7 @@
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 10,
+              "amount": 20,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
@@ -25970,14 +26361,14 @@
             },
             {
               "sourceKey": "extra.cachedInputPrice",
-              "amount": 0.1,
+              "amount": 0.2,
               "currency": "USD",
               "unit": "million-tokens",
               "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "OpenRouter 官方 Models API 2026-11-16 快照；USD/token × 1000000；窗口、输出、effort 与计价属于独立托管合同，不反写原厂或订阅。",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。",
               "currency": "USD",
               "unit": "annotation",
               "verification": "officially-verified-access-contract"
@@ -26037,7 +26428,7 @@
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 1.5,
+              "amount": 1.425,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
@@ -26045,7 +26436,7 @@
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 4.5,
+              "amount": 4.275,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
@@ -26053,14 +26444,14 @@
             },
             {
               "sourceKey": "extra.cachedInputPrice",
-              "amount": 0.075,
+              "amount": 0.07125,
               "currency": "USD",
               "unit": "million-tokens",
               "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "OpenRouter 官方 Models API 2026-11-16 快照；USD/token × 1000000；窗口、输出、effort 与计价属于独立托管合同，不反写原厂或订阅。",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。",
               "currency": "USD",
               "unit": "annotation",
               "verification": "officially-verified-access-contract"
@@ -26638,8 +27029,15 @@
               "verification": "officially-verified-access-contract"
             },
             {
+              "sourceKey": "extra.cacheWritePrice",
+              "amount": 10,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
               "sourceKey": "extra.pricingNotes",
-              "amount": "OpenRouter Standard USD/百万 tokens。缓存写10；长输入阶从目录 min_prompt_tokens=272000 记录，输入16、输出60、缓存读0.80、缓存写20；Fast 使用独立端点费率。",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。长上下文分界 min_prompt_tokens=272000，输入/输出/缓存读/写为 16/60/0.8/20。",
               "currency": "USD",
               "unit": "annotation",
               "verification": "officially-verified-access-contract"
@@ -26828,7 +27226,7 @@
           "billing": [
             {
               "sourceKey": "inputPrice",
-              "amount": 0.024,
+              "amount": 0.02,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
@@ -26836,22 +27234,15 @@
             },
             {
               "sourceKey": "outputPrice",
-              "amount": 0.144,
+              "amount": 0.15,
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
               "verification": "officially-verified-access-contract"
             },
             {
-              "sourceKey": "extra.cachedInputPrice",
-              "amount": 0.0012,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "verification": "officially-verified-access-contract"
-            },
-            {
               "sourceKey": "extra.pricingNotes",
-              "amount": "OpenRouter Models 挂牌价，USD/百万 tokens；价格随端点和量化选择变化。",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。当前报价对应 Venice FP8，未单列缓存读，其他端点价格不混用。",
               "currency": "USD",
               "unit": "annotation",
               "verification": "officially-verified-access-contract"
@@ -26925,6 +27316,848 @@
             },
             "recordedExtra": {},
             "sourceRecord": "compute/providers/openrouter.json#google/gemini-4-neon"
+          }
+        },
+        {
+          "apiModelId": "moonshotai/kimi-k3.2-flash",
+          "modelRef": "moonshot:kimi-k3.2-flash",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {
+            "contextWindow": {
+              "value": 1048576,
+              "reason": "OpenRouter 公开端点共同支持的保守上限",
+              "evidence": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.2-flash/endpoints",
+              "verification": "officially-verified-access-contract"
+            },
+            "maxOutputTokens": {
+              "value": 943718,
+              "reason": "OpenRouter 公开端点共同支持的保守上限",
+              "evidence": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.2-flash/endpoints",
+              "verification": "officially-verified-access-contract"
+            },
+            "maxInputTokens": {
+              "value": null,
+              "reason": "OpenRouter 端点没有单列输入上限",
+              "evidence": "https://openrouter.ai/api/v1/models/moonshotai/kimi-k3.2-flash/endpoints",
+              "verification": "unknown-access-contract"
+            },
+            "capabilities": {
+              "value": [
+                "chat",
+                "reasoning",
+                "vision",
+                "tool_use",
+                "long_context",
+                "video_understanding"
+              ],
+              "reason": "按 OpenRouter 公共目录的模态、工具与推理参数映射",
+              "evidence": "https://openrouter.ai/api/v1/models",
+              "verification": "officially-verified-access-contract"
+            },
+            "serviceType": {
+              "value": [
+                "chat"
+              ],
+              "reason": "OpenRouter Chat Completions 文本输出",
+              "evidence": "https://openrouter.ai/api/v1/models",
+              "verification": "officially-verified-access-contract"
+            }
+          },
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "max",
+                "xhigh",
+                "high",
+                "medium",
+                "low"
+              ],
+              "defaultEffort": "max"
+            },
+            "constraints": {
+              "thinkingOnly": true,
+              "samplingParametersDeprecated": true,
+              "forcedToolChoiceUnsupported": true
+            }
+          },
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 0.3,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 1.2,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.006,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "Kimi K3.2 Flash",
+              "description": "Kimi K3.2 Flash，通过 OpenRouter 调用，限额与费用随端点变化"
+            },
+            "recordedExtra": {},
+            "sourceRecord": "compute/providers/openrouter.json#moonshotai/kimi-k3.2-flash"
+          }
+        },
+        {
+          "apiModelId": "tencent/hy4.1-flash",
+          "modelRef": "tencent:hy4-flash",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {
+            "contextWindow": {
+              "value": 1048576,
+              "reason": "OpenRouter 公开端点共同支持的保守上限",
+              "evidence": "https://openrouter.ai/api/v1/models/tencent/hy4.1-flash/endpoints",
+              "verification": "officially-verified-access-contract"
+            },
+            "maxOutputTokens": {
+              "value": 65536,
+              "reason": "OpenRouter 公开端点共同支持的保守上限",
+              "evidence": "https://openrouter.ai/api/v1/models/tencent/hy4.1-flash/endpoints",
+              "verification": "officially-verified-access-contract"
+            },
+            "maxInputTokens": {
+              "value": null,
+              "reason": "OpenRouter 端点没有单列输入上限",
+              "evidence": "https://openrouter.ai/api/v1/models/tencent/hy4.1-flash/endpoints",
+              "verification": "unknown-access-contract"
+            },
+            "capabilities": {
+              "value": [
+                "chat",
+                "reasoning",
+                "vision",
+                "tool_use",
+                "long_context"
+              ],
+              "reason": "按 OpenRouter 公共目录的模态、工具与推理参数映射",
+              "evidence": "https://openrouter.ai/api/v1/models",
+              "verification": "officially-verified-access-contract"
+            },
+            "serviceType": {
+              "value": [
+                "chat"
+              ],
+              "reason": "OpenRouter Chat Completions 文本输出",
+              "evidence": "https://openrouter.ai/api/v1/models",
+              "verification": "officially-verified-access-contract"
+            }
+          },
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "high",
+                "none"
+              ],
+              "defaultEffort": "high"
+            }
+          },
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 0.035,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 0.1405,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.0015,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。腾讯端点当前含折扣，其他端点费率有别。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "Tencent Hy4.1 Flash",
+              "description": "Tencent Hy4.1 Flash，通过 OpenRouter 调用，限额与费用随端点变化"
+            },
+            "recordedExtra": {},
+            "sourceRecord": "compute/providers/openrouter.json#tencent/hy4.1-flash"
+          }
+        },
+        {
+          "apiModelId": "anthropic/claude-opus-5.6",
+          "modelRef": "anthropic:claude-opus-5-6",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {
+            "contextWindow": {
+              "value": 1000000,
+              "reason": "OpenRouter 公开端点共同支持的保守上限",
+              "evidence": "https://openrouter.ai/api/v1/models/anthropic/claude-opus-5.6/endpoints",
+              "verification": "officially-verified-access-contract"
+            },
+            "maxOutputTokens": {
+              "value": 128000,
+              "reason": "OpenRouter 公开端点共同支持的保守上限",
+              "evidence": "https://openrouter.ai/api/v1/models/anthropic/claude-opus-5.6/endpoints",
+              "verification": "officially-verified-access-contract"
+            },
+            "capabilities": {
+              "value": [
+                "chat",
+                "reasoning",
+                "vision",
+                "tool_use",
+                "long_context"
+              ],
+              "reason": "按 OpenRouter 公共目录的模态、工具与推理参数映射",
+              "evidence": "https://openrouter.ai/api/v1/models",
+              "verification": "officially-verified-access-contract"
+            },
+            "serviceType": {
+              "value": [
+                "chat"
+              ],
+              "reason": "OpenRouter Chat Completions 文本输出",
+              "evidence": "https://openrouter.ai/api/v1/models",
+              "verification": "officially-verified-access-contract"
+            }
+          },
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "max",
+                "xhigh",
+                "high",
+                "medium",
+                "low"
+              ],
+              "defaultEffort": "medium"
+            },
+            "constraints": {
+              "thinkingOnly": true,
+              "samplingParametersDeprecated": true,
+              "forcedToolChoiceUnsupported": true
+            }
+          },
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 4,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 20,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.2,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cacheWritePrice",
+              "amount": 5,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。缓存写入按 5 分钟计，1 小时为 8。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "Claude Opus 5.6",
+              "description": "Claude Opus 5.6，通过 OpenRouter 调用，限额与费用随端点变化"
+            },
+            "recordedExtra": {},
+            "sourceRecord": "compute/providers/openrouter.json#anthropic/claude-opus-5.6"
+          }
+        },
+        {
+          "apiModelId": "anthropic/claude-sonnet-5.6",
+          "modelRef": "anthropic:claude-sonnet-5-6",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {
+            "contextWindow": {
+              "value": 1000000,
+              "reason": "OpenRouter 公开端点共同支持的保守上限",
+              "evidence": "https://openrouter.ai/api/v1/models/anthropic/claude-sonnet-5.6/endpoints",
+              "verification": "officially-verified-access-contract"
+            },
+            "maxOutputTokens": {
+              "value": 128000,
+              "reason": "OpenRouter 公开端点共同支持的保守上限",
+              "evidence": "https://openrouter.ai/api/v1/models/anthropic/claude-sonnet-5.6/endpoints",
+              "verification": "officially-verified-access-contract"
+            },
+            "capabilities": {
+              "value": [
+                "chat",
+                "reasoning",
+                "vision",
+                "tool_use",
+                "long_context"
+              ],
+              "reason": "按 OpenRouter 公共目录的模态、工具与推理参数映射",
+              "evidence": "https://openrouter.ai/api/v1/models",
+              "verification": "officially-verified-access-contract"
+            },
+            "serviceType": {
+              "value": [
+                "chat"
+              ],
+              "reason": "OpenRouter Chat Completions 文本输出",
+              "evidence": "https://openrouter.ai/api/v1/models",
+              "verification": "officially-verified-access-contract"
+            }
+          },
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "max",
+                "xhigh",
+                "high",
+                "medium",
+                "low"
+              ],
+              "defaultEffort": "medium"
+            },
+            "constraints": {
+              "thinkingOnly": true,
+              "samplingParametersDeprecated": true,
+              "forcedToolChoiceUnsupported": true
+            }
+          },
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 2,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 10,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.1,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cacheWritePrice",
+              "amount": 2.5,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。缓存写入按 5 分钟计，1 小时为 4。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "Claude Sonnet 5.6",
+              "description": "Claude Sonnet 5.6，通过 OpenRouter 调用，限额与费用随端点变化"
+            },
+            "recordedExtra": {},
+            "sourceRecord": "compute/providers/openrouter.json#anthropic/claude-sonnet-5.6"
+          }
+        },
+        {
+          "apiModelId": "google/gemini-helium",
+          "modelRef": "google:gemini-helium",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {
+            "contextWindow": {
+              "value": 1048576,
+              "reason": "OpenRouter 公开端点共同支持的保守上限",
+              "evidence": "https://openrouter.ai/api/v1/models/google/gemini-helium/endpoints",
+              "verification": "officially-verified-access-contract"
+            },
+            "maxOutputTokens": {
+              "value": 65536,
+              "reason": "OpenRouter 公开端点共同支持的保守上限",
+              "evidence": "https://openrouter.ai/api/v1/models/google/gemini-helium/endpoints",
+              "verification": "officially-verified-access-contract"
+            },
+            "capabilities": {
+              "value": [
+                "chat",
+                "reasoning",
+                "vision",
+                "tool_use",
+                "long_context",
+                "video_understanding",
+                "audio_understanding"
+              ],
+              "reason": "按 OpenRouter 公共目录的模态、工具与推理参数映射",
+              "evidence": "https://openrouter.ai/api/v1/models",
+              "verification": "officially-verified-access-contract"
+            },
+            "serviceType": {
+              "value": [
+                "chat"
+              ],
+              "reason": "OpenRouter Chat Completions 文本输出",
+              "evidence": "https://openrouter.ai/api/v1/models",
+              "verification": "officially-verified-access-contract"
+            }
+          },
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "xhigh",
+                "high",
+                "medium",
+                "low",
+                "minimal"
+              ],
+              "defaultEffort": "medium"
+            },
+            "constraints": {
+              "thinkingOnly": true,
+              "samplingParametersDeprecated": true
+            }
+          },
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 1.5,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 7.5,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.075,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。按普通端点估算，Flex 和 Priority 费率不同。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "Gemini Helium",
+              "description": "Gemini Helium，通过 OpenRouter 调用，限额与费用随端点变化"
+            },
+            "recordedExtra": {},
+            "sourceRecord": "compute/providers/openrouter.json#google/gemini-helium"
+          }
+        },
+        {
+          "apiModelId": "mistralai/mistral-5-flash",
+          "modelRef": "mistral:mistral-5-flash",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {
+            "contextWindow": {
+              "value": 1048576,
+              "reason": "OpenRouter 公开端点共同支持的保守上限",
+              "evidence": "https://openrouter.ai/api/v1/models/mistralai/mistral-5-flash/endpoints",
+              "verification": "officially-verified-access-contract"
+            },
+            "maxOutputTokens": {
+              "value": 262144,
+              "reason": "OpenRouter 公开端点共同支持的保守上限",
+              "evidence": "https://openrouter.ai/api/v1/models/mistralai/mistral-5-flash/endpoints",
+              "verification": "officially-verified-access-contract"
+            },
+            "maxInputTokens": {
+              "value": null,
+              "reason": "OpenRouter 端点没有单列输入上限",
+              "evidence": "https://openrouter.ai/api/v1/models/mistralai/mistral-5-flash/endpoints",
+              "verification": "unknown-access-contract"
+            },
+            "capabilities": {
+              "value": [
+                "chat",
+                "reasoning",
+                "vision",
+                "tool_use",
+                "long_context"
+              ],
+              "reason": "按 OpenRouter 公共目录的模态、工具与推理参数映射",
+              "evidence": "https://openrouter.ai/api/v1/models",
+              "verification": "officially-verified-access-contract"
+            },
+            "serviceType": {
+              "value": [
+                "chat"
+              ],
+              "reason": "OpenRouter Chat Completions 文本输出",
+              "evidence": "https://openrouter.ai/api/v1/models",
+              "verification": "officially-verified-access-contract"
+            }
+          },
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "max",
+                "high",
+                "low"
+              ],
+              "defaultEffort": "high"
+            },
+            "constraints": {
+              "thinkingOnly": true
+            }
+          },
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 0.084,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 0.24,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.01,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。当前路由含折扣，端点标记 discount=0.5。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "Mistral 5 Flash",
+              "description": "Mistral 5 Flash，通过 OpenRouter 调用，限额与费用随端点变化"
+            },
+            "recordedExtra": {},
+            "sourceRecord": "compute/providers/openrouter.json#mistralai/mistral-5-flash"
+          }
+        },
+        {
+          "apiModelId": "mistralai/mistral-5-nano",
+          "modelRef": "mistral:mistral-5-nano",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {
+            "contextWindow": {
+              "value": 1048576,
+              "reason": "OpenRouter 公开端点共同支持的保守上限",
+              "evidence": "https://openrouter.ai/api/v1/models/mistralai/mistral-5-nano/endpoints",
+              "verification": "officially-verified-access-contract"
+            },
+            "maxOutputTokens": {
+              "value": 262144,
+              "reason": "OpenRouter 公开端点共同支持的保守上限",
+              "evidence": "https://openrouter.ai/api/v1/models/mistralai/mistral-5-nano/endpoints",
+              "verification": "officially-verified-access-contract"
+            },
+            "maxInputTokens": {
+              "value": null,
+              "reason": "OpenRouter 端点没有单列输入上限",
+              "evidence": "https://openrouter.ai/api/v1/models/mistralai/mistral-5-nano/endpoints",
+              "verification": "unknown-access-contract"
+            },
+            "capabilities": {
+              "value": [
+                "chat",
+                "reasoning",
+                "vision",
+                "tool_use",
+                "long_context"
+              ],
+              "reason": "按 OpenRouter 公共目录的模态、工具与推理参数映射",
+              "evidence": "https://openrouter.ai/api/v1/models",
+              "verification": "officially-verified-access-contract"
+            },
+            "serviceType": {
+              "value": [
+                "chat"
+              ],
+              "reason": "OpenRouter Chat Completions 文本输出",
+              "evidence": "https://openrouter.ai/api/v1/models",
+              "verification": "officially-verified-access-contract"
+            }
+          },
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "max",
+                "high",
+                "low"
+              ],
+              "defaultEffort": "high"
+            },
+            "constraints": {
+              "thinkingOnly": true
+            }
+          },
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 0.042,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 0.12,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.005,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。当前路由含折扣，端点标记 discount=0.5。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "Mistral 5 Nano",
+              "description": "Mistral 5 Nano，通过 OpenRouter 调用，限额与费用随端点变化"
+            },
+            "recordedExtra": {},
+            "sourceRecord": "compute/providers/openrouter.json#mistralai/mistral-5-nano"
+          }
+        },
+        {
+          "apiModelId": "deepseek/deepseek-v4.1-flash-1214",
+          "modelRef": "deepseek:deepseek-v4.1-flash-1214",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {
+            "contextWindow": {
+              "value": 524288,
+              "reason": "OpenRouter 公开端点共同支持的保守上限",
+              "evidence": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints",
+              "verification": "officially-verified-access-contract"
+            },
+            "maxOutputTokens": {
+              "value": 32768,
+              "reason": "OpenRouter 公开端点共同支持的保守上限",
+              "evidence": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints",
+              "verification": "officially-verified-access-contract"
+            },
+            "maxInputTokens": {
+              "value": null,
+              "reason": "OpenRouter 端点没有单列输入上限",
+              "evidence": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash-1214/endpoints",
+              "verification": "unknown-access-contract"
+            },
+            "capabilities": {
+              "value": [
+                "chat",
+                "reasoning",
+                "vision",
+                "tool_use",
+                "long_context"
+              ],
+              "reason": "按 OpenRouter 公共目录的模态、工具与推理参数映射",
+              "evidence": "https://openrouter.ai/api/v1/models",
+              "verification": "officially-verified-access-contract"
+            },
+            "serviceType": {
+              "value": [
+                "chat"
+              ],
+              "reason": "OpenRouter Chat Completions 文本输出",
+              "evidence": "https://openrouter.ai/api/v1/models",
+              "verification": "officially-verified-access-contract"
+            }
+          },
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "max",
+                "high",
+                "low"
+              ],
+              "defaultEffort": "high"
+            },
+            "constraints": {
+              "forcedToolChoiceUnsupported": true
+            }
+          },
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 0.02,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 0.1,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cachedInputPrice",
+              "amount": 0.018,
+              "currency": "USD",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。采用各公开端点共同的保守窗口和输出预算，部分端点不支持强制工具。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "DeepSeek V4.1 Flash 1214",
+              "description": "DeepSeek V4.1 Flash 1214，通过 OpenRouter 调用，限额与费用随端点变化"
+            },
+            "recordedExtra": {},
+            "sourceRecord": "compute/providers/openrouter.json#deepseek/deepseek-v4.1-flash-1214"
           }
         }
       ],
@@ -27798,15 +29031,80 @@
             "reason": "exact-id-or-declared-alias"
           },
           "overrides": {},
-          "request": {},
-          "billing": [],
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "none",
+                "minimal",
+                "low",
+                "medium",
+                "high",
+                "xhigh",
+                "max"
+              ],
+              "defaultEffort": "high"
+            }
+          },
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 3,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 15,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cacheHitPrice",
+              "amount": 0.15,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.audioInputPrice",
+              "amount": 45,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.audioCachedInputPrice",
+              "amount": 2.25,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cacheStoragePricePerMillionTokenHour",
+              "amount": 0.017,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "火山方舟在线推理常规价，人民币每百万 token，缓存存储另按每百万 token 每小时计费。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
           "lifecycle": {
-            "status": "unknown"
+            "status": "active"
           },
           "metadata": {
             "attributes": {
               "displayName": "Doubao Seed Evolving",
-              "description": "Seed 系列持续迭代模型，通过固定 ID 获取最新版本，2026-09-09 更新"
+              "description": "Seed 系列滚动模型，2026-12-16 起支持音频输入，可理解图像、视频和音频"
             },
             "recordedExtra": {},
             "sourceRecord": "compute/providers/volcengine.json#doubao-seed-evolving"
@@ -29081,6 +30379,180 @@
             },
             "sourceRecord": "compute/providers/volcengine.json#doubao-seedance-2-0-260128"
           }
+        },
+        {
+          "apiModelId": "doubao-seed-2-2-turbo-261215",
+          "modelRef": "volcengine:doubao-seed-2-2-turbo-261215",
+          "binding": {
+            "kind": "exact",
+            "reason": "exact-id-or-declared-alias"
+          },
+          "overrides": {},
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "none",
+                "low",
+                "high",
+                "max"
+              ],
+              "defaultEffort": "high"
+            },
+            "constraints": {
+              "samplingParametersDeprecated": true
+            }
+          },
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 3,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 15,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cacheHitPrice",
+              "amount": 0.15,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.audioInputPrice",
+              "amount": 45,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.audioCachedInputPrice",
+              "amount": 2.25,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cacheStoragePricePerMillionTokenHour",
+              "amount": 0.017,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "火山方舟在线推理常规价，人民币每百万 token，缓存存储另按每百万 token 每小时计费。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "豆包 Seed 2.2 Turbo",
+              "description": "豆包 Seed 2.2 Turbo，火山方舟多模态推理与工具调用模型，支持图像、视频和音频输入"
+            },
+            "recordedExtra": {},
+            "sourceRecord": "compute/providers/volcengine.json#doubao-seed-2-2-turbo-261215"
+          }
+        },
+        {
+          "apiModelId": "coze-2-2-turbo-261215",
+          "modelRef": "volcengine:coze-2-2-turbo-261215",
+          "binding": {
+            "kind": "exact",
+            "reason": "exact-id-or-declared-alias"
+          },
+          "overrides": {},
+          "request": {
+            "reasoning": {
+              "supportedEfforts": [
+                "none",
+                "low",
+                "high",
+                "max"
+              ],
+              "defaultEffort": "high"
+            },
+            "constraints": {
+              "samplingParametersDeprecated": true
+            }
+          },
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 3,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 15,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cacheHitPrice",
+              "amount": 0.15,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.audioInputPrice",
+              "amount": 45,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.audioCachedInputPrice",
+              "amount": 2.25,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.cacheStoragePricePerMillionTokenHour",
+              "amount": 0.017,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "火山方舟在线推理常规价，人民币每百万 token，缓存存储另按每百万 token 每小时计费。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "Coze 2.2 Turbo",
+              "description": "Coze 2.2 Turbo，火山方舟多模态推理与工具调用模型，支持图像、视频和音频输入"
+            },
+            "recordedExtra": {},
+            "sourceRecord": "compute/providers/volcengine.json#coze-2-2-turbo-261215"
+          }
         }
       ],
       "metadata": {
@@ -29112,7 +30584,8 @@
           "reasoning"
         ],
         "tombstones": [
-          "grok-4-1-fast-reasoning"
+          "grok-4-1-fast-reasoning",
+          "grok-build-0.1"
         ]
       },
       "models": [
@@ -29157,7 +30630,7 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -29165,21 +30638,41 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.cachedInputPrice",
               "amount": 0.5,
               "currency": "USD",
               "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingTiers",
+              "amount": [
+                {
+                  "maxInputTokens": 199999,
+                  "inputPrice": 2,
+                  "outputPrice": 6,
+                  "cacheReadPrice": 0.5
+                },
+                {
+                  "maxInputTokens": 500000,
+                  "inputPrice": 4,
+                  "outputPrice": 12,
+                  "cacheReadPrice": 1
+                }
+              ],
+              "currency": "USD",
+              "unit": "tiered-source-unit",
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "Prices are per 1M tokens below 200K prompt tokens; above 200K, input and cache rates are 2x and output rates are 2x. No text output limit is documented.",
+              "amount": "每百万 token 以美元计价。提示词达到 200000 token 时，整次请求的输入、缓存读和输出均按基础费率的两倍计费。Batch 另享 20% 折扣。",
               "currency": "USD",
               "unit": "annotation",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -29255,7 +30748,7 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -29263,14 +30756,41 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.cachedInputPrice",
               "amount": 0.2,
               "currency": "USD",
               "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingTiers",
+              "amount": [
+                {
+                  "maxInputTokens": 199999,
+                  "inputPrice": 1.25,
+                  "outputPrice": 2.5,
+                  "cacheReadPrice": 0.2
+                },
+                {
+                  "maxInputTokens": 1000000,
+                  "inputPrice": 2.5,
+                  "outputPrice": 5,
+                  "cacheReadPrice": 0.4
+                }
+              ],
+              "currency": "USD",
+              "unit": "tiered-source-unit",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "每百万 token 以美元计价。提示词达到 200000 token 时，整次请求的输入、缓存读和输出均按基础费率的两倍计费。Batch 另享 20% 折扣。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -29291,92 +30811,6 @@
           }
         },
         {
-          "apiModelId": "grok-build-0.1",
-          "modelRef": null,
-          "binding": {
-            "kind": "access-local",
-            "reason": "精确身份未证实；保留接入本地字段，禁止normalized/stripped/family制造原厂绑定。"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/xai.json#grok-build-0.1",
-              "verification": "inherited-not-reverified"
-            },
-            "contextWindow": {
-              "value": 256000,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/xai.json#grok-build-0.1",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "code",
-                "agent",
-                "tool_use",
-                "structured_output"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/xai.json#grok-build-0.1",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTemperature": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/xai.json#grok-build-0.1",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/xai.json#grok-build-0.1",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 1,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 2,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.cachedInputPrice",
-              "amount": 0.2,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Grok Build 0.1",
-              "description": "xAI 面向 agentic coding 工作流的专用代码模型"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/xai.json#grok-build-0.1",
-            "automaticRouting": false
-          }
-        },
-        {
           "apiModelId": "grok-4.20-0309-reasoning",
           "modelRef": "xai:grok-4.20-0309-reasoning",
           "binding": {
@@ -29384,12 +30818,6 @@
             "reason": "exact-id-or-declared-alias"
           },
           "overrides": {
-            "contextWindow": {
-              "value": 1000000,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/xai.json#grok-4.20-0309-reasoning",
-              "verification": "inherited-not-reverified"
-            },
             "capabilities": {
               "value": [
                 "chat",
@@ -29418,7 +30846,7 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -29426,14 +30854,41 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.cachedInputPrice",
               "amount": 0.2,
               "currency": "USD",
               "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingTiers",
+              "amount": [
+                {
+                  "maxInputTokens": 199999,
+                  "inputPrice": 1.25,
+                  "outputPrice": 2.5,
+                  "cacheReadPrice": 0.2
+                },
+                {
+                  "maxInputTokens": 1000000,
+                  "inputPrice": 2.5,
+                  "outputPrice": 5,
+                  "cacheReadPrice": 0.4
+                }
+              ],
+              "currency": "USD",
+              "unit": "tiered-source-unit",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "每百万 token 以美元计价。提示词达到 200000 token 时，整次请求的输入、缓存读和输出均按基础费率的两倍计费。Batch 另享 20% 折扣。",
+              "currency": "USD",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -29476,6 +30931,10 @@
           "vision",
           "tts",
           "asr"
+        ],
+        "tombstones": [
+          "mimo-v2.5-pro",
+          "mimo-v2.5"
         ]
       },
       "models": [
@@ -29686,52 +31145,6 @@
             },
             "recordedExtra": {},
             "sourceRecord": "compute/providers/xiaomi.json#mimo-x-pro-preview"
-          }
-        },
-        {
-          "apiModelId": "mimo-v2.5-pro",
-          "modelRef": "xiaomi:mimo-v2.5-pro",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 3,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 6,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.cachedInputPrice",
-              "amount": 0.025,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "MiMo-V2.5-Pro",
-              "description": "小米 MiMo-V2.5-Pro，1M 上下文，1T MoE 参数，计划于 2026-10-21 下线"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/xiaomi.json#mimo-v2.5-pro"
           }
         },
         {
@@ -33344,6 +34757,148 @@
             "recordedExtra": {},
             "sourceRecord": "compute/coding-plans/dashscope-token-plan.json#qwen4-max"
           }
+        },
+        {
+          "apiModelId": "qwen4-35b-a3b",
+          "modelRef": "qwen:qwen4-35b-a3b",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {
+            "contextWindow": {
+              "value": 1000000,
+              "reason": "local-planning-budget-from-origin-model-not-plan-limit",
+              "evidence": "https://help.aliyun.com/zh/model-studio/qwen4-35b-a3b",
+              "verification": "local-policy-not-vendor-limit-proof"
+            },
+            "maxOutputTokens": {
+              "value": 128000,
+              "reason": "local-planning-budget-from-origin-model-not-plan-limit",
+              "evidence": "https://help.aliyun.com/zh/model-studio/qwen4-35b-a3b",
+              "verification": "local-policy-not-vendor-limit-proof"
+            },
+            "capabilities": {
+              "value": [
+                "chat",
+                "reasoning",
+                "vision"
+              ],
+              "reason": "百炼 Token Plan 上线记录只明确文本生成、推理和视觉理解",
+              "evidence": "https://help.aliyun.com/zh/model-studio/token-plan-product-updates",
+              "verification": "officially-verified-access-contract"
+            }
+          },
+          "request": {},
+          "billing": [],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "Qwen4-35B-A3B (Token Plan)",
+              "description": "Qwen4-35B-A3B，百炼北京 Token Plan，推理、视觉理解和文本生成，按套餐额度扣费",
+              "source": "preset"
+            },
+            "recordedExtra": {},
+            "sourceRecord": "compute/coding-plans/dashscope-token-plan.json#qwen4-35b-a3b"
+          }
+        },
+        {
+          "apiModelId": "deepseek-v4.1-flash-1214",
+          "modelRef": "deepseek:deepseek-v4.1-flash-1214",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {
+            "contextWindow": {
+              "value": 1000000,
+              "reason": "local-planning-budget-from-origin-model-not-plan-limit",
+              "evidence": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+              "verification": "local-policy-not-vendor-limit-proof"
+            },
+            "maxOutputTokens": {
+              "value": 384000,
+              "reason": "local-planning-budget-from-origin-model-not-plan-limit",
+              "evidence": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+              "verification": "local-policy-not-vendor-limit-proof"
+            },
+            "capabilities": {
+              "value": [
+                "chat",
+                "reasoning",
+                "vision"
+              ],
+              "reason": "百炼 Token Plan 上线记录只明确文本生成、推理和视觉理解",
+              "evidence": "https://help.aliyun.com/zh/model-studio/token-plan-product-updates",
+              "verification": "officially-verified-access-contract"
+            }
+          },
+          "request": {},
+          "billing": [],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "DeepSeek V4.1 Flash 1214 (Token Plan)",
+              "description": "DeepSeek V4.1 Flash 1214，百炼北京 Token Plan，推理、视觉理解和文本生成，按套餐额度扣费",
+              "source": "preset"
+            },
+            "recordedExtra": {},
+            "sourceRecord": "compute/coding-plans/dashscope-token-plan.json#deepseek-v4.1-flash-1214"
+          }
+        },
+        {
+          "apiModelId": "glm-5.4",
+          "modelRef": "zhipu:glm-5.4",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {
+            "contextWindow": {
+              "value": 1000000,
+              "reason": "local-planning-budget-from-origin-model-not-plan-limit",
+              "evidence": "https://docs.bigmodel.cn/cn/guide/models/glm-5.4.md",
+              "verification": "local-policy-not-vendor-limit-proof"
+            },
+            "maxOutputTokens": {
+              "value": 128000,
+              "reason": "local-planning-budget-from-origin-model-not-plan-limit",
+              "evidence": "https://docs.bigmodel.cn/cn/guide/models/glm-5.4.md",
+              "verification": "local-policy-not-vendor-limit-proof"
+            },
+            "capabilities": {
+              "value": [
+                "chat",
+                "reasoning",
+                "vision"
+              ],
+              "reason": "百炼 Token Plan 上线记录只明确文本生成、推理和视觉理解",
+              "evidence": "https://help.aliyun.com/zh/model-studio/token-plan-product-updates",
+              "verification": "officially-verified-access-contract"
+            }
+          },
+          "request": {
+            "constraints": {
+              "thinkingOnly": true
+            }
+          },
+          "billing": [],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "GLM-5.4 (Token Plan)",
+              "description": "GLM-5.4，百炼北京 Token Plan，推理、视觉理解和文本生成，按套餐额度扣费",
+              "source": "preset"
+            },
+            "recordedExtra": {},
+            "sourceRecord": "compute/coding-plans/dashscope-token-plan.json#glm-5.4"
+          }
         }
       ],
       "metadata": {
@@ -33531,7 +35086,6 @@
         "accessMode": "coding-plan",
         "services": [
           "chat",
-          "fast",
           "reasoning",
           "image_gen",
           "tts",
@@ -33547,7 +35101,11 @@
           }
         },
         "tombstones": [
-          "MiniMax-M3.1-Flash-Preview"
+          "MiniMax-M3.1-Flash-Preview",
+          "MiniMax-M2.7",
+          "MiniMax-M2.7-highspeed",
+          "MiniMax-M2.5",
+          "MiniMax-M2.5-highspeed"
         ]
       },
       "models": [
@@ -33635,52 +35193,6 @@
             },
             "recordedExtra": {},
             "sourceRecord": "compute/coding-plans/minimax-coding.json#MiniMax-M3"
-          }
-        },
-        {
-          "apiModelId": "MiniMax-M2.7",
-          "modelRef": "minimax:MiniMax-M2.7",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "MiniMax M2.7 (Token Plan)",
-              "description": "MiniMax 新一代旗舰模型，Token Plan 核心文本模型，5 小时滚动窗口计费。Starter 600次/5h，Plus 1500次/5h，Max 4500次/5h；官网通知：2026-10-19 起该名称的请求统一路由至 M3.1 Flash Preview，原名称保留为兼容入口",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/coding-plans/minimax-coding.json#MiniMax-M2.7"
-          }
-        },
-        {
-          "apiModelId": "MiniMax-M2.7-highspeed",
-          "modelRef": "minimax:MiniMax-M2.7-highspeed",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "MiniMax M2.7 高速版 (Token Plan)",
-              "description": "MiniMax M2.7 极速版，极速套餐专用。Plus-极速 1500次/5h，Max-极速 4500次/5h，Ultra-极速 30000次/5h；官网通知：2026-10-19 起该名称的请求统一路由至 M3.1 Flash Preview，原名称保留为兼容入口",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/coding-plans/minimax-coding.json#MiniMax-M2.7-highspeed"
           }
         },
         {
@@ -34220,6 +35732,59 @@
             "recordedExtra": {},
             "sourceRecord": "compute/coding-plans/moonshot-coding.json#kimi-for-coding",
             "automaticRouting": false
+          }
+        },
+        {
+          "apiModelId": "k3.2-flash",
+          "modelRef": "moonshot:kimi-k3.2-flash",
+          "binding": {
+            "kind": "exact",
+            "reason": "official-exact-model-identity"
+          },
+          "overrides": {
+            "contextWindow": {
+              "value": 1048576,
+              "reason": "documented-subscription-tier-cap",
+              "evidence": "https://www.kimi.com/code/docs/en/kimi-code/models",
+              "verification": "officially-verified-access-contract"
+            },
+            "maxOutputTokens": {
+              "value": null,
+              "reason": "subscription-output-limit-not-documented",
+              "evidence": "https://www.kimi.com/code/docs/en/kimi-code/models"
+            }
+          },
+          "request": {
+            "constraints": {
+              "thinkingOnly": true,
+              "samplingParametersDeprecated": true
+            },
+            "thinking": {
+              "default": "enabled",
+              "disableSupported": false,
+              "preserveReasoningContent": true
+            },
+            "reasoning": {
+              "supportedEfforts": [
+                "low",
+                "high",
+                "max"
+              ],
+              "defaultEffort": "high"
+            }
+          },
+          "billing": [],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "Kimi K3.2 Flash",
+              "description": "Kimi Code K3.2 Flash，Plus 或旧版 Andante 及以上，最多 1048576 上下文，默认 high，输出上限未公布",
+              "source": "preset"
+            },
+            "recordedExtra": {},
+            "sourceRecord": "compute/coding-plans/moonshot-coding.json#k3.2-flash"
           }
         }
       ],
@@ -35915,5 +37480,5 @@
     "authority": "catalog/v2/catalog.json",
     "verification": "migration-preserves-existing-evidence"
   },
-  "digest": "24887426495390bdddd034ac9f0f988eabb5393dfc2e642c830dbd465c602b21"
+  "digest": "04f0fda96fec49049f659f87943462b7179009209e63d0bcaf5b40044d438d45"
 }

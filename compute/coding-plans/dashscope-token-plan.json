@@ -573,6 +573,59 @@
         }
       },
       "source": "preset"
+    },
+    {
+      "modelName": "qwen4-35b-a3b",
+      "displayName": "Qwen4-35B-A3B (Token Plan)",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "Qwen4-35B-A3B，百炼北京 Token Plan，推理、视觉理解和文本生成，按套餐额度扣费",
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision"
+      ],
+      "source": "preset"
+    },
+    {
+      "modelName": "deepseek-v4.1-flash-1214",
+      "displayName": "DeepSeek V4.1 Flash 1214 (Token Plan)",
+      "serviceType": [
+        "chat",
+        "reasoning",
+        "vision"
+      ],
+      "description": "DeepSeek V4.1 Flash 1214，百炼北京 Token Plan，推理、视觉理解和文本生成，按套餐额度扣费",
+      "contextWindow": 1000000,
+      "maxOutputTokens": 384000,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision"
+      ],
+      "source": "preset"
+    },
+    {
+      "modelName": "glm-5.4",
+      "displayName": "GLM-5.4 (Token Plan)",
+      "serviceType": [
+        "chat"
+      ],
+      "description": "GLM-5.4，百炼北京 Token Plan，推理、视觉理解和文本生成，按套餐额度扣费",
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
+      "capabilities": [
+        "chat",
+        "reasoning",
+        "vision"
+      ],
+      "source": "preset",
+      "extra": {
+        "thinkingOnly": true
+      }
     }
   ]
 }
