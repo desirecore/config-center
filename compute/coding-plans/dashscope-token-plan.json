@@ -534,7 +534,7 @@
       "serviceType": [
         "chat"
       ],
-      "description": "百炼 Token Plan，智谱 GLM-4.7，200K 上下文",
+      "description": "GLM-4.7，百炼 Token Plan 兼容预设，当前权限与限额需按账号确认",
       "contextWindow": 200000,
       "maxOutputTokens": 131072,
       "capabilities": [
