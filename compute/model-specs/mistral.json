@@ -58,7 +58,7 @@
       },
       "id": "mistral-medium-3.5",
       "spec": {
-        "contextWindow": 262144,
+        "contextWindow": 256000,
         "capabilities": [
           "chat",
           "reasoning",
@@ -112,7 +112,7 @@
       },
       "id": "mistral-small-latest",
       "spec": {
-        "contextWindow": 262144,
+        "contextWindow": 256000,
         "capabilities": [
           "chat",
           "code",

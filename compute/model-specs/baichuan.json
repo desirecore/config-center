@@ -24,7 +24,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 0.3,
         "description": "Baichuan-M3-Plus，32K 上下文"
       }
     },
@@ -50,7 +49,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 0.3,
         "description": "Baichuan-M3，32K 上下文"
       }
     },
@@ -75,7 +73,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 0.3,
         "description": "Baichuan-M2-Plus，32K 上下文"
       }
     },
@@ -99,7 +96,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 0.3,
         "description": "Baichuan-M2，32K 上下文"
       }
     }

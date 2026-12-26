@@ -25,7 +25,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
         "description": "Qwen3.7 Max，纯文本模型，100 万上下文，131072 最大输出；当前版本等同 2026-05-20 快照"
       }
@@ -218,8 +217,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 0.6,
-        "defaultTopP": 0.95,
         "supportsReasoning": true,
         "description": "通义千问 Qwen3.8 Max 稳定版，100 万上下文，支持视觉与视频理解"
       },
@@ -272,8 +269,6 @@
           "reasoning",
           "vision"
         ],
-        "defaultTemperature": 0.6,
-        "defaultTopP": 0.95,
         "supportsReasoning": true,
         "extra": {
           "thinkingDefault": true,
@@ -381,7 +376,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
         "description": "通义千问 Qwen3.7 Plus 高性价比多模态模型，100 万上下文"
       },
@@ -523,7 +517,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 0.6,
         "supportsReasoning": true
       }
     },
@@ -548,7 +541,6 @@
           "chat",
           "vision"
         ],
-        "defaultTemperature": 0.6,
         "supportsReasoning": true
       }
     },
@@ -578,7 +570,6 @@
           "chat",
           "vision"
         ],
-        "defaultTemperature": 0.6,
         "supportsReasoning": true,
         "description": "通义千问3.6 Flash，高性价比多模态模型，100万上下文"
       }
@@ -630,7 +621,6 @@
         "serviceType": [
           "vision"
         ],
-        "defaultTemperature": 0.7,
         "description": "通义千问3代视觉模型Plus版，支持图像理解"
       }
     },
@@ -1055,7 +1045,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 0.7,
         "description": "Qwen3.5 35B-A3B MoE 模型（35B 总参/3B 激活），262144 token 上下文"
       }
     },
@@ -1081,7 +1070,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 0.7,
         "description": "Qwen3.5 27B Dense 模型，262144 token 上下文"
       }
     },
@@ -1097,7 +1085,6 @@
       "id": "qwen3-coder-480b",
       "spec": {
         "contextWindow": 262144,
-        "maxOutputTokens": 262144,
         "capabilities": [
           "chat",
           "code",
@@ -1124,7 +1111,6 @@
       "id": "qwen3-235b",
       "spec": {
         "contextWindow": 262144,
-        "maxOutputTokens": 262144,
         "capabilities": [
           "chat",
           "code",

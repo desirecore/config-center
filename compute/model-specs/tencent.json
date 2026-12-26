@@ -3,7 +3,6 @@
   "specs": [
     {
       "displayName": "Tencent Hy4 Preview",
-      "family": "hy4-preview",
       "match": {
         "exact": [
           "hy4-preview",
@@ -24,7 +23,6 @@
           "chat"
         ],
         "description": "Tencent Hy4 Preview，通过 TokenHub 提供；既有 Hunyuan Provider 端点可用性尚未确认",
-        "contextWindow": 1048576,
         "releasedAt": "2026-08-28"
       }
     },
