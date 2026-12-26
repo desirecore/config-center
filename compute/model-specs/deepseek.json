@@ -105,8 +105,8 @@
       "displayName": "DeepSeek Chat",
       "family": "deepseek-chat",
       "match": {
-        "patterns": [
-          "deepseek-chat*"
+        "exact": [
+          "deepseek-chat"
         ]
       },
       "id": "deepseek-chat",
@@ -116,22 +116,22 @@
         "capabilities": [
           "chat",
           "code",
-          "reasoning",
           "multilingual",
           "tool_use"
         ],
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1
+        "defaultTemperature": 1,
+        "supportsReasoning": false
       }
     },
     {
       "displayName": "DeepSeek Reasoner",
       "family": "deepseek-reasoner",
       "match": {
-        "patterns": [
-          "deepseek-reasoner*"
+        "exact": [
+          "deepseek-reasoner"
         ]
       },
       "id": "deepseek-reasoner",
@@ -332,12 +332,12 @@
           "supportsThinking": true,
           "thinkingDefault": true
         },
-        "description": "DeepSeek V4 Flash 实验性视觉版本，支持文本与图像输入，文本能力与 V4 Flash 一致"
+        "description": "DeepSeek V4 Flash 视觉实验版，原厂已下线，旧 API ID 转发至 deepseek-flash。"
       },
       "routing": {
         "tier": "lightweight",
         "routingPriority": 35,
-        "eligibleForAgent": true,
+        "eligibleForAgent": false,
         "defaultReference": false,
         "reasoning": {
           "supportedModes": [

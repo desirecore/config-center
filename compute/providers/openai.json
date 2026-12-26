@@ -147,7 +147,7 @@
         "imageInputPrice": 8,
         "textCachedInputPrice": 1.25,
         "imageCachedInputPrice": 2,
-        "pricingNotes": "Text input $5/M tokens, image input $8/M tokens, image output $30/M tokens; quality supports low, medium, high, xhigh, max, auto."
+        "pricingNotes": "OpenAI Standard 每百万 token 文本输入 5、图像输入 8、图像输出 30 美元。文本和图像缓存价仅适用于通过 Responses API 生成的图像，Image API 不享受该折扣。"
       }
     },
     {
@@ -170,7 +170,7 @@
         "imageInputPrice": 8,
         "textCachedInputPrice": 1.25,
         "imageCachedInputPrice": 2,
-        "pricingNotes": "Text input $5/M tokens, image input $8/M tokens, image output $30/M tokens; quality supports low, medium, high, xhigh, max, auto."
+        "pricingNotes": "OpenAI Standard 每百万 token 文本输入 5、图像输入 8、图像输出 30 美元。文本和图像缓存价仅适用于通过 Responses API 生成的图像，Image API 不享受该折扣。"
       }
     },
     {
@@ -569,7 +569,7 @@
         "textCachedInputPrice": 1.25,
         "imageCachedInputPrice": 2,
         "snapshot": "gpt-image-2-2026-04-21",
-        "pricingNotes": "Text input is $5/M tokens, image input is $8/M tokens, image output is $30/M tokens."
+        "pricingNotes": "OpenAI Standard 每百万 token 文本输入 5、图像输入 8、图像输出 30 美元。文本和图像缓存价仅适用于通过 Responses API 生成的图像，Image API 不享受该折扣。"
       }
     },
     {

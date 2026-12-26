@@ -18,7 +18,8 @@
     "gemini-3.1-flash-lite-preview",
     "gemini-2.5-pro",
     "gemini-2.5-flash",
-    "gemini-4-argon"
+    "gemini-4-argon",
+    "text-embedding-005"
   ],
   "models": [
     {
@@ -242,10 +243,12 @@
       "capabilities": [
         "chat",
         "reasoning",
-        "code",
         "vision",
-        "ultra_long_context",
+        "video_understanding",
+        "audio_understanding",
+        "code",
         "tool_use",
+        "long_context",
         "fast"
       ],
       "inputPrice": 0.25,
@@ -258,7 +261,17 @@
           "inputCacheRead": 0.025,
           "audioInputCacheRead": 0.05,
           "storagePerMillionTokensPerHour": 1
-        }
+        },
+        "reasoning": {
+          "supportedEfforts": [
+            "minimal",
+            "low",
+            "medium",
+            "high"
+          ],
+          "defaultEffort": "minimal"
+        },
+        "thinkingOnly": true
       }
     },
     {
@@ -321,21 +334,6 @@
           "storagePerMillionTokensPerHour": 1
         }
       }
-    },
-    {
-      "modelName": "text-embedding-005",
-      "displayName": "Text Embedding 005",
-      "serviceType": [
-        "embedding"
-      ],
-      "description": "Google 文本嵌入模型，768维度",
-      "contextWindow": 2048,
-      "capabilities": [
-        "text_embedding",
-        "semantic_search"
-      ],
-      "inputPrice": 0.1,
-      "extra": {}
     },
     {
       "modelName": "gemini-4-hydrogen",

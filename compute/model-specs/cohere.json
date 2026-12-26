@@ -2,7 +2,6 @@
   "description": "Cohere 系列模型规格。参数来源：config-center compute/providers/cohere.json。包含对话、Embedding 和 Rerank 三类服务。",
   "specs": [
     {
-      "id": "rerank-v4.0-fast",
       "displayName": "Rerank 4 Fast",
       "family": "rerank-v4.0-fast",
       "match": {
@@ -10,6 +9,7 @@
           "rerank-v4.0-fast"
         ]
       },
+      "id": "rerank-v4.0-fast",
       "spec": {
         "capabilities": [
           "rerank",
@@ -18,11 +18,11 @@
         "serviceType": [
           "rerank"
         ],
-        "description": "Rerank 4 Fast"
+        "description": "Rerank 4 Fast",
+        "contextWindow": 32000
       }
     },
     {
-      "id": "embed-v5.0-fast",
       "displayName": "Embed 5 Fast",
       "family": "embed-v5.0-fast",
       "match": {
@@ -30,6 +30,7 @@
           "embed-v5.0-fast"
         ]
       },
+      "id": "embed-v5.0-fast",
       "spec": {
         "capabilities": [
           "text_embedding",
@@ -56,7 +57,6 @@
       }
     },
     {
-      "id": "rerank-v4.0-pro",
       "displayName": "Rerank 4 Pro",
       "family": "rerank-v4.0-pro",
       "match": {
@@ -64,6 +64,7 @@
           "rerank-v4.0-pro"
         ]
       },
+      "id": "rerank-v4.0-pro",
       "spec": {
         "capabilities": [
           "rerank",
@@ -72,11 +73,11 @@
         "serviceType": [
           "rerank"
         ],
-        "description": "Rerank 4 Pro"
+        "description": "Rerank 4 Pro",
+        "contextWindow": 32000
       }
     },
     {
-      "id": "embed-v5.0-pro",
       "displayName": "Embed 5 Pro",
       "family": "embed-v5.0-pro",
       "match": {
@@ -84,6 +85,7 @@
           "embed-v5.0-pro"
         ]
       },
+      "id": "embed-v5.0-pro",
       "spec": {
         "capabilities": [
           "text_embedding",
@@ -110,7 +112,6 @@
       }
     },
     {
-      "id": "command-a-plus-05-2026",
       "displayName": "Command A+",
       "family": "command-a-plus-05-2026",
       "match": {
@@ -118,6 +119,7 @@
           "command-a-plus-05-2026"
         ]
       },
+      "id": "command-a-plus-05-2026",
       "spec": {
         "capabilities": [
           "chat",
@@ -137,15 +139,16 @@
       }
     },
     {
-      "id": "north-mini-code-1-0",
       "displayName": "North Mini Code",
       "family": "north-mini-code-1-0",
       "match": {
         "exact": [
           "north-mini-code-1-0",
-          "north-mini-code"
+          "north-mini-code",
+          "north-mini-code-1.0"
         ]
       },
+      "id": "north-mini-code-1-0",
       "spec": {
         "contextWindow": 256000,
         "maxOutputTokens": 64000,
@@ -157,18 +160,19 @@
         "serviceType": [
           "chat"
         ],
-        "description": "Cohere North Mini Code 1.0，原厂API精确ID为north-mini-code-1-0；north-mini-code仅保留本仓历史配置匹配，不声明原厂接受该简称"
+        "description": "Cohere North Mini Code 1.0，原厂模型名 north-mini-code-1.0，短名仅供既有配置匹配"
       }
     },
     {
-      "id": "north-small-translate-1-0",
       "displayName": "North Small Translate 1.0",
       "family": "north-small-translate-1-0",
       "match": {
         "exact": [
-          "north-small-translate-1-0"
+          "north-small-translate-1-0",
+          "north-small-translate-1.0"
         ]
       },
+      "id": "north-small-translate-1-0",
       "spec": {
         "serviceType": [
           "chat"
@@ -177,11 +181,12 @@
           "chat",
           "multilingual"
         ],
-        "description": "Cohere原厂机器翻译模型，支持50多种语言；官网窗口与输出为16k简写，本轮不猜测精确整数。只登记共享规格，原生接入与账号权限需独立验证"
+        "description": "Cohere North Small Translate 1.0，原厂模型名 north-small-translate-1.0，面向 50 多种语言的文本翻译",
+        "contextWindow": 16000,
+        "maxOutputTokens": 16000
       }
     },
     {
-      "id": "command-a-03-2025",
       "displayName": "Command A",
       "family": "command-a-03-2025",
       "match": {
@@ -190,6 +195,7 @@
           "cohere/command-a"
         ]
       },
+      "id": "command-a-03-2025",
       "spec": {
         "contextWindow": 256000,
         "maxOutputTokens": 8000,
@@ -208,7 +214,6 @@
       }
     },
     {
-      "id": "command-r7b-12-2024",
       "displayName": "Command R7B",
       "family": "command-r7b",
       "match": {
@@ -219,6 +224,7 @@
           "command-r7b*"
         ]
       },
+      "id": "command-r7b-12-2024",
       "spec": {
         "contextWindow": 128000,
         "maxOutputTokens": 4000,
@@ -237,7 +243,6 @@
       }
     },
     {
-      "id": "embed-v4.0",
       "displayName": "Embed V4",
       "family": "embed-v4",
       "match": {
@@ -248,6 +253,7 @@
           "embed-v4*"
         ]
       },
+      "id": "embed-v4.0",
       "spec": {
         "contextWindow": 128000,
         "capabilities": [
@@ -270,7 +276,6 @@
       }
     },
     {
-      "id": "rerank-v3.5",
       "displayName": "Rerank V3.5",
       "family": "rerank-v3",
       "match": {
@@ -281,6 +286,7 @@
           "rerank-v3*"
         ]
       },
+      "id": "rerank-v3.5",
       "spec": {
         "contextWindow": 4096,
         "capabilities": [
