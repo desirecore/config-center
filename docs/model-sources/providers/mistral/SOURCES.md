@@ -210,6 +210,12 @@ Small 4 原厂别名和 256K 上下文。 [官方资料](https://docs.mistral.ai
 
 Medium 3.5 的原厂 API 请求 ID、latest 别名与 2027-04-30 退役日期。 [官方资料](https://docs.mistral.ai/models/mistral-medium-3-5-26-04.md)
 
+## 2026-12-26 批次 160
+
+### mistral-medium-eos-v160
+
+[官方原文](https://docs.mistral.ai/models/mistral-medium-3-5-26-04.md) · `fetched`。Medium 3.5 4 月 28 日上线，后于 10 月 31 日弃用，2027-04-30 退役。列出 API 主名和别名。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -593,6 +599,16 @@ Medium 3.5 的原厂 API 请求 ID、latest 别名与 2027-04-30 退役日期。
       "kind": "official-doc",
       "scope": "Medium 3.5 的原厂 API 请求 ID、latest 别名与 2027-04-30 退役日期。",
       "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "f37c4563e8972ad7612a54ee0c021a29a1fc9c607a9beea7df1d3892a08ff8d3"
+    },
+    {
+      "id": "mistral-medium-eos-v160",
+      "url": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04.md",
+      "resolvedUrl": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04.md",
+      "kind": "official-announcement",
+      "retrieval": "fetched",
+      "scope": "Medium 3.5 4 月 28 日上线，后于 10 月 31 日弃用，2027-04-30 退役。列出 API 主名和别名。",
       "checkedAt": "2026-12-26",
       "contentSha256": "f37c4563e8972ad7612a54ee0c021a29a1fc9c607a9beea7df1d3892a08ff8d3"
     }

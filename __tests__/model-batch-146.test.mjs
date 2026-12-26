@@ -23,7 +23,7 @@ test('OpenAI 原厂预置移除到期型号和快照，保留历史规格', () =
     assert.ok(models.every(row => row.modelName !== id && row.modelName !== snapshot), id)
     assert.equal(findSpec(`openai:${id}`).lifecycle.status, 'historical')
   }
-  for (const id of ['gpt-5.4-mini', 'gpt-5.4-nano', 'gpt-5.5']) {
+  for (const id of ['gpt-5.4-mini', 'gpt-6-luna', 'gpt-5.5']) {
     assert.ok(models.some(row => row.modelName === id), id)
     assert.ok(!tombstones.includes(id), id)
   }

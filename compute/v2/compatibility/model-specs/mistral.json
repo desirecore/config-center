@@ -48,12 +48,12 @@
     },
     {
       "displayName": "Mistral Medium 3.5",
-      "family": "mistral-medium-3-5",
       "match": {
         "exact": [
-          "mistral-medium-3-5",
           "mistral-medium-3.5",
-          "mistral-medium-latest"
+          "mistral-medium-3-5",
+          "mistral-medium-latest",
+          "mistral-medium-3-5-26-04"
         ]
       },
       "id": "mistral-medium-3.5",

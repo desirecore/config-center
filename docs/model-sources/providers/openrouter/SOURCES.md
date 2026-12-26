@@ -496,6 +496,16 @@ tencent/hy4-preview 本次未在 Models 目录列出。对应的 Endpoints API �
 
 [官方原文](https://openrouter.ai/api/v1/models/mistralai/mistral-large-4-0/endpoints) · `fetched`。Large 4 公开路由归 Mistral，提供 reasoning 字段；未披露 off 的转发语义。
 
+## 2026-12-26 批次 160
+
+### or-medium-eos-v160
+
+[官方原文](https://openrouter.ai/mistralai/mistral-medium-3-5) · `fetched`。OpenRouter 精确托管型号页将 Medium 3.5 标为 deprecated，并报告原厂从 12 月 14 日起缩减容量。
+
+### or-medium-provider-v160
+
+[官方原文](https://openrouter.ai/api/v1/models/mistralai/mistral-medium-3-5/endpoints) · `fetched`。公开端点目录当前只有 Mistral，使用与原厂退役公告相符的同一模型。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1470,6 +1480,26 @@ tencent/hy4-preview 本次未在 Models 目录列出。对应的 Endpoints API �
       "scope": "Large 4 公开路由归 Mistral，提供 reasoning 字段；未披露 off 的转发语义。",
       "checkedAt": "2026-12-26",
       "contentSha256": "ebfec646b1d194432a8ec074d3b61b14f6a90167df026fa0480a3eeec76838c9"
+    },
+    {
+      "id": "or-medium-eos-v160",
+      "url": "https://openrouter.ai/mistralai/mistral-medium-3-5",
+      "resolvedUrl": "https://openrouter.ai/mistralai/mistral-medium-3-5",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "OpenRouter 精确托管型号页将 Medium 3.5 标为 deprecated，并报告原厂从 12 月 14 日起缩减容量。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "82d502216f9d3408e89faeb2f43840b4980bd213d3723c834470fa54a4089201"
+    },
+    {
+      "id": "or-medium-provider-v160",
+      "url": "https://openrouter.ai/api/v1/models/mistralai/mistral-medium-3-5/endpoints",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/mistralai/mistral-medium-3-5/endpoints",
+      "kind": "official-api",
+      "retrieval": "fetched",
+      "scope": "公开端点目录当前只有 Mistral，使用与原厂退役公告相符的同一模型。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "c571c2c22f59534babfc0526baf03d47777bd7629d7d92b0b63e68e504fbde4a"
     }
   ]
 }

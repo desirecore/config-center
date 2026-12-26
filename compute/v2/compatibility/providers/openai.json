@@ -55,7 +55,14 @@
     "gpt-4o-2024-11-20",
     "gpt-4o-mini",
     "gpt-4o-mini-2024-07-18",
-    "gpt-4o-2024-05-13"
+    "gpt-4o-2024-05-13",
+    "gpt-5.4-nano",
+    "gpt-5.4-nano-2026-03-17",
+    "gpt-image-2",
+    "gpt-image-2-2026-04-21",
+    "gpt-5.1",
+    "gpt-5.1-2025-11-13",
+    "whisper-1"
   ],
   "models": [
     {
@@ -520,69 +527,6 @@
       }
     },
     {
-      "modelName": "gpt-5.4-nano",
-      "displayName": "GPT-5.4 Nano",
-      "serviceType": [
-        "fast",
-        "responses"
-      ],
-      "description": "OpenAI GPT-5.4 Nano，最低成本极速模型，400K 上下文，128K 最大输出。OpenAI API 将于 2027-04-01 停服",
-      "contextWindow": 400000,
-      "maxOutputTokens": 128000,
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "fast",
-        "long_context",
-        "tool_use"
-      ],
-      "inputPrice": 0.2,
-      "outputPrice": 1.25,
-      "extra": {
-        "serverSideWebSearch": {
-          "enabled": true,
-          "dialect": "openai-responses",
-          "fallbackPriority": 6,
-          "toolType": "web_search",
-          "searchRequestPriceUsd": 0.01
-        },
-        "cachedInputPrice": 0.02,
-        "reasoning": {
-          "supportedEfforts": [
-            "none",
-            "low",
-            "medium",
-            "high",
-            "xhigh"
-          ]
-        }
-      }
-    },
-    {
-      "modelName": "gpt-image-2",
-      "displayName": "GPT Image 2",
-      "serviceType": [
-        "image_gen"
-      ],
-      "description": "OpenAI GPT Image 2 图像生成和编辑模型，支持文本输入、图像输入与图像输出。OpenAI API 将于 2027-02-10 停服",
-      "capabilities": [
-        "image_generation",
-        "image_editing",
-        "text_rendering",
-        "vision"
-      ],
-      "inputPrice": 5,
-      "outputPrice": 30,
-      "extra": {
-        "imageInputPrice": 8,
-        "textCachedInputPrice": 1.25,
-        "imageCachedInputPrice": 2,
-        "snapshot": "gpt-image-2-2026-04-21",
-        "pricingNotes": "OpenAI Standard 每百万 token 文本输入 5、图像输入 8、图像输出 30 美元。文本和图像缓存价仅适用于通过 Responses API 生成的图像，Image API 不享受该折扣。"
-      }
-    },
-    {
       "modelName": "gpt-realtime-2.1",
       "displayName": "GPT Realtime 2.1",
       "serviceType": [
@@ -727,37 +671,6 @@
       }
     },
     {
-      "modelName": "gpt-5.1",
-      "displayName": "GPT-5.1",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "OpenAI GPT-5.1，400K 上下文，高性能旗舰。OpenAI API 将于 2027-04-01 停服",
-      "contextWindow": 400000,
-      "maxOutputTokens": 128000,
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "vision",
-        "long_context",
-        "tool_use"
-      ],
-      "inputPrice": 1.25,
-      "outputPrice": 10,
-      "extra": {
-        "cachedInputPrice": 0.125,
-        "reasoning": {
-          "supportedEfforts": [
-            "none",
-            "low",
-            "medium",
-            "high"
-          ]
-        }
-      }
-    },
-    {
       "modelName": "text-embedding-3-small",
       "displayName": "text-embedding-3-small",
       "serviceType": [
@@ -810,32 +723,6 @@
         ],
         "streamingSupported": true,
         "pricingNotes": "OpenAI lists this model at $0.0045 per minute of transcription audio."
-      }
-    },
-    {
-      "modelName": "whisper-1",
-      "displayName": "Whisper",
-      "serviceType": [
-        "asr"
-      ],
-      "description": "通用语音识别。OpenAI 已标记弃用，将于 2027-02-26 停服，新配置请选 GPT Transcribe",
-      "capabilities": [
-        "asr",
-        "multilingual"
-      ],
-      "extra": {
-        "maxAudioLength": 600,
-        "supportedInputFormats": [
-          "mp3",
-          "mp4",
-          "mpeg",
-          "mpga",
-          "m4a",
-          "wav",
-          "webm"
-        ],
-        "streamingSupported": false,
-        "pricingNotes": "OpenAI Whisper 按音频时长计费，每分钟 0.006 美元。"
       }
     },
     {

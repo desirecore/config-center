@@ -38,7 +38,15 @@
     "qwen-omni-turbo",
     "qwen-omni-turbo-2025-01-19",
     "qwen-omni-turbo-2025-03-26",
-    "qwen-omni-turbo-latest"
+    "qwen-omni-turbo-latest",
+    "qwen-long",
+    "qwen3-vl-plus",
+    "wan2.6-t2i",
+    "wan2.2-t2i-plus",
+    "wan2.6-t2v",
+    "happyhorse-1.0-t2v",
+    "happyhorse-1.0-i2v",
+    "happyhorse-1.0-r2v"
   ],
   "models": [
     {
@@ -323,68 +331,6 @@
       }
     },
     {
-      "modelName": "qwen-long",
-      "displayName": "阿里云 qwen-long",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "通义千问 Long，支持 1000 万上下文，适合超长文档处理",
-      "contextWindow": 10000000,
-      "maxOutputTokens": 8192,
-      "capabilities": [
-        "chat",
-        "ultra_long_context",
-        "document_processing"
-      ],
-      "inputPrice": 0.5,
-      "outputPrice": 2,
-      "defaultTemperature": 1,
-      "defaultTopP": 0.8,
-      "extra": {}
-    },
-    {
-      "modelName": "qwen3-vl-plus",
-      "displayName": "阿里云 Qwen3-VL-Plus",
-      "serviceType": [
-        "vision"
-      ],
-      "description": "通义千问3代视觉模型Plus版，支持图像理解",
-      "contextWindow": 262144,
-      "maxOutputTokens": 32768,
-      "capabilities": [
-        "chat",
-        "vision",
-        "image_understanding",
-        "ocr",
-        "chart_analysis",
-        "tool_use"
-      ],
-      "inputPrice": 1,
-      "outputPrice": 10,
-      "extra": {
-        "pricingTiers": [
-          {
-            "maxInputTokens": 32000,
-            "inputPrice": 1,
-            "outputPrice": 10,
-            "thinkingOutputPrice": 10
-          },
-          {
-            "maxInputTokens": 128000,
-            "inputPrice": 1.5,
-            "outputPrice": 15,
-            "thinkingOutputPrice": 15
-          },
-          {
-            "maxInputTokens": 256000,
-            "inputPrice": 3,
-            "outputPrice": 30,
-            "thinkingOutputPrice": 30
-          }
-        ]
-      }
-    },
-    {
       "modelName": "text-embedding-v3",
       "displayName": "text-embedding-v3",
       "serviceType": [
@@ -543,58 +489,6 @@
         ],
         "maxN": 4,
         "supportsThinkingMode": true
-      }
-    },
-    {
-      "modelName": "wan2.6-t2i",
-      "displayName": "通义万相 2.6 文生图",
-      "serviceType": [
-        "image_gen"
-      ],
-      "description": "万相 2.6 文生图专用模型，稳定可靠，支持 prompt_extend 智能改写",
-      "capabilities": [
-        "image_generation",
-        "chinese_optimized"
-      ],
-      "extra": {
-        "endpoint": "/services/aigc/image-generation/generation",
-        "asyncHeader": "X-DashScope-Async",
-        "taskQueryEndpoint": "/tasks",
-        "supportedImageSizes": [
-          "1024*1024",
-          "1280*1280",
-          "720*1280",
-          "1280*720",
-          "768*1152",
-          "1152*768"
-        ],
-        "maxN": 4,
-        "supportsNegativePrompt": true,
-        "supportsPromptExtend": true
-      }
-    },
-    {
-      "modelName": "wan2.2-t2i-plus",
-      "displayName": "通义万相 2.2 Plus",
-      "serviceType": [
-        "image_gen"
-      ],
-      "description": "万相 2.2 增强版，画质与速度平衡",
-      "capabilities": [
-        "image_generation",
-        "chinese_optimized"
-      ],
-      "extra": {
-        "endpoint": "/services/aigc/image-generation/generation",
-        "asyncHeader": "X-DashScope-Async",
-        "taskQueryEndpoint": "/tasks",
-        "supportedImageSizes": [
-          "1024*1024",
-          "720*1280",
-          "1280*720"
-        ],
-        "maxN": 4,
-        "supportsNegativePrompt": true
       }
     },
     {
@@ -790,28 +684,6 @@
       }
     },
     {
-      "modelName": "wan2.6-t2v",
-      "displayName": "通义万相 2.6 文生视频",
-      "serviceType": [
-        "video_gen"
-      ],
-      "description": "万相 2.6 文生视频模型，支持文生视频和图生视频",
-      "capabilities": [
-        "video_generation",
-        "chinese_optimized"
-      ],
-      "extra": {
-        "maxVideoDuration": 10,
-        "supportedResolutions": [
-          "720p",
-          "1080p"
-        ],
-        "endpoint": "/services/aigc/video-generation/generation",
-        "asyncHeader": "X-DashScope-Async",
-        "taskQueryEndpoint": "/tasks"
-      }
-    },
-    {
       "modelName": "cosyvoice-clone",
       "displayName": "CosyVoice 声音复刻",
       "serviceType": [
@@ -848,78 +720,6 @@
       "extra": {
         "supportedLanguageCount": 92,
         "supportsIncrementalStreaming": false
-      }
-    },
-    {
-      "modelName": "happyhorse-1.0-t2v",
-      "displayName": "快乐马 1.0 文生视频",
-      "serviceType": [
-        "video_gen"
-      ],
-      "description": "阿里 HappyHorse 文生视频，原生音视频联合生成，最长 15s，支持多语种口型",
-      "capabilities": [
-        "video_generation",
-        "text_to_video",
-        "chinese_optimized",
-        "high_quality"
-      ],
-      "extra": {
-        "endpoint": "/services/aigc/video-generation/video-synthesis",
-        "asyncHeader": "X-DashScope-Async",
-        "taskQueryEndpoint": "/tasks",
-        "maxVideoDuration": 15,
-        "supportedResolutions": [
-          "720P",
-          "1080P"
-        ]
-      }
-    },
-    {
-      "modelName": "happyhorse-1.0-i2v",
-      "displayName": "快乐马 1.0 图生视频",
-      "serviceType": [
-        "video_gen"
-      ],
-      "description": "阿里 HappyHorse 图生视频（首帧），宽高比自动跟随输入首帧",
-      "capabilities": [
-        "video_generation",
-        "image_to_video",
-        "chinese_optimized"
-      ],
-      "extra": {
-        "endpoint": "/services/aigc/video-generation/video-synthesis",
-        "asyncHeader": "X-DashScope-Async",
-        "taskQueryEndpoint": "/tasks",
-        "maxVideoDuration": 15,
-        "supportedResolutions": [
-          "720P",
-          "1080P"
-        ]
-      }
-    },
-    {
-      "modelName": "happyhorse-1.0-r2v",
-      "displayName": "快乐马 1.0 参考生视频",
-      "serviceType": [
-        "video_gen"
-      ],
-      "description": "阿里 HappyHorse 参考生视频，支持最多 9 张参考图（多主体/元素一致性）",
-      "capabilities": [
-        "video_generation",
-        "reference_to_video",
-        "multi_image",
-        "chinese_optimized"
-      ],
-      "extra": {
-        "endpoint": "/services/aigc/video-generation/video-synthesis",
-        "asyncHeader": "X-DashScope-Async",
-        "taskQueryEndpoint": "/tasks",
-        "maxReferenceImages": 9,
-        "maxVideoDuration": 15,
-        "supportedResolutions": [
-          "720P",
-          "1080P"
-        ]
       }
     },
     {

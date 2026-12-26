@@ -432,6 +432,12 @@ Gemini 原生思考功能页列当前精确型号的档位和默认。 [官方�
 
 Gemini Embedding 2 精确请求 ID、输入模态与向量维度。 [官方资料](https://aistudio.google.com/docs/embeddings.md)
 
+## 2026-12-26 批次 160
+
+### g-earliest-v160
+
+[官方原文](https://aistudio.google.com/docs/deprecations.md) · `fetched`。Developer API 表中的 2027-05-07 为最早可能停服日期，确切停服日另行通知。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1278,6 +1284,16 @@ Gemini Embedding 2 精确请求 ID、输入模态与向量维度。 [官方资�
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "1d393831382860b846959c7205b348aee524162c7cf4634ed178093b11e89774"
+    },
+    {
+      "id": "g-earliest-v160",
+      "url": "https://aistudio.google.com/docs/deprecations.md",
+      "resolvedUrl": "https://aistudio.google.com/docs/deprecations.md",
+      "kind": "official-announcement",
+      "retrieval": "fetched",
+      "scope": "Developer API 表中的 2027-05-07 为最早可能停服日期，确切停服日另行通知。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "0732d1dec76fa5ab8d81f130d71249c8fe61ac6932c09becc1700a19944f1d17"
     }
   ]
 }

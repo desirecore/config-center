@@ -286,14 +286,16 @@ test('Paraformer leaves the DashScope preset while its spec stays, because it on
   assert.ok(provider.models.some(item => item.modelName === 'fun-asr-realtime'))
   assert.ok(read('compute/model-specs/qwen.json').specs.some(item => item.id === 'paraformer-v2'))
 })
-test('Whisper-1 stays selectable in V1 until its announced shutdown', () => {
+test('OpenAI API withdraws Whisper-1 after the shutdown announcement', () => {
   const provider = read('compute/providers/openai.json')
-  assert.ok(provider.models.some(item => item.modelName === 'whisper-1'))
+  assert.ok(!provider.models.some(item => item.modelName === 'whisper-1'))
+  assert.ok(provider.tombstones.includes('whisper-1'))
   assert.ok(provider.models.some(item => item.modelName === 'gpt-transcribe'))
   const catalog = read('catalog/v2/catalog.json')
-  const lifecycle = catalog.specs.find(item => item.modelRef === 'openai:whisper-1').lifecycle
-  assert.equal(lifecycle.status, 'deprecated')
-  assert.equal(lifecycle.retiredAt, '2027-02-26')
+  const spec = catalog.specs.find(item => item.modelRef === 'openai:whisper-1')
+  assert.equal(spec.lifecycle.status, 'historical')
+  assert.equal(spec.metadata.recordedFacts.presetWithdrawal.serviceEnds, '2027-02-26')
+  assert.ok(catalog.accesses.some(a => a.models.some(m => m.apiModelId === 'whisper-large-v3')))
 })
 test('MiniMax speech models declare the T2A protocol with PCM at the immersive sample rate', () => {
   const specs = read('compute/model-specs/minimax.json').specs

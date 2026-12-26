@@ -8,10 +8,10 @@
 - 未取得可读官网证据：**0 条**。
 - 入口有读取记录，但本条模型无字段证明：**0 条**。
 - 仅确认 ID，参数来源未登记：**0 条**。
-- 已有部分参数证明，仍需区分未证明字段：**538 条**。
-- 历史身份/参数不证明当前可用性：**103 条**。
+- 已有部分参数证明，仍需区分未证明字段：**510 条**。
+- 历史身份/参数不证明当前可用性：**116 条**。
 
-总计 641 条：前四类需要补证；partial 类逐条列出已有数据中尚未登记证明的关键字段，不能全部当作数据已核；historical 另列。
+总计 626 条：前四类需要补证；partial 类逐条列出已有数据中尚未登记证明的关键字段，不能全部当作数据已核；historical 另列。
 
 其中 0 条尚无 ID 以外的参数证明，涉及 0 条接入和 0 条共享规格。仅凭缺证不能认定参数错误。
 
@@ -32,8 +32,8 @@
 | music_gen | [music-2.6](../model-sources/providers/minimax/models/music-2.6.md) | partial | — |
 | tts | [speech-2.8-turbo](../model-sources/providers/minimax/models/speech-2.8-turbo.md) | partial | — |
 | chat、vision | [gpt-5.4-mini](../model-sources/providers/openai/models/gpt-5.4-mini.md) | partial | — |
-| fast | [gpt-5.4-nano](../model-sources/providers/openai/models/gpt-5.4-nano.md) | partial | — |
 | responses | [gpt-5.5](../model-sources/providers/openai/models/gpt-5.5.md) | partial | — |
+| fast | [gpt-6-luna](../model-sources/providers/openai/models/gpt-6-luna.md) | partial | — |
 | omni、realtime_voice | [gpt-realtime-2.1](../model-sources/providers/openai/models/gpt-realtime-2.1.md) | partial | — |
 | embedding | [text-embedding-3-small](../model-sources/providers/openai/models/text-embedding-3-small.md) | partial | — |
 | asr | [whisper-large-v3](../model-sources/providers/openai/models/whisper-large-v3.md) | partial | `modelName` |
@@ -42,7 +42,7 @@
 
 | 供应商清单 | 未登记入口 | 入口不可读 | 无字段证明 | 仅 ID | 参数部分已核 | 历史 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [alibaba](providers/alibaba.md) | 0 | 0 | 0 | 0 | 116 | 9 |
+| [alibaba](providers/alibaba.md) | 0 | 0 | 0 | 0 | 100 | 17 |
 | [anthropic](providers/anthropic.md) | 0 | 0 | 0 | 0 | 26 | 1 |
 | [baichuan](providers/baichuan.md) | 0 | 0 | 0 | 0 | 8 | 0 |
 | [baidu](providers/baidu.md) | 0 | 0 | 0 | 0 | 7 | 5 |
@@ -55,12 +55,12 @@
 | [kling](providers/kling.md) | 0 | 0 | 0 | 0 | 7 | 2 |
 | [kwai](providers/kwai.md) | 0 | 0 | 0 | 0 | 0 | 0 |
 | [minimax](providers/minimax.md) | 0 | 0 | 0 | 0 | 53 | 10 |
-| [mistral](providers/mistral.md) | 0 | 0 | 0 | 0 | 12 | 1 |
+| [mistral](providers/mistral.md) | 0 | 0 | 0 | 0 | 9 | 2 |
 | [moonshot](providers/moonshot.md) | 0 | 0 | 0 | 0 | 12 | 7 |
 | [moorethread](providers/moorethread.md) | 0 | 0 | 0 | 0 | 1 | 0 |
 | [ollama](providers/ollama.md) | 0 | 0 | 0 | 0 | 1 | 0 |
-| [openai](providers/openai.md) | 0 | 0 | 0 | 0 | 77 | 19 |
-| [openrouter](providers/openrouter.md) | 0 | 0 | 0 | 0 | 43 | 0 |
+| [openai](providers/openai.md) | 0 | 0 | 0 | 0 | 69 | 23 |
+| [openrouter](providers/openrouter.md) | 0 | 0 | 0 | 0 | 42 | 0 |
 | [perplexity](providers/perplexity.md) | 0 | 0 | 0 | 0 | 6 | 0 |
 | [siliconflow](providers/siliconflow.md) | 0 | 0 | 0 | 0 | 2 | 0 |
 | [stability](providers/stability.md) | 0 | 0 | 0 | 0 | 2 | 0 |

@@ -1,3 +1,4 @@
+import { archivedModel } from './model-history.mjs'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
@@ -22,9 +23,9 @@ test('百炼默认 OCR 使用北京专用型号，按量费率与其他用途分
   assert.deepEqual([ocr.contextWindow, ocr.maxOutputTokens, ocr.inputPrice, ocr.outputPrice], [38192, 4096, 0.3, 0.5])
   assert.deepEqual([spec(ocr.modelName).facts.maxInputTokens, spec(ocr.modelName).facts.maxOutputTokens], [30000, 8192])
   assert.ok(ocr.capabilities.includes('ocr'))
-  const vl = model('qwen3-vl-plus')
+  const vl = archivedModel('alibaba', 'qwen3-vl-plus', 'providers/dashscope').fields
   assert.deepEqual([vl.contextWindow, vl.maxOutputTokens, vl.inputPrice, vl.outputPrice], [262144, 32768, 1, 10])
-  assert.deepEqual(vl.extra.pricingTiers.map(t => [t.maxInputTokens, t.inputPrice, t.outputPrice, t.thinkingOutputPrice]), [
+  assert.deepEqual(vl['extra.pricingTiers'].map(t => [t.maxInputTokens, t.inputPrice, t.outputPrice, t.thinkingOutputPrice]), [
     [32000, 1, 10, 10], [128000, 1.5, 15, 15], [256000, 3, 30, 30],
   ])
   for (const id of ['qwen3-rerank', 'qwen3.7-text-rerank', 'text-embedding-v3']) {
@@ -40,7 +41,7 @@ test('百炼默认 OCR 使用北京专用型号，按量费率与其他用途分
 })
 
 test('百炼原厂预算与套餐输出分别维护，思考预算不作总窗口', () => {
-  assert.equal(model('qwen-long').maxOutputTokens, 8192)
+  assert.equal(archivedModel('alibaba', 'qwen-long', 'providers/dashscope').fields.maxOutputTokens, 8192)
   for (const id of ['qwen3.5-27b', 'qwen3.5-35b-a3b']) {
     const { contextWindow, maxInputTokens, maxOutputTokens } = spec(id).facts
     assert.deepEqual([contextWindow, maxInputTokens, maxOutputTokens], [262144, 258048, 65536])
@@ -58,7 +59,7 @@ test('百炼原厂预算与套餐输出分别维护，思考预算不作总窗�
   }
 })
 
-test('北京直连仅撤下已停服型号，保留预告中的型号及其他服务', () => {
+test('百炼北京按量清退已停服和明确公告停服的型号', () => {
   for (const id of ['qwen3-vl-flash', 'qwen-omni-turbo']) {
     assert.equal(model(id), undefined)
     assert.ok(api.tombstones.includes(id))
@@ -71,9 +72,12 @@ test('北京直连仅撤下已停服型号，保留预告中的型号及其他�
   const access = catalog.accesses.find(a => a.id === api.id)
   for (const id of ['qwen-long', 'qwen3-vl-plus', 'wan2.2-t2i-plus', 'wan2.6-t2i', 'wan2.6-t2v',
     'happyhorse-1.0-i2v', 'happyhorse-1.0-t2v', 'happyhorse-1.0-r2v']) {
-    const entry = access.models.find(m => m.apiModelId === id)
-    assert.equal(entry.metadata.retirementNotice.date, '2027-03-01')
-    assert.ok(!api.tombstones.includes(id))
+    assert.ok(!access.models.some(m => m.apiModelId === id), id)
+    assert.ok(api.tombstones.includes(id), id)
+    const namespace = id.startsWith('happyhorse-') ? 'happyhorse' : 'qwen'
+    const record = catalog.specs.find(s => s.modelRef === `${namespace}:${id}`)
+    assert.equal(record.lifecycle.status, 'historical')
+    assert.equal(record.metadata.recordedFacts.presetWithdrawal.serviceEnds, '2027-03-01')
   }
   assert.equal(access.models.find(m => m.apiModelId === 'qwen3.6-flash').metadata.retirementNotice, undefined)
 })

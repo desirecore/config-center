@@ -1,10 +1,10 @@
 {
   "specs": 355,
   "accesses": 44,
-  "models": 286,
+  "models": 271,
   "bindings": {
-    "exact": 266,
-    "access-local": 13,
+    "exact": 252,
+    "access-local": 12,
     "dynamic": 7
   },
   "overrides": [
@@ -357,15 +357,6 @@
     },
     {
       "accessId": "provider-dashscope-001",
-      "apiModelId": "qwen-long",
-      "field": "defaultTopP",
-      "value": 0.8,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/dashscope.json#qwen-long",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-001",
       "apiModelId": "qwen3-rerank",
       "field": "contextWindow",
       "value": 120000,
@@ -457,47 +448,6 @@
       ],
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/dashscope.json#qwen-mt-plus",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-001",
-      "apiModelId": "happyhorse-1.0-t2v",
-      "field": "capabilities",
-      "value": [
-        "video_generation",
-        "text_to_video",
-        "chinese_optimized",
-        "high_quality"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/dashscope.json#happyhorse-1.0-t2v",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-001",
-      "apiModelId": "happyhorse-1.0-i2v",
-      "field": "capabilities",
-      "value": [
-        "video_generation",
-        "image_to_video",
-        "chinese_optimized"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/dashscope.json#happyhorse-1.0-i2v",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-001",
-      "apiModelId": "happyhorse-1.0-r2v",
-      "field": "capabilities",
-      "value": [
-        "video_generation",
-        "reference_to_video",
-        "multi_image",
-        "chinese_optimized"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/dashscope.json#happyhorse-1.0-r2v",
       "verification": "inherited-not-reverified"
     },
     {
@@ -689,23 +639,6 @@
       ],
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/minimax.json#MiniMax-M3",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-mistral-001",
-      "apiModelId": "mistral-medium-latest",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "code",
-        "vision",
-        "tool_use",
-        "agent",
-        "long_context"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/mistral.json#mistral-medium-latest",
       "verification": "inherited-not-reverified"
     },
     {
@@ -1334,48 +1267,6 @@
     },
     {
       "accessId": "provider-openai-001",
-      "apiModelId": "gpt-5.4-nano",
-      "field": "serviceType",
-      "value": [
-        "fast",
-        "responses"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openai.json#gpt-5.4-nano",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-openai-001",
-      "apiModelId": "gpt-5.4-nano",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "code",
-        "fast",
-        "long_context",
-        "tool_use"
-      ],
-      "reason": "保留原接入标签；2026-10-05 按官网补 tool_use，其余标签未重新核验。",
-      "evidence": "https://developers.openai.com/api/docs/models/gpt-5.4-nano.md",
-      "verification": "tool-use-officially-verified-other-tags-inherited"
-    },
-    {
-      "accessId": "provider-openai-001",
-      "apiModelId": "gpt-image-2",
-      "field": "capabilities",
-      "value": [
-        "image_generation",
-        "image_editing",
-        "text_rendering",
-        "vision"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openai.json#gpt-image-2",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-openai-001",
       "apiModelId": "gpt-realtime-2.1",
       "field": "serviceType",
       "value": [
@@ -1562,49 +1453,6 @@
       "value": 64000,
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/openrouter.json#cohere/command-a-plus",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-openrouter-001",
-      "apiModelId": "mistralai/mistral-medium-3-5",
-      "field": "serviceType",
-      "value": [
-        "chat"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openrouter.json#mistralai/mistral-medium-3-5",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-openrouter-001",
-      "apiModelId": "mistralai/mistral-medium-3-5",
-      "field": "contextWindow",
-      "value": 262144,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openrouter.json#mistralai/mistral-medium-3-5",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-openrouter-001",
-      "apiModelId": "mistralai/mistral-medium-3-5",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "vision",
-        "tool_use",
-        "reasoning"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openrouter.json#mistralai/mistral-medium-3-5",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-openrouter-001",
-      "apiModelId": "mistralai/mistral-medium-3-5",
-      "field": "maxOutputTokens",
-      "value": 209715,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openrouter.json#mistralai/mistral-medium-3-5",
       "verification": "inherited-not-reverified"
     },
     {

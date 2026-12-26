@@ -16,7 +16,7 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/openrouter.json -->
-<!-- source-config-fingerprint: e63e2dbd2bcd355ca5d6afed155a2683ba4c7a9a840f58490ebd3cf2dcf0c5db -->
+<!-- source-config-fingerprint: 3246003bfd99a5c5488ed267fb07e8bf50153230230a1f5e7f82ce6e0dae615f -->
 
 ## 2026-12-26 预设调整
 
@@ -24,6 +24,10 @@
 
 - [`baidu/ernie-5.5-flash-preview:free`](../models/baidu--ernie-5.5-flash-preview--free.md)
 - [`tencent/hy4-preview`](../models/tencent--hy4-preview.md)
+
+## 2026-12-26 批次 160 清退预设
+
+- [`mistralai/mistral-medium-3-5`](../models/mistralai--mistral-medium-3-5.md) · 2027-04-30 · [官方依据](../SOURCES.md#or-medium-eos-v160)
 
 ## 关联模型
 
@@ -76,7 +80,6 @@
 - [`mistralai/mistral-large-4-0`](../models/mistralai--mistral-large-4-0.md)
 
 - [`cohere/command-a-plus`](../models/cohere--command-a-plus.md)
-- [`mistralai/mistral-medium-3-5`](../models/mistralai--mistral-medium-3-5.md)
 - [`google/gemini-3.8-flash`](../models/google--gemini-3.8-flash.md)
 - [`minimax/minimax-m3`](../models/minimax--minimax-m3.md)
 - [`qwen/qwen3.8-omni-flash`](../models/qwen--qwen3.8-omni-flash.md)

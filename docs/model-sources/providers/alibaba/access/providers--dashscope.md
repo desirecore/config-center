@@ -16,11 +16,22 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/dashscope.json -->
-<!-- source-config-fingerprint: feb844b7e51f79fbbc1a240f3b1ca9bd978f97a9593fc00593a6ad413cf4035f -->
+<!-- source-config-fingerprint: 2050cc6ee6478ec2fd6de5f4e508d8ca0b6822ddfabd85af41986cc572e75d35 -->
 
 ## 2026-12-26 接入调整
 
 按[下线清单](../SOURCES.md#ali-model-depreciation-20261226)撤下 [Qwen3 VL Flash](../models/qwen3-vl-flash.md) 和 [Qwen Omni Turbo](../models/qwen-omni-turbo.md)，在本接入登记主 ID 和北京版本快照。其余接入没有使用 omni 服务，Qwen3.8 Omni Flash 仍以 chat、vision 接入。端点、认证和币种未改。
+
+## 2026-12-26 批次 160 清退预设
+
+- [`qwen-long`](../models/qwen-long.md) · 2027-03-01 · [官方依据](../SOURCES.md#ali-eos-v160)
+- [`qwen3-vl-plus`](../models/qwen3-vl-plus.md) · 2027-03-01 · [官方依据](../SOURCES.md#ali-eos-v160)
+- [`wan2.6-t2i`](../models/wan2.6-t2i.md) · 2027-03-01 · [官方依据](../SOURCES.md#ali-eos-v160)
+- [`wan2.2-t2i-plus`](../models/wan2.2-t2i-plus.md) · 2027-03-01 · [官方依据](../SOURCES.md#ali-eos-v160)
+- [`wan2.6-t2v`](../models/wan2.6-t2v.md) · 2027-03-01 · [官方依据](../SOURCES.md#ali-eos-v160)
+- [`happyhorse-1.0-t2v`](../models/happyhorse-1.0-t2v.md) · 2027-03-01 · [官方依据](../SOURCES.md#ali-eos-v160)
+- [`happyhorse-1.0-i2v`](../models/happyhorse-1.0-i2v.md) · 2027-03-01 · [官方依据](../SOURCES.md#ali-eos-v160)
+- [`happyhorse-1.0-r2v`](../models/happyhorse-1.0-r2v.md) · 2027-03-01 · [官方依据](../SOURCES.md#ali-eos-v160)
 
 ## 关联模型
 
@@ -39,9 +50,7 @@
 - [`qwen3.7-max`](../models/qwen3.7-max.md)
 - [`qwen3.7-plus`](../models/qwen3.7-plus.md)
 - [`qwen3.6-flash`](../models/qwen3.6-flash.md)
-- [`qwen-long`](../models/qwen-long.md)
 - [`qwen-vl-ocr`](../models/qwen-vl-ocr.md)
-- [`qwen3-vl-plus`](../models/qwen3-vl-plus.md)
 - [`text-embedding-v3`](../models/text-embedding-v3.md)
 - [`text-embedding-v4`](../models/text-embedding-v4.md)
 - [`qwen3-rerank`](../models/qwen3-rerank.md)
@@ -49,19 +58,13 @@
 - [`fun-asr-realtime`](../models/fun-asr-realtime.md)
 - [`wan2.7-image-pro`](../models/wan2.7-image-pro.md)
 - [`wan2.7-image`](../models/wan2.7-image.md)
-- [`wan2.6-t2i`](../models/wan2.6-t2i.md)
-- [`wan2.2-t2i-plus`](../models/wan2.2-t2i-plus.md)
 - [`wan2.2-t2i-flash`](../models/wan2.2-t2i-flash.md)
 - [`qwen-image-2.0-pro`](../models/qwen-image-2.0-pro.md)
 - [`qwen-image-2.0`](../models/qwen-image-2.0.md)
 - [`wan3.0-video-prime`](../models/wan3.0-video-prime.md)
 - [`wan3.0-video`](../models/wan3.0-video.md)
-- [`wan2.6-t2v`](../models/wan2.6-t2v.md)
 - [`cosyvoice-clone`](../models/cosyvoice-clone.md)
 - [`qwen-mt-plus`](../models/qwen-mt-plus.md)
-- [`happyhorse-1.0-t2v`](../models/happyhorse-1.0-t2v.md)
-- [`happyhorse-1.0-i2v`](../models/happyhorse-1.0-i2v.md)
-- [`happyhorse-1.0-r2v`](../models/happyhorse-1.0-r2v.md)
 
 ## 更新前检查
 

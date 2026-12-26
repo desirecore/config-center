@@ -392,54 +392,6 @@
       "sources": [
         "https://help.aliyun.com/zh/model-studio/wan3-video-generation-api-reference"
       ]
-    },
-    {
-      "accessId": "provider-dashscope-001",
-      "apiModelId": "happyhorse-1.0-t2v",
-      "profile": {
-        "kind": "video",
-        "protocol": "dashscope-happyhorse-video",
-        "protocolVersion": "1",
-        "modes": [
-          "text-to-video"
-        ]
-      },
-      "sources": [
-        "https://help.aliyun.com/zh/model-studio/happyhorse-text-to-video-api-reference"
-      ]
-    },
-    {
-      "accessId": "provider-dashscope-001",
-      "apiModelId": "happyhorse-1.0-i2v",
-      "profile": {
-        "kind": "video",
-        "protocol": "dashscope-happyhorse-video",
-        "protocolVersion": "1",
-        "modes": [
-          "image-to-video"
-        ]
-      },
-      "sources": [
-        "https://help.aliyun.com/zh/model-studio/happyhorse-image-to-video-api-reference"
-      ]
-    },
-    {
-      "accessId": "provider-dashscope-001",
-      "apiModelId": "happyhorse-1.0-r2v",
-      "profile": {
-        "kind": "video",
-        "protocol": "dashscope-happyhorse-video",
-        "protocolVersion": "1",
-        "modes": [
-          "reference-to-video"
-        ],
-        "capabilities": {
-          "maxReferenceImages": 9
-        }
-      },
-      "sources": [
-        "https://help.aliyun.com/zh/model-studio/happyhorse-reference-to-video-api-reference"
-      ]
     }
   ]
 }

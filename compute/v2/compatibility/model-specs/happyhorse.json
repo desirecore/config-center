@@ -39,13 +39,9 @@
     },
     {
       "displayName": "HappyHorse 1.0 T2V",
-      "family": "happyhorse-t2v",
       "match": {
         "exact": [
           "happyhorse-1.0-t2v"
-        ],
-        "patterns": [
-          "happyhorse-1.0-t2v*"
         ]
       },
       "id": "happyhorse-1.0-t2v",
@@ -98,13 +94,9 @@
     },
     {
       "displayName": "HappyHorse 1.0 I2V",
-      "family": "happyhorse-i2v",
       "match": {
         "exact": [
           "happyhorse-1.0-i2v"
-        ],
-        "patterns": [
-          "happyhorse-1.0-i2v*"
         ]
       },
       "id": "happyhorse-1.0-i2v",
@@ -158,13 +150,9 @@
     },
     {
       "displayName": "HappyHorse 1.0 R2V",
-      "family": "happyhorse-r2v",
       "match": {
         "exact": [
           "happyhorse-1.0-r2v"
-        ],
-        "patterns": [
-          "happyhorse-1.0-r2v*"
         ]
       },
       "id": "happyhorse-1.0-r2v",
