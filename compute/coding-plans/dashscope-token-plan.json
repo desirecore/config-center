@@ -154,8 +154,8 @@
     {
       "modelName": "glm-5.3",
       "displayName": "GLM-5.3",
-      "contextWindow": 1048576,
-      "maxOutputTokens": 131072,
+      "contextWindow": 1000000,
+      "maxOutputTokens": 128000,
       "capabilities": [
         "chat",
         "reasoning",
@@ -188,7 +188,7 @@
     {
       "modelName": "glm-5.2",
       "displayName": "GLM-5.2",
-      "contextWindow": 1048576,
+      "contextWindow": 1000000,
       "maxOutputTokens": 32768,
       "capabilities": [
         "reasoning",
@@ -336,7 +336,6 @@
         "agent",
         "long_context"
       ],
-      "defaultTemperature": 0.6,
       "extra": {
         "reasoning": {
           "supportedEfforts": [
@@ -376,7 +375,6 @@
         "long_context",
         "fast"
       ],
-      "defaultTemperature": 0.6,
       "extra": {
         "reasoning": {
           "supportedEfforts": [

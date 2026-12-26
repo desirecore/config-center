@@ -163,11 +163,9 @@
     },
     {
       "displayName": "MiMo V2.5 Pro",
-      "family": "mimo-v2.5-pro",
       "match": {
-        "patterns": [
-          "mimo-v2.5-pro*",
-          "mimo-v2-5-pro*"
+        "exact": [
+          "mimo-v2.5-pro"
         ]
       },
       "id": "mimo-v2.5-pro",
@@ -184,7 +182,6 @@
           "chat",
           "reasoning"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
         "description": "小米 MiMo 旗舰推理模型，支持文本/工具调用"
       },

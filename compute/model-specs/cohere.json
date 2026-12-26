@@ -209,7 +209,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 0.3,
         "description": "Cohere Command A 文本模型，256K 上下文，支持 RAG 和工具调用"
       }
     },
@@ -238,7 +237,6 @@
         "serviceType": [
           "fast"
         ],
-        "defaultTemperature": 0.3,
         "description": "Cohere 小型高速对话模型，适合高吞吐、低延迟场景"
       }
     },

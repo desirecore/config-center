@@ -25,7 +25,6 @@
     },
     {
       "displayName": "Stable Diffusion 3.5 Large",
-      "family": "stable-diffusion-3",
       "match": {
         "exact": [
           "stable-diffusion-3.5-large",
