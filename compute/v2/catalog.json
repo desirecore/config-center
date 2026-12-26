@@ -11978,59 +11978,6 @@
       }
     },
     {
-      "modelRef": "desirecore:desirecore-flash",
-      "identity": {
-        "vendor": "desirecore",
-        "canonicalModelId": "desirecore-flash"
-      },
-      "facts": {
-        "contextWindow": 1050000,
-        "maxInputTokens": 922000,
-        "maxOutputTokens": 128000,
-        "capabilities": [
-          "chat",
-          "reasoning",
-          "code",
-          "vision",
-          "tool_use",
-          "long_context"
-        ],
-        "serviceType": [
-          "chat"
-        ],
-        "supportsReasoning": true,
-        "description": "desirecore-flash，面向日常编程、写作与智能体任务的多模态推理模型",
-        "constraints": {
-          "thinkingOnly": true,
-          "samplingParametersDeprecated": true
-        }
-      },
-      "routing": {
-        "tier": "balanced",
-        "routingPriority": 50,
-        "eligibleForAgent": false,
-        "defaultReference": false,
-        "reasoning": {
-          "supportedModes": [
-            "auto",
-            "low",
-            "medium",
-            "high",
-            "xhigh",
-            "max"
-          ],
-          "defaultMode": "auto"
-        }
-      },
-      "lifecycle": {
-        "status": "unknown"
-      },
-      "metadata": {
-        "recordedExtra": {},
-        "sourceFile": "compute/model-specs/desirecore.json"
-      }
-    },
-    {
       "modelRef": "openai:gpt-6.2-astra",
       "identity": {
         "vendor": "openai",
@@ -33278,7 +33225,7 @@
         "id": "provider-moorethread-coding-001",
         "provider": "moorethread",
         "brandGroup": "moorethread",
-        "label": "摩尔线程 Token (Coding) Plan",
+        "label": "摩尔线程旧 Coding Plan（预设已下架）",
         "baseUrl": "https://api.mthreads.com/v1",
         "apiFormat": "openai-completions",
         "apiKeyRef": "",
@@ -33286,64 +33233,19 @@
         "enabled": false,
         "status": "unconfigured",
         "accessMode": "coding-plan",
-        "services": [
-          "chat"
-        ],
+        "services": [],
         "codingPlan": {
           "quotas": {},
           "usageTracking": {
             "method": "none",
             "consoleUrl": "https://www.mthreads.com/console"
           }
-        }
+        },
+        "tombstones": [
+          "mt-coder"
+        ]
       },
-      "models": [
-        {
-          "apiModelId": "mt-coder",
-          "modelRef": null,
-          "binding": {
-            "kind": "dynamic",
-            "reason": "动态目录/套餐滚动ID；必须按真实返回目录识别，不静态绑猜测原厂，未识别期间保留access-local。"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/moorethread-coding.json#mt-coder",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "code"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/moorethread-coding.json#mt-coder",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown",
-            "selectable": false,
-            "deprecated": true,
-            "deprecationNotice": "旧预设的地址和型号尚未获原厂确认。夸娥云套餐请使用独立入口与专用密钥。"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "MT Coder (Coding)",
-              "description": "摩尔线程历史套餐标识。当前夸娥云接入地址和凭据不同，需单独核对。",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/coding-plans/moorethread-coding.json#mt-coder",
-            "automaticRouting": false
-          }
-        }
-      ],
+      "models": [],
       "metadata": {
         "sourceFile": "compute/coding-plans/moorethread-coding.json"
       }
@@ -34521,5 +34423,5 @@
     "authority": "catalog/v2/catalog.json",
     "verification": "migration-preserves-existing-evidence"
   },
-  "digest": "3dcdabb3b3e22128a7c51ca0b0ef00531fc0d33e3567e8a9c1af2ab5be71a782"
+  "digest": "7d68b161d8071033c74c16d8e8e8cf947d9e048f962e7f240b168591ef5b1df4"
 }
