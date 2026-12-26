@@ -19,7 +19,8 @@
     "openai/gpt-oss-120b:free",
     "qwen/qwen3-coder:free",
     "baidu/ernie-5.5-flash-preview:free",
-    "tencent/hy4-preview"
+    "tencent/hy4-preview",
+    "mistralai/mistral-medium-3-5"
   ],
   "models": [
     {
@@ -200,24 +201,6 @@
         "cachedInputPrice": 0.15,
         "pricingNotes": "OpenRouter 2026-12-26 挂牌价，美元/百万 token。不同托管端点的实际费率可能不同。"
       }
-    },
-    {
-      "modelName": "mistralai/mistral-medium-3-5",
-      "displayName": "Mistral: Mistral Medium 3.5",
-      "serviceType": [
-        "chat"
-      ],
-      "contextWindow": 262144,
-      "capabilities": [
-        "chat",
-        "vision",
-        "tool_use",
-        "reasoning"
-      ],
-      "inputPrice": 1.5,
-      "outputPrice": 7.5,
-      "description": "OpenRouter 官方公共目录模型，接入参数与计价以该平台为准",
-      "maxOutputTokens": 209715
     },
     {
       "modelName": "google/gemini-3.8-flash",

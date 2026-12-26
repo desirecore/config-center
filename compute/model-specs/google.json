@@ -1132,7 +1132,7 @@
           "fast"
         ],
         "supportsReasoning": true,
-        "description": "Gemini 3.1 Flash-Lite 正式版，支持多模态输入、结构化输出和工具调用，默认 minimal 思考",
+        "description": "Gemini 3.1 Flash-Lite 正式版，支持多模态输入、结构化输出和工具调用，默认 minimal 思考。Google API 最早可能停服日期为 2027-05-07，确切日期以公告为准。",
         "extra": {
           "thinkingOnly": true
         }

@@ -227,7 +227,7 @@
       "serviceType": [
         "fast"
       ],
-      "description": "Google Gemini 3.1 Flash-Lite 稳定版，低成本高吞吐多模态模型，替代已关闭的 Preview 版本。Google API 将于 2027-05-07 停服，建议改用 Gemini 3.5 Flash-Lite",
+      "description": "Google Gemini 3.1 Flash-Lite 稳定版，低成本高吞吐多模态模型，替代已关闭的 Preview 版本。Google API 最早可能于 2027-05-07 停服，确切日期以公告为准",
       "contextWindow": 1048576,
       "maxOutputTokens": 65536,
       "capabilities": [
