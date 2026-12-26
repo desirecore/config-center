@@ -183,3 +183,19 @@ test('托管端点只证明同一条托管规格，跳转地址同样受限', ()
     }
   }
 })
+
+test('无问芯穹个人套餐公告仅允许已核对的官方静态文件', () => {
+  const url = 'https://content.cloud.infini-ai.com/platform-web-prod/assets/js/main.ebcab7ee.js'
+  const portal = 'https://cloud.infini-ai.com/genstudio/model'
+  assert.equal(sourceUrlError('infini', portal), null)
+  for (const bad of [portal + 's', portal + '?page=1', portal + '#key', portal.replace('/genstudio/', '/other/')]) {
+    assert.ok(sourceUrlError('infini', bad), bad)
+  }
+  assert.equal(sourceUrlError('infini', url), null)
+  assert.ok(sourceUrlError('kwai', url))
+  for (const bad of [url + '?download=1', url + '#section', url.replace('ebcab7ee', 'other'),
+    url.replace('content.', 'user@content.'), url.replace('.com/', '.com.evil.example/'),
+    url.replace('.com/', '.com:8443/'), url.replace('/assets/', '/uploads/')]) {
+    assert.ok(sourceUrlError('infini', bad), bad)
+  }
+})

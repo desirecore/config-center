@@ -67,6 +67,22 @@
 
 [官方来源](https://docs.infini-ai.com/_copy/gen-studio/api/text-generation/tutorial-reasoning/deepseek.md)（`fetched`）。无问芯穹的 DeepSeek 推理参数示例使用通用接入与指定的 V4 系列 ID，不能作为旧 Coding 接入 deepseek-v3 的能力证据。
 
+## 2026-12-26 批次 155 复核
+
+本次重读官方文档，并沿模型广场公开页面的脚本引用核实个人用户服务调整公告。收到的均为 HTTP 200，下面的摘要按解压后响应原始字节计算。个人套餐目录匿名请求仍返回 401，此鉴权结果没有用作判断停服的依据。
+
+### infini-portal-v155
+
+[官方来源](https://cloud.infini-ai.com/genstudio/model) · `shell`。GenStudio 模型广场入口返回应用壳。其页面引用下列无问芯穹官方静态资源，入口本身未提供套餐清单。
+
+### infini-sunset-v155
+
+[官方来源](https://content.cloud.infini-ai.com/platform-web-prod/assets/js/main.ebcab7ee.js) · `fetched`。《关于无问芯穹平台个人用户服务调整的公告》列明个人 Infini 编码套餐服务于 2026-06-26 23:59:59 终止，次日零时开始统一退订。仅核实个人套餐的服务范围和时间，不能证明企业版已停服。
+
+### infini-general-v155
+
+[官方来源](https://docs.infini-ai.com/_copy/gen-studio/api/get-started/overview.md) · `fetched`。GenStudio API 概览指示以具体租户服务列表、模型 ID 和兼容端点为准。不能将普通模型服务等同于个人编程套餐。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -181,6 +197,36 @@
       "checkedAt": "2026-12-26",
       "retrieval": "fetched",
       "contentSha256": "ce1f6bce22ad5dc426940df3be8d1d97f05136cb3bcf3ca47edf9b606e6fdf9a"
+    },
+    {
+      "id": "infini-portal-v155",
+      "url": "https://cloud.infini-ai.com/genstudio/model",
+      "resolvedUrl": "https://cloud.infini-ai.com/genstudio/model",
+      "kind": "official-doc",
+      "scope": "GenStudio 模型广场入口返回应用壳。其页面引用下列无问芯穹官方静态资源，入口本身未提供套餐清单。",
+      "retrieval": "shell",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "03a6de0c33364964841ee40e0a25ca79635aac224dc61b2df804d6b8392ecd3d"
+    },
+    {
+      "id": "infini-sunset-v155",
+      "url": "https://content.cloud.infini-ai.com/platform-web-prod/assets/js/main.ebcab7ee.js",
+      "resolvedUrl": "https://content.cloud.infini-ai.com/platform-web-prod/assets/js/main.ebcab7ee.js",
+      "kind": "official-announcement",
+      "scope": "《关于无问芯穹平台个人用户服务调整的公告》列明个人 Infini 编码套餐服务于 2026-06-26 23:59:59 终止，次日零时开始统一退订。仅核实个人套餐的服务范围和时间，不能证明企业版已停服。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "4d668df8eb23f7f0676d457aafc2a04498bf95f6dc02b83f9cdfd26621c5457b"
+    },
+    {
+      "id": "infini-general-v155",
+      "url": "https://docs.infini-ai.com/_copy/gen-studio/api/get-started/overview.md",
+      "resolvedUrl": "https://docs.infini-ai.com/_copy/gen-studio/api/get-started/overview.md",
+      "kind": "official-doc",
+      "scope": "GenStudio API 概览指示以具体租户服务列表、模型 ID 和兼容端点为准。不能将普通模型服务等同于个人编程套餐。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "cb2dd59aacbb88dae7e06d644c8e269012a2d48f6f50020c470367c2089f66f9"
     }
   ]
 }

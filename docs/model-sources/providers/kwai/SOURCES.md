@@ -57,6 +57,22 @@
 
 [官方入口](https://wanqing.streamlakeapi.com/api/gateway/coding/v1/models) · `unreadable`。国内 Coding 网关的 GET /models 返回 HTTP 400 并提示缺少 Action，未取得模型列表。
 
+## 2026-12-26 批次 155 复核
+
+本次分别查看国内模型列表、价格表和订阅协议，均由 www.streamlake.com 直接返回 HTTP 200。国内 OpenCode 指南中的旧例 kat-coder-air-v1 也已列入下线清单。活动页返回 404，匿名套餐目录请求提示缺少 Action。后两项都不作为停服证据。
+
+### kwai-models-v155
+
+[官方来源](https://www.streamlake.com/document/WANQING/mdrax1ixkgpgh1ms1na) · `fetched`。2026-12-17 更新的国内万擎模型列表将 KAT-Coder 和 Pro、Air、Exp 的旧版本逐项标为停止服务，包括 Pro V2.5 和 Air V2.5。此状态来自现行列表，不沿用发布时介绍。
+
+### kwai-pricing-v155
+
+[官方来源](https://www.streamlake.com/document/WANQING/mdsorb4ejjptsmfyrn) · `fetched`。2026-12-16 更新的模型服务价格表在 KwaiKAT 系列下将六个版本均标记为已下线。价格更新时间不能当作停服日期，旧按量价格不能当作套餐价格。
+
+### kwai-contract-v155
+
+[官方来源](https://www.streamlake.com/document/WANQING/mjzs5jkkvzy1t7r3n8) · `fetched`。订阅协议将 KwaiKAT Coding Plan 的通常使用范围约定为指定或认可的编码工具。没有核实其他模型或第三方应用的额外授权。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -151,6 +167,36 @@
       "scope": "国内 Coding 网关的 GET /models 返回 HTTP 400 并提示缺少 Action，未取得模型列表。",
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://wanqing.streamlakeapi.com/api/gateway/coding/v1/models"
+    },
+    {
+      "id": "kwai-models-v155",
+      "url": "https://www.streamlake.com/document/WANQING/mdrax1ixkgpgh1ms1na",
+      "resolvedUrl": "https://www.streamlake.com/document/WANQING/mdrax1ixkgpgh1ms1na",
+      "kind": "official-doc",
+      "scope": "2026-12-17 更新的国内万擎模型列表将 KAT-Coder 和 Pro、Air、Exp 的旧版本逐项标为停止服务，包括 Pro V2.5 和 Air V2.5。此状态来自现行列表，不沿用发布时介绍。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "e445f07ce17b5a610374db61b3063b67b33462a065c3c492b0072d4d53827a8a"
+    },
+    {
+      "id": "kwai-pricing-v155",
+      "url": "https://www.streamlake.com/document/WANQING/mdsorb4ejjptsmfyrn",
+      "resolvedUrl": "https://www.streamlake.com/document/WANQING/mdsorb4ejjptsmfyrn",
+      "kind": "official-doc",
+      "scope": "2026-12-16 更新的模型服务价格表在 KwaiKAT 系列下将六个版本均标记为已下线。价格更新时间不能当作停服日期，旧按量价格不能当作套餐价格。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "643d3f621c4d3951af5d695780a7ef3b054fc02c8eb885cabba257a769cecb8d"
+    },
+    {
+      "id": "kwai-contract-v155",
+      "url": "https://www.streamlake.com/document/WANQING/mjzs5jkkvzy1t7r3n8",
+      "resolvedUrl": "https://www.streamlake.com/document/WANQING/mjzs5jkkvzy1t7r3n8",
+      "kind": "official-doc",
+      "scope": "订阅协议将 KwaiKAT Coding Plan 的通常使用范围约定为指定或认可的编码工具。没有核实其他模型或第三方应用的额外授权。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "4984ab43a683edeb12e6dc41909633b3b44acb9fe90bcb1799c5b1740be24a64"
     }
   ]
 }

@@ -15,20 +15,24 @@ Codestral 25.08 在原厂 API 支持 `codestral-2508`、`codestral-latest`，别
 
 ## 适用接入面
 
-- [compute/providers/mistral.json](../access/providers--mistral.md)
+- 历史接入 [compute/providers/mistral.json](../access/providers--mistral.md)
 - [compute/model-specs/mistral.json](../access/model-specs--mistral.md)
+
+## 2026-12-26 批次 155
+
+原厂公布的停服日期为 2026-12-31。本仓提前撤下直连预设，保留历史精确匹配。同时清退该入口的 `codestral-2508`、`codestral-25-08`。 [原厂公告](../SOURCES.md#m-code-v151)
 
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
-### compute/providers/mistral.json
+### 历史接入 compute/providers/mistral.json
 
 [查看配置](../../../../../compute/providers/mistral.json) · [接入面说明](../access/providers--mistral.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+撤下前的参数和来源快照仅供历史回查。
 
-<!-- source-details: {"config":"compute/providers/mistral.json","id":"codestral-latest"} -->
+<!-- historical-source-details: {"config":"compute/providers/mistral.json","id":"codestral-latest"} -->
 ```json
 {
   "contextWindow": 128000,
@@ -47,33 +51,42 @@ Codestral 25.08 在原厂 API 支持 `codestral-2508`、`codestral-latest`，别
   "description": "Mistral 专业代码模型，支持 Fill-in-the-Middle 补全。Mistral API 将于 2026-12-31 退役"
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/mistral.json -->
+<!-- historical-source-config: compute/providers/mistral.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `codestral-latest` | 128000 / 32768 | USD：0.3 / 0.9 | `inputPrice`→[codestral2508](../SOURCES.md#codestral2508)、`outputPrice`→[codestral2508](../SOURCES.md#codestral2508)、`modelName`→[mistral-codestral-v150](../SOURCES.md#mistral-codestral-v150) | [mistral-models](../SOURCES.md#mistral-models)、[codestral2508](../SOURCES.md#codestral2508)、[mistral-codestral-v150](../SOURCES.md#mistral-codestral-v150) | partial | `d5f583e405efef96c53dc55549255ef352173cb077917f1fd37070a937fd89ca` |
+| 旧 `codestral-latest` | 128000 / 32768 | USD：0.3 / 0.9 | `inputPrice`→[codestral2508](../SOURCES.md#codestral2508)、`outputPrice`→[codestral2508](../SOURCES.md#codestral2508)、`modelName`→[mistral-codestral-v150](../SOURCES.md#mistral-codestral-v150) | [mistral-models](../SOURCES.md#mistral-models)、[codestral2508](../SOURCES.md#codestral2508)、[mistral-codestral-v150](../SOURCES.md#mistral-codestral-v150) | partial | `d5f583e405efef96c53dc55549255ef352173cb077917f1fd37070a937fd89ca` |
 
 ### compute/model-specs/mistral.json
 
 [查看配置](../../../../../compute/model-specs/mistral.json) · [接入面说明](../access/model-specs--mistral.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+现有规格仅用于旧配置匹配，历史上限不代表当前可用性。
 
 <!-- source-details: {"config":"compute/model-specs/mistral.json","id":"codestral-latest"} -->
 ```json
 {
-  "spec.contextWindow": 128000,
-  "spec.maxOutputTokens": 32768,
-  "spec.serviceType": [
-    "chat"
-  ],
-  "spec.capabilities": [
-    "code",
-    "fill_in_the_middle"
-  ],
-  "spec.defaultTemperature": 0.7
+  "match": {
+    "exact": [
+      "codestral-latest",
+      "codestral-2508",
+      "codestral-25-08"
+    ]
+  },
+  "spec": {
+    "contextWindow": 128000,
+    "maxOutputTokens": 32768,
+    "capabilities": [
+      "code",
+      "fill_in_the_middle"
+    ],
+    "serviceType": [
+      "chat"
+    ],
+    "defaultTemperature": 0.7
+  }
 }
 ```
 <!-- source-details:end -->
@@ -82,7 +95,7 @@ Codestral 25.08 在原厂 API 支持 `codestral-2508`、`codestral-latest`，别
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `codestral-latest` | 128000 / 32768 | 非计价主数据 | `id`→[m-code-v151](../SOURCES.md#m-code-v151)、`spec.contextWindow`→[m-code-v151](../SOURCES.md#m-code-v151) | [mistral-models](../SOURCES.md#mistral-models)、[mistral-codestral-v150](../SOURCES.md#mistral-codestral-v150)、[m-code-v151](../SOURCES.md#m-code-v151) | partial | `87bf44866d236d56f4982f922c0825c3a0c7e179e2ee90daf2d008c3b0c74af1` |
+| `codestral-latest` | 128000 / 32768 | 非计价主数据 | `id`→[m-code-v151](../SOURCES.md#m-code-v151)、`spec.contextWindow`→[m-code-v151](../SOURCES.md#m-code-v151) | [mistral-models](../SOURCES.md#mistral-models)、[mistral-codestral-v150](../SOURCES.md#mistral-codestral-v150)、[m-code-v151](../SOURCES.md#m-code-v151) | historical | `9f45d7a848bae2c10aab6683f0b707ae12d86347e5b82d6d1eb609cea32cde06` |
 
 ## 本轮补充核验
 

@@ -44,6 +44,22 @@
 
 [官方入口](https://docs.desirecore.com/user-guide/settings/compute-service) · `fetched`。算力配置文档区分供应商、订阅和云端额度，未提供 desirecore-flash 适用的独立模型规格。
 
+## 2026-12-26 批次 155 云端规格复核
+
+复核公开算力与模型选择指南、供应商清单和模型代理接口，仍未获得 desirecore-flash 的独立公开型号合同。保留本仓规划值及既有门控。
+
+### dc-concept-v155
+
+[官方文档](https://docs.desirecore.com/concepts/compute-model) · `fetched`。官方算力概念文档区分云端与自有供应商。未声明 desirecore-flash 的独立模型限额或路由合同。
+
+### dc-model-selection-v155
+
+[官方文档](https://docs.desirecore.com/user-guide/conversations/model-selection) · `fetched`。云端模型随账号同步，聊天、推理等使用场景按具体模型能力选取。未给出 desirecore-flash 的统一能力表。
+
+### dc-supported-v155
+
+[官方文档](https://docs.desirecore.com/more/supported-providers) · `fetched`。支持的供应商和接入方式不能证明单个云端型号的上下文、输出或思考能力。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -130,6 +146,36 @@
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "c863c561f133bb1c79de67de0580399b88af62da75d3425770c3cd7450190a01"
+    },
+    {
+      "id": "dc-concept-v155",
+      "url": "https://docs.desirecore.com/concepts/compute-model",
+      "resolvedUrl": "https://docs.desirecore.com/concepts/compute-model",
+      "kind": "official-doc",
+      "scope": "官方算力概念文档区分云端与自有供应商。未声明 desirecore-flash 的独立模型限额或路由合同。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "6ef922ae9b558e2b94d3f9d8f42801e590f7c51910a268390b02db18aaa52c44"
+    },
+    {
+      "id": "dc-model-selection-v155",
+      "url": "https://docs.desirecore.com/user-guide/conversations/model-selection",
+      "resolvedUrl": "https://docs.desirecore.com/user-guide/conversations/model-selection",
+      "kind": "official-doc",
+      "scope": "云端模型随账号同步，聊天、推理等使用场景按具体模型能力选取。未给出 desirecore-flash 的统一能力表。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "a9910452cc97b496483c4008a361b253968630a70e1b3996850771d655bf94a0"
+    },
+    {
+      "id": "dc-supported-v155",
+      "url": "https://docs.desirecore.com/more/supported-providers",
+      "resolvedUrl": "https://docs.desirecore.com/more/supported-providers",
+      "kind": "official-doc",
+      "scope": "支持的供应商和接入方式不能证明单个云端型号的上下文、输出或思考能力。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "5047cd53b803a4f337fe76e340d74909294bc8da4d7cfb705b10e7062db58f5c"
     }
   ]
 }

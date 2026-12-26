@@ -18,6 +18,10 @@
 <!-- source-config: compute/coding-plans/moorethread-coding.json -->
 <!-- source-config-fingerprint: 783a999beca4dcf732e910bda6a7410453ff8fac5b24fbc15e2b5935d35b22bb -->
 
+## 2026-12-26 批次 155
+
+旧地址 `https://api.mthreads.com/v1` 与 [夸娥云独立入口](coding-plans--moorethread-kuae-coding.md)分开。既有 `mt-coder` 仅保留兼容，V1 用弃用提示隐藏，V2 不参与常规选择和自动路由。两端均不新增固定预算或价格，未向其他主机转移密钥。显式指定这一旧标识仍可能发出请求。 [mt-offers-v155](../SOURCES.md#mt-offers-v155)、[mt-portal-v155](../SOURCES.md#mt-portal-v155)、[mt-svc-v152](../SOURCES.md#mt-svc-v152)、[mt-legacy-console-v155](../SOURCES.md#mt-legacy-console-v155)、[mt-public-models-v152](../SOURCES.md#mt-public-models-v152)
+
 ## 关联模型
 
 - [`mt-coder`](../models/mt-coder.md)

@@ -16,11 +16,9 @@
 
 无该类记录。
 
-## 仅确认 ID，参数来源未登记（1 条）
+## 仅确认 ID，参数来源未登记（0 条）
 
-| 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
-| --- | --- | --- | --- |
-| [`glm-4.7`](../../model-sources/providers/alibaba/models/glm-4.7.md) | [`compute/coding-plans/dashscope-token-plan.json`](../../../compute/coding-plans/dashscope-token-plan.json) | `contextWindow`、`maxOutputTokens` | [qwen-pricing](../../model-sources/providers/alibaba/SOURCES.md#qwen-pricing)：fetched；[ali-token-plan-personal-overview-review-20261226](../../model-sources/providers/alibaba/SOURCES.md#ali-token-plan-personal-overview-review-20261226)：fetched；[ali-token-plan-team-overview-review-20261226](../../model-sources/providers/alibaba/SOURCES.md#ali-token-plan-team-overview-review-20261226)：fetched；[ali-model-depreciation-review-20261226](../../model-sources/providers/alibaba/SOURCES.md#ali-model-depreciation-review-20261226)：fetched；[v152-ali-token-plan-product-updates](../../model-sources/providers/alibaba/SOURCES.md#v152-ali-token-plan-product-updates)：fetched；[v152-ali-token-plan-faq](../../model-sources/providers/alibaba/SOURCES.md#v152-ali-token-plan-faq)：fetched；[v152-ali-token-plan-personal-overview](../../model-sources/providers/alibaba/SOURCES.md#v152-ali-token-plan-personal-overview)：fetched；[v152-ali-token-plan-team-overview](../../model-sources/providers/alibaba/SOURCES.md#v152-ali-token-plan-team-overview)：fetched；[v152-ali-p-list](../../model-sources/providers/alibaba/SOURCES.md#v152-ali-p-list)：unreadable；[qwen-beijing-plan-v154](../../model-sources/providers/alibaba/SOURCES.md#qwen-beijing-plan-v154)：fetched；[qwen-plan-split-v154](../../model-sources/providers/alibaba/SOURCES.md#qwen-plan-split-v154)：fetched；[v152-ali-model-depreciation](../../model-sources/providers/alibaba/SOURCES.md#v152-ali-model-depreciation)：fetched |
+无该类记录。
 
 ## 已有部分参数证明，仍需区分未证明字段（114 条）
 

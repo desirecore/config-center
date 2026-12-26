@@ -661,6 +661,34 @@ Work/Codex 独立记录：Sol 默认上下文 500000，Astra 默认 272000；官
 
 [官方源码](https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/app/tests/luna_reserve_recovery_tests.rs) · `fetched`。Codex 回归测试在模拟额度状态下检查排队的用户轮次和线程设置。用例中的模型数据来自测试构造，不能据此核实线上窗口、推理档位或账号权限。
 
+## 2026-12-26 批次 155 Codex 临时会话
+
+对照同一提交的官方客户端分派、账号声明、[排队轮次测试](#reserve-turn-v154)和[型号常量](#reserve-id-v152)。测试明确以文本发起 UserTurn 并断言路由为 gpt-reserve。仅核实授权会话内的文本对话用途，原厂常规型号页仍未取得独立规格。
+
+### reserve-banner-v155
+
+[官方源码](https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/chatwidget/backend_banners.rs#L127-L155) · `fetched`。Codex 的账号提示确认普通额度用尽且具备 Reserve 使用资格，才可选择 gpt-reserve 作为替补。该型号不在常规手选列表，恢复需要同一账号及后端许可。
+
+### reserve-switch-v155
+
+[官方源码](https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/app/backend_banner_fallback.rs#L59-L101) · `fetched`。临时切换先向当前线程提交设置，仅在服务确认更新后改变本地会话。客户端本地登记 ID 不会授予账号权限。
+
+### reserve-input-v155
+
+[官方源码](https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/chatwidget/backend_banners.rs#L239-L296) · `fetched`。临时路由更新当前会话，待提交的 UserTurn 仅换模型及相关选项，保留原用户输入。结合官方文本回归用例核对对话分类。
+
+### reserve-submit-v155
+
+[官方源码](https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/app_server_session/user_message_submission.rs#L338-L357) · `fetched`。线程提交路径将用户输入与当前模型同时交给 turn_start。这是客户端请求构造逻辑，未实测线上账号或响应能力。
+
+### reserve-scope-v155
+
+[官方源码](https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/chatwidget/session_model_selection.rs#L94-L103) · `fetched`。Reserve 的选择仅限当前会话，不能把恢复操作解释为常规型号选择或永久默认设置。
+
+### reserve-account-v155
+
+[官方源码](https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/app-server/tests/suite/v2/luna_reserve.rs#L29-L48) · `fetched`。模拟不同登录方式的账号额度读取，认证方式和客户端声明共同决定是否请求 Reserve 支持。该测试不证明任一真实账号可用。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1978,6 +2006,66 @@ Work/Codex 独立记录：Sol 默认上下文 500000，Astra 默认 272000；官
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "2e9ad7a387433a7ac80687680dd4f96c507072b540a8cf6ab6d861cb44c630b0"
+    },
+    {
+      "id": "reserve-banner-v155",
+      "url": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/chatwidget/backend_banners.rs#L127-L155",
+      "resolvedUrl": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/chatwidget/backend_banners.rs#L127-L155",
+      "kind": "official-repository",
+      "scope": "Codex 的账号提示确认普通额度用尽且具备 Reserve 使用资格，才可选择 gpt-reserve 作为替补。该型号不在常规手选列表，恢复需要同一账号及后端许可。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "2f7b023d6d702a66826312d64b70e503f9909d4859ed959956f413fed541fcbf"
+    },
+    {
+      "id": "reserve-switch-v155",
+      "url": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/app/backend_banner_fallback.rs#L59-L101",
+      "resolvedUrl": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/app/backend_banner_fallback.rs#L59-L101",
+      "kind": "official-repository",
+      "scope": "临时切换先向当前线程提交设置，仅在服务确认更新后改变本地会话。客户端本地登记 ID 不会授予账号权限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "faf6b327945a7978caf67ad122c49229acbe4679e660e80bb08e6078e4bf07a2"
+    },
+    {
+      "id": "reserve-input-v155",
+      "url": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/chatwidget/backend_banners.rs#L239-L296",
+      "resolvedUrl": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/chatwidget/backend_banners.rs#L239-L296",
+      "kind": "official-repository",
+      "scope": "临时路由更新当前会话，待提交的 UserTurn 仅换模型及相关选项，保留原用户输入。结合官方文本回归用例核对对话分类。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "2f7b023d6d702a66826312d64b70e503f9909d4859ed959956f413fed541fcbf"
+    },
+    {
+      "id": "reserve-submit-v155",
+      "url": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/app_server_session/user_message_submission.rs#L338-L357",
+      "resolvedUrl": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/app_server_session/user_message_submission.rs#L338-L357",
+      "kind": "official-repository",
+      "scope": "线程提交路径将用户输入与当前模型同时交给 turn_start。这是客户端请求构造逻辑，未实测线上账号或响应能力。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "7c3397765303ddc81f6671fa5578e8d1372f6dc54b1121b7833b59bf01738619"
+    },
+    {
+      "id": "reserve-scope-v155",
+      "url": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/chatwidget/session_model_selection.rs#L94-L103",
+      "resolvedUrl": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/tui/src/chatwidget/session_model_selection.rs#L94-L103",
+      "kind": "official-repository",
+      "scope": "Reserve 的选择仅限当前会话，不能把恢复操作解释为常规型号选择或永久默认设置。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "0e78ce985d94c27e13ba8eb6a223b3e8d8b7d960042f4613bc0233993a962284"
+    },
+    {
+      "id": "reserve-account-v155",
+      "url": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/app-server/tests/suite/v2/luna_reserve.rs#L29-L48",
+      "resolvedUrl": "https://github.com/openai/codex/blob/f8cc658d4616a071489aa0d2d67a04b57cb20412/codex-rs/app-server/tests/suite/v2/luna_reserve.rs#L29-L48",
+      "kind": "official-repository",
+      "scope": "模拟不同登录方式的账号额度读取，认证方式和客户端声明共同决定是否请求 Reserve 支持。该测试不证明任一真实账号可用。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "efca126d4ba74ae0e61b680139751d924a0fea261063c42f7ca6cde5cdcb312d"
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
   "specs": 355,
   "accesses": 44,
-  "models": 304,
+  "models": 289,
   "bindings": {
-    "exact": 280,
-    "access-local": 15,
-    "dynamic": 9
+    "exact": 268,
+    "access-local": 13,
+    "dynamic": 8
   },
   "overrides": [
     {
@@ -898,148 +898,6 @@
       "verification": "inherited-not-reverified"
     },
     {
-      "accessId": "provider-mistral-001",
-      "apiModelId": "codestral-latest",
-      "field": "defaultTopP",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/mistral.json#codestral-latest",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "kimi-k2.7-code",
-      "field": "serviceType",
-      "value": [
-        "chat",
-        "reasoning"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#kimi-k2.7-code",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "kimi-k2.7-code",
-      "field": "maxOutputTokens",
-      "value": 32768,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#kimi-k2.7-code",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "kimi-k2.7-code",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "deep_thinking",
-        "code",
-        "tool_use",
-        "agent",
-        "long_context",
-        "vision",
-        "video_understanding",
-        "image_understanding"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#kimi-k2.7-code",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "kimi-k2.7-code-highspeed",
-      "field": "serviceType",
-      "value": [
-        "chat",
-        "reasoning"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#kimi-k2.7-code-highspeed",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "kimi-k2.7-code-highspeed",
-      "field": "contextWindow",
-      "value": 262144,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#kimi-k2.7-code-highspeed",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "kimi-k2.7-code-highspeed",
-      "field": "maxOutputTokens",
-      "value": 32768,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#kimi-k2.7-code-highspeed",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "kimi-k2.7-code-highspeed",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "deep_thinking",
-        "code",
-        "tool_use",
-        "agent",
-        "long_context",
-        "vision",
-        "video_understanding",
-        "image_understanding",
-        "fast"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#kimi-k2.7-code-highspeed",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "kimi-k2.6",
-      "field": "serviceType",
-      "value": [
-        "chat",
-        "reasoning"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#kimi-k2.6",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "kimi-k2.6",
-      "field": "maxOutputTokens",
-      "value": 32768,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#kimi-k2.6",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-moonshot-001",
-      "apiModelId": "kimi-k2.6",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "deep_thinking",
-        "code",
-        "tool_use",
-        "agent",
-        "long_context",
-        "vision",
-        "video_understanding",
-        "image_understanding"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/moonshot.json#kimi-k2.6",
-      "verification": "inherited-not-reverified"
-    },
-    {
       "accessId": "provider-local-ollama",
       "apiModelId": "llama3.1:70b",
       "field": "serviceType",
@@ -1778,42 +1636,6 @@
       ],
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/openai.json#gpt-realtime-translate",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-openai-001",
-      "apiModelId": "gpt-4.1",
-      "field": "defaultTopP",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openai.json#gpt-4.1",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-openai-001",
-      "apiModelId": "gpt-4.1-mini",
-      "field": "defaultTopP",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openai.json#gpt-4.1-mini",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-openai-001",
-      "apiModelId": "gpt-4o",
-      "field": "defaultTopP",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openai.json#gpt-4o",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-openai-001",
-      "apiModelId": "gpt-4o-mini",
-      "field": "defaultTopP",
-      "value": 1,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/openai.json#gpt-4o-mini",
       "verification": "inherited-not-reverified"
     },
     {
@@ -4332,29 +4154,6 @@
     },
     {
       "accessId": "provider-dashscope-token-plan-001",
-      "apiModelId": "glm-4.7",
-      "field": "maxOutputTokens",
-      "value": 131072,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/dashscope-token-plan.json#glm-4.7",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-token-plan-001",
-      "apiModelId": "glm-4.7",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "code",
-        "tool_use"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/dashscope-token-plan.json#glm-4.7",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-dashscope-token-plan-001",
       "apiModelId": "qwen4-max",
       "field": "maxOutputTokens",
       "value": 131072,
@@ -4454,54 +4253,6 @@
       "reason": "百炼 Token Plan 上线记录只明确文本生成、推理和视觉理解",
       "evidence": "https://help.aliyun.com/zh/model-studio/token-plan-product-updates",
       "verification": "officially-verified-access-contract"
-    },
-    {
-      "accessId": "provider-infini-coding-001",
-      "apiModelId": "deepseek-v3",
-      "field": "serviceType",
-      "value": [
-        "chat"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/infini-coding.json#deepseek-v3",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-infini-coding-001",
-      "apiModelId": "deepseek-v3",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "reasoning",
-        "code",
-        "multilingual"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/infini-coding.json#deepseek-v3",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-kwai-coding-001",
-      "apiModelId": "kwai-coder",
-      "field": "serviceType",
-      "value": [
-        "chat"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/kwai-coding.json#kwai-coder",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-kwai-coding-001",
-      "apiModelId": "kwai-coder",
-      "field": "capabilities",
-      "value": [
-        "chat",
-        "code"
-      ],
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/kwai-coding.json#kwai-coder",
-      "verification": "inherited-not-reverified"
     },
     {
       "accessId": "provider-minimax-coding-001",

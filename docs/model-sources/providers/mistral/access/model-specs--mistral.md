@@ -15,6 +15,10 @@
 <!-- source-config: compute/model-specs/mistral.json -->
 <!-- source-config-fingerprint: dd3e220598eb003c25de67c79708540a4ffda7fc7ba367af7ca9ea5fbbcc68b3 -->
 
+## 2026-12-26 批次 155
+
+对应直连接入已撤下，旧规格按精确标识保留，未将其他供应商的同名服务判定为退役。[原厂公告](../SOURCES.md#m-code-v151)
+
 ## 关联模型
 
 - [`mistral-large-2512`](../models/mistral-large-2512.md)

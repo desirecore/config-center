@@ -16,11 +16,19 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/mistral.json -->
-<!-- source-config-fingerprint: 3ac1dc9699af3a662e59037cb08de245e9f2f87c305c7df345445d4e3754b07a -->
+<!-- source-config-fingerprint: e0a10e12ab16ff1220a393821be081c16cc96ec1ebe769bd12e5f4eb0de8df00 -->
 
 ## 2026-12-26 批次 152
 
 原厂 [最新型号表](../SOURCES.md#m-model-index-v152) 明确将 `mistral-large-latest` 列入 Large 4。此浮动名称不继承 Large 3 的退役日期或费率。
+
+## 2026-12-26 批次 155
+
+Codestral 25.08 已弃用，将于 2026-12-31 退役。同步清退 codestral-latest、codestral-2508 和 codestral-25-08。Medium 3.5 的日期另计。 [原厂公告](../SOURCES.md#m-code-v151)
+
+### 本批撤下的原厂预设
+
+- [`codestral-latest`](../models/codestral-latest.md)
 
 ## 关联模型
 
@@ -30,7 +38,6 @@
 - [`mistral-medium-latest`](../models/mistral-medium-latest.md)
 - [`mistral-large-latest`](../models/mistral-large-latest.md)
 - [`mistral-small-latest`](../models/mistral-small-latest.md)
-- [`codestral-latest`](../models/codestral-latest.md)
 
 ## 批次 150 退役提醒
 

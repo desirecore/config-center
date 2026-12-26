@@ -13,7 +13,6 @@
     "chat",
     "fast",
     "embedding",
-    "tts",
     "asr",
     "vision",
     "responses",
@@ -44,7 +43,19 @@
     "o3-mini",
     "o3-mini-2025-01-31",
     "o4-mini",
-    "o4-mini-2025-04-16"
+    "o4-mini-2025-04-16",
+    "tts-1",
+    "tts-1-hd",
+    "gpt-4.1",
+    "gpt-4.1-2025-04-14",
+    "gpt-4.1-mini",
+    "gpt-4.1-mini-2025-04-14",
+    "gpt-4o",
+    "gpt-4o-2024-08-06",
+    "gpt-4o-2024-11-20",
+    "gpt-4o-mini",
+    "gpt-4o-mini-2024-07-18",
+    "gpt-4o-2024-05-13"
   ],
   "models": [
     {
@@ -748,115 +759,6 @@
       }
     },
     {
-      "modelName": "gpt-4.1",
-      "displayName": "GPT-4.1",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "OpenAI GPT-4.1，支持 1M 上下文，编码和指令遵循能力大幅提升。OpenAI API 将于 2027-01-14 停服",
-      "contextWindow": 1047576,
-      "maxOutputTokens": 32768,
-      "capabilities": [
-        "chat",
-        "reasoning",
-        "code",
-        "vision",
-        "ultra_long_context",
-        "tool_use"
-      ],
-      "inputPrice": 2,
-      "outputPrice": 8,
-      "defaultTemperature": 1,
-      "defaultTopP": 1,
-      "extra": {
-        "serverSideWebSearch": {
-          "enabled": true,
-          "dialect": "openai-responses",
-          "fallbackPriority": 8,
-          "toolType": "web_search",
-          "searchRequestPriceUsd": 0.01
-        },
-        "cachedInputPrice": 0.5
-      }
-    },
-    {
-      "modelName": "gpt-4.1-mini",
-      "displayName": "GPT-4.1 mini",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "OpenAI GPT-4.1 mini，1M 上下文，高性价比。OpenAI API 将于 2027-01-14 停服",
-      "contextWindow": 1047576,
-      "maxOutputTokens": 32768,
-      "capabilities": [
-        "chat",
-        "code",
-        "vision",
-        "ultra_long_context",
-        "tool_use"
-      ],
-      "inputPrice": 0.4,
-      "outputPrice": 1.6,
-      "defaultTemperature": 1,
-      "defaultTopP": 1,
-      "extra": {
-        "serverSideWebSearch": {
-          "enabled": true,
-          "dialect": "openai-responses",
-          "fallbackPriority": 9,
-          "toolType": "web_search",
-          "searchRequestPriceUsd": 0.01
-        },
-        "cachedInputPrice": 0.1
-      }
-    },
-    {
-      "modelName": "gpt-4o",
-      "displayName": "GPT-4o",
-      "serviceType": [
-        "vision"
-      ],
-      "description": "多模态模型，支持图像理解。OpenAI API 将于 2027-01-14 停服",
-      "contextWindow": 128000,
-      "maxOutputTokens": 16384,
-      "capabilities": [
-        "chat",
-        "vision",
-        "image_understanding",
-        "tool_use"
-      ],
-      "inputPrice": 2.5,
-      "outputPrice": 10,
-      "defaultTemperature": 1,
-      "defaultTopP": 1,
-      "extra": {
-        "cachedInputPrice": 1.25
-      }
-    },
-    {
-      "modelName": "gpt-4o-mini",
-      "displayName": "GPT-4o mini",
-      "serviceType": [
-        "vision"
-      ],
-      "description": "OpenAI GPT-4o mini，高性价比多模态模型。OpenAI API 将于 2027-01-14 停服",
-      "contextWindow": 128000,
-      "maxOutputTokens": 16384,
-      "capabilities": [
-        "chat",
-        "code",
-        "vision",
-        "tool_use"
-      ],
-      "inputPrice": 0.15,
-      "outputPrice": 0.6,
-      "defaultTemperature": 1,
-      "defaultTopP": 1,
-      "extra": {
-        "cachedInputPrice": 0.075
-      }
-    },
-    {
       "modelName": "text-embedding-3-small",
       "displayName": "text-embedding-3-small",
       "serviceType": [
@@ -885,64 +787,6 @@
       ],
       "inputPrice": 0.13,
       "extra": {}
-    },
-    {
-      "modelName": "tts-1",
-      "displayName": "TTS-1",
-      "serviceType": [
-        "tts"
-      ],
-      "description": "标准语音合成。OpenAI API 将于 2027-01-06 停服，迁移到实时语音需更换调用协议",
-      "capabilities": [
-        "tts"
-      ],
-      "extra": {
-        "voices": [
-          "alloy",
-          "echo",
-          "fable",
-          "onyx",
-          "nova",
-          "shimmer"
-        ],
-        "supportedAudioFormats": [
-          "mp3",
-          "opus",
-          "aac",
-          "flac"
-        ],
-        "pricePerMillionCharacters": 15,
-        "pricingNotes": "OpenAI Speech API 按文本字符计费，每百万字符 15 美元。"
-      }
-    },
-    {
-      "modelName": "tts-1-hd",
-      "displayName": "TTS-1-HD",
-      "serviceType": [
-        "tts"
-      ],
-      "description": "高清语音合成。OpenAI API 将于 2027-01-06 停服，迁移到实时语音需更换调用协议",
-      "capabilities": [
-        "tts"
-      ],
-      "extra": {
-        "voices": [
-          "alloy",
-          "echo",
-          "fable",
-          "onyx",
-          "nova",
-          "shimmer"
-        ],
-        "supportedAudioFormats": [
-          "mp3",
-          "opus",
-          "aac",
-          "flac"
-        ],
-        "pricePerMillionCharacters": 30,
-        "pricingNotes": "OpenAI Speech API 按文本字符计费，每百万字符 30 美元。"
-      }
     },
     {
       "modelName": "gpt-transcribe",

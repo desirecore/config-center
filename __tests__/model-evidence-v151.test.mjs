@@ -1,3 +1,4 @@
+import { archivedModel } from './model-history.mjs'
 import { readFileSync } from 'node:fs'
 import assert from 'node:assert/strict'
 import test from 'node:test'
@@ -29,7 +30,9 @@ test('Kimi 原厂下线范围不跨套餐，K2.8 Preview 使用独立订阅窗�
   assert.deepEqual(row.extra.reasoning, { supportedEfforts: ['none', 'low', 'high', 'max'], defaultEffort: 'max' })
   assert.ok(row.capabilities.includes('video_understanding'))
   for (const id of ['kimi-k2.6', 'kimi-k2.7-code', 'kimi-k2.7-code-highspeed']) {
-    const model = find('moonshot', id)
+    assert.ok(cloud.tombstones.includes(id))
+    assert.equal(find('moonshot', id), undefined)
+    const model = archivedModel('moonshot', id).fields
     assert.equal(model.defaultTemperature, undefined)
     assert.equal(model.defaultTopP, undefined)
     assert.equal(model.extra.forcedToolChoiceUnsupported, true)

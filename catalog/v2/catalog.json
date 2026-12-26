@@ -6680,7 +6680,9 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "checkedAt": "2026-12-26",
+        "evidence": "https://docs.mistral.ai/models/codestral-25-08.md"
       },
       "metadata": {
         "recordedExtra": {},
@@ -6697,11 +6699,23 @@
         "sourceFile": "compute/model-specs/mistral.json",
         "legacyIdentity": {
           "displayName": "Codestral",
-          "family": "codestral",
           "match": {
-            "patterns": [
-              "codestral*"
+            "exact": [
+              "codestral-latest",
+              "codestral-2508",
+              "codestral-25-08"
             ]
+          }
+        },
+        "recordedFacts": {
+          "mistralApiShutdown": {
+            "date": "2026-12-31",
+            "apiIds": [
+              "codestral-latest",
+              "codestral-2508",
+              "codestral-25-08"
+            ],
+            "source": "https://docs.mistral.ai/models/codestral-25-08.md"
           }
         }
       }
@@ -6959,7 +6973,7 @@
       "routing": {
         "tier": "balanced",
         "routingPriority": 50,
-        "eligibleForAgent": true,
+        "eligibleForAgent": false,
         "defaultReference": false,
         "reasoning": {
           "supportedModes": [
@@ -6969,7 +6983,9 @@
         }
       },
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "checkedAt": "2026-12-26",
+        "evidence": "https://platform.kimi.com/docs/models.md"
       },
       "metadata": {
         "recordedExtra": {},
@@ -6988,14 +7004,19 @@
         "sourceFile": "compute/model-specs/moonshot.json",
         "legacyIdentity": {
           "displayName": "Kimi K2.7 Code",
-          "family": "kimi-k2.7",
           "match": {
             "exact": [
               "kimi-k2.7-code"
-            ],
-            "patterns": [
-              "kimi-k2.7-code*"
             ]
+          }
+        },
+        "recordedFacts": {
+          "moonshotApiShutdown": {
+            "expectedMonth": "2026-12",
+            "apiIds": [
+              "kimi-k2.7-code"
+            ],
+            "source": "https://platform.kimi.com/docs/models.md"
           }
         }
       }
@@ -7027,7 +7048,7 @@
       "routing": {
         "tier": "balanced",
         "routingPriority": 45,
-        "eligibleForAgent": true,
+        "eligibleForAgent": false,
         "defaultReference": false,
         "reasoning": {
           "supportedModes": [
@@ -7043,7 +7064,9 @@
         }
       },
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "checkedAt": "2026-12-26",
+        "evidence": "https://platform.kimi.com/docs/models.md"
       },
       "metadata": {
         "recordedExtra": {},
@@ -7061,7 +7084,20 @@
         "sourceFile": "compute/model-specs/moonshot.json",
         "legacyIdentity": {
           "displayName": "Kimi K2.6",
-          "family": "kimi-k2.6"
+          "match": {
+            "exact": [
+              "kimi-k2.6"
+            ]
+          }
+        },
+        "recordedFacts": {
+          "moonshotApiShutdown": {
+            "expectedMonth": "2026-12",
+            "apiIds": [
+              "kimi-k2.6"
+            ],
+            "source": "https://platform.kimi.com/docs/models.md"
+          }
         }
       }
     },
@@ -8331,7 +8367,9 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "checkedAt": "2026-12-26",
+        "evidence": "https://developers.openai.com/api/docs/deprecations.md"
       },
       "metadata": {
         "recordedExtra": {},
@@ -8348,7 +8386,22 @@
         "sourceFile": "compute/model-specs/openai.json",
         "legacyIdentity": {
           "displayName": "GPT-4.1",
-          "family": "gpt-4.1"
+          "match": {
+            "exact": [
+              "gpt-4.1",
+              "gpt-4.1-2025-04-14"
+            ]
+          }
+        },
+        "recordedFacts": {
+          "openaiApiShutdown": {
+            "date": "2027-01-14",
+            "apiIds": [
+              "gpt-4.1",
+              "gpt-4.1-2025-04-14"
+            ],
+            "source": "https://developers.openai.com/api/docs/deprecations.md"
+          }
         }
       }
     },
@@ -8374,7 +8427,9 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "checkedAt": "2026-12-26",
+        "evidence": "https://developers.openai.com/api/docs/deprecations.md"
       },
       "metadata": {
         "recordedExtra": {},
@@ -8391,7 +8446,24 @@
         "sourceFile": "compute/model-specs/openai.json",
         "legacyIdentity": {
           "displayName": "GPT-4o",
-          "family": "gpt-4o"
+          "match": {
+            "exact": [
+              "gpt-4o",
+              "gpt-4o-2024-08-06",
+              "gpt-4o-2024-11-20"
+            ]
+          }
+        },
+        "recordedFacts": {
+          "openaiApiShutdown": {
+            "date": "2027-01-14",
+            "apiIds": [
+              "gpt-4o",
+              "gpt-4o-2024-08-06",
+              "gpt-4o-2024-11-20"
+            ],
+            "source": "https://developers.openai.com/api/docs/deprecations.md"
+          }
         }
       }
     },
@@ -8417,7 +8489,9 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "checkedAt": "2026-12-26",
+        "evidence": "https://developers.openai.com/api/docs/deprecations.md"
       },
       "metadata": {
         "recordedExtra": {},
@@ -8434,11 +8508,21 @@
         "sourceFile": "compute/model-specs/openai.json",
         "legacyIdentity": {
           "displayName": "GPT-4o Mini",
-          "family": "gpt-4o",
           "match": {
-            "patterns": [
-              "gpt-4o-mini*"
+            "exact": [
+              "gpt-4o-mini",
+              "gpt-4o-mini-2024-07-18"
             ]
+          }
+        },
+        "recordedFacts": {
+          "openaiApiShutdown": {
+            "date": "2027-01-14",
+            "apiIds": [
+              "gpt-4o-mini",
+              "gpt-4o-mini-2024-07-18"
+            ],
+            "source": "https://developers.openai.com/api/docs/deprecations.md"
           }
         }
       }
@@ -8763,7 +8847,9 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "checkedAt": "2026-12-26",
+        "evidence": "https://developers.openai.com/api/docs/deprecations.md"
       },
       "metadata": {
         "recordedExtra": {},
@@ -8781,14 +8867,21 @@
         "sourceFile": "compute/model-specs/openai.json",
         "legacyIdentity": {
           "displayName": "GPT-4.1 mini",
-          "family": "gpt-4.1",
           "match": {
             "exact": [
-              "gpt-4.1-mini"
-            ],
-            "patterns": [
-              "gpt-4.1-mini*"
+              "gpt-4.1-mini",
+              "gpt-4.1-mini-2025-04-14"
             ]
+          }
+        },
+        "recordedFacts": {
+          "openaiApiShutdown": {
+            "date": "2027-01-14",
+            "apiIds": [
+              "gpt-4.1-mini",
+              "gpt-4.1-mini-2025-04-14"
+            ],
+            "source": "https://developers.openai.com/api/docs/deprecations.md"
           }
         }
       }
@@ -8962,7 +9055,9 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "checkedAt": "2026-12-26",
+        "evidence": "https://developers.openai.com/api/docs/deprecations.md"
       },
       "metadata": {
         "recordedExtra": {},
@@ -8977,11 +9072,19 @@
         "sourceFile": "compute/model-specs/openai.json",
         "legacyIdentity": {
           "displayName": "TTS-1",
-          "family": "tts-1",
           "match": {
             "exact": [
               "tts-1"
             ]
+          }
+        },
+        "recordedFacts": {
+          "openaiApiShutdown": {
+            "date": "2027-01-06",
+            "apiIds": [
+              "tts-1"
+            ],
+            "source": "https://developers.openai.com/api/docs/deprecations.md"
           }
         }
       }
@@ -9003,7 +9106,9 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "checkedAt": "2026-12-26",
+        "evidence": "https://developers.openai.com/api/docs/deprecations.md"
       },
       "metadata": {
         "recordedExtra": {},
@@ -9018,11 +9123,19 @@
         "sourceFile": "compute/model-specs/openai.json",
         "legacyIdentity": {
           "displayName": "TTS-1-HD",
-          "family": "tts-1",
           "match": {
             "exact": [
               "tts-1-hd"
             ]
+          }
+        },
+        "recordedFacts": {
+          "openaiApiShutdown": {
+            "date": "2027-01-06",
+            "apiIds": [
+              "tts-1-hd"
+            ],
+            "source": "https://developers.openai.com/api/docs/deprecations.md"
           }
         }
       }
@@ -15406,28 +15519,16 @@
         "canonicalModelId": "mimo-x-flash-preview"
       },
       "facts": {
-        "contextWindow": 1000000,
-        "capabilities": [
-          "chat",
-          "vision"
-        ],
-        "serviceType": [
-          "chat",
-          "vision"
-        ],
-        "description": "MiMo-X-Flash Preview，桌面邀测型号，开放平台调用权限、窗口与图像支持待核"
+        "description": "MiMo-X-Flash-Preview 是早期小米桌面邀测代号。仅作旧配置精确匹配，未确认同名公开 API 的请求参数。"
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
         "projection": {
           "specKeys": [
-            "contextWindow",
-            "capabilities",
-            "serviceType",
             "description"
           ],
           "extraKeys": []
@@ -15450,28 +15551,16 @@
         "canonicalModelId": "mimo-x-pro-preview"
       },
       "facts": {
-        "contextWindow": 1000000,
-        "capabilities": [
-          "chat",
-          "vision"
-        ],
-        "serviceType": [
-          "chat",
-          "vision"
-        ],
-        "description": "MiMo-X-Pro Preview，桌面邀测型号，开放平台调用权限、窗口与图像支持待核"
+        "description": "MiMo-X-Pro-Preview 是早期小米桌面邀测代号。仅作旧配置精确匹配，未确认同名公开 API 的请求参数。"
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
         "projection": {
           "specKeys": [
-            "contextWindow",
-            "capabilities",
-            "serviceType",
             "description"
           ],
           "extraKeys": []
@@ -28858,6 +28947,11 @@
         "services": [
           "chat",
           "fast"
+        ],
+        "tombstones": [
+          "codestral-latest",
+          "codestral-2508",
+          "codestral-25-08"
         ]
       },
       "models": [
@@ -29247,73 +29341,6 @@
             },
             "sourceRecord": "compute/providers/mistral.json#mistral-small-latest"
           }
-        },
-        {
-          "apiModelId": "codestral-latest",
-          "modelRef": "mistral:codestral-latest",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/mistral.json#codestral-latest",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 0.3,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 0.9,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Codestral",
-              "description": "Mistral 专业代码模型，支持 Fill-in-the-Middle 补全。Mistral API 将于 2026-12-31 退役"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
-                "extra"
-              ],
-              "extraKeys": []
-            },
-            "sourceRecord": "compute/providers/mistral.json#codestral-latest",
-            "retirementNotice": {
-              "date": "2026-12-31",
-              "source": "https://docs.mistral.ai/models/codestral-25-08.md"
-            }
-          }
         }
       ],
       "metadata": {
@@ -29355,7 +29382,10 @@
           "moonshot-v1-32k-vision-preview",
           "moonshot-v1-128k-vision-preview",
           "kimi-k2.5",
-          "moonshot-v1-auto"
+          "moonshot-v1-auto",
+          "kimi-k2.6",
+          "kimi-k2.7-code",
+          "kimi-k2.7-code-highspeed"
         ]
       },
       "models": [
@@ -29636,400 +29666,6 @@
               ]
             },
             "sourceRecord": "compute/providers/moonshot.json#kimi-k3"
-          }
-        },
-        {
-          "apiModelId": "kimi-k2.7-code",
-          "modelRef": "moonshot:kimi-k2.7-code",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat",
-                "reasoning"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#kimi-k2.7-code",
-              "verification": "inherited-not-reverified"
-            },
-            "maxOutputTokens": {
-              "value": 32768,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#kimi-k2.7-code",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "deep_thinking",
-                "code",
-                "tool_use",
-                "agent",
-                "long_context",
-                "vision",
-                "video_understanding",
-                "image_understanding"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#kimi-k2.7-code",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {
-            "thinking": {
-              "default": "enabled",
-              "disableSupported": false,
-              "preserveReasoningContent": true
-            },
-            "constraints": {
-              "forcedToolChoiceUnsupported": true,
-              "samplingParametersDeprecated": true
-            }
-          },
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 6.5,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 27,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.cacheHitPrice",
-              "amount": 1.3,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Kimi K2.7 Code",
-              "description": "kimi-k2.7-code，仅历史账号可用，官方预计 2026 年 12 月底下线。"
-            },
-            "recordedExtra": {
-              "supportedImageFormats": [
-                "png",
-                "jpeg",
-                "webp",
-                "gif"
-              ],
-              "supportedVideoFormats": [
-                "mp4",
-                "mpeg",
-                "mov",
-                "avi",
-                "x-flv",
-                "mpg",
-                "webm",
-                "wmv",
-                "3gpp"
-              ]
-            },
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "extra"
-              ],
-              "extraKeys": [
-                "thinking",
-                "cacheHitPrice",
-                "supportedImageFormats",
-                "supportedVideoFormats",
-                "forcedToolChoiceUnsupported",
-                "samplingParametersDeprecated"
-              ]
-            },
-            "sourceRecord": "compute/providers/moonshot.json#kimi-k2.7-code"
-          }
-        },
-        {
-          "apiModelId": "kimi-k2.7-code-highspeed",
-          "modelRef": null,
-          "binding": {
-            "kind": "access-local",
-            "reason": "精确身份未证实；保留接入本地字段，禁止normalized/stripped/family制造原厂绑定。"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat",
-                "reasoning"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#kimi-k2.7-code-highspeed",
-              "verification": "inherited-not-reverified"
-            },
-            "contextWindow": {
-              "value": 262144,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#kimi-k2.7-code-highspeed",
-              "verification": "inherited-not-reverified"
-            },
-            "maxOutputTokens": {
-              "value": 32768,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#kimi-k2.7-code-highspeed",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "deep_thinking",
-                "code",
-                "tool_use",
-                "agent",
-                "long_context",
-                "vision",
-                "video_understanding",
-                "image_understanding",
-                "fast"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#kimi-k2.7-code-highspeed",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {
-            "thinking": {
-              "default": "enabled",
-              "disableSupported": false,
-              "preserveReasoningContent": true
-            },
-            "constraints": {
-              "forcedToolChoiceUnsupported": true,
-              "samplingParametersDeprecated": true
-            }
-          },
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 13,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 54,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.cacheHitPrice",
-              "amount": 2.6,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Kimi K2.7 Code HighSpeed",
-              "description": "kimi-k2.7-code-highspeed，仅历史账号可用，官方预计 2026 年 12 月底下线。"
-            },
-            "recordedExtra": {
-              "supportedImageFormats": [
-                "png",
-                "jpeg",
-                "webp",
-                "gif"
-              ],
-              "supportedVideoFormats": [
-                "mp4",
-                "mpeg",
-                "mov",
-                "avi",
-                "x-flv",
-                "mpg",
-                "webm",
-                "wmv",
-                "3gpp"
-              ]
-            },
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "extra"
-              ],
-              "extraKeys": [
-                "thinking",
-                "cacheHitPrice",
-                "supportedImageFormats",
-                "supportedVideoFormats",
-                "forcedToolChoiceUnsupported",
-                "samplingParametersDeprecated"
-              ]
-            },
-            "sourceRecord": "compute/providers/moonshot.json#kimi-k2.7-code-highspeed",
-            "automaticRouting": false
-          }
-        },
-        {
-          "apiModelId": "kimi-k2.6",
-          "modelRef": "moonshot:kimi-k2.6",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat",
-                "reasoning"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#kimi-k2.6",
-              "verification": "inherited-not-reverified"
-            },
-            "maxOutputTokens": {
-              "value": 32768,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#kimi-k2.6",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "deep_thinking",
-                "code",
-                "tool_use",
-                "agent",
-                "long_context",
-                "vision",
-                "video_understanding",
-                "image_understanding"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/moonshot.json#kimi-k2.6",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {
-            "thinking": {
-              "default": "enabled",
-              "disabledTemperature": 0.6
-            },
-            "constraints": {
-              "forcedToolChoiceUnsupported": true,
-              "samplingParametersDeprecated": true
-            }
-          },
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 6.5,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 27,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.cacheHitPrice",
-              "amount": 1.1,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Kimi K2.6",
-              "description": "kimi-k2.6，仅历史账号可用，官方预计 2026 年 12 月底下线。"
-            },
-            "recordedExtra": {
-              "supportedImageFormats": [
-                "png",
-                "jpeg",
-                "webp",
-                "gif"
-              ],
-              "supportedVideoFormats": [
-                "mp4",
-                "mpeg",
-                "mov",
-                "avi",
-                "x-flv",
-                "mpg",
-                "webm",
-                "wmv",
-                "3gpp"
-              ]
-            },
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "extra"
-              ],
-              "extraKeys": [
-                "thinking",
-                "cacheHitPrice",
-                "supportedImageFormats",
-                "supportedVideoFormats",
-                "forcedToolChoiceUnsupported",
-                "samplingParametersDeprecated"
-              ]
-            },
-            "sourceRecord": "compute/providers/moonshot.json#kimi-k2.6"
           }
         }
       ],
@@ -30592,12 +30228,15 @@
           "request": {},
           "billing": [],
           "lifecycle": {
-            "status": "unknown"
+            "status": "unknown",
+            "selectable": false,
+            "deprecated": true,
+            "deprecationNotice": "Luna Reserve 仅在普通额度用尽且 Codex 服务授权当前会话时临时使用。请在常规模型中选型，恢复后回到原模型。"
           },
           "metadata": {
             "attributes": {
               "displayName": "Luna Reserve",
-              "description": "Luna Reserve，仅在符合条件的账号常规额度用尽时临时使用，不应固定为默认模型。可用性和推理档位由当前会话决定。",
+              "description": "Codex 会话的临时文本对话路由，仅普通额度耗尽且获得服务端授权后临时生效，不能作为常规手选型号。",
               "source": "preset"
             },
             "recordedExtra": {},
@@ -30608,9 +30247,13 @@
                 "serviceType",
                 "description",
                 "capabilities",
-                "source"
+                "source",
+                "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "deprecated",
+                "deprecationNotice"
+              ]
             },
             "sourceRecord": "compute/providers/openai-codex.json#gpt-reserve"
           }
@@ -30941,7 +30584,6 @@
           "chat",
           "fast",
           "embedding",
-          "tts",
           "asr",
           "vision",
           "responses",
@@ -30972,7 +30614,19 @@
           "o3-mini",
           "o3-mini-2025-01-31",
           "o4-mini",
-          "o4-mini-2025-04-16"
+          "o4-mini-2025-04-16",
+          "tts-1",
+          "tts-1-hd",
+          "gpt-4.1",
+          "gpt-4.1-2025-04-14",
+          "gpt-4.1-mini",
+          "gpt-4.1-mini-2025-04-14",
+          "gpt-4o",
+          "gpt-4o-2024-08-06",
+          "gpt-4o-2024-11-20",
+          "gpt-4o-mini",
+          "gpt-4o-mini-2024-07-18",
+          "gpt-4o-2024-05-13"
         ]
       },
       "models": [
@@ -33193,340 +32847,6 @@
           }
         },
         {
-          "apiModelId": "gpt-4.1",
-          "modelRef": "openai:gpt-4.1",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openai.json#gpt-4.1",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {
-            "serverSideWebSearch": {
-              "enabled": true,
-              "dialect": "openai-responses",
-              "fallbackPriority": 8,
-              "toolType": "web_search"
-            }
-          },
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 2,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 8,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.serverSideWebSearch.searchRequestPriceUsd",
-              "amount": 0.01,
-              "currency": "USD",
-              "unit": "search-request",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.cachedInputPrice",
-              "amount": 0.5,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "verification": "officially-verified-access-contract"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "GPT-4.1",
-              "description": "OpenAI GPT-4.1，支持 1M 上下文，编码和指令遵循能力大幅提升。OpenAI API 将于 2027-01-14 停服"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
-                "extra"
-              ],
-              "extraKeys": [
-                "serverSideWebSearch",
-                "cachedInputPrice"
-              ]
-            },
-            "sourceRecord": "compute/providers/openai.json#gpt-4.1",
-            "retirementNotice": {
-              "date": "2027-01-14",
-              "source": "https://developers.openai.com/api/docs/deprecations.md"
-            }
-          }
-        },
-        {
-          "apiModelId": "gpt-4.1-mini",
-          "modelRef": "openai:gpt-4.1-mini",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openai.json#gpt-4.1-mini",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {
-            "serverSideWebSearch": {
-              "enabled": true,
-              "dialect": "openai-responses",
-              "fallbackPriority": 9,
-              "toolType": "web_search"
-            }
-          },
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 0.4,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 1.6,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.serverSideWebSearch.searchRequestPriceUsd",
-              "amount": 0.01,
-              "currency": "USD",
-              "unit": "search-request",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.cachedInputPrice",
-              "amount": 0.1,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "verification": "officially-verified-access-contract"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "GPT-4.1 mini",
-              "description": "OpenAI GPT-4.1 mini，1M 上下文，高性价比。OpenAI API 将于 2027-01-14 停服"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
-                "extra"
-              ],
-              "extraKeys": [
-                "serverSideWebSearch",
-                "cachedInputPrice"
-              ]
-            },
-            "sourceRecord": "compute/providers/openai.json#gpt-4.1-mini",
-            "retirementNotice": {
-              "date": "2027-01-14",
-              "source": "https://developers.openai.com/api/docs/deprecations.md"
-            }
-          }
-        },
-        {
-          "apiModelId": "gpt-4o",
-          "modelRef": "openai:gpt-4o",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openai.json#gpt-4o",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 2.5,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 10,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.cachedInputPrice",
-              "amount": 1.25,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "verification": "officially-verified-access-contract"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "GPT-4o",
-              "description": "多模态模型，支持图像理解。OpenAI API 将于 2027-01-14 停服"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
-                "extra"
-              ],
-              "extraKeys": [
-                "cachedInputPrice"
-              ]
-            },
-            "sourceRecord": "compute/providers/openai.json#gpt-4o",
-            "retirementNotice": {
-              "date": "2027-01-14",
-              "source": "https://developers.openai.com/api/docs/deprecations.md"
-            }
-          }
-        },
-        {
-          "apiModelId": "gpt-4o-mini",
-          "modelRef": "openai:gpt-4o-mini",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "defaultTopP": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/openai.json#gpt-4o-mini",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "inputPrice",
-              "amount": 0.15,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 0.6,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.cachedInputPrice",
-              "amount": 0.075,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "verification": "officially-verified-access-contract"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "GPT-4o mini",
-              "description": "OpenAI GPT-4o mini，高性价比多模态模型。OpenAI API 将于 2027-01-14 停服"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
-                "extra"
-              ],
-              "extraKeys": [
-                "cachedInputPrice"
-              ]
-            },
-            "sourceRecord": "compute/providers/openai.json#gpt-4o-mini",
-            "retirementNotice": {
-              "date": "2027-01-14",
-              "source": "https://developers.openai.com/api/docs/deprecations.md"
-            }
-          }
-        },
-        {
           "apiModelId": "text-embedding-3-small",
           "modelRef": "openai:text-embedding-3-small",
           "binding": {
@@ -33612,150 +32932,6 @@
               "extraKeys": []
             },
             "sourceRecord": "compute/providers/openai.json#text-embedding-3-large"
-          }
-        },
-        {
-          "apiModelId": "tts-1",
-          "modelRef": "openai:tts-1",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "extra.pricePerMillionCharacters",
-              "amount": 15,
-              "currency": "USD",
-              "unit": "million-characters",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.pricingNotes",
-              "amount": "OpenAI Speech API 按文本字符计费，每百万字符 15 美元。",
-              "currency": "USD",
-              "unit": "annotation",
-              "verification": "officially-verified-access-contract"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "TTS-1",
-              "description": "标准语音合成。OpenAI API 将于 2027-01-06 停服，迁移到实时语音需更换调用协议"
-            },
-            "recordedExtra": {
-              "voices": [
-                "alloy",
-                "echo",
-                "fable",
-                "onyx",
-                "nova",
-                "shimmer"
-              ],
-              "supportedAudioFormats": [
-                "mp3",
-                "opus",
-                "aac",
-                "flac"
-              ]
-            },
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "capabilities",
-                "extra"
-              ],
-              "extraKeys": [
-                "voices",
-                "supportedAudioFormats",
-                "pricePerMillionCharacters",
-                "pricingNotes"
-              ]
-            },
-            "sourceRecord": "compute/providers/openai.json#tts-1",
-            "retirementNotice": {
-              "date": "2027-01-06",
-              "source": "https://developers.openai.com/api/docs/deprecations.md"
-            }
-          }
-        },
-        {
-          "apiModelId": "tts-1-hd",
-          "modelRef": "openai:tts-1-hd",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [
-            {
-              "sourceKey": "extra.pricePerMillionCharacters",
-              "amount": 30,
-              "currency": "USD",
-              "unit": "million-characters",
-              "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "extra.pricingNotes",
-              "amount": "OpenAI Speech API 按文本字符计费，每百万字符 30 美元。",
-              "currency": "USD",
-              "unit": "annotation",
-              "verification": "officially-verified-access-contract"
-            }
-          ],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "TTS-1-HD",
-              "description": "高清语音合成。OpenAI API 将于 2027-01-06 停服，迁移到实时语音需更换调用协议"
-            },
-            "recordedExtra": {
-              "voices": [
-                "alloy",
-                "echo",
-                "fable",
-                "onyx",
-                "nova",
-                "shimmer"
-              ],
-              "supportedAudioFormats": [
-                "mp3",
-                "opus",
-                "aac",
-                "flac"
-              ]
-            },
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "capabilities",
-                "extra"
-              ],
-              "extraKeys": [
-                "voices",
-                "supportedAudioFormats",
-                "pricePerMillionCharacters",
-                "pricingNotes"
-              ]
-            },
-            "sourceRecord": "compute/providers/openai.json#tts-1-hd",
-            "retirementNotice": {
-              "date": "2027-01-06",
-              "source": "https://developers.openai.com/api/docs/deprecations.md"
-            }
           }
         },
         {
@@ -40276,7 +39452,9 @@
           "mimo-v2-pro",
           "mimo-v2-flash",
           "mimo-v2-omni",
-          "mimo-v2-tts"
+          "mimo-v2-tts",
+          "mimo-x-flash-preview",
+          "mimo-x-pro-preview"
         ]
       },
       "models": [
@@ -40500,86 +39678,6 @@
               ]
             },
             "sourceRecord": "compute/providers/xiaomi.json#mimo-v2.6-pro-ultraspeed"
-          }
-        },
-        {
-          "apiModelId": "mimo-x-flash-preview",
-          "modelRef": "xiaomi:mimo-x-flash-preview",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown",
-            "selectable": false,
-            "deprecated": true,
-            "deprecationNotice": "MiMo-X 预览型号仅限获邀内测。请确认账号具有相应接口权限，桌面邀测资格不保证开放平台可用。"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "MiMo-X-Flash Preview",
-              "description": "MiMo-X-Flash Preview，桌面邀测型号，开放平台调用权限、窗口与图像支持待核"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "capabilities",
-                "extra"
-              ],
-              "extraKeys": [
-                "deprecated",
-                "deprecationNotice"
-              ]
-            },
-            "sourceRecord": "compute/providers/xiaomi.json#mimo-x-flash-preview"
-          }
-        },
-        {
-          "apiModelId": "mimo-x-pro-preview",
-          "modelRef": "xiaomi:mimo-x-pro-preview",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown",
-            "selectable": false,
-            "deprecated": true,
-            "deprecationNotice": "MiMo-X 预览型号仅限获邀内测。请确认账号具有相应接口权限，桌面邀测资格不保证开放平台可用。"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "MiMo-X-Pro Preview",
-              "description": "MiMo-X-Pro Preview，桌面邀测型号，开放平台调用权限、窗口与图像支持待核"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "capabilities",
-                "extra"
-              ],
-              "extraKeys": [
-                "deprecated",
-                "deprecationNotice"
-              ]
-            },
-            "sourceRecord": "compute/providers/xiaomi.json#mimo-x-pro-preview"
           }
         },
         {
@@ -43234,7 +42332,8 @@
         "tombstones": [
           "qwen3.8-max-preview",
           "qwen3.5-plus",
-          "qwen3-coder-plus"
+          "qwen3-coder-plus",
+          "glm-4.7"
         ],
         "codingPlan": {
           "quotas": {},
@@ -44404,60 +43503,6 @@
           }
         },
         {
-          "apiModelId": "glm-4.7",
-          "modelRef": "zhipu:glm-4.7",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {
-            "maxOutputTokens": {
-              "value": 131072,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/dashscope-token-plan.json#glm-4.7",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "code",
-                "tool_use"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/dashscope-token-plan.json#glm-4.7",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "GLM-4.7 (Token Plan)",
-              "description": "GLM-4.7，百炼 Token Plan 兼容预设，当前权限与限额需按账号确认",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "contextWindow",
-                "maxOutputTokens",
-                "capabilities",
-                "source"
-              ],
-              "extraKeys": []
-            },
-            "sourceRecord": "compute/coding-plans/dashscope-token-plan.json#glm-4.7"
-          }
-        },
-        {
           "apiModelId": "qwen4-max",
           "modelRef": "qwen:qwen4-max",
           "binding": {
@@ -44707,7 +43752,7 @@
         "id": "provider-infini-coding-001",
         "provider": "infini",
         "brandGroup": "infini",
-        "label": "无问芯穹 Token (Coding) Plan",
+        "label": "无问芯穹个人 Coding Plan（已停服）",
         "baseUrl": "https://cloud.infini-ai.com/maas/coding/v1",
         "apiFormat": "openai-completions",
         "apiKeyRef": "",
@@ -44715,75 +43760,19 @@
         "enabled": false,
         "status": "unconfigured",
         "accessMode": "coding-plan",
-        "services": [
-          "chat",
-          "reasoning"
-        ],
+        "services": [],
         "codingPlan": {
           "quotas": {},
           "usageTracking": {
             "method": "none",
             "consoleUrl": "https://cloud.infini-ai.com/console"
           }
-        }
+        },
+        "tombstones": [
+          "deepseek-v3"
+        ]
       },
-      "models": [
-        {
-          "apiModelId": "deepseek-v3",
-          "modelRef": null,
-          "binding": {
-            "kind": "access-local",
-            "reason": "精确身份未证实；保留接入本地字段，禁止normalized/stripped/family制造原厂绑定。"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/infini-coding.json#deepseek-v3",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "reasoning",
-                "code",
-                "multilingual"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/infini-coding.json#deepseek-v3",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "DeepSeek V3 (芯穹 Coding)",
-              "description": "无问芯穹旧套餐兼容标识，调用前请在服务列表核对实际模型 ID 与限额。",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "capabilities",
-                "source"
-              ],
-              "extraKeys": []
-            },
-            "sourceRecord": "compute/coding-plans/infini-coding.json#deepseek-v3",
-            "automaticRouting": false
-          }
-        }
-      ],
+      "models": [],
       "metadata": {
         "sourceFile": "compute/coding-plans/infini-coding.json"
       }
@@ -44795,7 +43784,7 @@
         "id": "provider-kwai-coding-001",
         "provider": "kwai",
         "brandGroup": "kwai",
-        "label": "快手 KwaiKAT Token (Coding) Plan",
+        "label": "快手 KwaiKAT Coding Plan（旧型号已下架）",
         "baseUrl": "https://wanqing.streamlakeapi.com/api/gateway/coding/v1",
         "apiFormat": "openai-completions",
         "apiKeyRef": "",
@@ -44803,72 +43792,33 @@
         "enabled": false,
         "status": "unconfigured",
         "accessMode": "coding-plan",
-        "services": [
-          "chat"
-        ],
+        "services": [],
         "codingPlan": {
           "quotas": {},
           "usageTracking": {
             "method": "none",
             "consoleUrl": "https://console.streamlake.ai/wanqing/"
           }
-        }
+        },
+        "tombstones": [
+          "kwai-coder",
+          "KAT-Coder",
+          "KAT-Coder-Air-V1",
+          "KAT-Coder-Pro-V1",
+          "KAT-Coder-Pro-V2",
+          "KAT-Coder-Pro-V2.5",
+          "KAT-Coder-Air-V2.5",
+          "KAT-Coder-Exp-72B-1010",
+          "kat-coder",
+          "kat-coder-air-v1",
+          "kat-coder-pro-v1",
+          "kat-coder-pro-v2",
+          "kat-coder-pro-v2.5",
+          "kat-coder-air-v2.5",
+          "kat-coder-exp-72b-1010"
+        ]
       },
-      "models": [
-        {
-          "apiModelId": "kwai-coder",
-          "modelRef": null,
-          "binding": {
-            "kind": "dynamic",
-            "reason": "动态目录/套餐滚动ID；必须按真实返回目录识别，不静态绑猜测原厂，未识别期间保留access-local。"
-          },
-          "overrides": {
-            "serviceType": {
-              "value": [
-                "chat"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/kwai-coding.json#kwai-coder",
-              "verification": "inherited-not-reverified"
-            },
-            "capabilities": {
-              "value": [
-                "chat",
-                "code"
-              ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/coding-plans/kwai-coding.json#kwai-coder",
-              "verification": "inherited-not-reverified"
-            }
-          },
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "KwaiKAT Coder (Coding)",
-              "description": "快手万擎套餐兼容标识，实际 Model ID 需在已订阅的推理点确认。",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "projection": {
-              "modelKeys": [
-                "modelName",
-                "displayName",
-                "serviceType",
-                "description",
-                "capabilities",
-                "source"
-              ],
-              "extraKeys": []
-            },
-            "sourceRecord": "compute/coding-plans/kwai-coding.json#kwai-coder",
-            "automaticRouting": false
-          }
-        }
-      ],
+      "models": [],
       "metadata": {
         "sourceFile": "compute/coding-plans/kwai-coding.json"
       }
@@ -45948,7 +44898,10 @@
           "request": {},
           "billing": [],
           "lifecycle": {
-            "status": "unknown"
+            "status": "unknown",
+            "selectable": false,
+            "deprecated": true,
+            "deprecationNotice": "旧预设的地址和型号尚未获原厂确认。夸娥云套餐请使用独立入口与专用密钥。"
           },
           "metadata": {
             "attributes": {
@@ -45964,9 +44917,13 @@
                 "serviceType",
                 "description",
                 "capabilities",
-                "source"
+                "source",
+                "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "deprecated",
+                "deprecationNotice"
+              ]
             },
             "sourceRecord": "compute/coding-plans/moorethread-coding.json#mt-coder",
             "automaticRouting": false

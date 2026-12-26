@@ -1,13 +1,5 @@
 [
   {
-    "kind": "复核",
-    "date": "2026-12-28",
-    "accessId": "provider-moonshot-001",
-    "models": ["kimi-k2.6", "kimi-k2.7-code", "kimi-k2.7-code-highspeed"],
-    "action": "复读 Kimi 存量账号安排。原厂只预告 12 月底下线，此日期为提前复核日，不直接判定已停服。",
-    "source": "https://platform.kimi.com/docs/models.md"
-  },
-  {
     "kind": "停售",
     "date": "2026-12-30",
     "accessId": "provider-dashscope-001",

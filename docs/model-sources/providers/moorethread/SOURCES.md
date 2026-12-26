@@ -57,6 +57,22 @@
 
 [官方入口](https://coding-plan-endpoint.kuaecloud.net/v1/models) · `unreadable`。夸娥云公开指南采用配置指定的模型 ID，GET /v1/models 返回 HTTP 404，不能以此否认聊天接口。
 
+## 2026-12-26 批次 155 复核
+
+重读 code.mthreads.com 官网首页、其直接引用的前端资源及 docs.mthreads.com 的配置指南。首页与静态资源均返回 HTTP 200。旧 API 的匿名目录查询在收到 HTTP 响应前超时。没有用新套餐的权益、用量周期或其他同名模型补充旧入口参数。
+
+### mt-portal-v155
+
+[官方来源](https://code.mthreads.com/) · `shell`。摩尔线程原编程套餐入口为应用壳，正文由下列官方页面资源加载。
+
+### mt-offers-v155
+
+[官方来源](https://code.mthreads.com/assets/index-CppsjlAh.js) · `fetched`。套餐展示页的官方静态资源将各档权益关联至 GLM-4.7，控制台指向 coding-plan.kuaecloud.net。未找到旧 mt-coder 请求名与新模型的映射。
+
+### mt-legacy-console-v155
+
+[官方来源](https://www.mthreads.com/console) · `unreadable`。原预设附带的控制台链接返回 HTTP 404。无法据此断定旧 API 网关已停服。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -150,6 +166,36 @@
       "scope": "夸娥云公开指南采用配置指定的模型 ID，GET /v1/models 返回 HTTP 404，不能以此否认聊天接口。",
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://coding-plan-endpoint.kuaecloud.net/v1/models"
+    },
+    {
+      "id": "mt-portal-v155",
+      "url": "https://code.mthreads.com/",
+      "resolvedUrl": "https://code.mthreads.com/",
+      "kind": "official-doc",
+      "scope": "摩尔线程原编程套餐入口为应用壳，正文由下列官方页面资源加载。",
+      "retrieval": "shell",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "9e00ed825718527aa14241054147d5ee0db12e59cd630b0ae559df4678262a52"
+    },
+    {
+      "id": "mt-offers-v155",
+      "url": "https://code.mthreads.com/assets/index-CppsjlAh.js",
+      "resolvedUrl": "https://code.mthreads.com/assets/index-CppsjlAh.js",
+      "kind": "official-doc",
+      "scope": "套餐展示页的官方静态资源将各档权益关联至 GLM-4.7，控制台指向 coding-plan.kuaecloud.net。未找到旧 mt-coder 请求名与新模型的映射。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "c04ecb912d48567174e6ae9721123a226f04e8bb781524698018e4a361d48cbd"
+    },
+    {
+      "id": "mt-legacy-console-v155",
+      "url": "https://www.mthreads.com/console",
+      "resolvedUrl": "https://www.mthreads.com/console",
+      "kind": "official-doc",
+      "scope": "原预设附带的控制台链接返回 HTTP 404。无法据此断定旧 API 网关已停服。",
+      "retrieval": "unreadable",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "fea6e3ed44fae59f5681d55c2d9cb04ade7e6edc0a836d6415358532637c7925"
     }
   ]
 }

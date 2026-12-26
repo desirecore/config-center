@@ -20,12 +20,10 @@
 
 无该类记录。
 
-## 已有部分参数证明，仍需区分未证明字段（14 条）
+## 已有部分参数证明，仍需区分未证明字段（12 条）
 
 | 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
 | --- | --- | --- | --- |
-| [`codestral-latest`](../../model-sources/providers/mistral/models/codestral-latest.md) | [`compute/providers/mistral.json`](../../../compute/providers/mistral.json) | `contextWindow`、`defaultTemperature`、`defaultTopP`、`maxOutputTokens` | [mistral-models](../../model-sources/providers/mistral/SOURCES.md#mistral-models)：fetched；[codestral2508](../../model-sources/providers/mistral/SOURCES.md#codestral2508)：fetched；[mistral-codestral-v150](../../model-sources/providers/mistral/SOURCES.md#mistral-codestral-v150)：fetched |
-| [`codestral-latest`](../../model-sources/providers/mistral/models/codestral-latest.md) | [`compute/model-specs/mistral.json`](../../../compute/model-specs/mistral.json) | `spec.defaultTemperature`、`spec.maxOutputTokens` | [mistral-models](../../model-sources/providers/mistral/SOURCES.md#mistral-models)：fetched；[mistral-codestral-v150](../../model-sources/providers/mistral/SOURCES.md#mistral-codestral-v150)：fetched；[m-code-v151](../../model-sources/providers/mistral/SOURCES.md#m-code-v151)：fetched |
 | [`mistral-5-flash`](../../model-sources/providers/mistral/models/mistral-5-flash.md) | [`compute/model-specs/mistral.json`](../../../compute/model-specs/mistral.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [m5-flash-20261226](../../model-sources/providers/mistral/SOURCES.md#m5-flash-20261226)：fetched；[m5-announcement-20261226](../../model-sources/providers/mistral/SOURCES.md#m5-announcement-20261226)：fetched；[mistral-price-20261226](../../model-sources/providers/mistral/SOURCES.md#mistral-price-20261226)：fetched |
 | [`mistral-5-nano`](../../model-sources/providers/mistral/models/mistral-5-nano.md) | [`compute/model-specs/mistral.json`](../../../compute/model-specs/mistral.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [m5-nano-20261226](../../model-sources/providers/mistral/SOURCES.md#m5-nano-20261226)：fetched；[m5-announcement-20261226](../../model-sources/providers/mistral/SOURCES.md#m5-announcement-20261226)：fetched；[mistral-price-20261226](../../model-sources/providers/mistral/SOURCES.md#mistral-price-20261226)：fetched |
 | [`mistral-large-2512`](../../model-sources/providers/mistral/models/mistral-large-2512.md) | [`compute/model-specs/mistral.json`](../../../compute/model-specs/mistral.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [m3-pin-v152](../../model-sources/providers/mistral/SOURCES.md#m3-pin-v152)：fetched |
@@ -39,8 +37,10 @@
 | [`mistral-small-latest`](../../model-sources/providers/mistral/models/mistral-small-latest.md) | [`compute/providers/mistral.json`](../../../compute/providers/mistral.json) | `contextWindow`、`defaultTemperature`、`defaultTopP`、`modelName` | [mistral-small](../../model-sources/providers/mistral/SOURCES.md#mistral-small)：fetched |
 | [`mistral-small-latest`](../../model-sources/providers/mistral/models/mistral-small-latest.md) | [`compute/model-specs/mistral.json`](../../../compute/model-specs/mistral.json) | `spec.defaultTemperature` | [mistral-models](../../model-sources/providers/mistral/SOURCES.md#mistral-models)：fetched；[m-small-v151](../../model-sources/providers/mistral/SOURCES.md#m-small-v151)：fetched |
 
-## 历史身份/参数不证明当前可用性（0 条）
+## 历史身份/参数不证明当前可用性（1 条）
 
-无该类记录。
+| 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
+| --- | --- | --- | --- |
+| [`codestral-latest`](../../model-sources/providers/mistral/models/codestral-latest.md) | [`compute/model-specs/mistral.json`](../../../compute/model-specs/mistral.json) | `spec.defaultTemperature`、`spec.maxOutputTokens` | [mistral-models](../../model-sources/providers/mistral/SOURCES.md#mistral-models)：fetched；[mistral-codestral-v150](../../model-sources/providers/mistral/SOURCES.md#mistral-codestral-v150)：fetched；[m-code-v151](../../model-sources/providers/mistral/SOURCES.md#m-code-v151)：fetched |
 
 说明：缺少字段引用表示本仓尚未登记官方证明，不等于已证明数据错误。关键字段列表包括身份、数值限制、采样、价格与部分推理合同；不是全部 API 参数清单。routing、优先级、产品能力标签和预设启用状态不按供应商事实判错。保守兼容预算、未公开价格和历史参数的详细边界见原单模型文件。

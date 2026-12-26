@@ -516,6 +516,28 @@ Qwen3.7 Max 官网给出 1000000 上下文、131072 最大输出和北京 12/36 
 
 [官方来源](https://github.com/QwenLM/qwen-code/blob/e625c9b5a5c953072b897dc65a6af995831bc5b0/packages/harness/core/src/provider/presets/presets.ts)（`fetched`）。Qwen Code 为百炼 Coding Plan 和 Token Plan 维护独立预设。glm-4.7 的 202752 仅出现在 Coding Plan 表。
 
+## 2026-12-26 批次 155 复核
+
+Qwen Code 官方扩展固定提交的页面在 `github.com` 返回 HTTP 200，摘要按提交中的源文件字节计算。复读三份套餐文档、套餐更新公告与[模型下线机制](#v152-ali-model-depreciation)，最终域名均为 `help.aliyun.com`，HTTP 200。北京 [Token Plan 目录](#v152-ali-p-list)匿名访问仍返回 HTTP 401。按量主线表列出 `glm-4.7` 的下线记录，套餐必须在公告中明确涵盖，不能直接沿用该日期。
+
+本仓[01764d4](https://github.com/desirecore/config-center/commit/01764d447debc5f11db07026e4a70a586213e236)最初的 Token Plan 配置未含该 ID。[00e148a](https://github.com/desirecore/config-center/commit/00e148af8ee45e0013e63a5052193bd873981437)将同名文件改指 Coding Plan 的 `coding.dashscope.aliyuncs.com` 后加入 `glm-4.7`。[66113b0](https://github.com/desirecore/config-center/commit/66113b06cf64026d9bd563eb3a26fe26fb54a468)恢复 Token Plan 域名时保留了该条和 200000 / 128000 的预算。[92e0d46](https://github.com/desirecore/config-center/commit/92e0d4651a9f7ce61208e342e1f3ac88e2c7e3e0)按智谱资料把输出改为 131072。上述历史能说明数值来源，不能证明北京 Token Plan 的权限或上限。结合下方完整支持清单及调用校验要求，纠正跨套餐遗留项，不认定该套餐曾正式提供该型号或有独立停服日期。
+
+### ali-plan-validation-v155
+
+[官方资料](https://help.aliyun.com/zh/model-studio/token-plan-faq.md) · `fetched`。套餐 FAQ 指向个人版、团队版的完整清单，并要求调用前检查精确 ID 与版本。型号不在支持列表可触发 404。三类接入的密钥和端点分别生效。
+
+### ali-plan-personal-v155
+
+[官方资料](https://help.aliyun.com/zh/model-studio/token-plan-personal-overview.md) · `fetched`。北京 Token Plan 个人版支持表中的 GLM 型号为 glm-5.2、glm-5.3、glm-5.4。
+
+### ali-plan-team-v155
+
+[官方资料](https://help.aliyun.com/zh/model-studio/token-plan-team-overview.md) · `fetched`。北京 Token Plan 团队版支持表中的 GLM 型号为 glm-5、glm-5.1、glm-5.2、glm-5.3、glm-5.4。
+
+### ali-extension-split-v155
+
+[官方资料](https://github.com/QwenLM/qwen-code/blob/22cae555b44cb9eb885a920eb4319a9de2c16f60/packages/vscode-ide-companion/src/services/subscriptionPlanDefinitions.ts#L88-L171) · `fetched`。Qwen Code 官方扩展于 2026-05-26 将 Token Plan 与 Coding Plan 区分为两张模型表。glm-4.7 仅见于当时的 Coding Plan。Token Plan 表被明确绑定到北京套餐端点。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1632,6 +1654,46 @@ Qwen3.7 Max 官网给出 1000000 上下文、131072 最大输出和北京 12/36 
       "checkedAt": "2026-12-26",
       "retrieval": "fetched",
       "contentSha256": "636e64d892690a9dcdf7bd51f2cc84e5c30e12d4ee9fe3cc95971ba5d1b040b9"
+    },
+    {
+      "id": "ali-plan-validation-v155",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-faq.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/token-plan-faq.md",
+      "kind": "official-doc",
+      "scope": "套餐 FAQ 指向个人版、团队版的完整清单，并要求调用前检查精确 ID 与版本。型号不在支持列表可触发 404。三类接入的密钥和端点分别生效。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "99f29962dc90793d643d722cc8ae8837fb1427736550c3c3f865105b166ecc9b"
+    },
+    {
+      "id": "ali-plan-personal-v155",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview.md",
+      "kind": "official-doc",
+      "scope": "北京 Token Plan 个人版支持表中的 GLM 型号为 glm-5.2、glm-5.3、glm-5.4。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "287568eeefd6581d6cf20004139b6b0712495e5357cea208aa6c911aa82c1d01"
+    },
+    {
+      "id": "ali-plan-team-v155",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-team-overview.md",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/token-plan-team-overview.md",
+      "kind": "official-doc",
+      "scope": "北京 Token Plan 团队版支持表中的 GLM 型号为 glm-5、glm-5.1、glm-5.2、glm-5.3、glm-5.4。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "d8744c7a892f45bc068c2cc6a5429251e5aa650d572dd59548696898e11d80d4"
+    },
+    {
+      "id": "ali-extension-split-v155",
+      "url": "https://github.com/QwenLM/qwen-code/blob/22cae555b44cb9eb885a920eb4319a9de2c16f60/packages/vscode-ide-companion/src/services/subscriptionPlanDefinitions.ts#L88-L171",
+      "resolvedUrl": "https://github.com/QwenLM/qwen-code/blob/22cae555b44cb9eb885a920eb4319a9de2c16f60/packages/vscode-ide-companion/src/services/subscriptionPlanDefinitions.ts#L88-L171",
+      "kind": "official-repository",
+      "scope": "Qwen Code 官方扩展于 2026-05-26 将 Token Plan 与 Coding Plan 区分为两张模型表。glm-4.7 仅见于当时的 Coding Plan。Token Plan 表被明确绑定到北京套餐端点。",
+      "checkedAt": "2026-12-26",
+      "retrieval": "fetched",
+      "contentSha256": "2fc5a1a26e487e2de0abcf26962578cc1b8447e867764852bfd3399d06491c94"
     }
   ]
 }

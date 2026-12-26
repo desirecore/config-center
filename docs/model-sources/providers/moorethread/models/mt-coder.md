@@ -21,6 +21,10 @@
 
 **套餐接入** 旧网关未取得 HTTP 响应。夸娥云文档仍使用独立域名和 GLM-4.7，公开目录路径返回 404。没有证据将旧 mt-coder 跨域迁移。 [mt-public-models-v152](../SOURCES.md#mt-public-models-v152)、[mt-new-public-models-v152](../SOURCES.md#mt-new-public-models-v152)、[mt-svc-v152](../SOURCES.md#mt-svc-v152)、[mt-guide-v152](../SOURCES.md#mt-guide-v152)
 
+## 2026-12-26 批次 155 复核
+
+摩尔线程原套餐首页指向夸娥云，展示 GLM-4.7。旧 mt-coder 的网关、别名和参数缺少证据，未找到正式下线公告。隐藏旧入口的常规选项，保留显式配置，不迁移凭据。 [mt-offers-v155](../SOURCES.md#mt-offers-v155)、[mt-portal-v155](../SOURCES.md#mt-portal-v155)、[mt-svc-v152](../SOURCES.md#mt-svc-v152)、[mt-legacy-console-v155](../SOURCES.md#mt-legacy-console-v155)、[mt-public-models-v152](../SOURCES.md#mt-public-models-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -42,7 +46,11 @@
     "chat",
     "code"
   ],
-  "source": "preset"
+  "source": "preset",
+  "extra": {
+    "deprecated": true,
+    "deprecationNotice": "旧预设的地址和型号尚未获原厂确认。夸娥云套餐请使用独立入口与专用密钥。"
+  }
 }
 ```
 <!-- source-details:end -->
@@ -51,7 +59,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mt-coder` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [mt-plan-v151](../SOURCES.md#mt-plan-v151)、[mt-tools-v151](../SOURCES.md#mt-tools-v151)、[moorethread](../SOURCES.md#moorethread)、[mt-public-models-v152](../SOURCES.md#mt-public-models-v152)、[mt-new-public-models-v152](../SOURCES.md#mt-new-public-models-v152)、[mt-plan-v152](../SOURCES.md#mt-plan-v152)、[mt-guide-v152](../SOURCES.md#mt-guide-v152)、[mt-svc-v152](../SOURCES.md#mt-svc-v152)、[mt-faq-v152](../SOURCES.md#mt-faq-v152) | pending | `bce55e33099d3fed71a1cfce6fb86e03d3d1a84159cc5d484e6432e6a0e882ee` |
+| `mt-coder` | 未声明 / 未声明 | 套餐：未声明 / 未声明 | 待核实 | [mt-plan-v151](../SOURCES.md#mt-plan-v151)、[mt-tools-v151](../SOURCES.md#mt-tools-v151)、[moorethread](../SOURCES.md#moorethread)、[mt-public-models-v152](../SOURCES.md#mt-public-models-v152)、[mt-new-public-models-v152](../SOURCES.md#mt-new-public-models-v152)、[mt-plan-v152](../SOURCES.md#mt-plan-v152)、[mt-guide-v152](../SOURCES.md#mt-guide-v152)、[mt-svc-v152](../SOURCES.md#mt-svc-v152)、[mt-faq-v152](../SOURCES.md#mt-faq-v152)、[mt-portal-v155](../SOURCES.md#mt-portal-v155)、[mt-offers-v155](../SOURCES.md#mt-offers-v155)、[mt-legacy-console-v155](../SOURCES.md#mt-legacy-console-v155) | pending | `990b2e00edc09577c619816df038f486669ed6705993808d29b4c3d94298ec65` |
 
 ## 下次更新核查
 

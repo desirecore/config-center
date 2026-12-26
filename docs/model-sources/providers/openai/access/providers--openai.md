@@ -16,7 +16,20 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/openai.json -->
-<!-- source-config-fingerprint: 9ad7e3b78cdff5f4a5427ae7a47e17f550a54acc679994463a460a5c7f964862 -->
+<!-- source-config-fingerprint: 2f7cc9e4561ea0ef4dde9258e2641f796ec446fcdcde2ee3d28aacacc1092854 -->
+
+## 2026-12-26 批次 155
+
+按原厂停服计划，TTS-1 系列将于 2027-01-06 停服，GPT-4.1、GPT-4o 及各自 mini 版将于 2027-01-14 停服。撤下六个原厂预设和相应快照，移除该入口的 tts 服务声明。未将原有语音请求改发至 Realtime，未修改订阅、其他供应商或默认映射。 [原厂公告](../SOURCES.md#o-deprecations-v151)
+
+### 本批撤下的原厂预设
+
+- [`tts-1`](../models/tts-1.md)
+- [`tts-1-hd`](../models/tts-1-hd.md)
+- [`gpt-4.1`](../models/gpt-4.1.md)
+- [`gpt-4.1-mini`](../models/gpt-4.1-mini.md)
+- [`gpt-4o`](../models/gpt-4o.md)
+- [`gpt-4o-mini`](../models/gpt-4o-mini.md)
 
 ## 关联模型
 
@@ -47,14 +60,8 @@
 - [`gpt-5.2`](../models/gpt-5.2.md)
 - [`gpt-5.2-pro`](../models/gpt-5.2-pro.md)
 - [`gpt-5.1`](../models/gpt-5.1.md)
-- [`gpt-4.1`](../models/gpt-4.1.md)
-- [`gpt-4.1-mini`](../models/gpt-4.1-mini.md)
-- [`gpt-4o`](../models/gpt-4o.md)
-- [`gpt-4o-mini`](../models/gpt-4o-mini.md)
 - [`text-embedding-3-small`](../models/text-embedding-3-small.md)
 - [`text-embedding-3-large`](../models/text-embedding-3-large.md)
-- [`tts-1`](../models/tts-1.md)
-- [`tts-1-hd`](../models/tts-1-hd.md)
 - [`gpt-transcribe`](../models/gpt-transcribe.md)
 - [`whisper-1`](../models/whisper-1.md)
 

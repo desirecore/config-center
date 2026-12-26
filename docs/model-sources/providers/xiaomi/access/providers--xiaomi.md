@@ -20,7 +20,7 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/xiaomi.json -->
-<!-- source-config-fingerprint: d548445a05225c42555d8cf6645fd9887c624009b08b657a000a729f25e152ed -->
+<!-- source-config-fingerprint: 2bef636e4e14fd89bb71f6ab8e91b75182e4506b7f2307907ccf8d2636a923da -->
 
 ## 2026-12-26 复核
 
@@ -30,17 +30,24 @@
 
 两条 MiMo-X 预览代号只在[桌面邀测公告](../SOURCES.md#v152-xm-mimo-cn)中确认。[开放平台目录读取](../SOURCES.md#v152-xm-list)需凭据。仅在本接入保留邀测资格提示。V1 使用 `extra.deprecated`，候选 V2 同步关闭默认选择并保留显式请求资格，其他 MiMo 型号不变。
 
+## 2026-12-26 批次 155
+
+官方桌面端从邀测转为正式开放后，两个 MiMo-X 名称退出桌面介绍，未确认为开放平台请求名。旧按量预设登记 tombstones。现有 V2.6 文本模型及语音型号不变。[mimo-invite-v155](../SOURCES.md#mimo-invite-v155)、[mimo-ga-v155](../SOURCES.md#mimo-ga-v155)、[mimo-current-v155](../SOURCES.md#mimo-current-v155)
+
 ## 关联模型
 
 - [`mimo-v2.6-pro`](../models/mimo-v2.6-pro.md)
 - [`mimo-v2.6-flash`](../models/mimo-v2.6-flash.md)
 - [`mimo-v2.6-pro-ultraspeed`](../models/mimo-v2.6-pro-ultraspeed.md)
-- [`mimo-x-flash-preview`](../models/mimo-x-flash-preview.md)
-- [`mimo-x-pro-preview`](../models/mimo-x-pro-preview.md)
 - [`mimo-v2.5-tts`](../models/mimo-v2.5-tts.md)
 - [`mimo-v2.5-asr`](../models/mimo-v2.5-asr.md)
 - [`mimo-v2.5-tts-voicedesign`](../models/mimo-v2.5-tts-voicedesign.md)
 - [`mimo-v2.5-tts-voiceclone`](../models/mimo-v2.5-tts-voiceclone.md)
+
+## 本次撤下的预设
+
+- [`mimo-x-flash-preview`](../models/mimo-x-flash-preview.md)
+- [`mimo-x-pro-preview`](../models/mimo-x-pro-preview.md)
 
 ## 更新前检查
 
