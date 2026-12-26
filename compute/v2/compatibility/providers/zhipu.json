@@ -211,7 +211,6 @@
       "outputPrice": 24,
       "extra": {
         "cacheHitPrice": 1.3,
-        "cacheStoragePrice": 0,
         "thinking": {
           "default": "enabled"
         },
@@ -228,7 +227,8 @@
             "outputPrice": 28,
             "cacheHitPrice": 2
           }
-        ]
+        ],
+        "pricingNotes": "智谱国内按量 API，输入、输出与缓存命中为元/百万 token。缓存存储当前限时免费，常规费率待公布。"
       }
     },
     {
@@ -255,7 +255,6 @@
       "outputPrice": 22,
       "extra": {
         "cacheHitPrice": 1.2,
-        "cacheStoragePrice": 0,
         "decodeSpeed": "40-60 tokens/s",
         "thinking": {
           "default": "enabled"
@@ -273,7 +272,8 @@
             "outputPrice": 26,
             "cacheHitPrice": 1.8
           }
-        ]
+        ],
+        "pricingNotes": "智谱国内按量 API，输入、输出与缓存命中为元/百万 token。缓存存储当前限时免费，常规费率待公布。"
       }
     },
     {
@@ -301,7 +301,6 @@
       "outputPrice": 18,
       "extra": {
         "cacheHitPrice": 1,
-        "cacheStoragePrice": 0,
         "decodeSpeed": "30-50 tokens/s",
         "thinking": {
           "default": "enabled"
@@ -319,7 +318,8 @@
             "outputPrice": 22,
             "cacheHitPrice": 1.5
           }
-        ]
+        ],
+        "pricingNotes": "智谱国内按量 API，输入、输出与缓存命中为元/百万 token。缓存存储当前限时免费，常规费率待公布。"
       }
     },
     {
@@ -346,7 +346,6 @@
       "outputPrice": 8,
       "extra": {
         "cacheHitPrice": 0.4,
-        "cacheStoragePrice": 0,
         "decodeSpeed": "30-50 tokens/s",
         "thinking": {
           "default": "enabled",
@@ -371,7 +370,8 @@
             "outputPrice": 16,
             "cacheHitPrice": 0.8
           }
-        ]
+        ],
+        "pricingNotes": "智谱国内按量 API，输入、输出与缓存命中为元/百万 token。缓存存储当前限时免费，常规费率待公布。"
       }
     },
     {
@@ -395,8 +395,8 @@
       "outputPrice": 3,
       "extra": {
         "cacheHitPrice": 0.1,
-        "cacheStoragePrice": 0,
-        "decodeSpeed": "30-40 tokens/s"
+        "decodeSpeed": "30-40 tokens/s",
+        "pricingNotes": "智谱国内按量 API，输入、输出与缓存命中为元/百万 token。缓存存储当前限时免费，常规费率待公布。"
       }
     },
     {
@@ -425,7 +425,6 @@
       "outputPrice": 22,
       "extra": {
         "cacheHitPrice": 1.2,
-        "cacheStoragePrice": 0,
         "decodeSpeed": "30-50 tokens/s",
         "thinking": {
           "default": "enabled"
@@ -449,7 +448,8 @@
             "outputPrice": 26,
             "cacheHitPrice": 1.8
           }
-        ]
+        ],
+        "pricingNotes": "智谱国内按量 API，输入、输出与缓存命中为元/百万 token。缓存存储当前限时免费，常规费率待公布。"
       }
     },
     {
@@ -475,7 +475,6 @@
       "outputPrice": 3,
       "extra": {
         "cacheHitPrice": 0.2,
-        "cacheStoragePrice": 0,
         "decodeSpeed": "30-50 tokens/s",
         "thinking": {
           "default": "enabled"
@@ -499,7 +498,8 @@
             "outputPrice": 6,
             "cacheHitPrice": 0.4
           }
-        ]
+        ],
+        "pricingNotes": "智谱国内按量 API，输入、输出与缓存命中为元/百万 token。缓存存储当前限时免费，常规费率待公布。"
       }
     },
     {

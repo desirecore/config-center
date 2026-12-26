@@ -60,7 +60,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `whisper-large-v3` | 未声明 / 未声明 | USD：未声明 / 未声明 | `capabilities`→[whisper-weights-20261226](../SOURCES.md#whisper-weights-20261226) | [whisper-weights-20261226](../SOURCES.md#whisper-weights-20261226)、[openai-models](../SOURCES.md#openai-models)、[whisper](../SOURCES.md#whisper) | partial | `f70d5b2a9f32872c27eb812a004a8d7f273b3bfaa466a907fd71ba824b2a4722` |
+| `whisper-large-v3` | 未声明 / 未声明 | USD：未声明 / 未声明 | `capabilities`→[whisper-weights-20261226](../SOURCES.md#whisper-weights-20261226) | [whisper-weights-20261226](../SOURCES.md#whisper-weights-20261226)、[openai-models](../SOURCES.md#openai-models)、[whisper](../SOURCES.md#whisper)、[o-whisper-v159](../SOURCES.md#o-whisper-v159) | partial | `f70d5b2a9f32872c27eb812a004a8d7f273b3bfaa466a907fd71ba824b2a4722` |
 
 ### compute/model-specs/openai.json
 
@@ -118,6 +118,10 @@
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 159 复核
+
+- `compute/providers/local-whisper.json`。公开权重仓库名为 whisper-large-v3，官方 CLI 的模型参数是 large-v3。本仓本地 HTTP 接入的对外请求名仍需服务实例核对。 [o-whisper-v159](../SOURCES.md#o-whisper-v159) · [whisper](../SOURCES.md#whisper)
 
 <!-- source-metadata:start -->
 ```json

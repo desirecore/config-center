@@ -405,6 +405,12 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
 
 [官方来源](https://huggingface.co/MiniMaxAI/MiniMax-Text-01)。原厂 MiniMax-Text-01 权重卡以 apply_chat_template 和 generate 演示文本对话，并区分 100 万训练上下文与 400 万权重推理扩展。仅核对权重能力，当前托管接口的限额与状态未知。
 
+## 2026-12-26 批次 159
+
+### mm-m25-weights-v159
+
+[官方原文](https://huggingface.co/MiniMaxAI/MiniMax-M2.5/raw/main/README.md) · `fetched`。MiniMax-M2.5 原厂权重说明中的推理、工具调用能力。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1229,6 +1235,16 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "b1cd904833d2e951361d8c73e0b739683c1540ff7d6b5765ee4de58a2c705516"
+    },
+    {
+      "id": "mm-m25-weights-v159",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5/raw/main/README.md",
+      "resolvedUrl": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5/raw/main/README.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "MiniMax-M2.5 原厂权重说明中的推理、工具调用能力。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "5beeeeabe5ce0b077b647b2aded823688db437f4c80248a9fa031014d5f31f5c"
     }
   ]
 }

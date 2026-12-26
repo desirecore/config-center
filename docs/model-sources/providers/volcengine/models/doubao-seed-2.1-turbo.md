@@ -29,6 +29,10 @@
 
 **共享规格** 移出按量预设后取消 Agent 自动选择资格，保留既有版本参数。
 
+## 2026-12-26 批次 159 复核
+
+**compute/model-specs/volcengine.json** 按量方舟目录列 doubao-seed-2-1-turbo-260628，新增精确日期别名并保留本仓短键。旧 Coding Plan 同名套餐已经退场。 [ark-catalog-id-v159](../SOURCES.md#ark-catalog-id-v159)、[ark-personal-eos-v159](../SOURCES.md#ark-personal-eos-v159)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -166,7 +170,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-2.1-turbo` | 262144 / 262144 | 非计价主数据 | `spec.contextWindow`→[ark-table-v151](../SOURCES.md#ark-table-v151)、`spec.maxOutputTokens`→[ark-table-v151](../SOURCES.md#ark-table-v151)、`spec.supportsReasoning`→[ark-table-v151](../SOURCES.md#ark-table-v151) | [ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-chat-v151](../SOURCES.md#ark-chat-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | partial | `37d34bc4c5975ed3d14a13ea00720ab50b43cf2ffb8a16656c8f195042ff74bc` |
+| `doubao-seed-2.1-turbo` | 262144 / 262144 | 非计价主数据 | `spec.contextWindow`→[ark-table-v151](../SOURCES.md#ark-table-v151)、`spec.maxOutputTokens`→[ark-table-v151](../SOURCES.md#ark-table-v151)、`spec.supportsReasoning`→[ark-table-v151](../SOURCES.md#ark-table-v151)、`match.exact.0`→[ark-catalog-id-v159](../SOURCES.md#ark-catalog-id-v159) | [ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-chat-v151](../SOURCES.md#ark-chat-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-catalog-id-v159](../SOURCES.md#ark-catalog-id-v159)、[ark-personal-eos-v159](../SOURCES.md#ark-personal-eos-v159) | partial | `540f3d5a24a5983a00b41e1a38116308311e893fffe0b0be70f035baed131a7d` |
 
 ## 下次更新核查
 

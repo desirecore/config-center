@@ -50,6 +50,20 @@ Llama 3.1 70B 标签、窗口与接口。 [官方资料](https://ollama.com/libr
 
 Ollama 本地引擎的通用采样及 num_predict 参数。 [官方资料](https://docs.ollama.com/modelfile.md)
 
+## 2026-12-26 批次 159 复核
+
+### oll-params-v159
+
+Ollama Modelfile num_predict 为可配置推理参数，默认 -1。 [官方资料](https://docs.ollama.com/modelfile)
+
+### oll-oai-v159
+
+本地 OpenAI 兼容端点支持 max_tokens 和 max_completion_tokens 作为请求级设置。 [官方资料](https://docs.ollama.com/api/openai-compatibility)
+
+### oll70b-v159
+
+llama3.1:70b 官方标签与模型上下文；部署参数由 Ollama 实例设置。 [官方资料](https://ollama.com/library/llama3.1:70b)
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -126,6 +140,36 @@ Ollama 本地引擎的通用采样及 num_predict 参数。 [官方资料](https
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "36faa790b0b0ba5114a38805a80927c43beee720fcf5328d202f45d1a5ef5e36"
+    },
+    {
+      "id": "oll-params-v159",
+      "url": "https://docs.ollama.com/modelfile",
+      "resolvedUrl": "https://docs.ollama.com/modelfile",
+      "kind": "official-doc",
+      "scope": "Ollama Modelfile num_predict 为可配置推理参数，默认 -1。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "f8acadb9bed8041d1f65e21e88c41a77d8c9dcb49690cc3370d7341794a2f6a2"
+    },
+    {
+      "id": "oll-oai-v159",
+      "url": "https://docs.ollama.com/api/openai-compatibility",
+      "resolvedUrl": "https://docs.ollama.com/api/openai-compatibility",
+      "kind": "official-doc",
+      "scope": "本地 OpenAI 兼容端点支持 max_tokens 和 max_completion_tokens 作为请求级设置。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "f654c3cf7d38ee3c5fc19c579793c05eb52007ef82d725520020324c53702fd4"
+    },
+    {
+      "id": "oll70b-v159",
+      "url": "https://ollama.com/library/llama3.1:70b",
+      "resolvedUrl": "https://ollama.com/library/llama3.1:70b",
+      "kind": "official-doc",
+      "scope": "llama3.1:70b 官方标签与模型上下文；部署参数由 Ollama 实例设置。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "4f2f6171f4bb0ba464ea6332ae8df9d42643e7f16dbf31487883344251eb0ca6"
     }
   ]
 }

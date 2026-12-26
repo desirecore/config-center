@@ -52,7 +52,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `north-mini-code-1-0` | 256000 / 64000 | 非计价主数据 | `spec.contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-north-mini-v151](../SOURCES.md#c-north-mini-v151) | partial | `adade23d03439a93c66562198a59621a847ea51ecb40db47d0b13ca3c8545ed0` |
+| `north-mini-code-1-0` | 256000 / 64000 | 非计价主数据 | `spec.contextWindow`→[c-models-v151](../SOURCES.md#c-models-v151)、`spec.maxOutputTokens`→[c-models-v151](../SOURCES.md#c-models-v151)、`match.exact.2`→[co-mini-v159](../SOURCES.md#co-mini-v159) | [cohere-models](../SOURCES.md#cohere-models)、[c-models-v151](../SOURCES.md#c-models-v151)、[c-north-mini-v151](../SOURCES.md#c-north-mini-v151)、[co-models-v159](../SOURCES.md#co-models-v159)、[co-mini-v159](../SOURCES.md#co-mini-v159) | partial | `adade23d03439a93c66562198a59621a847ea51ecb40db47d0b13ca3c8545ed0` |
 
 ## 下次更新核查
 
@@ -61,6 +61,10 @@
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 159 复核
+
+- `compute/model-specs/cohere.json`。原厂目录确认使用点号的 1.0 请求名，状态为 Live。连字符形式保留为本地兼容键。 [co-models-v159](../SOURCES.md#co-models-v159) · [co-mini-v159](../SOURCES.md#co-mini-v159)
 
 <!-- source-metadata:start -->
 ```json

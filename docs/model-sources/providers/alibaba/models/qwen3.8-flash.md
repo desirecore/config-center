@@ -25,6 +25,10 @@ Token Plan 个人版表列出该 ID 和推理模型、视觉理解、文本生�
 
 **compute/model-specs/qwen.json** 官方兼容接口按思考模式和载荷分别取采样默认值，撤掉单一温度与 top_p 配置，由服务端按当前模式处理。原已核模型尺寸与按量费率保留。 [ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158)、[ali-qwen3-8-flash-20261226](../SOURCES.md#ali-qwen3-8-flash-20261226)
 
+## 2026-12-26 批次 159 复核
+
+**compute/coding-plans/dashscope-token-plan.json** 北京 Token Plan OpenAI 兼容的 Qwen Code 官方客户端配置 1000000 token 窗口。 套餐 Anthropic 示例与当前 Chat 的硬输出上限分开，保留 131072 token 的客户端预算。 套餐 FAQ 与兼容接口文档核对推理档位 none、low、medium、xhigh，按对应默认力度 xhigh。 个人版公开夜间活动的适用时段以当前规则为准，团队和按量费率各自独立。 [ali-plan-contract-v159](../SOURCES.md#ali-plan-contract-v159)、[ali-plan-team-v159](../SOURCES.md#ali-plan-team-v159)、[ali-qc-token-openai-v159](../SOURCES.md#ali-qc-token-openai-v159)、[ali-plan-examples-v159](../SOURCES.md#ali-plan-examples-v159)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -107,6 +111,7 @@ Token Plan 个人版表列出该 ID 和推理模型、视觉理解、文本生�
   ],
   "extra.reasoning": {
     "supportedEfforts": [
+      "none",
       "low",
       "medium",
       "xhigh"
@@ -121,7 +126,7 @@ Token Plan 个人版表列出该 ID 和推理模型、视觉理解、文本生�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.8-flash` | 1000000 / 131072 | 套餐：未声明 / 未声明 | `modelName`→[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226)、`serviceType`→[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226)、[ali-template-plan-v158](../SOURCES.md#ali-template-plan-v158)、[ali-plan-personal-v155](../SOURCES.md#ali-plan-personal-v155)、[ali-plan-team-v155](../SOURCES.md#ali-plan-team-v155) | partial | `cc6d1aa9ee9f34accfaa15b5d0ef6bf91e6ffe7262580d8fe638e281b0f00ad7` |
+| `qwen3.8-flash` | 1000000 / 131072 | 套餐：未声明 / 未声明 | `modelName`→[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226)、`serviceType`→[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226)、`contextWindow`→[ali-qc-token-openai-v159](../SOURCES.md#ali-qc-token-openai-v159)、`extra.reasoning.supportedEfforts`→[ali-chat-effort-v159](../SOURCES.md#ali-chat-effort-v159)、`extra.reasoning.defaultEffort`→[ali-chat-effort-v159](../SOURCES.md#ali-chat-effort-v159) | [qwen-models](../SOURCES.md#qwen-models)、[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226)、[ali-template-plan-v158](../SOURCES.md#ali-template-plan-v158)、[ali-plan-personal-v155](../SOURCES.md#ali-plan-personal-v155)、[ali-plan-team-v155](../SOURCES.md#ali-plan-team-v155)、[ali-plan-contract-v159](../SOURCES.md#ali-plan-contract-v159)、[ali-plan-team-v159](../SOURCES.md#ali-plan-team-v159)、[ali-qc-token-openai-v159](../SOURCES.md#ali-qc-token-openai-v159)、[ali-plan-examples-v159](../SOURCES.md#ali-plan-examples-v159)、[ali-token-effort-v159](../SOURCES.md#ali-token-effort-v159)、[ali-chat-effort-v159](../SOURCES.md#ali-chat-effort-v159) | partial | `b1f4d2970dd4ca10ebc8be2278d6d6912fdfc89f4357a240dcebd4014c8f26a2` |
 
 ### compute/model-specs/qwen.json
 

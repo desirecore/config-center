@@ -50,11 +50,12 @@ const modelCards = {
     '/deepseek-ai/DeepSeek-V4-Flash-0731/raw/main/config.json',
     '/deepseek-ai/DeepSeek-V4-Pro-0813/raw/main/config.json',
   ],
-  minimax: ['/MiniMaxAI/MiniMax-Text-01'],
+  minimax: ['/MiniMaxAI/MiniMax-Text-01', '/MiniMaxAI/MiniMax-M2.5/raw/main/README.md'],
   moonshot: [
     '/moonshotai/Kimi-K2-Instruct', '/moonshotai/Kimi-K2-Instruct-0905',
     '/moonshotai/Kimi-K2.5', '/moonshotai/Kimi-K2-Thinking',
-    '/moonshotai/Kimi-K2.5/raw/main/config.json', '/moonshotai/Kimi-K2-Thinking/raw/main/config.json',
+    '/moonshotai/Kimi-K2.5/raw/main/config.json', '/moonshotai/Kimi-K2.5/raw/main/README.md',
+    '/moonshotai/Kimi-K2-Thinking/raw/main/config.json',
   ],
 }
 

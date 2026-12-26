@@ -572,6 +572,64 @@ Qwen Code 官方扩展固定提交的页面在 `github.com` 返回 HTTP 200，�
 
 [官方正文](https://help.aliyun.com/zh/model-studio/model-depreciation) · 2026-12-26 · `fetched`。按量停服公告只有明确涵盖 Coding Plan 或 Token Plan 才扩展到订阅。计划 1 月 19 日停止 qwen3.5-plus 原厂按量服务，未声明旧套餐退场。
 
+## 2026-12-26 批次 159 来源复核
+
+### ali-qc-token-openai-v159
+
+[官方来源](https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts) · 2026-12-26 · `fetched`。官方 Qwen Code 固定提交，北京 Token Plan OpenAI 兼容预设含各精确 ID 的 contextWindowSize、推理档位、默认档和模式开关。contextWindowSize 是同入口的客户端配置，未公布 server max_tokens 硬限。
+
+### ali-qc-coding-openai-v159
+
+[官方来源](https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-coding-plan.ts) · 2026-12-26 · `fetched`。官方 Qwen Code 旧 Coding Plan OpenAI 兼容预设。仅用于核对对应精确 ID 的客户端预算与开关，服务端上限及当前范围独立核对。
+
+### ali-token-effort-v159
+
+[官方来源](https://help.aliyun.com/zh/model-studio/token-plan-faq) · 2026-12-26 · `fetched`。个人 Token Plan FAQ 明列 Qwen3.8 Max/Flash 等混合思考型号可控制 enable_thinking 与 reasoning_effort，账号与工具权限另计。
+
+### ali-chat-effort-v159
+
+[官方来源](https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-chat-completions) · 2026-12-26 · `fetched`。兼容 OpenAI Chat API 的 Qwen3.8 原生档位与别名映射，默认采样与模式相关。
+
+### ali-plan-examples-v159
+
+[官方来源](https://help.aliyun.com/zh/model-studio/opencode) · 2026-12-26 · `fetched`。OpenCode 同套餐个人版、团队版和旧 Coding Plan 的 Anthropic 兼容示例，例内 output 是工具配置，不能覆盖 OpenAI 兼容接口限制。
+
+### ali-codex-context-v159
+
+[官方来源](https://help.aliyun.com/zh/model-studio/codex) · 2026-12-26 · `fetched`。官方 Codex Token Plan 例使用北京域名与 Responses API。其客户端 context_window 及自动压缩预算按模型列出，不能作 Chat Completions 服务器硬限。
+
+### ali-plan-contract-v159
+
+[官方来源](https://help.aliyun.com/zh/model-studio/token-plan-personal-overview) · 2026-12-26 · `fetched`。北京 Token Plan 个人版模型与抵扣规则，额度按套餐 Credits 消耗。
+
+### ali-plan-team-v159
+
+[官方来源](https://help.aliyun.com/zh/model-studio/token-plan-team-overview) · 2026-12-26 · `fetched`。北京 Token Plan 团队版模型与抵扣规则。团队支持 GLM-5、Kimi-K2.5 与 MiniMax-M2.5，个人版是否支持须查单独目录。
+
+### ali-coding-retain-v159
+
+[官方来源](https://coding.dashscope.aliyuncs.com/v1/models) · 2026-12-26 · `fetched`。旧 Coding Plan 当前公开精确 ID 枚举，未给出窗口限制。
+
+### ali-retirement-v159
+
+[官方来源](https://help.aliyun.com/zh/model-studio/model-depreciation) · 2026-12-26 · `fetched`。Qwen3.5 Plus 2027-01-19 下线公告覆盖按量，除非公告明列 Coding Plan 或 Token Plan，不能推断订阅入口同日退场。
+
+### ali-cosy-wire-v159
+
+[官方来源](https://help.aliyun.com/zh/model-studio/voice-clone-design-http-api) · 2026-12-26 · `fetched`。音色复刻 HTTP API 精确任务名 voice-enrollment，合成 target_model 单列。cosyvoice-clone 为本仓用途键。
+
+### ali-235-card-v159
+
+[官方来源](https://huggingface.co/Qwen/Qwen3-235B-A22B-Instruct-2507/raw/main/README.md) · 2026-12-26 · `fetched`。官方权重和页面精确 ID Qwen/Qwen3-235B-A22B-Instruct-2507，区别家族短名。
+
+### ali-480-card-v159
+
+[官方来源](https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct/raw/main/README.md) · 2026-12-26 · `fetched`。官方权重精确 ID Qwen/Qwen3-Coder-480B-A35B-Instruct，区别家族短名。
+
+### ali-prime-route-v159
+
+[官方来源](https://openrouter.ai/api/v1/models/qwen/qwen3.8-max-prime/endpoints) · 2026-12-26 · `fetched`。聚合平台端点使用 qwen/qwen3.8-max-prime，作用范围限定精确托管匹配。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1808,6 +1866,146 @@ Qwen Code 官方扩展固定提交的页面在 `github.com` 返回 HTTP 200，�
       "checkedAt": "2026-12-26",
       "scope": "按量停服公告只有明确涵盖 Coding Plan 或 Token Plan 才扩展到订阅。计划 1 月 19 日停止 qwen3.5-plus 原厂按量服务，未声明旧套餐退场。",
       "contentSha256": "277411e1b9af85139bc3655e42913ce3e92fc80cdca5e9a66c6121817e57431f"
+    },
+    {
+      "id": "ali-qc-token-openai-v159",
+      "url": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+      "resolvedUrl": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+      "kind": "official-repository",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "官方 Qwen Code 固定提交，北京 Token Plan OpenAI 兼容预设含各精确 ID 的 contextWindowSize、推理档位、默认档和模式开关。contextWindowSize 是同入口的客户端配置，未公布 server max_tokens 硬限。",
+      "contentSha256": "8f24a5a03726707fe5c5240ac5f481f87cf7df86aef77ed6e8c3dfc92166126a"
+    },
+    {
+      "id": "ali-qc-coding-openai-v159",
+      "url": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-coding-plan.ts",
+      "resolvedUrl": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-coding-plan.ts",
+      "kind": "official-repository",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "官方 Qwen Code 旧 Coding Plan OpenAI 兼容预设。仅用于核对对应精确 ID 的客户端预算与开关，服务端上限及当前范围独立核对。",
+      "contentSha256": "733e5f62a5e5be7d21d8908842aa12ec66f68f8ff7fed5409af42bb20cfbece0"
+    },
+    {
+      "id": "ali-token-effort-v159",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-faq",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/token-plan-faq",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "个人 Token Plan FAQ 明列 Qwen3.8 Max/Flash 等混合思考型号可控制 enable_thinking 与 reasoning_effort，账号与工具权限另计。",
+      "contentSha256": "2d6dd9901a6684c511da86ee256cc9d1e3d769abce48ecba4cd9592ae8d65735"
+    },
+    {
+      "id": "ali-chat-effort-v159",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-chat-completions",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-chat-completions",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "兼容 OpenAI Chat API 的 Qwen3.8 原生档位与别名映射，默认采样与模式相关。",
+      "contentSha256": "35c055d258c4eb158f552387d13fa74305a803e92132de1ed956157d06814dfb"
+    },
+    {
+      "id": "ali-plan-examples-v159",
+      "url": "https://help.aliyun.com/zh/model-studio/opencode",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/opencode",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "OpenCode 同套餐个人版、团队版和旧 Coding Plan 的 Anthropic 兼容示例，例内 output 是工具配置，不能覆盖 OpenAI 兼容接口限制。",
+      "contentSha256": "468235ed9f8dff8a432f22f2df46c249e6533771ccf351dcdc429339139f9a51"
+    },
+    {
+      "id": "ali-codex-context-v159",
+      "url": "https://help.aliyun.com/zh/model-studio/codex",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/codex",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "官方 Codex Token Plan 例使用北京域名与 Responses API。其客户端 context_window 及自动压缩预算按模型列出，不能作 Chat Completions 服务器硬限。",
+      "contentSha256": "2f2978651fa0488971d5fca001d224e36b0a39229865a57a3476d8c7c66c0ff4"
+    },
+    {
+      "id": "ali-plan-contract-v159",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/token-plan-personal-overview",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "北京 Token Plan 个人版模型与抵扣规则，额度按套餐 Credits 消耗。",
+      "contentSha256": "37958599887f503f9b0ad30c713bd73fc0860cb696c7730674de6c546b258169"
+    },
+    {
+      "id": "ali-plan-team-v159",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-team-overview",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/token-plan-team-overview",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "北京 Token Plan 团队版模型与抵扣规则。团队支持 GLM-5、Kimi-K2.5 与 MiniMax-M2.5，个人版是否支持须查单独目录。",
+      "contentSha256": "bfabe95953fc117b67e1eda197993911a83f15d5b8b3625f0ccdae5befa321aa"
+    },
+    {
+      "id": "ali-coding-retain-v159",
+      "url": "https://coding.dashscope.aliyuncs.com/v1/models",
+      "resolvedUrl": "https://coding.dashscope.aliyuncs.com/v1/models",
+      "kind": "official-api",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "旧 Coding Plan 当前公开精确 ID 枚举，未给出窗口限制。",
+      "contentSha256": "793053cf1987e2fec5c11dc791479a78244a2e14a411f6a688d16261ec1904d3"
+    },
+    {
+      "id": "ali-retirement-v159",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "Qwen3.5 Plus 2027-01-19 下线公告覆盖按量，除非公告明列 Coding Plan 或 Token Plan，不能推断订阅入口同日退场。",
+      "contentSha256": "0d0016eb34fc4720bf6458692542f19dbabf2e42f2cc78331a7742edf346ad88"
+    },
+    {
+      "id": "ali-cosy-wire-v159",
+      "url": "https://help.aliyun.com/zh/model-studio/voice-clone-design-http-api",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/voice-clone-design-http-api",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "音色复刻 HTTP API 精确任务名 voice-enrollment，合成 target_model 单列。cosyvoice-clone 为本仓用途键。",
+      "contentSha256": "764155e6ffa81fce181d712075e5bf9f8f01f489d956621bffec48137bc4e020"
+    },
+    {
+      "id": "ali-235-card-v159",
+      "url": "https://huggingface.co/Qwen/Qwen3-235B-A22B-Instruct-2507/raw/main/README.md",
+      "resolvedUrl": "https://huggingface.co/Qwen/Qwen3-235B-A22B-Instruct-2507/raw/main/README.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "官方权重和页面精确 ID Qwen/Qwen3-235B-A22B-Instruct-2507，区别家族短名。",
+      "contentSha256": "af233f6e013228859d81a2088521781d4e6a06c5960ab3b7ceee6466f550b5f6"
+    },
+    {
+      "id": "ali-480-card-v159",
+      "url": "https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct/raw/main/README.md",
+      "resolvedUrl": "https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct/raw/main/README.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "官方权重精确 ID Qwen/Qwen3-Coder-480B-A35B-Instruct，区别家族短名。",
+      "contentSha256": "435afee9137a46ceb1e510fb8d2cef921d69ca1f5f7d5a1d9252ba22ebe21149"
+    },
+    {
+      "id": "ali-prime-route-v159",
+      "url": "https://openrouter.ai/api/v1/models/qwen/qwen3.8-max-prime/endpoints",
+      "resolvedUrl": "https://openrouter.ai/api/v1/models/qwen/qwen3.8-max-prime/endpoints",
+      "kind": "official-api",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "聚合平台端点使用 qwen/qwen3.8-max-prime，作用范围限定精确托管匹配。",
+      "contentSha256": "8e9f185bc6d0758e619d1f9db7c73573ad441ce08d419e64da7ef71ec6887380"
     }
   ]
 }

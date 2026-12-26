@@ -265,6 +265,40 @@ ZCode 的普通 API、国际套餐和 Start Plan 模板分别核查。内置选�
 
 [官方正文](https://docs.bigmodel.cn/cn/guide/models/glm-5.4.md) · 2026-12-26 · `fetched`。GLM-5.4 型号明示 1M/128K 和推荐采样、强制思考。推荐参数和兼容接口默认值分开。
 
+## 2026-12-26 批次 159 精确输出与套餐计价复核
+
+### glm-cn-output-matrix-v159
+
+[官方正文](https://docs.bigmodel.cn/cn/guide/start/concept-param.md#max_tokens) · 2026-12-26 · `fetched`。国内标准模型逐精确 ID 的最大与默认 max_tokens 表，链接自国内 Chat Completions 参数参考。适用 V2 模型事实，Anthropic 兼容请求与海外套餐上限另核。
+
+### glm-cn-overview-v159
+
+[官方正文](https://docs.bigmodel.cn/cn/guide/start/model-overview.md) · 2026-12-26 · `fetched`。国内平台模型总览，保留旧型号的模型卡和 1M、200K、128K 窗口说明。当前目录未承诺个别端点或账号权限。
+
+### glm-cn-launch-v159
+
+[官方正文](https://docs.bigmodel.cn/cn/update/new-releases.md) · 2026-12-26 · `fetched`。国内正式发布记录，12 月 2 日明确 GLM-5.4 支持标准 API 和 Anthropic Messages，型号总窗口 1M 与最大输出 128K。
+
+### glm-cn-tariff-v159
+
+[官方正文](https://docs.bigmodel.cn/cn/guide/start/pricing.md) · 2026-12-26 · `fetched`。国内按量元/百万 token 价表及按长度阶梯。所列缓存存储限时免费，常规费率与限免截止日未列。
+
+### glm-cn-messages-v159
+
+[官方正文](https://docs.bigmodel.cn/cn/guide/develop/claude/introduction.md) · 2026-12-26 · `fetched`。国内 Anthropic Messages 兼容调用指南，样例使用 glm-5.4 与 glm-5.2。示例 max_tokens 1024 仅为请求长度参数。
+
+### glm-cn-messages-map-v159
+
+[官方正文](https://docs.bigmodel.cn/cn/coding-plan/latest-model.md) · 2026-12-26 · `fetched`。国内套餐 Claude Code 的 GLM-5.4 effort 转换与客户端自动压缩。adaptive 作为已开启，禁用转换成 low；配置示例不声明按量 Key 上限或价格。
+
+### glm-intl-credits-v159
+
+[官方正文](https://docs.z.ai/devpack/overview.md) · 2026-12-26 · `fetched`。国际个人 Coding Plan 支持的三条精确型号、输入/缓存/输出的积分公式、非高峰扣量及 GLM-5.3-Flash 的限时折扣。该页没有单次最大 token 限额。
+
+### glm-intl-messages-v159
+
+[官方正文](https://docs.z.ai/devpack/latest-model.md) · 2026-12-26 · `fetched`。国际套餐 Claude Code/Goose 使用 api.z.ai/api/anthropic。1M 工具示例使用 glm-5.4[1m]。示例客户端窗口不证明裸 ID 或单次账户限额。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -781,6 +815,86 @@ ZCode 的普通 API、国际套餐和 Start Plan 模板分别核查。内置选�
       "checkedAt": "2026-12-26",
       "scope": "GLM-5.4 型号明示 1M/128K 和推荐采样、强制思考。推荐参数和兼容接口默认值分开。",
       "contentSha256": "2416a7d7af60b9e257ba80fe973ee116418c4278b11726f82901ed8bb5b5588b"
+    },
+    {
+      "id": "glm-cn-output-matrix-v159",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/concept-param.md#max_tokens",
+      "kind": "official-doc",
+      "scope": "国内标准模型逐精确 ID 的最大与默认 max_tokens 表，链接自国内 Chat Completions 参数参考。适用 V2 模型事实，Anthropic 兼容请求与海外套餐上限另核。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/start/concept-param.md?view=20261226",
+      "contentSha256": "fff9576265f5fff561fae545ab00fd58fe890e98d3c432458a619e59c32036ee"
+    },
+    {
+      "id": "glm-cn-overview-v159",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/model-overview.md",
+      "kind": "official-doc",
+      "scope": "国内平台模型总览，保留旧型号的模型卡和 1M、200K、128K 窗口说明。当前目录未承诺个别端点或账号权限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/start/model-overview.md",
+      "contentSha256": "77f8b1b6991a3f2e6bcd8c8ca1e880c2894297e218dfcecfe8d2a585f3306c51"
+    },
+    {
+      "id": "glm-cn-launch-v159",
+      "url": "https://docs.bigmodel.cn/cn/update/new-releases.md",
+      "kind": "official-doc",
+      "scope": "国内正式发布记录，12 月 2 日明确 GLM-5.4 支持标准 API 和 Anthropic Messages，型号总窗口 1M 与最大输出 128K。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/update/new-releases.md",
+      "contentSha256": "10ff0f10039e63425aa36908811863da01f772643cde0f4e689487f64c6e087a"
+    },
+    {
+      "id": "glm-cn-tariff-v159",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
+      "kind": "official-doc",
+      "scope": "国内按量元/百万 token 价表及按长度阶梯。所列缓存存储限时免费，常规费率与限免截止日未列。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
+      "contentSha256": "8eec145238af85adadb9c8e6ce9c86dde89c5f069e16015818c3cfb51c2477f0"
+    },
+    {
+      "id": "glm-cn-messages-v159",
+      "url": "https://docs.bigmodel.cn/cn/guide/develop/claude/introduction.md",
+      "kind": "official-doc",
+      "scope": "国内 Anthropic Messages 兼容调用指南，样例使用 glm-5.4 与 glm-5.2。示例 max_tokens 1024 仅为请求长度参数。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/develop/claude/introduction.md",
+      "contentSha256": "5bbb149298f9d554513ce7b6b47eda9d0d262cd44a20806460016ca45fb18834"
+    },
+    {
+      "id": "glm-cn-messages-map-v159",
+      "url": "https://docs.bigmodel.cn/cn/coding-plan/latest-model.md",
+      "kind": "official-doc",
+      "scope": "国内套餐 Claude Code 的 GLM-5.4 effort 转换与客户端自动压缩。adaptive 作为已开启，禁用转换成 low；配置示例不声明按量 Key 上限或价格。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/coding-plan/latest-model.md",
+      "contentSha256": "f1818873b448add5a4907277e5eef43e647e5c939f69e6cdf0de55eecb0ea6d9"
+    },
+    {
+      "id": "glm-intl-credits-v159",
+      "url": "https://docs.z.ai/devpack/overview.md",
+      "kind": "official-doc",
+      "scope": "国际个人 Coding Plan 支持的三条精确型号、输入/缓存/输出的积分公式、非高峰扣量及 GLM-5.3-Flash 的限时折扣。该页没有单次最大 token 限额。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.z.ai/devpack/overview.md",
+      "contentSha256": "18195ccda754633ab387283bf738013c3ef841ea1ff78054190747c191378dd3"
+    },
+    {
+      "id": "glm-intl-messages-v159",
+      "url": "https://docs.z.ai/devpack/latest-model.md",
+      "kind": "official-doc",
+      "scope": "国际套餐 Claude Code/Goose 使用 api.z.ai/api/anthropic。1M 工具示例使用 glm-5.4[1m]。示例客户端窗口不证明裸 ID 或单次账户限额。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "resolvedUrl": "https://docs.z.ai/devpack/latest-model.md",
+      "contentSha256": "381b55ebb90be3d125d292874b22ef63d4ab35124e81382b68579fb577d47c94"
     }
   ]
 }

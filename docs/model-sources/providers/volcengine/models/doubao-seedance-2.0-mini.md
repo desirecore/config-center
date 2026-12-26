@@ -13,6 +13,10 @@
 
 **共享规格**  官方模型表确认精确别名 doubao-seedance-2-0-mini-260615，系列教程列明首尾帧、文生视频和图生视频。短名仅供本地匹配，未新增视频入口。 [ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-vidref-v151](../SOURCES.md#ark-vidref-v151)
 
+## 2026-12-26 批次 159 复核
+
+**compute/model-specs/volcengine.json** 方舟按量模型列表给出精确日期调用名，保留本仓共享键。报价按具体模型和生成条件独立查询。 [ark-catalog-id-v159](../SOURCES.md#ark-catalog-id-v159)、[ark-video-bill-v159](../SOURCES.md#ark-video-bill-v159)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -57,7 +61,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seedance-2.0-mini` | 未声明 / 未声明 | 非计价主数据 | `match.exact.0`→[ark-table-v151](../SOURCES.md#ark-table-v151)、`spec.capabilities.1`→[ark-vidref-v151](../SOURCES.md#ark-vidref-v151)、`spec.capabilities.2`→[ark-vidref-v151](../SOURCES.md#ark-vidref-v151)、`spec.capabilities.6`→[ark-vidref-v151](../SOURCES.md#ark-vidref-v151) | [ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-vidref-v151](../SOURCES.md#ark-vidref-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | partial | `81a4c37ace729bfe9d29ff639ebb2ee0793011ca1ff9668a66d262b24a57ed31` |
+| `doubao-seedance-2.0-mini` | 未声明 / 未声明 | 非计价主数据 | `match.exact.0`→[ark-catalog-id-v159](../SOURCES.md#ark-catalog-id-v159)、`spec.capabilities.1`→[ark-vidref-v151](../SOURCES.md#ark-vidref-v151)、`spec.capabilities.2`→[ark-vidref-v151](../SOURCES.md#ark-vidref-v151)、`spec.capabilities.6`→[ark-vidref-v151](../SOURCES.md#ark-vidref-v151) | [ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-vidref-v151](../SOURCES.md#ark-vidref-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-catalog-id-v159](../SOURCES.md#ark-catalog-id-v159)、[ark-video-bill-v159](../SOURCES.md#ark-video-bill-v159) | partial | `81a4c37ace729bfe9d29ff639ebb2ee0793011ca1ff9668a66d262b24a57ed31` |
 
 ## 下次更新核查
 

@@ -65,7 +65,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `grok-4.20-0309-reasoning` | 1000000 / 16384 | USD：1.25 / 2.5 | `modelName`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`contextWindow`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`inputPrice`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`outputPrice`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`extra.cachedInputPrice`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`extra.pricingTiers`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`extra.pricingNotes`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226) | [xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、[xai-x-grok420-v158](../SOURCES.md#xai-x-grok420-v158)、[xai-x-reason-v158](../SOURCES.md#xai-x-reason-v158) | partial | `c037ab7ebc120abaeba168812be800a091ab81ed43764764cc6c32d02336ae41` |
+| `grok-4.20-0309-reasoning` | 1000000 / 16384 | USD：1.25 / 2.5 | `modelName`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`contextWindow`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`inputPrice`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`outputPrice`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`extra.cachedInputPrice`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`extra.pricingTiers`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`extra.pricingNotes`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226) | [xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、[xai-x-grok420-v158](../SOURCES.md#xai-x-grok420-v158)、[xai-x-reason-v158](../SOURCES.md#xai-x-reason-v158)、[x420-v159](../SOURCES.md#x420-v159) | partial | `c037ab7ebc120abaeba168812be800a091ab81ed43764764cc6c32d02336ae41` |
 
 ### compute/model-specs/xai.json
 
@@ -77,7 +77,6 @@
 ```json
 {
   "spec.contextWindow": 1000000,
-  "spec.maxOutputTokens": 16384,
   "spec.serviceType": [
     "chat",
     "reasoning"
@@ -98,7 +97,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `grok-4.20-0309-reasoning` | 1000000 / 16384 | 非计价主数据 | `id`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`spec.contextWindow`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`spec.supportsReasoning`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226) | [xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、[xai-x-grok420-v158](../SOURCES.md#xai-x-grok420-v158)、[xai-x-reason-v158](../SOURCES.md#xai-x-reason-v158) | partial | `9e91d3cfecd771b4aee7baf9655af5bc8ea4ba50091a699b94fbcd60da816256` |
+| `grok-4.20-0309-reasoning` | 1000000 / 未声明 | 非计价主数据 | `id`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`spec.contextWindow`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、`spec.supportsReasoning`→[xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226) | [xai-grok420-20261226](../SOURCES.md#xai-grok420-20261226)、[xai-x-grok420-v158](../SOURCES.md#xai-x-grok420-v158)、[xai-x-reason-v158](../SOURCES.md#xai-x-reason-v158)、[x420-v159](../SOURCES.md#x420-v159) | partial | `bde893cf81d92d3c6dc0f76b9c27fcb456e0c8963c54a6c5caba1323510602be` |
 
 ## 下次更新核查
 
@@ -112,6 +111,11 @@
 
 - `compute/providers/xai.json`。原厂卡与推理指南未声明固定采样默认，当前预设省略采样值。原厂承诺总窗口；16384 仅作历史兼容输出预算。 [xai-x-grok420-v158](../SOURCES.md#xai-x-grok420-v158) · [xai-x-reason-v158](../SOURCES.md#xai-x-reason-v158)
 - `compute/model-specs/xai.json`。原厂卡与推理指南未声明固定采样默认，当前预设省略采样值。原厂承诺总窗口；16384 仅作历史兼容输出预算。 [xai-x-grok420-v158](../SOURCES.md#xai-x-grok420-v158) · [xai-x-reason-v158](../SOURCES.md#xai-x-reason-v158)
+
+## 2026-12-26 批次 159 复核
+
+- `compute/providers/xai.json`。精确型号卡公布 1000000 总窗口和按 200000 输入 token 起全量切档的费率。单次输出上限未见公布。原有 16384 作为按量入口的本地请求预算。 [x420-v159](../SOURCES.md#x420-v159)
+- `compute/model-specs/xai.json`。精确型号卡公布 1000000 总窗口和按 200000 输入 token 起全量切档的费率。单次输出上限未见公布。删除共享规格的 16384。 [x420-v159](../SOURCES.md#x420-v159)
 
 <!-- source-metadata:start -->
 ```json

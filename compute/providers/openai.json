@@ -310,8 +310,7 @@
             "high",
             "xhigh",
             "max"
-          ],
-          "defaultEffort": "medium"
+          ]
         },
         "pricingNotes": "Prices are per 1M tokens. Cache writes cost $12.50. Above 272K input tokens, input and cache rates are 2x and output rates are 1.5x for the full request."
       }

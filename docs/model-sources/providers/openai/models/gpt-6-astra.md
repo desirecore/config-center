@@ -65,7 +65,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6-astra` | 272000 / 128000 | USD：未声明 / 未声明 | `modelName`→[o-git-v151](../SOURCES.md#o-git-v151)、`contextWindow`→[o-git-v151](../SOURCES.md#o-git-v151)、`extra.reasoning.defaultEffort`→[o-git-v151](../SOURCES.md#o-git-v151)、`extra.reasoning.supportedEfforts`→[o-git-v151](../SOURCES.md#o-git-v151) | [openai-models](../SOURCES.md#openai-models)、[o-git-v151](../SOURCES.md#o-git-v151)、[o-code-v151](../SOURCES.md#o-code-v151) | partial | `2571ac3b11cfc57366467e563eb61259e0f329657c5936780cedaa769dcd0b5b` |
+| `gpt-6-astra` | 272000 / 128000 | USD：未声明 / 未声明 | `modelName`→[o-git-v151](../SOURCES.md#o-git-v151)、`contextWindow`→[o-git-v151](../SOURCES.md#o-git-v151)、`extra.reasoning.defaultEffort`→[o-git-v151](../SOURCES.md#o-git-v151)、`extra.reasoning.supportedEfforts`→[o-git-v151](../SOURCES.md#o-git-v151) | [openai-models](../SOURCES.md#openai-models)、[o-git-v151](../SOURCES.md#o-git-v151)、[o-code-v151](../SOURCES.md#o-code-v151)、[codex-models-v159](../SOURCES.md#codex-models-v159)、[codex-request-v159](../SOURCES.md#codex-request-v159)、[codex-model-info-v159](../SOURCES.md#codex-model-info-v159)、[o-codex-v159](../SOURCES.md#o-codex-v159) | partial | `2571ac3b11cfc57366467e563eb61259e0f329657c5936780cedaa769dcd0b5b` |
 
 ### compute/providers/openai.json
 
@@ -100,8 +100,7 @@
       "high",
       "xhigh",
       "max"
-    ],
-    "defaultEffort": "medium"
+    ]
   },
   "extra.cachedInputPrice": 1,
   "extra.pricingNotes": "Prices are per 1M tokens. Cache writes cost $12.50. Above 272K input tokens, input and cache rates are 2x and output rates are 1.5x for the full request.",
@@ -114,7 +113,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6-astra` | 1050000 / 128000 | USD：10 / 50 | `modelName`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`contextWindow`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`maxOutputTokens`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`inputPrice`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`outputPrice`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`extra.cachedInputPrice`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`extra.serverSideWebSearch.searchRequestPriceUsd`→[o-price-v157](../SOURCES.md#o-price-v157)、`extra.reasoning.supportedEfforts`→[openai-o-gpt-6-astra-v158](../SOURCES.md#openai-o-gpt-6-astra-v158) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、[o-price-v157](../SOURCES.md#o-price-v157)、[openai-o-gpt-6-astra-v158](../SOURCES.md#openai-o-gpt-6-astra-v158)、[openai-o-reason-v158](../SOURCES.md#openai-o-reason-v158) | partial | `bcb8c3cc3c3cb4cb972f27881fc2fc7a54e0dc04c36c827f3e85ddecdb98cacc` |
+| `gpt-6-astra` | 1050000 / 128000 | USD：10 / 50 | `modelName`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`contextWindow`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`maxOutputTokens`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`inputPrice`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`outputPrice`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`extra.cachedInputPrice`→[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、`extra.serverSideWebSearch.searchRequestPriceUsd`→[o-price-v157](../SOURCES.md#o-price-v157)、`extra.reasoning.supportedEfforts`→[openai-o-gpt-6-astra-v158](../SOURCES.md#openai-o-gpt-6-astra-v158) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-6-astra-v150](../SOURCES.md#openai-gpt-6-astra-v150)、[o-price-v157](../SOURCES.md#o-price-v157)、[openai-o-gpt-6-astra-v158](../SOURCES.md#openai-o-gpt-6-astra-v158)、[openai-o-reason-v158](../SOURCES.md#openai-o-reason-v158)、[o-astra-v159](../SOURCES.md#o-astra-v159)、[o-deploy-v159](../SOURCES.md#o-deploy-v159) | partial | `1c7824c4c01dcec90c2abe8d061739604f13f5fdef8283210002fbfe319afe46` |
 
 ### compute/model-specs/openai.json
 
@@ -183,6 +182,11 @@
 
 - `compute/providers/openai.json`。原厂仅低、中、高、xhigh、max，none 返回 400；模型页未给此直连配置的默认中档保证。 [openai-o-gpt-6-astra-v158](../SOURCES.md#openai-o-gpt-6-astra-v158) · [openai-o-reason-v158](../SOURCES.md#openai-o-reason-v158)
 - `compute/model-specs/openai.json`。原厂仅低、中、高、xhigh、max，none 返回 400；模型页未给此直连配置的默认中档保证。 [openai-o-gpt-6-astra-v158](../SOURCES.md#openai-o-gpt-6-astra-v158) · [openai-o-reason-v158](../SOURCES.md#openai-o-reason-v158)
+
+## 2026-12-26 批次 159 复核
+
+- `compute/providers/openai-codex.json`。固定提交的模型目录与协议结构公开上下文、可配置上限和截断策略。Codex ResponsesApiRequest 字段未列独立 max_output_tokens。128000 继续作为本仓请求规划值，订阅上限和额度依账号与实际路由。 [codex-models-v159](../SOURCES.md#codex-models-v159) · [codex-request-v159](../SOURCES.md#codex-request-v159) · [codex-model-info-v159](../SOURCES.md#codex-model-info-v159) · [o-codex-v159](../SOURCES.md#o-codex-v159)
+- `compute/providers/openai.json`。精确原厂型号卡列五个支持的推理档。未公布该型号单独的默认中档，移除固定推理默认值。 [o-astra-v159](../SOURCES.md#o-astra-v159) · [o-deploy-v159](../SOURCES.md#o-deploy-v159)
 
 <!-- source-metadata:start -->
 ```json

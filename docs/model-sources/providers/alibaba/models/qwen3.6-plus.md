@@ -23,6 +23,12 @@ Token Plan 团队版表列出该 ID 和推理模型、视觉理解、文本生�
 
 **compute/model-specs/qwen.json** 官方兼容接口按思考模式和载荷分别取采样默认值，撤掉单一温度与 top_p 配置，由服务端按当前模式处理。原已核模型尺寸与按量费率保留。 [ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158)、[ali-qwen3-6-plus-20261226](../SOURCES.md#ali-qwen3-6-plus-20261226)
 
+## 2026-12-26 批次 159 复核
+
+**compute/coding-plans/dashscope-coding.json** 旧 Coding Plan 公开枚举包含该精确 ID；同入口 Qwen Code 预设公开窗口，另有 OpenCode Anthropic 配置供对照。保留 65536 token 客户端输出预算，Chat 套餐硬限待核。 [ali-coding-retain-v159](../SOURCES.md#ali-coding-retain-v159)、[ali-qc-coding-openai-v159](../SOURCES.md#ali-qc-coding-openai-v159)、[ali-plan-examples-v159](../SOURCES.md#ali-plan-examples-v159)
+
+**compute/coding-plans/dashscope-token-plan.json** 北京 Token Plan OpenAI 兼容的 Qwen Code 官方客户端配置 1000000 token 窗口。 套餐 Anthropic 示例与当前 Chat 的硬输出上限分开，保留 65536 token 的客户端预算。 [ali-plan-contract-v159](../SOURCES.md#ali-plan-contract-v159)、[ali-plan-team-v159](../SOURCES.md#ali-plan-team-v159)、[ali-qc-token-openai-v159](../SOURCES.md#ali-qc-token-openai-v159)、[ali-plan-examples-v159](../SOURCES.md#ali-plan-examples-v159)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -58,7 +64,7 @@ Token Plan 团队版表列出该 ID 和推理模型、视觉理解、文本生�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.6-plus` | 1000000 / 65536 | 套餐：未声明 / 未声明 | `modelName`→[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226)、`contextWindow`→[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226) | partial | `d76cc30dcc6f33aa4e09ff2bcdf03dcb4cb95ff3df07ec8d0c1b94cde4afba9c` |
+| `qwen3.6-plus` | 1000000 / 65536 | 套餐：未声明 / 未声明 | `modelName`→[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226)、`contextWindow`→[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226)、[ali-coding-retain-v159](../SOURCES.md#ali-coding-retain-v159)、[ali-qc-coding-openai-v159](../SOURCES.md#ali-qc-coding-openai-v159)、[ali-plan-examples-v159](../SOURCES.md#ali-plan-examples-v159) | partial | `d76cc30dcc6f33aa4e09ff2bcdf03dcb4cb95ff3df07ec8d0c1b94cde4afba9c` |
 
 ### compute/coding-plans/dashscope-token-plan.json
 
@@ -91,7 +97,7 @@ Token Plan 团队版表列出该 ID 和推理模型、视觉理解、文本生�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.6-plus` | 1000000 / 65536 | 套餐：未声明 / 未声明 | `modelName`→[ali-token-plan-team-overview-20261226](../SOURCES.md#ali-token-plan-team-overview-20261226)、`serviceType`→[ali-token-plan-team-overview-20261226](../SOURCES.md#ali-token-plan-team-overview-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-token-plan-team-overview-20261226](../SOURCES.md#ali-token-plan-team-overview-20261226) | partial | `5c9f5313bfc5c72ef2c9c88a440bf850b9f1425909b2ac7a7be52eba3c01e4c4` |
+| `qwen3.6-plus` | 1000000 / 65536 | 套餐：未声明 / 未声明 | `modelName`→[ali-token-plan-team-overview-20261226](../SOURCES.md#ali-token-plan-team-overview-20261226)、`serviceType`→[ali-token-plan-team-overview-20261226](../SOURCES.md#ali-token-plan-team-overview-20261226)、`contextWindow`→[ali-qc-token-openai-v159](../SOURCES.md#ali-qc-token-openai-v159) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-token-plan-team-overview-20261226](../SOURCES.md#ali-token-plan-team-overview-20261226)、[ali-plan-contract-v159](../SOURCES.md#ali-plan-contract-v159)、[ali-plan-team-v159](../SOURCES.md#ali-plan-team-v159)、[ali-qc-token-openai-v159](../SOURCES.md#ali-qc-token-openai-v159)、[ali-plan-examples-v159](../SOURCES.md#ali-plan-examples-v159) | partial | `5c9f5313bfc5c72ef2c9c88a440bf850b9f1425909b2ac7a7be52eba3c01e4c4` |
 
 ### compute/model-specs/qwen.json
 

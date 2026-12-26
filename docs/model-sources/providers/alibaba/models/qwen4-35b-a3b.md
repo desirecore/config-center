@@ -16,6 +16,10 @@
 
 **compute/providers/dashscope.json** 北京兼容 API 公开档位映射与默认值。客户端提供不同实际思考力度 none、low、high、xhigh，默认 high。兼容拼写不另列为档位。 [ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158)、[qwen4-a3b-20261212](../SOURCES.md#qwen4-a3b-20261212)、[ali-model-pricing-review-20261226](../SOURCES.md#ali-model-pricing-review-20261226)
 
+## 2026-12-26 批次 159 复核
+
+**compute/coding-plans/dashscope-token-plan.json** 官方同一套餐发布的 Anthropic/OpenAI Responses 工具配置与本条 Chat 接入分开。现有 1000000 token 客户端窗口保留待核。 套餐 Anthropic 示例与当前 Chat 的硬输出上限分开，保留 128000 token 的客户端预算。 [ali-plan-contract-v159](../SOURCES.md#ali-plan-contract-v159)、[ali-plan-team-v159](../SOURCES.md#ali-plan-team-v159)、[ali-codex-context-v159](../SOURCES.md#ali-codex-context-v159)、[ali-plan-examples-v159](../SOURCES.md#ali-plan-examples-v159)
+
 ## 字段级来源记录
 
 ### compute/model-specs/qwen.json
@@ -141,7 +145,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen4-35b-a3b` | 1000000 / 128000 | 套餐：未声明 / 未声明 | `capabilities`→[qwen-plan-20261226](../SOURCES.md#qwen-plan-20261226)、`modelName`→[qwen-plan-20261226](../SOURCES.md#qwen-plan-20261226) | [qwen-plan-20261226](../SOURCES.md#qwen-plan-20261226)、[qwen-terms-20261226](../SOURCES.md#qwen-terms-20261226) | partial | `8bf028e801427301bcf4d8ae530db9295dad9b343216f823675eed3d4fa4cc3c` |
+| `qwen4-35b-a3b` | 1000000 / 128000 | 套餐：未声明 / 未声明 | `capabilities`→[qwen-plan-20261226](../SOURCES.md#qwen-plan-20261226)、`modelName`→[qwen-plan-20261226](../SOURCES.md#qwen-plan-20261226) | [qwen-plan-20261226](../SOURCES.md#qwen-plan-20261226)、[qwen-terms-20261226](../SOURCES.md#qwen-terms-20261226)、[ali-plan-contract-v159](../SOURCES.md#ali-plan-contract-v159)、[ali-plan-team-v159](../SOURCES.md#ali-plan-team-v159)、[ali-codex-context-v159](../SOURCES.md#ali-codex-context-v159)、[ali-plan-examples-v159](../SOURCES.md#ali-plan-examples-v159) | partial | `8bf028e801427301bcf4d8ae530db9295dad9b343216f823675eed3d4fa4cc3c` |
 
 <!-- source-metadata:start -->
 ```json

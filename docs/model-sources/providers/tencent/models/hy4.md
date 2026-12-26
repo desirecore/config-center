@@ -23,6 +23,10 @@
 
 **compute/providers/tencent-tokenhub.json** 按量模型可传 high 或 no_think，默认 high。此配置的兼容客户端仅声明能发出的 high，避免把 no_think 误译为 none。 [tx-thinking-v158](../SOURCES.md#tx-thinking-v158)、[tx-models-20261226](../SOURCES.md#tx-models-20261226)、[tx-price-20261226](../SOURCES.md#tx-price-20261226)
 
+## 2026-12-26 批次 159 复核
+
+**compute/coding-plans/tencent-tokenhub-plan.json** Hy4 保留 hy4 ID。 个人版公开积分刊例按百万 token 登记。按量模型目录的 1M/64k 仅用于现行套餐预算参考，套餐硬限和推理参数的同端点资料仍待核。 [tx-catalog-v159](../SOURCES.md#tx-catalog-v159)、[tx-language-wire-v159](../SOURCES.md#tx-language-wire-v159)、[tx-plan-credits-v159](../SOURCES.md#tx-plan-credits-v159)
+
 ## 字段级来源记录
 
 ### compute/model-specs/tencent.json
@@ -139,7 +143,8 @@
         "high"
       ],
       "defaultEffort": "high"
-    }
+    },
+    "pricingNotes": "个人版积分刊例：每百万 token 未命中输入 120 积分、输出 360 积分、缓存命中输入 6 积分。活动积分优惠按当期规则，缓存写入未单列。"
   }
 }
 ```
@@ -149,7 +154,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `hy4` | 1000000 / 64000 | 套餐：未声明 / 未声明 | `modelName`→[teplan-v151](../SOURCES.md#teplan-v151)、`capabilities.1`→[octop-preset-v152](../SOURCES.md#octop-preset-v152) | [teplan-v151](../SOURCES.md#teplan-v151)、[teprice-v151](../SOURCES.md#teprice-v151)、[tx-plan-20261226](../SOURCES.md#tx-plan-20261226)、[tx-models-20261226](../SOURCES.md#tx-models-20261226)、[tx-thinking-20261226](../SOURCES.md#tx-thinking-20261226)、[tx-harness-v152](../SOURCES.md#tx-harness-v152)、[octop-preset-v152](../SOURCES.md#octop-preset-v152)、[thcli-tests-v152](../SOURCES.md#thcli-tests-v152)、[tx-public-models-v152](../SOURCES.md#tx-public-models-v152) | partial | `47f96ffc93e1a94b447b82f1e6478247586cfbf32834863d858fc9fc7979ecee` |
+| `hy4` | 1000000 / 64000 | 套餐：未声明 / 未声明 | `modelName`→[teplan-v151](../SOURCES.md#teplan-v151)、`capabilities.1`→[octop-preset-v152](../SOURCES.md#octop-preset-v152)、`extra.pricingNotes`→[tx-plan-credits-v159](../SOURCES.md#tx-plan-credits-v159) | [teplan-v151](../SOURCES.md#teplan-v151)、[teprice-v151](../SOURCES.md#teprice-v151)、[tx-plan-20261226](../SOURCES.md#tx-plan-20261226)、[tx-models-20261226](../SOURCES.md#tx-models-20261226)、[tx-thinking-20261226](../SOURCES.md#tx-thinking-20261226)、[tx-harness-v152](../SOURCES.md#tx-harness-v152)、[octop-preset-v152](../SOURCES.md#octop-preset-v152)、[thcli-tests-v152](../SOURCES.md#thcli-tests-v152)、[tx-public-models-v152](../SOURCES.md#tx-public-models-v152)、[tx-catalog-v159](../SOURCES.md#tx-catalog-v159)、[tx-language-wire-v159](../SOURCES.md#tx-language-wire-v159)、[tx-plan-credits-v159](../SOURCES.md#tx-plan-credits-v159) | partial | `955f088c658198d446bb9f0cdb117c6f03ac265429f3ac9958d1873531a7f050` |
 
 ## 待核实项
 

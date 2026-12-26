@@ -101,6 +101,20 @@
 
 [官方来源](https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar/overview.md)。旧 Sonar 同步与流式 Chat 请求继续转写至 Agent API，官方迁移表并非兼容 ID 的稳定窗口、输出或价格合同。
 
+## 2026-12-26 批次 159
+
+### p-sonar-edge-v159
+
+[官方原文](https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar/overview.md) · `fetched`。Edge 与官方 Markdown 均确认同步及流式 Chat 继续兼容，异步停止。
+
+### p-sonar-mapping-v159
+
+[官方原文](https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar/how-to.md) · `fetched`。新 Agent API model 或 effort 的对应表，兼容 Chat 请求限额单独核验。
+
+### p-prices-v159
+
+[官方原文](https://docs.perplexity.ai/docs/getting-started/pricing.md) · `fetched`。公开 Agent 模型和工具费用。三个兼容 Chat 请求名没有独立报价表。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -286,6 +300,36 @@
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "0d69d139473c27a675e7eaab62a2efc02b9ff1c02a84d16eb22010f125b92395"
+    },
+    {
+      "id": "p-sonar-edge-v159",
+      "url": "https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar/overview.md",
+      "resolvedUrl": "https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar/overview.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "Edge 与官方 Markdown 均确认同步及流式 Chat 继续兼容，异步停止。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "0d69d139473c27a675e7eaab62a2efc02b9ff1c02a84d16eb22010f125b92395"
+    },
+    {
+      "id": "p-sonar-mapping-v159",
+      "url": "https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar/how-to.md",
+      "resolvedUrl": "https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar/how-to.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "新 Agent API model 或 effort 的对应表，兼容 Chat 请求限额单独核验。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "d01b41d20f24e4573e75e87a6a92c4c19a9929f6f0725dfc0af864ad6b67d47b"
+    },
+    {
+      "id": "p-prices-v159",
+      "url": "https://docs.perplexity.ai/docs/getting-started/pricing.md",
+      "resolvedUrl": "https://docs.perplexity.ai/docs/getting-started/pricing.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "公开 Agent 模型和工具费用。三个兼容 Chat 请求名没有独立报价表。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "8740682374b7539ae6b0d38cdd8093d68df74754ca2e90a312061d8c13a90386"
     }
   ]
 }

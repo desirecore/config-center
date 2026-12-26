@@ -749,15 +749,6 @@
     {
       "accessId": "provider-local-ollama",
       "apiModelId": "llama3.1:70b",
-      "field": "maxOutputTokens",
-      "value": 8192,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/providers/ollama.json#llama3.1:70b",
-      "verification": "inherited-not-reverified"
-    },
-    {
-      "accessId": "provider-local-ollama",
-      "apiModelId": "llama3.1:70b",
       "field": "capabilities",
       "value": [
         "chat",
@@ -3084,6 +3075,15 @@
       "verification": "inherited-not-reverified"
     },
     {
+      "accessId": "provider-xai-001",
+      "apiModelId": "grok-4.20-0309-reasoning",
+      "field": "maxOutputTokens",
+      "value": 16384,
+      "reason": "本仓原有按量请求预算。型号卡公布总窗口，未公布独立输出上限。",
+      "evidence": "https://docs.grok.com/developers/models/grok-4.20-0309-reasoning.md",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
       "accessId": "provider-xiaomi-001",
       "apiModelId": "mimo-v2.5-tts",
       "field": "capabilities",
@@ -3187,6 +3187,15 @@
     },
     {
       "accessId": "provider-zhipu-001",
+      "apiModelId": "glm-5.3-flashx",
+      "field": "maxOutputTokens",
+      "value": 128000,
+      "reason": "保留该 Anthropic 或套餐接入的原有保守预算；智谱标准模型上限不等于此端点硬限。",
+      "evidence": "compute/providers/zhipu.json#glm-5.3-flashx",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-zhipu-001",
       "apiModelId": "glm-5.3-flash",
       "field": "contextWindow",
       "value": 1000000,
@@ -3196,11 +3205,29 @@
     },
     {
       "accessId": "provider-zhipu-001",
+      "apiModelId": "glm-5.3-flash",
+      "field": "maxOutputTokens",
+      "value": 128000,
+      "reason": "保留该 Anthropic 或套餐接入的原有保守预算；智谱标准模型上限不等于此端点硬限。",
+      "evidence": "compute/providers/zhipu.json#glm-5.3-flash",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-zhipu-001",
       "apiModelId": "glm-5.3",
       "field": "contextWindow",
       "value": 1000000,
       "reason": "模型卡 1M，国内 Anthropic 接入使用保守的客户端预算",
       "evidence": "https://docs.bigmodel.cn/cn/guide/models/text/glm-5.3.md",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-zhipu-001",
+      "apiModelId": "glm-5.3",
+      "field": "maxOutputTokens",
+      "value": 128000,
+      "reason": "保留该 Anthropic 或套餐接入的原有保守预算；智谱标准模型上限不等于此端点硬限。",
+      "evidence": "compute/providers/zhipu.json#glm-5.3",
       "verification": "local-policy-not-vendor-limit-proof"
     },
     {
@@ -3483,6 +3510,15 @@
       "verification": "inherited-not-reverified"
     },
     {
+      "accessId": "provider-zhipu-001",
+      "apiModelId": "glm-5.4",
+      "field": "maxOutputTokens",
+      "value": 128000,
+      "reason": "保留该 Anthropic 或套餐接入的原有保守预算；智谱标准模型上限不等于此端点硬限。",
+      "evidence": "compute/providers/zhipu.json#glm-5.4",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
       "accessId": "provider-baidu-coding-001",
       "apiModelId": "qianfan-code-latest",
       "field": "serviceType",
@@ -3604,6 +3640,15 @@
     },
     {
       "accessId": "provider-dashscope-coding-001",
+      "apiModelId": "kimi-k2.5",
+      "field": "maxOutputTokens",
+      "value": 32768,
+      "reason": "旧百炼套餐客户端预算。原厂开放权重的上下文规格不定义该套餐单次输出硬上限。",
+      "evidence": "compute/coding-plans/dashscope-coding.json#kimi-k2.5",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-dashscope-coding-001",
       "apiModelId": "glm-5",
       "field": "contextWindow",
       "value": 202752,
@@ -3666,6 +3711,33 @@
     },
     {
       "accessId": "provider-dashscope-token-plan-001",
+      "apiModelId": "deepseek-v4.1-flash",
+      "field": "contextWindow",
+      "value": 1000000,
+      "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+      "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-dashscope-token-plan-001",
+      "apiModelId": "glm-5.3",
+      "field": "contextWindow",
+      "value": 1000000,
+      "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+      "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-dashscope-token-plan-001",
+      "apiModelId": "glm-5.3",
+      "field": "maxOutputTokens",
+      "value": 128000,
+      "reason": "保留该 Anthropic 或套餐接入的原有保守预算；智谱标准模型上限不等于此端点硬限。",
+      "evidence": "compute/coding-plans/dashscope-token-plan.json#glm-5.3",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-dashscope-token-plan-001",
       "apiModelId": "glm-5.2",
       "field": "maxOutputTokens",
       "value": 32768,
@@ -3675,11 +3747,38 @@
     },
     {
       "accessId": "provider-dashscope-token-plan-001",
+      "apiModelId": "glm-5.2",
+      "field": "contextWindow",
+      "value": 1000000,
+      "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+      "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-dashscope-token-plan-001",
+      "apiModelId": "deepseek-v4-pro-0813",
+      "field": "contextWindow",
+      "value": 1000000,
+      "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+      "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-dashscope-token-plan-001",
+      "apiModelId": "deepseek-v4-pro",
+      "field": "contextWindow",
+      "value": 1000000,
+      "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+      "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-dashscope-token-plan-001",
       "apiModelId": "deepseek-v4-flash-0731",
       "field": "contextWindow",
       "value": 1000000,
-      "reason": "沿用百炼 Token Plan 客户端预算。公开工具的不同协议设置不定义本入口硬上限。",
-      "evidence": "compute/coding-plans/dashscope-token-plan.json#deepseek-v4-flash-0731",
+      "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+      "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
       "verification": "local-policy-not-vendor-limit-proof"
     },
     {
@@ -3724,6 +3823,15 @@
     },
     {
       "accessId": "provider-dashscope-token-plan-001",
+      "apiModelId": "qwen3.8-max",
+      "field": "contextWindow",
+      "value": 1000000,
+      "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+      "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-dashscope-token-plan-001",
       "apiModelId": "qwen3.8-flash",
       "field": "capabilities",
       "value": [
@@ -3740,6 +3848,15 @@
       "reason": "preserved-access-contract",
       "evidence": "compute/coding-plans/dashscope-token-plan.json#qwen3.8-flash",
       "verification": "inherited-not-reverified"
+    },
+    {
+      "accessId": "provider-dashscope-token-plan-001",
+      "apiModelId": "qwen3.8-flash",
+      "field": "contextWindow",
+      "value": 1000000,
+      "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+      "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-dashscope-token-plan-001",
@@ -3785,6 +3902,15 @@
     },
     {
       "accessId": "provider-dashscope-token-plan-001",
+      "apiModelId": "qwen3.7-plus",
+      "field": "contextWindow",
+      "value": 1000000,
+      "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+      "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-dashscope-token-plan-001",
       "apiModelId": "qwen3.6-plus",
       "field": "serviceType",
       "value": [
@@ -3810,6 +3936,15 @@
       "reason": "preserved-access-contract",
       "evidence": "compute/coding-plans/dashscope-token-plan.json#qwen3.6-plus",
       "verification": "inherited-not-reverified"
+    },
+    {
+      "accessId": "provider-dashscope-token-plan-001",
+      "apiModelId": "qwen3.6-plus",
+      "field": "contextWindow",
+      "value": 1000000,
+      "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+      "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-dashscope-token-plan-001",
@@ -3841,12 +3976,21 @@
     },
     {
       "accessId": "provider-dashscope-token-plan-001",
+      "apiModelId": "qwen3.6-flash",
+      "field": "contextWindow",
+      "value": 1000000,
+      "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+      "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-dashscope-token-plan-001",
       "apiModelId": "kimi-k2.5",
       "field": "contextWindow",
       "value": 262144,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/dashscope-token-plan.json#kimi-k2.5",
-      "verification": "inherited-not-reverified"
+      "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+      "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-dashscope-token-plan-001",
@@ -3867,12 +4011,21 @@
     },
     {
       "accessId": "provider-dashscope-token-plan-001",
+      "apiModelId": "kimi-k2.5",
+      "field": "maxOutputTokens",
+      "value": 32768,
+      "reason": "旧百炼套餐客户端预算。原厂开放权重的上下文规格不定义该套餐单次输出硬上限。",
+      "evidence": "compute/coding-plans/dashscope-token-plan.json#kimi-k2.5",
+      "verification": "local-policy-not-vendor-limit-proof"
+    },
+    {
+      "accessId": "provider-dashscope-token-plan-001",
       "apiModelId": "glm-5",
       "field": "contextWindow",
       "value": 202752,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/dashscope-token-plan.json#glm-5",
-      "verification": "inherited-not-reverified"
+      "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+      "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-dashscope-token-plan-001",
@@ -3914,9 +4067,9 @@
       "apiModelId": "MiniMax-M2.5",
       "field": "contextWindow",
       "value": 196608,
-      "reason": "preserved-access-contract",
-      "evidence": "compute/coding-plans/dashscope-token-plan.json#MiniMax-M2.5",
-      "verification": "inherited-not-reverified"
+      "reason": "北京 Token Plan OpenAI 兼容入口的官方 Qwen Code 客户端窗口预算。服务端硬上限待核。",
+      "evidence": "https://github.com/QwenLM/qwen-code/blob/c8c9edd0f60be1cac79562704b0039667f68aa75/packages/core/src/providers/presets/alibaba-token-plan.ts",
+      "verification": "local-policy-not-vendor-limit-proof"
     },
     {
       "accessId": "provider-dashscope-token-plan-001",

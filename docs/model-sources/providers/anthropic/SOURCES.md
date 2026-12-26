@@ -263,6 +263,40 @@ Fable 5.1 强制 tool_choice 为 any 或 tool 时返回 400。 [官方资料](ht
 
 原厂 Messages 逐型号列思考档位，Claude Code 终端配置单独适用。 [官方资料](https://platform.claude.com/docs/en/build-with-claude/effort.md)
 
+## 2026-12-26 批次 159 复核
+
+### a-env-v159
+
+Claude Code 的 CLAUDE_CODE_MAX_OUTPUT_TOKENS 客户端封顶规则。超过对应型号上限时按模型限制截断。 [官方资料](https://code.claude.com/docs/en/env-vars.md)
+
+### a-limits-v159
+
+Messages 精确型号逐项列同步与 Batch 输出限制，并按 API 版本说明 temperature、top_p 和 top_k。 [官方资料](https://platform.claude.com/docs/en/build-with-claude/thinking/reference/configuration.md)
+
+### a-life-v159
+
+Claude API 逐模型生命周期；Active Legacy 与确定停服日期分列。 [官方资料](https://platform.claude.com/docs/en/about-claude/model-deprecations.md)
+
+### a-family-v159
+
+Anthropic 官方型号目录，按 Opus、Sonnet 等家族列出具体版本和请求标识。 [官方资料](https://platform.claude.com/docs/en/about-claude/models/overview.md)
+
+### a-fable51-v159
+
+Claude API 精确型号卡的同步最大输出与上下文。 [官方资料](https://platform.claude.com/docs/en/models/fable-5-1/overview.md)
+
+### a-haiku55-v159
+
+Claude API 精确型号卡的同步最大输出与上下文。 [官方资料](https://platform.claude.com/docs/en/models/haiku-5-5/overview.md)
+
+### a-opus5-v159
+
+Claude API 精确型号卡的同步最大输出与上下文。 [官方资料](https://platform.claude.com/docs/en/models/opus-5/overview.md)
+
+### a-sonnet5-v159
+
+Claude API 精确型号卡的同步最大输出与上下文。 [官方资料](https://platform.claude.com/docs/en/models/sonnet-5/overview.md)
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -758,6 +792,86 @@ Fable 5.1 强制 tool_choice 为 any 或 tool 时返回 400。 [官方资料](ht
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "e26fd27126cd8d93f82949d991bc7ff6ae5a84983332cc127affe37e43a9dc09"
+    },
+    {
+      "id": "a-env-v159",
+      "url": "https://code.claude.com/docs/en/env-vars.md",
+      "resolvedUrl": "https://code.claude.com/docs/en/env-vars.md",
+      "kind": "official-doc",
+      "scope": "Claude Code 的 CLAUDE_CODE_MAX_OUTPUT_TOKENS 客户端封顶规则。超过对应型号上限时按模型限制截断。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "3778dc8526d646f5e3ba59b396eb6903956de056421bda73dc4878e738097753"
+    },
+    {
+      "id": "a-limits-v159",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/configuration.md",
+      "resolvedUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/configuration.md",
+      "kind": "official-doc",
+      "scope": "Messages 精确型号逐项列同步与 Batch 输出限制，并按 API 版本说明 temperature、top_p 和 top_k。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "78890e4a16634d7184580953db5fd7c9b45a6c6ae93b12480729e1b5f03d0a3c"
+    },
+    {
+      "id": "a-life-v159",
+      "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md",
+      "resolvedUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md",
+      "kind": "official-doc",
+      "scope": "Claude API 逐模型生命周期；Active Legacy 与确定停服日期分列。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "4a5b122a9ea5b3587fa1dd1af34bdeb5ef9741c3aa0aaa10249f3fd7bfcd53b3"
+    },
+    {
+      "id": "a-family-v159",
+      "url": "https://platform.claude.com/docs/en/about-claude/models/overview.md",
+      "resolvedUrl": "https://platform.claude.com/docs/en/models/overview.md",
+      "kind": "official-doc",
+      "scope": "Anthropic 官方型号目录，按 Opus、Sonnet 等家族列出具体版本和请求标识。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "1eb4d520c2aee253ca3a435bf01e12d55302697659980238385c2e110e6e439b"
+    },
+    {
+      "id": "a-fable51-v159",
+      "url": "https://platform.claude.com/docs/en/models/fable-5-1/overview.md",
+      "resolvedUrl": "https://platform.claude.com/docs/en/models/fable-5-1/overview.md",
+      "kind": "official-doc",
+      "scope": "Claude API 精确型号卡的同步最大输出与上下文。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "92727ba3120c0cdf5a5ed7c1c3e06e7fb637d5690779d57790cd6ab594d72676"
+    },
+    {
+      "id": "a-haiku55-v159",
+      "url": "https://platform.claude.com/docs/en/models/haiku-5-5/overview.md",
+      "resolvedUrl": "https://platform.claude.com/docs/en/models/haiku-5-5/overview.md",
+      "kind": "official-doc",
+      "scope": "Claude API 精确型号卡的同步最大输出与上下文。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "82cf4a08832dd46eff8ef200b38abd5a4e23240486589c6b27328904395f8779"
+    },
+    {
+      "id": "a-opus5-v159",
+      "url": "https://platform.claude.com/docs/en/models/opus-5/overview.md",
+      "resolvedUrl": "https://platform.claude.com/docs/en/models/opus-5/overview.md",
+      "kind": "official-doc",
+      "scope": "Claude API 精确型号卡的同步最大输出与上下文。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "9bac1d78231d2f17b852dfdc3a95e2080c2ae38c08605187dcf44bb4426c8784"
+    },
+    {
+      "id": "a-sonnet5-v159",
+      "url": "https://platform.claude.com/docs/en/models/sonnet-5/overview.md",
+      "resolvedUrl": "https://platform.claude.com/docs/en/models/sonnet-5/overview.md",
+      "kind": "official-doc",
+      "scope": "Claude API 精确型号卡的同步最大输出与上下文。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "6a43e2b62b6f8b7f6858661bdce5c2bd39384b4e5c8ac31f8a00c7eda2750add"
     }
   ]
 }

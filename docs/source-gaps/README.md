@@ -8,8 +8,8 @@
 - 未取得可读官网证据：**0 条**。
 - 入口有读取记录，但本条模型无字段证明：**0 条**。
 - 仅确认 ID，参数来源未登记：**0 条**。
-- 已有部分参数证明，仍需区分未证明字段：**539 条**。
-- 历史身份/参数不证明当前可用性：**102 条**。
+- 已有部分参数证明，仍需区分未证明字段：**538 条**。
+- 历史身份/参数不证明当前可用性：**103 条**。
 
 总计 641 条：前四类需要补证；partial 类逐条列出已有数据中尚未登记证明的关键字段，不能全部当作数据已核；historical 另列。
 
@@ -65,7 +65,7 @@
 | [siliconflow](providers/siliconflow.md) | 0 | 0 | 0 | 0 | 2 | 0 |
 | [stability](providers/stability.md) | 0 | 0 | 0 | 0 | 2 | 0 |
 | [stealth](providers/stealth.md) | 0 | 0 | 0 | 0 | 0 | 1 |
-| [tencent](providers/tencent.md) | 0 | 0 | 0 | 0 | 10 | 7 |
+| [tencent](providers/tencent.md) | 0 | 0 | 0 | 0 | 9 | 8 |
 | [typesafe](providers/typesafe.md) | 0 | 0 | 0 | 0 | 6 | 0 |
 | [volcengine](providers/volcengine.md) | 0 | 0 | 0 | 0 | 20 | 25 |
 | [xai](providers/xai.md) | 0 | 0 | 0 | 0 | 7 | 1 |

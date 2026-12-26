@@ -445,8 +445,7 @@
         ],
         "serviceType": [
           "chat"
-        ],
-        "defaultTemperature": 0.7
+        ]
       }
     },
     {

@@ -139,7 +139,6 @@
       "id": "grok-4.20-0309-reasoning",
       "spec": {
         "contextWindow": 1000000,
-        "maxOutputTokens": 16384,
         "capabilities": [
           "chat",
           "reasoning",

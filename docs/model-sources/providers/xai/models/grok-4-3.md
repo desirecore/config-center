@@ -46,7 +46,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `grok-4-3` | 1000000 / 未声明 | 非计价主数据 | `spec.contextWindow`→[x-grok-4-3-v151](../SOURCES.md#x-grok-4-3-v151)、`spec.supportsReasoning`→[x-grok-4-3-v151](../SOURCES.md#x-grok-4-3-v151) | [xai](../SOURCES.md#xai)、[x-grok-4-3-v151](../SOURCES.md#x-grok-4-3-v151)、[x-change-v151](../SOURCES.md#x-change-v151)、[x-43-v157](../SOURCES.md#x-43-v157) | partial | `3a98611d4bdf605df812b42990f46e24f033ba5a671a0920011feb103954fffe` |
+| `grok-4-3` | 1000000 / 未声明 | 非计价主数据 | `spec.contextWindow`→[x-grok-4-3-v151](../SOURCES.md#x-grok-4-3-v151)、`spec.supportsReasoning`→[x-grok-4-3-v151](../SOURCES.md#x-grok-4-3-v151)、`match.exact.0`→[x43-v159](../SOURCES.md#x43-v159) | [xai](../SOURCES.md#xai)、[x-grok-4-3-v151](../SOURCES.md#x-grok-4-3-v151)、[x-change-v151](../SOURCES.md#x-change-v151)、[x-43-v157](../SOURCES.md#x-43-v157)、[x43-v159](../SOURCES.md#x43-v159) | partial | `3a98611d4bdf605df812b42990f46e24f033ba5a671a0920011feb103954fffe` |
 
 ## 下次更新核查
 
@@ -55,6 +55,10 @@
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 159 复核
+
+- `compute/model-specs/xai.json`。官方 Grok 4.3 型号卡使用 grok-4.3。连字符规格键作为本地兼容。 [x43-v159](../SOURCES.md#x43-v159)
 
 <!-- source-metadata:start -->
 ```json

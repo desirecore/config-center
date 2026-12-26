@@ -41,6 +41,16 @@ X2 的 65536 是最大输入，不是已公开的总窗口；本仓 contextWindo
 
 [官方原文](https://www.xfyun.cn/doc/spark/X1http.html) · `fetched`。spark-x 的 /x2 与 /v2 界限。X2 输入 64K、输出 131072，X1.5 输出 65535。
 
+## 2026-12-26 批次 159
+
+### xf-ultra-v159
+
+[官方原文](https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html) · `fetched`。HTTP /v1 Ultra 分列 32K 最大输入和输出上限 32768。
+
+### xf-x2-v159
+
+[官方原文](https://www.xfyun.cn/doc/spark/X1http.html) · `fetched`。/x2 输入 64K、最大输出 131072。/v2 所用 X1.5 有独立上限。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -95,6 +105,26 @@ X2 的 65536 是最大输入，不是已公开的总窗口；本仓 contextWindo
       "kind": "official-doc",
       "retrieval": "fetched",
       "scope": "spark-x 的 /x2 与 /v2 界限。X2 输入 64K、输出 131072，X1.5 输出 65535。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "8330cedfcd1b181099e1510656c70288befd666ba4c01c3810031e6cb9a27a4d"
+    },
+    {
+      "id": "xf-ultra-v159",
+      "url": "https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html",
+      "resolvedUrl": "https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "HTTP /v1 Ultra 分列 32K 最大输入和输出上限 32768。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "32ce01143a421ca74dddf837e07af13c2e334e5b2fdfe0ec3592a0181a4e242e"
+    },
+    {
+      "id": "xf-x2-v159",
+      "url": "https://www.xfyun.cn/doc/spark/X1http.html",
+      "resolvedUrl": "https://www.xfyun.cn/doc/spark/X1http.html",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "/x2 输入 64K、最大输出 131072。/v2 所用 X1.5 有独立上限。",
       "checkedAt": "2026-12-26",
       "contentSha256": "8330cedfcd1b181099e1510656c70288befd666ba4c01c3810031e6cb9a27a4d"
     }

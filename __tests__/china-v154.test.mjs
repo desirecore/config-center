@@ -51,7 +51,8 @@ test('国际套餐撤下旧型号，保留 ZCode 推理与本地规划历史', (
     assert.deepEqual(proofs.map(f => [f.field, f.source]), [['capabilities.1', 'v152-glm-builtin']])
     if (id === 'glm-5-turbo') assert.equal(archived.fields.maxOutputTokens, 64000)
   }
-  assert.equal(spec('zhipu:glm-5-turbo').facts.maxOutputTokens, 128000)
+  assert.equal(spec('zhipu:glm-5-turbo').facts.maxOutputTokens, 131072)
+  assert.equal(row('providers/zhipu', 'glm-5-turbo').maxOutputTokens, 128000)
   const file = 'coding-plans/dashscope-token-plan'
   assert.equal(record('alibaba', 'glm-4.7', file), undefined)
   const prior = archivedModel('alibaba', 'glm-4.7', file)

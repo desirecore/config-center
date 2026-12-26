@@ -10,6 +10,14 @@
 
 Z.AI 国际套餐使用 api.z.ai，Lite、Pro、Max 的官方目录都列出该型号。Claude Code 的 `[1m]` 和压缩窗口是工具配置，本仓保留上游裸 ID。512000 窗口和 128000 输出均为本仓保守预算，单账号套餐限额待核。套餐额度按账户结算。[glm54-intl-plan-20261212](../SOURCES.md#glm54-intl-plan-20261212)
 
+## 2026-12-26 批次 159 复核
+
+**compute/model-specs/zhipu.json** 国内标准参数表按精确型号列最大输出 131072。V2 模型事实记精确整数，V1 兼容投影维持旧同步预算 128000。国内和国际 Coding Plan 都记录 Claude Code 的 adaptive 兼容转换。这属于 Anthropic Messages 协议画像，普通按量 Key 的具体映射仍需实测。 [glm-cn-overview-v159](../SOURCES.md#glm-cn-overview-v159)、[glm-cn-output-matrix-v159](../SOURCES.md#glm-cn-output-matrix-v159)、[glm-cn-messages-map-v159](../SOURCES.md#glm-cn-messages-map-v159)、[glm-intl-messages-v159](../SOURCES.md#glm-intl-messages-v159)
+
+**compute/providers/zhipu.json** 官方标准模型最大输出是 131072、默认请求输出预算是 65536。国内 Anthropic 接入保留原 128000 保守客户端输出预算，兼容指南未公开精确硬限。原厂上线公告明确该型号与国内 Messages 接口以及 1M 模型上下文，保守客户端窗口 1000000。国内套餐示例解释 adaptive 与 effort 转换，普通按量 Key 的完整思考参数待核。 [glm-cn-messages-v159](../SOURCES.md#glm-cn-messages-v159)、[glm-cn-overview-v159](../SOURCES.md#glm-cn-overview-v159)、[glm-cn-output-matrix-v159](../SOURCES.md#glm-cn-output-matrix-v159)、[glm-cn-launch-v159](../SOURCES.md#glm-cn-launch-v159)、[glm-cn-messages-map-v159](../SOURCES.md#glm-cn-messages-map-v159)
+
+**compute/coding-plans/zhipu-coding.json** 国际 Coding Plan 公开精确型号及积分系数：输入 / 缓存输入 / 输出 4.6 / 1.1 / 16。积分按加权 token 除 10000，非高峰按标准积分一半。保留 512000 / 128000 客户端预算；普通短名在该兼容端点的单次硬限未公开。官方 1M 工具示例注明 [1m]，兼容端点采用裸 ID。 [glm-intl-credits-v159](../SOURCES.md#glm-intl-credits-v159)、[glm-intl-messages-v159](../SOURCES.md#glm-intl-messages-v159)
+
 ## 字段级来源记录
 
 ### compute/model-specs/zhipu.json
@@ -64,7 +72,7 @@ Z.AI 国际套餐使用 api.z.ai，Lite、Pro、Max 的官方目录都列出该�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5.4` | 1000000 / 128000 | 非计价主数据 | `id`→[glm54-cn-20261212](../SOURCES.md#glm54-cn-20261212)、`spec.contextWindow`→[glm54-cn-20261212](../SOURCES.md#glm54-cn-20261212)、`spec.maxOutputTokens`→[glm54-cn-20261212](../SOURCES.md#glm54-cn-20261212)、`spec.capabilities`→[glm54-cn-20261212](../SOURCES.md#glm54-cn-20261212)、`spec.supportsReasoning`→[glm54-cn-20261212](../SOURCES.md#glm54-cn-20261212)、`spec.extra.thinkingOnly`→[glm54-cn-migration-20261212](../SOURCES.md#glm54-cn-migration-20261212) | [glm54-cn-20261212](../SOURCES.md#glm54-cn-20261212)、[glm54-cn-migration-20261212](../SOURCES.md#glm54-cn-migration-20261212)、[glm54-cn-plan-20261212](../SOURCES.md#glm54-cn-plan-20261212)、[glm54-intl-plan-20261212](../SOURCES.md#glm54-intl-plan-20261212) | partial | `d61e203efeab81f502681c392ad52275d5018ee414ab5eb059e073daf91f19bc` |
+| `glm-5.4` | 1000000 / 128000 | 非计价主数据 | `id`→[glm54-cn-20261212](../SOURCES.md#glm54-cn-20261212)、`spec.contextWindow`→[glm54-cn-20261212](../SOURCES.md#glm54-cn-20261212)、`spec.maxOutputTokens`→[glm54-cn-20261212](../SOURCES.md#glm54-cn-20261212)、`spec.capabilities`→[glm54-cn-20261212](../SOURCES.md#glm54-cn-20261212)、`spec.supportsReasoning`→[glm54-cn-20261212](../SOURCES.md#glm54-cn-20261212)、`spec.extra.thinkingOnly`→[glm54-cn-migration-20261212](../SOURCES.md#glm54-cn-migration-20261212)、`spec.extra.adaptiveThinking`→[glm-cn-messages-map-v159](../SOURCES.md#glm-cn-messages-map-v159) | [glm54-cn-20261212](../SOURCES.md#glm54-cn-20261212)、[glm54-cn-migration-20261212](../SOURCES.md#glm54-cn-migration-20261212)、[glm54-cn-plan-20261212](../SOURCES.md#glm54-cn-plan-20261212)、[glm54-intl-plan-20261212](../SOURCES.md#glm54-intl-plan-20261212)、[glm-cn-overview-v159](../SOURCES.md#glm-cn-overview-v159)、[glm-cn-output-matrix-v159](../SOURCES.md#glm-cn-output-matrix-v159)、[glm-cn-messages-map-v159](../SOURCES.md#glm-cn-messages-map-v159)、[glm-intl-messages-v159](../SOURCES.md#glm-intl-messages-v159) | partial | `d61e203efeab81f502681c392ad52275d5018ee414ab5eb059e073daf91f19bc` |
 
 ### compute/providers/zhipu.json
 
@@ -112,7 +120,7 @@ Z.AI 国际套餐使用 api.z.ai，Lite、Pro、Max 的官方目录都列出该�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5.4` | 1000000 / 128000 | CNY：8 / 28 | `modelName`→[glm54-cn-anthropic-20261212](../SOURCES.md#glm54-cn-anthropic-20261212)、`inputPrice`→[glm54-cn-pricing-20261212](../SOURCES.md#glm54-cn-pricing-20261212)、`outputPrice`→[glm54-cn-pricing-20261212](../SOURCES.md#glm54-cn-pricing-20261212)、`extra.cacheHitPrice`→[glm54-cn-pricing-20261212](../SOURCES.md#glm54-cn-pricing-20261212) | [glm54-cn-anthropic-20261212](../SOURCES.md#glm54-cn-anthropic-20261212)、[glm54-cn-pricing-20261212](../SOURCES.md#glm54-cn-pricing-20261212)、[glm54-cn-20261212](../SOURCES.md#glm54-cn-20261212)、[glm54-cn-migration-20261212](../SOURCES.md#glm54-cn-migration-20261212)、[glm54-cn-plan-20261212](../SOURCES.md#glm54-cn-plan-20261212) | partial | `b1b7f3967558972e8e5f79238b061774b390dfd16a8bb235143375884b0d9d9c` |
+| `glm-5.4` | 1000000 / 128000 | CNY：8 / 28 | `modelName`→[glm54-cn-anthropic-20261212](../SOURCES.md#glm54-cn-anthropic-20261212)、`inputPrice`→[glm54-cn-pricing-20261212](../SOURCES.md#glm54-cn-pricing-20261212)、`outputPrice`→[glm54-cn-pricing-20261212](../SOURCES.md#glm54-cn-pricing-20261212)、`extra.cacheHitPrice`→[glm54-cn-pricing-20261212](../SOURCES.md#glm54-cn-pricing-20261212)、`contextWindow`→[glm-cn-launch-v159](../SOURCES.md#glm-cn-launch-v159) | [glm54-cn-anthropic-20261212](../SOURCES.md#glm54-cn-anthropic-20261212)、[glm54-cn-pricing-20261212](../SOURCES.md#glm54-cn-pricing-20261212)、[glm54-cn-20261212](../SOURCES.md#glm54-cn-20261212)、[glm54-cn-migration-20261212](../SOURCES.md#glm54-cn-migration-20261212)、[glm54-cn-plan-20261212](../SOURCES.md#glm54-cn-plan-20261212)、[glm-cn-messages-v159](../SOURCES.md#glm-cn-messages-v159)、[glm-cn-overview-v159](../SOURCES.md#glm-cn-overview-v159)、[glm-cn-output-matrix-v159](../SOURCES.md#glm-cn-output-matrix-v159)、[glm-cn-launch-v159](../SOURCES.md#glm-cn-launch-v159)、[glm-cn-messages-map-v159](../SOURCES.md#glm-cn-messages-map-v159) | partial | `b1b7f3967558972e8e5f79238b061774b390dfd16a8bb235143375884b0d9d9c` |
 
 ### compute/coding-plans/zhipu-coding.json
 
@@ -146,7 +154,8 @@ Z.AI 国际套餐使用 api.z.ai，Lite、Pro、Max 的官方目录都列出该�
       "defaultEffort": "max"
     },
     "adaptiveThinking": true,
-    "thinkingOnly": true
+    "thinkingOnly": true,
+    "pricingNotes": "国际 Coding Plan 按输入、缓存输入、输出 token 加权后除以 10000 扣积分。发布的标准倍率为 4.6 / 1.1 / 16。非高峰模型用量按标准积分的 50% 抵扣，峰时为工作日 14:00–18:00（UTC+8）。"
   },
   "source": "preset"
 }
@@ -157,7 +166,7 @@ Z.AI 国际套餐使用 api.z.ai，Lite、Pro、Max 的官方目录都列出该�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5.4` | 512000 / 128000 | 套餐：未声明 / 未声明 | `modelName`→[glm54-intl-plan-20261212](../SOURCES.md#glm54-intl-plan-20261212)、`extra.adaptiveThinking`→[glm54-intl-plan-20261212](../SOURCES.md#glm54-intl-plan-20261212)、`extra.reasoning.defaultEffort`→[glm54-intl-plan-20261212](../SOURCES.md#glm54-intl-plan-20261212)、`extra.reasoning.supportedEfforts`→[glm54-intl-plan-20261212](../SOURCES.md#glm54-intl-plan-20261212)、`extra.thinkingOnly`→[glm54-intl-plan-20261212](../SOURCES.md#glm54-intl-plan-20261212) | [glm54-intl-plan-20261212](../SOURCES.md#glm54-intl-plan-20261212)、[glm54-cn-plan-20261212](../SOURCES.md#glm54-cn-plan-20261212) | partial | `1cb4a5ebab3e1465ddddfdfaa3647008253ddca19dfb6568e3087812d2278dd7` |
+| `glm-5.4` | 512000 / 128000 | 套餐：未声明 / 未声明 | `modelName`→[glm54-intl-plan-20261212](../SOURCES.md#glm54-intl-plan-20261212)、`extra.adaptiveThinking`→[glm54-intl-plan-20261212](../SOURCES.md#glm54-intl-plan-20261212)、`extra.reasoning.defaultEffort`→[glm54-intl-plan-20261212](../SOURCES.md#glm54-intl-plan-20261212)、`extra.reasoning.supportedEfforts`→[glm54-intl-plan-20261212](../SOURCES.md#glm54-intl-plan-20261212)、`extra.thinkingOnly`→[glm54-intl-plan-20261212](../SOURCES.md#glm54-intl-plan-20261212)、`extra.pricingNotes`→[glm-intl-credits-v159](../SOURCES.md#glm-intl-credits-v159) | [glm54-intl-plan-20261212](../SOURCES.md#glm54-intl-plan-20261212)、[glm54-cn-plan-20261212](../SOURCES.md#glm54-cn-plan-20261212)、[glm-intl-credits-v159](../SOURCES.md#glm-intl-credits-v159)、[glm-intl-messages-v159](../SOURCES.md#glm-intl-messages-v159) | partial | `ac403414037a00b52f3c7d1cb2f97115deb174d5928a1c82673fa68300fac9a8` |
 
 <!-- source-metadata:start -->
 ```json

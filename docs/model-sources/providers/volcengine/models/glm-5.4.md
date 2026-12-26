@@ -14,6 +14,10 @@
 
 **北京个人套餐**  个人套餐预算取 1000000 / 128000。套餐上限为 1024K / 128K，Pi 示例为 1024000 / 128000，保留更低的窗口。未据示例扩展原厂参数。 [ark-cp-v152](../SOURCES.md#ark-cp-v152)、[ark-cp-pi-v152](../SOURCES.md#ark-cp-pi-v152)、[ark-cp-oc-v152](../SOURCES.md#ark-cp-oc-v152)、[ark-plan-list-v152](../SOURCES.md#ark-plan-list-v152)、[ark-api-plan-v152](../SOURCES.md#ark-api-plan-v152)
 
+## 2026-12-26 批次 159 复核
+
+**compute/coding-plans/volcengine-coding.json** 官方同端点 Pi 客户端示例为 1024000 token 上下文，个人版表写 1024K；保留当前更保守的 1000000 客户端窗口。 日期版按量端点的可选思考行为未移植到套餐短键。本仓保留现有思考策略，套餐能否关闭仍待核。 [ark-pi-client-v159](../SOURCES.md#ark-pi-client-v159)、[ark-personal-scope-v159](../SOURCES.md#ark-personal-scope-v159)、[ark-personal-eos-v159](../SOURCES.md#ark-personal-eos-v159)
+
 ## 字段级来源记录
 
 ### compute/coding-plans/volcengine-coding.json
@@ -47,7 +51,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5.4` | 1000000 / 128000 | 套餐：未声明 / 未声明 | `modelName`→[ark-cp-v152](../SOURCES.md#ark-cp-v152)、`maxOutputTokens`→[ark-cp-v152](../SOURCES.md#ark-cp-v152) | [ark-cp-v152](../SOURCES.md#ark-cp-v152)、[ark-cp-pi-v152](../SOURCES.md#ark-cp-pi-v152)、[ark-cp-oc-v152](../SOURCES.md#ark-cp-oc-v152)、[ark-plan-list-v152](../SOURCES.md#ark-plan-list-v152)、[ark-api-plan-v152](../SOURCES.md#ark-api-plan-v152)、[ark-cp-v151](../SOURCES.md#ark-cp-v151)、[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226) | partial | `f2ee1dacebc1174ba5b4a1a7e644214cc90bcb3ac233095fb4ccc809a2b0bff5` |
+| `glm-5.4` | 1000000 / 128000 | 套餐：未声明 / 未声明 | `modelName`→[ark-cp-v152](../SOURCES.md#ark-cp-v152)、`maxOutputTokens`→[ark-cp-v152](../SOURCES.md#ark-cp-v152) | [ark-cp-v152](../SOURCES.md#ark-cp-v152)、[ark-cp-pi-v152](../SOURCES.md#ark-cp-pi-v152)、[ark-cp-oc-v152](../SOURCES.md#ark-cp-oc-v152)、[ark-plan-list-v152](../SOURCES.md#ark-plan-list-v152)、[ark-api-plan-v152](../SOURCES.md#ark-api-plan-v152)、[ark-cp-v151](../SOURCES.md#ark-cp-v151)、[ark-cp-list-20261226](../SOURCES.md#ark-cp-list-20261226)、[ark-cp-gateway-20261226](../SOURCES.md#ark-cp-gateway-20261226)、[ark-pi-client-v159](../SOURCES.md#ark-pi-client-v159)、[ark-personal-scope-v159](../SOURCES.md#ark-personal-scope-v159)、[ark-personal-eos-v159](../SOURCES.md#ark-personal-eos-v159) | partial | `f2ee1dacebc1174ba5b4a1a7e644214cc90bcb3ac233095fb4ccc809a2b0bff5` |
 
 <!-- source-metadata:start -->
 ```json
