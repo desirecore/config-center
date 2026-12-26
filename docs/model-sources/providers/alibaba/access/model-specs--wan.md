@@ -15,8 +15,15 @@
 <!-- source-config: compute/model-specs/wan.json -->
 <!-- source-config-fingerprint: e7cfc4042c240e01b19720210ec7fac93acfd693700903a87bcab97f1bb426c9 -->
 
+## 2026-12-27 视频生成
+
+[万相 2.7 文生视频](../models/wan2.7-t2v.md) 可使用已有按量异步接口。[HappyWan](../SOURCES.md#ali-happywan-v163) 需要专属业务空间域名，当前公共域名接入保持原有 Wan 3.0 和新增的万相 2.7。
+
 ## 关联模型
 
+- [`happywan`](../models/happywan.md)
+- [`happywan-prime`](../models/happywan-prime.md)
+- [`wan2.7-t2v`](../models/wan2.7-t2v.md)
 - [`wan3.0-video-prime`](../models/wan3.0-video-prime.md)
 - [`wan3.0-video`](../models/wan3.0-video.md)
 

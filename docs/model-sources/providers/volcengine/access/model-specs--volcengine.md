@@ -19,8 +19,16 @@
 
 20 条不再有接入的旧短名转为历史精确匹配。保留套餐 Seed 2.2 Turbo 的同名专用规格，补录输入能力和工具支持，未继承日期版的限制。
 
+## 2026-12-27 视频生成
+
+[方舟视频文档](../SOURCES.md#ark-video-v163) 支持四个 2.6、2.5 日期版本。直连视频列表优先列出 2.6 标准和 Flash 版，保留 2.0 精确 ID。选择具体型号时还需确认账号已开通。
+
 ## 关联模型
 
+- [`doubao-seedance-2-6-261215`](../models/doubao-seedance-2-6-261215.md)
+- [`doubao-seedance-2-6-flash-261215`](../models/doubao-seedance-2-6-flash-261215.md)
+- [`doubao-seedance-2-5-260628`](../models/doubao-seedance-2-5-260628.md)
+- [`doubao-seedance-2-5-flash-261115`](../models/doubao-seedance-2-5-flash-261115.md)
 - [`doubao-seed-2-0-lite-260215`](../models/doubao-seed-2-0-lite-260215.md)
 - [`doubao-seed-2-0-mini-260215`](../models/doubao-seed-2-0-mini-260215.md)
 

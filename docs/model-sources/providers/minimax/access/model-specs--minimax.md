@@ -15,8 +15,14 @@
 <!-- source-config: compute/model-specs/minimax.json -->
 <!-- source-config-fingerprint: b0689e03103d84a7e1500bb217a8725b9f7a22c49eee523ba0681f45144fb7da -->
 
+## 2026-12-27 视频生成
+
+[MiniMax 视频 V2](../SOURCES.md#mm-video-v163) 的 H3 Highspeed、Lite 与既有 H3 和 H3 Max 一起只登记共享规格，旧版视频接口继续使用 Hailuo。
+
 ## 关联模型
 
+- [`MiniMax-H3-Highspeed`](../models/minimax-h3-highspeed.md)
+- [`MiniMax-H3-Lite`](../models/minimax-h3-lite.md)
 - [`MiniMax-M4-Highspeed`](../models/minimax-m4-highspeed.md)
 - [`MiniMax-Internal-Model`](../models/minimax-internal-model.md)
 - [`MiniMax-M4`](../models/minimax-m4.md)

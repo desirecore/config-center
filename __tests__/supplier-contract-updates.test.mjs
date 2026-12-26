@@ -55,10 +55,14 @@ test('JavaScript shell pages cannot silently become verified Volcengine paramete
     'volc-mega-tts-clone', 'volc-realtime-voice', 'volc-simultaneous', 'volc-translation',
     'coze-2.2-turbo', 'doubao-seed-2.1-lite', 'deepseek-v4.1-flash-economy',
   ])
+  const videoSnapshots = [
+    'doubao-seedance-2-6-261215', 'doubao-seedance-2-6-flash-261215',
+    'doubao-seedance-2-5-260628', 'doubao-seedance-2-5-flash-261115',
+  ]
   const allowed = {
     'compute/coding-plans/volcengine-coding.json': new Set(['ark-code-latest', 'doubao-seed-2.2-turbo', 'glm-5.4', 'deepseek-v4.1-flash-1214']),
-    'compute/providers/volcengine.json': new Set(['doubao-seed-evolving', 'doubao-seed-2-2-turbo-261215', 'doubao-seedream-4-0-260415', 'doubao-seedance-2-0-260128']),
-    'compute/model-specs/volcengine.json': new Set([...shared,
+    'compute/providers/volcengine.json': new Set([...videoSnapshots, 'doubao-seed-evolving', 'doubao-seed-2-2-turbo-261215', 'doubao-seedream-4-0-260415', 'doubao-seedance-2-0-260128']),
+    'compute/model-specs/volcengine.json': new Set([...shared, ...videoSnapshots,
       'doubao-seed-2.1-pro', 'doubao-seed-2.0-mini', 'doubao-seed-2.2-turbo', 'doubao-seed-2.1-turbo',
       'doubao-seedance-2.0', 'doubao-seedance-2.0-fast', 'doubao-seedance-2.0-mini', 'doubao-seed-2.0-lite']),
   }
@@ -87,7 +91,9 @@ test('JavaScript shell pages cannot silently become verified Volcengine paramete
         assert.ok(record.fieldSources.length > 0)
         for (const field of record.fieldSources) {
           assert.ok(fetched.has(field.source), field.source)
-          if (field.source === 'ark-cp-release-v154') {
+          if (videoSnapshots.includes(record.id)) {
+            assert.equal(field.source, 'ark-video-v163')
+          } else if (field.source === 'ark-cp-release-v154') {
             assert.equal(record.id, 'doubao-seed-2.2-turbo')
             assert.equal(field.field, record.config.includes('coding-plans') ? 'capabilities.5' : 'spec.capabilities.5')
           } else if (field.source === 'ark-think-v158') {

@@ -103,6 +103,72 @@
       }
     },
     {
+      "displayName": "MiniMax H3 Highspeed",
+      "family": "MiniMax-H3",
+      "match": {
+        "exact": [
+          "MiniMax-H3-Highspeed"
+        ]
+      },
+      "id": "MiniMax-H3-Highspeed",
+      "spec": {
+        "capabilities": [
+          "video_generation",
+          "text_to_video",
+          "image_to_video",
+          "first_last_frame",
+          "reference_to_video",
+          "multi_image",
+          "reference_video",
+          "reference_audio"
+        ],
+        "serviceType": [
+          "video_gen"
+        ],
+        "description": "视频 V2 模型，支持文本、首尾帧及多模态参考，480P 或 768P，4 至 15 秒。",
+        "extra": {
+          "maxVideoDuration": 15,
+          "supportedResolutions": [
+            "480P",
+            "768P"
+          ]
+        }
+      }
+    },
+    {
+      "displayName": "MiniMax H3 Lite",
+      "family": "MiniMax-H3",
+      "match": {
+        "exact": [
+          "MiniMax-H3-Lite"
+        ]
+      },
+      "id": "MiniMax-H3-Lite",
+      "spec": {
+        "capabilities": [
+          "video_generation",
+          "text_to_video",
+          "image_to_video",
+          "first_last_frame",
+          "reference_to_video",
+          "multi_image",
+          "reference_video",
+          "reference_audio"
+        ],
+        "serviceType": [
+          "video_gen"
+        ],
+        "description": "视频 V2 模型，支持文本、首尾帧及多模态参考，480P 或 768P，4 至 15 秒。",
+        "extra": {
+          "maxVideoDuration": 15,
+          "supportedResolutions": [
+            "480P",
+            "768P"
+          ]
+        }
+      }
+    },
+    {
       "displayName": "MiniMax M3.1 Flash Preview",
       "family": "MiniMax-M3.1-Flash-Preview",
       "match": {

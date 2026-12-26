@@ -411,6 +411,12 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
 
 [官方原文](https://huggingface.co/MiniMaxAI/MiniMax-M2.5/raw/main/README.md) · `fetched`。MiniMax-M2.5 原厂权重说明中的推理、工具调用能力。
 
+## 2026-12-27 视频生成
+
+### mm-video-v163
+
+[官方来源](https://platform.minimax.cn/docs/api-reference/video-generation-v2-create.md) · 2026-12-27 · `fetched`。国内视频 V2 的 H3 Highspeed 和 Lite 支持 480P 或 768P，时长 4 至 15 秒。四款 H3 使用多模态 content 和独立的 V2 请求协议。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1245,6 +1251,15 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
       "scope": "MiniMax-M2.5 原厂权重说明中的推理、工具调用能力。",
       "checkedAt": "2026-12-26",
       "contentSha256": "5beeeeabe5ce0b077b647b2aded823688db437f4c80248a9fa031014d5f31f5c"
+    },
+    {
+      "id": "mm-video-v163",
+      "url": "https://platform.minimax.cn/docs/api-reference/video-generation-v2-create.md",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/video-generation-v2-create.md",
+      "kind": "official-doc",
+      "checkedAt": "2026-12-27",
+      "retrieval": "fetched",
+      "scope": "国内视频 V2 的 H3 Highspeed 和 Lite 支持 480P 或 768P，时长 4 至 15 秒。四款 H3 使用多模态 content 和独立的 V2 请求协议。"
     }
   ]
 }

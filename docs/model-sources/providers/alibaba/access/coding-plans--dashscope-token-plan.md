@@ -26,6 +26,12 @@
 
 更正上轮暂留结论。按北京 Token Plan 的完整支持清单和接口校验要求，移除从 Coding Plan 继承的 `glm-4.7` 预设，按本入口登记 tombstone。保留现有端点和密钥归属，无跨套餐迁移。[ali-plan-validation-v155](../SOURCES.md#ali-plan-validation-v155)、[ali-plan-personal-v155](../SOURCES.md#ali-plan-personal-v155)、[ali-plan-team-v155](../SOURCES.md#ali-plan-team-v155)、[ali-extension-split-v155](../SOURCES.md#ali-extension-split-v155)
 
+## 2026-12-27 视频入口
+
+[套餐专属视频文档](../SOURCES.md#ali-plan-video-v163) 列出 `happywan`、`wan3.0-video`、`happyhorse-1.1-t2v`、`happyhorse-1.1-i2v`、`happyhorse-1.1-r2v`。该清单未列出优速版。视频提交与查询均需使用套餐凭据和 `https://token-plan.cn-beijing.maas.aliyuncs.com/api/v1`，分别访问 `/services/aigc/video-generation/video-synthesis` 和 `/tasks/{task_id}`。
+
+当前套餐预设面向聊天协议。只有实现专属视频请求与查询的客户端才可使用上述型号，旧版预设继续关闭视频服务，避免误发至聊天路径或切换为按量付费。
+
 ## 关联模型
 
 - [`deepseek-v4.1-flash-1214`](../models/deepseek-v4.1-flash-1214.md)

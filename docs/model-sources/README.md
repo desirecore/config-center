@@ -84,11 +84,15 @@ providers/<supplier>/
 
 复核 74 条实际接入和 30 条共享规格，见[逐条结论与剩余字段](../source-rechecks/2026-12-26/v159/README.md)。
 
+## 2026-12-27 批次 163
+
+[方舟](providers/volcengine/access/providers--volcengine.md) 新增 Seedance 2.6、2.5 的标准和 Flash 日期型号。[百炼](providers/alibaba/access/providers--dashscope.md) 补充万相 2.7 文生视频。HappyWan、[Token Plan 视频](providers/alibaba/access/coding-plans--dashscope-token-plan.md) 和 [MiniMax H3](providers/minimax/access/model-specs--minimax.md) 分别记录域名与协议要求。保留现有全局服务映射和价格。
+
 ## 供应商导航
 
 | 供应商 | 模型文件 | 接入面文件 |
 | --- | ---: | ---: |
-| [阿里云百炼 / Qwen / Wan / HappyHorse](providers/alibaba/README.md) | 72 | 6 |
+| [阿里云百炼 / Qwen / Wan / HappyHorse](providers/alibaba/README.md) | 75 | 6 |
 | [Anthropic](providers/anthropic/README.md) | 15 | 3 |
 | [百川](providers/baichuan/README.md) | 4 | 2 |
 | [百度千帆](providers/baidu/README.md) | 17 | 3 |
@@ -101,7 +105,7 @@ providers/<supplier>/
 | [无问芯穹](providers/infini/README.md) | 1 | 1 |
 | [可灵](providers/kling/README.md) | 6 | 2 |
 | [快手 StreamLake Coding](providers/kwai/README.md) | 1 | 1 |
-| [MiniMax](providers/minimax/README.md) | 34 | 3 |
+| [MiniMax](providers/minimax/README.md) | 36 | 3 |
 | [Mistral](providers/mistral/README.md) | 10 | 2 |
 | [月之暗面 Kimi](providers/moonshot/README.md) | 20 | 3 |
 | [摩尔线程](providers/moorethread/README.md) | 2 | 2 |
@@ -113,7 +117,7 @@ providers/<supplier>/
 | [Stability AI](providers/stability/README.md) | 2 | 2 |
 | [匿名模型历史兼容](providers/stealth/README.md) | 1 | 1 |
 | [腾讯混元](providers/tencent/README.md) | 21 | 5 |
-| [火山引擎](providers/volcengine/README.md) | 50 | 3 |
+| [火山引擎](providers/volcengine/README.md) | 54 | 3 |
 | [xAI](providers/xai/README.md) | 7 | 2 |
 | [小米 MiMo](providers/xiaomi/README.md) | 15 | 2 |
 | [讯飞星火](providers/xunfei/README.md) | 2 | 3 |

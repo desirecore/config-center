@@ -636,6 +636,20 @@ Qwen Code 官方扩展固定提交的页面在 `github.com` 返回 HTTP 200，�
 
 [官方原文](https://help.aliyun.com/zh/model-studio/model-depreciation) · `fetched`。北京公共池后续公告明确列出 2027-03-01 停服的指定模型。地域限制、停止新购和正式停服各按原文。
 
+## 2026-12-27 视频生成
+
+### ali-happywan-v163
+
+[官方来源](https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference) · 2026-12-27 · `fetched`。百炼北京空间域名提供 HappyWan 标准版和优速版，旧公共域名不能调用。两款均支持 2 至 45 秒或自动时长，只有优速版可选 4K 和 HDR。
+
+### ali-wan27-t2v-v163
+
+[官方来源](https://help.aliyun.com/zh/model-studio/text-to-video-api-reference) · 2026-12-27 · `fetched`。北京按量接口的万相 2.7 文生视频支持 720P 和 1080P，时长 2 至 15 秒。异步提交和任务查询可继续使用旧域名。
+
+### ali-plan-video-v163
+
+[官方来源](https://help.aliyun.com/zh/model-studio/token-plan-video-generation) · 2026-12-27 · `fetched`。中国内地 Token Plan 需使用套餐专属视频端点和套餐凭据。复核范围限当前视频清单、提交与查询路径，不推断账号权限。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -2022,6 +2036,33 @@ Qwen Code 官方扩展固定提交的页面在 `github.com` 返回 HTTP 200，�
       "scope": "北京公共池后续公告明确列出 2027-03-01 停服的指定模型。地域限制、停止新购和正式停服各按原文。",
       "checkedAt": "2026-12-26",
       "contentSha256": "8f0bc6425eefd2cdf73d5adae50a030278ede85a39ce382c31dca063da686911"
+    },
+    {
+      "id": "ali-happywan-v163",
+      "url": "https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/happywan-video-generation-api-reference",
+      "kind": "official-doc",
+      "checkedAt": "2026-12-27",
+      "retrieval": "fetched",
+      "scope": "百炼北京空间域名提供 HappyWan 标准版和优速版，旧公共域名不能调用。两款均支持 2 至 45 秒或自动时长，只有优速版可选 4K 和 HDR。"
+    },
+    {
+      "id": "ali-wan27-t2v-v163",
+      "url": "https://help.aliyun.com/zh/model-studio/text-to-video-api-reference",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/text-to-video-api-reference",
+      "kind": "official-doc",
+      "checkedAt": "2026-12-27",
+      "retrieval": "fetched",
+      "scope": "北京按量接口的万相 2.7 文生视频支持 720P 和 1080P，时长 2 至 15 秒。异步提交和任务查询可继续使用旧域名。"
+    },
+    {
+      "id": "ali-plan-video-v163",
+      "url": "https://help.aliyun.com/zh/model-studio/token-plan-video-generation",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/token-plan-video-generation",
+      "kind": "official-doc",
+      "checkedAt": "2026-12-27",
+      "retrieval": "fetched",
+      "scope": "中国内地 Token Plan 需使用套餐专属视频端点和套餐凭据。复核范围限当前视频清单、提交与查询路径，不推断账号权限。"
     }
   ]
 }

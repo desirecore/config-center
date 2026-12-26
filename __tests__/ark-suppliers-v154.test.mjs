@@ -25,9 +25,12 @@ const removedPlan = [
   'doubao-seed-2.1-pro', 'doubao-seed-evolving', 'kimi-k3.1-pro', 'kimi-k3.2-flash',
 ]
 
-test('方舟两个入口分别只保留四条预设，服务声明和实际请求均不指向下架项', () => {
+test('方舟直连和编程套餐分别只保留已核验的预设，服务声明和实际请求均不指向下架项', () => {
   for (const [file, provider, retained] of [
-    ['providers/volcengine', direct, ['doubao-seed-evolving', 'doubao-seed-2-2-turbo-261215', 'doubao-seedream-4-0-260415', 'doubao-seedance-2-0-260128']],
+    ['providers/volcengine', direct, ['doubao-seed-evolving', 'doubao-seed-2-2-turbo-261215', 'doubao-seedream-4-0-260415', 'doubao-seedance-2-0-260128',
+      'doubao-seedance-2-6-261215', 'doubao-seedance-2-6-flash-261215',
+      'doubao-seedance-2-5-260628', 'doubao-seedance-2-5-flash-261115',
+    ]],
     ['coding-plans/volcengine-coding', plan, ['ark-code-latest', 'doubao-seed-2.2-turbo', 'glm-5.4', 'deepseek-v4.1-flash-1214']],
   ]) {
     const access = catalog.accesses.find(a => a.id === provider.id)

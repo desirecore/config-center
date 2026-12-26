@@ -1,5 +1,5 @@
 import { readFileSync, readdirSync } from 'node:fs'
-import { resolve, relative, join } from 'node:path'
+import { resolve, relative, join, posix } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { isDeepStrictEqual } from 'node:util'
 
@@ -13,7 +13,8 @@ const OFFICIAL_HOSTS = {
 function files(root, directory, extension) {
   const dir = join(root, directory)
   return readdirSync(dir, { withFileTypes: true }).flatMap(entry => {
-    const path = join(directory, entry.name)
+    // Source records use repository-relative paths with forward slashes on every platform.
+    const path = posix.join(directory, entry.name)
     return entry.isDirectory() ? files(root, path, extension) : entry.name.endsWith(extension) ? [path] : []
   })
 }

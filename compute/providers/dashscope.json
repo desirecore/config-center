@@ -676,6 +676,31 @@
       }
     },
     {
+      "modelName": "wan2.7-t2v",
+      "displayName": "通义万相 2.7 文生视频",
+      "serviceType": [
+        "video_gen"
+      ],
+      "description": "万相 2.7 文生视频支持 720P 和 1080P，时长 2 至 15 秒。可选音频输入，不接受图片作为首帧。",
+      "capabilities": [
+        "video_generation",
+        "text_to_video"
+      ],
+      "extra": {
+        "endpoint": "/services/aigc/video-generation/video-synthesis",
+        "asyncHeader": "X-DashScope-Async",
+        "taskQueryEndpoint": "/tasks",
+        "maxVideoDuration": 15,
+        "supportedResolutions": [
+          "720P",
+          "1080P"
+        ],
+        "supportsSeed": true,
+        "supportsPromptExtend": true,
+        "supportsWatermark": true
+      }
+    },
+    {
       "modelName": "cosyvoice-clone",
       "displayName": "CosyVoice 声音复刻",
       "serviceType": [
