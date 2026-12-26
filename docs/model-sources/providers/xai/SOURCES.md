@@ -80,6 +80,24 @@
 
 Grok 4.3 型号页的 five reasoning efforts（含 xhigh）、默认 low 和 200K 阶梯价格。 [官方资料](https://docs.grok.com/developers/models/grok-4.3.md)
 
+## 2026-12-26 批次 158 复核
+
+### xai-x-reason-v158
+
+Grok API 推理机制及档位处理。 [官方资料](https://docs.x.ai/developers/model-capabilities/text/reasoning)
+
+### xai-x-grok420-v158
+
+Grok 4.20 0309 Reasoning 精确 ID、窗口与阶梯价。 [官方资料](https://docs.x.ai/developers/models/grok-4.20-0309-reasoning)
+
+### xai-x-grok43-v158
+
+Grok 4.3 原厂详情档位与标准和阶梯价。 [官方资料](https://docs.x.ai/developers/models/grok-4.3)
+
+### xai-x45-md-v158
+
+Grok 4.5 型号卡列出四档，无关闭档。 [官方资料](https://docs.grok.com/developers/models/grok-4.5.md)
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -225,6 +243,46 @@ Grok 4.3 型号页的 five reasoning efforts（含 xhigh）、默认 low 和 200
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "9bcd456b37a6fa5bb1b1fed6acd53a2d8128e8f1b60d3eea76f44e3badc4ebc2"
+    },
+    {
+      "id": "xai-x-reason-v158",
+      "url": "https://docs.x.ai/developers/model-capabilities/text/reasoning",
+      "resolvedUrl": "https://docs.grok.com/developers/model-capabilities/text/reasoning",
+      "kind": "official-doc",
+      "scope": "Grok API 推理机制及档位处理。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "2a0b8fe8b2a79b150c5c2b2033622aef1847813b06590fbce9838857d5bf7077"
+    },
+    {
+      "id": "xai-x-grok420-v158",
+      "url": "https://docs.x.ai/developers/models/grok-4.20-0309-reasoning",
+      "resolvedUrl": "https://docs.grok.com/developers/models/grok-4.20-0309-reasoning",
+      "kind": "official-doc",
+      "scope": "Grok 4.20 0309 Reasoning 精确 ID、窗口与阶梯价。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "faec593952d3246a25b8b5218caff8fc244d861dfb6161f14180735efe1aebf0"
+    },
+    {
+      "id": "xai-x-grok43-v158",
+      "url": "https://docs.x.ai/developers/models/grok-4.3",
+      "resolvedUrl": "https://docs.grok.com/developers/models/grok-4.3",
+      "kind": "official-doc",
+      "scope": "Grok 4.3 原厂详情档位与标准和阶梯价。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "45409552628a07f5b8d57d5af3cf80ec322cc3d1554f6a88fd4ea6920ab55499"
+    },
+    {
+      "id": "xai-x45-md-v158",
+      "url": "https://docs.grok.com/developers/models/grok-4.5.md",
+      "resolvedUrl": "https://docs.grok.com/developers/models/grok-4.5.md",
+      "kind": "official-doc",
+      "scope": "Grok 4.5 型号卡列出四档，无关闭档。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "e42169ea8e7393e69666b59a2a3f7fd7b83d218362f72bbe161f26b4c5362a1d"
     }
   ]
 }

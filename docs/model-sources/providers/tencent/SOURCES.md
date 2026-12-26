@@ -243,6 +243,12 @@ Hy4 与 Hy4.1 Flash 的默认思考和推理档位，以及工具调用轮回填
 
 [官方套餐公告](https://cloud.tencent.com/document/product/1823/140042) · 2026-12-26 经网页检索读取官方正文。个人 Token Plan 优惠表列 Hy4 preview 于 2026-12-07 下线，也分别列 Hy4 与 Hy4.1 Flash 的套餐抵扣方式。
 
+## 2026-12-26 批次 158 来源补录
+
+### tx-thinking-v158
+
+[官方正文](https://cloud.tencent.com/document/product/1823/131208) · 2026-12-26 · `fetched`。原厂网页正文列按量 hy4 与 hy4-flash 默认 high，可传 high 或 no_think。本仓仅映射已支持的 high，未把 no_think 当作 none。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -676,6 +682,15 @@ Hy4 与 Hy4.1 Flash 的默认思考和推理档位，以及工具调用轮回填
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "scope": "个人 Token Plan 优惠表列 Hy4 preview 于 2026-12-07 下线，也分别列 Hy4 与 Hy4.1 Flash 的套餐抵扣方式。 HTTP 直连返回网关占位，经网页检索读取同一官方公告正文。"
+    },
+    {
+      "id": "tx-thinking-v158",
+      "url": "https://cloud.tencent.com/document/product/1823/131208",
+      "resolvedUrl": "https://cloud.tencent.com/document/product/1823/131208",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "原厂网页正文列按量 hy4 与 hy4-flash 默认 high，可传 high 或 no_think。本仓仅映射已支持的 high，未把 no_think 当作 none。"
     }
   ]
 }

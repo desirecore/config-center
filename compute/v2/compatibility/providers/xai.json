@@ -85,8 +85,6 @@
       ],
       "inputPrice": 1.25,
       "outputPrice": 2.5,
-      "defaultTemperature": 1,
-      "defaultTopP": 1,
       "extra": {
         "cachedInputPrice": 0.2,
         "aliases": [
@@ -140,8 +138,6 @@
       ],
       "inputPrice": 1.25,
       "outputPrice": 2.5,
-      "defaultTemperature": 1,
-      "defaultTopP": 1,
       "extra": {
         "cachedInputPrice": 0.2,
         "legacy": true,

@@ -9,6 +9,10 @@
 
 - [compute/model-specs/tencent.json](../access/model-specs--tencent.md)
 
+## 2026-12-26 批次 158 复核
+
+**compute/model-specs/tencent.json** 个人 Token Plan 公告确认该旧名于 2026-12-07 下线，已无现行直接绑定。共享规格标为历史识别，移除不宜用于当前请求的窗口，保留精确历史别名。 [tx-preview-plan-sunset-v157](../SOURCES.md#tx-preview-plan-sunset-v157)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -22,7 +26,6 @@
 <!-- source-details: {"config":"compute/model-specs/tencent.json","id":"hy4-preview"} -->
 ```json
 {
-  "spec.contextWindow": 1048576,
   "spec.serviceType": [
     "chat"
   ],
@@ -43,7 +46,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `hy4-preview` | 1048576 / 未声明 | 非计价主数据 | `spec.releasedAt`→[tencent](../SOURCES.md#tencent) | [tencent](../SOURCES.md#tencent) | partial | `7c6a182d9b613f6a53db2c3c5a3832f9da4506e933e67f92dcbf5a2c813a2d5d` |
+| `hy4-preview` | 未声明 / 未声明 | 非计价主数据 | `spec.releasedAt`→[tencent](../SOURCES.md#tencent) | [tencent](../SOURCES.md#tencent)、[tx-preview-plan-sunset-v157](../SOURCES.md#tx-preview-plan-sunset-v157) | historical | `c618c1b60992910e1c010822bc4b46cec0705cfca41751b610c412b50fa8bb9a` |
 
 ## 下次更新核查
 

@@ -18,6 +18,10 @@
 
 华北 2（北京）模型页给出 131072 的总窗口和最大输入。普通请求每百万输入 tokens 0.5 元，Batch 价格独立。 [官方文档](../SOURCES.md#ali-qwen3-7-text-embedding-20261226)
 
+## 2026-12-26 批次 158 复核
+
+**compute/providers/dashscope.json** 北京同步向量接口单条文本限 128000、每批 20 条，保留型号页原生窗口。输入每百万 0.5 元，去掉未单列的输出零价。 [ali-embedding-api-v158](../SOURCES.md#ali-embedding-api-v158)、[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -39,8 +43,7 @@
     "multilingual"
   ],
   "inputPrice": 0.5,
-  "outputPrice": 0,
-  "contextWindow": 131072
+  "contextWindow": 128000
 }
 ```
 <!-- source-details:end -->
@@ -49,7 +52,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.7-text-embedding` | 131072 / 未声明 | CNY：0.5 / 0 | `inputPrice`→[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226)、`modelName`→[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226)、`serviceType`→[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226)、`contextWindow`→[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226) | [qwen-models](../SOURCES.md#qwen-models), [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226) | partial | `6615f779bcb2279af930b667069b6e693b2f6369bf101f67f8d09ecad0e11dce` |
+| `qwen3.7-text-embedding` | 128000 / 未声明 | CNY：0.5 / 未声明 | `inputPrice`→[ali-embedding-api-v158](../SOURCES.md#ali-embedding-api-v158)、`modelName`→[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226)、`serviceType`→[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226)、`contextWindow`→[ali-embedding-api-v158](../SOURCES.md#ali-embedding-api-v158) | [qwen-models](../SOURCES.md#qwen-models)、[qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen3-7-text-embedding-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-20261226)、[ali-embedding-api-v158](../SOURCES.md#ali-embedding-api-v158) | partial | `e5ddff6aa5343a0e1e52e92d77351094b0b90aa48b82568c24672e1c5223c9ba` |
 
 ### compute/model-specs/qwen.json
 

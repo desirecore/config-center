@@ -13,6 +13,10 @@
 
 - [compute/model-specs/qwen.json](../access/model-specs--qwen.md)
 
+## 2026-12-26 批次 158 复核
+
+**compute/model-specs/qwen.json** 原厂模型卡提供 262144 原生总窗口，生成长度 65536 仅作本地部署建议。撤下把总窗口当输出上限的 262144，保留同卡片的本地采样建议 0.7。 [ali-model-480-review-20261226](../SOURCES.md#ali-model-480-review-20261226)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -27,7 +31,6 @@
 ```json
 {
   "spec.contextWindow": 262144,
-  "spec.maxOutputTokens": 262144,
   "spec.serviceType": [
     "chat"
   ],
@@ -47,7 +50,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3-coder-480b` | 262144 / 262144 | 非计价主数据 | `spec.contextWindow`→[ali-model-480-review-20261226](../SOURCES.md#ali-model-480-review-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-model-480-review-20261226](../SOURCES.md#ali-model-480-review-20261226) | partial | `95a6f8061b8af088ee0ab049de5bdef1761c7fb2e2e45172597a22175d27438b` |
+| `qwen3-coder-480b` | 262144 / 未声明 | 非计价主数据 | `spec.contextWindow`→[ali-model-480-review-20261226](../SOURCES.md#ali-model-480-review-20261226)、`spec.defaultTemperature`→[ali-model-480-review-20261226](../SOURCES.md#ali-model-480-review-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-model-480-review-20261226](../SOURCES.md#ali-model-480-review-20261226) | partial | `1e041a3450b31210f42b6f7c1a5c5388d474e81967e92a12d1c65b3d35805311` |
 
 ## 下次更新核查
 

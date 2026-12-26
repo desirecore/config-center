@@ -251,6 +251,20 @@ ZCode 的普通 API、国际套餐和 Start Plan 模板分别核查。内置选�
 
 [官方来源](https://docs.z.ai/devpack/notice/api-key-management.md)（`fetched`）。国际站从 2026-10-16 起按密钥类型核算额度，同一个兼容地址本身不能证明套餐权益。
 
+## 2026-12-26 批次 158 来源补录
+
+### glm-cn-price-v158
+
+[官方正文](https://docs.bigmodel.cn/cn/guide/start/pricing.md) · 2026-12-26 · `fetched`。中国按量现行总价表。GLM-5.2 入、出、缓存读分别为 8、28、2 元/百万 token，存储限期免费，GLM-4.6 无精确价格条目。
+
+### glm54-coding-model-switch-v158
+
+[官方正文](https://docs.z.ai/devpack/latest-model.md) · 2026-12-26 · `fetched`。国际套餐 Claude Code 切换指南。示例为可选的 glm-5.4[1m]，1000000 是客户端压缩配置，不推出普通短名或其他模型的套餐硬限。
+
+### glm54-card-v158
+
+[官方正文](https://docs.bigmodel.cn/cn/guide/models/glm-5.4.md) · 2026-12-26 · `fetched`。GLM-5.4 型号明示 1M/128K 和推荐采样、强制思考。推荐参数和兼容接口默认值分开。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -737,6 +751,36 @@ ZCode 的普通 API、国际套餐和 Start Plan 模板分别核查。内置选�
       "checkedAt": "2026-12-26",
       "retrieval": "fetched",
       "contentSha256": "5ef47237932a8fbd74fb70104070ee741749d68686ae683798f51ee45003a1a1"
+    },
+    {
+      "id": "glm-cn-price-v158",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "中国按量现行总价表。GLM-5.2 入、出、缓存读分别为 8、28、2 元/百万 token，存储限期免费，GLM-4.6 无精确价格条目。",
+      "contentSha256": "8eec145238af85adadb9c8e6ce9c86dde89c5f069e16015818c3cfb51c2477f0"
+    },
+    {
+      "id": "glm54-coding-model-switch-v158",
+      "url": "https://docs.z.ai/devpack/latest-model.md",
+      "resolvedUrl": "https://docs.z.ai/devpack/latest-model.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "国际套餐 Claude Code 切换指南。示例为可选的 glm-5.4[1m]，1000000 是客户端压缩配置，不推出普通短名或其他模型的套餐硬限。",
+      "contentSha256": "381b55ebb90be3d125d292874b22ef63d4ab35124e81382b68579fb577d47c94"
+    },
+    {
+      "id": "glm54-card-v158",
+      "url": "https://docs.bigmodel.cn/cn/guide/models/glm-5.4.md",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/models/glm-5.4.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "GLM-5.4 型号明示 1M/128K 和推荐采样、强制思考。推荐参数和兼容接口默认值分开。",
+      "contentSha256": "2416a7d7af60b9e257ba80fe973ee116418c4278b11726f82901ed8bb5b5588b"
     }
   ]
 }

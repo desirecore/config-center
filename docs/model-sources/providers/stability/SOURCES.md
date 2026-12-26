@@ -52,6 +52,16 @@
 
 [官方来源](https://stability.ai/news-updates/introducing-stable-diffusion-3-5)。Stable Diffusion 3.5 Large 的公开权重身份与历史模型能力。
 
+## 2026-12-26 批次 158
+
+### s-sd35-card-v158
+
+[官方原文](https://huggingface.co/stabilityai/stable-diffusion-3.5-large) · `fetched`。Stability AI 发布的精确 SD 3.5 Large 权重仓库。
+
+### s-image-end-v158
+
+[官方原文](https://docs.stability.ai/release-notes.md) · `fetched`。原厂 API 历史请求名 sd3.5-large，图像接口已终止。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -138,6 +148,26 @@
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://stability.ai/news-updates/introducing-stable-diffusion-3-5",
       "contentSha256": "0b659763a23fb52d8ff5dc7024a8c4ef34d6643d649d8f89130bb4257b000f09"
+    },
+    {
+      "id": "s-sd35-card-v158",
+      "url": "https://huggingface.co/stabilityai/stable-diffusion-3.5-large",
+      "resolvedUrl": "https://huggingface.co/stabilityai/stable-diffusion-3.5-large",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "Stability AI 发布的精确 SD 3.5 Large 权重仓库。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "909f5494b3cdfffd30e9aadeb3e327f2a0d39e42d19f700cab47acd0688381c0"
+    },
+    {
+      "id": "s-image-end-v158",
+      "url": "https://docs.stability.ai/release-notes.md",
+      "resolvedUrl": "https://docs.stability.ai/release-notes.md",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "scope": "原厂 API 历史请求名 sd3.5-large，图像接口已终止。",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "6b7e7675e3d5c861cd0da947a2f4a783590529618022d1de2345dd69ef55777d"
     }
   ]
 }

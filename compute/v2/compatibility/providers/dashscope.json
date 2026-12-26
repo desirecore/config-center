@@ -99,8 +99,7 @@
       ],
       "description": "qwen3.7-text-embedding-flash",
       "inputPrice": 0.125,
-      "outputPrice": 0,
-      "contextWindow": 131072
+      "contextWindow": 128000
     },
     {
       "modelName": "qwen3.7-text-embedding",
@@ -114,8 +113,7 @@
       ],
       "description": "qwen3.7-text-embedding",
       "inputPrice": 0.5,
-      "outputPrice": 0,
-      "contextWindow": 131072
+      "contextWindow": 128000
     },
     {
       "modelName": "qwen3.8-omni-flash",
@@ -165,13 +163,12 @@
       ],
       "inputPrice": 12,
       "outputPrice": 36,
-      "defaultTemperature": 0.6,
-      "defaultTopP": 0.95,
       "extra": {
         "cachedInputPrice": 1.5,
         "pricingNotes": "CNY per 1M tokens, Beijing region standard price.",
         "reasoning": {
           "supportedEfforts": [
+            "none",
             "low",
             "medium",
             "xhigh"
@@ -205,13 +202,12 @@
       ],
       "inputPrice": 0.8,
       "outputPrice": 2.7,
-      "defaultTemperature": 0.6,
-      "defaultTopP": 0.95,
       "extra": {
         "cachedInputPrice": 0.1,
         "pricingNotes": "CNY per 1M tokens, Beijing region standard price.",
         "reasoning": {
           "supportedEfforts": [
+            "none",
             "low",
             "medium",
             "xhigh"
@@ -242,8 +238,6 @@
       ],
       "inputPrice": 12,
       "outputPrice": 36,
-      "defaultTemperature": 0.6,
-      "defaultTopP": 0.95,
       "extra": {
         "cacheHitPrice": 2.4
       }
@@ -270,8 +264,6 @@
       ],
       "inputPrice": 2,
       "outputPrice": 8,
-      "defaultTemperature": 0.6,
-      "defaultTopP": 0.95,
       "extra": {
         "pricingTiers": [
           {
@@ -314,8 +306,6 @@
       ],
       "inputPrice": 1.2,
       "outputPrice": 7.2,
-      "defaultTemperature": 0.6,
-      "defaultTopP": 0.95,
       "extra": {
         "pricingTiers": [
           {
@@ -371,8 +361,6 @@
       ],
       "inputPrice": 1,
       "outputPrice": 10,
-      "defaultTemperature": 0.7,
-      "defaultTopP": 0.8,
       "extra": {
         "pricingTiers": [
           {
@@ -990,7 +978,9 @@
         "reasoning": {
           "supportedEfforts": [
             "none",
-            "high"
+            "low",
+            "high",
+            "xhigh"
           ],
           "defaultEffort": "high"
         },

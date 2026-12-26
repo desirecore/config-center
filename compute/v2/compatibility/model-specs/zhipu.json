@@ -64,8 +64,8 @@
       },
       "id": "glm-5.3",
       "spec": {
-        "contextWindow": 1048576,
-        "maxOutputTokens": 131072,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
         "capabilities": [
           "chat",
           "reasoning",
@@ -80,8 +80,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
-        "defaultTopP": 0.95,
         "supportsReasoning": true,
         "description": "智谱 GLM-5.3 大推理模型，面向复杂软件工程与长程 Agent 任务，100 万上下文；强制思考，无法关闭",
         "extra": {
@@ -118,8 +116,8 @@
       },
       "id": "glm-5.3-flash",
       "spec": {
-        "contextWindow": 1048576,
-        "maxOutputTokens": 131072,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
         "capabilities": [
           "chat",
           "reasoning",
@@ -137,8 +135,6 @@
           "reasoning",
           "vision"
         ],
-        "defaultTemperature": 1,
-        "defaultTopP": 0.95,
         "supportsReasoning": true,
         "description": "智谱 GLM-5.3-Flash 原生多模态模型，混合稀疏与线性注意力，面向高效编码与长程 Agent 任务，100 万上下文；强制思考，无法关闭",
         "extra": {
@@ -177,7 +173,7 @@
       },
       "id": "glm-5.2",
       "spec": {
-        "contextWindow": 1048576,
+        "contextWindow": 1000000,
         "maxOutputTokens": 128000,
         "capabilities": [
           "reasoning",
@@ -233,7 +229,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       },
       "routing": {
@@ -276,7 +271,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       }
     },
@@ -299,7 +293,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       }
     },
@@ -322,7 +315,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       }
     },
@@ -344,7 +336,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       }
     },
@@ -388,7 +379,6 @@
         "serviceType": [
           "vision"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
         "description": "智谱首个多模态 Coding 基座模型，支持视频、图像、文本和文件输入"
       }
@@ -416,7 +406,6 @@
         "serviceType": [
           "vision"
         ],
-        "defaultTemperature": 1,
         "description": "智谱GLM-4.6V多模态版，106B/12B MoE，支持图像视频理解"
       }
     },

@@ -95,6 +95,12 @@
 
 [官方来源](https://docs.perplexity.ai/docs/getting-started/integrations/anythingllm.md)。兼容集成仍列出 Sonar Chat Completions 的精确同步请求 ID。
 
+## 批次 158 证据缺口复核
+
+### p-compat-route-v158
+
+[官方来源](https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar/overview.md)。旧 Sonar 同步与流式 Chat 请求继续转写至 Agent API，官方迁移表并非兼容 ID 的稳定窗口、输出或价格合同。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -270,6 +276,16 @@
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://docs.perplexity.ai/docs/getting-started/integrations/anythingllm.md",
       "contentSha256": "0bd2443584b53cca3127f04b18652cf6bde0916680ca07a8987bc12ab71b9e9f"
+    },
+    {
+      "id": "p-compat-route-v158",
+      "url": "https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar/overview.md",
+      "resolvedUrl": "https://docs.perplexity.ai/docs/agent-api/migrate-from-sonar/overview.md",
+      "kind": "official-doc",
+      "scope": "旧 Sonar 同步与流式 Chat 请求继续转写至 Agent API，官方迁移表并非兼容 ID 的稳定窗口、输出或价格合同。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "0d69d139473c27a675e7eaab62a2efc02b9ff1c02a84d16eb22010f125b92395"
     }
   ]
 }

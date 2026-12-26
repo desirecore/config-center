@@ -199,3 +199,11 @@ test('无问芯穹个人套餐公告仅允许已核对的官方静态文件', ()
     assert.ok(sourceUrlError('infini', bad), bad)
   }
 })
+
+test('Stability 开放权重来源只允许原厂的精确模型卡', () => {
+  const original = 'https://huggingface.co/stabilityai/stable-diffusion-3.5-large'
+  assert.equal(sourceUrlError('stability', original), null)
+  assert.ok(sourceUrlError('stability', original.replace('stabilityai/', 'fork/')))
+  assert.ok(sourceUrlError('stability', original + '/discussions/1'))
+  assert.ok(sourceUrlError('openai', original))
+})

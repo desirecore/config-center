@@ -187,7 +187,11 @@
     },
     {
       "displayName": "MiniMax M2.7",
-      "family": "minimax-m2.7",
+      "match": {
+        "exact": [
+          "MiniMax-M2.7"
+        ]
+      },
       "id": "MiniMax-M2.7",
       "spec": {
         "contextWindow": 204800,
@@ -224,13 +228,16 @@
           "chat",
           "reasoning"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       }
     },
     {
       "displayName": "MiniMax M2",
-      "family": "minimax-m2",
+      "match": {
+        "exact": [
+          "MiniMax-M2"
+        ]
+      },
       "id": "MiniMax-M2",
       "spec": {
         "contextWindow": 204800,
@@ -248,7 +255,6 @@
     },
     {
       "displayName": "MiniMax M2.7 高速版",
-      "family": "minimax-m2.7",
       "match": {
         "exact": [
           "MiniMax-M2.7-highspeed"
@@ -274,7 +280,6 @@
     },
     {
       "displayName": "MiniMax M2.5 高速版",
-      "family": "minimax-m2.5",
       "match": {
         "exact": [
           "MiniMax-M2.5-highspeed"
@@ -300,7 +305,6 @@
     },
     {
       "displayName": "MiniMax M2.1",
-      "family": "minimax-m2.1",
       "match": {
         "exact": [
           "MiniMax-M2.1"
@@ -325,7 +329,6 @@
     },
     {
       "displayName": "MiniMax M2.1 高速版",
-      "family": "minimax-m2.1",
       "match": {
         "exact": [
           "MiniMax-M2.1-highspeed"
@@ -380,8 +383,6 @@
       },
       "id": "MiniMax-Text-01",
       "spec": {
-        "contextWindow": 1000000,
-        "maxOutputTokens": 131072,
         "capabilities": [
           "chat",
           "reasoning",
@@ -391,8 +392,7 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 0.1,
-        "description": "MiniMax-Text-01，训练上下文 100 万 token，公开权重支持最长 400 万 token 推理。历史预设采用保守预算。"
+        "description": "MiniMax-Text-01 公开权重的训练上下文为 100 万 token，权重推理可扩展至 400 万。旧托管 API 的窗口、输出限额及采样值未获确认。"
       }
     },
     {

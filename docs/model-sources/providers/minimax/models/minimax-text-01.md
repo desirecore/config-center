@@ -17,6 +17,10 @@
 
 **`compute/model-specs/minimax.json`** 模型卡确认训练上下文为 1M，公开权重推理最高 4M。历史预算、托管合同与离线权重各自独立，当前目录未列不足以证明停服日期。 [mm-text01-weights-v157](../SOURCES.md#mm-text01-weights-v157)
 
+## 批次 158 复核
+
+**`compute/model-specs/minimax.json`** 原厂权重卡明确展示文本对话生成，并区分 100 万训练窗口与 400 万权重推理扩展。旧 ChatCompletion v2 文档当前跳转，未取得现行托管合同或精确停服公告。移除缺少依据的在线窗口、输出上限和默认温度。 [mm-text01-chat-v158](../SOURCES.md#mm-text01-chat-v158)、[mm-text01-weights-v157](../SOURCES.md#mm-text01-weights-v157)、[mm-text01-v151](../SOURCES.md#mm-text01-v151)、[mm-model-lifecycle-v158](../SOURCES.md#mm-model-lifecycle-v158)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -31,8 +35,6 @@
 ```json
 {
   "spec": {
-    "contextWindow": 1000000,
-    "maxOutputTokens": 131072,
     "capabilities": [
       "chat",
       "reasoning",
@@ -42,8 +44,7 @@
     "serviceType": [
       "chat"
     ],
-    "defaultTemperature": 0.1,
-    "description": "MiniMax-Text-01，训练上下文 100 万 token，公开权重支持最长 400 万 token 推理。历史预设采用保守预算。"
+    "description": "MiniMax-Text-01 公开权重的训练上下文为 100 万 token，权重推理可扩展至 400 万。旧托管 API 的窗口、输出限额及采样值未获确认。"
   }
 }
 ```
@@ -53,7 +54,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-Text-01` | 1000000 / 131072 | 非计价主数据 | `spec.description`→[mm-text01-v151](../SOURCES.md#mm-text01-v151) | [minimax-models](../SOURCES.md#minimax-models)、[mm-text01-v151](../SOURCES.md#mm-text01-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151)、[mm-text01-weights-v157](../SOURCES.md#mm-text01-weights-v157) | partial | `6bfd0c7fb0861cdc3435cf065e28934d1c1bb26f063ecc4bd5d50972f680a4b5` |
+| `MiniMax-Text-01` | 未声明 / 未声明 | 非计价主数据 | `id`→[mm-text01-chat-v158](../SOURCES.md#mm-text01-chat-v158)、`spec.capabilities.0`→[mm-text01-chat-v158](../SOURCES.md#mm-text01-chat-v158)、`spec.description`→[mm-text01-chat-v158](../SOURCES.md#mm-text01-chat-v158) | [minimax-models](../SOURCES.md#minimax-models)、[mm-text01-v151](../SOURCES.md#mm-text01-v151)、[mm-list-v151](../SOURCES.md#mm-list-v151)、[mm-text01-weights-v157](../SOURCES.md#mm-text01-weights-v157)、[mm-text01-chat-v158](../SOURCES.md#mm-text01-chat-v158)、[mm-model-lifecycle-v158](../SOURCES.md#mm-model-lifecycle-v158) | partial | `0a0150f604bfcb0a959482fc5aac59439af6129f0eae724622e0975fb451e8c8` |
 
 ## 下次更新核查
 

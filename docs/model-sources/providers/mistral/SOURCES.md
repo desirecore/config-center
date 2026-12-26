@@ -194,6 +194,16 @@ Chat Completions 的 temperature 缺省取决于具体型号，接口建议区�
 
 Small 4 v26.03 原厂卡，含精确别名、GA、256K 规格简写及标准美元计价。 [官方资料](https://docs.mistral.ai/models/mistral-small-4-0-26-03.md)
 
+## 2026-12-26 批次 158 复核
+
+### mistral-m-medium-v158
+
+Medium 3.5 原厂 ID、latest 别名、256K 窗口及 2027-04-30 退役。 [官方资料](https://docs.mistral.ai/models/mistral-medium-3-5-26-04.md)
+
+### mistral-m-small-card-v158
+
+Small 4 原厂别名和 256K 上下文。 [官方资料](https://docs.mistral.ai/models/mistral-small-4-0-26-03.md)
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -546,6 +556,26 @@ Small 4 v26.03 原厂卡，含精确别名、GA、256K 规格简写及标准美�
       "resolvedUrl": "https://docs.mistral.ai/models/mistral-small-4-0-26-03.md",
       "kind": "official-doc",
       "scope": "Small 4 v26.03 原厂卡，含精确别名、GA、256K 规格简写及标准美元计价。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "495a49da8d29e78671a95085e32a9677611a88738ab4ee21144c18d770874dd0"
+    },
+    {
+      "id": "mistral-m-medium-v158",
+      "url": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04.md",
+      "resolvedUrl": "https://docs.mistral.ai/models/mistral-medium-3-5-26-04.md",
+      "kind": "official-doc",
+      "scope": "Medium 3.5 原厂 ID、latest 别名、256K 窗口及 2027-04-30 退役。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "f37c4563e8972ad7612a54ee0c021a29a1fc9c607a9beea7df1d3892a08ff8d3"
+    },
+    {
+      "id": "mistral-m-small-card-v158",
+      "url": "https://docs.mistral.ai/models/mistral-small-4-0-26-03.md",
+      "resolvedUrl": "https://docs.mistral.ai/models/mistral-small-4-0-26-03.md",
+      "kind": "official-doc",
+      "scope": "Small 4 原厂别名和 256K 上下文。",
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "495a49da8d29e78671a95085e32a9677611a88738ab4ee21144c18d770874dd0"

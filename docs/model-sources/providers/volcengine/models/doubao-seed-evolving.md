@@ -33,6 +33,10 @@
 
 北京按量仍保留同名模型。
 
+## 2026-12-26 批次 158 复核
+
+**compute/providers/volcengine.json** 按量深度思考表确认默认 high 与已登记的档位。minimal 对应关闭，medium 映射 high，xhigh 映射 max。兼容键按客户端能力保留。 [ark-think-v158](../SOURCES.md#ark-think-v158)、[ark-registry-v152](../SOURCES.md#ark-registry-v152)、[ark-fees-v152](../SOURCES.md#ark-fees-v152)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -91,7 +95,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seed-evolving` | 1048576 / 262144 | CNY：3 / 15 | `modelName`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、`contextWindow`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、`maxOutputTokens`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、`capabilities`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、`extra.reasoning.defaultEffort`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、`inputPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`outputPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.cacheHitPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.audioInputPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.audioCachedInputPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.cacheStoragePricePerMillionTokenHour`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226) | [volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226) | partial | `a3e1da18fd2965207323b1c5f566131c5d0d25a2527d3b6bdd6beed264b99c7c` |
+| `doubao-seed-evolving` | 1048576 / 262144 | CNY：3 / 15 | `modelName`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、`contextWindow`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、`maxOutputTokens`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、`capabilities`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、`extra.reasoning.defaultEffort`→[volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、`inputPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`outputPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.cacheHitPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.audioInputPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.audioCachedInputPrice`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.cacheStoragePricePerMillionTokenHour`→[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、`extra.reasoning.supportedEfforts`→[ark-think-v158](../SOURCES.md#ark-think-v158) | [volcengine-news-20261226](../SOURCES.md#volcengine-news-20261226)、[volcengine-price-20261226](../SOURCES.md#volcengine-price-20261226)、[ark-think-v158](../SOURCES.md#ark-think-v158)、[ark-registry-v152](../SOURCES.md#ark-registry-v152)、[ark-fees-v152](../SOURCES.md#ark-fees-v152) | partial | `a3e1da18fd2965207323b1c5f566131c5d0d25a2527d3b6bdd6beed264b99c7c` |
 
 ### compute/model-specs/volcengine.json
 

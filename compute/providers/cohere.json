@@ -97,8 +97,6 @@
       ],
       "inputPrice": 2.5,
       "outputPrice": 10,
-      "defaultTemperature": 0.3,
-      "defaultTopP": 0.75,
       "extra": {
         "pricingNotes": "Cohere Command A 发布时的美元费率，按每百万输入和输出 token 分别估算。当前账户结算价待核。"
       }
@@ -121,8 +119,6 @@
       ],
       "inputPrice": 0.0375,
       "outputPrice": 0.15,
-      "defaultTemperature": 0.3,
-      "defaultTopP": 0.75,
       "extra": {
         "pricingNotes": "Cohere Command R7B 发布时的美元费率，按每百万输入和输出 token 分别估算。当前账户结算价待核。"
       }
@@ -135,16 +131,13 @@
       ],
       "description": "Cohere 最新 Embedding 模型，128K 上下文，多语言支持",
       "contextWindow": 128000,
-      "maxOutputTokens": 0,
       "capabilities": [
         "text_embedding",
         "multilingual"
       ],
-      "inputPrice": 0.12,
-      "outputPrice": 0,
       "extra": {
         "defaultDimension": 1536,
-        "pricingNotes": "Embedding models are priced by embedded tokens; price is per 1M tokens. Compatibility API 不接受 dimensions 参数；返回默认维度，多维度选择需原生 Embed API。"
+        "pricingNotes": "按嵌入输入 token 计费。兼容端点的 Embed 4 公开单价未确认。兼容 API 不接受 dimensions 参数，维度选择使用原生 Embed API。"
       }
     }
   ]

@@ -24,7 +24,7 @@
 
 | 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
 | --- | --- | --- | --- |
-| [`llama3.1:70b`](../../model-sources/providers/ollama/models/llama3.1--70b.md) | [`compute/providers/ollama.json`](../../../compute/providers/ollama.json) | `defaultTemperature`、`defaultTopP`、`maxOutputTokens` | [ollama](../../model-sources/providers/ollama/SOURCES.md#ollama)：fetched；[ollama-llama31-70b](../../model-sources/providers/ollama/SOURCES.md#ollama-llama31-70b)：fetched；[ollama-70b-v151](../../model-sources/providers/ollama/SOURCES.md#ollama-70b-v151)：fetched；[ollama-weight-v151](../../model-sources/providers/ollama/SOURCES.md#ollama-weight-v151)：fetched；[ollama-runtime-v151](../../model-sources/providers/ollama/SOURCES.md#ollama-runtime-v151)：fetched |
+| [`llama3.1:70b`](../../model-sources/providers/ollama/models/llama3.1--70b.md) | [`compute/providers/ollama.json`](../../../compute/providers/ollama.json) | `maxOutputTokens` | [ollama](../../model-sources/providers/ollama/SOURCES.md#ollama)：fetched；[ollama-llama31-70b](../../model-sources/providers/ollama/SOURCES.md#ollama-llama31-70b)：fetched；[ollama-70b-v151](../../model-sources/providers/ollama/SOURCES.md#ollama-70b-v151)：fetched；[ollama-weight-v151](../../model-sources/providers/ollama/SOURCES.md#ollama-weight-v151)：fetched；[ollama-runtime-v151](../../model-sources/providers/ollama/SOURCES.md#ollama-runtime-v151)：fetched；[ollama-oll-params-v158](../../model-sources/providers/ollama/SOURCES.md#ollama-oll-params-v158)：fetched；[ollama-oll-model-v158](../../model-sources/providers/ollama/SOURCES.md#ollama-oll-model-v158)：fetched |
 
 ## 历史身份/参数不证明当前可用性（0 条）
 

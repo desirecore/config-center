@@ -80,7 +80,7 @@ OpenAI 于 2026-10-23 停止提供 `o3-mini` 及 `o3-mini-2025-01-31`。两项�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `o3-mini` | 200000 / 100000 | 非计价主数据 | `id`→[openai-o3-mini-v150](../SOURCES.md#openai-o3-mini-v150)、`spec.contextWindow`→[openai-o3-mini-v150](../SOURCES.md#openai-o3-mini-v150)、`spec.maxOutputTokens`→[openai-o3-mini-v150](../SOURCES.md#openai-o3-mini-v150)、`spec.supportsReasoning`→[openai-o3-mini-v150](../SOURCES.md#openai-o3-mini-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-o3-mini-v150](../SOURCES.md#openai-o3-mini-v150) | partial | `5bc5f814b749c3fcc9de14716ef29f5a4ca38dfcdd7701882f8908e239316f9e` |
+| `o3-mini` | 200000 / 100000 | 非计价主数据 | `id`→[openai-o3-mini-v150](../SOURCES.md#openai-o3-mini-v150)、`spec.contextWindow`→[openai-o3-mini-v150](../SOURCES.md#openai-o3-mini-v150)、`spec.maxOutputTokens`→[openai-o3-mini-v150](../SOURCES.md#openai-o3-mini-v150)、`spec.supportsReasoning`→[openai-o3-mini-v150](../SOURCES.md#openai-o3-mini-v150) | [openai-models](../SOURCES.md#openai-models)、[openai-deprecations-20261226](../SOURCES.md#openai-deprecations-20261226)、[openai-o3-mini-v150](../SOURCES.md#openai-o3-mini-v150)、[openai-o-life-v158](../SOURCES.md#openai-o-life-v158) | historical | `5bc5f814b749c3fcc9de14716ef29f5a4ca38dfcdd7701882f8908e239316f9e` |
 
 ## 下次更新核查
 
@@ -89,6 +89,10 @@ OpenAI 于 2026-10-23 停止提供 `o3-mini` 及 `o3-mini-2025-01-31`。两项�
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 158 复核
+
+- `compute/model-specs/openai.json`。原厂已退役相关日期快照，仓库已撤下原厂入口。保留历史规格和原兼容值以解析旧数据。 [openai-o-life-v158](../SOURCES.md#openai-o-life-v158)
 
 <!-- source-metadata:start -->
 ```json

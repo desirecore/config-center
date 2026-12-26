@@ -14,6 +14,10 @@
 - [compute/providers/xiaomi.json（历史）](../access/providers--xiaomi.md)
 - [compute/model-specs/xiaomi.json](../access/model-specs--xiaomi.md)
 
+## 2026-12-26 批次 158 复核
+
+**共享规格** 2026-10-21 停止提供此旧请求名。来源登记为历史并保留精确识别，移除缺证温度与宽泛家族匹配。 [xm-retirement-v158](../SOURCES.md#xm-retirement-v158)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -71,7 +75,6 @@
     "code"
   ],
   "spec.supportsReasoning": true,
-  "spec.defaultTemperature": 1,
   "routing.tier": "flagship",
   "routing.routingPriority": 50,
   "routing.eligibleForAgent": false,
@@ -97,7 +100,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mimo-v2.5-pro` | 1000000 / 131072 | 非计价主数据 | `id`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`spec.contextWindow`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`spec.maxOutputTokens`→[xiaomi-models](../SOURCES.md#xiaomi-models) | [xiaomi-models](../SOURCES.md#xiaomi-models) | partial | `9630464062f3e5b4d15d9d40e0118245e7b23ae7235d06a39d7a03bb81f16864` |
+| `mimo-v2.5-pro` | 1000000 / 131072 | 非计价主数据 | `id`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`spec.contextWindow`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`spec.maxOutputTokens`→[xiaomi-models](../SOURCES.md#xiaomi-models) | [xiaomi-models](../SOURCES.md#xiaomi-models)、[xm-retirement-v158](../SOURCES.md#xm-retirement-v158) | historical | `0faa860ad7677ee5c26347ef06ca63b80e6e5637c659baab7e05690951c3a6f9` |
 
 ## 下次更新核查
 

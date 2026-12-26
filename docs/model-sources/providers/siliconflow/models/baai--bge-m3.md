@@ -13,6 +13,10 @@
 
 **接入**　国内公开目录将此非 Pro 型号列为免费。不得套用到 Pro 版本。现有 8192 输入预算未取得平台明文限制，0 输出表示向量服务不生成文本。 [sf-price-v151](../SOURCES.md#sf-price-v151) [sf-live-v151](../SOURCES.md#sf-live-v151)
 
+## 批次 158 复核
+
+**`compute/providers/siliconflow.json`** 国内非 Pro 详情页确认单条 8192 token 和免费输入计费项。输出是嵌入向量，移除虚假的零价文本输出和零输出上限占位。 [sf-m3-catalog-v158](../SOURCES.md#sf-m3-catalog-v158)、[sf-price-v151](../SOURCES.md#sf-price-v151)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -29,15 +33,13 @@
   "serviceType": [
     "embedding"
   ],
-  "description": "多语言 Embedding 模型，支持 8K 上下文，免费版",
+  "description": "国内非 Pro 的多语言文本嵌入。单条输入最多 8192 token，输入计费项免费。",
   "contextWindow": 8192,
-  "maxOutputTokens": 0,
   "capabilities": [
     "text_embedding",
     "multilingual"
   ],
   "inputPrice": 0,
-  "outputPrice": 0,
   "extra": {}
 }
 ```
@@ -47,7 +49,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `BAAI/bge-m3` | 8192 / 0 | CNY：0 / 0 | `modelName`→[sf-price-v151](../SOURCES.md#sf-price-v151)、`inputPrice`→[sf-price-v151](../SOURCES.md#sf-price-v151) | [siliconflow](../SOURCES.md#siliconflow)、[sf-price-v151](../SOURCES.md#sf-price-v151)、[sf-live-v151](../SOURCES.md#sf-live-v151) | partial | `a6f2c7da8aceafe90f572847c7a6639f3138d4e66060e0f24d3a822ac7d4ca43` |
+| `BAAI/bge-m3` | 8192 / 未声明 | CNY：0 / 未声明 | `modelName`→[sf-price-v151](../SOURCES.md#sf-price-v151)、`inputPrice`→[sf-m3-catalog-v158](../SOURCES.md#sf-m3-catalog-v158)、`contextWindow`→[sf-m3-catalog-v158](../SOURCES.md#sf-m3-catalog-v158) | [siliconflow](../SOURCES.md#siliconflow)、[sf-price-v151](../SOURCES.md#sf-price-v151)、[sf-live-v151](../SOURCES.md#sf-live-v151)、[sf-m3-catalog-v158](../SOURCES.md#sf-m3-catalog-v158) | partial | `150dc7efa0d5d1a451209f5730ffb3bcb9ad9f41f0db22ba977e067560b8019c` |
 
 ## 下次更新核查
 

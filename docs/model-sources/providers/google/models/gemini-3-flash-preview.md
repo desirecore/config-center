@@ -37,8 +37,6 @@
     "tool_use",
     "fast"
   ],
-  "defaultTemperature": 1,
-  "defaultTopP": 0.95,
   "inputPrice": 0.5,
   "outputPrice": 3,
   "extra.cachePricing": {
@@ -55,7 +53,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-3-flash-preview` | 1048576 / 65536 | USD：0.5 / 3 | `modelName`→[google-models](../SOURCES.md#google-models)、`maxOutputTokens`→[gemini-3-flash-preview-limits](../SOURCES.md#gemini-3-flash-preview-limits)、`contextWindow`→[g-limit-gemini-3-flash-preview-v157](../SOURCES.md#g-limit-gemini-3-flash-preview-v157)、`inputPrice`→[g-price-v157](../SOURCES.md#g-price-v157)、`outputPrice`→[g-price-v157](../SOURCES.md#g-price-v157)、`extra.cachePricing.inputCacheRead`→[g-price-v157](../SOURCES.md#g-price-v157)、`extra.cachePricing.storagePerMillionTokensPerHour`→[g-price-v157](../SOURCES.md#g-price-v157)、`extra.cachePricing.audioInputCacheRead`→[g-price-v157](../SOURCES.md#g-price-v157) | [google-models](../SOURCES.md#google-models)、[gemini-3-flash-preview-limits](../SOURCES.md#gemini-3-flash-preview-limits)、[g-limit-gemini-3-flash-preview-v157](../SOURCES.md#g-limit-gemini-3-flash-preview-v157)、[g-price-v157](../SOURCES.md#g-price-v157) | partial | `1284ca213f087183f56a40f4a07744f0a233b8c632ed6df09804f47be104f791` |
+| `gemini-3-flash-preview` | 1048576 / 65536 | USD：0.5 / 3 | `modelName`→[google-models](../SOURCES.md#google-models)、`maxOutputTokens`→[gemini-3-flash-preview-limits](../SOURCES.md#gemini-3-flash-preview-limits)、`contextWindow`→[g-limit-gemini-3-flash-preview-v157](../SOURCES.md#g-limit-gemini-3-flash-preview-v157)、`inputPrice`→[g-price-v157](../SOURCES.md#g-price-v157)、`outputPrice`→[g-price-v157](../SOURCES.md#g-price-v157)、`extra.cachePricing.inputCacheRead`→[g-price-v157](../SOURCES.md#g-price-v157)、`extra.cachePricing.storagePerMillionTokensPerHour`→[g-price-v157](../SOURCES.md#g-price-v157)、`extra.cachePricing.audioInputCacheRead`→[g-price-v157](../SOURCES.md#g-price-v157) | [google-models](../SOURCES.md#google-models)、[gemini-3-flash-preview-limits](../SOURCES.md#gemini-3-flash-preview-limits)、[g-limit-gemini-3-flash-preview-v157](../SOURCES.md#g-limit-gemini-3-flash-preview-v157)、[g-price-v157](../SOURCES.md#g-price-v157)、[google-g-schema-v158](../SOURCES.md#google-g-schema-v158)、[google-g-thinking-v158](../SOURCES.md#google-g-thinking-v158)、[google-g-life-v158](../SOURCES.md#google-g-life-v158) | partial | `6e6df0424959f750e4a4aa25da15a4543adff534d9fe5916209db6a1ae2a585c` |
 
 ### compute/model-specs/google.json
 
@@ -80,8 +78,7 @@
     "tool_use",
     "fast"
   ],
-  "spec.supportsReasoning": true,
-  "spec.defaultTemperature": 1
+  "spec.supportsReasoning": true
 }
 ```
 <!-- source-details:end -->
@@ -90,7 +87,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-3-flash-preview` | 1048576 / 65536 | 非计价主数据 | `id`→[google-models](../SOURCES.md#google-models)、`spec.maxOutputTokens`→[gemini-3-flash-preview-limits](../SOURCES.md#gemini-3-flash-preview-limits)、`spec.contextWindow`→[g-limit-gemini-3-flash-preview-v157](../SOURCES.md#g-limit-gemini-3-flash-preview-v157) | [google-models](../SOURCES.md#google-models)、[gemini-3-flash-preview-limits](../SOURCES.md#gemini-3-flash-preview-limits)、[g-limit-gemini-3-flash-preview-v157](../SOURCES.md#g-limit-gemini-3-flash-preview-v157) | partial | `f65fed502e4ec44d76e84e0ad84fbc528537399cc9887cd0386ccb45f76cdea7` |
+| `gemini-3-flash-preview` | 1048576 / 65536 | 非计价主数据 | `id`→[google-models](../SOURCES.md#google-models)、`spec.maxOutputTokens`→[gemini-3-flash-preview-limits](../SOURCES.md#gemini-3-flash-preview-limits)、`spec.contextWindow`→[g-limit-gemini-3-flash-preview-v157](../SOURCES.md#g-limit-gemini-3-flash-preview-v157)、`spec.supportsReasoning`→[google-g-thinking-v158](../SOURCES.md#google-g-thinking-v158) | [google-models](../SOURCES.md#google-models)、[gemini-3-flash-preview-limits](../SOURCES.md#gemini-3-flash-preview-limits)、[g-limit-gemini-3-flash-preview-v157](../SOURCES.md#g-limit-gemini-3-flash-preview-v157)、[google-g-thinking-v158](../SOURCES.md#google-g-thinking-v158)、[google-g-schema-v158](../SOURCES.md#google-g-schema-v158) | partial | `5f7a1448d7c917ee326b219709cd7de7ab97b9273501d818ced9298e0135215e` |
 
 ## 本轮补充核验
 
@@ -112,6 +109,11 @@
 
 - `compute/providers/google.json`。型号表输入上限 1048576、输出上限 65536，现有窗口字段按输入预算使用。Standard 文本输入、输出、缓存读为 0.5 / 3 / 0.05 美元/百万 token，缓存存储按百万 token 小时为 1 美元。音频与阶梯另计。 [g-limit-gemini-3-flash-preview-v157](../SOURCES.md#g-limit-gemini-3-flash-preview-v157) · [g-price-v157](../SOURCES.md#g-price-v157) · [google-models](../SOURCES.md#google-models)
 - `compute/model-specs/google.json`。型号表输入上限 1048576、输出上限 65536，现有窗口字段按输入预算使用。 [g-limit-gemini-3-flash-preview-v157](../SOURCES.md#g-limit-gemini-3-flash-preview-v157) · [google-models](../SOURCES.md#google-models)
+
+## 2026-12-26 批次 158 复核
+
+- `compute/providers/google.json`。原生 GenerateContent 的 temperature 与 topP 默认由具体模型返回，取消固定采样值。 [google-g-schema-v158](../SOURCES.md#google-g-schema-v158) · [google-g-thinking-v158](../SOURCES.md#google-g-thinking-v158) · [google-g-life-v158](../SOURCES.md#google-g-life-v158)
+- `compute/model-specs/google.json`。按原厂思考档位核对该版本或实际转发目标的推理能力。采样默认由型号记录决定。 [google-g-thinking-v158](../SOURCES.md#google-g-thinking-v158) · [google-g-schema-v158](../SOURCES.md#google-g-schema-v158)
 
 <!-- source-metadata:start -->
 ```json

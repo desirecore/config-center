@@ -19,6 +19,10 @@
 
 **`compute/coding-plans/minimax-coding.json`** 对照国内矩阵的兼容协议、原厂上限、思考与固定采样。套餐范围按订阅确认，输出可采用独立本地预算。 [mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-plan-v157](../SOURCES.md#mm-plan-v157)
 
+## 批次 158 复核
+
+**`compute/model-specs/minimax.json`** 国内现行模型参数矩阵按精确型号说明 Anthropic Messages 的 adaptive 思考形态，强制状态与思考档分别记录。 [mm-adaptive-mode-v158](../SOURCES.md#mm-adaptive-mode-v158)、[mm-messages-contract-v158](../SOURCES.md#mm-messages-contract-v158)
+
 ## 字段级来源记录
 
 ### compute/model-specs/minimax.json
@@ -80,7 +84,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-M3.1-Flash` | 1000000 / 524288 | 非计价主数据 | `id`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`spec.contextWindow`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`spec.maxOutputTokens`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`spec.capabilities`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`spec.supportsReasoning`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`spec.extra.thinkingOnly`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`spec.extra.samplingParametersDeprecated`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk) | [minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、[minimax-flash31-messages](../SOURCES.md#minimax-flash31-messages)、[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157) | partial | `950873241610a26c68e85d48e4dfda6cd265af168895b96d752edbbd2839fcf2` |
+| `MiniMax-M3.1-Flash` | 1000000 / 524288 | 非计价主数据 | `id`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`spec.contextWindow`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`spec.maxOutputTokens`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`spec.capabilities`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`spec.supportsReasoning`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`spec.extra.thinkingOnly`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`spec.extra.samplingParametersDeprecated`→[minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、`spec.extra.adaptiveThinking`→[mm-adaptive-mode-v158](../SOURCES.md#mm-adaptive-mode-v158) | [minimax-flash31-sdk](../SOURCES.md#minimax-flash31-sdk)、[minimax-flash31-messages](../SOURCES.md#minimax-flash31-messages)、[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-adaptive-mode-v158](../SOURCES.md#mm-adaptive-mode-v158)、[mm-messages-contract-v158](../SOURCES.md#mm-messages-contract-v158) | partial | `950873241610a26c68e85d48e4dfda6cd265af168895b96d752edbbd2839fcf2` |
 
 ### compute/providers/minimax.json
 

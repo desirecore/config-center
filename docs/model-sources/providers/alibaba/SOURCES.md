@@ -550,6 +550,28 @@ Qwen Code 官方扩展固定提交的页面在 `github.com` 返回 HTTP 200，�
 
 [官方文档](https://help.aliyun.com/zh/model-studio/base-url) · 2026-12-26 · `fetched`。北京按量旧共享域名 dashscope.aliyuncs.com 仍可使用，与工作空间专属域名分开。
 
+## 2026-12-26 批次 158 来源补录
+
+### ali-chat-modes-v158
+
+[官方正文](https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-chat-completions) · 2026-12-26 · `fetched`。OpenAI Chat 接口逐系列列出采样默认和 reasoning_effort 的有效档位及兼容映射。本文用于核验北京按量；不以整份普通 API 参数表证明独立套餐限额。
+
+### ali-template-plan-v158
+
+[官方正文](https://help.aliyun.com/zh/model-studio/openclaw) · 2026-12-26 · `fetched`。官方 OpenClaw 示例分别列 Token Plan 个人与团队版、旧 Coding Plan。示例走 Anthropic 兼容接口，窗口与输出配置是客户端预算，不代表 OpenAI 兼容入口硬限。
+
+### ali-coding-list-v158
+
+[官方正文](https://coding.dashscope.aliyuncs.com/v1/models) · 2026-12-26 · `fetched`。旧 Coding Plan 公开枚举的六个现行精确 ID。只能确认该接口返回的身份，无法确认账号权限、窗口与输出。
+
+### ali-embedding-api-v158
+
+[官方正文](https://help.aliyun.com/zh/model-studio/embedding) · 2026-12-26 · `fetched`。北京同步文本向量输入计费及每条上限 128000 和单批 20 条，独立于 qwen3.7-text-embedding 模型卡的 131072。
+
+### ali-retire-scope-v158
+
+[官方正文](https://help.aliyun.com/zh/model-studio/model-depreciation) · 2026-12-26 · `fetched`。按量停服公告只有明确涵盖 Coding Plan 或 Token Plan 才扩展到订阅。计划 1 月 19 日停止 qwen3.5-plus 原厂按量服务，未声明旧套餐退场。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1736,6 +1758,56 @@ Qwen Code 官方扩展固定提交的页面在 `github.com` 返回 HTTP 200，�
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "93265403f0d23602bcd56297021cbead74598811ba7da56a49d5e403df35743b"
+    },
+    {
+      "id": "ali-chat-modes-v158",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-chat-completions",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen-api-via-openai-chat-completions",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "OpenAI Chat 接口逐系列列出采样默认和 reasoning_effort 的有效档位及兼容映射。本文用于核验北京按量；不以整份普通 API 参数表证明独立套餐限额。",
+      "contentSha256": "2fa76a0165fd4c9901e4e5ba2285ea07e84f4a51a7942403d35336ee039adbf8"
+    },
+    {
+      "id": "ali-template-plan-v158",
+      "url": "https://help.aliyun.com/zh/model-studio/openclaw",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/openclaw",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "官方 OpenClaw 示例分别列 Token Plan 个人与团队版、旧 Coding Plan。示例走 Anthropic 兼容接口，窗口与输出配置是客户端预算，不代表 OpenAI 兼容入口硬限。",
+      "contentSha256": "df39fafb422fa4cf3feba1e0463bf2d0bc1b6653467fdcf47052401f9bb53a21"
+    },
+    {
+      "id": "ali-coding-list-v158",
+      "url": "https://coding.dashscope.aliyuncs.com/v1/models",
+      "resolvedUrl": "https://coding.dashscope.aliyuncs.com/v1/models",
+      "kind": "official-api",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "旧 Coding Plan 公开枚举的六个现行精确 ID。只能确认该接口返回的身份，无法确认账号权限、窗口与输出。",
+      "contentSha256": "793053cf1987e2fec5c11dc791479a78244a2e14a411f6a688d16261ec1904d3"
+    },
+    {
+      "id": "ali-embedding-api-v158",
+      "url": "https://help.aliyun.com/zh/model-studio/embedding",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/embedding",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "北京同步文本向量输入计费及每条上限 128000 和单批 20 条，独立于 qwen3.7-text-embedding 模型卡的 131072。",
+      "contentSha256": "0832db14c28c46c8adb916d68923cce0d3e7eb46ad53cba2eb9e9bf5842cc59d"
+    },
+    {
+      "id": "ali-retire-scope-v158",
+      "url": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/model-depreciation",
+      "kind": "official-doc",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "scope": "按量停服公告只有明确涵盖 Coding Plan 或 Token Plan 才扩展到订阅。计划 1 月 19 日停止 qwen3.5-plus 原厂按量服务，未声明旧套餐退场。",
+      "contentSha256": "277411e1b9af85139bc3655e42913ce3e92fc80cdca5e9a66c6121817e57431f"
     }
   ]
 }

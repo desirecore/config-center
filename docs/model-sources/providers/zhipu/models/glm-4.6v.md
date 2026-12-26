@@ -16,6 +16,12 @@
 - [compute/providers/zhipu.json](../access/providers--zhipu.md)
 - [compute/model-specs/zhipu.json](../access/model-specs--zhipu.md)
 
+## 2026-12-26 批次 158 复核
+
+**compute/providers/zhipu.json** 中国 Anthropic 兼容端点由官方迁移指南确认。去除未被此端点明确证实的采样默认值，保留供应商的请求默认。当前客户端输出预算 32768 token，型号页的缩写及其他方案不会被记成此兼容端点的精确硬限。 [zhipu-cn-api-review-20261226](../SOURCES.md#zhipu-cn-api-review-20261226)、[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)
+
+**compute/model-specs/zhipu.json** 原厂平台允许按协议迁移请求。共享规格删除无法确证适用于不同入口的固定采样值；模型卡中的调用实例和建议不当作兼容 API 默认。 [zhipu-cn-api-review-20261226](../SOURCES.md#zhipu-cn-api-review-20261226)、[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -44,8 +50,6 @@
     "tool_use",
     "reasoning"
   ],
-  "defaultTemperature": 1,
-  "defaultTopP": 0.95,
   "inputPrice": 1,
   "outputPrice": 3,
   "extra.cacheHitPrice": 0.2,
@@ -78,7 +82,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-4.6v` | 128000 / 32768 | CNY：1 / 3 | `modelName`→[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、`contextWindow`→[zhipu-46v-review-20261226](../SOURCES.md#zhipu-46v-review-20261226)、`inputPrice`→[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、`outputPrice`→[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、`extra.cacheHitPrice`→[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、`extra.cacheStoragePrice`→[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、`extra.pricingTiers`→[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、`extra.inputModalities`→[zhipu-46v-review-20261226](../SOURCES.md#zhipu-46v-review-20261226) | [glm-pricing](../SOURCES.md#glm-pricing)、[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、[zhipu-46v-review-20261226](../SOURCES.md#zhipu-46v-review-20261226)、[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、[zhipu-cn-api-review-20261226](../SOURCES.md#zhipu-cn-api-review-20261226) | partial | `22e3fa121c2b99ff0bb73e833bd5cbe5ec454fdbd77aed984cb262f21af9d654` |
+| `glm-4.6v` | 128000 / 32768 | CNY：1 / 3 | `modelName`→[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、`contextWindow`→[zhipu-46v-review-20261226](../SOURCES.md#zhipu-46v-review-20261226)、`inputPrice`→[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、`outputPrice`→[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、`extra.cacheHitPrice`→[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、`extra.cacheStoragePrice`→[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、`extra.pricingTiers`→[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、`extra.inputModalities`→[zhipu-46v-review-20261226](../SOURCES.md#zhipu-46v-review-20261226) | [glm-pricing](../SOURCES.md#glm-pricing)、[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、[zhipu-46v-review-20261226](../SOURCES.md#zhipu-46v-review-20261226)、[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、[zhipu-cn-api-review-20261226](../SOURCES.md#zhipu-cn-api-review-20261226) | partial | `30ec763950a022458465df3b627fd084a4be639e33e14c01d8a547122d3f86be` |
 
 ### compute/model-specs/zhipu.json
 
@@ -101,8 +105,7 @@
     "image_understanding",
     "long_context",
     "tool_use"
-  ],
-  "spec.defaultTemperature": 1
+  ]
 }
 ```
 <!-- source-details:end -->
@@ -111,7 +114,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-4.6v` | 128000 / 32768 | 非计价主数据 | `id`→[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、`spec.contextWindow`→[zhipu-46v-review-20261226](../SOURCES.md#zhipu-46v-review-20261226) | [glm-pricing](../SOURCES.md#glm-pricing)、[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、[zhipu-46v-review-20261226](../SOURCES.md#zhipu-46v-review-20261226) | partial | `e5d4be8ddf789ee361efc03be459136c98b617d5aa3432e2c15742d98c115aeb` |
+| `glm-4.6v` | 128000 / 32768 | 非计价主数据 | `id`→[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、`spec.contextWindow`→[zhipu-46v-review-20261226](../SOURCES.md#zhipu-46v-review-20261226) | [glm-pricing](../SOURCES.md#glm-pricing)、[zhipu-current-api-review-20261226](../SOURCES.md#zhipu-current-api-review-20261226)、[zhipu-46v-review-20261226](../SOURCES.md#zhipu-46v-review-20261226)、[zhipu-cn-api-review-20261226](../SOURCES.md#zhipu-cn-api-review-20261226)、[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226) | partial | `2ac549c3f73f580238c11813712072e4e6ffd22425c2a1acdd3c6caf63ad6d94` |
 
 ## 下次更新核查
 

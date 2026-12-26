@@ -241,6 +241,28 @@ Claude API 价格表，标准部署的模型基本费率、5 分钟和 1 小时�
 
 Adaptive Thinking 功能页，逐型号列出自适应思考与 Claude API 支持范围。 [官方资料](https://platform.claude.com/docs/en/build-with-claude/adaptive-thinking.md)
 
+## 2026-12-26 批次 158 复核
+
+### anthropic-a-cli-v158
+
+Claude Code 订阅和终端选型、别名和 1M 上下文。独立单次输出限额依 CLI 与账户。 [官方资料](https://code.claude.com/docs/en/model-config.md)
+
+### anthropic-a-life-v158
+
+Claude API 生命周期，按精确 ID 区分当前可用、停服和计划。 [官方资料](https://platform.claude.com/docs/en/about-claude/model-deprecations.md)
+
+### anthropic-a-thinking-v158
+
+Messages 采样支持矩阵。新版禁用，旧版依型号和思考状态限制。 [官方资料](https://platform.claude.com/docs/en/build-with-claude/thinking/reference/configuration.md)
+
+### anthropic-a-tools-v158
+
+Fable 5.1 强制 tool_choice 为 any 或 tool 时返回 400。 [官方资料](https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools.md)
+
+### anthropic-a-effort-v158
+
+原厂 Messages 逐型号列思考档位，Claude Code 终端配置单独适用。 [官方资料](https://platform.claude.com/docs/en/build-with-claude/effort.md)
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -686,6 +708,56 @@ Adaptive Thinking 功能页，逐型号列出自适应思考与 Claude API 支�
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "225360d6103ca274068ca9347f502f4f5bc7974ada46e73d1c5fd57be58d78a9"
+    },
+    {
+      "id": "anthropic-a-cli-v158",
+      "url": "https://code.claude.com/docs/en/model-config.md",
+      "resolvedUrl": "https://code.claude.com/docs/en/model-config.md",
+      "kind": "official-doc",
+      "scope": "Claude Code 订阅和终端选型、别名和 1M 上下文。独立单次输出限额依 CLI 与账户。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "98edd75bbee36199df565ef3368bd9ff7a6fff6c1e658252e2d61026a74ee6c3"
+    },
+    {
+      "id": "anthropic-a-life-v158",
+      "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md",
+      "resolvedUrl": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md",
+      "kind": "official-doc",
+      "scope": "Claude API 生命周期，按精确 ID 区分当前可用、停服和计划。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "4a5b122a9ea5b3587fa1dd1af34bdeb5ef9741c3aa0aaa10249f3fd7bfcd53b3"
+    },
+    {
+      "id": "anthropic-a-thinking-v158",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/configuration.md",
+      "resolvedUrl": "https://platform.claude.com/docs/en/build-with-claude/thinking/reference/configuration.md",
+      "kind": "official-doc",
+      "scope": "Messages 采样支持矩阵。新版禁用，旧版依型号和思考状态限制。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "78890e4a16634d7184580953db5fd7c9b45a6c6ae93b12480729e1b5f03d0a3c"
+    },
+    {
+      "id": "anthropic-a-tools-v158",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools.md",
+      "resolvedUrl": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools.md",
+      "kind": "official-doc",
+      "scope": "Fable 5.1 强制 tool_choice 为 any 或 tool 时返回 400。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "08c7f29b0ff0fcf6ddb480250625c0353ee47afe8b52346da0720b7c0c2d2155"
+    },
+    {
+      "id": "anthropic-a-effort-v158",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/effort.md",
+      "resolvedUrl": "https://platform.claude.com/docs/en/build-with-claude/effort.md",
+      "kind": "official-doc",
+      "scope": "原厂 Messages 逐型号列思考档位，Claude Code 终端配置单独适用。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "e26fd27126cd8d93f82949d991bc7ff6ae5a84983332cc127affe37e43a9dc09"
     }
   ]
 }

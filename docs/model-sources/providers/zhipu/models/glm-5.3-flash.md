@@ -12,6 +12,14 @@
 - [compute/coding-plans/zhipu-coding.json](../access/coding-plans--zhipu-coding.md)
 - [compute/model-specs/zhipu.json](../access/model-specs--zhipu.md)
 
+## 2026-12-26 批次 158 复核
+
+**compute/providers/zhipu.json** 中国 Anthropic 兼容端点由官方迁移指南确认。去除未被此端点明确证实的采样默认值，保留供应商的请求默认。当前客户端输出预算 128000 token，型号页的缩写及其他方案不会被记成此兼容端点的精确硬限。 [zhipu-cn-api-review-20261226](../SOURCES.md#zhipu-cn-api-review-20261226)、[glm53-flash](../SOURCES.md#glm53-flash)、[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)
+
+**compute/coding-plans/zhipu-coding.json** 在 Claude Code 指南和国际 FAQ 中核对价阶与可用名。普通名称没有公布独立上限，glm-5.4[1m] 是文档列出的独立长窗口选项。删除普通兼容入口未确认的固定采样默认值。 [glm54-coding-model-switch-v158](../SOURCES.md#glm54-coding-model-switch-v158)、[zhipu-context-review-20261226](../SOURCES.md#zhipu-context-review-20261226)、[zhipu-coding-review-20261226](../SOURCES.md#zhipu-coding-review-20261226)
+
+**compute/model-specs/zhipu.json** 型号页明确总窗口 1M、输出 128K，保守十进制记作 1000000 / 128000。官方推荐采样不作为所有兼容端点的默认值，撤掉原固定采样。共享推理能力以型号文档为准。 [glm53-flash](../SOURCES.md#glm53-flash)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -25,8 +33,8 @@
 <!-- source-details: {"config":"compute/providers/zhipu.json","id":"glm-5.3-flash"} -->
 ```json
 {
-  "contextWindow": 1048576,
-  "maxOutputTokens": 131072,
+  "contextWindow": 1000000,
+  "maxOutputTokens": 128000,
   "serviceType": [
     "chat",
     "reasoning",
@@ -44,8 +52,6 @@
     "image_understanding",
     "video_understanding"
   ],
-  "defaultTemperature": 1,
-  "defaultTopP": 0.95,
   "inputPrice": 0.8,
   "outputPrice": 2.8,
   "extra.reasoning": {
@@ -70,7 +76,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5.3-flash` | 1048576 / 131072 | CNY：0.8 / 2.8 | `extra.cacheHitPrice`→[glm-pricing](../SOURCES.md#glm-pricing), `extra.reasoning.defaultEffort`→[glm53-flash](../SOURCES.md#glm53-flash), `extra.reasoning.supportedEfforts`→[glm53-flash](../SOURCES.md#glm53-flash), `extra.thinkingOnly`→[glm53-flash](../SOURCES.md#glm53-flash), `inputPrice`→[glm-pricing](../SOURCES.md#glm-pricing), `modelName`→[glm53-flash](../SOURCES.md#glm53-flash), `outputPrice`→[glm-pricing](../SOURCES.md#glm-pricing) | [glm-pricing](../SOURCES.md#glm-pricing), [glm53-flash](../SOURCES.md#glm53-flash) | partial | `e9b5a587cd462e819120f6771f9068aecc4efb5d6381823ecfffbd2a7a4a8e22` |
+| `glm-5.3-flash` | 1000000 / 128000 | CNY：0.8 / 2.8 | `extra.cacheHitPrice`→[glm-pricing](../SOURCES.md#glm-pricing)、`extra.reasoning.defaultEffort`→[glm53-flash](../SOURCES.md#glm53-flash)、`extra.reasoning.supportedEfforts`→[glm53-flash](../SOURCES.md#glm53-flash)、`extra.thinkingOnly`→[glm53-flash](../SOURCES.md#glm53-flash)、`inputPrice`→[glm-pricing](../SOURCES.md#glm-pricing)、`modelName`→[glm53-flash](../SOURCES.md#glm53-flash)、`outputPrice`→[glm-pricing](../SOURCES.md#glm-pricing) | [glm-pricing](../SOURCES.md#glm-pricing)、[glm53-flash](../SOURCES.md#glm53-flash)、[zhipu-cn-api-review-20261226](../SOURCES.md#zhipu-cn-api-review-20261226)、[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226) | partial | `8b18c63a84317146c81ad54a539eeff0d62ae3ef03e8ee0467f7afa92e484092` |
 
 ### compute/coding-plans/zhipu-coding.json
 
@@ -102,8 +108,6 @@
     "multilingual",
     "fast"
   ],
-  "defaultTemperature": 1,
-  "defaultTopP": 0.95,
   "extra.reasoning": {
     "supportedEfforts": [
       "low",
@@ -122,7 +126,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5.3-flash` | 1048576 / 131072 | 套餐：未声明 / 未声明 | `extra.adaptiveThinking`→[glm-plan-intl](../SOURCES.md#glm-plan-intl), `extra.reasoning.defaultEffort`→[glm53-flash](../SOURCES.md#glm53-flash), `extra.reasoning.supportedEfforts`→[glm53-flash](../SOURCES.md#glm53-flash), `extra.thinkingOnly`→[glm53-flash](../SOURCES.md#glm53-flash), `modelName`→[glm53-flash](../SOURCES.md#glm53-flash) | [glm-plan-intl](../SOURCES.md#glm-plan-intl), [glm53-flash](../SOURCES.md#glm53-flash) | partial | `72a649e6a18df9559bb6606103c29baf303e045d11037c1765f116d50f04d223` |
+| `glm-5.3-flash` | 1048576 / 131072 | 套餐：未声明 / 未声明 | `extra.adaptiveThinking`→[glm-plan-intl](../SOURCES.md#glm-plan-intl)、`extra.reasoning.defaultEffort`→[glm53-flash](../SOURCES.md#glm53-flash)、`extra.reasoning.supportedEfforts`→[glm53-flash](../SOURCES.md#glm53-flash)、`extra.thinkingOnly`→[glm53-flash](../SOURCES.md#glm53-flash)、`modelName`→[glm53-flash](../SOURCES.md#glm53-flash) | [glm-plan-intl](../SOURCES.md#glm-plan-intl)、[glm53-flash](../SOURCES.md#glm53-flash)、[glm54-coding-model-switch-v158](../SOURCES.md#glm54-coding-model-switch-v158)、[zhipu-context-review-20261226](../SOURCES.md#zhipu-context-review-20261226)、[zhipu-coding-review-20261226](../SOURCES.md#zhipu-coding-review-20261226) | partial | `89794787c0b95d924f7b89312f87d11c720b659714f5588319d8817634f7cc30` |
 
 ### compute/model-specs/zhipu.json
 
@@ -133,8 +137,8 @@
 <!-- source-details: {"config":"compute/model-specs/zhipu.json","id":"glm-5.3-flash"} -->
 ```json
 {
-  "spec.contextWindow": 1048576,
-  "spec.maxOutputTokens": 131072,
+  "spec.contextWindow": 1000000,
+  "spec.maxOutputTokens": 128000,
   "spec.serviceType": [
     "chat",
     "reasoning",
@@ -153,8 +157,6 @@
     "video_understanding"
   ],
   "spec.supportsReasoning": true,
-  "spec.defaultTemperature": 1,
-  "spec.defaultTopP": 0.95,
   "spec.releasedAt": "2026-08-26",
   "spec.extra.adaptiveThinking": true,
   "spec.extra.thinkingOnly": true,
@@ -178,7 +180,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5.3-flash` | 1048576 / 131072 | 非计价主数据 | `id`→[glm53-flash](../SOURCES.md#glm53-flash), `spec.extra.adaptiveThinking`→[glm-plan](../SOURCES.md#glm-plan), `spec.extra.thinkingOnly`→[glm53-flash](../SOURCES.md#glm53-flash) | [glm-plan](../SOURCES.md#glm-plan), [glm53-flash](../SOURCES.md#glm53-flash) | partial | `a9447c04b737184ab52b7aaac1380580422f05ade4cfb982675d02d6c31d6894` |
+| `glm-5.3-flash` | 1000000 / 128000 | 非计价主数据 | `id`→[glm53-flash](../SOURCES.md#glm53-flash)、`spec.extra.adaptiveThinking`→[glm-plan](../SOURCES.md#glm-plan)、`spec.extra.thinkingOnly`→[glm53-flash](../SOURCES.md#glm53-flash)、`spec.contextWindow`→[glm53-flash](../SOURCES.md#glm53-flash)、`spec.maxOutputTokens`→[glm53-flash](../SOURCES.md#glm53-flash)、`spec.supportsReasoning`→[glm53-flash](../SOURCES.md#glm53-flash) | [glm-plan](../SOURCES.md#glm-plan)、[glm53-flash](../SOURCES.md#glm53-flash) | partial | `a63e0030e915830d4c030145180099c6d996a2b4a47cd8bb351791f6beb70de8` |
 
 ## 下次更新核查
 

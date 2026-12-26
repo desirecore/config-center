@@ -20,6 +20,14 @@ Token Plan 个人版表列出该 ID 和推理模型、视觉理解、文本生�
 - [compute/coding-plans/dashscope-token-plan.json](../access/coding-plans--dashscope-token-plan.md)
 - [compute/model-specs/qwen.json](../access/model-specs--qwen.md)
 
+## 2026-12-26 批次 158 复核
+
+**compute/providers/dashscope.json** 官方兼容接口按思考模式和载荷分别取采样默认值，撤掉单一温度与 top_p 配置，由服务端按当前模式处理。原已核模型尺寸与按量费率保留。 [ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158)、[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226)、[ali-model-pricing-review-20261226](../SOURCES.md#ali-model-pricing-review-20261226)
+
+**compute/coding-plans/dashscope-coding.json** 旧 Coding Plan 的官方 OpenClaw FAQ 示例给出客户端最大输出预算 65536，重新登记其来源和预算语义。套餐服务端硬限和可用额度需要独立核实。 同套餐另一协议示例窗口 / 输出预算 1000000 / 65536 token，本入口现行客户端预算 1000000 / 65536 token。 [ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226)、[ali-template-plan-v158](../SOURCES.md#ali-template-plan-v158)、[ali-coding-list-v158](../SOURCES.md#ali-coding-list-v158)、[v152-ali-c-list](../SOURCES.md#v152-ali-c-list)
+
+**compute/model-specs/qwen.json** 官方兼容接口按思考模式和载荷分别取采样默认值，撤掉单一温度与 top_p 配置，由服务端按当前模式处理。原已核模型尺寸与按量费率保留。 [ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158)、[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -49,8 +57,6 @@ Token Plan 个人版表列出该 ID 和推理模型、视觉理解、文本生�
     "agent",
     "vision"
   ],
-  "defaultTemperature": 0.6,
-  "defaultTopP": 0.95,
   "inputPrice": 2,
   "outputPrice": 8,
   "extra.pricingTiers": [
@@ -77,7 +83,7 @@ Token Plan 个人版表列出该 ID 和推理模型、视觉理解、文本生�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.7-plus` | 1000000 / 131072 | CNY：2 / 8 | `modelName`→[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226)、`contextWindow`→[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226)、`maxOutputTokens`→[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226)、`inputPrice`→[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226)、`outputPrice`→[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226)、`extra.pricingTiers`→[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226) | partial | `63466ed1b883f072667bdb762dc7074f77edd3e884b14a133065bac808ed07db` |
+| `qwen3.7-plus` | 1000000 / 131072 | CNY：2 / 8 | `modelName`→[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226)、`contextWindow`→[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226)、`maxOutputTokens`→[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226)、`inputPrice`→[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226)、`outputPrice`→[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226)、`extra.pricingTiers`→[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226)、[ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158)、[ali-model-pricing-review-20261226](../SOURCES.md#ali-model-pricing-review-20261226) | partial | `793a3545c0f75bd54d801e0a7dd7cf750750bb6aea4bcd3735a8ad3b1e84a0f2` |
 
 ### compute/coding-plans/dashscope-coding.json
 
@@ -110,7 +116,7 @@ Token Plan 个人版表列出该 ID 和推理模型、视觉理解、文本生�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.7-plus` | 1000000 / 65536 | 套餐：未声明 / 未声明 | `modelName`→[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226)、`contextWindow`→[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226) | partial | `bc66cfd4f155eb82ee4e772a05a81223d6cafaaea5c2887643bedc52611ebe6b` |
+| `qwen3.7-plus` | 1000000 / 65536 | 套餐：未声明 / 未声明 | `modelName`→[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226)、`contextWindow`→[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226)、`maxOutputTokens`→[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-coding-plan-faq-20261226](../SOURCES.md#ali-coding-plan-faq-20261226)、[ali-template-plan-v158](../SOURCES.md#ali-template-plan-v158)、[ali-coding-list-v158](../SOURCES.md#ali-coding-list-v158)、[v152-ali-c-list](../SOURCES.md#v152-ali-c-list)、[ali-coding-plan-review-20261226](../SOURCES.md#ali-coding-plan-review-20261226) | partial | `bc66cfd4f155eb82ee4e772a05a81223d6cafaaea5c2887643bedc52611ebe6b` |
 
 ### compute/coding-plans/dashscope-token-plan.json
 
@@ -169,7 +175,6 @@ Token Plan 个人版表列出该 ID 和推理模型、视觉理解、文本生�
     "long_context"
   ],
   "spec.supportsReasoning": true,
-  "spec.defaultTemperature": 1,
   "routing.tier": "balanced",
   "routing.routingPriority": 35,
   "routing.eligibleForAgent": true,
@@ -193,7 +198,7 @@ Token Plan 个人版表列出该 ID 和推理模型、视觉理解、文本生�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.7-plus` | 1000000 / 131072 | 非计价主数据 | `id`→[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226)、`spec.contextWindow`→[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226)、`spec.maxOutputTokens`→[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226)、`spec.supportsReasoning`→[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226) | partial | `3e73975d42036f894a73bf9959fea2e0cd4f6103296e8822e136f27dc8fd5e77` |
+| `qwen3.7-plus` | 1000000 / 131072 | 非计价主数据 | `id`→[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226)、`spec.contextWindow`→[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226)、`spec.maxOutputTokens`→[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226)、`spec.supportsReasoning`→[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-qwen3-7-plus-20261226](../SOURCES.md#ali-qwen3-7-plus-20261226)、[ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158) | partial | `17b37e30ff09b7087375b65dfc1f06c136941d429ba93950b9f09aff772b71cb` |
 
 ## 下次更新核查
 

@@ -124,7 +124,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `claude-opus-5` | 1000000 / 128000 | USD：5 / 25 | `modelName`→[claude-opus5](../SOURCES.md#claude-opus5)、`contextWindow`→[claude-opus5](../SOURCES.md#claude-opus5)、`maxOutputTokens`→[claude-opus5](../SOURCES.md#claude-opus5)、`inputPrice`→[claude-opus5](../SOURCES.md#claude-opus5)、`outputPrice`→[claude-opus5](../SOURCES.md#claude-opus5)、`extra.reasoning.defaultEffort`→[claude-opus5](../SOURCES.md#claude-opus5)、`extra.reasoning.supportedEfforts`→[claude-effort](../SOURCES.md#claude-effort)、`extra.adaptiveThinking`→[a-adaptive-v157](../SOURCES.md#a-adaptive-v157)、`extra.cachePricing.write5m`→[a-price-v157](../SOURCES.md#a-price-v157)、`extra.cachePricing.write1h`→[a-price-v157](../SOURCES.md#a-price-v157)、`extra.cachePricing.read`→[a-price-v157](../SOURCES.md#a-price-v157)、`extra.serverSideWebSearch.searchRequestPriceUsd`→[a-price-v157](../SOURCES.md#a-price-v157) | [claude-models](../SOURCES.md#claude-models)、[claude-opus5](../SOURCES.md#claude-opus5)、[claude-effort](../SOURCES.md#claude-effort)、[a-adaptive-v157](../SOURCES.md#a-adaptive-v157)、[a-price-v157](../SOURCES.md#a-price-v157) | partial | `74cfedb13361958fb1516fabc63fcd5db7a182b3711b354f327cf0e883a19a63` |
+| `claude-opus-5` | 1000000 / 128000 | USD：5 / 25 | `modelName`→[claude-opus5](../SOURCES.md#claude-opus5)、`contextWindow`→[claude-opus5](../SOURCES.md#claude-opus5)、`maxOutputTokens`→[claude-opus5](../SOURCES.md#claude-opus5)、`inputPrice`→[claude-opus5](../SOURCES.md#claude-opus5)、`outputPrice`→[claude-opus5](../SOURCES.md#claude-opus5)、`extra.reasoning.defaultEffort`→[claude-opus5](../SOURCES.md#claude-opus5)、`extra.reasoning.supportedEfforts`→[claude-effort](../SOURCES.md#claude-effort)、`extra.adaptiveThinking`→[a-adaptive-v157](../SOURCES.md#a-adaptive-v157)、`extra.cachePricing.write5m`→[a-price-v157](../SOURCES.md#a-price-v157)、`extra.cachePricing.write1h`→[a-price-v157](../SOURCES.md#a-price-v157)、`extra.cachePricing.read`→[a-price-v157](../SOURCES.md#a-price-v157)、`extra.serverSideWebSearch.searchRequestPriceUsd`→[a-price-v157](../SOURCES.md#a-price-v157)、`extra.samplingParametersDeprecated`→[anthropic-a-thinking-v158](../SOURCES.md#anthropic-a-thinking-v158) | [claude-models](../SOURCES.md#claude-models)、[claude-opus5](../SOURCES.md#claude-opus5)、[claude-effort](../SOURCES.md#claude-effort)、[a-adaptive-v157](../SOURCES.md#a-adaptive-v157)、[a-price-v157](../SOURCES.md#a-price-v157)、[anthropic-a-thinking-v158](../SOURCES.md#anthropic-a-thinking-v158) | partial | `74cfedb13361958fb1516fabc63fcd5db7a182b3711b354f327cf0e883a19a63` |
 
 ### compute/model-specs/anthropic.json
 
@@ -174,7 +174,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `claude-opus-5` | 1000000 / 128000 | 非计价主数据 | `id`→[claude-opus5](../SOURCES.md#claude-opus5)、`spec.contextWindow`→[claude-opus5](../SOURCES.md#claude-opus5)、`spec.maxOutputTokens`→[claude-opus5](../SOURCES.md#claude-opus5)、`spec.extra.adaptiveThinking`→[a-adaptive-v157](../SOURCES.md#a-adaptive-v157)、`spec.supportsReasoning`→[a-adaptive-v157](../SOURCES.md#a-adaptive-v157) | [claude-models](../SOURCES.md#claude-models)、[claude-opus5](../SOURCES.md#claude-opus5)、[a-adaptive-v157](../SOURCES.md#a-adaptive-v157) | partial | `8e0685c775c05ce4b4682a8d41ac3ccc423c6bb714c01678a9a46518be4a3ce4` |
+| `claude-opus-5` | 1000000 / 128000 | 非计价主数据 | `id`→[claude-opus5](../SOURCES.md#claude-opus5)、`spec.contextWindow`→[claude-opus5](../SOURCES.md#claude-opus5)、`spec.maxOutputTokens`→[claude-opus5](../SOURCES.md#claude-opus5)、`spec.extra.adaptiveThinking`→[a-adaptive-v157](../SOURCES.md#a-adaptive-v157)、`spec.supportsReasoning`→[a-adaptive-v157](../SOURCES.md#a-adaptive-v157)、`spec.extra.samplingParametersDeprecated`→[anthropic-a-thinking-v158](../SOURCES.md#anthropic-a-thinking-v158) | [claude-models](../SOURCES.md#claude-models)、[claude-opus5](../SOURCES.md#claude-opus5)、[a-adaptive-v157](../SOURCES.md#a-adaptive-v157)、[anthropic-a-thinking-v158](../SOURCES.md#anthropic-a-thinking-v158) | partial | `8e0685c775c05ce4b4682a8d41ac3ccc423c6bb714c01678a9a46518be4a3ce4` |
 
 ## 下次更新核查
 
@@ -189,6 +189,11 @@
 - `compute/providers/anthropic-claude.json`。官方 Claude Code 模型配置描述订阅渠道可配置名称，原厂 Messages 独立合同不能证明桥接套餐输出上限与费用。 [claude-code-model-20261226](../SOURCES.md#claude-code-model-20261226) · [claude-opus5](../SOURCES.md#claude-opus5)
 - `compute/providers/anthropic.json`。现行型号表支持自适应思考，批量 Beta 扩展输出单独计。原厂计价表核对标准或首档输入 5、输出 25 美元/百万 token，以及 5 分钟、1 小时缓存写入与命中。 [a-adaptive-v157](../SOURCES.md#a-adaptive-v157) · [claude-opus5](../SOURCES.md#claude-opus5) · [a-price-v157](../SOURCES.md#a-price-v157)
 - `compute/model-specs/anthropic.json`。现行型号表支持自适应思考，批量 Beta 扩展输出单独计。 [a-adaptive-v157](../SOURCES.md#a-adaptive-v157) · [claude-opus5](../SOURCES.md#claude-opus5)
+
+## 2026-12-26 批次 158 复核
+
+- `compute/providers/anthropic.json`。Messages 2026-10-21 不接受 temperature、top_p、top_k。较早版本只允许窄范围中性值且不能同时传前两者。预设省略采样。 [anthropic-a-thinking-v158](../SOURCES.md#anthropic-a-thinking-v158)
+- `compute/model-specs/anthropic.json`。Messages 2026-10-21 不接受 temperature、top_p、top_k。较早版本只允许窄范围中性值且不能同时传前两者。预设省略采样。 [anthropic-a-thinking-v158](../SOURCES.md#anthropic-a-thinking-v158)
 
 <!-- source-metadata:start -->
 ```json

@@ -26,7 +26,7 @@ Medium 3.5 在原厂 API 同时提供 `mistral-medium-3-5`、`mistral-medium-lat
 <!-- source-details: {"config":"compute/providers/mistral.json","id":"mistral-medium-3-5"} -->
 ```json
 {
-  "contextWindow": 262144,
+  "contextWindow": 256000,
   "serviceType": [
     "chat"
   ],
@@ -48,7 +48,7 @@ Medium 3.5 在原厂 API 同时提供 `mistral-medium-3-5`、`mistral-medium-lat
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mistral-medium-3-5` | 262144 / 未声明 | USD：1.5 / 7.5 | `inputPrice`→[mistral-medium](../SOURCES.md#mistral-medium)、`modelName`→[mistral-medium-v150](../SOURCES.md#mistral-medium-v150)、`outputPrice`→[mistral-medium](../SOURCES.md#mistral-medium) | [mistral-medium](../SOURCES.md#mistral-medium)、[mistral-medium-v150](../SOURCES.md#mistral-medium-v150)、[m-med-v151](../SOURCES.md#m-med-v151)、[m-chat-api-v157](../SOURCES.md#m-chat-api-v157) | partial | `d76a38877b1fb60cfa4ddc2b6c0d3fdce30c2014a3d1ea9831affffd5455de41` |
+| `mistral-medium-3-5` | 256000 / 未声明 | USD：1.5 / 7.5 | `inputPrice`→[mistral-medium](../SOURCES.md#mistral-medium)、`modelName`→[mistral-medium-v150](../SOURCES.md#mistral-medium-v150)、`outputPrice`→[mistral-medium](../SOURCES.md#mistral-medium)、`contextWindow`→[mistral-m-medium-v158](../SOURCES.md#mistral-m-medium-v158) | [mistral-medium](../SOURCES.md#mistral-medium)、[mistral-medium-v150](../SOURCES.md#mistral-medium-v150)、[m-med-v151](../SOURCES.md#m-med-v151)、[m-chat-api-v157](../SOURCES.md#m-chat-api-v157)、[mistral-m-medium-v158](../SOURCES.md#mistral-m-medium-v158) | partial | `88b6a8ec56956a14a22c1ab41fc9e5963ce5f063a711dfb5f46d22c3943cd020` |
 
 ## 下次更新核查
 
@@ -61,6 +61,10 @@ Medium 3.5 在原厂 API 同时提供 `mistral-medium-3-5`、`mistral-medium-lat
 ## 2026-12-26 批次 157 复核
 
 - `compute/providers/mistral.json`。同一 Medium 3.5 卡覆盖 26.04 版本及原厂浮动别名，预计 2027-04-30 退役。移除固定采样值以遵循原厂动态默认。 [m-med-v151](../SOURCES.md#m-med-v151) · [m-chat-api-v157](../SOURCES.md#m-chat-api-v157) · [mistral-medium](../SOURCES.md#mistral-medium)
+
+## 2026-12-26 批次 158 复核
+
+- `compute/providers/mistral.json`。原厂型号卡列出精确请求名及 256K 上下文，采用十进制 256000 的保守接入预算。 [mistral-m-medium-v158](../SOURCES.md#mistral-m-medium-v158)
 
 <!-- source-metadata:start -->
 ```json

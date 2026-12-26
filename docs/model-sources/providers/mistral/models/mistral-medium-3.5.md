@@ -26,7 +26,7 @@
 <!-- source-details: {"config":"compute/model-specs/mistral.json","id":"mistral-medium-3.5"} -->
 ```json
 {
-  "spec.contextWindow": 262144,
+  "spec.contextWindow": 256000,
   "spec.serviceType": [
     "chat"
   ],
@@ -46,7 +46,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mistral-medium-3.5` | 262144 / 未声明 | 非计价主数据 | `spec.contextWindow`→[m-med-v151](../SOURCES.md#m-med-v151)、`spec.supportsReasoning`→[m-med-v151](../SOURCES.md#m-med-v151) | [mistral-models](../SOURCES.md#mistral-models)、[m-med-v151](../SOURCES.md#m-med-v151)、[m-think-v151](../SOURCES.md#m-think-v151)、[m-chat-api-v157](../SOURCES.md#m-chat-api-v157) | partial | `e14f5d2b3594c61230876319026d281276c603fd68c4e64913d98e2610ef70e8` |
+| `mistral-medium-3.5` | 256000 / 未声明 | 非计价主数据 | `spec.contextWindow`→[m-med-v151](../SOURCES.md#m-med-v151)、`spec.supportsReasoning`→[m-med-v151](../SOURCES.md#m-med-v151) | [mistral-models](../SOURCES.md#mistral-models)、[m-med-v151](../SOURCES.md#m-med-v151)、[m-think-v151](../SOURCES.md#m-think-v151)、[m-chat-api-v157](../SOURCES.md#m-chat-api-v157)、[mistral-m-medium-v158](../SOURCES.md#mistral-m-medium-v158) | partial | `304681819e9392a81b90727e5dd616908373f6084754097ef5e9d0a5167a7a5e` |
 
 ## 下次更新核查
 
@@ -59,6 +59,10 @@
 ## 2026-12-26 批次 157 复核
 
 - `compute/model-specs/mistral.json`。同一 Medium 3.5 卡覆盖 26.04 版本及原厂浮动别名，预计 2027-04-30 退役。移除固定采样值以遵循原厂动态默认。 [m-med-v151](../SOURCES.md#m-med-v151) · [m-chat-api-v157](../SOURCES.md#m-chat-api-v157)
+
+## 2026-12-26 批次 158 复核
+
+- `compute/model-specs/mistral.json`。本地共享键为 mistral-medium-3.5，原厂请求名为 mistral-medium-3-5 或 mistral-medium-latest。窗口 256K 按 256000 作兼容预算。 [mistral-m-medium-v158](../SOURCES.md#mistral-m-medium-v158)
 
 <!-- source-metadata:start -->
 ```json

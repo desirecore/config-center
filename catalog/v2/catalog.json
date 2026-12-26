@@ -735,7 +735,6 @@
           "chat",
           "computer_use"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
         "description": "Anthropic 高智能高速度模型，适合编码、工具使用和智能体任务"
       },
@@ -751,7 +750,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning",
             "description"
           ],
@@ -885,7 +883,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 0.3,
         "description": "Baichuan-M3-Plus，32K 上下文"
       },
       "routing": {},
@@ -899,7 +896,6 @@
             "contextWindow",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "description"
           ],
           "extraKeys": []
@@ -935,7 +931,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 0.3,
         "description": "Baichuan-M3，32K 上下文"
       },
       "routing": {},
@@ -949,7 +944,6 @@
             "contextWindow",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "description"
           ],
           "extraKeys": []
@@ -984,7 +978,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 0.3,
         "description": "Baichuan-M2-Plus，32K 上下文"
       },
       "routing": {},
@@ -998,7 +991,6 @@
             "contextWindow",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "description"
           ],
           "extraKeys": []
@@ -1032,7 +1024,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 0.3,
         "description": "Baichuan-M2，32K 上下文"
       },
       "routing": {},
@@ -1046,7 +1037,6 @@
             "contextWindow",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "description"
           ],
           "extraKeys": []
@@ -1742,7 +1732,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 0.3,
         "description": "Cohere Command A 文本模型，256K 上下文，支持 RAG 和工具调用"
       },
       "routing": {},
@@ -1757,7 +1746,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "description"
           ],
           "extraKeys": []
@@ -1794,7 +1782,6 @@
         "serviceType": [
           "fast"
         ],
-        "defaultTemperature": 0.3,
         "description": "Cohere 小型高速对话模型，适合高吞吐、低延迟场景"
       },
       "routing": {},
@@ -1809,7 +1796,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "description"
           ],
           "extraKeys": []
@@ -2035,7 +2021,6 @@
           "chat",
           "reasoning"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
         "description": "DeepSeek V4 Pro 0813 版本，1.6T MoE 架构，100 万上下文"
       },
@@ -2068,7 +2053,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning",
             "extra",
             "description"
@@ -2357,8 +2341,6 @@
         "canonicalModelId": "deepseek-v4-flash-0731"
       },
       "facts": {
-        "contextWindow": 1000000,
-        "maxOutputTokens": 384000,
         "capabilities": [
           "chat",
           "code",
@@ -2371,9 +2353,8 @@
           "chat",
           "reasoning"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
-        "description": "DeepSeek V4 Flash 0731 固定版本，100 万上下文"
+        "description": "DeepSeek V4 Flash 0731 固定版本，限额由实际部署或接入渠道决定。"
       },
       "routing": {
         "tier": "lightweight",
@@ -2399,11 +2380,8 @@
         },
         "projection": {
           "specKeys": [
-            "contextWindow",
-            "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning",
             "extra",
             "description"
@@ -3351,7 +3329,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       },
       "routing": {},
@@ -3366,7 +3343,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning"
           ],
           "extraKeys": []
@@ -3404,7 +3380,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       },
       "routing": {},
@@ -3419,7 +3394,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning"
           ],
           "extraKeys": []
@@ -3451,7 +3425,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       },
       "routing": {},
@@ -3466,7 +3439,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning"
           ],
           "extraKeys": []
@@ -3511,7 +3483,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       },
       "routing": {},
@@ -3526,7 +3497,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning"
           ],
           "extraKeys": []
@@ -4599,7 +4569,9 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "checkedAt": "2026-12-26",
+        "evidence": "https://platform.minimax.cn/docs/faq/models.md"
       },
       "metadata": {
         "recordedExtra": {},
@@ -4617,7 +4589,11 @@
         "sourceFile": "compute/model-specs/minimax.json",
         "legacyIdentity": {
           "displayName": "MiniMax M2.7",
-          "family": "minimax-m2.7"
+          "match": {
+            "exact": [
+              "MiniMax-M2.7"
+            ]
+          }
         },
         "recordedFacts": {
           "minimaxApiRetirement": {
@@ -4649,7 +4625,6 @@
           "chat",
           "reasoning"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       },
       "routing": {},
@@ -4664,7 +4639,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning"
           ],
           "extraKeys": []
@@ -4705,7 +4679,9 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "checkedAt": "2026-12-26",
+        "evidence": "https://platform.minimax.cn/docs/faq/models.md"
       },
       "metadata": {
         "recordedExtra": {},
@@ -4722,7 +4698,11 @@
         "sourceFile": "compute/model-specs/minimax.json",
         "legacyIdentity": {
           "displayName": "MiniMax M2",
-          "family": "minimax-m2"
+          "match": {
+            "exact": [
+              "MiniMax-M2"
+            ]
+          }
         }
       }
     },
@@ -4750,7 +4730,9 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "checkedAt": "2026-12-26",
+        "evidence": "https://platform.minimax.cn/docs/faq/models.md"
       },
       "metadata": {
         "recordedExtra": {},
@@ -4768,7 +4750,6 @@
         "sourceFile": "compute/model-specs/minimax.json",
         "legacyIdentity": {
           "displayName": "MiniMax M2.7 高速版",
-          "family": "minimax-m2.7",
           "match": {
             "exact": [
               "MiniMax-M2.7-highspeed"
@@ -4809,7 +4790,9 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "checkedAt": "2026-12-26",
+        "evidence": "https://platform.minimax.cn/docs/faq/models.md"
       },
       "metadata": {
         "recordedExtra": {},
@@ -4827,7 +4810,6 @@
         "sourceFile": "compute/model-specs/minimax.json",
         "legacyIdentity": {
           "displayName": "MiniMax M2.5 高速版",
-          "family": "minimax-m2.5",
           "match": {
             "exact": [
               "MiniMax-M2.5-highspeed"
@@ -4867,7 +4849,9 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "checkedAt": "2026-12-26",
+        "evidence": "https://platform.minimax.cn/docs/faq/models.md"
       },
       "metadata": {
         "recordedExtra": {},
@@ -4885,7 +4869,6 @@
         "sourceFile": "compute/model-specs/minimax.json",
         "legacyIdentity": {
           "displayName": "MiniMax M2.1",
-          "family": "minimax-m2.1",
           "match": {
             "exact": [
               "MiniMax-M2.1"
@@ -4918,7 +4901,9 @@
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical",
+        "checkedAt": "2026-12-26",
+        "evidence": "https://platform.minimax.cn/docs/faq/models.md"
       },
       "metadata": {
         "recordedExtra": {},
@@ -4936,7 +4921,6 @@
         "sourceFile": "compute/model-specs/minimax.json",
         "legacyIdentity": {
           "displayName": "MiniMax M2.1 高速版",
-          "family": "minimax-m2.1",
           "match": {
             "exact": [
               "MiniMax-M2.1-highspeed"
@@ -4996,8 +4980,6 @@
         "canonicalModelId": "MiniMax-Text-01"
       },
       "facts": {
-        "contextWindow": 1000000,
-        "maxOutputTokens": 131072,
         "capabilities": [
           "chat",
           "reasoning",
@@ -5007,8 +4989,7 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 0.1,
-        "description": "MiniMax-Text-01，训练上下文 100 万 token，公开权重支持最长 400 万 token 推理。历史预设采用保守预算。"
+        "description": "MiniMax-Text-01 公开权重的训练上下文为 100 万 token，权重推理可扩展至 400 万。旧托管 API 的窗口、输出限额及采样值未获确认。"
       },
       "routing": {},
       "lifecycle": {
@@ -5018,11 +4999,8 @@
         "recordedExtra": {},
         "projection": {
           "specKeys": [
-            "contextWindow",
-            "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "description"
           ],
           "extraKeys": []
@@ -6502,7 +6480,7 @@
         "canonicalModelId": "mistral-medium-3.5"
       },
       "facts": {
-        "contextWindow": 262144,
+        "contextWindow": 256000,
         "capabilities": [
           "chat",
           "reasoning",
@@ -6608,7 +6586,7 @@
         "canonicalModelId": "mistral-small-latest"
       },
       "facts": {
-        "contextWindow": 262144,
+        "contextWindow": 256000,
         "capabilities": [
           "chat",
           "code",
@@ -7110,7 +7088,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       },
       "routing": {},
@@ -7125,7 +7102,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning"
           ],
           "extraKeys": []
@@ -7938,7 +7914,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       },
       "routing": {
@@ -7969,7 +7944,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning"
           ],
           "extraKeys": []
@@ -8009,7 +7983,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       },
       "routing": {
@@ -8040,7 +8013,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning"
           ],
           "extraKeys": []
@@ -8078,7 +8050,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       },
       "routing": {},
@@ -8093,7 +8064,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning"
           ],
           "extraKeys": []
@@ -8125,7 +8095,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       },
       "routing": {},
@@ -8140,7 +8109,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning"
           ],
           "extraKeys": []
@@ -8713,7 +8681,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
         "description": "OpenAI GPT-5.2 Pro 专业版，最高性能"
       },
@@ -8729,7 +8696,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning",
             "description"
           ],
@@ -10410,7 +10376,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
         "description": "Qwen3.7 Max，纯文本模型，100 万上下文，131072 最大输出；当前版本等同 2026-05-20 快照"
       },
@@ -10426,7 +10391,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning",
             "description"
           ],
@@ -10795,8 +10759,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 0.6,
-        "defaultTopP": 0.95,
         "supportsReasoning": true,
         "description": "通义千问 Qwen3.8 Max 稳定版，100 万上下文，支持视觉与视频理解"
       },
@@ -10829,8 +10791,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
-            "defaultTopP",
             "supportsReasoning",
             "description"
           ],
@@ -10875,8 +10835,6 @@
           "reasoning",
           "vision"
         ],
-        "defaultTemperature": 0.6,
-        "defaultTopP": 0.95,
         "supportsReasoning": true,
         "description": "通义千问 Qwen3.8 Flash，高性价比多模态推理模型，支持 100 万上下文及文本、图像、视频输入"
       },
@@ -10913,8 +10871,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
-            "defaultTopP",
             "supportsReasoning",
             "extra",
             "releasedAt",
@@ -11045,7 +11001,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
         "description": "通义千问 Qwen3.7 Plus 高性价比多模态模型，100 万上下文"
       },
@@ -11078,7 +11033,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning",
             "description"
           ],
@@ -11329,7 +11283,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 0.6,
         "supportsReasoning": true
       },
       "routing": {},
@@ -11344,7 +11297,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning"
           ],
           "extraKeys": []
@@ -11379,7 +11331,6 @@
           "chat",
           "vision"
         ],
-        "defaultTemperature": 0.6,
         "supportsReasoning": true
       },
       "routing": {},
@@ -11394,7 +11345,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning"
           ],
           "extraKeys": []
@@ -11429,7 +11379,6 @@
           "chat",
           "vision"
         ],
-        "defaultTemperature": 0.6,
         "supportsReasoning": true,
         "description": "通义千问3.6 Flash，高性价比多模态模型，100万上下文"
       },
@@ -11445,7 +11394,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning",
             "description"
           ],
@@ -11532,7 +11480,6 @@
         "serviceType": [
           "vision"
         ],
-        "defaultTemperature": 0.7,
         "description": "通义千问3代视觉模型Plus版，支持图像理解"
       },
       "routing": {},
@@ -11547,7 +11494,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "description"
           ],
           "extraKeys": []
@@ -12377,7 +12323,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 0.7,
         "description": "Qwen3.5 35B-A3B MoE 模型（35B 总参/3B 激活），262144 token 上下文",
         "maxInputTokens": 258048
       },
@@ -12393,7 +12338,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "description"
           ],
           "extraKeys": []
@@ -12429,7 +12373,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 0.7,
         "description": "Qwen3.5 27B Dense 模型，262144 token 上下文",
         "maxInputTokens": 258048
       },
@@ -12445,7 +12388,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "description"
           ],
           "extraKeys": []
@@ -12470,7 +12412,6 @@
       },
       "facts": {
         "contextWindow": 262144,
-        "maxOutputTokens": 262144,
         "capabilities": [
           "chat",
           "code",
@@ -12493,7 +12434,6 @@
         "projection": {
           "specKeys": [
             "contextWindow",
-            "maxOutputTokens",
             "capabilities",
             "serviceType",
             "defaultTemperature",
@@ -12522,7 +12462,6 @@
       },
       "facts": {
         "contextWindow": 262144,
-        "maxOutputTokens": 262144,
         "capabilities": [
           "chat",
           "code",
@@ -12546,7 +12485,6 @@
         "projection": {
           "specKeys": [
             "contextWindow",
-            "maxOutputTokens",
             "capabilities",
             "serviceType",
             "defaultTemperature",
@@ -12811,7 +12749,6 @@
         "sourceFile": "compute/model-specs/stability.json",
         "legacyIdentity": {
           "displayName": "Stable Diffusion 3.5 Large",
-          "family": "stable-diffusion-3",
           "match": {
             "exact": [
               "stable-diffusion-3.5-large",
@@ -12915,12 +12852,11 @@
         "serviceType": [
           "chat"
         ],
-        "description": "Tencent Hy4 Preview，通过 TokenHub 提供；既有 Hunyuan Provider 端点可用性尚未确认",
-        "contextWindow": 1048576
+        "description": "Tencent Hy4 Preview，通过 TokenHub 提供；既有 Hunyuan Provider 端点可用性尚未确认"
       },
       "routing": {},
       "lifecycle": {
-        "status": "unknown"
+        "status": "historical"
       },
       "metadata": {
         "recordedExtra": {},
@@ -12929,7 +12865,6 @@
             "capabilities",
             "serviceType",
             "description",
-            "contextWindow",
             "releasedAt"
           ],
           "extraKeys": []
@@ -12937,7 +12872,6 @@
         "sourceFile": "compute/model-specs/tencent.json",
         "legacyIdentity": {
           "displayName": "Tencent Hy4 Preview",
-          "family": "hy4-preview",
           "match": {
             "exact": [
               "hy4-preview",
@@ -15254,7 +15188,6 @@
           "chat",
           "reasoning"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       },
       "routing": {},
@@ -15269,7 +15202,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning"
           ],
           "extraKeys": []
@@ -15593,7 +15525,6 @@
           "chat",
           "reasoning"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
         "description": "小米 MiMo 旗舰推理模型，支持文本/工具调用"
       },
@@ -15626,7 +15557,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning",
             "description"
           ],
@@ -15635,11 +15565,9 @@
         "sourceFile": "compute/model-specs/xiaomi.json",
         "legacyIdentity": {
           "displayName": "MiMo V2.5 Pro",
-          "family": "mimo-v2.5-pro",
           "match": {
-            "patterns": [
-              "mimo-v2.5-pro*",
-              "mimo-v2-5-pro*"
+            "exact": [
+              "mimo-v2.5-pro"
             ]
           }
         }
@@ -16266,8 +16194,6 @@
         "canonicalModelId": "spark-x"
       },
       "facts": {
-        "contextWindow": 65536,
-        "maxOutputTokens": 131072,
         "capabilities": [
           "chat",
           "reasoning",
@@ -16281,7 +16207,7 @@
         ],
         "defaultTemperature": 1.2,
         "supportsReasoning": true,
-        "description": "讯飞星火 X2，/x2 接入合同：输入 65536 / 输出 131072；spark-x 同名在 /v2 上指向 X1.5，不能复用本输出限制"
+        "description": "讯飞星火推理模型的兼容标识。相同请求名在 /x2 和 /v2 下对应不同版本与输出限制。"
       },
       "routing": {},
       "lifecycle": {
@@ -16291,8 +16217,6 @@
         "recordedExtra": {},
         "projection": {
           "specKeys": [
-            "contextWindow",
-            "maxOutputTokens",
             "capabilities",
             "serviceType",
             "defaultTemperature",
@@ -16320,7 +16244,6 @@
         "canonicalModelId": "4.0Ultra"
       },
       "facts": {
-        "contextWindow": 32768,
         "maxOutputTokens": 32768,
         "capabilities": [
           "chat",
@@ -16331,7 +16254,8 @@
           "chat"
         ],
         "defaultTemperature": 1,
-        "description": "讯飞星火 4.0 Ultra，X1.5 快思考模式，支持函数调用"
+        "description": "讯飞星火 4.0 Ultra，X1.5 快思考模式，支持函数调用",
+        "maxInputTokens": 32768
       },
       "routing": {},
       "lifecycle": {
@@ -16341,7 +16265,6 @@
         "recordedExtra": {},
         "projection": {
           "specKeys": [
-            "contextWindow",
             "maxOutputTokens",
             "capabilities",
             "serviceType",
@@ -16461,8 +16384,8 @@
         "canonicalModelId": "glm-5.3"
       },
       "facts": {
-        "contextWindow": 1048576,
-        "maxOutputTokens": 131072,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
         "capabilities": [
           "chat",
           "reasoning",
@@ -16477,8 +16400,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
-        "defaultTopP": 0.95,
         "supportsReasoning": true,
         "description": "智谱 GLM-5.3 大推理模型，面向复杂软件工程与长程 Agent 任务，100 万上下文；强制思考，无法关闭",
         "constraints": {
@@ -16513,8 +16434,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
-            "defaultTopP",
             "supportsReasoning",
             "description",
             "extra",
@@ -16559,8 +16478,8 @@
         "canonicalModelId": "glm-5.3-flash"
       },
       "facts": {
-        "contextWindow": 1048576,
-        "maxOutputTokens": 131072,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
         "capabilities": [
           "chat",
           "reasoning",
@@ -16578,8 +16497,6 @@
           "reasoning",
           "vision"
         ],
-        "defaultTemperature": 1,
-        "defaultTopP": 0.95,
         "supportsReasoning": true,
         "description": "智谱 GLM-5.3-Flash 原生多模态模型，混合稀疏与线性注意力，面向高效编码与长程 Agent 任务，100 万上下文；强制思考，无法关闭",
         "constraints": {
@@ -16614,8 +16531,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
-            "defaultTopP",
             "supportsReasoning",
             "description",
             "extra",
@@ -16660,7 +16575,7 @@
         "canonicalModelId": "glm-5.2"
       },
       "facts": {
-        "contextWindow": 1048576,
+        "contextWindow": 1000000,
         "maxOutputTokens": 128000,
         "capabilities": [
           "reasoning",
@@ -16748,7 +16663,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       },
       "routing": {
@@ -16780,7 +16694,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning"
           ],
           "extraKeys": []
@@ -16815,7 +16728,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       },
       "routing": {},
@@ -16830,7 +16742,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning"
           ],
           "extraKeys": []
@@ -16863,7 +16774,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       },
       "routing": {},
@@ -16878,7 +16788,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning"
           ],
           "extraKeys": []
@@ -16911,7 +16820,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       },
       "routing": {},
@@ -16926,7 +16834,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning"
           ],
           "extraKeys": []
@@ -16958,7 +16865,6 @@
         "serviceType": [
           "chat"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true
       },
       "routing": {},
@@ -16973,7 +16879,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning"
           ],
           "extraKeys": []
@@ -17042,7 +16947,6 @@
         "serviceType": [
           "vision"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
         "description": "智谱首个多模态 Coding 基座模型，支持视频、图像、文本和文件输入"
       },
@@ -17058,7 +16962,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "supportsReasoning",
             "description"
           ],
@@ -17096,7 +16999,6 @@
         "serviceType": [
           "vision"
         ],
-        "defaultTemperature": 1,
         "description": "智谱GLM-4.6V多模态版，106B/12B MoE，支持图像视频理解"
       },
       "routing": {},
@@ -17111,7 +17013,6 @@
             "maxOutputTokens",
             "capabilities",
             "serviceType",
-            "defaultTemperature",
             "description"
           ],
           "extraKeys": []
@@ -22091,14 +21992,7 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.85,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/baichuan.json#Baichuan-M3-Plus",
-              "verification": "inherited-not-reverified"
-            }
-          },
+          "overrides": {},
           "request": {},
           "billing": [
             {
@@ -22144,8 +22038,6 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
@@ -22162,14 +22054,7 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.85,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/baichuan.json#Baichuan-M3",
-              "verification": "inherited-not-reverified"
-            }
-          },
+          "overrides": {},
           "request": {},
           "billing": [
             {
@@ -22208,8 +22093,6 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": []
@@ -22224,14 +22107,7 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.85,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/baichuan.json#Baichuan-M2-Plus",
-              "verification": "inherited-not-reverified"
-            }
-          },
+          "overrides": {},
           "request": {},
           "billing": [
             {
@@ -22277,8 +22153,6 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
@@ -22295,14 +22169,7 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.85,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/baichuan.json#Baichuan-M2",
-              "verification": "inherited-not-reverified"
-            }
-          },
+          "overrides": {},
           "request": {},
           "billing": [
             {
@@ -22341,8 +22208,6 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": []
@@ -22853,14 +22718,7 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.75,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/cohere.json#command-a-03-2025",
-              "verification": "inherited-not-reverified"
-            }
-          },
+          "overrides": {},
           "request": {},
           "billing": [
             {
@@ -22869,7 +22727,7 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -22877,7 +22735,7 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
@@ -22907,8 +22765,6 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
@@ -22925,14 +22781,7 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.75,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/cohere.json#command-r7b-12-2024",
-              "verification": "inherited-not-reverified"
-            }
-          },
+          "overrides": {},
           "request": {},
           "billing": [
             {
@@ -22941,7 +22790,7 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -22949,7 +22798,7 @@
               "currency": "USD",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.pricingNotes",
@@ -22979,8 +22828,6 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
@@ -22997,14 +22844,7 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {
-            "maxOutputTokens": {
-              "value": 0,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/cohere.json#embed-v4.0",
-              "verification": "inherited-not-reverified"
-            }
-          },
+          "overrides": {},
           "request": {
             "constraints": {
               "defaultDimension": 1536
@@ -23012,24 +22852,8 @@
           },
           "billing": [
             {
-              "sourceKey": "inputPrice",
-              "amount": 0.12,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 0,
-              "currency": "USD",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
               "sourceKey": "extra.pricingNotes",
-              "amount": "Embedding models are priced by embedded tokens; price is per 1M tokens. Compatibility API 不接受 dimensions 参数；返回默认维度，多维度选择需原生 Embed API。",
+              "amount": "按嵌入输入 token 计费。兼容端点的 Embed 4 公开单价未确认。兼容 API 不接受 dimensions 参数，维度选择使用原生 Embed API。",
               "currency": "USD",
               "unit": "annotation",
               "verification": "inherited-not-reverified"
@@ -23051,10 +22875,7 @@
                 "serviceType",
                 "description",
                 "contextWindow",
-                "maxOutputTokens",
                 "capabilities",
-                "inputPrice",
-                "outputPrice",
                 "extra"
               ],
               "extraKeys": [
@@ -23295,7 +23116,14 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {},
+          "overrides": {
+            "contextWindow": {
+              "value": 128000,
+              "reason": "北京同步向量单条文本上限",
+              "evidence": "https://help.aliyun.com/zh/model-studio/embedding",
+              "verification": "officially-verified-access-contract"
+            }
+          },
           "request": {},
           "billing": [
             {
@@ -23304,15 +23132,7 @@
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 0,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -23332,7 +23152,6 @@
                 "serviceType",
                 "description",
                 "inputPrice",
-                "outputPrice",
                 "contextWindow"
               ],
               "extraKeys": []
@@ -23347,7 +23166,14 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {},
+          "overrides": {
+            "contextWindow": {
+              "value": 128000,
+              "reason": "北京同步向量单条文本上限",
+              "evidence": "https://help.aliyun.com/zh/model-studio/embedding",
+              "verification": "officially-verified-access-contract"
+            }
+          },
           "request": {},
           "billing": [
             {
@@ -23356,15 +23182,7 @@
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 0,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -23384,7 +23202,6 @@
                 "serviceType",
                 "description",
                 "inputPrice",
-                "outputPrice",
                 "contextWindow"
               ],
               "extraKeys": []
@@ -23492,6 +23309,7 @@
           "request": {
             "reasoning": {
               "supportedEfforts": [
+                "none",
                 "low",
                 "medium",
                 "xhigh"
@@ -23554,8 +23372,6 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
@@ -23606,6 +23422,7 @@
           "request": {
             "reasoning": {
               "supportedEfforts": [
+                "none",
                 "low",
                 "medium",
                 "xhigh"
@@ -23668,8 +23485,6 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
@@ -23701,18 +23516,6 @@
                 "tool_use",
                 "agent"
               ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/dashscope.json#qwen3.7-max",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTemperature": {
-              "value": 0.6,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/dashscope.json#qwen3.7-max",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 0.95,
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/dashscope.json#qwen3.7-max",
               "verification": "inherited-not-reverified"
@@ -23764,8 +23567,6 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
@@ -23803,18 +23604,6 @@
                 "agent",
                 "vision"
               ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/dashscope.json#qwen3.7-plus",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTemperature": {
-              "value": 0.6,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/dashscope.json#qwen3.7-plus",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 0.95,
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/dashscope.json#qwen3.7-plus",
               "verification": "inherited-not-reverified"
@@ -23883,8 +23672,6 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
@@ -23902,14 +23689,7 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.95,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/dashscope.json#qwen3.6-flash",
-              "verification": "inherited-not-reverified"
-            }
-          },
+          "overrides": {},
           "request": {},
           "billing": [
             {
@@ -23969,8 +23749,6 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
@@ -24055,14 +23833,7 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.8,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/dashscope.json#qwen3-vl-plus",
-              "verification": "inherited-not-reverified"
-            }
-          },
+          "overrides": {},
           "request": {},
           "billing": [
             {
@@ -24128,8 +23899,6 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
@@ -25604,7 +25373,9 @@
             "reasoning": {
               "supportedEfforts": [
                 "none",
-                "high"
+                "low",
+                "high",
+                "xhigh"
               ],
               "defaultEffort": "high"
             }
@@ -26629,18 +26400,6 @@
               "reason": "直连沿用原有规划窗口，原厂仅给出独立输入和输出上限",
               "evidence": "https://aistudio.google.com/docs/models/gemini-3.1-flash-lite.md",
               "verification": "local-policy-not-vendor-limit-proof"
-            },
-            "defaultTemperature": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/google.json#gemini-3.1-flash-lite",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 0.95,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/google.json#gemini-3.1-flash-lite",
-              "verification": "inherited-not-reverified"
             }
           },
           "request": {
@@ -26713,8 +26472,6 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
@@ -26739,14 +26496,7 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.95,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/google.json#gemini-3.1-pro-preview",
-              "verification": "inherited-not-reverified"
-            }
-          },
+          "overrides": {},
           "request": {},
           "billing": [
             {
@@ -26804,8 +26554,6 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
@@ -26823,14 +26571,7 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {
-            "defaultTopP": {
-              "value": 0.95,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/google.json#gemini-3-flash-preview",
-              "verification": "inherited-not-reverified"
-            }
-          },
+          "overrides": {},
           "request": {},
           "billing": [
             {
@@ -26888,8 +26629,6 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
@@ -34618,6 +34357,12 @@
               "reason": "按各公开路由的最小公布值作保守预算，实际限额随路由",
               "evidence": "https://openrouter.ai/api/v1/models/z-ai/glm-5.3/endpoints",
               "verification": "local-policy-not-vendor-limit-proof"
+            },
+            "maxOutputTokens": {
+              "value": 131072,
+              "reason": "该精确托管 ID 当前公开端点中最小的已发布输出上限",
+              "evidence": "https://openrouter.ai/api/v1/models/z-ai/glm-5.3/endpoints",
+              "verification": "officially-verified-access-contract"
             }
           },
           "request": {},
@@ -38159,15 +37904,9 @@
             },
             "contextWindow": {
               "value": 8192,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/siliconflow.json#BAAI/bge-m3",
-              "verification": "inherited-not-reverified"
-            },
-            "maxOutputTokens": {
-              "value": 0,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/siliconflow.json#BAAI/bge-m3",
-              "verification": "inherited-not-reverified"
+              "reason": "国内非 Pro 嵌入型号的单条文本输入长度",
+              "evidence": "https://www.siliconflow.cn/models/BAAI%2Fbge-m3",
+              "verification": "officially-verified-access-contract"
             },
             "capabilities": {
               "value": [
@@ -38188,14 +37927,6 @@
               "unit": "million-tokens",
               "direction": "input",
               "verification": "officially-verified-access-contract"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 0,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -38204,7 +37935,7 @@
           "metadata": {
             "attributes": {
               "displayName": "BGE-M3 (硅基)",
-              "description": "多语言 Embedding 模型，支持 8K 上下文，免费版"
+              "description": "国内非 Pro 的多语言文本嵌入。单条输入最多 8192 token，输入计费项免费。"
             },
             "recordedExtra": {},
             "projection": {
@@ -38214,10 +37945,8 @@
                 "serviceType",
                 "description",
                 "contextWindow",
-                "maxOutputTokens",
                 "capabilities",
                 "inputPrice",
-                "outputPrice",
                 "extra"
               ],
               "extraKeys": []
@@ -39149,18 +38878,6 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/xai.json#grok-4.3",
               "verification": "inherited-not-reverified"
-            },
-            "defaultTemperature": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/xai.json#grok-4.3",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/xai.json#grok-4.3",
-              "verification": "inherited-not-reverified"
             }
           },
           "request": {
@@ -39251,8 +38968,6 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
@@ -39283,12 +38998,6 @@
                 "structured_output",
                 "long_context"
               ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/xai.json#grok-4.20-0309-reasoning",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 1,
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/xai.json#grok-4.20-0309-reasoning",
               "verification": "inherited-not-reverified"
@@ -39368,8 +39077,6 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
@@ -40114,6 +39821,12 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/xunfei.json#4.0Ultra",
               "verification": "inherited-not-reverified"
+            },
+            "maxInputTokens": {
+              "value": 32768,
+              "reason": "Ultra HTTP 最大输入 32K，按同页 32K 输出对应 32768 换算。",
+              "evidence": "https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html",
+              "verification": "officially-verified-independent-budget"
             }
           },
           "request": {},
@@ -40152,7 +39865,10 @@
                 "pricingNote"
               ]
             },
-            "sourceRecord": "compute/providers/xunfei.json#4.0Ultra"
+            "sourceRecord": "compute/providers/xunfei.json#4.0Ultra",
+            "compatibilityValues": {
+              "contextWindow": 32768
+            }
           }
         }
       ],
@@ -40368,7 +40084,14 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {},
+          "overrides": {
+            "contextWindow": {
+              "value": 1000000,
+              "reason": "模型卡 1M，国内 Anthropic 接入使用保守的客户端预算",
+              "evidence": "https://docs.bigmodel.cn/cn/guide/models/vlm/glm-5.3-flash.md",
+              "verification": "local-policy-not-vendor-limit-proof"
+            }
+          },
           "request": {
             "adaptiveThinking": true,
             "constraints": {
@@ -40434,8 +40157,6 @@
                 "maxOutputTokens",
                 "capabilities",
                 "serviceType",
-                "defaultTemperature",
-                "defaultTopP",
                 "description",
                 "extra",
                 "inputPrice",
@@ -40460,7 +40181,14 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {},
+          "overrides": {
+            "contextWindow": {
+              "value": 1000000,
+              "reason": "模型卡 1M，国内 Anthropic 接入使用保守的客户端预算",
+              "evidence": "https://docs.bigmodel.cn/cn/guide/models/text/glm-5.3.md",
+              "verification": "local-policy-not-vendor-limit-proof"
+            }
+          },
           "request": {
             "adaptiveThinking": true,
             "constraints": {
@@ -40526,8 +40254,6 @@
                 "maxOutputTokens",
                 "capabilities",
                 "serviceType",
-                "defaultTemperature",
-                "defaultTopP",
                 "description",
                 "extra",
                 "inputPrice",
@@ -40569,10 +40295,10 @@
               "verification": "inherited-not-reverified"
             },
             "maxOutputTokens": {
-              "value": 131072,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/zhipu.json#glm-5.2",
-              "verification": "inherited-not-reverified"
+              "value": 128000,
+              "reason": "模型说明给出 128K。国内 Anthropic 兼容通道按十进制采用保守的本地输出预算。",
+              "evidence": "https://docs.bigmodel.cn/cn/guide/models/text/glm-5.2.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "capabilities": {
               "value": [
@@ -40586,18 +40312,6 @@
                 "tool_use",
                 "agent"
               ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/zhipu.json#glm-5.2",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTemperature": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/zhipu.json#glm-5.2",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 0.95,
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/zhipu.json#glm-5.2",
               "verification": "inherited-not-reverified"
@@ -40627,7 +40341,7 @@
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "input",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "outputPrice",
@@ -40635,21 +40349,21 @@
               "currency": "CNY",
               "unit": "million-tokens",
               "direction": "output",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.cacheHitPrice",
               "amount": 2,
               "currency": "CNY",
               "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
-              "sourceKey": "extra.cacheStoragePrice",
-              "amount": 0,
+              "sourceKey": "extra.pricingNotes",
+              "amount": "国内按量 API 价格为元/百万 token。缓存存储当前限时免费，标准存储费率未公布。",
               "currency": "CNY",
-              "unit": "source-unit-unresolved",
-              "verification": "inherited-not-reverified"
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -40672,15 +40386,13 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
                 "cacheHitPrice",
-                "cacheStoragePrice",
                 "thinking",
-                "reasoning"
+                "reasoning",
+                "pricingNotes"
               ]
             },
             "sourceRecord": "compute/providers/zhipu.json#glm-5.2"
@@ -40704,16 +40416,10 @@
               "verification": "inherited-not-reverified"
             },
             "maxOutputTokens": {
-              "value": 131072,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/zhipu.json#glm-5.1",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 0.95,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/zhipu.json#glm-5.1",
-              "verification": "inherited-not-reverified"
+              "value": 128000,
+              "reason": "模型说明给出 128K。国内 Anthropic 兼容通道按十进制采用保守的本地输出预算。",
+              "evidence": "https://docs.bigmodel.cn/cn/guide/models/text/glm-5.1.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
           "request": {
@@ -40793,8 +40499,6 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
@@ -40825,10 +40529,10 @@
               "verification": "inherited-not-reverified"
             },
             "maxOutputTokens": {
-              "value": 131072,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/zhipu.json#glm-5-turbo",
-              "verification": "inherited-not-reverified"
+              "value": 128000,
+              "reason": "模型说明给出 128K。国内 Anthropic 兼容通道按十进制采用保守的本地输出预算。",
+              "evidence": "https://docs.bigmodel.cn/cn/guide/models/text/glm-5-turbo.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "capabilities": {
               "value": [
@@ -40841,12 +40545,6 @@
                 "agent",
                 "fast"
               ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/zhipu.json#glm-5-turbo",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 0.95,
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/zhipu.json#glm-5-turbo",
               "verification": "inherited-not-reverified"
@@ -40931,8 +40629,6 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
@@ -40964,16 +40660,10 @@
               "verification": "inherited-not-reverified"
             },
             "maxOutputTokens": {
-              "value": 131072,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/zhipu.json#glm-5",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 0.95,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/zhipu.json#glm-5",
-              "verification": "inherited-not-reverified"
+              "value": 128000,
+              "reason": "模型说明给出 128K。国内 Anthropic 兼容通道按十进制采用保守的本地输出预算。",
+              "evidence": "https://docs.bigmodel.cn/cn/guide/models/glm-5.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
           "request": {
@@ -41055,8 +40745,6 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
@@ -41088,10 +40776,10 @@
               "verification": "inherited-not-reverified"
             },
             "maxOutputTokens": {
-              "value": 131072,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/zhipu.json#glm-4.7",
-              "verification": "inherited-not-reverified"
+              "value": 128000,
+              "reason": "模型说明给出 128K。国内 Anthropic 兼容通道按十进制采用保守的本地输出预算。",
+              "evidence": "https://docs.bigmodel.cn/cn/guide/models/text/glm-4.7.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "capabilities": {
               "value": [
@@ -41104,12 +40792,6 @@
                 "tool_use",
                 "agent"
               ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/zhipu.json#glm-4.7",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 0.95,
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/zhipu.json#glm-4.7",
               "verification": "inherited-not-reverified"
@@ -41201,8 +40883,6 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
@@ -41240,10 +40920,10 @@
               "verification": "inherited-not-reverified"
             },
             "maxOutputTokens": {
-              "value": 131072,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/zhipu.json#glm-4.7-flashx",
-              "verification": "inherited-not-reverified"
+              "value": 128000,
+              "reason": "模型说明给出 128K。国内 Anthropic 兼容通道按十进制采用保守的本地输出预算。",
+              "evidence": "https://docs.bigmodel.cn/cn/guide/models/text/glm-4.7.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "capabilities": {
               "value": [
@@ -41256,18 +40936,6 @@
               "reason": "保留原接入标签；2026-10-05 按官网补 tool_use，其余标签未重新核验。",
               "evidence": "https://docs.bigmodel.cn/cn/guide/models/text/glm-4.7.md",
               "verification": "tool-use-officially-verified-other-tags-inherited"
-            },
-            "defaultTemperature": {
-              "value": 1,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/zhipu.json#glm-4.7-flashx",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 0.95,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/zhipu.json#glm-4.7-flashx",
-              "verification": "inherited-not-reverified"
             }
           },
           "request": {},
@@ -41325,8 +40993,6 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
@@ -41348,16 +41014,10 @@
           },
           "overrides": {
             "maxOutputTokens": {
-              "value": 131072,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/zhipu.json#glm-5v-turbo",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 0.95,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/zhipu.json#glm-5v-turbo",
-              "verification": "inherited-not-reverified"
+              "value": 128000,
+              "reason": "模型说明给出 128K。国内 Anthropic 兼容通道按十进制采用保守的本地输出预算。",
+              "evidence": "https://docs.bigmodel.cn/cn/guide/models/vlm/glm-5v-turbo.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
           "request": {
@@ -41445,8 +41105,6 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
@@ -41480,12 +41138,6 @@
                 "tool_use",
                 "reasoning"
               ],
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/zhipu.json#glm-4.6v",
-              "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 0.95,
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/zhipu.json#glm-4.6v",
               "verification": "inherited-not-reverified"
@@ -41576,8 +41228,6 @@
                 "capabilities",
                 "inputPrice",
                 "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
@@ -41610,10 +41260,10 @@
               "verification": "inherited-not-reverified"
             },
             "maxOutputTokens": {
-              "value": 131072,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/zhipu.json#glm-4.6",
-              "verification": "inherited-not-reverified"
+              "value": 128000,
+              "reason": "模型说明给出 128K。国内 Anthropic 兼容通道按十进制采用保守的本地输出预算。",
+              "evidence": "https://docs.bigmodel.cn/cn/guide/models/text/glm-4.6.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             },
             "capabilities": {
               "value": [
@@ -41628,12 +41278,6 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/providers/zhipu.json#glm-4.6",
               "verification": "inherited-not-reverified"
-            },
-            "defaultTopP": {
-              "value": 0.95,
-              "reason": "preserved-access-contract",
-              "evidence": "compute/providers/zhipu.json#glm-4.6",
-              "verification": "inherited-not-reverified"
             }
           },
           "request": {
@@ -41643,27 +41287,11 @@
           },
           "billing": [
             {
-              "sourceKey": "inputPrice",
-              "amount": 2,
+              "sourceKey": "extra.pricingNotes",
+              "amount": "现行国内价表未列 GLM-4.6 标准费率，以账号实际结算为准。",
               "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "input",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "outputPrice",
-              "amount": 8,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "direction": "output",
-              "verification": "inherited-not-reverified"
-            },
-            {
-              "sourceKey": "extra.cacheHitPrice",
-              "amount": 0.5,
-              "currency": "CNY",
-              "unit": "million-tokens",
-              "verification": "inherited-not-reverified"
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -41684,15 +41312,11 @@
                 "contextWindow",
                 "maxOutputTokens",
                 "capabilities",
-                "inputPrice",
-                "outputPrice",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra"
               ],
               "extraKeys": [
-                "cacheHitPrice",
-                "thinking"
+                "thinking",
+                "pricingNotes"
               ]
             },
             "sourceRecord": "compute/providers/zhipu.json#glm-4.6"
@@ -41952,8 +41576,8 @@
             },
             "maxOutputTokens": {
               "value": 65536,
-              "reason": "保留既有套餐的单次输出预算，不从北京按量 API 推定套餐上限",
-              "evidence": "compute/coding-plans/dashscope-coding.json#qwen3.7-plus",
+              "reason": "此值复现旧 Coding Plan 官方 OpenClaw 示例，并作为客户端预算",
+              "evidence": "https://help.aliyun.com/zh/model-studio/coding-plan-faq",
               "verification": "local-policy-not-vendor-limit-proof"
             }
           },
@@ -42858,7 +42482,20 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {},
+          "overrides": {
+            "contextWindow": {
+              "value": 1000000,
+              "reason": "沿用百炼 Token Plan 客户端预算。公开工具的不同协议设置不定义本入口硬上限。",
+              "evidence": "compute/coding-plans/dashscope-token-plan.json#deepseek-v4-flash-0731",
+              "verification": "local-policy-not-vendor-limit-proof"
+            },
+            "maxOutputTokens": {
+              "value": 384000,
+              "reason": "沿用百炼 Token Plan 客户端预算。公开工具的不同协议设置不定义本入口硬上限。",
+              "evidence": "compute/coding-plans/dashscope-token-plan.json#deepseek-v4-flash-0731",
+              "verification": "local-policy-not-vendor-limit-proof"
+            }
+          },
           "request": {
             "reasoning": {
               "supportedEfforts": [
@@ -42973,7 +42610,6 @@
                 "contextWindow",
                 "maxOutputTokens",
                 "capabilities",
-                "defaultTemperature",
                 "extra",
                 "source"
               ],
@@ -43050,7 +42686,6 @@
                 "contextWindow",
                 "maxOutputTokens",
                 "capabilities",
-                "defaultTemperature",
                 "extra",
                 "source"
               ],
@@ -45531,7 +45166,20 @@
             "kind": "exact",
             "reason": "exact-id-or-declared-alias"
           },
-          "overrides": {},
+          "overrides": {
+            "contextWindow": {
+              "value": 1048576,
+              "reason": "保留旧版国际套餐客户端预算。共享原厂参数调整不会改变此接入。",
+              "evidence": "https://docs.z.ai/devpack/latest-model.md",
+              "verification": "local-policy-not-vendor-limit-proof"
+            },
+            "maxOutputTokens": {
+              "value": 131072,
+              "reason": "保留旧版国际套餐客户端预算。共享原厂参数调整不会改变此接入。",
+              "evidence": "https://docs.z.ai/devpack/latest-model.md",
+              "verification": "local-policy-not-vendor-limit-proof"
+            }
+          },
           "request": {
             "adaptiveThinking": true,
             "constraints": {
@@ -45549,10 +45197,10 @@
           "billing": [
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "国内官方标准价，人民币/百万 tokens；Flash 限时优惠以控制台实际结算为准。",
+              "amount": "国际 Coding Plan 使用套餐额度，国内按量价表不适用。",
               "currency": "unknown",
               "unit": "annotation",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -45575,8 +45223,6 @@
                 "maxOutputTokens",
                 "capabilities",
                 "serviceType",
-                "defaultTemperature",
-                "defaultTopP",
                 "description",
                 "extra",
                 "source"
@@ -45618,6 +45264,18 @@
               "reason": "preserved-access-contract",
               "evidence": "compute/coding-plans/zhipu-coding.json#glm-5.3-flash",
               "verification": "inherited-not-reverified"
+            },
+            "contextWindow": {
+              "value": 1048576,
+              "reason": "保留旧版国际套餐客户端预算。共享原厂参数调整不会改变此接入。",
+              "evidence": "https://docs.z.ai/devpack/latest-model.md",
+              "verification": "local-policy-not-vendor-limit-proof"
+            },
+            "maxOutputTokens": {
+              "value": 131072,
+              "reason": "保留旧版国际套餐客户端预算。共享原厂参数调整不会改变此接入。",
+              "evidence": "https://docs.z.ai/devpack/latest-model.md",
+              "verification": "local-policy-not-vendor-limit-proof"
             }
           },
           "request": {
@@ -45657,8 +45315,6 @@
                 "contextWindow",
                 "maxOutputTokens",
                 "capabilities",
-                "defaultTemperature",
-                "defaultTopP",
                 "extra",
                 "source"
               ],

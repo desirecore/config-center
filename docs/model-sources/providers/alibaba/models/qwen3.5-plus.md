@@ -16,6 +16,10 @@
 - [compute/coding-plans/dashscope-coding.json](../access/coding-plans--dashscope-coding.md)
 - [compute/model-specs/qwen.json](../access/model-specs--qwen.md)
 
+## 2026-12-26 批次 158 复核
+
+**compute/model-specs/qwen.json** 官方兼容接口按思考模式和载荷分别取采样默认值，撤掉单一温度与 top_p 配置，由服务端按当前模式处理。原已核模型尺寸与按量费率保留。 [ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158)、[ali-qwen3-5-plus-20261226](../SOURCES.md#ali-qwen3-5-plus-20261226)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -76,8 +80,7 @@
     "agent",
     "vision"
   ],
-  "spec.supportsReasoning": true,
-  "spec.defaultTemperature": 0.6
+  "spec.supportsReasoning": true
 }
 ```
 <!-- source-details:end -->
@@ -86,7 +89,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.5-plus` | 1000000 / 65536 | 非计价主数据 | `id`→[ali-qwen3-5-plus-20261226](../SOURCES.md#ali-qwen3-5-plus-20261226)、`spec.contextWindow`→[ali-qwen3-5-plus-20261226](../SOURCES.md#ali-qwen3-5-plus-20261226)、`spec.maxOutputTokens`→[ali-qwen3-5-plus-20261226](../SOURCES.md#ali-qwen3-5-plus-20261226)、`spec.supportsReasoning`→[ali-qwen3-5-plus-20261226](../SOURCES.md#ali-qwen3-5-plus-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen3-5-plus-20261226](../SOURCES.md#ali-qwen3-5-plus-20261226) | partial | `65379800316faa89e331dad915274bc6bbb4bf07b939590645fee65b62017537` |
+| `qwen3.5-plus` | 1000000 / 65536 | 非计价主数据 | `id`→[ali-qwen3-5-plus-20261226](../SOURCES.md#ali-qwen3-5-plus-20261226)、`spec.contextWindow`→[ali-qwen3-5-plus-20261226](../SOURCES.md#ali-qwen3-5-plus-20261226)、`spec.maxOutputTokens`→[ali-qwen3-5-plus-20261226](../SOURCES.md#ali-qwen3-5-plus-20261226)、`spec.supportsReasoning`→[ali-qwen3-5-plus-20261226](../SOURCES.md#ali-qwen3-5-plus-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen3-5-plus-20261226](../SOURCES.md#ali-qwen3-5-plus-20261226)、[ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158) | partial | `a7c633f3e6dbb7475191b17d274fb8968bc759a21ba4b1a23266c6a3c2dc97ee` |
 
 ## 下次更新核查
 

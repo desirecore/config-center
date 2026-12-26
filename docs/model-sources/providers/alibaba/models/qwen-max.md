@@ -13,6 +13,10 @@
 
 - [compute/model-specs/qwen.json](../access/model-specs--qwen.md)
 
+## 2026-12-26 批次 158 复核
+
+**compute/model-specs/qwen.json** 兼容 API 明列 qwen-max 对应模式的温度 0.7。共享行记录的是该已知兼容默认或原已知模式的默认值，账号及路由另验。 [ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158)、[ali-qwen-max-20261226](../SOURCES.md#ali-qwen-max-20261226)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -48,7 +52,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen-max` | 32768 / 8192 | 非计价主数据 | `id`→[ali-qwen-max-20261226](../SOURCES.md#ali-qwen-max-20261226)、`spec.contextWindow`→[ali-qwen-max-20261226](../SOURCES.md#ali-qwen-max-20261226)、`spec.maxOutputTokens`→[ali-qwen-max-20261226](../SOURCES.md#ali-qwen-max-20261226) | [qwen-pricing](../SOURCES.md#qwen-pricing), [bailian-qwen-max-caps](../SOURCES.md#bailian-qwen-max-caps), [bailian-function-calling](../SOURCES.md#bailian-function-calling)、[ali-qwen-max-20261226](../SOURCES.md#ali-qwen-max-20261226) | partial | `0b0943664ad4fbcb94f1bf3e1f1e7cadd6187cdc93bef46015747317acf14a22` |
+| `qwen-max` | 32768 / 8192 | 非计价主数据 | `id`→[ali-qwen-max-20261226](../SOURCES.md#ali-qwen-max-20261226)、`spec.contextWindow`→[ali-qwen-max-20261226](../SOURCES.md#ali-qwen-max-20261226)、`spec.maxOutputTokens`→[ali-qwen-max-20261226](../SOURCES.md#ali-qwen-max-20261226)、`spec.defaultTemperature`→[ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158) | [qwen-pricing](../SOURCES.md#qwen-pricing)、[bailian-qwen-max-caps](../SOURCES.md#bailian-qwen-max-caps)、[bailian-function-calling](../SOURCES.md#bailian-function-calling)、[ali-qwen-max-20261226](../SOURCES.md#ali-qwen-max-20261226)、[ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158) | partial | `0b0943664ad4fbcb94f1bf3e1f1e7cadd6187cdc93bef46015747317acf14a22` |
 
 - 2026-10-05 工具调用核对：`spec.capabilities` 增加 `tool_use`。百炼型号页模型能力表：华北 2（北京）Function Calling 支持，新加坡（国际）不支持；Function Calling 指南的支持清单列有 Qwen-Max 系列。标签按北京地域记，国际站接入不适用。依据：[bailian-qwen-max-caps](../SOURCES.md#bailian-qwen-max-caps)、[bailian-function-calling](../SOURCES.md#bailian-function-calling)。本次只核对工具调用一项，其余标签仍是本仓产品标签，核验状态不变。
 

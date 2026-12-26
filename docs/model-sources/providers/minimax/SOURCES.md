@@ -383,6 +383,28 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
 
 [官方来源](https://huggingface.co/MiniMaxAI/MiniMax-Text-01)。核对公开权重的精确身份与上下文，独立于托管合同。
 
+## 批次 158 证据缺口复核
+
+### mm-messages-contract-v158
+
+[官方来源](https://platform.minimax.cn/docs/api-reference/text-anthropic-api.md)。原厂 Anthropic Messages 的逐模型参数表和工具选择。tool_choice 仅支持 auto，作用于使用此兼容协议的 M4。
+
+### mm-plan-budget-v158
+
+[官方来源](https://platform.minimax.cn/docs/m-plan/other-tools.md)。国内 M Plan 官方 Oh My Pi 配置的 M4 最大输出预算 131072，示例使用 api.minimax.cn/anthropic 与订阅专用凭据。该值作为客户端规划值，不代表每种配额与端点的硬限制。
+
+### mm-model-lifecycle-v158
+
+[官方来源](https://platform.minimax.cn/docs/faq/models.md)。已下线区列出 MiniMax M2.1、M2、M2.5、M2.7。M2.5 与 M2.7 的旧 M Plan 请求名另有转发说明，按量生命周期不能外推给第三方套餐。
+
+### mm-adaptive-mode-v158
+
+[官方来源](https://platform.minimax.cn/docs/guides/text-models-matrix.md)。现行 M4 两款、M3.1 Flash 和内部型号只支持 adaptive。M4 与高速版思考强制开启。
+
+### mm-text01-chat-v158
+
+[官方来源](https://huggingface.co/MiniMaxAI/MiniMax-Text-01)。原厂 MiniMax-Text-01 权重卡以 apply_chat_template 和 generate 演示文本对话，并区分 100 万训练上下文与 400 万权重推理扩展。仅核对权重能力，当前托管接口的限额与状态未知。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1157,6 +1179,56 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://huggingface.co/MiniMaxAI/MiniMax-Text-01",
       "contentSha256": "0111e4f4c2756b59d571d8dcf9b32211d2cf47a0f707bcc221752122ca8457b4"
+    },
+    {
+      "id": "mm-messages-contract-v158",
+      "url": "https://platform.minimax.cn/docs/api-reference/text-anthropic-api.md",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/text-anthropic-api.md",
+      "kind": "official-doc",
+      "scope": "原厂 Anthropic Messages 的逐模型参数表和工具选择。tool_choice 仅支持 auto，作用于使用此兼容协议的 M4。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "0ef9c3fa71aa29eebed969f69c0019de36f6e23952b989427adff207029f83c0"
+    },
+    {
+      "id": "mm-plan-budget-v158",
+      "url": "https://platform.minimax.cn/docs/m-plan/other-tools.md",
+      "resolvedUrl": "https://platform.minimax.cn/docs/m-plan/other-tools.md",
+      "kind": "official-doc",
+      "scope": "国内 M Plan 官方 Oh My Pi 配置的 M4 最大输出预算 131072，示例使用 api.minimax.cn/anthropic 与订阅专用凭据。该值作为客户端规划值，不代表每种配额与端点的硬限制。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "817eafd48c96eb6c731eadf6cea49f28907c9e8985a6bf4d1ab00115cd702468"
+    },
+    {
+      "id": "mm-model-lifecycle-v158",
+      "url": "https://platform.minimax.cn/docs/faq/models.md",
+      "resolvedUrl": "https://platform.minimax.cn/docs/faq/models.md",
+      "kind": "official-doc",
+      "scope": "已下线区列出 MiniMax M2.1、M2、M2.5、M2.7。M2.5 与 M2.7 的旧 M Plan 请求名另有转发说明，按量生命周期不能外推给第三方套餐。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "3b2f92a2be0c9d758acfcd5df2c399d5d1eb3debfbe80a5917a1de0ad2e80f04"
+    },
+    {
+      "id": "mm-adaptive-mode-v158",
+      "url": "https://platform.minimax.cn/docs/guides/text-models-matrix.md",
+      "resolvedUrl": "https://platform.minimax.cn/docs/guides/text-models-matrix.md",
+      "kind": "official-doc",
+      "scope": "现行 M4 两款、M3.1 Flash 和内部型号只支持 adaptive。M4 与高速版思考强制开启。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "507c9c71e2f3326ee738a30c4c4a33fb908b0608aa3d83a3dad7c3601f1315a5"
+    },
+    {
+      "id": "mm-text01-chat-v158",
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-Text-01",
+      "resolvedUrl": "https://huggingface.co/MiniMaxAI/MiniMax-Text-01",
+      "kind": "official-doc",
+      "scope": "原厂 MiniMax-Text-01 权重卡以 apply_chat_template 和 generate 演示文本对话，并区分 100 万训练上下文与 400 万权重推理扩展。仅核对权重能力，当前托管接口的限额与状态未知。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "b1cd904833d2e951361d8c73e0b739683c1540ff7d6b5765ee4de58a2c705516"
     }
   ]
 }

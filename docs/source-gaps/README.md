@@ -8,8 +8,8 @@
 - 未取得可读官网证据：**0 条**。
 - 入口有读取记录，但本条模型无字段证明：**0 条**。
 - 仅确认 ID，参数来源未登记：**0 条**。
-- 已有部分参数证明，仍需区分未证明字段：**551 条**。
-- 历史身份/参数不证明当前可用性：**90 条**。
+- 已有部分参数证明，仍需区分未证明字段：**539 条**。
+- 历史身份/参数不证明当前可用性：**102 条**。
 
 总计 641 条：前四类需要补证；partial 类逐条列出已有数据中尚未登记证明的关键字段，不能全部当作数据已核；historical 另列。
 
@@ -54,22 +54,22 @@
 | [infini](providers/infini.md) | 0 | 0 | 0 | 0 | 0 | 0 |
 | [kling](providers/kling.md) | 0 | 0 | 0 | 0 | 7 | 2 |
 | [kwai](providers/kwai.md) | 0 | 0 | 0 | 0 | 0 | 0 |
-| [minimax](providers/minimax.md) | 0 | 0 | 0 | 0 | 60 | 3 |
+| [minimax](providers/minimax.md) | 0 | 0 | 0 | 0 | 53 | 10 |
 | [mistral](providers/mistral.md) | 0 | 0 | 0 | 0 | 12 | 1 |
 | [moonshot](providers/moonshot.md) | 0 | 0 | 0 | 0 | 12 | 7 |
 | [moorethread](providers/moorethread.md) | 0 | 0 | 0 | 0 | 1 | 0 |
 | [ollama](providers/ollama.md) | 0 | 0 | 0 | 0 | 1 | 0 |
-| [openai](providers/openai.md) | 0 | 0 | 0 | 0 | 80 | 16 |
+| [openai](providers/openai.md) | 0 | 0 | 0 | 0 | 77 | 19 |
 | [openrouter](providers/openrouter.md) | 0 | 0 | 0 | 0 | 43 | 0 |
 | [perplexity](providers/perplexity.md) | 0 | 0 | 0 | 0 | 6 | 0 |
 | [siliconflow](providers/siliconflow.md) | 0 | 0 | 0 | 0 | 2 | 0 |
 | [stability](providers/stability.md) | 0 | 0 | 0 | 0 | 2 | 0 |
 | [stealth](providers/stealth.md) | 0 | 0 | 0 | 0 | 0 | 1 |
-| [tencent](providers/tencent.md) | 0 | 0 | 0 | 0 | 11 | 6 |
+| [tencent](providers/tencent.md) | 0 | 0 | 0 | 0 | 10 | 7 |
 | [typesafe](providers/typesafe.md) | 0 | 0 | 0 | 0 | 6 | 0 |
 | [volcengine](providers/volcengine.md) | 0 | 0 | 0 | 0 | 20 | 25 |
 | [xai](providers/xai.md) | 0 | 0 | 0 | 0 | 7 | 1 |
-| [xiaomi](providers/xiaomi.md) | 0 | 0 | 0 | 0 | 15 | 7 |
+| [xiaomi](providers/xiaomi.md) | 0 | 0 | 0 | 0 | 14 | 8 |
 | [xunfei](providers/xunfei.md) | 0 | 0 | 0 | 0 | 4 | 0 |
 | [zhipu](providers/zhipu.md) | 0 | 0 | 0 | 0 | 31 | 1 |
 

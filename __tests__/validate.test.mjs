@@ -567,7 +567,7 @@ describe('真实数据全量校验', () => {
       assert.equal(model.extra.preserveThinkingDefault, true)
       assert.equal(modelSpec.spec.maxOutputTokens, 131072)
       const apiModel = apiProvider.models.find((item) => item.modelName === modelId)
-      assert.deepEqual(apiModel.extra.reasoning.supportedEfforts, ['low', 'medium', 'xhigh'])
+      assert.deepEqual(apiModel.extra.reasoning.supportedEfforts, ['none', 'low', 'medium', 'xhigh'])
       assert.equal(apiModel.extra.preserveThinkingDefault, true)
     }
   })
@@ -776,8 +776,11 @@ describe('真实数据全量校验', () => {
     assert.equal(qwenPreview.spec.maxOutputTokens, 65536)
     assert.equal(deepseekBase.spec.contextWindow, deepseek0813.spec.contextWindow)
     assert.equal(deepseekBase.spec.maxOutputTokens, deepseek0813.spec.maxOutputTokens)
-    assert.equal(deepseekFlash.spec.contextWindow, deepseekFlash0731.spec.contextWindow)
-    assert.equal(deepseekFlash.spec.maxOutputTokens, deepseekFlash0731.spec.maxOutputTokens)
+    assert.equal(deepseekFlash0731.spec.contextWindow, undefined)
+    assert.equal(deepseekFlash0731.spec.maxOutputTokens, undefined)
+    const plan = JSON.parse(readFileSync(join(ROOT, 'compute', 'coding-plans', 'dashscope-token-plan.json'), 'utf8'))
+    const flash0731Plan = plan.models.find(model => model.modelName === 'deepseek-v4-flash-0731')
+    assert.deepEqual([flash0731Plan.contextWindow, flash0731Plan.maxOutputTokens], [1000000, 384000])
   })
 
   describe('Anthropic adaptive thinking 代际声明', () => {
@@ -954,7 +957,7 @@ describe('真实数据全量校验', () => {
     assert.deepEqual(command.extra.reasoning.supportedEfforts, ['none', 'high'])
     assert.equal(embed.capabilities.includes('vision'), false, '兼容 Embeddings 接入仅接受文本')
     const small = findModel('providers', 'mistral', 'mistral-small-latest')
-    assert.equal(small.contextWindow, 262144)
+    assert.equal(small.contextWindow, 256000)
     assert.equal(small.inputPrice, 0.15)
     assert.equal(small.outputPrice, 0.6)
     const omni = findModel('providers', 'dashscope', 'qwen3.8-omni-flash')

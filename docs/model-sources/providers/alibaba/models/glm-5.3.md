@@ -13,6 +13,10 @@ Token Plan 个人版表列出该 ID 和推理模型、文本生成。套餐独�
 
 - [compute/coding-plans/dashscope-token-plan.json](../access/coding-plans--dashscope-token-plan.md)
 
+## 2026-12-26 批次 158 复核
+
+**compute/coding-plans/dashscope-token-plan.json** 官方同套餐 OpenClaw 模板走 Anthropic 兼容端点，按 exact ID 的本地窗口和输出是示例。现行 OpenAI 兼容入口的服务器硬限及思考值未由此确定，既有保守预算独立保留。费用按订阅额度核对。 官方示例的窗口 / 输出预算 202752 / 16384 token。现行配置为 1000000 / 128000 token。 [ali-template-plan-v158](../SOURCES.md#ali-template-plan-v158)、[ali-plan-personal-v155](../SOURCES.md#ali-plan-personal-v155)、[ali-plan-team-v155](../SOURCES.md#ali-plan-team-v155)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -26,8 +30,8 @@ Token Plan 个人版表列出该 ID 和推理模型、文本生成。套餐独�
 <!-- source-details: {"config":"compute/coding-plans/dashscope-token-plan.json","id":"glm-5.3"} -->
 ```json
 {
-  "contextWindow": 1048576,
-  "maxOutputTokens": 131072,
+  "contextWindow": 1000000,
+  "maxOutputTokens": 128000,
   "serviceType": [
     "chat"
   ],
@@ -59,7 +63,7 @@ Token Plan 个人版表列出该 ID 和推理模型、文本生成。套餐独�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5.3` | 1048576 / 131072 | 套餐：未声明 / 未声明 | `modelName`→[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226)、`serviceType`→[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226) | partial | `ad341a96786a299dfa55b0fd469b8aae1b51283337ac4b7710e7b33c2aa9a7dd` |
+| `glm-5.3` | 1000000 / 128000 | 套餐：未声明 / 未声明 | `modelName`→[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226)、`serviceType`→[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-token-plan-personal-overview-20261226](../SOURCES.md#ali-token-plan-personal-overview-20261226)、[ali-template-plan-v158](../SOURCES.md#ali-template-plan-v158)、[ali-plan-personal-v155](../SOURCES.md#ali-plan-personal-v155)、[ali-plan-team-v155](../SOURCES.md#ali-plan-team-v155) | partial | `ea67317cdeb5cd97f1bfc5a8a9b8c48a5ead222ffc8598cb625e4fe4f47e8a44` |
 
 ## 下次更新核查
 

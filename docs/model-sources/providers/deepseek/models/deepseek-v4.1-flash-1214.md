@@ -10,6 +10,10 @@
 
 **`compute/model-specs/deepseek.json`** 官网更新记录可区分该历史名称与实际转派版本。保留旧规格的兼容边界，当前路由或新快照的费率、窗口不能作为旧快照上限。 [ds-updates-v157](../SOURCES.md#ds-updates-v157)、[ds-pricing-v157](../SOURCES.md#ds-pricing-v157)
 
+## 2026-12-26 批次 158 复核
+
+**共享规格** 原厂更新公告明确 1214 快照，原厂实际请求为 deepseek-flash。端点按各自模型名调用。 [ds-identities-v158](../SOURCES.md#ds-identities-v158)
+
 ## 字段级来源记录
 
 ### compute/model-specs/deepseek.json
@@ -67,7 +71,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-v4.1-flash-1214` | 1000000 / 384000 | 非计价主数据 | `spec.releasedAt`→[deepseek-news-20261226](../SOURCES.md#deepseek-news-20261226)、`spec.contextWindow`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`spec.maxOutputTokens`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`spec.supportsReasoning`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226) | [deepseek-news-20261226](../SOURCES.md#deepseek-news-20261226)、[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、[ds-updates-v157](../SOURCES.md#ds-updates-v157)、[ds-pricing-v157](../SOURCES.md#ds-pricing-v157) | partial | `24bd53ea14952047fd8013935db58bce1fc98431070121c28bdde71ec3c0987f` |
+| `deepseek-v4.1-flash-1214` | 1000000 / 384000 | 非计价主数据 | `spec.releasedAt`→[deepseek-news-20261226](../SOURCES.md#deepseek-news-20261226)、`spec.contextWindow`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`spec.maxOutputTokens`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`spec.supportsReasoning`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`id`→[ds-identities-v158](../SOURCES.md#ds-identities-v158) | [deepseek-news-20261226](../SOURCES.md#deepseek-news-20261226)、[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、[ds-updates-v157](../SOURCES.md#ds-updates-v157)、[ds-pricing-v157](../SOURCES.md#ds-pricing-v157)、[ds-identities-v158](../SOURCES.md#ds-identities-v158) | partial | `24bd53ea14952047fd8013935db58bce1fc98431070121c28bdde71ec3c0987f` |
 
 <!-- source-metadata:start -->
 ```json

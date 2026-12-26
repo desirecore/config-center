@@ -10,6 +10,10 @@
 
 **`compute/providers/openrouter.json`** 对照精确目录和 5 个公开端点。目录未标到期。 已对照现有窗口、输出和已登记计价字段。 [or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-google-gemini-4-neon](../SOURCES.md#or-v157-google-gemini-4-neon)
 
+## 批次 158 复核
+
+**`compute/providers/openrouter.json`** 公开 5 条路由中分别有 5 条和 5 条列出 temperature、top_p。实际执行随上游与推理模式变化，保留现有客户端兼容省略策略，不标作托管平台统一禁用。 [or-route-v158-google-gemini-4-neon](../SOURCES.md#or-route-v158-google-gemini-4-neon)、[or-metadata-effort-v158](../SOURCES.md#or-metadata-effort-v158)、[or-optional-fields-v158](../SOURCES.md#or-optional-fields-v158)、[or-sampling-boundary-v158](../SOURCES.md#or-sampling-boundary-v158)
+
 ## 字段级来源记录
 
 ### compute/providers/openrouter.json
@@ -51,7 +55,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `google/gemini-4-neon` | 1048576 / 65536 | USD：3 / 15 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-google-gemini-4-neon](../SOURCES.md#or-v157-google-gemini-4-neon)、`maxOutputTokens`→[or-v157-google-gemini-4-neon](../SOURCES.md#or-v157-google-gemini-4-neon)、`extra.thinkingOnly`→[or-catalog-v157](../SOURCES.md#or-catalog-v157) | [or-models-20261212](../SOURCES.md#or-models-20261212)、[or-neon-endpoints-20261212](../SOURCES.md#or-neon-endpoints-20261212)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-google-gemini-4-neon](../SOURCES.md#or-v157-google-gemini-4-neon) | partial | `f61356ddd50f4e4a370ceafdfd7b89545cfbeb0206323f223be91c5e60279772` |
+| `google/gemini-4-neon` | 1048576 / 65536 | USD：3 / 15 | `modelName`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`inputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`outputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`extra.cachedInputPrice`→[or-catalog-v157](../SOURCES.md#or-catalog-v157)、`contextWindow`→[or-v157-google-gemini-4-neon](../SOURCES.md#or-v157-google-gemini-4-neon)、`maxOutputTokens`→[or-v157-google-gemini-4-neon](../SOURCES.md#or-v157-google-gemini-4-neon)、`extra.thinkingOnly`→[or-catalog-v157](../SOURCES.md#or-catalog-v157) | [or-models-20261212](../SOURCES.md#or-models-20261212)、[or-neon-endpoints-20261212](../SOURCES.md#or-neon-endpoints-20261212)、[or-catalog-v157](../SOURCES.md#or-catalog-v157)、[or-v157-google-gemini-4-neon](../SOURCES.md#or-v157-google-gemini-4-neon)、[or-route-v158-google-gemini-4-neon](../SOURCES.md#or-route-v158-google-gemini-4-neon)、[or-metadata-effort-v158](../SOURCES.md#or-metadata-effort-v158)、[or-optional-fields-v158](../SOURCES.md#or-optional-fields-v158)、[or-sampling-boundary-v158](../SOURCES.md#or-sampling-boundary-v158) | partial | `f61356ddd50f4e4a370ceafdfd7b89545cfbeb0206323f223be91c5e60279772` |
 
 <!-- source-metadata:start -->
 ```json

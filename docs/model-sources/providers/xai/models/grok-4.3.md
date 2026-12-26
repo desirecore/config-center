@@ -37,8 +37,6 @@
     "structured_output",
     "long_context"
   ],
-  "defaultTemperature": 1,
-  "defaultTopP": 1,
   "inputPrice": 1.25,
   "outputPrice": 2.5,
   "extra.cachedInputPrice": 0.2,
@@ -75,7 +73,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `grok-4.3` | 1000000 / 未声明 | USD：1.25 / 2.5 | `modelName`→[grok43-model](../SOURCES.md#grok43-model)、`contextWindow`→[grok43-model](../SOURCES.md#grok43-model)、`inputPrice`→[grok43-model](../SOURCES.md#grok43-model)、`outputPrice`→[grok43-model](../SOURCES.md#grok43-model)、`extra.cachedInputPrice`→[grok43-model](../SOURCES.md#grok43-model)、`extra.reasoning.supportedEfforts`→[grok43-model](../SOURCES.md#grok43-model)、`extra.reasoning.defaultEffort`→[grok43-model](../SOURCES.md#grok43-model)、`extra.pricingTiers`→[xai-grok43-20261226](../SOURCES.md#xai-grok43-20261226)、`extra.pricingNotes`→[xai-grok43-20261226](../SOURCES.md#xai-grok43-20261226) | [grok43-model](../SOURCES.md#grok43-model)、[xai-grok43-20261226](../SOURCES.md#xai-grok43-20261226)、[x-43-v157](../SOURCES.md#x-43-v157) | partial | `83562ef6dfad279559c47beb369d40803407054776b03469c972aa7fec12146d` |
+| `grok-4.3` | 1000000 / 未声明 | USD：1.25 / 2.5 | `modelName`→[grok43-model](../SOURCES.md#grok43-model)、`contextWindow`→[grok43-model](../SOURCES.md#grok43-model)、`inputPrice`→[grok43-model](../SOURCES.md#grok43-model)、`outputPrice`→[grok43-model](../SOURCES.md#grok43-model)、`extra.cachedInputPrice`→[grok43-model](../SOURCES.md#grok43-model)、`extra.reasoning.supportedEfforts`→[grok43-model](../SOURCES.md#grok43-model)、`extra.reasoning.defaultEffort`→[grok43-model](../SOURCES.md#grok43-model)、`extra.pricingTiers`→[xai-grok43-20261226](../SOURCES.md#xai-grok43-20261226)、`extra.pricingNotes`→[xai-grok43-20261226](../SOURCES.md#xai-grok43-20261226) | [grok43-model](../SOURCES.md#grok43-model)、[xai-grok43-20261226](../SOURCES.md#xai-grok43-20261226)、[x-43-v157](../SOURCES.md#x-43-v157)、[xai-x-grok43-v158](../SOURCES.md#xai-x-grok43-v158)、[xai-x-reason-v158](../SOURCES.md#xai-x-reason-v158) | partial | `bf0ea8735a035641d372ce5399fd3302c4d8de826538efea22a12c73eca5d391` |
 
 官方同页 Capabilities 列 none/low/medium/high，Details 额外列 xhigh，存在口径差异；保留四个无争议档位，默认 low。不能据此扩张 xhigh。
 
@@ -90,6 +88,10 @@
 ## 2026-12-26 批次 157 复核
 
 - `compute/providers/xai.json`。原厂支持 xhigh，默认 low。按 200000 提示词 token 计费阶梯，保持采样默认待核。 [x-43-v157](../SOURCES.md#x-43-v157) · [grok43-model](../SOURCES.md#grok43-model)
+
+## 2026-12-26 批次 158 复核
+
+- `compute/providers/xai.json`。原厂卡与推理指南未声明固定采样默认，当前预设省略采样值。 [xai-x-grok43-v158](../SOURCES.md#xai-x-grok43-v158) · [xai-x-reason-v158](../SOURCES.md#xai-x-reason-v158)
 
 <!-- source-metadata:start -->
 ```json

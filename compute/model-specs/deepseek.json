@@ -76,7 +76,6 @@
           "chat",
           "reasoning"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
         "extra": {
           "supportsThinking": true,
@@ -259,8 +258,6 @@
       },
       "id": "deepseek-v4-flash-0731",
       "spec": {
-        "contextWindow": 1000000,
-        "maxOutputTokens": 384000,
         "capabilities": [
           "chat",
           "code",
@@ -273,13 +270,12 @@
           "chat",
           "reasoning"
         ],
-        "defaultTemperature": 1,
         "supportsReasoning": true,
         "extra": {
           "supportsThinking": true,
           "thinkingDefault": true
         },
-        "description": "DeepSeek V4 Flash 0731 固定版本，100 万上下文"
+        "description": "DeepSeek V4 Flash 0731 固定版本，限额由实际部署或接入渠道决定。"
       },
       "routing": {
         "tier": "lightweight",

@@ -48,7 +48,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-embedding-2` | 8192 / 未声明 | USD：未声明 / 未声明 | `contextWindow`→[google-embedding](../SOURCES.md#google-embedding)、`extra.defaultDimension`→[google-embedding](../SOURCES.md#google-embedding)、`extra.dimensions`→[google-embedding](../SOURCES.md#google-embedding) | [google-embedding](../SOURCES.md#google-embedding)、[google-models](../SOURCES.md#google-models) | partial | `e9032f9d57889c940e2e02238034a7667e318cd82df48b6abf06195131402c06` |
+| `gemini-embedding-2` | 8192 / 未声明 | USD：未声明 / 未声明 | `contextWindow`→[google-embedding](../SOURCES.md#google-embedding)、`extra.defaultDimension`→[google-embedding](../SOURCES.md#google-embedding)、`extra.dimensions`→[google-embedding](../SOURCES.md#google-embedding)、`modelName`→[google-g-embed-v158](../SOURCES.md#google-g-embed-v158) | [google-embedding](../SOURCES.md#google-embedding)、[google-models](../SOURCES.md#google-models)、[google-g-embed-v158](../SOURCES.md#google-g-embed-v158) | partial | `e9032f9d57889c940e2e02238034a7667e318cd82df48b6abf06195131402c06` |
 
 ### compute/model-specs/google.json
 
@@ -84,7 +84,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gemini-embedding-2` | 8192 / 未声明 | 非计价主数据 | `spec.contextWindow`→[google-embedding](../SOURCES.md#google-embedding)、`spec.extra.defaultDimension`→[google-embedding](../SOURCES.md#google-embedding)、`spec.extra.dimensions`→[google-embedding](../SOURCES.md#google-embedding) | [google-embedding](../SOURCES.md#google-embedding)、[google-models](../SOURCES.md#google-models) | partial | `81a58be67897733f466b9305241a810e3ffa43f7078d0e0beb77a83b03f03819` |
+| `gemini-embedding-2` | 8192 / 未声明 | 非计价主数据 | `spec.contextWindow`→[google-embedding](../SOURCES.md#google-embedding)、`spec.extra.defaultDimension`→[google-embedding](../SOURCES.md#google-embedding)、`spec.extra.dimensions`→[google-embedding](../SOURCES.md#google-embedding)、`id`→[google-g-embed-v158](../SOURCES.md#google-g-embed-v158) | [google-embedding](../SOURCES.md#google-embedding)、[google-models](../SOURCES.md#google-models)、[google-g-embed-v158](../SOURCES.md#google-g-embed-v158) | partial | `81a58be67897733f466b9305241a810e3ffa43f7078d0e0beb77a83b03f03819` |
 
 ## 下次更新核查
 
@@ -93,6 +93,11 @@
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 158 复核
+
+- `compute/providers/google.json`。Gemini 原生文档明示 gemini-embedding-2 的精确调用名及其嵌入契约。 [google-g-embed-v158](../SOURCES.md#google-g-embed-v158)
+- `compute/model-specs/google.json`。Gemini 原生文档明示 gemini-embedding-2 的精确调用名及其嵌入契约。 [google-g-embed-v158](../SOURCES.md#google-g-embed-v158)
 
 <!-- source-metadata:start -->
 ```json

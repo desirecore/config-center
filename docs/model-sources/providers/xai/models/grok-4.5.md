@@ -56,7 +56,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `grok-4.5` | 500000 / 未声明 | 非计价主数据 | `id`→[x-grok-4-5-v151](../SOURCES.md#x-grok-4-5-v151)、`spec.contextWindow`→[x-grok-4-5-v151](../SOURCES.md#x-grok-4-5-v151)、`spec.supportsReasoning`→[x-grok-4-5-v151](../SOURCES.md#x-grok-4-5-v151) | [xai](../SOURCES.md#xai)、[x-grok-4-5-v151](../SOURCES.md#x-grok-4-5-v151)、[x-change-v151](../SOURCES.md#x-change-v151) | partial | `2b4022314e4103ff865af7fe1b333a93f299860f75dc435d72356ac0036e91e9` |
+| `grok-4.5` | 500000 / 未声明 | 非计价主数据 | `id`→[x-grok-4-5-v151](../SOURCES.md#x-grok-4-5-v151)、`spec.contextWindow`→[x-grok-4-5-v151](../SOURCES.md#x-grok-4-5-v151)、`spec.supportsReasoning`→[x-grok-4-5-v151](../SOURCES.md#x-grok-4-5-v151)、`spec.extra.thinkingOnly`→[xai-x45-md-v158](../SOURCES.md#xai-x45-md-v158) | [xai](../SOURCES.md#xai)、[x-grok-4-5-v151](../SOURCES.md#x-grok-4-5-v151)、[x-change-v151](../SOURCES.md#x-change-v151)、[xai-x45-md-v158](../SOURCES.md#xai-x45-md-v158)、[xai-x-reason-v158](../SOURCES.md#xai-x-reason-v158) | partial | `2b4022314e4103ff865af7fe1b333a93f299860f75dc435d72356ac0036e91e9` |
 
 ## 下次更新核查
 
@@ -65,6 +65,10 @@
 - 按本接入面核对价格、缓存、阶梯／峰谷、套餐支持；不能把其他平台参数直接复制。
 - 只更新真正复核的字段与引用来源；保留其余待核实项及历史记录。
 - 同步对应 canonical JSON、回归和模型指纹，再运行来源校验。
+
+## 2026-12-26 批次 158 复核
+
+- `compute/model-specs/xai.json`。精确原厂型号卡只列 low、medium、high、xhigh，默认 high。 [xai-x45-md-v158](../SOURCES.md#xai-x45-md-v158) · [xai-x-reason-v158](../SOURCES.md#xai-x-reason-v158)
 
 <!-- source-metadata:start -->
 ```json

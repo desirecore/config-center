@@ -18,6 +18,10 @@
 
 华北 2（北京）模型页给出 131072 的总窗口和最大输入。普通请求每百万输入 tokens 0.125 元。OpenAI 兼容 Batch 档另计。 [官方文档](../SOURCES.md#ali-qwen3-7-text-embedding-flash-20261226)
 
+## 2026-12-26 批次 158 复核
+
+**compute/providers/dashscope.json** 北京同步向量接口单条文本限 128000、每批 20 条，保留型号页原生窗口。输入每百万 0.125 元，去掉未单列的输出零价。 [ali-embedding-api-v158](../SOURCES.md#ali-embedding-api-v158)、[ali-qwen3-7-text-embedding-flash-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-flash-20261226)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -39,8 +43,7 @@
     "multilingual"
   ],
   "inputPrice": 0.125,
-  "outputPrice": 0,
-  "contextWindow": 131072
+  "contextWindow": 128000
 }
 ```
 <!-- source-details:end -->
@@ -49,7 +52,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.7-text-embedding-flash` | 131072 / 未声明 | CNY：0.125 / 0 | `inputPrice`→[ali-qwen3-7-text-embedding-flash-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-flash-20261226)、`modelName`→[ali-qwen3-7-text-embedding-flash-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-flash-20261226)、`serviceType`→[ali-qwen3-7-text-embedding-flash-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-flash-20261226)、`contextWindow`→[ali-qwen3-7-text-embedding-flash-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-flash-20261226) | [qwen-models](../SOURCES.md#qwen-models), [qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen3-7-text-embedding-flash-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-flash-20261226) | partial | `1f120678557bcf1a4bde8bc74c6c796020f6c15c812e84ec9458a5eddae11136` |
+| `qwen3.7-text-embedding-flash` | 128000 / 未声明 | CNY：0.125 / 未声明 | `inputPrice`→[ali-embedding-api-v158](../SOURCES.md#ali-embedding-api-v158)、`modelName`→[ali-qwen3-7-text-embedding-flash-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-flash-20261226)、`serviceType`→[ali-qwen3-7-text-embedding-flash-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-flash-20261226)、`contextWindow`→[ali-embedding-api-v158](../SOURCES.md#ali-embedding-api-v158) | [qwen-models](../SOURCES.md#qwen-models)、[qwen-pricing](../SOURCES.md#qwen-pricing)、[ali-qwen3-7-text-embedding-flash-20261226](../SOURCES.md#ali-qwen3-7-text-embedding-flash-20261226)、[ali-embedding-api-v158](../SOURCES.md#ali-embedding-api-v158) | partial | `c12a362c0354417a21b58ab031a33f4d5fe265fb1bdd7d2ace3a195d120e7745` |
 
 ### compute/model-specs/qwen.json
 

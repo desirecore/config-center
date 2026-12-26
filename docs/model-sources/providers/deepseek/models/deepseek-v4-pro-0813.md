@@ -17,6 +17,10 @@
 
 **`compute/model-specs/deepseek.json`** 原厂权重的最大位置数为 1048576。原厂按量对应 0813；百炼独立接入不得被原厂窗口取代。 [ds-weights-0813-v157](../SOURCES.md#ds-weights-0813-v157)、[ds-pricing-v157](../SOURCES.md#ds-pricing-v157)
 
+## 2026-12-26 批次 158 复核
+
+**共享规格** 原厂采样取决于模型与思考模式。0813 评测参数只描述评测环境，移除共享温度。 [ds-identities-v158](../SOURCES.md#ds-identities-v158)、[ds-thinking-api-v158](../SOURCES.md#ds-thinking-api-v158)
+
 ## 字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
@@ -47,7 +51,6 @@
       "chat",
       "reasoning"
     ],
-    "defaultTemperature": 1,
     "supportsReasoning": true,
     "extra": {
       "supportsThinking": true,
@@ -63,7 +66,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-v4-pro-0813` | 1000000 / 384000 | 非计价主数据 | `id`→[deepseek-pricing](../SOURCES.md#deepseek-pricing)、`spec.contextWindow`→[ds-now-v151](../SOURCES.md#ds-now-v151)、`spec.maxOutputTokens`→[ds-now-v151](../SOURCES.md#ds-now-v151)、`spec.supportsReasoning`→[ds-now-v151](../SOURCES.md#ds-now-v151) | [deepseek-pricing](../SOURCES.md#deepseek-pricing)、[ds-now-v151](../SOURCES.md#ds-now-v151)、[ds-0813-v151](../SOURCES.md#ds-0813-v151)、[ds-aug-v151](../SOURCES.md#ds-aug-v151)、[ds-weights-0813-v157](../SOURCES.md#ds-weights-0813-v157)、[ds-pricing-v157](../SOURCES.md#ds-pricing-v157) | partial | `046bdb28174244880767f8d83990424ec87d77c9350b000cb7212316386d9484` |
+| `deepseek-v4-pro-0813` | 1000000 / 384000 | 非计价主数据 | `id`→[deepseek-pricing](../SOURCES.md#deepseek-pricing)、`spec.contextWindow`→[ds-now-v151](../SOURCES.md#ds-now-v151)、`spec.maxOutputTokens`→[ds-now-v151](../SOURCES.md#ds-now-v151)、`spec.supportsReasoning`→[ds-now-v151](../SOURCES.md#ds-now-v151) | [deepseek-pricing](../SOURCES.md#deepseek-pricing)、[ds-now-v151](../SOURCES.md#ds-now-v151)、[ds-0813-v151](../SOURCES.md#ds-0813-v151)、[ds-aug-v151](../SOURCES.md#ds-aug-v151)、[ds-weights-0813-v157](../SOURCES.md#ds-weights-0813-v157)、[ds-pricing-v157](../SOURCES.md#ds-pricing-v157)、[ds-identities-v158](../SOURCES.md#ds-identities-v158)、[ds-thinking-api-v158](../SOURCES.md#ds-thinking-api-v158) | partial | `aabe73ea6c0505e950690a3a1ef7e20c45c7b5f01551a154f83bf5609cbc974b` |
 
 ## 下次更新核查
 

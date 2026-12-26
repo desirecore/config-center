@@ -699,6 +699,72 @@ OpenAI API 美元价目，区分原厂 Standard、长上下文及 Responses 内�
 
 Embeddings 每条输入 8192 token，累计每次请求 300000。旧接入 contextWindow 在本库用作单条预算。 [官方资料](https://developers.openai.com/api/reference/resources/embeddings/methods/create.md)
 
+## 2026-12-26 批次 158 复核
+
+### openai-o-reason-v158
+
+原厂 API 推理指南，区分 Chat Completions 与 Responses。 [官方资料](https://developers.openai.com/api/docs/guides/reasoning.md)
+
+### openai-o-life-v158
+
+OpenAI API 历史快照和生命周期。 [官方资料](https://developers.openai.com/api/docs/deprecations.md)
+
+### openai-o-resp-v158
+
+Responses 采样通用 schema，模型特定行为单独适用。 [官方资料](https://developers.openai.com/api/reference/resources/responses/methods/create.md)
+
+### openai-o-codex-v158
+
+Codex 官方模型与账号可用范围。独立输出限额按实际路由。 [官方资料](https://learn.chatgpt.com/docs/models)
+
+### openai-o-gpt-6-astra-v158
+
+精确原厂 API 型号、能力和公开费率。 [官方资料](https://developers.openai.com/api/docs/models/gpt-6-astra.md)
+
+### openai-o-gpt-6-luna-v158
+
+精确原厂 API 型号、能力和公开费率。 [官方资料](https://developers.openai.com/api/docs/models/gpt-6-luna.md)
+
+### openai-o-gpt-6-sol-v158
+
+精确原厂 API 型号、能力和公开费率。 [官方资料](https://developers.openai.com/api/docs/models/gpt-6-sol.md)
+
+### openai-o-gpt-6.2-astra-v158
+
+精确原厂 API 型号、能力和公开费率。 [官方资料](https://developers.openai.com/api/docs/models/gpt-6.2-astra.md)
+
+### openai-o-gpt-6.2-sol-v158
+
+精确原厂 API 型号、能力和公开费率。 [官方资料](https://developers.openai.com/api/docs/models/gpt-6.2-sol.md)
+
+### openai-o-gpt-6.3-astra-v158
+
+精确原厂 API 型号、能力和公开费率。 [官方资料](https://developers.openai.com/api/docs/models/gpt-6.3-astra.md)
+
+### openai-o-gpt-5.1-v158
+
+精确原厂 API 型号、能力和公开费率。 [官方资料](https://developers.openai.com/api/docs/models/gpt-5.1.md)
+
+### openai-o-gpt-5.2-v158
+
+精确原厂 API 型号、能力和公开费率。 [官方资料](https://developers.openai.com/api/docs/models/gpt-5.2.md)
+
+### openai-o-gpt-5.2-pro-v158
+
+精确原厂 API 型号、能力和公开费率。 [官方资料](https://developers.openai.com/api/docs/models/gpt-5.2-pro.md)
+
+### openai-o-gpt-5.4-v158
+
+精确原厂 API 型号、能力和公开费率。 [官方资料](https://developers.openai.com/api/docs/models/gpt-5.4.md)
+
+### openai-o-gpt-5.5-v158
+
+精确原厂 API 型号、能力和公开费率。 [官方资料](https://developers.openai.com/api/docs/models/gpt-5.5.md)
+
+### openai-o-deploy-v158
+
+直接 Responses 的 GPT-6.2 Astra 和 Sol 支持 low、medium、high、xhigh、max。 [官方资料](https://developers.openai.com/api/docs/guides/deployment-checklist.md)
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -2096,6 +2162,166 @@ Embeddings 每条输入 8192 token，累计每次请求 300000。旧接入 conte
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "b3b6a99014340a1a35b9956a8ce82db269571199cef5f2515d812a681afaeda4"
+    },
+    {
+      "id": "openai-o-reason-v158",
+      "url": "https://developers.openai.com/api/docs/guides/reasoning.md",
+      "resolvedUrl": "https://developers.openai.com/api/docs/guides/reasoning.md",
+      "kind": "official-doc",
+      "scope": "原厂 API 推理指南，区分 Chat Completions 与 Responses。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "412897733d870e71d16523831e142f69cb09b7ed2d9fb6818b569154f4891577"
+    },
+    {
+      "id": "openai-o-life-v158",
+      "url": "https://developers.openai.com/api/docs/deprecations.md",
+      "resolvedUrl": "https://developers.openai.com/api/docs/deprecations.md",
+      "kind": "official-doc",
+      "scope": "OpenAI API 历史快照和生命周期。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "d9477b42ab042273cd0858d244334b8bbff9ad12f014c39b851a16bd45346573"
+    },
+    {
+      "id": "openai-o-resp-v158",
+      "url": "https://developers.openai.com/api/reference/resources/responses/methods/create.md",
+      "resolvedUrl": "https://developers.openai.com/api/reference/resources/responses/methods/create.md",
+      "kind": "official-doc",
+      "scope": "Responses 采样通用 schema，模型特定行为单独适用。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "cc1cef7036e933636a29fa91d8493125277053db4ff4dc7b4bf40a5a6535b4a5"
+    },
+    {
+      "id": "openai-o-codex-v158",
+      "url": "https://learn.chatgpt.com/docs/models",
+      "resolvedUrl": "https://learn.chatgpt.com/docs/models",
+      "kind": "official-doc",
+      "scope": "Codex 官方模型与账号可用范围。独立输出限额按实际路由。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "ece7253cd5042ef0894f4de2f655dd82aee8e8557c2eae6cdb844daca7a5a2c4"
+    },
+    {
+      "id": "openai-o-gpt-6-astra-v158",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6-astra.md",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-6-astra.md",
+      "kind": "official-doc",
+      "scope": "精确原厂 API 型号、能力和公开费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "00102d1e23258124cc870f5215d85335c54b5f62ce90f26d9c2d598489f9bac3"
+    },
+    {
+      "id": "openai-o-gpt-6-luna-v158",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6-luna.md",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-6-luna.md",
+      "kind": "official-doc",
+      "scope": "精确原厂 API 型号、能力和公开费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "d9ca7ed2544fb392016a6527e404ccf1148c593ef79d91511665164e6c48cde8"
+    },
+    {
+      "id": "openai-o-gpt-6-sol-v158",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6-sol.md",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-6-sol.md",
+      "kind": "official-doc",
+      "scope": "精确原厂 API 型号、能力和公开费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "ba1dfacd4d5a2725cceb6aa7ef5b353b5fdc6bc54194c793f274e39476a2d21d"
+    },
+    {
+      "id": "openai-o-gpt-6.2-astra-v158",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.2-astra.md",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-6.2-astra.md",
+      "kind": "official-doc",
+      "scope": "精确原厂 API 型号、能力和公开费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "febc8a004499a8566c05cf6251922cc905c66531d5b33b4970e100b9c7a78ace"
+    },
+    {
+      "id": "openai-o-gpt-6.2-sol-v158",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.2-sol.md",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-6.2-sol.md",
+      "kind": "official-doc",
+      "scope": "精确原厂 API 型号、能力和公开费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "ebd7db535c5f8c88a11a0dd4cf87f22ab4fa8527d5ce53b0c7c1d8ae33cc7a11"
+    },
+    {
+      "id": "openai-o-gpt-6.3-astra-v158",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md",
+      "kind": "official-doc",
+      "scope": "精确原厂 API 型号、能力和公开费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "80500627f25b9deb1b49d732b50323a97fa3f43eb8969d459e8037ec4d20c45a"
+    },
+    {
+      "id": "openai-o-gpt-5.1-v158",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5.1.md",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5.1.md",
+      "kind": "official-doc",
+      "scope": "精确原厂 API 型号、能力和公开费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "ae3b6b9f838f3facb3cf55e8dccf8dfebd3b0cbca6086fc9ea3c8d427ec1588b"
+    },
+    {
+      "id": "openai-o-gpt-5.2-v158",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5.2.md",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5.2.md",
+      "kind": "official-doc",
+      "scope": "精确原厂 API 型号、能力和公开费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "bd3f043557df283f937ae230f76db1aaf2cf6bb7fd1c5235ea5e726997fd4270"
+    },
+    {
+      "id": "openai-o-gpt-5.2-pro-v158",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5.2-pro.md",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5.2-pro.md",
+      "kind": "official-doc",
+      "scope": "精确原厂 API 型号、能力和公开费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "22650ac81c0621c2fe3f8b9aff49e905275001b48be6145e3d068a786bf19339"
+    },
+    {
+      "id": "openai-o-gpt-5.4-v158",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5.4.md",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5.4.md",
+      "kind": "official-doc",
+      "scope": "精确原厂 API 型号、能力和公开费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "a80a314220696f48201cefd34839abf04d275f579bf78fe531b50f888e066b0d"
+    },
+    {
+      "id": "openai-o-gpt-5.5-v158",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5.5.md",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5.5.md",
+      "kind": "official-doc",
+      "scope": "精确原厂 API 型号、能力和公开费率。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "7c71cbe86ce883129128daf640cad6063043fbecc10c29506393f9d0b6f0351f"
+    },
+    {
+      "id": "openai-o-deploy-v158",
+      "url": "https://developers.openai.com/api/docs/guides/deployment-checklist.md",
+      "resolvedUrl": "https://developers.openai.com/api/docs/guides/deployment-checklist.md",
+      "kind": "official-doc",
+      "scope": "Responses 原厂部署指引明确列 GPT-6.2 Astra、GPT-6.2 Sol 的五级思考档位。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-26",
+      "contentSha256": "308abe27453cfec8730ae2a2a5dfa8ac011a41c3faf7b3f1322e06bf77c6f063"
     }
   ]
 }

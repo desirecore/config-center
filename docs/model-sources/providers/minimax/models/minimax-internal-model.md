@@ -12,6 +12,10 @@ Internal 返回思考摘要和加密签名，多轮请求须原样回传 signatu
 
 **`compute/model-specs/minimax.json`** 对照国内矩阵的兼容协议、原厂上限、思考与固定采样。按量价格与模型规格分别核对。 [mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)
 
+## 批次 158 复核
+
+**`compute/model-specs/minimax.json`** 国内现行模型参数矩阵按精确型号说明 Anthropic Messages 的 adaptive 思考形态，强制状态与思考档分别记录。 [mm-adaptive-mode-v158](../SOURCES.md#mm-adaptive-mode-v158)、[mm-messages-contract-v158](../SOURCES.md#mm-messages-contract-v158)
+
 ## 字段级来源记录
 
 ### compute/model-specs/minimax.json
@@ -51,7 +55,7 @@ Internal 返回思考摘要和加密签名，多轮请求须原样回传 signatu
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `MiniMax-Internal-Model` | 1000000 / 262144 | 非计价主数据 | `id`→[minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、`spec.contextWindow`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`spec.supportsReasoning`→[minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、`spec.maxOutputTokens`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`spec.extra.thinkingOnly`→[minimax-table-20261226](../SOURCES.md#minimax-table-20261226) | [minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、[minimax-table-20261226](../SOURCES.md#minimax-table-20261226)、[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157) | partial | `c452d9e84a1ba32191d3915ec92b6ff6bff6b908285ffd8cb8ad8bd074a56172` |
+| `MiniMax-Internal-Model` | 1000000 / 262144 | 非计价主数据 | `id`→[minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、`spec.contextWindow`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`spec.supportsReasoning`→[minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、`spec.maxOutputTokens`→[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、`spec.extra.thinkingOnly`→[minimax-table-20261226](../SOURCES.md#minimax-table-20261226)、`spec.extra.adaptiveThinking`→[mm-adaptive-mode-v158](../SOURCES.md#mm-adaptive-mode-v158) | [minimax-anthropic-20261226](../SOURCES.md#minimax-anthropic-20261226)、[minimax-table-20261226](../SOURCES.md#minimax-table-20261226)、[mm-matrix-v157](../SOURCES.md#mm-matrix-v157)、[mm-facts-v157](../SOURCES.md#mm-facts-v157)、[mm-adaptive-mode-v158](../SOURCES.md#mm-adaptive-mode-v158)、[mm-messages-contract-v158](../SOURCES.md#mm-messages-contract-v158) | partial | `c452d9e84a1ba32191d3915ec92b6ff6bff6b908285ffd8cb8ad8bd074a56172` |
 
 <!-- source-metadata:start -->
 ```json
