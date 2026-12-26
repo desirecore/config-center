@@ -4,7 +4,7 @@
 
 ## 2026-12-26 批次 160 极速默认
 
-OpenAI 公告 GPT-5.4 nano 将于 2027-04-01 停服。极速默认迁到同一 API 入口的 GPT-6 Luna，继续使用现有凭据和 Responses 协议。该预设的标准输入和输出价格分别为每百万 token 0.10 和 0.50 美元。
+OpenAI 公告 GPT-5.4 nano 将于 2027-04-01 停服。极速默认迁到同一 API 入口的 GPT-6 Luna，沿用现有凭据。该型号同时支持 Chat Completions 和 Responses。该预设的标准输入和输出价格分别为每百万 token 0.10 和 0.50 美元。
 
 [OpenAI 停服公告](https://developers.openai.com/api/docs/deprecations) · [GPT-6 Luna 参数和费率](../../model-sources/providers/openai/models/gpt-6-luna.md)
 
