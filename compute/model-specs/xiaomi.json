@@ -146,16 +146,7 @@
       },
       "id": "mimo-x-flash-preview",
       "spec": {
-        "contextWindow": 1000000,
-        "capabilities": [
-          "chat",
-          "vision"
-        ],
-        "serviceType": [
-          "chat",
-          "vision"
-        ],
-        "description": "MiMo-X-Flash Preview，桌面邀测型号，开放平台调用权限、窗口与图像支持待核"
+        "description": "MiMo-X-Flash-Preview 是早期小米桌面邀测代号。仅作旧配置精确匹配，未确认同名公开 API 的请求参数。"
       }
     },
     {
@@ -167,16 +158,7 @@
       },
       "id": "mimo-x-pro-preview",
       "spec": {
-        "contextWindow": 1000000,
-        "capabilities": [
-          "chat",
-          "vision"
-        ],
-        "serviceType": [
-          "chat",
-          "vision"
-        ],
-        "description": "MiMo-X-Pro Preview，桌面邀测型号，开放平台调用权限、窗口与图像支持待核"
+        "description": "MiMo-X-Pro-Preview 是早期小米桌面邀测代号。仅作旧配置精确匹配，未确认同名公开 API 的请求参数。"
       }
     },
     {

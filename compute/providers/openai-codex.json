@@ -200,11 +200,15 @@
       "serviceType": [
         "chat"
       ],
-      "description": "Luna Reserve，仅在符合条件的账号常规额度用尽时临时使用，不应固定为默认模型。可用性和推理档位由当前会话决定。",
+      "description": "Codex 会话的临时文本对话路由，仅普通额度耗尽且获得服务端授权后临时生效，不能作为常规手选型号。",
       "capabilities": [
         "chat"
       ],
-      "source": "preset"
+      "source": "preset",
+      "extra": {
+        "deprecated": true,
+        "deprecationNotice": "Luna Reserve 仅在普通额度用尽且 Codex 服务授权当前会话时临时使用。请在常规模型中选型，恢复后回到原模型。"
+      }
     },
     {
       "modelName": "gpt-5.6-luna",

@@ -2,7 +2,7 @@
   "id": "provider-kwai-coding-001",
   "provider": "kwai",
   "brandGroup": "kwai",
-  "label": "快手 KwaiKAT Token (Coding) Plan",
+  "label": "快手 KwaiKAT Coding Plan（旧型号已下架）",
   "baseUrl": "https://wanqing.streamlakeapi.com/api/gateway/coding/v1",
   "apiFormat": "openai-completions",
   "apiKeyRef": "",
@@ -10,9 +10,7 @@
   "enabled": false,
   "status": "unconfigured",
   "accessMode": "coding-plan",
-  "services": [
-    "chat"
-  ],
+  "services": [],
   "codingPlan": {
     "quotas": {},
     "usageTracking": {
@@ -20,19 +18,22 @@
       "consoleUrl": "https://console.streamlake.ai/wanqing/"
     }
   },
-  "models": [
-    {
-      "modelName": "kwai-coder",
-      "displayName": "KwaiKAT Coder (Coding)",
-      "serviceType": [
-        "chat"
-      ],
-      "description": "快手万擎套餐兼容标识，实际 Model ID 需在已订阅的推理点确认。",
-      "capabilities": [
-        "chat",
-        "code"
-      ],
-      "source": "preset"
-    }
-  ]
+  "tombstones": [
+    "kwai-coder",
+    "KAT-Coder",
+    "KAT-Coder-Air-V1",
+    "KAT-Coder-Pro-V1",
+    "KAT-Coder-Pro-V2",
+    "KAT-Coder-Pro-V2.5",
+    "KAT-Coder-Air-V2.5",
+    "KAT-Coder-Exp-72B-1010",
+    "kat-coder",
+    "kat-coder-air-v1",
+    "kat-coder-pro-v1",
+    "kat-coder-pro-v2",
+    "kat-coder-pro-v2.5",
+    "kat-coder-air-v2.5",
+    "kat-coder-exp-72b-1010"
+  ],
+  "models": []
 }
