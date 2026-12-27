@@ -3349,6 +3349,30 @@
       }
     },
     {
+      "modelRef": "minimax:MiniMax-H3-Image",
+      "identity": {
+        "vendor": "minimax",
+        "canonicalModelId": "MiniMax-H3-Image"
+      },
+      "facts": {
+        "capabilities": [
+          "image_generation"
+        ],
+        "serviceType": [
+          "image_gen"
+        ],
+        "description": "MiniMax H3 Image 标准版。云端兼容入口支持根据文字提示生成图片。"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "unknown"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "sourceFile": "compute/model-specs/minimax.json"
+      }
+    },
+    {
       "modelRef": "minimax:image-01",
       "identity": {
         "vendor": "minimax",
@@ -33774,5 +33798,5 @@
     "authority": "catalog/v2/catalog.json",
     "verification": "migration-preserves-existing-evidence"
   },
-  "digest": "577d6e07b9bdcd02f026f59fcb3ff1dbe3ec97e0349265e5f5738d842ae4f2d1"
+  "digest": "230c6c4058264d0bd1065ee6550a86c7faf0fdf67c8b72106587aea021098f25"
 }
