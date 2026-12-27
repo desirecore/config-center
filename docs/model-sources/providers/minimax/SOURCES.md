@@ -417,6 +417,16 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
 
 [官方来源](https://platform.minimax.cn/docs/api-reference/video-generation-v2-create.md) · 2026-12-27 · `fetched`。国内视频 V2 的 H3 Highspeed 和 Lite 支持 480P 或 768P，时长 4 至 15 秒。四款 H3 使用多模态 content 和独立的 V2 请求协议。
 
+## 2026-12-27 图片生成
+
+### mm-h3-image-v164
+
+[官方来源](https://platform.minimax.cn/docs/guides/image-generation) · 2026-12-27 · `fetched`。国内 H3 Image 标准版的精确名称、文生图和图片编辑各自的请求路径。兼容接入仅声明文生图。
+
+### mm-h3-image-price-v164
+
+[官方来源](https://platform.minimax.cn/docs/pricing/overview) · 2026-12-27 · `fetched`。国内计价表分别列出标准版和高速版，核对两者是独立型号。共享规格中不登记价格。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1260,6 +1270,24 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
       "checkedAt": "2026-12-27",
       "retrieval": "fetched",
       "scope": "国内视频 V2 的 H3 Highspeed 和 Lite 支持 480P 或 768P，时长 4 至 15 秒。四款 H3 使用多模态 content 和独立的 V2 请求协议。"
+    },
+    {
+      "id": "mm-h3-image-v164",
+      "url": "https://platform.minimax.cn/docs/guides/image-generation",
+      "resolvedUrl": "https://platform.minimax.cn/docs/guides/image-generation",
+      "kind": "official-doc",
+      "checkedAt": "2026-12-27",
+      "retrieval": "fetched",
+      "scope": "国内 H3 Image 标准版的精确名称、文生图和图片编辑各自的请求路径。兼容接入仅声明文生图。"
+    },
+    {
+      "id": "mm-h3-image-price-v164",
+      "url": "https://platform.minimax.cn/docs/pricing/overview",
+      "resolvedUrl": "https://platform.minimax.cn/docs/pricing/overview",
+      "kind": "official-doc",
+      "checkedAt": "2026-12-27",
+      "retrieval": "fetched",
+      "scope": "国内计价表分别列出标准版和高速版，核对两者是独立型号。共享规格中不登记价格。"
     }
   ]
 }

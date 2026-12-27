@@ -462,6 +462,25 @@
       }
     },
     {
+      "displayName": "MiniMax H3 Image",
+      "family": "MiniMax-H3-Image",
+      "match": {
+        "exact": [
+          "MiniMax-H3-Image"
+        ]
+      },
+      "id": "MiniMax-H3-Image",
+      "spec": {
+        "capabilities": [
+          "image_generation"
+        ],
+        "serviceType": [
+          "image_gen"
+        ],
+        "description": "MiniMax H3 Image 标准版。云端兼容入口支持根据文字提示生成图片。"
+      }
+    },
+    {
       "displayName": "MiniMax Image 01",
       "family": "minimax-image",
       "match": {

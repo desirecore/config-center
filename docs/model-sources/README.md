@@ -88,6 +88,10 @@ providers/<supplier>/
 
 [方舟](providers/volcengine/access/providers--volcengine.md) 新增 Seedance 2.6、2.5 的标准和 Flash 日期型号。[百炼](providers/alibaba/access/providers--dashscope.md) 补充万相 2.7 文生视频。HappyWan、[Token Plan 视频](providers/alibaba/access/coding-plans--dashscope-token-plan.md) 和 [MiniMax H3](providers/minimax/access/model-specs--minimax.md) 分别记录域名与协议要求。保留现有全局服务映射和价格。
 
+## 2026-12-27 批次 164
+
+[MiniMax H3 Image 标准版](providers/minimax/models/minimax-h3-image.md) 新增文生图共享规格，沿用现有接入和默认服务映射。
+
 ## 供应商导航
 
 | 供应商 | 模型文件 | 接入面文件 |
@@ -105,7 +109,7 @@ providers/<supplier>/
 | [无问芯穹](providers/infini/README.md) | 1 | 1 |
 | [可灵](providers/kling/README.md) | 6 | 2 |
 | [快手 StreamLake Coding](providers/kwai/README.md) | 1 | 1 |
-| [MiniMax](providers/minimax/README.md) | 36 | 3 |
+| [MiniMax](providers/minimax/README.md) | 37 | 3 |
 | [Mistral](providers/mistral/README.md) | 10 | 2 |
 | [月之暗面 Kimi](providers/moonshot/README.md) | 20 | 3 |
 | [摩尔线程](providers/moorethread/README.md) | 2 | 2 |

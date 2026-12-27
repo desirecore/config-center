@@ -19,8 +19,13 @@
 
 [MiniMax 视频 V2](../SOURCES.md#mm-video-v163) 的 H3 Highspeed、Lite 与既有 H3 和 H3 Max 一起只登记共享规格，旧版视频接口继续使用 Hailuo。
 
+## 2026-12-27 图片生成
+
+[H3 Image 标准版](../models/minimax-h3-image.md) 只登记文生图规格。旧版图片直连和套餐均不添加新型号。
+
 ## 关联模型
 
+- [`MiniMax-H3-Image`](../models/minimax-h3-image.md)
 - [`MiniMax-H3-Highspeed`](../models/minimax-h3-highspeed.md)
 - [`MiniMax-H3-Lite`](../models/minimax-h3-lite.md)
 - [`MiniMax-M4-Highspeed`](../models/minimax-m4-highspeed.md)
