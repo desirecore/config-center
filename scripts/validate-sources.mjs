@@ -12,6 +12,8 @@ export const OFFICIAL_HOSTS = {
   deepseek: ['huggingface.co', 'api-docs.deepseek.com'],
   desirecore: ['docs.desirecore.com'],
   alibaba: ['huggingface.co', 'help.aliyun.com', 'www.alibabacloud.com'],
+  antdigital: ['maas.antdigital.com'],
+  bocha: ['docs.bocha.cn'],
   volcengine: ['docs.volcengine.com', 'www.volcengine.com'],
   moonshot: ['huggingface.co', 'platform.kimi.com', 'platform.kimi.ai', 'www.kimi.com', 'platform.moonshot.cn', 'platform.moonshot.ai'],
   zhipu: ['docs.bigmodel.cn', 'open.bigmodel.cn', 'docs.z.ai'],
@@ -164,7 +166,7 @@ const get = (row, path) => path.split('.').reduce((value, key) => value?.[key], 
 const dateValid = (value) => /^\d{4}-\d{2}-\d{2}$/.test(value ?? '') && !Number.isNaN(Date.parse(value)) && new Date(value).toISOString().slice(0, 10) === value
 const configSupplier = (config) => {
   const name = config.split('/').at(-1).replace(/\.json$/, '')
-  const aliases = { 'openai-codex': 'openai', 'local-whisper': 'openai', 'anthropic-claude': 'anthropic', dashscope: 'alibaba', qwen: 'alibaba', wan: 'alibaba', happyhorse: 'alibaba', 'dashscope-coding': 'alibaba', 'dashscope-token-plan': 'alibaba', 'zhipu-embedding': 'zhipu', 'tencent-token': 'tencent', 'tencent-tokenhub': 'tencent', 'tencent-tokenhub-plan': 'tencent', 'xunfei-x2': 'xunfei', 'moorethread-coding': 'moorethread', 'moorethread-kuae-coding': 'moorethread' }
+  const aliases = { 'bailian-decision': 'alibaba', 'bocha-jev': 'bocha', 'openai-codex': 'openai', 'local-whisper': 'openai', 'anthropic-claude': 'anthropic', dashscope: 'alibaba', qwen: 'alibaba', wan: 'alibaba', happyhorse: 'alibaba', 'dashscope-coding': 'alibaba', 'dashscope-token-plan': 'alibaba', 'zhipu-embedding': 'zhipu', 'tencent-token': 'tencent', 'tencent-tokenhub': 'tencent', 'tencent-tokenhub-plan': 'tencent', 'xunfei-x2': 'xunfei', 'moorethread-coding': 'moorethread', 'moorethread-kuae-coding': 'moorethread' }
   return aliases[name] ?? name.replace(/-coding$/, '')
 }
 

@@ -29,7 +29,7 @@ test('方舟直连和编程套餐分别只保留已核验的预设，服务声�
   for (const [file, provider, retained] of [
     ['providers/volcengine', direct, ['doubao-seed-evolving', 'doubao-seed-2-2-turbo-261215', 'doubao-seedream-4-0-260415', 'doubao-seedance-2-0-260128',
       'doubao-seedance-2-6-261215', 'doubao-seedance-2-6-flash-261215',
-      'doubao-seedance-2-5-260628', 'doubao-seedance-2-5-flash-261115',
+      'doubao-seedance-2-5-260628', 'doubao-seedance-2-5-flash-261115', 'doubao-seed-2-1-lite-260915-decision',
     ]],
     ['coding-plans/volcengine-coding', plan, ['ark-code-latest', 'doubao-seed-2.2-turbo', 'glm-5.4', 'deepseek-v4.1-flash-1214']],
   ]) {
@@ -47,7 +47,7 @@ test('方舟直连和编程套餐分别只保留已核验的预设，服务声�
       assert.ok(!provider.tombstones.includes(wire) && !provider.tombstones.includes(row.apiModelId))
     }
   }
-  assert.deepEqual(direct.services.toSorted(), ['chat', 'image_gen', 'reasoning', 'video_gen', 'vision'])
+  assert.deepEqual(direct.services.toSorted(), ['chat', 'decision', 'image_gen', 'reasoning', 'video_gen', 'vision'])
   assert.deepEqual(plan.services.toSorted(), ['chat', 'reasoning'])
   assert.ok(!Object.values(json('service-map')).some(r => [direct.id, plan.id].includes(r.providerId)))
 })

@@ -16,7 +16,7 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/volcengine.json -->
-<!-- source-config-fingerprint: ae51334e61a84a1ac45b920c840117024e547e3b7fee99a7274c9fcef390f7ae -->
+<!-- source-config-fingerprint: b2221f7e7db25e9ada1e220b43d7322663146300395e17ab7eccab83e9f5816f -->
 
 2026-12-26 按[下线公告](../SOURCES.md#ark-eos-20261226) 将 `doubao-seedream-4-0-250828` 记入本入口的 tombstones，切换到现行主 ID。端点与认证方式不变。
 
@@ -32,8 +32,15 @@ Seed 2.0 Lite、Mini 的按量请求使用[260428 长期支持版](../SOURCES.md
 
 [方舟视频文档](../SOURCES.md#ark-video-v163) 支持四个 2.6、2.5 日期版本。直连视频列表优先列出 2.6 标准和 Flash 版，保留 2.0 精确 ID。选择具体型号时还需确认账号已开通。
 
+## 2026-12-28 批次 167 文本决策
+
+沿用北京方舟的 API 凭据。仅决策型号使用 POST https://ark.cn-beijing.volces.com/api/v1/systemone 和 ark-beta-systemone-api: true，由客户端适配器处理。聊天等原服务继续使用 /api/v3。 [ark-decision-beta](../SOURCES.md#ark-decision-beta)
+
+保留原有连接的版本要求。发布前须核验存量客户端能安全识别逐模型协议覆盖，或推迟下发。现行 V1 仅登记 `decision` 用途。候选 V2 的协议枚举尚不支持 System One，保持 unknown 并禁止调用和自动路由。仅核对官方公开材料与预设投影，未验证真实账号的权限、可用性或账单。
+
 ## 关联模型
 
+- [`doubao-seed-2-1-lite-260915-decision`](../models/doubao-seed-2-1-lite-260915-decision.md)
 - [`doubao-seedance-2-6-261215`](../models/doubao-seedance-2-6-261215.md)
 - [`doubao-seedance-2-6-flash-261215`](../models/doubao-seedance-2-6-flash-261215.md)
 - [`doubao-seedance-2-5-260628`](../models/doubao-seedance-2-5-260628.md)
@@ -79,7 +86,7 @@ Seed 2.0 Lite、Mini 的按量请求使用[260428 长期支持版](../SOURCES.md
 {
   "formatVersion": 1,
   "supplier": "volcengine",
-  "checkedAt": "2026-12-26",
+  "checkedAt": "2026-12-28",
   "sourceCatalog": "../SOURCES.md"
 }
 ```

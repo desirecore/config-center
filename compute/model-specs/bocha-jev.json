@@ -1,0 +1,24 @@
+{
+  "description": "博查 AI结构化决策模型的精确 ID，仅用于决策用途。",
+  "specs": [
+    {
+      "displayName": "Bocha Jev V1",
+      "family": "bocha-jev-v1",
+      "match": {
+        "exact": [
+          "bocha-jev-v1"
+        ]
+      },
+      "id": "bocha-jev-v1",
+      "spec": {
+        "capabilities": [
+          "decision"
+        ],
+        "serviceType": [
+          "decision"
+        ],
+        "description": "博查结构化文本决策，支持是非、单选和评分。每请求最多 32 题，每题上限 32,768 tokens。"
+      }
+    }
+  ]
+}

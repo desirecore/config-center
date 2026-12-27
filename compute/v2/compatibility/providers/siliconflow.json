@@ -11,7 +11,8 @@
   "priceCurrency": "CNY",
   "services": [
     "chat",
-    "embedding"
+    "embedding",
+    "decision"
   ],
   "tombstones": [
     "Qwen/Qwen3-Coder-480B-A35B-Instruct",
@@ -51,6 +52,40 @@
       ],
       "inputPrice": 0,
       "extra": {}
+    },
+    {
+      "modelName": "Kev-4b",
+      "displayName": "Kev-4b（硅基流动）",
+      "capabilities": [
+        "decision"
+      ],
+      "serviceType": [
+        "decision"
+      ],
+      "description": "硅基流动国内站 System One 文本决策，支持是非、单选和评分。Alpha 接口可能调整或停用。",
+      "inputPrice": 0,
+      "outputPrice": 0,
+      "extra": {
+        "apiFormatOverride": "system-one",
+        "pricingNotes": "国内 Alpha 测试期间暂免费，正式计费另行公告。"
+      }
+    },
+    {
+      "modelName": "SemIf",
+      "displayName": "SemIf（硅基流动）",
+      "capabilities": [
+        "decision"
+      ],
+      "serviceType": [
+        "decision"
+      ],
+      "description": "硅基流动国内站 System One 文本决策，支持是非、单选和评分。Alpha 接口可能调整或停用。",
+      "inputPrice": 0,
+      "outputPrice": 0,
+      "extra": {
+        "apiFormatOverride": "system-one",
+        "pricingNotes": "国内 Alpha 测试期间暂免费，正式计费另行公告。"
+      }
     }
   ]
 }

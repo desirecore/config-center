@@ -60,3 +60,11 @@ openai-responses/openai-completions只声明通用对话协议。Realtime WebSoc
 源文件路径相对客户端工作区 `/Users/wangyi/.codex/worktrees/catalog-contract-client/desirecore`；机器清单保存实际读取文件摘要，便于适配新增后重新核查。
 
 ASR/TTS额外12条由实际recognize/synthesize → resolveSpeechCompute → resolveProfile核实：无显式modelOrigin/speech且兼容表精确/前缀均不命中，立即报missing_model_profile。包括paraformer-v2、whisper-large-v3、MiniMax六种speech版本（含两条套餐副本）和MiMo voicedesign/voiceclone。不是据供应商slug缺失推断；也未发现local-whisper按名称另走本地执行的特殊分派。默认service-map引用whisper-large-v3仍须完成实际profile适配，不能仅凭默认映射声明ASR可用。
+
+<a id="decision-v167"></a>
+
+## 批次 167 文本决策协议与发布复核
+
+百炼北京体验域名、博查 Jev 和蚂蚁数科使用各自的密钥引用与独立连接，由 `metadata.v1Connection` 向 V1 投影 `system-one`。硅基流动、火山方舟保留原连接和版本要求，只在决策型号的 `metadata.recordedExtra` 中声明 `apiFormatOverride`。方舟另需配套客户端切换到北京的 `/api/v1/systemone` 并携带 `ark-beta-systemone-api: true`。这些型号仅声明 decision 用途。V2 冻结协议枚举仍缺该适配器，维持 `unknown`、禁止调用与自动路由。
+
+独立连接的 `requiredClientVersion` 暂按本地预览版 10.0.234 填写。发布前须核对实际支持上述规则的发行标签和产物，确认旧版客户端对混合协议逐模型覆盖、关闭状态及凭据的处理，再决定版本与下发时机。核验记录只涉及公开合同、预设兼容和投影，不含账号调用验收。

@@ -1,0 +1,36 @@
+{
+  "id": "provider-bocha-jev-001",
+  "provider": "bocha-jev",
+  "label": "博查 AI · 决策",
+  "baseUrl": "https://jev.bocha.cn/v1",
+  "apiKeyRef": "bocha-jev",
+  "apiKeyVerified": false,
+  "enabled": false,
+  "status": "unconfigured",
+  "accessMode": "api",
+  "priceCurrency": "CNY",
+  "requiredClientVersion": "10.0.234",
+  "services": [
+    "decision"
+  ],
+  "apiFormat": "system-one",
+  "credentialMode": "required",
+  "models": [
+    {
+      "modelName": "bocha-jev-v1",
+      "displayName": "Bocha Jev V1",
+      "capabilities": [
+        "decision"
+      ],
+      "serviceType": [
+        "decision"
+      ],
+      "description": "博查结构化文本决策，支持是非、单选和评分。每请求最多 32 题，每题上限 32,768 tokens。",
+      "inputPrice": 0,
+      "outputPrice": 0,
+      "extra": {
+        "pricingNotes": "官方当前仅统计 token，不执行扣费。后续以平台公告为准。"
+      }
+    }
+  ]
+}

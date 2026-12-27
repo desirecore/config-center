@@ -166,3 +166,7 @@
 旧matcher的normalized/stripped/pattern匹配不自动提升为V2已证identity。首次严格导入列出的36条均已逐项记录strictExactExceptions，保留access-local，不造原厂modelRef，不继承路由授权。
 
 讯飞X2官方正文确认输入64K/输出128K，同页输出整数131072，按该页1024单位换算输入65536。V2使用独立maxInputTokens，总窗口unknown；不能把输入65536继续解释为总窗口。该换算与原厂明文整数证据分开。
+
+## 批次 167 文本决策型号
+
+百炼 decision-model、博查 bocha-jev-v1、蚂蚁数科四款 LingDT 采用原厂精确 ID，共六条共享规格。博查的兼容别名 jev-latest 不参与跨供应商匹配。单题预算和请求总预算不推算为输出上限。硅基流动国内托管的 Kev-4b 与 SemIf 仅绑定本接入面，大小写严格保留。方舟的 doubao-seed-2-1-lite-260915-decision 也仅绑定决策接入面，向上游发送 doubao-seed-2-1-lite-260915，不继承聊天或套餐的能力与价格。

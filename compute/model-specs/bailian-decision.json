@@ -1,0 +1,25 @@
+{
+  "description": "阿里云百炼结构化决策模型的精确 ID，仅用于决策用途。",
+  "specs": [
+    {
+      "displayName": "百炼 Decision Model",
+      "family": "decision-model",
+      "match": {
+        "exact": [
+          "decision-model"
+        ]
+      },
+      "id": "decision-model",
+      "spec": {
+        "capabilities": [
+          "decision"
+        ],
+        "serviceType": [
+          "decision"
+        ],
+        "contextWindow": 268288,
+        "description": "原生结构化决策，支持是非、单选和评分。每次最多 16 题。"
+      }
+    }
+  ]
+}

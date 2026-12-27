@@ -674,6 +674,22 @@ Qwen Code 官方扩展固定提交的页面在 `github.com` 返回 HTTP 200，�
 
 [官方原文](https://help.aliyun.com/zh/model-studio/explicit-cache-qwen4) · 2026-12-28 · `fetched`。Qwen4 可选择 5 分钟或 1 小时有效期。该页仅列约数，北京精确缓存价格仍待确认。
 
+## 2026-12-28 批次 167 文本决策
+
+默认使用北京体验域名。生产环境请替换为 https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com/compatible-mode/v1，使用所属业务空间的 API Key。原 DashScope 连接和凭据不变。 仅核对官方公开材料与预设投影，未验证真实账号的权限、可用性或账单。
+
+### bailian-decision-api
+
+[官方入口](https://help.aliyun.com/zh/model-studio/decision-model-api) · `fetched`。百炼决策模型的上游 ID、System One 请求路径、题型和单次题数上限。
+
+### bailian-decision-price
+
+[官方入口](https://help.aliyun.com/zh/model-studio/decision-model-stable) · `fetched`。北京地域决策模型的最大输入、上下文和每百万输入 token 标准价。
+
+### bailian-decision-regions
+
+[官方入口](https://help.aliyun.com/zh/model-studio/regions) · `fetched`。北京体验域名与业务空间专属域名的使用边界，旧版 DashScope 域名不承接该新特性。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -2141,6 +2157,36 @@ Qwen Code 官方扩展固定提交的页面在 `github.com` 返回 HTTP 200，�
       "scope": "Qwen4 可选择 5 分钟或 1 小时有效期。该页仅列约数，北京精确缓存价格仍待确认。",
       "checkedAt": "2026-12-28",
       "retrieval": "fetched"
+    },
+    {
+      "id": "bailian-decision-api",
+      "url": "https://help.aliyun.com/zh/model-studio/decision-model-api",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/decision-model-api",
+      "kind": "official-doc",
+      "scope": "百炼决策模型的上游 ID、System One 请求路径、题型和单次题数上限。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-28",
+      "contentSha256": "260b146effcb961ba9cfae4f5e5098597464d94647e8720cfb94d25ee0032009"
+    },
+    {
+      "id": "bailian-decision-price",
+      "url": "https://help.aliyun.com/zh/model-studio/decision-model-stable",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/decision-model-stable",
+      "kind": "official-doc",
+      "scope": "北京地域决策模型的最大输入、上下文和每百万输入 token 标准价。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-28",
+      "contentSha256": "861f968e8436b380f0352b1ab25b86fe11f8eda8135e5b98f493614c35a34395"
+    },
+    {
+      "id": "bailian-decision-regions",
+      "url": "https://help.aliyun.com/zh/model-studio/regions",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/regions",
+      "kind": "official-doc",
+      "scope": "北京体验域名与业务空间专属域名的使用边界，旧版 DashScope 域名不承接该新特性。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-28",
+      "contentSha256": "519d7d6a1cb64462c3df29889f984998477846f9dd04312664611527dac7ec34"
     }
   ]
 }

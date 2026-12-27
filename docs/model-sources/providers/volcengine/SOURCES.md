@@ -422,6 +422,14 @@
 
 [官方原文](https://docs.volcengine.com/docs/zh/ark/model-pricing.md) · 2026-12-28 · `fetched`。方舟北京按量视频生成。按输出分辨率和是否输入视频选价，使用成功任务返回的 completion_tokens 结算。
 
+## 2026-12-28 批次 167 文本决策
+
+沿用北京方舟的 API 凭据。仅决策型号使用 POST https://ark.cn-beijing.volces.com/api/v1/systemone 和 ark-beta-systemone-api: true，由客户端适配器处理。聊天等原服务继续使用 /api/v3。 仅核对官方公开材料与预设投影，未验证真实账号的权限、可用性或账单。
+
+### ark-decision-beta
+
+[官方入口](https://docs.volcengine.com/docs/ark/decision-model?lang=zh) · `fetched`。方舟北京决策评估 Beta，接入的真实 API 模型 ID、专用路径和测试请求头。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1314,6 +1322,16 @@
       "scope": "方舟北京按量视频生成。按输出分辨率和是否输入视频选价，使用成功任务返回的 completion_tokens 结算。",
       "checkedAt": "2026-12-28",
       "retrieval": "fetched"
+    },
+    {
+      "id": "ark-decision-beta",
+      "url": "https://docs.volcengine.com/docs/ark/decision-model?lang=zh",
+      "resolvedUrl": "https://docs.volcengine.com/docs/ark/decision-model?lang=zh",
+      "kind": "official-doc",
+      "scope": "方舟北京决策评估 Beta，接入的真实 API 模型 ID、专用路径和测试请求头。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-28",
+      "contentSha256": "90f6ba65d1ec5c83316c295f84ec4066fab42f44dd5d2e98876eb58a0cfc33dd"
     }
   ]
 }

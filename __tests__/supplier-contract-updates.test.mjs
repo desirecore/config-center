@@ -86,6 +86,11 @@ test('JavaScript shell pages cannot silently become verified Volcengine paramete
           assert.equal(field.field, 'id')
           assert.ok(fetched.has(field.source), field.source)
         }
+      } else if (record.id === 'doubao-seed-2-1-lite-260915-decision') {
+        assert.equal(record.config, 'compute/providers/volcengine.json')
+        assert.equal(record.status, 'partial')
+        assert.deepEqual(record.fieldSources.map(f => [f.field, f.source]), [['apiModelId', 'ark-decision-beta']])
+        assert.ok(fetched.has('ark-decision-beta'))
       } else if (allowed[record.config]?.has(record.id)) {
         assert.equal(record.status, 'partial', record.id)
         assert.ok(record.fieldSources.length > 0)

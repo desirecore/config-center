@@ -14,7 +14,8 @@
     "reasoning",
     "vision",
     "image_gen",
-    "video_gen"
+    "video_gen",
+    "decision"
   ],
   "tombstones": [
     "doubao-seedream-4-0-250828",
@@ -386,6 +387,21 @@
         "audioCachedInputPrice": 2.25,
         "cacheStoragePricePerMillionTokenHour": 0.017,
         "pricingNotes": "火山方舟在线推理常规价，人民币每百万 token，缓存存储另按每百万 token 每小时计费。"
+      }
+    },
+    {
+      "modelName": "doubao-seed-2-1-lite-260915-decision",
+      "displayName": "豆包 Seed 2.1 Lite（决策）",
+      "apiModelId": "doubao-seed-2-1-lite-260915",
+      "capabilities": [
+        "decision"
+      ],
+      "serviceType": [
+        "decision"
+      ],
+      "description": "火山方舟结构化决策评估（Beta），文本是非、单选和评分。",
+      "extra": {
+        "apiFormatOverride": "system-one"
       }
     }
   ]

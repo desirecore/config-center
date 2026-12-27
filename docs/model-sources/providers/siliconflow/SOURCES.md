@@ -39,6 +39,18 @@
 
 [官方来源](https://www.siliconflow.cn/models/BAAI%2Fbge-m3)。北京非 Pro BAAI/bge-m3 的目录标识、8192 token 及免费输入计费项。输出是向量，没有文本输出计费项。
 
+## 2026-12-28 批次 167 文本决策
+
+沿用国内站连接和凭据。仅下列型号覆盖协议为 system-one，使用 POST /v1/systemone，现有对话和向量协议不变。国内 ID 的大小写以国内文档为准。2026-12-09 20:00 前创建的旧密钥应在 2027-01-01 失效前由用户在账号内轮换，预设不分发或修改个人密钥。 仅核对官方公开材料与预设投影，未验证真实账号的权限、可用性或账单。
+
+### siliconflow-decision-cn
+
+[官方入口](https://docs.siliconflow.cn/docs/api/systemone-post) · `fetched`。国内 Alpha 接口、大小写敏感的托管标识、三种题型和当前免费状态。
+
+### siliconflow-key-upgrade
+
+[官方入口](https://docs.siliconflow.cn/docs/release-notes/overview) · `fetched`。2026-12-10 旧密钥轮换公告和 10 月停用 diffusiongemma 的说明。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -95,6 +107,26 @@
       "retrieval": "fetched",
       "checkedAt": "2026-12-26",
       "contentSha256": "9b4337e2c4e791c64bcc3a3f2b8997d6a3e6084072ea85ff81db5232f0f5195c"
+    },
+    {
+      "id": "siliconflow-decision-cn",
+      "url": "https://docs.siliconflow.cn/docs/api/systemone-post",
+      "resolvedUrl": "https://docs.siliconflow.cn/docs/api/systemone-post",
+      "kind": "official-doc",
+      "scope": "国内 Alpha 接口、大小写敏感的托管标识、三种题型和当前免费状态。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-28",
+      "contentSha256": "5bb1fbeb611d8852985fff9006c10f6abb346a4ffa56da3510ec5cba694175b9"
+    },
+    {
+      "id": "siliconflow-key-upgrade",
+      "url": "https://docs.siliconflow.cn/docs/release-notes/overview",
+      "resolvedUrl": "https://docs.siliconflow.cn/docs/release-notes/overview",
+      "kind": "official-announcement",
+      "scope": "2026-12-10 旧密钥轮换公告和 10 月停用 diffusiongemma 的说明。",
+      "retrieval": "fetched",
+      "checkedAt": "2026-12-28",
+      "contentSha256": "b23933efb82e0f0b967d58933f4b3ffb89fadb94b3276e27dc47f1cdbbb7a357"
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
-  "specs": 365,
-  "accesses": 44,
-  "models": 276,
+  "specs": 371,
+  "accesses": 47,
+  "models": 285,
   "bindings": {
-    "exact": 257,
-    "access-local": 12,
+    "exact": 263,
+    "access-local": 15,
     "dynamic": 7
   },
   "overrides": [
@@ -2818,6 +2818,50 @@
       "verification": "inherited-not-reverified"
     },
     {
+      "accessId": "provider-siliconflow-001",
+      "apiModelId": "Kev-4b",
+      "field": "serviceType",
+      "value": [
+        "decision"
+      ],
+      "reason": "System One 文本决策专用，隔离对话和一般生成能力。",
+      "evidence": "compute/providers/siliconflow.json#Kev-4b",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-siliconflow-001",
+      "apiModelId": "Kev-4b",
+      "field": "capabilities",
+      "value": [
+        "decision"
+      ],
+      "reason": "System One 文本决策专用，隔离对话和一般生成能力。",
+      "evidence": "compute/providers/siliconflow.json#Kev-4b",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-siliconflow-001",
+      "apiModelId": "SemIf",
+      "field": "serviceType",
+      "value": [
+        "decision"
+      ],
+      "reason": "System One 文本决策专用，隔离对话和一般生成能力。",
+      "evidence": "compute/providers/siliconflow.json#SemIf",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-siliconflow-001",
+      "apiModelId": "SemIf",
+      "field": "capabilities",
+      "value": [
+        "decision"
+      ],
+      "reason": "System One 文本决策专用，隔离对话和一般生成能力。",
+      "evidence": "compute/providers/siliconflow.json#SemIf",
+      "verification": "officially-verified-access-contract"
+    },
+    {
       "accessId": "provider-tencent-tokenhub-001",
       "apiModelId": "hy4",
       "field": "serviceType",
@@ -2860,6 +2904,28 @@
       "reason": "preserved-access-contract",
       "evidence": "compute/providers/volcengine.json#doubao-seedance-2-0-260128",
       "verification": "inherited-not-reverified"
+    },
+    {
+      "accessId": "provider-volcengine-001",
+      "apiModelId": "doubao-seed-2-1-lite-260915-decision",
+      "field": "serviceType",
+      "value": [
+        "decision"
+      ],
+      "reason": "System One 文本决策专用，隔离对话和一般生成能力。",
+      "evidence": "compute/providers/volcengine.json#doubao-seed-2-1-lite-260915-decision",
+      "verification": "officially-verified-access-contract"
+    },
+    {
+      "accessId": "provider-volcengine-001",
+      "apiModelId": "doubao-seed-2-1-lite-260915-decision",
+      "field": "capabilities",
+      "value": [
+        "decision"
+      ],
+      "reason": "System One 文本决策专用，隔离对话和一般生成能力。",
+      "evidence": "compute/providers/volcengine.json#doubao-seed-2-1-lite-260915-decision",
+      "verification": "officially-verified-access-contract"
     },
     {
       "accessId": "provider-xai-001",

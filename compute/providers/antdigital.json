@@ -1,0 +1,84 @@
+{
+  "id": "provider-antdigital-001",
+  "provider": "antdigital",
+  "label": "蚂蚁数科 DTMaaS",
+  "baseUrl": "https://maas-api.antdigital.com/v1",
+  "apiKeyRef": "antdigital",
+  "apiKeyVerified": false,
+  "enabled": false,
+  "status": "unconfigured",
+  "accessMode": "api",
+  "priceCurrency": "CNY",
+  "requiredClientVersion": "10.0.234",
+  "services": [
+    "decision"
+  ],
+  "apiFormat": "system-one",
+  "credentialMode": "required",
+  "models": [
+    {
+      "modelName": "lingdt-decision-1.1-4b",
+      "displayName": "LingDT Decision 1.1 4B",
+      "capabilities": [
+        "decision"
+      ],
+      "serviceType": [
+        "decision"
+      ],
+      "description": "蚂蚁数科结构化决策，支持是非、单选、评分及多选。单次最多 32 题，总预算 64K、单题 32K。本接入仅支持文本是非、单选和评分。",
+      "inputPrice": 0.2,
+      "outputPrice": 0,
+      "extra": {
+        "pricingNotes": "每百万输入 token 标准价 0.20 元，2027-01-01 10:00（北京时间）前优惠价 0.10 元。"
+      }
+    },
+    {
+      "modelName": "lingdt-decision-1.1-27b",
+      "displayName": "LingDT Decision 1.1 27B",
+      "capabilities": [
+        "decision"
+      ],
+      "serviceType": [
+        "decision"
+      ],
+      "description": "蚂蚁数科结构化决策，支持是非、单选、评分及多选。单次最多 32 题，总预算 64K、单题 32K。本接入仅支持文本是非、单选和评分。",
+      "inputPrice": 0.4,
+      "outputPrice": 0,
+      "extra": {
+        "pricingNotes": "每百万输入 token 标准价 0.40 元，2027-01-01 10:00（北京时间）前优惠价 0.20 元。"
+      }
+    },
+    {
+      "modelName": "lingdt-decision-vl-1.0-4b",
+      "displayName": "LingDT Decision VL 1.0 4B",
+      "capabilities": [
+        "decision"
+      ],
+      "serviceType": [
+        "decision"
+      ],
+      "description": "蚂蚁数科多模态结构化决策模型，支持文本与图片的单选判断。本接入仅核实文本单选。",
+      "inputPrice": 0.2,
+      "outputPrice": 0,
+      "extra": {
+        "pricingNotes": "每百万输入 token 标准价 0.20 元，2027-01-01 10:00（北京时间）前优惠价 0.10 元。"
+      }
+    },
+    {
+      "modelName": "lingdt-decision-fast-1.0",
+      "displayName": "LingDT Decision Fast 1.0",
+      "capabilities": [
+        "decision"
+      ],
+      "serviceType": [
+        "decision"
+      ],
+      "description": "蚂蚁数科快速结构化决策模型，支持是非、单选、评分、多选和信息抽取。本接入仅支持文本是非、单选和评分。",
+      "inputPrice": 0.2,
+      "outputPrice": 0,
+      "extra": {
+        "pricingNotes": "每百万输入 token 标准价 0.20 元，核验时模型卡显示折后 0 元，未声明优惠结束时间。"
+      }
+    }
+  ]
+}
