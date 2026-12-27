@@ -92,6 +92,10 @@ providers/<supplier>/
 
 [MiniMax H3 Image 标准版](providers/minimax/models/minimax-h3-image.md) 新增文生图共享规格，沿用现有接入和默认服务映射。
 
+## 2026-12-28 批次 165
+
+[MiniMax H3 Image 标准版](providers/minimax/models/minimax-h3-image.md) 补充参考图编辑能力，保留现有接入、定价和默认映射。
+
 ## 供应商导航
 
 | 供应商 | 模型文件 | 接入面文件 |

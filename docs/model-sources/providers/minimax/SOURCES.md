@@ -427,6 +427,16 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
 
 [官方来源](https://platform.minimax.cn/docs/pricing/overview) · 2026-12-27 · `fetched`。国内计价表分别列出标准版和高速版，核对两者是独立型号。共享规格中不登记价格。
 
+## 2026-12-28 参考图编辑
+
+### mm-h3-image-edits-v165
+
+[图片编辑接口](https://platform.minimax.cn/docs/api-reference/image-generation-h3-edits) · 2026-12-28 · `fetched`。国内标准版通过 `POST /v1/images/edits` 接收文字指令和 1 至 16 张参考图。此数量为原厂接口上限。
+
+### mm-h3-image-guide-v165
+
+[图片生成指南](https://platform.minimax.cn/docs/guides/image-generation) · 2026-12-28 · `fetched`。国内 H3 Image 支持文生图和基于参考图编辑，暂不支持蒙版局部编辑和透明背景。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1288,6 +1298,24 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
       "checkedAt": "2026-12-27",
       "retrieval": "fetched",
       "scope": "国内计价表分别列出标准版和高速版，核对两者是独立型号。共享规格中不登记价格。"
+    },
+    {
+      "id": "mm-h3-image-edits-v165",
+      "url": "https://platform.minimax.cn/docs/api-reference/image-generation-h3-edits",
+      "resolvedUrl": "https://platform.minimax.cn/docs/api-reference/image-generation-h3-edits",
+      "kind": "official-doc",
+      "checkedAt": "2026-12-28",
+      "retrieval": "fetched",
+      "scope": "国内标准版图片编辑的精确型号、请求路径、文字指令与参考图数量。仅描述原厂接口。"
+    },
+    {
+      "id": "mm-h3-image-guide-v165",
+      "url": "https://platform.minimax.cn/docs/guides/image-generation",
+      "resolvedUrl": "https://platform.minimax.cn/docs/guides/image-generation",
+      "kind": "official-doc",
+      "checkedAt": "2026-12-28",
+      "retrieval": "fetched",
+      "scope": "国内 H3 Image 支持文生图和基于参考图编辑，暂不支持蒙版局部编辑和透明背景。"
     }
   ]
 }

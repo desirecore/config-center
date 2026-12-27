@@ -4,14 +4,14 @@ import test from 'node:test'
 
 const read = path => JSON.parse(readFileSync(new URL('../compute/' + path + '.json', import.meta.url), 'utf8'))
 
-test('MiniMax H3 Image 标准版只按精确 ID 提供云端文生图规格', () => {
+test('MiniMax H3 Image 标准版按精确 ID 声明文生图与参考图编辑，保留现有接入', () => {
   const id = 'MiniMax-H3-Image'
   const highspeed = id + '-Highspeed'
   const { specs } = read('model-specs/minimax')
   const image = specs.find(row => row.id === id)
   assert.deepEqual(image.match, { exact: [id] })
   assert.deepEqual(image.spec.serviceType, ['image_gen'])
-  assert.deepEqual(image.spec.capabilities, ['image_generation'])
+  assert.deepEqual(image.spec.capabilities, ['image_generation', 'image_editing'])
   assert.ok(!specs.some(row => row.id === highspeed || row.match?.exact?.includes(highspeed)))
   assert.deepEqual(specs.find(row => row.id === 'MiniMax-H3').spec.serviceType, ['video_gen'])
   assert.deepEqual(read('v2/compatibility/model-specs/minimax').specs, specs)
