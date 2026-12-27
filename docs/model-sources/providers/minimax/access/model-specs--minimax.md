@@ -23,6 +23,10 @@
 
 [H3 Image 标准版](../models/minimax-h3-image.md) 只登记文生图规格。旧版图片直连和套餐均不添加新型号。
 
+## 2026-12-28 参考图编辑
+
+[H3 Image 标准版](../models/minimax-h3-image.md) 增加原厂参考图编辑能力。共享规格不决定接入是否开放。旧图片接口和套餐的型号清单保持不变。
+
 ## 关联模型
 
 - [`MiniMax-H3-Image`](../models/minimax-h3-image.md)
