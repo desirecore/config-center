@@ -299,6 +299,10 @@ ZCode 的普通 API、国际套餐和 Start Plan 模板分别核查。内置选�
 
 [官方正文](https://docs.z.ai/devpack/latest-model.md) · 2026-12-26 · `fetched`。国际套餐 Claude Code/Goose 使用 api.z.ai/api/anthropic。1M 工具示例使用 glm-5.4[1m]。示例客户端窗口不证明裸 ID 或单次账户限额。
 
+### glm-cn-fees-20261228
+
+[官方原文](https://docs.bigmodel.cn/cn/guide/start/pricing.md) · 2026-12-28 · `fetched`。国内 GLM-5.3 和 GLM-5.3-Flash 按量输入、输出和缓存命中单价。表中限免项目为缓存存储。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -895,6 +899,15 @@ ZCode 的普通 API、国际套餐和 Start Plan 模板分别核查。内置选�
       "checkedAt": "2026-12-26",
       "resolvedUrl": "https://docs.z.ai/devpack/latest-model.md",
       "contentSha256": "381b55ebb90be3d125d292874b22ef63d4ab35124e81382b68579fb577d47c94"
+    },
+    {
+      "id": "glm-cn-fees-20261228",
+      "url": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
+      "resolvedUrl": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
+      "kind": "official-doc",
+      "scope": "国内 GLM-5.3 和 GLM-5.3-Flash 按量输入、输出和缓存命中单价。表中限免项目为缓存存储。",
+      "checkedAt": "2026-12-28",
+      "retrieval": "fetched"
     }
   ]
 }

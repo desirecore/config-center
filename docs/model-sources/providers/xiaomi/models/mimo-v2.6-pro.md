@@ -5,6 +5,10 @@
 - 精确模型 ID：`mimo-v2.6-pro`。
 - 核验日期：2026-10-03；本轮重新读取官网，逐接入面只确认下表列出的字段；其余仍待核实。
 
+## 2026-12-28 原厂按量价格复核
+
+实时与批量推理分别列出输入、输出和缓存命中单价。 [xm-cn-fees-20261228](../SOURCES.md#xm-cn-fees-20261228)
+
 ## 适用接入面
 
 - [compute/providers/xiaomi.json](../access/providers--xiaomi.md)
@@ -48,7 +52,7 @@
   "inputPrice": 3,
   "outputPrice": 6,
   "extra.cachedInputPrice": 0.025,
-  "extra.pricingNotes": "CNY per 1M tokens on the Xiaomi MiMo API."
+  "extra.pricingNotes": "中国大陆每百万 Token 实时输入 3 元，输出 6 元，缓存读取 0.025 元。批量输入 1.5 元，输出 3 元，缓存读取 0.0125 元。"
 }
 ```
 <!-- source-details:end -->
@@ -57,7 +61,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mimo-v2.6-pro` | 1000000 / 131072 | CNY：3 / 6 | `modelName`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`contextWindow`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`maxOutputTokens`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`inputPrice`→[xiaomi-price](../SOURCES.md#xiaomi-price)、`outputPrice`→[xiaomi-price](../SOURCES.md#xiaomi-price)、`extra.cachedInputPrice`→[xiaomi-price](../SOURCES.md#xiaomi-price) | [xiaomi-models](../SOURCES.md#xiaomi-models)、[xiaomi-price](../SOURCES.md#xiaomi-price) | partial | `05d1434b13674852e66f3ad25540f97f099e8f5b6822b6d6008a2b4e1cc993f3` |
+| `mimo-v2.6-pro` | 1000000 / 131072 | CNY：3 / 6 | `modelName`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`contextWindow`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`maxOutputTokens`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`inputPrice`→[xiaomi-price](../SOURCES.md#xiaomi-price)、`outputPrice`→[xiaomi-price](../SOURCES.md#xiaomi-price)、`extra.cachedInputPrice`→[xiaomi-price](../SOURCES.md#xiaomi-price)、`extra.pricingNotes`→[xm-cn-fees-20261228](../SOURCES.md#xm-cn-fees-20261228) | [xiaomi-models](../SOURCES.md#xiaomi-models)、[xiaomi-price](../SOURCES.md#xiaomi-price)、[xm-cn-fees-20261228](../SOURCES.md#xm-cn-fees-20261228) | partial | `84593e3992bc0411dae243baf01720b6f3c2c7b5dc32ecc81b92ddc3bb956af1` |
 
 ### compute/model-specs/xiaomi.json
 

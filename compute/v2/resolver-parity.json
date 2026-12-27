@@ -360,7 +360,7 @@
     {
       "accessId": "provider-dashscope-001",
       "apiModelId": "qwen3.7-text-embedding",
-      "digest": "8ecdcd33273e54785d2d5e9a6a8b13e1d893c0216184ad580b6575d7ae17868e",
+      "digest": "cbb81bc5598f425b4a8447552a7d4fd848a19fef1457334e815c8d69bee189f8",
       "selectable": true,
       "effectiveApiFormat": "openai-completions",
       "effectiveApiModelId": "qwen3.7-text-embedding",
@@ -384,7 +384,7 @@
     {
       "accessId": "provider-dashscope-001",
       "apiModelId": "qwen3.8-max",
-      "digest": "9dace66d109e40beef2120cddc7a124dab0dfc52fa6cee44ea12ffdddd301cb7",
+      "digest": "ebbcdc8b421edc1bd7ef58f6d8691319eef9681d018e5d43c3451a35801d0184",
       "selectable": true,
       "effectiveApiFormat": "openai-completions",
       "effectiveApiModelId": "qwen3.8-max",
@@ -396,7 +396,7 @@
     {
       "accessId": "provider-dashscope-001",
       "apiModelId": "qwen3.8-flash",
-      "digest": "378dcfdb173df89e01b414eafecb5701ef35094cffcb9aa0137943a3e8b8f3a4",
+      "digest": "c9673bec3893cb5a157237bfa339c7e897ff0b1ef1f55066ad032eeb3c1cd043",
       "selectable": true,
       "effectiveApiFormat": "openai-completions",
       "effectiveApiModelId": "qwen3.8-flash",
@@ -504,7 +504,7 @@
     {
       "accessId": "provider-dashscope-001",
       "apiModelId": "wan2.7-image-pro",
-      "digest": "36bffdbae646d12d604cf22172ab200748746f7c9c1128a50704f5e1abeb0028",
+      "digest": "4412c0cf5927758c64317926afcb2dfd4e4e7e574d0140cc621ada231db1f376",
       "selectable": false,
       "effectiveApiFormat": "openai-completions",
       "effectiveApiModelId": "wan2.7-image-pro",
@@ -518,7 +518,7 @@
     {
       "accessId": "provider-dashscope-001",
       "apiModelId": "wan2.7-image",
-      "digest": "0bb32500d5f1cacf021295ddc5fc469c4beb61937d0436a69345a82952d1d40a",
+      "digest": "31c1befa822fd986111bcdbab420d72055a4195d5ab57881c9ecc4499649f7af",
       "selectable": false,
       "effectiveApiFormat": "openai-completions",
       "effectiveApiModelId": "wan2.7-image",
@@ -586,7 +586,7 @@
     {
       "accessId": "provider-dashscope-001",
       "apiModelId": "wan3.0-video",
-      "digest": "07f2deae50df001decaed881578584650fb4bbe333b420724a7c0e1b89628787",
+      "digest": "1622fdaeadcea4e5f9224edfb5b0271a002906bad197e679e49876ce99568f1e",
       "selectable": true,
       "effectiveApiFormat": "openai-completions",
       "effectiveApiModelId": "wan3.0-video",
@@ -634,7 +634,7 @@
     {
       "accessId": "provider-dashscope-001",
       "apiModelId": "qwen4-max",
-      "digest": "65d46c39bf2224d200252f25644099056dc7fd4ebc91ce05063d1bcf1cede08f",
+      "digest": "2dbddd18dc17c4cfd21a7e40d4fad1674e69f3b8534b36678bc68b80ec44cd18",
       "selectable": true,
       "effectiveApiFormat": "openai-completions",
       "effectiveApiModelId": "qwen4-max",
@@ -1336,7 +1336,7 @@
     {
       "accessId": "provider-openai-001",
       "apiModelId": "gpt-6.1-terra",
-      "digest": "9ce9c752c7ef48477eb583c71ade7145d9eb057f3744ab4b4b634ff9a9d9845a",
+      "digest": "52ca087ca65ff2baca46a4fd5d67226b17b244adc58727bb3cfd3d99b59305f5",
       "selectable": true,
       "effectiveApiFormat": "openai-responses",
       "effectiveApiModelId": "gpt-6.1-terra",
@@ -1400,7 +1400,7 @@
     {
       "accessId": "provider-openai-001",
       "apiModelId": "gpt-6-luna",
-      "digest": "f94b512072f75b8cb85361eaf3750491eb8c7779b28714d43afee161378bc0d6",
+      "digest": "50c2f0570bcfe00b9ce333aa6fcc06b0e4595707ee1a11d3487a3cc29529a00d",
       "selectable": true,
       "effectiveApiFormat": "openai-completions",
       "effectiveApiModelId": "gpt-6-luna",
@@ -1448,7 +1448,7 @@
     {
       "accessId": "provider-openai-001",
       "apiModelId": "gpt-5.4",
-      "digest": "397605b0db260b7ce47d0b1a1461dd958f971306e3c7a3b0a3049c8daf431cb0",
+      "digest": "4028f7947da0a2d7b12f15ed58167021995307ee245713f2c98ed62d16b9dadd",
       "selectable": true,
       "effectiveApiFormat": "openai-completions",
       "effectiveApiModelId": "gpt-5.4",
@@ -2282,7 +2282,7 @@
     {
       "accessId": "provider-volcengine-001",
       "apiModelId": "doubao-seedance-2-0-260128",
-      "digest": "9039a453e98f053f283f1e5004daf8951cd96ebe990f6bc7f44090e8954d04c7",
+      "digest": "5fedc636a531af511c8cfc294a7c7d66a0e60eefaf8d0550f0b0accdd0325edc",
       "selectable": true,
       "effectiveApiFormat": "openai-completions",
       "effectiveApiModelId": "doubao-seedance-2-0-260128",
@@ -2342,7 +2342,7 @@
     {
       "accessId": "provider-xiaomi-001",
       "apiModelId": "mimo-v2.6-pro",
-      "digest": "11d25ce562b6517b88558d4a1cbaf070c6da07ac7777c0aaf46d8a8b5291ca24",
+      "digest": "0d2d33882cfe0a864d235a8f7ae19c315143cb0d9010b9316a2478c8e784af25",
       "selectable": true,
       "effectiveApiFormat": "openai-completions",
       "effectiveApiModelId": "mimo-v2.6-pro",
@@ -2354,7 +2354,7 @@
     {
       "accessId": "provider-xiaomi-001",
       "apiModelId": "mimo-v2.6-flash",
-      "digest": "871eacfc99cb2089deeb4834b03ea5cc78a1f569f18167e6b14867019f7a6427",
+      "digest": "3990e96f8593a16a2571fa49be27f81accccdbeba9b7516a83f4ac06d0d46a0d",
       "selectable": true,
       "effectiveApiFormat": "openai-completions",
       "effectiveApiModelId": "mimo-v2.6-flash",
@@ -2390,7 +2390,7 @@
     {
       "accessId": "provider-xiaomi-001",
       "apiModelId": "mimo-v2.5-asr",
-      "digest": "7f2053422bd98e087970636bc8dfc25335e450b18bc00cfca43ce972f1c461c9",
+      "digest": "74587462ab59d04984a188d8372cb72f32ce469719f796c2a678d2de65be6f73",
       "selectable": true,
       "effectiveApiFormat": "openai-completions",
       "effectiveApiModelId": "mimo-v2.5-asr",
@@ -2478,7 +2478,7 @@
     {
       "accessId": "provider-zhipu-001",
       "apiModelId": "glm-5.3-flash",
-      "digest": "772ada2fae82f2045139b98f3e00d9e219c1d7a25c574c5c862294a04909c8a9",
+      "digest": "dc738048a3117240b3190523c63fde0696dc6634e8d60a872950ea3b582762eb",
       "selectable": true,
       "effectiveApiFormat": "anthropic-messages",
       "effectiveApiModelId": "glm-5.3-flash",
@@ -2490,7 +2490,7 @@
     {
       "accessId": "provider-zhipu-001",
       "apiModelId": "glm-5.3",
-      "digest": "e7230d1958f1ed158c61dce8592501a398536cf6e83082cbc572df9440dc9e86",
+      "digest": "2e7a5fe74f7aa1d3943c32321ce232a88512ee620a3af320ced712258f29a796",
       "selectable": true,
       "effectiveApiFormat": "anthropic-messages",
       "effectiveApiModelId": "glm-5.3",

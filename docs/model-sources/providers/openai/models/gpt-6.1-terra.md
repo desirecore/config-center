@@ -5,6 +5,10 @@
 - 精确模型 ID：`gpt-6.1-terra`。
 - 核验日期：2026-10-28；仅下表列出的字段取得官网证明，未进行收费 API 或订阅账号调用。
 
+## 2026-12-28 原厂按量价格复核
+
+补充直连 API 短、长上下文和 Fast 的报价。272000 Token 的分界包含缓存输入。套餐和第三方托管接入另行计价。 [openai-api-fees-20261228](../SOURCES.md#openai-api-fees-20261228)
+
 ## 2026-12-26 批次 151 核查
 
 **Codex 订阅**　官方 Codex 固定版本清单列默认窗口 500000，默认推理 low。仅开放客户端能表达的 low 至 max 交集，128000 是本仓输出预算，未核实账号硬上限。 [o-git-v151](../SOURCES.md#o-git-v151) [o-code-v151](../SOURCES.md#o-code-v151)
@@ -160,7 +164,7 @@ Terra 原厂 API 明确窗口 1050000、最大输入 922000、最大输出 12800
       "defaultEffort": "medium"
     },
     "cachedInputPrice": 0.05,
-    "pricingNotes": "USD/百万 tokens，Standard：输入 1、缓存读取 0.05、输出 5；30 分钟缓存写入 1.25，12 小时写入 2.50。输入超过 272000 tokens 时整次请求输入与缓存费率 2 倍、输出 1.5 倍；Batch/Flex、Fast 及地域费率另计。"
+    "pricingNotes": "美元每百万 Token。标准档输入 1，输出 5，缓存读取 0.05，写入 30 分钟 1.25、12 小时 2.50。输入超过 272000 Token 时整次请求的输入和缓存单价翻倍，输出单价乘 1.5。Fast 按对应档的 2 倍计费。Batch、Flex 和地域费率另计。"
   }
 }
 ```
@@ -170,7 +174,7 @@ Terra 原厂 API 明确窗口 1050000、最大输入 922000、最大输出 12800
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6.1-terra` | 1050000 / 128000 | USD：1 / 5 | `modelName`→[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)、`contextWindow`→[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)、`maxOutputTokens`→[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)、`capabilities`→[openai-terra61](../SOURCES.md#openai-terra61)、`extra.reasoning`→[openai-terra61](../SOURCES.md#openai-terra61)、`inputPrice`→[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)、`outputPrice`→[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)、`extra.responsesOnly`→[openai-terra61](../SOURCES.md#openai-terra61)、`extra.cachedInputPrice`→[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150) | [openai-terra61](../SOURCES.md#openai-terra61)、[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)、[o-price-v157](../SOURCES.md#o-price-v157) | partial | `7b854fe9ce7d522d0be1edd9fe8606fbfdfe359ba42f7a0ec80e1b5279653556` |
+| `gpt-6.1-terra` | 1050000 / 128000 | USD：1 / 5 | `modelName`→[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)、`contextWindow`→[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)、`maxOutputTokens`→[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)、`capabilities`→[openai-terra61](../SOURCES.md#openai-terra61)、`extra.reasoning`→[openai-terra61](../SOURCES.md#openai-terra61)、`inputPrice`→[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)、`outputPrice`→[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)、`extra.responsesOnly`→[openai-terra61](../SOURCES.md#openai-terra61)、`extra.cachedInputPrice`→[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)、`extra.pricingNotes`→[openai-api-fees-20261228](../SOURCES.md#openai-api-fees-20261228) | [openai-terra61](../SOURCES.md#openai-terra61)、[openai-gpt-6-1-terra-v150](../SOURCES.md#openai-gpt-6-1-terra-v150)、[o-price-v157](../SOURCES.md#o-price-v157)、[openai-api-fees-20261228](../SOURCES.md#openai-api-fees-20261228) | partial | `e1e6c1470d1e9ba0d0a171e09a8143341476a771d0d29059f9870375cf872b57` |
 
 ## 待核实项
 

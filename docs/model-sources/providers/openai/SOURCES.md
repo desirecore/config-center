@@ -817,6 +817,18 @@ OpenRouter 精确 GPT-5.6 Terra Pro slug、路由及上限。 [官方资料](htt
 
 [官方原文](https://developers.openai.com/api/docs/deprecations.md) · `fetched`。通知日与停服日分列，精确核对 GPT Image 2、Whisper-1、GPT-5.1、GPT-5.4 Nano 及列明日期版本。
 
+### openai-api-fees-20261228
+
+[官方原文](https://developers.openai.com/api/docs/pricing.md) · 2026-12-28 · `fetched`。OpenAI 直连美元价。短上下文含缓存输入不超过 272000 Token，长上下文整次请求按高档价。按型号区分标准与 Fast、30 分钟和 12 小时写入。
+
+### openai-luna-chat-20261228
+
+[官方原文](https://developers.openai.com/api/docs/models/gpt-6-luna) · 2026-12-28 · `fetched`。Luna 的 Chat Completions 仅在 reasoning_effort 为 none 时支持函数调用。此约束沿用原备注。
+
+### openai-54-context-20261228
+
+[官方原文](https://developers.openai.com/api/docs/models/gpt-5.4) · 2026-12-28 · `fetched`。GPT-5.4 输入超过 272K 时的标准价长上下文规则。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -2494,6 +2506,33 @@ OpenRouter 精确 GPT-5.6 Terra Pro slug、路由及上限。 [官方资料](htt
       "scope": "通知日与停服日分列，精确核对 GPT Image 2、Whisper-1、GPT-5.1、GPT-5.4 Nano 及列明日期版本。",
       "checkedAt": "2026-12-26",
       "contentSha256": "d9477b42ab042273cd0858d244334b8bbff9ad12f014c39b851a16bd45346573"
+    },
+    {
+      "id": "openai-api-fees-20261228",
+      "url": "https://developers.openai.com/api/docs/pricing.md",
+      "resolvedUrl": "https://developers.openai.com/api/docs/pricing.md",
+      "kind": "official-doc",
+      "scope": "OpenAI 直连美元价。短上下文含缓存输入不超过 272000 Token，长上下文整次请求按高档价。按型号区分标准与 Fast、30 分钟和 12 小时写入。",
+      "checkedAt": "2026-12-28",
+      "retrieval": "fetched"
+    },
+    {
+      "id": "openai-luna-chat-20261228",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+      "kind": "official-doc",
+      "scope": "Luna 的 Chat Completions 仅在 reasoning_effort 为 none 时支持函数调用。此约束沿用原备注。",
+      "checkedAt": "2026-12-28",
+      "retrieval": "fetched"
+    },
+    {
+      "id": "openai-54-context-20261228",
+      "url": "https://developers.openai.com/api/docs/models/gpt-5.4",
+      "resolvedUrl": "https://developers.openai.com/api/docs/models/gpt-5.4",
+      "kind": "official-doc",
+      "scope": "GPT-5.4 输入超过 272K 时的标准价长上下文规则。",
+      "checkedAt": "2026-12-28",
+      "retrieval": "fetched"
     }
   ]
 }

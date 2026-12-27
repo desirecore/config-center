@@ -24060,6 +24060,13 @@
               "unit": "million-tokens",
               "direction": "input",
               "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "北京按输入文本计费，每百万 Token 同步调用 0.5 元，Batch File 0.25 元。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -24079,9 +24086,12 @@
                 "serviceType",
                 "description",
                 "inputPrice",
-                "contextWindow"
+                "contextWindow",
+                "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "pricingNotes"
+              ]
             },
             "sourceRecord": "compute/providers/dashscope.json#qwen3.7-text-embedding"
           }
@@ -24220,10 +24230,10 @@
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "CNY per 1M tokens, Beijing region standard price.",
+              "amount": "北京每百万 Token 输入 12 元，输出 36 元。隐式缓存命中 1.5 元，显式命中 1 元，显式创建 15 元。Batch File 输入 6 元，输出 18 元。",
               "currency": "CNY",
               "unit": "annotation",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -24333,10 +24343,10 @@
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "CNY per 1M tokens, Beijing region standard price.",
+              "amount": "北京每百万 Token 输入 0.8 元，输出 2.7 元。隐式和显式缓存命中均为 0.1 元，显式创建为 1.25 元。思考与非思考同价。",
               "currency": "CNY",
               "unit": "annotation",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -24888,7 +24898,15 @@
           },
           "overrides": {},
           "request": {},
-          "billing": [],
+          "billing": [
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "北京每张成功生成的图片 0.50 元。输入图片不收费。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
           "lifecycle": {
             "status": "unknown"
           },
@@ -24938,7 +24956,8 @@
                 "maxN",
                 "supportsThinkingMode",
                 "supportsColorPalette",
-                "verified"
+                "verified",
+                "pricingNotes"
               ]
             },
             "sourceRecord": "compute/providers/dashscope.json#wan2.7-image-pro",
@@ -24977,7 +24996,15 @@
           },
           "overrides": {},
           "request": {},
-          "billing": [],
+          "billing": [
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "北京每张成功生成的图片 0.20 元。输入图片不收费。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
           "lifecycle": {
             "status": "unknown"
           },
@@ -25017,7 +25044,8 @@
                 "supportedImageSizes",
                 "maxN",
                 "supportsThinkingMode",
-                "verified"
+                "verified",
+                "pricingNotes"
               ]
             },
             "sourceRecord": "compute/providers/dashscope.json#wan2.7-image",
@@ -25411,7 +25439,15 @@
             }
           },
           "request": {},
-          "billing": [],
+          "billing": [
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "北京按输出分辨率计价，480P、720P、1080P 分别为每秒 0.30、0.60、1.20 元。输入视频时长与成功生成的视频时长相加，无输入视频时只计输出。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
           "lifecycle": {
             "status": "unknown"
           },
@@ -25482,7 +25518,8 @@
                 "supportsOutputAudio",
                 "supportsSeed",
                 "supportsPromptExtend",
-                "supportsWatermark"
+                "supportsWatermark",
+                "pricingNotes"
               ]
             },
             "sourceRecord": "compute/providers/dashscope.json#wan3.0-video"
@@ -25717,7 +25754,7 @@
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "北京CNY每百万Token标准价；思考输出允许262144，当前接入保守131072；非思考默认采样与思考不同，未固定默认采样。",
+              "amount": "北京每百万 Token 输入 10 元，输出 30 元。Batch File 输入 5 元，输出 15 元。显式缓存创建按 5 分钟或 1 小时区分，具体缓存单价以北京地域报价为准。思考输出允许 262144，当前接入保守限制为 131072。非思考默认采样与思考不同，未固定默认采样。",
               "currency": "CNY",
               "unit": "annotation",
               "verification": "officially-verified-access-contract"
@@ -30636,7 +30673,7 @@
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "USD/百万 tokens，Standard：输入 1、缓存读取 0.05、输出 5；30 分钟缓存写入 1.25，12 小时写入 2.50。输入超过 272000 tokens 时整次请求输入与缓存费率 2 倍、输出 1.5 倍；Batch/Flex、Fast 及地域费率另计。",
+              "amount": "美元每百万 Token。标准档输入 1，输出 5，缓存读取 0.05，写入 30 分钟 1.25、12 小时 2.50。输入超过 272000 Token 时整次请求的输入和缓存单价翻倍，输出单价乘 1.5。Fast 按对应档的 2 倍计费。Batch、Flex 和地域费率另计。",
               "currency": "USD",
               "unit": "annotation",
               "verification": "officially-verified-access-contract"
@@ -31221,10 +31258,10 @@
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "Prices are per 1M tokens. Above 272K input tokens, input and cache rates are 2x and output rates are 1.5x for the full request. Chat Completions function calling requires reasoning_effort=none.",
+              "amount": "美元每百万 Token。标准档输入 0.10，输出 0.50，缓存读取 0.01，写入 30 分钟 0.125、12 小时 0.25。输入超过 272000 Token 时整次请求的输入和缓存单价翻倍，输出单价乘 1.5。Fast 按对应档的 2 倍计费。Chat Completions 调用工具时须设置 reasoning_effort=none。",
               "currency": "USD",
               "unit": "annotation",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.serverSideWebSearch.searchRequestPriceUsd",
@@ -31706,10 +31743,10 @@
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "Prices are per 1M tokens; long-context requests may use higher-tier pricing per OpenAI pricing page.",
+              "amount": "美元每百万 Token。标准档输入 2.5，输出 15，缓存读取 0.25。输入超过 272000 Token 时整次请求的输入、输出和缓存读取分别为 5、22.5 和 0.5。Fast 仅列短上下文单价，输入 5，输出 30，缓存读取 0.5。",
               "currency": "USD",
               "unit": "annotation",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             },
             {
               "sourceKey": "extra.serverSideWebSearch.searchRequestPriceUsd",
@@ -38579,7 +38616,15 @@
             }
           },
           "request": {},
-          "billing": [],
+          "billing": [
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "北京按成功任务的 usage.completion_tokens 计费。每百万视频 Token 在 720p 下无视频输入 46 元、有视频输入 28 元，在 1080p 下分别为 51 元、31 元。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
           "lifecycle": {
             "status": "unknown"
           },
@@ -38612,7 +38657,8 @@
                 "maxVideoDuration",
                 "supportedResolutions",
                 "maxReferenceImages",
-                "asyncMode"
+                "asyncMode",
+                "pricingNotes"
               ]
             },
             "sourceRecord": "compute/providers/volcengine.json#doubao-seedance-2-0-260128"
@@ -39201,10 +39247,10 @@
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "CNY per 1M tokens on the Xiaomi MiMo API.",
+              "amount": "中国大陆每百万 Token 实时输入 3 元，输出 6 元，缓存读取 0.025 元。批量输入 1.5 元，输出 3 元，缓存读取 0.0125 元。",
               "currency": "CNY",
               "unit": "annotation",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -39275,10 +39321,10 @@
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "CNY per 1M tokens on the Xiaomi MiMo API.",
+              "amount": "中国大陆每百万 Token 实时输入 1 元，输出 2 元，缓存读取 0.02 元。批量输入 0.5 元，输出 1 元，缓存读取 0.01 元。",
               "currency": "CNY",
               "unit": "annotation",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -39496,7 +39542,15 @@
           },
           "overrides": {},
           "request": {},
-          "billing": [],
+          "billing": [
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "中国大陆按输入音频时长计费，每小时 0.5 元。按秒统计后折算为小时。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
           "lifecycle": {
             "status": "unknown"
           },
@@ -39517,7 +39571,9 @@
                 "capabilities",
                 "extra"
               ],
-              "extraKeys": []
+              "extraKeys": [
+                "pricingNotes"
+              ]
             },
             "sourceRecord": "compute/providers/xiaomi.json#mimo-v2.5-asr"
           }
@@ -40182,10 +40238,10 @@
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "国内官方标准价，人民币/百万 tokens；Flash 限时优惠以控制台实际结算为准。",
+              "amount": "国内按量每百万 Token 输入 0.8 元，输出 2.8 元，缓存命中 0.23 元。",
               "currency": "CNY",
               "unit": "annotation",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {
@@ -40285,10 +40341,10 @@
             },
             {
               "sourceKey": "extra.pricingNotes",
-              "amount": "国内官方标准价，人民币/百万 tokens；Flash 限时优惠以控制台实际结算为准。",
+              "amount": "国内按量每百万 Token 输入 8 元，输出 28 元，缓存命中 2 元。",
               "currency": "CNY",
               "unit": "annotation",
-              "verification": "inherited-not-reverified"
+              "verification": "officially-verified-access-contract"
             }
           ],
           "lifecycle": {

@@ -118,7 +118,10 @@
       ],
       "description": "qwen3.7-text-embedding",
       "inputPrice": 0.5,
-      "contextWindow": 128000
+      "contextWindow": 128000,
+      "extra": {
+        "pricingNotes": "北京按输入文本计费，每百万 Token 同步调用 0.5 元，Batch File 0.25 元。"
+      }
     },
     {
       "modelName": "qwen3.8-omni-flash",
@@ -170,7 +173,7 @@
       "outputPrice": 36,
       "extra": {
         "cachedInputPrice": 1.5,
-        "pricingNotes": "CNY per 1M tokens, Beijing region standard price.",
+        "pricingNotes": "北京每百万 Token 输入 12 元，输出 36 元。隐式缓存命中 1.5 元，显式命中 1 元，显式创建 15 元。Batch File 输入 6 元，输出 18 元。",
         "reasoning": {
           "supportedEfforts": [
             "none",
@@ -209,7 +212,7 @@
       "outputPrice": 2.7,
       "extra": {
         "cachedInputPrice": 0.1,
-        "pricingNotes": "CNY per 1M tokens, Beijing region standard price.",
+        "pricingNotes": "北京每百万 Token 输入 0.8 元，输出 2.7 元。隐式和显式缓存命中均为 0.1 元，显式创建为 1.25 元。思考与非思考同价。",
         "reasoning": {
           "supportedEfforts": [
             "none",
@@ -458,7 +461,8 @@
         "maxN": 4,
         "supportsThinkingMode": true,
         "supportsColorPalette": true,
-        "verified": false
+        "verified": false,
+        "pricingNotes": "北京每张成功生成的图片 0.50 元。输入图片不收费。"
       }
     },
     {
@@ -483,7 +487,8 @@
         ],
         "maxN": 4,
         "supportsThinkingMode": true,
-        "verified": false
+        "verified": false,
+        "pricingNotes": "北京每张成功生成的图片 0.20 元。输入图片不收费。"
       }
     },
     {
@@ -672,7 +677,8 @@
         "supportsOutputAudio": true,
         "supportsSeed": true,
         "supportsPromptExtend": true,
-        "supportsWatermark": true
+        "supportsWatermark": true,
+        "pricingNotes": "北京按输出分辨率计价，480P、720P、1080P 分别为每秒 0.30、0.60、1.20 元。输入视频时长与成功生成的视频时长相加，无输入视频时只计输出。"
       }
     },
     {
@@ -765,7 +771,7 @@
           ],
           "defaultEffort": "high"
         },
-        "pricingNotes": "北京CNY每百万Token标准价；思考输出允许262144，当前接入保守131072；非思考默认采样与思考不同，未固定默认采样。"
+        "pricingNotes": "北京每百万 Token 输入 10 元，输出 30 元。Batch File 输入 5 元，输出 15 元。显式缓存创建按 5 分钟或 1 小时区分，具体缓存单价以北京地域报价为准。思考输出允许 262144，当前接入保守限制为 131072。非思考默认采样与思考不同，未固定默认采样。"
       },
       "source": "preset",
       "inputPrice": 10,

@@ -437,6 +437,10 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
 
 [图片生成指南](https://platform.minimax.cn/docs/guides/image-generation) · 2026-12-28 · `fetched`。国内 H3 Image 支持文生图和基于参考图编辑，暂不支持蒙版局部编辑和透明背景。
 
+### mm-h3-fees-20261228
+
+[官方原文](https://platform.minimax.cn/docs/pricing/overview.md) · 2026-12-28 · `fetched`。国内标准版 MiniMax-H3 视频按分辨率及输入素材计费，MiniMax-H3-Image 按文本输入、图片输入与图片输出 Token 计费。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1316,6 +1320,15 @@ M Plan 的订阅 Key 与按量 Key 相互独立、不能混用；官网说已有
       "checkedAt": "2026-12-28",
       "retrieval": "fetched",
       "scope": "国内 H3 Image 支持文生图和基于参考图编辑，暂不支持蒙版局部编辑和透明背景。"
+    },
+    {
+      "id": "mm-h3-fees-20261228",
+      "url": "https://platform.minimax.cn/docs/pricing/overview.md",
+      "resolvedUrl": "https://platform.minimax.cn/docs/pricing/overview.md",
+      "kind": "official-doc",
+      "scope": "国内标准版 MiniMax-H3 视频按分辨率及输入素材计费，MiniMax-H3-Image 按文本输入、图片输入与图片输出 Token 计费。",
+      "checkedAt": "2026-12-28",
+      "retrieval": "fetched"
     }
   ]
 }
