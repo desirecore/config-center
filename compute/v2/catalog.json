@@ -3356,12 +3356,13 @@
       },
       "facts": {
         "capabilities": [
-          "image_generation"
+          "image_generation",
+          "image_editing"
         ],
         "serviceType": [
           "image_gen"
         ],
-        "description": "MiniMax H3 Image 标准版。云端兼容入口支持根据文字提示生成图片。"
+        "description": "MiniMax H3 Image 标准版。支持文生图，也可按文字指令编辑参考图。暂不支持蒙版编辑和透明背景。"
       },
       "routing": {},
       "lifecycle": {
@@ -34117,5 +34118,5 @@
     "authority": "catalog/v2/catalog.json",
     "verification": "migration-preserves-existing-evidence"
   },
-  "digest": "608baffd139c95700639431146632675b8b0a922d08e90834870893f7720b422"
+  "digest": "59b32d54a2dc0a58fd8c8e0a77c20b40137fbbbce70c3ed76a1af3c0f514de03"
 }
