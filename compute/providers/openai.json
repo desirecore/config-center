@@ -97,7 +97,7 @@
           "defaultEffort": "medium"
         },
         "cachedInputPrice": 0.05,
-        "pricingNotes": "USD/百万 tokens，Standard：输入 1、缓存读取 0.05、输出 5；30 分钟缓存写入 1.25，12 小时写入 2.50。输入超过 272000 tokens 时整次请求输入与缓存费率 2 倍、输出 1.5 倍；Batch/Flex、Fast 及地域费率另计。"
+        "pricingNotes": "美元每百万 Token。标准档输入 1，输出 5，缓存读取 0.05，写入 30 分钟 1.25、12 小时 2.50。输入超过 272000 Token 时整次请求的输入和缓存单价翻倍，输出单价乘 1.5。Fast 按对应档的 2 倍计费。Batch、Flex 和地域费率另计。"
       }
     },
     {
@@ -274,7 +274,7 @@
           ],
           "defaultEffort": "medium"
         },
-        "pricingNotes": "Prices are per 1M tokens. Above 272K input tokens, input and cache rates are 2x and output rates are 1.5x for the full request. Chat Completions function calling requires reasoning_effort=none."
+        "pricingNotes": "美元每百万 Token。标准档输入 0.10，输出 0.50，缓存读取 0.01，写入 30 分钟 0.125、12 小时 0.25。输入超过 272000 Token 时整次请求的输入和缓存单价翻倍，输出单价乘 1.5。Fast 按对应档的 2 倍计费。Chat Completions 调用工具时须设置 reasoning_effort=none。"
       }
     },
     {
@@ -431,7 +431,7 @@
           "searchRequestPriceUsd": 0.01
         },
         "cachedInputPrice": 0.25,
-        "pricingNotes": "Prices are per 1M tokens; long-context requests may use higher-tier pricing per OpenAI pricing page.",
+        "pricingNotes": "美元每百万 Token。标准档输入 2.5，输出 15，缓存读取 0.25。输入超过 272000 Token 时整次请求的输入、输出和缓存读取分别为 5、22.5 和 0.5。Fast 仅列短上下文单价，输入 5，输出 30，缓存读取 0.5。",
         "reasoning": {
           "supportedEfforts": [
             "none",
