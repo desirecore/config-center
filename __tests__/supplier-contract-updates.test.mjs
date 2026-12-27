@@ -93,6 +93,10 @@ test('JavaScript shell pages cannot silently become verified Volcengine paramete
           assert.ok(fetched.has(field.source), field.source)
           if (videoSnapshots.includes(record.id)) {
             assert.equal(field.source, 'ark-video-v163')
+          } else if (field.source === 'ark-video-fees-20261228') {
+            assert.equal(record.config, 'compute/providers/volcengine.json')
+            assert.equal(record.id, 'doubao-seedance-2-0-260128')
+            assert.equal(field.field, 'extra.pricingNotes')
           } else if (field.source === 'ark-cp-release-v154') {
             assert.equal(record.id, 'doubao-seed-2.2-turbo')
             assert.equal(field.field, record.config.includes('coding-plans') ? 'capabilities.5' : 'spec.capabilities.5')

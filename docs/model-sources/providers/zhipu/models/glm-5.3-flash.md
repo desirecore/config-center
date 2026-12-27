@@ -6,6 +6,10 @@
 - 核验日期：2026-10-03；本次只迁移记录，没有重新核验或提高状态。
 - 2026-10-05 补核：Anthropic 协议的思考强度控制（`thinking.type` 与 `output_config.effort`），见官网证据目录「已知边界与核验说明」；其余字段未重新核验。
 
+## 2026-12-28 原厂按量价格复核
+
+国内标准价表未列出 Flash 优惠。去掉原有促销提示，保留标准输入、输出和缓存命中单价。 [glm-cn-fees-20261228](../SOURCES.md#glm-cn-fees-20261228)
+
 ## 适用接入面
 
 - [compute/providers/zhipu.json](../access/providers--zhipu.md)
@@ -71,7 +75,7 @@
   "extra.adaptiveThinking": true,
   "extra.thinkingOnly": true,
   "extra.cacheHitPrice": 0.23,
-  "extra.pricingNotes": "国内官方标准价，人民币/百万 tokens；Flash 限时优惠以控制台实际结算为准。"
+  "extra.pricingNotes": "国内按量每百万 Token 输入 0.8 元，输出 2.8 元，缓存命中 0.23 元。"
 }
 ```
 <!-- source-details:end -->
@@ -82,7 +86,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `glm-5.3-flash` | 1000000 / 128000 | CNY：0.8 / 2.8 | `extra.cacheHitPrice`→[glm-pricing](../SOURCES.md#glm-pricing)、`extra.reasoning.defaultEffort`→[glm53-flash](../SOURCES.md#glm53-flash)、`extra.reasoning.supportedEfforts`→[glm53-flash](../SOURCES.md#glm53-flash)、`extra.thinkingOnly`→[glm53-flash](../SOURCES.md#glm53-flash)、`inputPrice`→[glm-pricing](../SOURCES.md#glm-pricing)、`modelName`→[glm53-flash](../SOURCES.md#glm53-flash)、`outputPrice`→[glm-pricing](../SOURCES.md#glm-pricing) | [glm-pricing](../SOURCES.md#glm-pricing)、[glm53-flash](../SOURCES.md#glm53-flash)、[zhipu-cn-api-review-20261226](../SOURCES.md#zhipu-cn-api-review-20261226)、[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、[glm-cn-messages-v159](../SOURCES.md#glm-cn-messages-v159)、[glm-cn-overview-v159](../SOURCES.md#glm-cn-overview-v159)、[glm-cn-output-matrix-v159](../SOURCES.md#glm-cn-output-matrix-v159) | partial | `8b18c63a84317146c81ad54a539eeff0d62ae3ef03e8ee0467f7afa92e484092` |
+| `glm-5.3-flash` | 1000000 / 128000 | CNY：0.8 / 2.8 | `extra.cacheHitPrice`→[glm-pricing](../SOURCES.md#glm-pricing)、`extra.reasoning.defaultEffort`→[glm53-flash](../SOURCES.md#glm53-flash)、`extra.reasoning.supportedEfforts`→[glm53-flash](../SOURCES.md#glm53-flash)、`extra.thinkingOnly`→[glm53-flash](../SOURCES.md#glm53-flash)、`inputPrice`→[glm-pricing](../SOURCES.md#glm-pricing)、`modelName`→[glm53-flash](../SOURCES.md#glm53-flash)、`outputPrice`→[glm-pricing](../SOURCES.md#glm-pricing)、`extra.pricingNotes`→[glm-cn-fees-20261228](../SOURCES.md#glm-cn-fees-20261228) | [glm-pricing](../SOURCES.md#glm-pricing)、[glm53-flash](../SOURCES.md#glm53-flash)、[zhipu-cn-api-review-20261226](../SOURCES.md#zhipu-cn-api-review-20261226)、[zhipu-price-review-20261226](../SOURCES.md#zhipu-price-review-20261226)、[glm-cn-messages-v159](../SOURCES.md#glm-cn-messages-v159)、[glm-cn-overview-v159](../SOURCES.md#glm-cn-overview-v159)、[glm-cn-output-matrix-v159](../SOURCES.md#glm-cn-output-matrix-v159)、[glm-cn-fees-20261228](../SOURCES.md#glm-cn-fees-20261228) | partial | `8a38370b502e9b79cdd4ba9f865c9e044e1e4ad7aaaefc6cd14c1f6b524ba686` |
 
 ### compute/coding-plans/zhipu-coding.json
 

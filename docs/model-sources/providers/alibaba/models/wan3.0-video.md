@@ -5,6 +5,10 @@
 - 精确模型 ID：`wan3.0-video`。
 - 原始记录日期为 2026-10-03。本次仅复核下列字段，未实测账号。
 
+## 2026-12-28 原厂按量价格复核
+
+北京按量费用按实际生成用量结算。套餐入口的 Credits 规则独立。 [ali-beijing-fees-20261228](../SOURCES.md#ali-beijing-fees-20261228)
+
 ## 2026-12-26 复核
 
 支持文本、图片、视频、音频输入及视频生成，分辨率 480P、720P、1080P，最长 30 秒。标准版帧率值未单独核实。 [ali-wan3-0-video-20261226](../SOURCES.md#ali-wan3-0-video-20261226)
@@ -48,7 +52,8 @@
     "480P",
     "720P",
     "1080P"
-  ]
+  ],
+  "extra.pricingNotes": "北京按输出分辨率计价，480P、720P、1080P 分别为每秒 0.30、0.60、1.20 元。输入视频时长与成功生成的视频时长相加，无输入视频时只计输出。"
 }
 ```
 <!-- source-details:end -->
@@ -57,7 +62,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `wan3.0-video` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[ali-wan3-0-video-20261226](../SOURCES.md#ali-wan3-0-video-20261226)、`serviceType`→[ali-wan3-0-video-20261226](../SOURCES.md#ali-wan3-0-video-20261226)、`extra.maxVideoDuration`→[ali-wan3-0-video-20261226](../SOURCES.md#ali-wan3-0-video-20261226)、`extra.supportedResolutions`→[ali-wan3-0-video-20261226](../SOURCES.md#ali-wan3-0-video-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-wan3-0-video-20261226](../SOURCES.md#ali-wan3-0-video-20261226) | partial | `836febd67db928c025fee1c6b1a646d810043dc5631cb643a2447a79ffdcbf11` |
+| `wan3.0-video` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[ali-wan3-0-video-20261226](../SOURCES.md#ali-wan3-0-video-20261226)、`serviceType`→[ali-wan3-0-video-20261226](../SOURCES.md#ali-wan3-0-video-20261226)、`extra.maxVideoDuration`→[ali-wan3-0-video-20261226](../SOURCES.md#ali-wan3-0-video-20261226)、`extra.supportedResolutions`→[ali-wan3-0-video-20261226](../SOURCES.md#ali-wan3-0-video-20261226)、`extra.pricingNotes`→[ali-beijing-fees-20261228](../SOURCES.md#ali-beijing-fees-20261228) | [qwen-models](../SOURCES.md#qwen-models)、[ali-wan3-0-video-20261226](../SOURCES.md#ali-wan3-0-video-20261226)、[ali-beijing-fees-20261228](../SOURCES.md#ali-beijing-fees-20261228) | partial | `4e329cbe0f076917cd1b08cb421dfbd016697626488431a32f023f9b5559b59d` |
 
 ### compute/model-specs/wan.json
 

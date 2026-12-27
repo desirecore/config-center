@@ -5,6 +5,10 @@
 - 精确模型 ID：`qwen3.8-max`。
 - 原始记录日期为 2026-10-03。本次仅复核下列字段，未实测账号。
 
+## 2026-12-28 原厂按量价格复核
+
+以北京单模型报价核对隐式命中、显式命中和创建缓存费用。套餐折扣不影响按量价格。 [ali-max-fees-20261228](../SOURCES.md#ali-max-fees-20261228)
+
 ## 2026-12-26 复核
 
 总窗口 1000000，单次输出上限 131072。非思考与思考的输入上限分别为 991808、983616，思维链上限 262144。北京按量基础价每百万 token 输入 12 元，输出 36 元。 [ali-qwen3-8-max-20261226](../SOURCES.md#ali-qwen3-8-max-20261226)
@@ -71,7 +75,7 @@ Token Plan 个人版表列出该 ID 和推理模型、视觉理解、文本生�
     "defaultEffort": "xhigh"
   },
   "extra.cachedInputPrice": 1.5,
-  "extra.pricingNotes": "CNY per 1M tokens, Beijing region standard price."
+  "extra.pricingNotes": "北京每百万 Token 输入 12 元，输出 36 元。隐式缓存命中 1.5 元，显式命中 1 元，显式创建 15 元。Batch File 输入 6 元，输出 18 元。"
 }
 ```
 <!-- source-details:end -->
@@ -80,7 +84,7 @@ Token Plan 个人版表列出该 ID 和推理模型、视觉理解、文本生�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `qwen3.8-max` | 1000000 / 131072 | CNY：12 / 36 | `modelName`→[ali-qwen3-8-max-20261226](../SOURCES.md#ali-qwen3-8-max-20261226)、`contextWindow`→[ali-qwen3-8-max-20261226](../SOURCES.md#ali-qwen3-8-max-20261226)、`maxOutputTokens`→[ali-qwen3-8-max-20261226](../SOURCES.md#ali-qwen3-8-max-20261226)、`inputPrice`→[ali-qwen3-8-max-20261226](../SOURCES.md#ali-qwen3-8-max-20261226)、`outputPrice`→[ali-qwen3-8-max-20261226](../SOURCES.md#ali-qwen3-8-max-20261226)、`extra.cachedInputPrice`→[ali-qwen3-8-max-20261226](../SOURCES.md#ali-qwen3-8-max-20261226)、`extra.reasoning.supportedEfforts`→[ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158)、`extra.reasoning.defaultEffort`→[ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158) | [qwen-models](../SOURCES.md#qwen-models)、[ali-qwen3-8-max-20261226](../SOURCES.md#ali-qwen3-8-max-20261226)、[ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158)、[ali-model-pricing-review-20261226](../SOURCES.md#ali-model-pricing-review-20261226) | partial | `b7d469003a69efdef1d0db365c8d5007fbbff2c14dfb216663c375cd42622609` |
+| `qwen3.8-max` | 1000000 / 131072 | CNY：12 / 36 | `modelName`→[ali-qwen3-8-max-20261226](../SOURCES.md#ali-qwen3-8-max-20261226)、`contextWindow`→[ali-qwen3-8-max-20261226](../SOURCES.md#ali-qwen3-8-max-20261226)、`maxOutputTokens`→[ali-qwen3-8-max-20261226](../SOURCES.md#ali-qwen3-8-max-20261226)、`inputPrice`→[ali-qwen3-8-max-20261226](../SOURCES.md#ali-qwen3-8-max-20261226)、`outputPrice`→[ali-qwen3-8-max-20261226](../SOURCES.md#ali-qwen3-8-max-20261226)、`extra.cachedInputPrice`→[ali-qwen3-8-max-20261226](../SOURCES.md#ali-qwen3-8-max-20261226)、`extra.reasoning.supportedEfforts`→[ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158)、`extra.reasoning.defaultEffort`→[ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158)、`extra.pricingNotes`→[ali-max-fees-20261228](../SOURCES.md#ali-max-fees-20261228) | [qwen-models](../SOURCES.md#qwen-models)、[ali-qwen3-8-max-20261226](../SOURCES.md#ali-qwen3-8-max-20261226)、[ali-chat-modes-v158](../SOURCES.md#ali-chat-modes-v158)、[ali-model-pricing-review-20261226](../SOURCES.md#ali-model-pricing-review-20261226)、[ali-max-fees-20261228](../SOURCES.md#ali-max-fees-20261228) | partial | `6974c3c284bea3a15061cfe127cfc1da23ea102a68b6ef447df155782f115558` |
 
 ### compute/coding-plans/dashscope-token-plan.json
 

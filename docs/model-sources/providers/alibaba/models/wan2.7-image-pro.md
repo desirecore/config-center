@@ -5,6 +5,10 @@
 - 精确模型 ID：`wan2.7-image-pro`。
 - 原始记录日期为 2026-10-03。本次仅复核下列字段，未实测账号。
 
+## 2026-12-28 原厂按量价格复核
+
+北京按量费用按实际生成用量结算。套餐入口的 Credits 规则独立。 [ali-beijing-fees-20261228](../SOURCES.md#ali-beijing-fees-20261228)
+
 ## 2026-12-26 复核
 
 图像生成模型，北京按量原价每张 0.5 元。未核对所有可选尺寸、任务路径和账号权限。 [ali-wan2-7-image-pro-20261226](../SOURCES.md#ali-wan2-7-image-pro-20261226)
@@ -40,7 +44,8 @@ Token Plan 个人版表列出该 ID 和图片生成。套餐独立限额未从�
     "chinese_optimized",
     "high_quality"
   ],
-  "extra.verified": false
+  "extra.verified": false,
+  "extra.pricingNotes": "北京每张成功生成的图片 0.50 元。输入图片不收费。"
 }
 ```
 <!-- source-details:end -->
@@ -49,7 +54,7 @@ Token Plan 个人版表列出该 ID 和图片生成。套餐独立限额未从�
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `wan2.7-image-pro` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[ali-wan2-7-image-pro-20261226](../SOURCES.md#ali-wan2-7-image-pro-20261226)、`capabilities.0`→[ali-wan2-7-image-pro-20261226](../SOURCES.md#ali-wan2-7-image-pro-20261226) | [qwen-models](../SOURCES.md#qwen-models)、[ali-wan2-7-image-pro-20261226](../SOURCES.md#ali-wan2-7-image-pro-20261226) | partial | `d4b04280221c57093a571ea462e39c764c70b4c2dcbed2982d7fb8412bd12ec4` |
+| `wan2.7-image-pro` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[ali-wan2-7-image-pro-20261226](../SOURCES.md#ali-wan2-7-image-pro-20261226)、`capabilities.0`→[ali-wan2-7-image-pro-20261226](../SOURCES.md#ali-wan2-7-image-pro-20261226)、`extra.pricingNotes`→[ali-beijing-fees-20261228](../SOURCES.md#ali-beijing-fees-20261228) | [qwen-models](../SOURCES.md#qwen-models)、[ali-wan2-7-image-pro-20261226](../SOURCES.md#ali-wan2-7-image-pro-20261226)、[ali-beijing-fees-20261228](../SOURCES.md#ali-beijing-fees-20261228) | partial | `9b36cd0db3da715c6aa4d2f3442fd711e3f1ac8efe6337385058eb3c30a724aa` |
 
 ### compute/coding-plans/dashscope-token-plan.json
 

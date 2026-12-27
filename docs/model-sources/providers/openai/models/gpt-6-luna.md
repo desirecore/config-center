@@ -5,6 +5,10 @@
 - 精确模型 ID：`gpt-6-luna`。
 - 首次记录于 2026-10-03，迁移时未提高核验状态。2026-12-26 的复核仅覆盖下列字段。
 
+## 2026-12-28 原厂按量价格复核
+
+补充直连 API 短、长上下文和 Fast 的报价。272000 Token 的分界包含缓存输入。套餐和第三方托管接入另行计价。 [openai-api-fees-20261228](../SOURCES.md#openai-api-fees-20261228)、[openai-luna-chat-20261228](../SOURCES.md#openai-luna-chat-20261228)
+
 ## 2026-12-26 批次 151 核查
 
 **Codex 订阅**　官方 Codex 固定版本清单列默认窗口 272000，默认推理 medium。仅开放客户端能表达的 low 至 max 交集，128000 是本仓输出预算，未核实账号硬上限。 [o-git-v151](../SOURCES.md#o-git-v151) [o-code-v151](../SOURCES.md#o-code-v151)
@@ -106,7 +110,7 @@
     "defaultEffort": "medium"
   },
   "extra.cachedInputPrice": 0.01,
-  "extra.pricingNotes": "Prices are per 1M tokens. Above 272K input tokens, input and cache rates are 2x and output rates are 1.5x for the full request. Chat Completions function calling requires reasoning_effort=none.",
+  "extra.pricingNotes": "美元每百万 Token。标准档输入 0.10，输出 0.50，缓存读取 0.01，写入 30 分钟 0.125、12 小时 0.25。输入超过 272000 Token 时整次请求的输入和缓存单价翻倍，输出单价乘 1.5。Fast 按对应档的 2 倍计费。Chat Completions 调用工具时须设置 reasoning_effort=none。",
   "description": "面向明确任务和高吞吐场景的 GPT-6 轻量模型；1.05M 上下文"
 }
 ```
@@ -116,7 +120,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-6-luna` | 1050000 / 128000 | USD：0.1 / 0.5 | `modelName`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`contextWindow`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`maxOutputTokens`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`inputPrice`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`outputPrice`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`extra.cachedInputPrice`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`extra.serverSideWebSearch.searchRequestPriceUsd`→[o-price-v157](../SOURCES.md#o-price-v157)、`extra.reasoning.supportedEfforts`→[openai-o-gpt-6-luna-v158](../SOURCES.md#openai-o-gpt-6-luna-v158)、`extra.reasoning.defaultEffort`→[openai-o-gpt-6-luna-v158](../SOURCES.md#openai-o-gpt-6-luna-v158) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、[o-price-v157](../SOURCES.md#o-price-v157)、[openai-o-gpt-6-luna-v158](../SOURCES.md#openai-o-gpt-6-luna-v158)、[openai-o-reason-v158](../SOURCES.md#openai-o-reason-v158) | partial | `8db050e3af15294084918d9670b57b3d03b8dc34833b2111dab588096e65b212` |
+| `gpt-6-luna` | 1050000 / 128000 | USD：0.1 / 0.5 | `modelName`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`contextWindow`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`maxOutputTokens`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`inputPrice`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`outputPrice`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`extra.cachedInputPrice`→[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、`extra.serverSideWebSearch.searchRequestPriceUsd`→[o-price-v157](../SOURCES.md#o-price-v157)、`extra.reasoning.supportedEfforts`→[openai-o-gpt-6-luna-v158](../SOURCES.md#openai-o-gpt-6-luna-v158)、`extra.reasoning.defaultEffort`→[openai-o-gpt-6-luna-v158](../SOURCES.md#openai-o-gpt-6-luna-v158)、`extra.pricingNotes`→[openai-api-fees-20261228](../SOURCES.md#openai-api-fees-20261228)、`extra.pricingNotes`→[openai-luna-chat-20261228](../SOURCES.md#openai-luna-chat-20261228) | [openai-models](../SOURCES.md#openai-models)、[openai-gpt-6-luna-v150](../SOURCES.md#openai-gpt-6-luna-v150)、[o-price-v157](../SOURCES.md#o-price-v157)、[openai-o-gpt-6-luna-v158](../SOURCES.md#openai-o-gpt-6-luna-v158)、[openai-o-reason-v158](../SOURCES.md#openai-o-reason-v158)、[openai-api-fees-20261228](../SOURCES.md#openai-api-fees-20261228)、[openai-luna-chat-20261228](../SOURCES.md#openai-luna-chat-20261228) | partial | `27f973aa3816df760983f10f44151cdc2e425f6ad5a59b22ac42a21d3931bc2b` |
 
 ### compute/model-specs/openai.json
 

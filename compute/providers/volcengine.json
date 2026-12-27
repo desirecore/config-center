@@ -342,7 +342,8 @@
           "1080p"
         ],
         "maxReferenceImages": 9,
-        "asyncMode": true
+        "asyncMode": true,
+        "pricingNotes": "北京按成功任务的 usage.completion_tokens 计费。每百万视频 Token 在 720p 下无视频输入 46 元、有视频输入 28 元，在 1080p 下分别为 51 元、31 元。"
       }
     },
     {

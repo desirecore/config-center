@@ -650,6 +650,30 @@ Qwen Code 官方扩展固定提交的页面在 `github.com` 返回 HTTP 200，�
 
 [官方来源](https://help.aliyun.com/zh/model-studio/token-plan-video-generation) · 2026-12-27 · `fetched`。中国内地 Token Plan 需使用套餐专属视频端点和套餐凭据。复核范围限当前视频清单、提交与查询路径，不推断账号权限。
 
+### ali-beijing-fees-20261228
+
+[官方原文](https://help.aliyun.com/zh/model-studio/model-pricing) · 2026-12-28 · `fetched`。华北 2（北京）实时按量与 Batch 价格。万相 2.7 按成功生成图片数计费，万相 3.0 与 HappyWan 标准版按输入和成功输出的视频总秒数计费。
+
+### ali-embedding-fees-20261228
+
+[官方原文](https://help.aliyun.com/zh/model-studio/qwen3-7-text-embedding) · 2026-12-28 · `fetched`。北京单模型价格表中同步文本输入和 Batch File 的不同价格。
+
+### ali-flash-fees-20261228
+
+[官方原文](https://help.aliyun.com/zh/model-studio/qwen3-8-flash) · 2026-12-28 · `fetched`。北京 3.8 Flash 的隐式缓存命中、显式缓存命中和创建价格。
+
+### ali-max-fees-20261228
+
+[官方原文](https://help.aliyun.com/zh/model-studio/qwen3-8-max) · 2026-12-28 · `fetched`。北京 3.8 Max 隐式和显式命中价格不同，显式创建与 Batch File 单独计价。
+
+### ali-four-fees-20261228
+
+[官方原文](https://help.aliyun.com/zh/model-studio/qwen4-max) · 2026-12-28 · `fetched`。北京 Qwen4 Max 的标准输入输出和 Batch File 价格。
+
+### ali-four-ttl-20261228
+
+[官方原文](https://help.aliyun.com/zh/model-studio/explicit-cache-qwen4) · 2026-12-28 · `fetched`。Qwen4 可选择 5 分钟或 1 小时有效期。该页仅列约数，北京精确缓存价格仍待确认。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -2063,6 +2087,60 @@ Qwen Code 官方扩展固定提交的页面在 `github.com` 返回 HTTP 200，�
       "checkedAt": "2026-12-27",
       "retrieval": "fetched",
       "scope": "中国内地 Token Plan 需使用套餐专属视频端点和套餐凭据。复核范围限当前视频清单、提交与查询路径，不推断账号权限。"
+    },
+    {
+      "id": "ali-beijing-fees-20261228",
+      "url": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "kind": "official-doc",
+      "scope": "华北 2（北京）实时按量与 Batch 价格。万相 2.7 按成功生成图片数计费，万相 3.0 与 HappyWan 标准版按输入和成功输出的视频总秒数计费。",
+      "checkedAt": "2026-12-28",
+      "retrieval": "fetched"
+    },
+    {
+      "id": "ali-embedding-fees-20261228",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-7-text-embedding",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen3-7-text-embedding",
+      "kind": "official-doc",
+      "scope": "北京单模型价格表中同步文本输入和 Batch File 的不同价格。",
+      "checkedAt": "2026-12-28",
+      "retrieval": "fetched"
+    },
+    {
+      "id": "ali-flash-fees-20261228",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-8-flash",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen3-8-flash",
+      "kind": "official-doc",
+      "scope": "北京 3.8 Flash 的隐式缓存命中、显式缓存命中和创建价格。",
+      "checkedAt": "2026-12-28",
+      "retrieval": "fetched"
+    },
+    {
+      "id": "ali-max-fees-20261228",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen3-8-max",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen3-8-max",
+      "kind": "official-doc",
+      "scope": "北京 3.8 Max 隐式和显式命中价格不同，显式创建与 Batch File 单独计价。",
+      "checkedAt": "2026-12-28",
+      "retrieval": "fetched"
+    },
+    {
+      "id": "ali-four-fees-20261228",
+      "url": "https://help.aliyun.com/zh/model-studio/qwen4-max",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/qwen4-max",
+      "kind": "official-doc",
+      "scope": "北京 Qwen4 Max 的标准输入输出和 Batch File 价格。",
+      "checkedAt": "2026-12-28",
+      "retrieval": "fetched"
+    },
+    {
+      "id": "ali-four-ttl-20261228",
+      "url": "https://help.aliyun.com/zh/model-studio/explicit-cache-qwen4",
+      "resolvedUrl": "https://help.aliyun.com/zh/model-studio/explicit-cache-qwen4",
+      "kind": "official-doc",
+      "scope": "Qwen4 可选择 5 分钟或 1 小时有效期。该页仅列约数，北京精确缓存价格仍待确认。",
+      "checkedAt": "2026-12-28",
+      "retrieval": "fetched"
     }
   ]
 }

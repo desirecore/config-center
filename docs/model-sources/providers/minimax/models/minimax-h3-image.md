@@ -2,6 +2,10 @@
 
 [供应商索引](../README.md) · [官网证据目录](../SOURCES.md)
 
+## 2026-12-28 原厂按量价格复核
+
+标准版按实际 Token 计费。每百万 Token 的文本输入 15 元，图片输入 10 元，图片输出 25 元。文本输入含提示词增强。保留共享规格，不以示例单张费用代替实际用量。 [mm-h3-fees-20261228](../SOURCES.md#mm-h3-fees-20261228)
+
 ## 2026-12-28 复核
 
 标准版原厂接口 `POST /v1/images/edits` 使用文字指令和 1 至 16 张参考图生成新图。JSON 请求在 `images[].image_url` 中指定图片。暂不支持蒙版编辑和透明背景。 [mm-h3-image-edits-v165](../SOURCES.md#mm-h3-image-edits-v165) · [mm-h3-image-guide-v165](../SOURCES.md#mm-h3-image-guide-v165)

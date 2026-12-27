@@ -418,6 +418,10 @@
 
 [官方来源](https://docs.volcengine.com/docs/ark/seedance-2-5-and-2-6?lang=zh) · 2026-12-27 · `fetched`。方舟直连的 Seedance 2.6 和 2.5 各有标准及 Flash 两个日期版本。复核精确 ID、视频模式、分辨率、帧率、时长及各类参考素材数量。
 
+### ark-video-fees-20261228
+
+[官方原文](https://docs.volcengine.com/docs/zh/ark/model-pricing.md) · 2026-12-28 · `fetched`。方舟北京按量视频生成。按输出分辨率和是否输入视频选价，使用成功任务返回的 completion_tokens 结算。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -1301,6 +1305,15 @@
       "checkedAt": "2026-12-27",
       "retrieval": "fetched",
       "scope": "方舟直连的 Seedance 2.6 和 2.5 各有标准及 Flash 两个日期版本。复核精确 ID、视频模式、分辨率、帧率、时长及各类参考素材数量。"
+    },
+    {
+      "id": "ark-video-fees-20261228",
+      "url": "https://docs.volcengine.com/docs/zh/ark/model-pricing.md",
+      "resolvedUrl": "https://docs.volcengine.com/docs/zh/ark/model-pricing.md",
+      "kind": "official-doc",
+      "scope": "方舟北京按量视频生成。按输出分辨率和是否输入视频选价，使用成功任务返回的 completion_tokens 结算。",
+      "checkedAt": "2026-12-28",
+      "retrieval": "fetched"
     }
   ]
 }

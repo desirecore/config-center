@@ -144,6 +144,10 @@
 
 [官方原文](https://mimo.mi.com/docs/zh-CN/updates/deprecate) · `fetched`。V2.5 旧请求名 2026-10-14 临时转发、10-21 下线。
 
+### xm-cn-fees-20261228
+
+[官方原文](https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go) · 2026-12-28 · `fetched`。小米中国大陆按量 API 的实时与批量推理、缓存命中、语音识别的计量精度。
+
 <!-- source-metadata:start -->
 ```json
 {
@@ -390,6 +394,15 @@
       "scope": "V2.5 旧请求名 2026-10-14 临时转发、10-21 下线。",
       "checkedAt": "2026-12-26",
       "contentSha256": "fe2ff864d56587daca4f2f24f4e600b582e0be5907e36bb3a84046ec7fb74f1d"
+    },
+    {
+      "id": "xm-cn-fees-20261228",
+      "url": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
+      "resolvedUrl": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
+      "kind": "official-doc",
+      "scope": "小米中国大陆按量 API 的实时与批量推理、缓存命中、语音识别的计量精度。",
+      "checkedAt": "2026-12-28",
+      "retrieval": "fetched"
     }
   ]
 }

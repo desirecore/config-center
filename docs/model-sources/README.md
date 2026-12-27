@@ -96,6 +96,10 @@ providers/<supplier>/
 
 [MiniMax H3 Image 标准版](providers/minimax/models/minimax-h3-image.md) 补充参考图编辑能力，保留现有接入、定价和默认映射。
 
+## 2026-12-28 批次 166
+
+复核百炼、OpenAI、小米、智谱与方舟的 16 条原厂按量计价说明，补录 HappyWan、MiniMax H3 视频与图片的原厂报价来源。模型基础单价、订阅和接入范围不变。美元换算调整见[计价策略](../data-sources/policies/pricing.md)。
+
 ## 供应商导航
 
 | 供应商 | 模型文件 | 接入面文件 |

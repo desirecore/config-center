@@ -5,6 +5,10 @@
 - 精确模型 ID：`mimo-v2.6-flash`。
 - 核验日期：2026-10-03；本轮重新读取官网，逐接入面只确认下表列出的字段；其余仍待核实。
 
+## 2026-12-28 原厂按量价格复核
+
+实时与批量推理分别列出输入、输出和缓存命中单价。 [xm-cn-fees-20261228](../SOURCES.md#xm-cn-fees-20261228)
+
 ## 适用接入面
 
 - [compute/providers/xiaomi.json](../access/providers--xiaomi.md)
@@ -49,7 +53,7 @@
   "inputPrice": 1,
   "outputPrice": 2,
   "extra.cachedInputPrice": 0.02,
-  "extra.pricingNotes": "CNY per 1M tokens on the Xiaomi MiMo API."
+  "extra.pricingNotes": "中国大陆每百万 Token 实时输入 1 元，输出 2 元，缓存读取 0.02 元。批量输入 0.5 元，输出 1 元，缓存读取 0.01 元。"
 }
 ```
 <!-- source-details:end -->
@@ -58,7 +62,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `mimo-v2.6-flash` | 1000000 / 131072 | CNY：1 / 2 | `modelName`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`contextWindow`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`maxOutputTokens`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`inputPrice`→[xiaomi-price](../SOURCES.md#xiaomi-price)、`outputPrice`→[xiaomi-price](../SOURCES.md#xiaomi-price)、`extra.cachedInputPrice`→[xiaomi-price](../SOURCES.md#xiaomi-price) | [xiaomi-models](../SOURCES.md#xiaomi-models)、[xiaomi-price](../SOURCES.md#xiaomi-price) | partial | `971c522ca5f9646fd31131cb2ed69ff93baf966fe29004cb8d6c10bdb5c131e4` |
+| `mimo-v2.6-flash` | 1000000 / 131072 | CNY：1 / 2 | `modelName`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`contextWindow`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`maxOutputTokens`→[xiaomi-models](../SOURCES.md#xiaomi-models)、`inputPrice`→[xiaomi-price](../SOURCES.md#xiaomi-price)、`outputPrice`→[xiaomi-price](../SOURCES.md#xiaomi-price)、`extra.cachedInputPrice`→[xiaomi-price](../SOURCES.md#xiaomi-price)、`extra.pricingNotes`→[xm-cn-fees-20261228](../SOURCES.md#xm-cn-fees-20261228) | [xiaomi-models](../SOURCES.md#xiaomi-models)、[xiaomi-price](../SOURCES.md#xiaomi-price)、[xm-cn-fees-20261228](../SOURCES.md#xm-cn-fees-20261228) | partial | `00510c417155cf58fc4971ed2eebbcde32b6806e3eda63c06ecb11acc1d567eb` |
 
 ### compute/model-specs/xiaomi.json
 

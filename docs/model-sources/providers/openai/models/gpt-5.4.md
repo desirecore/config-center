@@ -5,6 +5,10 @@
 - 精确模型 ID：`gpt-5.4`。
 - 核验日期：2026-10-03；本轮增量核验下列字段；未列字段及其他接入面的状态保持独立。
 
+## 2026-12-28 原厂按量价格复核
+
+补充直连 API 短、长上下文和 Fast 的报价。272000 Token 的分界包含缓存输入。套餐和第三方托管接入另行计价。 [openai-api-fees-20261228](../SOURCES.md#openai-api-fees-20261228)、[openai-54-context-20261228](../SOURCES.md#openai-54-context-20261228)
+
 ## 2026-12-26 批次 150 核查
 
 原厂 API 窗口 1050000，最大输出 128000。Standard 基础价每百万 token 输入 2.5 美元、输出 15 美元、缓存读 0.25 美元。本次核对不涉及订阅、批处理或特殊服务档位。[openai-gpt-5-4-v150](../SOURCES.md#openai-gpt-5-4-v150)
@@ -70,7 +74,7 @@ OpenAI 已于 2026-08-31 停止通过 ChatGPT 登录的 Codex 提供此模型。
   "inputPrice": 2.5,
   "outputPrice": 15,
   "extra.cachedInputPrice": 0.25,
-  "extra.pricingNotes": "Prices are per 1M tokens; long-context requests may use higher-tier pricing per OpenAI pricing page.",
+  "extra.pricingNotes": "美元每百万 Token。标准档输入 2.5，输出 15，缓存读取 0.25。输入超过 272000 Token 时整次请求的输入、输出和缓存读取分别为 5、22.5 和 0.5。Fast 仅列短上下文单价，输入 5，输出 30，缓存读取 0.5。",
   "extra.reasoning": {
     "supportedEfforts": [
       "none",
@@ -89,7 +93,7 @@ OpenAI 已于 2026-08-31 停止通过 ChatGPT 登录的 Codex 提供此模型。
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `gpt-5.4` | 1050000 / 128000 | USD：2.5 / 15 | `modelName`→[openai-gpt-5-4-v150](../SOURCES.md#openai-gpt-5-4-v150)、`contextWindow`→[openai-gpt-5-4-v150](../SOURCES.md#openai-gpt-5-4-v150)、`maxOutputTokens`→[openai-gpt-5-4-v150](../SOURCES.md#openai-gpt-5-4-v150)、`inputPrice`→[openai-gpt-5-4-v150](../SOURCES.md#openai-gpt-5-4-v150)、`outputPrice`→[openai-gpt-5-4-v150](../SOURCES.md#openai-gpt-5-4-v150)、`extra.reasoning.supportedEfforts`→[gpt-5-4-api](../SOURCES.md#gpt-5-4-api)、`extra.cachedInputPrice`→[openai-gpt-5-4-v150](../SOURCES.md#openai-gpt-5-4-v150)、`extra.serverSideWebSearch.searchRequestPriceUsd`→[o-price-v157](../SOURCES.md#o-price-v157) | [gpt-5-4-api](../SOURCES.md#gpt-5-4-api)、[openai-gpt-5-4-v150](../SOURCES.md#openai-gpt-5-4-v150)、[o-price-v157](../SOURCES.md#o-price-v157) | partial | `1e81f5a324608c153767fb8665b13e3773dc24dc23fa45554e111ad4e45d8510` |
+| `gpt-5.4` | 1050000 / 128000 | USD：2.5 / 15 | `modelName`→[openai-gpt-5-4-v150](../SOURCES.md#openai-gpt-5-4-v150)、`contextWindow`→[openai-gpt-5-4-v150](../SOURCES.md#openai-gpt-5-4-v150)、`maxOutputTokens`→[openai-gpt-5-4-v150](../SOURCES.md#openai-gpt-5-4-v150)、`inputPrice`→[openai-gpt-5-4-v150](../SOURCES.md#openai-gpt-5-4-v150)、`outputPrice`→[openai-gpt-5-4-v150](../SOURCES.md#openai-gpt-5-4-v150)、`extra.reasoning.supportedEfforts`→[gpt-5-4-api](../SOURCES.md#gpt-5-4-api)、`extra.cachedInputPrice`→[openai-gpt-5-4-v150](../SOURCES.md#openai-gpt-5-4-v150)、`extra.serverSideWebSearch.searchRequestPriceUsd`→[o-price-v157](../SOURCES.md#o-price-v157)、`extra.pricingNotes`→[openai-api-fees-20261228](../SOURCES.md#openai-api-fees-20261228)、`extra.pricingNotes`→[openai-54-context-20261228](../SOURCES.md#openai-54-context-20261228) | [gpt-5-4-api](../SOURCES.md#gpt-5-4-api)、[openai-gpt-5-4-v150](../SOURCES.md#openai-gpt-5-4-v150)、[o-price-v157](../SOURCES.md#o-price-v157)、[openai-api-fees-20261228](../SOURCES.md#openai-api-fees-20261228)、[openai-54-context-20261228](../SOURCES.md#openai-54-context-20261228) | partial | `3ff73c1d4dcf49fccb08e964a6348a26be2151c2346f1bfc8e8665ab8d0f2f21` |
 
 ### compute/model-specs/openai.json
 

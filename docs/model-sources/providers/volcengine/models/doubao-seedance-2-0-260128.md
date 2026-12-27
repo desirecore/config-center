@@ -5,6 +5,10 @@
 - 精确模型 ID：`doubao-seedance-2-0-260128`。
 - 2026-10-03 迁移旧记录，本轮核验范围见下文。
 
+## 2026-12-28 原厂按量价格复核
+
+本次仅登记现有接入支持的 720p、1080p 两档。按分辨率和是否输入视频选择单价，再按返回的 `usage.completion_tokens` 结算。样例的折算秒价不作为固定费率。 [ark-video-fees-20261228](../SOURCES.md#ark-video-fees-20261228)
+
 ## 适用接入面
 
 - [compute/providers/volcengine.json](../access/providers--volcengine.md)
@@ -43,7 +47,8 @@
   "extra.supportedResolutions": [
     "720p",
     "1080p"
-  ]
+  ],
+  "extra.pricingNotes": "北京按成功任务的 usage.completion_tokens 计费。每百万视频 Token 在 720p 下无视频输入 46 元、有视频输入 28 元，在 1080p 下分别为 51 元、31 元。"
 }
 ```
 <!-- source-details:end -->
@@ -52,7 +57,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `doubao-seedance-2-0-260128` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[ark-table-v151](../SOURCES.md#ark-table-v151)、`extra.endpoint`→[ark-video-api-v151](../SOURCES.md#ark-video-api-v151)、`extra.maxVideoDuration`→[ark-table-v151](../SOURCES.md#ark-table-v151)、`extra.maxReferenceImages`→[ark-video-api-v151](../SOURCES.md#ark-video-api-v151) | [ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-video-api-v151](../SOURCES.md#ark-video-api-v151)、[ark-vidref-v151](../SOURCES.md#ark-vidref-v151)、[volcengine-models](../SOURCES.md#volcengine-models) | partial | `a95a20d81bb8080a004c156a0d477848793fa2ae83a4172fd7089d0618f3b69e` |
+| `doubao-seedance-2-0-260128` | 未声明 / 未声明 | CNY：未声明 / 未声明 | `modelName`→[ark-table-v151](../SOURCES.md#ark-table-v151)、`extra.endpoint`→[ark-video-api-v151](../SOURCES.md#ark-video-api-v151)、`extra.maxVideoDuration`→[ark-table-v151](../SOURCES.md#ark-table-v151)、`extra.maxReferenceImages`→[ark-video-api-v151](../SOURCES.md#ark-video-api-v151)、`extra.pricingNotes`→[ark-video-fees-20261228](../SOURCES.md#ark-video-fees-20261228) | [ark-table-v151](../SOURCES.md#ark-table-v151)、[ark-video-api-v151](../SOURCES.md#ark-video-api-v151)、[ark-vidref-v151](../SOURCES.md#ark-vidref-v151)、[volcengine-models](../SOURCES.md#volcengine-models)、[ark-video-fees-20261228](../SOURCES.md#ark-video-fees-20261228) | partial | `dc4e52f1b5d0688a47261db613849f0bd21d868136e05d72afa58846e91b5c57` |
 
 ## 下次更新核查
 
