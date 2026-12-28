@@ -72,7 +72,9 @@ const arkHtml = 'https://docs.volcengine.com/docs/ark/model-pricing?lang=zh'
 function ark(model, text) {
   const title = model.modelId.replace(/-\d{6}$/, '').replace(/-(\d)-(\d)/, '-$1.$2')
   const table = text.replaceAll('\\-', '-').replace(/[|\s]+/g, ' ').toLowerCase()
-  const row = table.split(' ' + title + ' ')[1]
+  // HTML 正文导航可能先出现同名链接，按计量条件定位报价行。
+  const prefix = model.rates.inputPrice != null ? '输入长度 [' : '480p、720p '
+  const row = table.split(' ' + title + ' ').slice(1).find(text => text.startsWith(prefix))
   if (!row || !table.includes('元/m token')) throw Error('方舟型号或单位变化')
   if (model.rates.inputPrice != null) {
     const amounts = row.match(/^输入长度 \[0, 256\] ([\d.]+) - ([\d.]+) - ([\d.]+) /)
@@ -158,6 +160,9 @@ export async function audit(models, baselines, get = download, now = new Date())
       try {
         try {
           body = await get(url)
+          if (url === arkMarkdown && !pageText(body).toLowerCase().includes('元/m token')) {
+            throw Error('官方 Markdown 未返回计费表')
+          }
         } catch (error) {
           if (url !== arkMarkdown) throw error
           fetched = arkHtml
