@@ -31,6 +31,7 @@ export function projectV1(catalog){
       const spec=byRef.get(model.modelRef), out={};
       for(const key of model.metadata.projection.modelKeys){
         if(key==='modelName')out.modelName=model.apiModelId;
+        else if(key==='requiredClientVersion')out.requiredClientVersion=model.requiredClientVersion;
         else if(key==='apiModelId')out.apiModelId=model.request.upstreamModelId;
         else if(key==='extra'){
           out.extra={};for(const name of model.metadata.projection.extraKeys){
@@ -93,6 +94,7 @@ export function compileCatalog(catalog){
   const output=clone(catalog);
   // 仅删除 V1 投影布局。access.metadata.wireCompat 随 V2 产物发布。
   delete output.metadata.specFiles;
+  delete output.metadata.pendingDecisions;
   for(const spec of output.specs){delete spec.metadata.projection;delete spec.metadata.legacyIdentity;}
   for(const access of output.accesses){
     // V1-only connection fields: released clients reject unknown V2 connection keys, so they must not reach compute/v2.

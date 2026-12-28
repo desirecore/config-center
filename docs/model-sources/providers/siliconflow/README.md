@@ -2,7 +2,7 @@
 
 [总索引](../../README.md) · [官网证据与边界](SOURCES.md) · [数据闭环核查](AUDIT.md)
 
-本目录包含 4 个单模型文件、1 个单接入面文件。含两条下线记录，状态详见型号页。
+本目录包含 6 个单模型文件、1 个单接入面文件。含两条下线记录，状态详见型号页。
 
 ## 接入面
 
@@ -10,6 +10,8 @@
 
 ## 模型
 
+- [`Kev-4b`](models/kev-4b.md)
+- [`SemIf`](models/semif.md)
 - [`Qwen/Qwen3.8-27B`](models/qwen--qwen3.8-27b.md)
 
 - [`BAAI/bge-m3`](models/baai--bge-m3.md)

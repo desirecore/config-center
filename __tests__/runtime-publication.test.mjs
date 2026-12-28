@@ -4,8 +4,8 @@ import { execFileSync, spawnSync } from 'node:child_process'
 import { createHash } from 'node:crypto'
 import { lstatSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
 import { builtinModules } from 'node:module'
-import { devNull, tmpdir } from 'node:os'
-import { dirname, join, resolve } from 'node:path'
+import { tmpdir } from 'node:os'
+import { dirname, join, resolve, sep } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 
 const repository = fileURLToPath(new URL('../', import.meta.url))
@@ -42,10 +42,12 @@ test('standalone publication ignores docs/tests but requires a new version for c
   t.after(() => rmSync(scratch, { recursive: true, force: true }))
   const home = join(scratch, 'home'), hooks = join(scratch, 'hooks'), template = join(scratch, 'template')
   for (const path of [home, hooks, template]) mkdirSync(path)
+  const config = join(home, '.gitconfig')
+  writeFileSync(config, '', { flag: 'wx' })
   const clean = Object.fromEntries(['PATH', 'Path', 'SystemRoot', 'windir', 'TEMP', 'TMP', 'TMPDIR']
     .flatMap(key => process.env[key] === undefined ? [] : [[key, process.env[key]]]))
   const environment = { ...clean, HOME: home, USERPROFILE: home, XDG_CONFIG_HOME: home,
-    GIT_CONFIG_GLOBAL: devNull, GIT_CONFIG_SYSTEM: devNull, GIT_CONFIG_NOSYSTEM: '1',
+    GIT_CONFIG_GLOBAL: config, GIT_CONFIG_SYSTEM: config, GIT_CONFIG_NOSYSTEM: '1',
     GIT_TEMPLATE_DIR: template, GIT_TERMINAL_PROMPT: '0', GIT_ALLOW_PROTOCOL: 'file',
     GIT_OPTIONAL_LOCKS: '0', GIT_NO_REPLACE_OBJECTS: '1', GIT_NO_LAZY_FETCH: '1' }
   const git = args => execFileSync('git', ['-c', `core.hooksPath=${hooks}`, '-c', 'core.fsmonitor=false',
@@ -72,7 +74,7 @@ test('standalone publication ignores docs/tests but requires a new version for c
   }
   const commit = (path, text) => {
     const target = resolve(source, path)
-    assert.ok(target.startsWith(source + '/'))
+    assert.ok(target.startsWith(source + sep))
     mkdirSync(dirname(target), { recursive: true })
     writeFileSync(target, text)
     git(['-C', source, 'add', '--', path])

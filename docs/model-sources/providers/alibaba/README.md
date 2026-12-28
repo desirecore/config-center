@@ -4,10 +4,12 @@
 
 迁移时包含 66 个单模型文件、6 个单接入面文件，核验日期与状态原样保留。2026-11-16 增补 Qwen4-Max 与独立预览规格后共 68 个单模型文件；新增字段的核验范围见独立记录。
 
-截至 2026-12-27 共 75 个单模型文件。
+截至 2026-12-28 共 76 个单模型文件、8 个单接入面文件。
 
 ## 接入面
 
+- [compute/model-specs/bailian-decision.json](access/model-specs--bailian-decision.md)
+- [compute/providers/bailian-decision.json](access/providers--bailian-decision.md)
 - [compute/providers/dashscope.json](access/providers--dashscope.md)
 - [compute/coding-plans/dashscope-coding.json](access/coding-plans--dashscope-coding.md)
 - [compute/coding-plans/dashscope-token-plan.json](access/coding-plans--dashscope-token-plan.md)
@@ -17,6 +19,7 @@
 
 ## 模型
 
+- [`decision-model`](models/decision-model.md)
 - [`happywan`](models/happywan.md)
 - [`happywan-prime`](models/happywan-prime.md)
 - [`wan2.7-t2v`](models/wan2.7-t2v.md)

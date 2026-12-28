@@ -62,3 +62,13 @@ openai-responses/openai-completions只声明通用对话协议。Realtime WebSoc
 源文件路径相对客户端工作区 `/Users/wangyi/.codex/worktrees/catalog-contract-client/desirecore`；机器清单保存实际读取文件摘要，便于适配新增后重新核查。
 
 ASR/TTS额外12条由实际recognize/synthesize → resolveSpeechCompute → resolveProfile核实：无显式modelOrigin/speech且兼容表精确/前缀均不命中，立即报missing_model_profile。包括paraformer-v2、whisper-large-v3、MiniMax六种speech版本（含两条套餐副本）和MiMo voicedesign/voiceclone。不是据供应商slug缺失推断；也未发现local-whisper按名称另走本地执行的特殊分派。默认service-map引用whisper-large-v3仍须完成实际profile适配，不能仅凭默认映射声明ASR可用。
+
+<a id="decision-v167"></a>
+
+## 待发布文本决策协议与发布复核
+
+百炼北京体验域名、博查 Jev 和蚂蚁数科使用各自的密钥引用与独立连接，由 `metadata.v1Connection` 向 V1 投影 `system-one`。硅基流动、火山方舟保留原连接和版本要求，只在决策型号的 `metadata.recordedExtra` 中声明 `apiFormatOverride`。方舟另需配套客户端切换到北京的 `/api/v1/systemone` 并携带 `ark-beta-systemone-api: true`。这些型号仅声明 decision 用途。V2 冻结协议枚举仍缺该适配器，维持 `unknown`、禁止调用与自动路由。
+
+九个型号各自声明 `requiredClientVersion`，三条独立连接同样声明。10.0.236 是基于已发布 10.0.235 的候选下界。五家记录只存在于作者目录的 `metadata.pendingDecisions`。来源核验使用预演投影，常规编译会从 V2 元数据移除暂存区，V1 和两个发布分支均只包含在用条目。TypeSafe Jev 沿用原门槛。
+
+正式晋级先核实稳定发行标签、可下载的桌面安装包和 desirecore#10059 的适配代码，复查旧版阻止调用、新版能逐型号切换协议。以实际首个兼容正式版统一更新九个型号和三个独立连接的版本及来源指纹。使用 `scripts/catalog-v2/pending-decisions.mjs` 的 `previewDecisions` 将预演结果写回作者目录，补齐 Provider 和 ModelSpec 索引、按最新清单递增批次，执行 `npm run catalog:compile`、来源校验和全量配置中心测试后走发布 PR。若正式版缺少适配器或可用产物，保持暂存。
