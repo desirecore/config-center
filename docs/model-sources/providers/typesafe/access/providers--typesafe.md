@@ -5,6 +5,10 @@
 - 配置文件：[compute/providers/typesafe.json](../../../../../compute/providers/typesafe.json)
 - 核验日期：2026-12-18。
 
+## 2026-12-28 计价复核
+
+固定版本 1.16.0 的首发价和 UTC 结束时间写入附加计价表，基础报价保留常价。[原厂说明](https://docs.typesafe.ai/models)
+
 ## 平台配置
 
 - 端点：`https://api.typesafe.ai/v1`。

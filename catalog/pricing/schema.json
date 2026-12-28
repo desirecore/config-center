@@ -1,0 +1,122 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "原厂公开按量价目录",
+  "description": "按原厂接入面和精确型号核对。缺失价格表示未知，禁止推断为免费。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "presetDataVersion", "models"],
+  "properties": {
+    "schemaVersion": { "const": 1, "description": "公开价格契约主版本。" },
+    "presetDataVersion": { "type": "integer", "minimum": 1, "description": "生成时对应的预设数据批次。" },
+    "models": {
+      "type": "array", "minItems": 1, "uniqueItems": true,
+      "description": "原厂模型价格记录，使用 provider 和 modelId 联合识别。",
+      "items": { "$ref": "#/definitions/model" }
+    }
+  },
+  "definitions": {
+    "source": {
+      "type": "string", "format": "uri",
+      "pattern": "^https://[a-zA-Z0-9.-]+(?:/[^\\s]*)?$",
+      "description": "原厂公开 HTTPS 证据地址。"
+    },
+    "amount": {
+      "type": "number", "minimum": 0,
+      "description": "原币非负单价，零只表示已核实的免费项。"
+    },
+    "rates": {
+      "type": "object", "additionalProperties": false,
+      "anyOf": [
+        { "required": ["inputPrice"] },
+        { "required": ["outputPrice"] }
+      ],
+      "properties": {
+        "inputPrice": { "$ref": "#/definitions/amount", "description": "按声明单位计算的普通输入价。" },
+        "outputPrice": { "$ref": "#/definitions/amount", "description": "按声明单位计算的输出价。" },
+        "cacheHitPrice": { "$ref": "#/definitions/amount", "description": "缓存命中读取价。" }
+      }
+    },
+    "model": {
+      "type": "object", "additionalProperties": false,
+      "required": ["provider", "modelId", "currency", "source", "checkedAt"],
+      "properties": {
+        "provider": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "原厂接入面标识。" },
+        "modelId": { "type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._:/-]*$", "description": "原厂公开 API 精确型号，保留版本和大小写。" },
+        "currency": { "enum": ["CNY", "USD"], "description": "报价原币种。" },
+        "unit": { "enum": ["million-tokens", "hour", "image", "second"], "description": "每百万 token、每小时、每张图或每秒。" },
+        "source": { "$ref": "#/definitions/source" },
+        "promotionSource": { "$ref": "#/definitions/source", "description": "优惠范围和截止时间的原厂证据。" },
+        "checkedAt": { "type": "string", "format": "date", "description": "实际核对原厂报价的日期。" },
+        "status": { "const": "pending", "description": "缺乏可采用的原厂报价或活动期限，等待审核。" },
+        "notes": { "type": "string", "pattern": "\\S", "description": "地域、适用范围、计量规则或待核原因。" },
+        "rates": { "$ref": "#/definitions/rates", "description": "常规基础价，分时计价按空闲档。" },
+        "variants": {
+          "type": "array", "minItems": 1, "uniqueItems": true,
+          "description": "有明确适用条件的其他原厂报价。",
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["condition", "rates"],
+            "properties": {
+              "condition": { "type": "string", "pattern": "\\S", "description": "适用阶梯、规格、输入模态或调用方式。" },
+              "rates": { "$ref": "#/definitions/rates" }
+            }
+          }
+        },
+        "pricingSchedule": { "$ref": "#/definitions/schedule" }
+      },
+      "if": { "required": ["status"] },
+      "then": {
+        "required": ["notes"],
+        "properties": { "rates": false, "pricingSchedule": false, "variants": false, "promotionSource": false }
+      },
+      "else": { "required": ["rates", "unit"] }
+    },
+    "tiers": {
+      "type": "object", "additionalProperties": false, "required": ["idle"],
+      "properties": {
+        "idle": { "$ref": "#/definitions/rates", "description": "普通或空闲时段单价。" },
+        "peak": { "$ref": "#/definitions/rates", "description": "工作日高峰时段单价。" }
+      }
+    },
+    "clock": {
+      "type": "string", "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$",
+      "description": "当地时间，24 小时制。"
+    },
+    "schedule": {
+      "type": "object", "additionalProperties": false, "required": ["timeZone", "tiers"],
+      "description": "按当地日历或明确优惠期限选档，所有区间左闭右开。",
+      "properties": {
+        "timeZone": { "const": "Asia/Shanghai", "description": "中国标准时间。" },
+        "tiers": { "$ref": "#/definitions/tiers", "description": "日常时段档，或优惠期内活动档。" },
+        "regularTiers": { "$ref": "#/definitions/tiers", "description": "优惠期外恢复的常价。" },
+        "promotionStartsAt": { "type": "string", "format": "date-time", "description": "含时区的优惠开始时间。" },
+        "promotionEndsAt": { "type": "string", "format": "date-time", "description": "含时区的恢复原价时间。" },
+        "validFrom": { "type": "string", "format": "date", "description": "日历适用首日。" },
+        "validUntil": { "type": "string", "format": "date", "description": "日历失效首日。" },
+        "peakWindows": {
+          "type": "array", "minItems": 1, "uniqueItems": true,
+          "description": "周一至周五适用的高峰起止时刻。",
+          "items": { "type": "array", "minItems": 2, "maxItems": 2, "items": { "$ref": "#/definitions/clock" } }
+        },
+        "holidays": {
+          "type": "array", "minItems": 1, "uniqueItems": true,
+          "items": { "type": "string", "format": "date" },
+          "description": "全天空闲的放假日期。"
+        }
+      },
+      "if": { "required": ["peakWindows"] },
+      "then": {
+        "required": ["holidays", "validFrom", "validUntil"],
+        "properties": { "tiers": { "type": "object", "required": ["peak"] }, "regularTiers": { "type": "object", "required": ["peak"] } }
+      },
+      "else": {
+        "required": ["promotionEndsAt"],
+        "properties": { "holidays": false, "validFrom": false, "validUntil": false, "tiers": { "type": "object", "properties": { "peak": false } }, "regularTiers": { "type": "object", "properties": { "peak": false } } }
+      },
+      "dependencies": {
+        "promotionStartsAt": ["promotionEndsAt"],
+        "promotionEndsAt": ["regularTiers"],
+        "regularTiers": ["promotionEndsAt"]
+      }
+    }
+  }
+}

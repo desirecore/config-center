@@ -4,7 +4,7 @@
 
 ## 2026-12-28 待发布文本决策
 
-火山方舟结构化决策评估（Beta），文本是非、单选和评分。本地标识与聊天用途分开，实际请求使用 doubao-seed-2-1-lite-260915。未确认决策专价，不套用聊天价格。 [ark-decision-beta](../SOURCES.md#ark-decision-beta)
+火山方舟结构化决策评估（Beta），文本是非、单选和评分。本地标识与聊天用途分开，实际请求使用 doubao-seed-2-1-lite-260915。2026-12-28 复核，决策按所选模型输入 token 计费，各输入模态同价，输出免费。参见[标准价格表](https://docs.volcengine.com/docs/zh/ark/model-pricing.md)及[原厂报价目录](../../../../../catalog/pricing/v1.json)。 [ark-decision-beta](../SOURCES.md#ark-decision-beta)
 
 仅核对官方公开材料与预设投影，未验证真实账号的权限、可用性或账单。
 

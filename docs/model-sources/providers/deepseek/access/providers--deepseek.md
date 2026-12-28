@@ -6,6 +6,10 @@
 - 核验日期：2026-10-03。
 - 接入类别：`providers`。
 
+## 2026-12-28 计价复核
+
+复核原厂人民币峰闲价格、缓存命中单价和两个高峰窗口。旧档位和基础价保留，直连接入面增加北京时间表。[原厂价格](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/) · [日历口径](../../../../pricing-holidays.md)
+
 ## 2026-12-26 预置变更
 
 V4 Flash 与 Vision Exp 两个旧 ID 现转发至 deepseek-flash，直连旧预置已移除并登记 tombstones。滚动 ID 与原厂 API 端点保持不变。[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)

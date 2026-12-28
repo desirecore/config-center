@@ -670,7 +670,7 @@
     {
       "accessId": "provider-deepseek-001",
       "apiModelId": "deepseek-flash",
-      "digest": "07929c3f6b305a6bd80155b10f7826bb883f48a7ae4984d4406fea9e2e1b697f",
+      "digest": "394301a9d85fccb081de780d6ccbf70333256cddf0efb342b685fb15852ca46a",
       "selectable": true,
       "effectiveApiFormat": "openai-completions",
       "effectiveApiModelId": "deepseek-flash",
@@ -682,7 +682,7 @@
     {
       "accessId": "provider-deepseek-001",
       "apiModelId": "deepseek-v4-pro",
-      "digest": "e0823df2ce3a0067392547a5eb5b8bb876418a43cd01d33fd9c885a50a5aa7b2",
+      "digest": "aa10f99e66c08f2b4d9b58b6731bb2f63f2caf8cdef3a13d489986776e3dc431",
       "selectable": true,
       "effectiveApiFormat": "openai-completions",
       "effectiveApiModelId": "deepseek-v4-pro",
@@ -3324,7 +3324,7 @@
     {
       "accessId": "provider-typesafe-001",
       "apiModelId": "jev-1.16.0",
-      "digest": "0da61dad5e4039c29245b64117f0cf310d176f34fea2eda90e1826acc85bd771",
+      "digest": "f74aa3f0ff7331fc04bd1f21c3b7cb2ebd60897a9717394af140fd95f3571f7e",
       "selectable": false,
       "effectiveApiModelId": "jev-1.16.0",
       "eligibleForCall": false,

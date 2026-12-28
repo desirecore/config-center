@@ -1,0 +1,1231 @@
+{
+  "schemaVersion": 1,
+  "presetDataVersion": 167,
+  "models": [
+    {
+      "provider": "deepseek",
+      "modelId": "deepseek-flash",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 1,
+        "outputPrice": 4,
+        "cacheHitPrice": 0.02
+      },
+      "source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+      "checkedAt": "2026-12-28",
+      "notes": "人民币每百万 token，基础价取空闲时段。北京时间周一至周五 09:00–12:00、14:00–18:00 为高峰，周末及中国法定节假日全天按空闲价。",
+      "pricingSchedule": {
+        "timeZone": "Asia/Shanghai",
+        "peakWindows": [
+          [
+            "09:00",
+            "12:00"
+          ],
+          [
+            "14:00",
+            "18:00"
+          ]
+        ],
+        "holidays": [
+          "2026-01-01",
+          "2026-01-02",
+          "2026-01-03",
+          "2026-02-15",
+          "2026-02-16",
+          "2026-02-17",
+          "2026-02-18",
+          "2026-02-19",
+          "2026-02-20",
+          "2026-02-21",
+          "2026-02-22",
+          "2026-02-23",
+          "2026-04-04",
+          "2026-04-05",
+          "2026-04-06",
+          "2026-05-01",
+          "2026-05-02",
+          "2026-05-03",
+          "2026-05-04",
+          "2026-05-05",
+          "2026-06-19",
+          "2026-06-20",
+          "2026-06-21",
+          "2026-09-25",
+          "2026-09-26",
+          "2026-09-27",
+          "2026-10-01",
+          "2026-10-02",
+          "2026-10-03",
+          "2026-10-04",
+          "2026-10-05",
+          "2026-10-06",
+          "2026-10-07",
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03",
+          "2027-02-05",
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09",
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12",
+          "2027-02-13",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-04-05",
+          "2027-05-01",
+          "2027-05-02",
+          "2027-05-03",
+          "2027-05-04",
+          "2027-05-05",
+          "2027-06-09",
+          "2027-09-15",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03",
+          "2027-10-04",
+          "2027-10-05",
+          "2027-10-06",
+          "2027-10-07"
+        ],
+        "validFrom": "2026-01-01",
+        "validUntil": "2028-01-01",
+        "tiers": {
+          "idle": {
+            "inputPrice": 1,
+            "outputPrice": 4,
+            "cacheHitPrice": 0.02
+          },
+          "peak": {
+            "inputPrice": 2,
+            "outputPrice": 8,
+            "cacheHitPrice": 0.04
+          }
+        }
+      }
+    },
+    {
+      "provider": "deepseek",
+      "modelId": "deepseek-v4-pro",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 4.5,
+        "outputPrice": 13.5,
+        "cacheHitPrice": 0.15
+      },
+      "source": "https://api-docs.deepseek.com/zh-cn/quick_start/pricing/",
+      "checkedAt": "2026-12-28",
+      "notes": "人民币每百万 token，基础价取空闲时段。北京时间周一至周五 09:00–12:00、14:00–18:00 为高峰，周末及中国法定节假日全天按空闲价。",
+      "pricingSchedule": {
+        "timeZone": "Asia/Shanghai",
+        "peakWindows": [
+          [
+            "09:00",
+            "12:00"
+          ],
+          [
+            "14:00",
+            "18:00"
+          ]
+        ],
+        "holidays": [
+          "2026-01-01",
+          "2026-01-02",
+          "2026-01-03",
+          "2026-02-15",
+          "2026-02-16",
+          "2026-02-17",
+          "2026-02-18",
+          "2026-02-19",
+          "2026-02-20",
+          "2026-02-21",
+          "2026-02-22",
+          "2026-02-23",
+          "2026-04-04",
+          "2026-04-05",
+          "2026-04-06",
+          "2026-05-01",
+          "2026-05-02",
+          "2026-05-03",
+          "2026-05-04",
+          "2026-05-05",
+          "2026-06-19",
+          "2026-06-20",
+          "2026-06-21",
+          "2026-09-25",
+          "2026-09-26",
+          "2026-09-27",
+          "2026-10-01",
+          "2026-10-02",
+          "2026-10-03",
+          "2026-10-04",
+          "2026-10-05",
+          "2026-10-06",
+          "2026-10-07",
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03",
+          "2027-02-05",
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09",
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12",
+          "2027-02-13",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-04-05",
+          "2027-05-01",
+          "2027-05-02",
+          "2027-05-03",
+          "2027-05-04",
+          "2027-05-05",
+          "2027-06-09",
+          "2027-09-15",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03",
+          "2027-10-04",
+          "2027-10-05",
+          "2027-10-06",
+          "2027-10-07"
+        ],
+        "validFrom": "2026-01-01",
+        "validUntil": "2028-01-01",
+        "tiers": {
+          "idle": {
+            "inputPrice": 4.5,
+            "outputPrice": 13.5,
+            "cacheHitPrice": 0.15
+          },
+          "peak": {
+            "inputPrice": 9,
+            "outputPrice": 27,
+            "cacheHitPrice": 0.3
+          }
+        }
+      }
+    },
+    {
+      "provider": "typesafe",
+      "modelId": "jev-1.16.0",
+      "currency": "USD",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 0.042,
+        "outputPrice": 0
+      },
+      "source": "https://docs.typesafe.ai/models",
+      "checkedAt": "2026-12-28",
+      "notes": "标准价为美元/百万输入 tokens 0.042；截至 2026-12-31 UTC 的首发优惠为 0.021，输出免费。",
+      "pricingSchedule": {
+        "timeZone": "Asia/Shanghai",
+        "promotionEndsAt": "2027-01-01T00:00:00Z",
+        "tiers": {
+          "idle": {
+            "inputPrice": 0.021,
+            "outputPrice": 0
+          }
+        },
+        "regularTiers": {
+          "idle": {
+            "inputPrice": 0.042,
+            "outputPrice": 0
+          }
+        }
+      }
+    },
+    {
+      "provider": "typesafe",
+      "modelId": "jev-1.14.0",
+      "currency": "USD",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 0.042,
+        "outputPrice": 0
+      },
+      "source": "https://docs.typesafe.ai/models",
+      "checkedAt": "2026-12-28",
+      "notes": "官方标准价为美元/百万输入 tokens 0.042，输出免费。"
+    },
+    {
+      "provider": "typesafe",
+      "modelId": "jev-1.13.0",
+      "currency": "USD",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 0.042,
+        "outputPrice": 0
+      },
+      "source": "https://docs.typesafe.ai/models",
+      "checkedAt": "2026-12-28",
+      "notes": "官方标准价为美元/百万输入 tokens 0.042，输出免费。"
+    },
+    {
+      "provider": "bailian-decision",
+      "modelId": "decision-model",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 0.3,
+        "outputPrice": 0
+      },
+      "source": "https://help.aliyun.com/zh/model-studio/decision-model-stable",
+      "checkedAt": "2026-12-28",
+      "notes": "北京每百万输入 token 0.30 元，仅按输入计费。"
+    },
+    {
+      "provider": "bocha-jev",
+      "modelId": "bocha-jev-v1",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "source": "https://docs.bocha.cn/api/bocha-jev",
+      "checkedAt": "2026-12-28",
+      "notes": "官方当前仅统计 token，不执行扣费。后续以平台公告为准。",
+      "status": "pending"
+    },
+    {
+      "provider": "antdigital",
+      "modelId": "lingdt-decision-1.1-4b",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 0.2,
+        "outputPrice": 0
+      },
+      "source": "https://maas.antdigital.com/api/v1/model-service/public/get/modelservice-1793604168840001989",
+      "checkedAt": "2026-12-28",
+      "notes": "每百万输入 token 标准价 0.20 元，2027-01-01 10:00（北京时间）前优惠价 0.10 元。",
+      "pricingSchedule": {
+        "timeZone": "Asia/Shanghai",
+        "promotionEndsAt": "2027-01-01T10:00:00+08:00",
+        "tiers": {
+          "idle": {
+            "inputPrice": 0.1,
+            "outputPrice": 0
+          }
+        },
+        "regularTiers": {
+          "idle": {
+            "inputPrice": 0.2,
+            "outputPrice": 0
+          }
+        }
+      },
+      "promotionSource": "https://maas.antdigital.com/dt-maas-docs/updates/ling-ming-list-price-restoration"
+    },
+    {
+      "provider": "antdigital",
+      "modelId": "lingdt-decision-1.1-27b",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 0.4,
+        "outputPrice": 0
+      },
+      "source": "https://maas.antdigital.com/api/v1/model-service/public/get/modelservice-1793603857831001589",
+      "checkedAt": "2026-12-28",
+      "notes": "每百万输入 token 标准价 0.40 元，2027-01-01 10:00（北京时间）前优惠价 0.20 元。",
+      "pricingSchedule": {
+        "timeZone": "Asia/Shanghai",
+        "promotionEndsAt": "2027-01-01T10:00:00+08:00",
+        "tiers": {
+          "idle": {
+            "inputPrice": 0.2,
+            "outputPrice": 0
+          }
+        },
+        "regularTiers": {
+          "idle": {
+            "inputPrice": 0.4,
+            "outputPrice": 0
+          }
+        }
+      },
+      "promotionSource": "https://maas.antdigital.com/dt-maas-docs/updates/ling-ming-list-price-restoration"
+    },
+    {
+      "provider": "antdigital",
+      "modelId": "lingdt-decision-vl-1.0-4b",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 0.2,
+        "outputPrice": 0
+      },
+      "source": "https://maas.antdigital.com/api/v1/model-service/public/get/modelservice-1795486701620001497",
+      "checkedAt": "2026-12-28",
+      "notes": "每百万输入 token 标准价 0.20 元，2027-01-01 10:00（北京时间）前优惠价 0.10 元。",
+      "pricingSchedule": {
+        "timeZone": "Asia/Shanghai",
+        "promotionEndsAt": "2027-01-01T10:00:00+08:00",
+        "tiers": {
+          "idle": {
+            "inputPrice": 0.1,
+            "outputPrice": 0
+          }
+        },
+        "regularTiers": {
+          "idle": {
+            "inputPrice": 0.2,
+            "outputPrice": 0
+          }
+        }
+      },
+      "promotionSource": "https://maas.antdigital.com/dt-maas-docs/updates/ling-ming-list-price-restoration"
+    },
+    {
+      "provider": "antdigital",
+      "modelId": "lingdt-decision-fast-1.0",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "source": "https://maas.antdigital.com/api/v1/model-service/public/get/modelservice-1795057387430001240",
+      "checkedAt": "2026-12-28",
+      "notes": "每百万输入 token 标准价 0.20 元，核验时模型卡显示折后 0 元，未声明优惠结束时间。",
+      "status": "pending"
+    },
+    {
+      "provider": "openai",
+      "modelId": "gpt-6.2-sol",
+      "currency": "USD",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 2,
+        "outputPrice": 10,
+        "cacheHitPrice": 0.1
+      },
+      "source": "https://developers.openai.com/api/docs/pricing.md",
+      "checkedAt": "2026-12-28",
+      "notes": "Standard 含缓存输入超过 272000 Token 时整次请求按长上下文计费。30 分钟和 12 小时缓存写入分别为 2.5、5，长上下文为 5、10。",
+      "variants": [
+        {
+          "condition": "inputTokens>272000",
+          "rates": {
+            "inputPrice": 4,
+            "outputPrice": 15,
+            "cacheHitPrice": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "provider": "openai",
+      "modelId": "gpt-6.1-terra",
+      "currency": "USD",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 1,
+        "outputPrice": 5,
+        "cacheHitPrice": 0.05
+      },
+      "source": "https://developers.openai.com/api/docs/pricing.md",
+      "checkedAt": "2026-12-28",
+      "notes": "Standard 含缓存输入超过 272000 Token 时整次请求按长上下文计费。30 分钟和 12 小时缓存写入分别为 1.25、2.5，长上下文为 2.5、5。",
+      "variants": [
+        {
+          "condition": "inputTokens>272000",
+          "rates": {
+            "inputPrice": 2,
+            "outputPrice": 7.5,
+            "cacheHitPrice": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "provider": "openai",
+      "modelId": "gpt-5.4",
+      "currency": "USD",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 2.5,
+        "outputPrice": 15,
+        "cacheHitPrice": 0.25
+      },
+      "source": "https://developers.openai.com/api/docs/models/gpt-5.4",
+      "checkedAt": "2026-12-28",
+      "notes": "Standard 含缓存输入超过 272000 Token 时整次请求按长上下文计费。",
+      "variants": [
+        {
+          "condition": "inputTokens>272000",
+          "rates": {
+            "inputPrice": 5,
+            "outputPrice": 22.5,
+            "cacheHitPrice": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "provider": "anthropic",
+      "modelId": "claude-opus-5-5",
+      "currency": "USD",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 4,
+        "outputPrice": 20,
+        "cacheHitPrice": 0.2
+      },
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing.md",
+      "checkedAt": "2026-12-28",
+      "notes": "标准按量。5 分钟和 1 小时缓存写入分别为 5、8。"
+    },
+    {
+      "provider": "anthropic",
+      "modelId": "claude-opus-5-6",
+      "currency": "USD",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 4,
+        "outputPrice": 20,
+        "cacheHitPrice": 0.2
+      },
+      "source": "https://platform.claude.com/docs/en/about-claude/pricing.md",
+      "checkedAt": "2026-12-28",
+      "notes": "标准按量。5 分钟和 1 小时缓存写入分别为 5、8。"
+    },
+    {
+      "provider": "moonshot",
+      "modelId": "kimi-k3",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 20,
+        "outputPrice": 100,
+        "cacheHitPrice": 2
+      },
+      "source": "https://platform.kimi.com/docs/pricing/chat",
+      "checkedAt": "2026-12-28",
+      "notes": "中国大陆标准价。5 分钟和 1 小时缓存写入分别为 20、40。",
+      "variants": [
+        {
+          "condition": "batch",
+          "rates": {
+            "inputPrice": 12,
+            "outputPrice": 60,
+            "cacheHitPrice": 1.2
+          }
+        }
+      ]
+    },
+    {
+      "provider": "moonshot",
+      "modelId": "kimi-k3.1-pro",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 13,
+        "outputPrice": 68,
+        "cacheHitPrice": 1.3
+      },
+      "source": "https://platform.kimi.com/docs/pricing/chat",
+      "checkedAt": "2026-12-28",
+      "notes": "中国大陆标准价。5 分钟和 1 小时缓存写入分别为 13、26。",
+      "variants": [
+        {
+          "condition": "batch",
+          "rates": {
+            "inputPrice": 7.8,
+            "outputPrice": 40.8,
+            "cacheHitPrice": 0.78
+          }
+        }
+      ]
+    },
+    {
+      "provider": "zhipu",
+      "modelId": "glm-5.2",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 8,
+        "outputPrice": 28,
+        "cacheHitPrice": 2
+      },
+      "source": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
+      "checkedAt": "2026-12-28",
+      "notes": "国内按量推理，缓存存储限时免费。"
+    },
+    {
+      "provider": "zhipu",
+      "modelId": "glm-5.3",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 8,
+        "outputPrice": 28,
+        "cacheHitPrice": 2
+      },
+      "source": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
+      "checkedAt": "2026-12-28",
+      "notes": "国内按量推理，缓存存储限时免费。"
+    },
+    {
+      "provider": "zhipu",
+      "modelId": "glm-5.4",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 8,
+        "outputPrice": 28,
+        "cacheHitPrice": 2
+      },
+      "source": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
+      "checkedAt": "2026-12-28",
+      "notes": "国内按量推理，缓存存储限时免费。"
+    },
+    {
+      "provider": "zhipu",
+      "modelId": "glm-5.3-flash",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 0.8,
+        "outputPrice": 2.8,
+        "cacheHitPrice": 0.23
+      },
+      "source": "https://docs.bigmodel.cn/cn/guide/start/pricing.md",
+      "checkedAt": "2026-12-28",
+      "notes": "国内按量推理，缓存存储限时免费。"
+    },
+    {
+      "provider": "minimax",
+      "modelId": "MiniMax-M3",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 2.1,
+        "outputPrice": 8.4,
+        "cacheHitPrice": 0.42
+      },
+      "source": "https://platform.minimax.cn/docs/pricing/overview.md",
+      "checkedAt": "2026-12-28",
+      "notes": "国内常规推理，按永久五折价。输入超过 512000 Token 时整次请求按长上下文计费。",
+      "variants": [
+        {
+          "condition": "inputTokens>512000",
+          "rates": {
+            "inputPrice": 4.2,
+            "outputPrice": 16.8,
+            "cacheHitPrice": 0.84
+          }
+        }
+      ]
+    },
+    {
+      "provider": "minimax",
+      "modelId": "MiniMax-M3.1-Flash",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 1,
+        "outputPrice": 4,
+        "cacheHitPrice": 0.1
+      },
+      "source": "https://platform.minimax.cn/docs/pricing/overview.md",
+      "checkedAt": "2026-12-28",
+      "notes": "国内标准按量推理。"
+    },
+    {
+      "provider": "minimax",
+      "modelId": "MiniMax-M4",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 5,
+        "outputPrice": 20,
+        "cacheHitPrice": 0.3
+      },
+      "source": "https://platform.minimax.cn/docs/pricing/overview.md",
+      "checkedAt": "2026-12-28",
+      "notes": "国内标准按量推理。"
+    },
+    {
+      "provider": "xiaomi",
+      "modelId": "mimo-v2.6-flash",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 1,
+        "outputPrice": 2,
+        "cacheHitPrice": 0.02
+      },
+      "source": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
+      "checkedAt": "2026-12-28",
+      "notes": "中国大陆实时推理，批量另列。",
+      "variants": [
+        {
+          "condition": "batch",
+          "rates": {
+            "inputPrice": 0.5,
+            "outputPrice": 1,
+            "cacheHitPrice": 0.01
+          }
+        }
+      ]
+    },
+    {
+      "provider": "xiaomi",
+      "modelId": "mimo-v2.6-pro",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 3,
+        "outputPrice": 6,
+        "cacheHitPrice": 0.025
+      },
+      "source": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
+      "checkedAt": "2026-12-28",
+      "notes": "中国大陆实时推理，批量另列。",
+      "variants": [
+        {
+          "condition": "batch",
+          "rates": {
+            "inputPrice": 1.5,
+            "outputPrice": 3,
+            "cacheHitPrice": 0.0125
+          }
+        }
+      ]
+    },
+    {
+      "provider": "volcengine",
+      "modelId": "doubao-seed-2-1-turbo-260628",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 3,
+        "outputPrice": 15,
+        "cacheHitPrice": 0.6
+      },
+      "source": "https://docs.volcengine.com/docs/zh/ark/model-pricing.md",
+      "checkedAt": "2026-12-28",
+      "notes": "方舟在线常规推理，输入不超过 256K，缓存存储另计。",
+      "variants": [
+        {
+          "condition": "batch",
+          "rates": {
+            "inputPrice": 1.5,
+            "outputPrice": 7.5,
+            "cacheHitPrice": 0.6
+          }
+        },
+        {
+          "condition": "low-latency",
+          "rates": {
+            "inputPrice": 6,
+            "outputPrice": 30,
+            "cacheHitPrice": 1.2
+          }
+        },
+        {
+          "condition": "low-priority",
+          "rates": {
+            "inputPrice": 1.5,
+            "outputPrice": 7.5,
+            "cacheHitPrice": 0.6
+          }
+        }
+      ]
+    },
+    {
+      "provider": "dashscope",
+      "modelId": "qwen3.7-text-embedding",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 0.5
+      },
+      "source": "https://help.aliyun.com/zh/model-studio/qwen3-7-text-embedding",
+      "checkedAt": "2026-12-28",
+      "notes": "北京同步文本输入。",
+      "variants": [
+        {
+          "condition": "batch-file",
+          "rates": {
+            "inputPrice": 0.25
+          }
+        }
+      ]
+    },
+    {
+      "provider": "dashscope",
+      "modelId": "qwen3.8-max",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 12,
+        "outputPrice": 36,
+        "cacheHitPrice": 1.5
+      },
+      "source": "https://help.aliyun.com/zh/model-studio/qwen3-8-max",
+      "checkedAt": "2026-12-28",
+      "notes": "北京按量，默认隐式命中，显式缓存创建 15。",
+      "variants": [
+        {
+          "condition": "explicit-cache",
+          "rates": {
+            "inputPrice": 12,
+            "outputPrice": 36,
+            "cacheHitPrice": 1
+          }
+        },
+        {
+          "condition": "batch-file",
+          "rates": {
+            "inputPrice": 6,
+            "outputPrice": 18
+          }
+        }
+      ]
+    },
+    {
+      "provider": "dashscope",
+      "modelId": "qwen3.8-flash",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 0.8,
+        "outputPrice": 2.7,
+        "cacheHitPrice": 0.1
+      },
+      "source": "https://help.aliyun.com/zh/model-studio/qwen3-8-flash",
+      "checkedAt": "2026-12-28",
+      "notes": "北京按量，隐式、显式缓存命中同价，显式创建 1.25。"
+    },
+    {
+      "provider": "dashscope",
+      "modelId": "qwen4-max",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 10,
+        "outputPrice": 30
+      },
+      "source": "https://help.aliyun.com/zh/model-studio/qwen4-max",
+      "checkedAt": "2026-12-28",
+      "notes": "北京按量。缓存读写精确价待核。",
+      "variants": [
+        {
+          "condition": "batch-file",
+          "rates": {
+            "inputPrice": 5,
+            "outputPrice": 15
+          }
+        }
+      ]
+    },
+    {
+      "provider": "xiaomi",
+      "modelId": "mimo-v2.5-asr",
+      "currency": "CNY",
+      "unit": "hour",
+      "rates": {
+        "inputPrice": 0.5
+      },
+      "source": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
+      "checkedAt": "2026-12-28",
+      "notes": "中国大陆，按输入音频秒数折算小时。"
+    },
+    {
+      "provider": "xiaomi",
+      "modelId": "mimo-v2.5-tts",
+      "currency": "CNY",
+      "status": "pending",
+      "source": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
+      "checkedAt": "2026-12-28",
+      "notes": "中国大陆限时免费。常价、计量单位及活动截止时间待核对，禁止按零价或沿用文本模型单价结算。"
+    },
+    {
+      "provider": "dashscope",
+      "modelId": "qwen-audio-3.1-asr-flash-streaming",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 6,
+        "outputPrice": 4.5
+      },
+      "source": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "checkedAt": "2026-12-28",
+      "notes": "北京，音频输入和文本输出分别计费。"
+    },
+    {
+      "provider": "dashscope",
+      "modelId": "qwen-image-3.0-pro",
+      "currency": "CNY",
+      "unit": "image",
+      "rates": {
+        "inputPrice": 0.02,
+        "outputPrice": 0.25
+      },
+      "source": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "checkedAt": "2026-12-28",
+      "notes": "北京，按输入和输出图像张数分别计费，基础档为 1K。",
+      "variants": [
+        {
+          "condition": "2K",
+          "rates": {
+            "inputPrice": 0.02,
+            "outputPrice": 0.5
+          }
+        }
+      ]
+    },
+    {
+      "provider": "dashscope",
+      "modelId": "qwen-image-3.0",
+      "currency": "CNY",
+      "unit": "image",
+      "rates": {
+        "inputPrice": 0.02,
+        "outputPrice": 0.18
+      },
+      "source": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "checkedAt": "2026-12-28",
+      "notes": "北京，1K 与 2K 相同，输入和输出分开计量。"
+    },
+    {
+      "provider": "dashscope",
+      "modelId": "wan2.7-image",
+      "currency": "CNY",
+      "unit": "image",
+      "rates": {
+        "outputPrice": 0.2
+      },
+      "source": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "checkedAt": "2026-12-28",
+      "notes": "北京，仅按成功输出图片张数收费。"
+    },
+    {
+      "provider": "dashscope",
+      "modelId": "wan2.7-image-pro",
+      "currency": "CNY",
+      "unit": "image",
+      "rates": {
+        "outputPrice": 0.5
+      },
+      "source": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "checkedAt": "2026-12-28",
+      "notes": "北京，仅按成功输出图片张数收费。"
+    },
+    {
+      "provider": "dashscope",
+      "modelId": "happywan",
+      "currency": "CNY",
+      "unit": "second",
+      "rates": {
+        "inputPrice": 0.3,
+        "outputPrice": 0.3
+      },
+      "source": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "checkedAt": "2026-12-28",
+      "notes": "北京，按成功任务的输入与输出视频秒数合计。基础档为 480P，按输出分辨率选价。",
+      "variants": [
+        {
+          "condition": "720P",
+          "rates": {
+            "inputPrice": 0.6,
+            "outputPrice": 0.6
+          }
+        },
+        {
+          "condition": "1080P",
+          "rates": {
+            "inputPrice": 1.2,
+            "outputPrice": 1.2
+          }
+        }
+      ]
+    },
+    {
+      "provider": "dashscope",
+      "modelId": "wan3.0-video",
+      "currency": "CNY",
+      "unit": "second",
+      "rates": {
+        "inputPrice": 0.3,
+        "outputPrice": 0.3
+      },
+      "source": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "checkedAt": "2026-12-28",
+      "notes": "北京，按成功任务的输入与输出视频秒数合计。基础档为 480P，按输出分辨率选价。",
+      "variants": [
+        {
+          "condition": "720P",
+          "rates": {
+            "inputPrice": 0.6,
+            "outputPrice": 0.6
+          }
+        },
+        {
+          "condition": "1080P",
+          "rates": {
+            "inputPrice": 1.2,
+            "outputPrice": 1.2
+          }
+        }
+      ]
+    },
+    {
+      "provider": "dashscope",
+      "modelId": "happyhorse-1.1-r2v",
+      "currency": "CNY",
+      "unit": "second",
+      "rates": {
+        "outputPrice": 0.45
+      },
+      "source": "https://help.aliyun.com/zh/model-studio/model-pricing",
+      "checkedAt": "2026-12-28",
+      "notes": "北京，输入不计费，按成功生成的视频秒数计费。基础档为 480P。",
+      "variants": [
+        {
+          "condition": "720P",
+          "rates": {
+            "outputPrice": 0.9
+          }
+        },
+        {
+          "condition": "1080P",
+          "rates": {
+            "outputPrice": 1.2
+          }
+        }
+      ]
+    },
+    {
+      "provider": "volcengine",
+      "modelId": "doubao-seedance-2-0-260128",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "outputPrice": 46
+      },
+      "source": "https://docs.volcengine.com/docs/zh/ark/model-pricing.md",
+      "checkedAt": "2026-12-28",
+      "notes": "北京，成功任务按 usage.completion_tokens 视频 Token 计费，基础档为 480P 或 720P 无视频输入。",
+      "variants": [
+        {
+          "condition": "480P 或 720P 有视频输入",
+          "rates": {
+            "outputPrice": 28
+          }
+        },
+        {
+          "condition": "1080P 无视频输入",
+          "rates": {
+            "outputPrice": 51
+          }
+        },
+        {
+          "condition": "1080P 有视频输入",
+          "rates": {
+            "outputPrice": 31
+          }
+        },
+        {
+          "condition": "4K 无视频输入",
+          "rates": {
+            "outputPrice": 26
+          }
+        },
+        {
+          "condition": "4K 有视频输入",
+          "rates": {
+            "outputPrice": 16
+          }
+        }
+      ]
+    },
+    {
+      "provider": "volcengine",
+      "modelId": "doubao-seedance-2-0-fast-260128",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "outputPrice": 37
+      },
+      "source": "https://docs.volcengine.com/docs/zh/ark/model-pricing.md",
+      "checkedAt": "2026-12-28",
+      "notes": "北京，成功任务按 usage.completion_tokens 视频 Token 计费，基础档为 480P 或 720P 无视频输入。",
+      "variants": [
+        {
+          "condition": "480P 或 720P 有视频输入",
+          "rates": {
+            "outputPrice": 22
+          }
+        }
+      ]
+    },
+    {
+      "provider": "volcengine",
+      "modelId": "doubao-seedance-2-0-mini-260615",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "outputPrice": 23
+      },
+      "source": "https://docs.volcengine.com/docs/zh/ark/model-pricing.md",
+      "checkedAt": "2026-12-28",
+      "notes": "北京，成功任务按 usage.completion_tokens 视频 Token 计费，基础档为 480P 或 720P 无视频输入。",
+      "variants": [
+        {
+          "condition": "480P 或 720P 有视频输入",
+          "rates": {
+            "outputPrice": 14
+          }
+        }
+      ]
+    },
+    {
+      "provider": "minimax",
+      "modelId": "MiniMax-H3-Image",
+      "currency": "CNY",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 15,
+        "outputPrice": 25
+      },
+      "source": "https://platform.minimax.cn/docs/pricing/overview.md",
+      "checkedAt": "2026-12-28",
+      "notes": "中国大陆标准版，基础价为文本输入（含提示词增强）和图片输出，图片输入另计。最终交付宽乘高达到 1660 万像素整单限时五折，截止时间待核，按常价登记。",
+      "variants": [
+        {
+          "condition": "图片输入",
+          "rates": {
+            "inputPrice": 10
+          }
+        }
+      ]
+    },
+    {
+      "provider": "openai",
+      "modelId": "gpt-image-2.6-flare",
+      "currency": "USD",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 5,
+        "outputPrice": 30
+      },
+      "source": "https://developers.openai.com/api/docs/pricing.md",
+      "checkedAt": "2026-12-28",
+      "notes": "Standard 基础价为文本输入和图片输出，图片输入另计。缓存价仅适用于支持的 Responses API 生图，Images API 不享受缓存折扣。",
+      "variants": [
+        {
+          "condition": "图片输入",
+          "rates": {
+            "inputPrice": 8
+          }
+        }
+      ]
+    },
+    {
+      "provider": "openai",
+      "modelId": "gpt-image-2.6-sunburst",
+      "currency": "USD",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 5,
+        "outputPrice": 30
+      },
+      "source": "https://developers.openai.com/api/docs/pricing.md",
+      "checkedAt": "2026-12-28",
+      "notes": "Standard 基础价为文本输入和图片输出，图片输入另计。缓存价仅适用于支持的 Responses API 生图，Images API 不享受缓存折扣。",
+      "variants": [
+        {
+          "condition": "图片输入",
+          "rates": {
+            "inputPrice": 8
+          }
+        }
+      ]
+    },
+    {
+      "provider": "openai",
+      "modelId": "gpt-image-2",
+      "currency": "USD",
+      "unit": "million-tokens",
+      "rates": {
+        "inputPrice": 5,
+        "outputPrice": 30
+      },
+      "source": "https://developers.openai.com/api/docs/pricing.md",
+      "checkedAt": "2026-12-28",
+      "notes": "Standard 基础价为文本输入和图片输出，图片输入另计。缓存价仅适用于支持的 Responses API 生图，Images API 不享受缓存折扣。原厂公告 2027-02-10 停服，直连预设已撤下。",
+      "variants": [
+        {
+          "condition": "图片输入",
+          "rates": {
+            "inputPrice": 8
+          }
+        },
+        {
+          "condition": "Responses API 文本缓存输入",
+          "rates": {
+            "inputPrice": 1.25
+          }
+        },
+        {
+          "condition": "Responses API 图片缓存输入",
+          "rates": {
+            "inputPrice": 2
+          }
+        }
+      ]
+    },
+    {
+      "provider": "siliconflow",
+      "modelId": "Kev-4b",
+      "currency": "CNY",
+      "status": "pending",
+      "source": "https://docs.siliconflow.cn/docs/api/systemone-post",
+      "checkedAt": "2026-12-28",
+      "notes": "国内 Alpha 测试期间暂免费，正式计费另行公告。"
+    },
+    {
+      "provider": "siliconflow",
+      "modelId": "SemIf",
+      "currency": "CNY",
+      "status": "pending",
+      "source": "https://docs.siliconflow.cn/docs/api/systemone-post",
+      "checkedAt": "2026-12-28",
+      "notes": "国内 Alpha 测试期间暂免费，正式计费另行公告。"
+    },
+    {
+      "provider": "volcengine",
+      "modelId": "doubao-seed-2-1-lite-260915",
+      "currency": "CNY",
+      "status": "pending",
+      "source": "https://docs.volcengine.com/docs/ark/decision-model?lang=zh",
+      "checkedAt": "2026-12-28",
+      "notes": "方舟北京决策评估按所选模型输入 token 计费，文本、图片、音频与视频同价，输出免费。Seed 2.1 Lite 北京按量推理非音频输入参考为每百万 token 0.80 元（0–1024K）。需核对决策合同所用档位。"
+    },
+    {
+      "provider": "minimax",
+      "modelId": "MiniMax-H3",
+      "currency": "CNY",
+      "unit": "second",
+      "rates": {
+        "inputPrice": 0.5,
+        "outputPrice": 0.5
+      },
+      "source": "https://platform.minimax.cn/docs/pricing/overview.md",
+      "checkedAt": "2026-12-28",
+      "notes": "标准版 768P 输入与输出视频分别按秒计。输入音频免费，每次前五张输入图免费，超出按每张 0.2 元另计。",
+      "variants": [
+        {
+          "condition": "2K",
+          "rates": {
+            "inputPrice": 0.8,
+            "outputPrice": 0.8
+          }
+        }
+      ]
+    }
+  ]
+}

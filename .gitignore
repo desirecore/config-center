@@ -4,3 +4,5 @@ node_modules/
 outputs/field-audit/
 字段取值表/
 /outputs/source-review-20261004/
+/reports/prices.audit.*
+/reports/holidays-cn.*.json
