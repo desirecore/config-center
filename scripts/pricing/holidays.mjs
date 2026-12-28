@@ -51,7 +51,9 @@ export function validateCalendar(calendar) {
 
 // Only accept the observed State Council notice format. New wording needs review.
 export function parseNotice(html, year) {
-  const text = html.replace(/<[^>]*>|&nbsp;|\s/g, '').replace(/（[^（）]*）/g, '')
+  // 只提取通知正文的文本片段，日期解析无须保留页面标签。
+  const parts = Array.from(('>' + html + '<').matchAll(/>([^<>]+)</g), match => match[1])
+  const text = parts.join('').replace(/&nbsp;|\s/g, '').replace(/（[^（）]*）/g, '')
   if (!text.includes('国务院办公厅关于' + year + '年部分节假日安排的通知')) {
     throw new Error(year + ' 通知标题不匹配')
   }
