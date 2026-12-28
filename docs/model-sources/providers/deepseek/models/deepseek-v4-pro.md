@@ -85,7 +85,98 @@
         "cacheHitPrice": 0.3
       }
     ],
-    "pricingNotes": "人民币每百万 token，基础价取空闲时段。北京时间周一至周五 09:00–12:00、14:00–18:00 为高峰，周末及中国法定节假日全天按空闲价。"
+    "pricingNotes": "人民币每百万 token，基础价取空闲时段。北京时间周一至周五 09:00–12:00、14:00–18:00 为高峰，周末及中国法定节假日全天按空闲价。",
+    "pricingSchedule": {
+      "timeZone": "Asia/Shanghai",
+      "peakWindows": [
+        [
+          "09:00",
+          "12:00"
+        ],
+        [
+          "14:00",
+          "18:00"
+        ]
+      ],
+      "holidays": [
+        "2026-01-01",
+        "2026-01-02",
+        "2026-01-03",
+        "2026-02-15",
+        "2026-02-16",
+        "2026-02-17",
+        "2026-02-18",
+        "2026-02-19",
+        "2026-02-20",
+        "2026-02-21",
+        "2026-02-22",
+        "2026-02-23",
+        "2026-04-04",
+        "2026-04-05",
+        "2026-04-06",
+        "2026-05-01",
+        "2026-05-02",
+        "2026-05-03",
+        "2026-05-04",
+        "2026-05-05",
+        "2026-06-19",
+        "2026-06-20",
+        "2026-06-21",
+        "2026-09-25",
+        "2026-09-26",
+        "2026-09-27",
+        "2026-10-01",
+        "2026-10-02",
+        "2026-10-03",
+        "2026-10-04",
+        "2026-10-05",
+        "2026-10-06",
+        "2026-10-07",
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-02-05",
+        "2027-02-06",
+        "2027-02-07",
+        "2027-02-08",
+        "2027-02-09",
+        "2027-02-10",
+        "2027-02-11",
+        "2027-02-12",
+        "2027-02-13",
+        "2027-04-03",
+        "2027-04-04",
+        "2027-04-05",
+        "2027-05-01",
+        "2027-05-02",
+        "2027-05-03",
+        "2027-05-04",
+        "2027-05-05",
+        "2027-06-09",
+        "2027-09-15",
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03",
+        "2027-10-04",
+        "2027-10-05",
+        "2027-10-06",
+        "2027-10-07"
+      ],
+      "validFrom": "2026-01-01",
+      "validUntil": "2028-01-01",
+      "tiers": {
+        "idle": {
+          "inputPrice": 4.5,
+          "outputPrice": 13.5,
+          "cacheHitPrice": 0.15
+        },
+        "peak": {
+          "inputPrice": 9,
+          "outputPrice": 27,
+          "cacheHitPrice": 0.3
+        }
+      }
+    }
   }
 }
 ```
@@ -95,7 +186,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `deepseek-v4-pro` | 1000000 / 384000 | CNY：4.5 / 13.5 | `modelName`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`contextWindow`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`maxOutputTokens`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`inputPrice`→[ds-pricing-v157](../SOURCES.md#ds-pricing-v157)、`outputPrice`→[ds-pricing-v157](../SOURCES.md#ds-pricing-v157)、`extra.cacheHitPrice`→[ds-pricing-v157](../SOURCES.md#ds-pricing-v157)、`extra.pricingTiers`→[ds-pricing-v157](../SOURCES.md#ds-pricing-v157)、`extra.concurrencyLimit`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`extra.features.toolCalls`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`extra.features.jsonOutput`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`extra.reasoning.defaultEffort`→[deepseek-cn-thinking-20261226](../SOURCES.md#deepseek-cn-thinking-20261226)、`extra.reasoning.supportedEfforts`→[deepseek-cn-thinking-20261226](../SOURCES.md#deepseek-cn-thinking-20261226) | [deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、[deepseek-cn-thinking-20261226](../SOURCES.md#deepseek-cn-thinking-20261226)、[ds-thinking-v157](../SOURCES.md#ds-thinking-v157)、[ds-pricing-v157](../SOURCES.md#ds-pricing-v157) | partial | `8308948c3b773eaa5ccb001107e382e64f9d7829540007fc129768393209bf93` |
+| `deepseek-v4-pro` | 1000000 / 384000 | CNY：4.5 / 13.5 | `modelName`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`contextWindow`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`maxOutputTokens`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`inputPrice`→[ds-pricing-v157](../SOURCES.md#ds-pricing-v157)、`outputPrice`→[ds-pricing-v157](../SOURCES.md#ds-pricing-v157)、`extra.cacheHitPrice`→[ds-pricing-v157](../SOURCES.md#ds-pricing-v157)、`extra.pricingTiers`→[ds-pricing-v157](../SOURCES.md#ds-pricing-v157)、`extra.concurrencyLimit`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`extra.features.toolCalls`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`extra.features.jsonOutput`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、`extra.reasoning.defaultEffort`→[deepseek-cn-thinking-20261226](../SOURCES.md#deepseek-cn-thinking-20261226)、`extra.reasoning.supportedEfforts`→[deepseek-cn-thinking-20261226](../SOURCES.md#deepseek-cn-thinking-20261226)、`extra.pricingSchedule`→[deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226) | [deepseek-price-20261226](../SOURCES.md#deepseek-price-20261226)、[deepseek-cn-thinking-20261226](../SOURCES.md#deepseek-cn-thinking-20261226)、[ds-thinking-v157](../SOURCES.md#ds-thinking-v157)、[ds-pricing-v157](../SOURCES.md#ds-pricing-v157) | partial | `aa53e55ee107b854fe0048616392b843e8d0682730fbd6c2f2ba25702ed48768` |
 
 ### compute/model-specs/deepseek.json
 

@@ -4,6 +4,10 @@
 
 [蚂蚁数科接入预演](../../../../../catalog/v2/catalog.json)
 
+## 2026-12-28 计价复核
+
+三个有明确恢复时间的型号在候选接入面保存活动时间表。Fast 继续只保留标准价和活动说明。[恢复原价公告](https://maas.antdigital.com/dt-maas-docs/updates/ling-ming-list-price-restoration)
+
 ## 2026-12-28 待发布文本决策
 
 默认端点为 `https://maas-api.antdigital.com/v1`，协议为 `system-one`，按人民币计价。使用蚂蚁数科国内 DTMaaS API Key 和模型卡的 System One 示例地址。VL 仅核实文本单选，其他型号接入是非、单选和评分，未开放问题依赖编排、多选、抽取或视觉输入。标准价与阶段性优惠分开记录。

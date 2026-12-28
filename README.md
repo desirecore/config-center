@@ -6,6 +6,8 @@ DesireCore 官方配置中心：托管 Provider / Model / Pricing / ServiceMap �
 
 ---
 
+[原厂按量价格、分时规则与联网复核](docs/pricing.md) · [公共价格目录](catalog/pricing/v1.json)
+
 ## 数据契约（Frozen Schema）
 
 `schemas/` 目录下的 JSON Schema 是**已发布客户端的兼容契约**。所有写入此仓库的数据必须通过

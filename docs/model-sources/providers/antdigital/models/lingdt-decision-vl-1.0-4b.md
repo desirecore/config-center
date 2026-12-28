@@ -51,7 +51,23 @@
   "inputPrice": 0.2,
   "outputPrice": 0,
   "extra": {
-    "pricingNotes": "每百万输入 token 标准价 0.20 元，2027-01-01 10:00（北京时间）前优惠价 0.10 元。"
+    "pricingNotes": "每百万输入 token 标准价 0.20 元，2027-01-01 10:00（北京时间）前优惠价 0.10 元。",
+    "pricingSchedule": {
+      "timeZone": "Asia/Shanghai",
+      "promotionEndsAt": "2027-01-01T10:00:00+08:00",
+      "tiers": {
+        "idle": {
+          "inputPrice": 0.1,
+          "outputPrice": 0
+        }
+      },
+      "regularTiers": {
+        "idle": {
+          "inputPrice": 0.2,
+          "outputPrice": 0
+        }
+      }
+    }
   }
 }
 ```
@@ -61,7 +77,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `lingdt-decision-vl-1.0-4b` | 未声明 / 未声明 | CNY：0.2 / 0 | `modelName`→[lingdt-api-vl](../SOURCES.md#lingdt-api-vl)、`inputPrice`→[lingdt-price](../SOURCES.md#lingdt-price)、`outputPrice`→[lingdt-api-vl](../SOURCES.md#lingdt-api-vl) | [lingdt-api-vl](../SOURCES.md#lingdt-api-vl)、[lingdt-price](../SOURCES.md#lingdt-price) | partial | `1b09f2a326bd91308e7333a26a6552946f5ce217a1783c8530eed93ab8973503` |
+| `lingdt-decision-vl-1.0-4b` | 未声明 / 未声明 | CNY：0.2 / 0 | `modelName`→[lingdt-api-vl](../SOURCES.md#lingdt-api-vl)、`inputPrice`→[lingdt-price](../SOURCES.md#lingdt-price)、`outputPrice`→[lingdt-api-vl](../SOURCES.md#lingdt-api-vl)、`extra.pricingSchedule`→[lingdt-price](../SOURCES.md#lingdt-price) | [lingdt-api-vl](../SOURCES.md#lingdt-api-vl)、[lingdt-price](../SOURCES.md#lingdt-price) | partial | `d114927f59bd73d5c09a21845d1c7a74710d4cf63610b9c98de185cd2ea7444f` |
 
 <!-- source-metadata:start -->
 ```json

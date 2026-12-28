@@ -55,7 +55,23 @@
   "inputPrice": 0.042,
   "outputPrice": 0,
   "extra": {
-    "pricingNotes": "标准价为美元/百万输入 tokens 0.042；截至 2026-12-31 UTC 的首发优惠为 0.021，输出免费。"
+    "pricingNotes": "标准价为美元/百万输入 tokens 0.042；截至 2026-12-31 UTC 的首发优惠为 0.021，输出免费。",
+    "pricingSchedule": {
+      "timeZone": "Asia/Shanghai",
+      "promotionEndsAt": "2027-01-01T00:00:00Z",
+      "tiers": {
+        "idle": {
+          "inputPrice": 0.021,
+          "outputPrice": 0
+        }
+      },
+      "regularTiers": {
+        "idle": {
+          "inputPrice": 0.042,
+          "outputPrice": 0
+        }
+      }
+    }
   }
 }
 ```
@@ -65,7 +81,7 @@
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
-| `jev-1.16.0` | 未声明 / 未声明 | USD：0.042 / 0 | `modelName`→[jev-contract-v151](../SOURCES.md#jev-contract-v151)、`inputPrice`→[jev-contract-v151](../SOURCES.md#jev-contract-v151)、`outputPrice`→[jev-contract-v151](../SOURCES.md#jev-contract-v151) | [typesafe-models](../SOURCES.md#typesafe-models)、[typesafe-system-one](../SOURCES.md#typesafe-system-one)、[jev-contract-v151](../SOURCES.md#jev-contract-v151)、[jev-api-v151](../SOURCES.md#jev-api-v151) | partial | `19cc9835c1c4172f7e2a3b57139cc2b6be82bd1e08249a95a699a61f999962b6` |
+| `jev-1.16.0` | 未声明 / 未声明 | USD：0.042 / 0 | `modelName`→[jev-contract-v151](../SOURCES.md#jev-contract-v151)、`inputPrice`→[jev-contract-v151](../SOURCES.md#jev-contract-v151)、`outputPrice`→[jev-contract-v151](../SOURCES.md#jev-contract-v151)、`extra.pricingSchedule`→[jev-contract-v151](../SOURCES.md#jev-contract-v151) | [typesafe-models](../SOURCES.md#typesafe-models)、[typesafe-system-one](../SOURCES.md#typesafe-system-one)、[jev-contract-v151](../SOURCES.md#jev-contract-v151)、[jev-api-v151](../SOURCES.md#jev-api-v151) | partial | `a71edb2cdf9efa9b4e028df469a1da382b9a272e960a8b7d999c498c64f215cc` |
 
 <!-- source-metadata:start -->
 ```json

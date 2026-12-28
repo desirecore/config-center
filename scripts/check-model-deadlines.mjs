@@ -1,4 +1,5 @@
-import { readFileSync } from 'node:fs'
+import { execFileSync } from 'node:child_process'
+import { appendFileSync, existsSync, readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -41,6 +42,30 @@ export function reviewDeadlines(catalog, reviews, routes, today) {
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  // 每日价格与退役复核任务附带联网证据。显式传日期的历史检查保持离线。
+  if (!process.argv[2] && process.env.GITHUB_ACTIONS === 'true' &&
+      ['schedule', 'workflow_dispatch'].includes(process.env.GITHUB_EVENT_NAME)) {
+    for (const script of ['holidays', 'audit']) {
+      try {
+        execFileSync(process.execPath, ['scripts/pricing/' + script + '.mjs'], {
+          stdio:'inherit', timeout:110000,
+        })
+      } catch {
+        console.error(script + ' 核查异常，请检查来源与候选')
+        process.exitCode = 1
+      }
+    }
+    if (process.env.GITHUB_STEP_SUMMARY) {
+      for (const report of ['reports/prices.audit.md','reports/holidays-cn.audit.json']) {
+        if (existsSync(report)) appendFileSync(process.env.GITHUB_STEP_SUMMARY, readFileSync(report,'utf8') + '\n')
+      }
+      const candidate = 'reports/holidays-cn.candidate.json'
+      if (existsSync(candidate) && read('reports/holidays-cn.audit.json').changedYears.length) {
+        appendFileSync(process.env.GITHUB_STEP_SUMMARY, '\n## 候选日历\n\n    ' +
+          readFileSync(candidate,'utf8').split('\n').join('\n    ') + '\n')
+      }
+    }
+  }
   const today = process.argv[2] ?? new Date().toISOString().slice(0, 10)
   const rows = reviewDeadlines(read('catalog/v2/catalog.json'), read('docs/data-maintenance/supplier-reviews.json'),
     read('compute/service-map.json'), today)
