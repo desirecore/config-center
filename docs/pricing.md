@@ -24,7 +24,7 @@
 
 | 联网结果 | 复核方式 |
 | --- | --- |
-| matched / difference | 两款 DeepSeek 的双档六行、三张蚂蚁数科模型卡和 TypeSafe 活动页做结构化比价。查看 JSON 中的 current 和 proposed。截止前七天以及过期后提示复核。 |
+| matched / difference | 小米境内实时、批量和按小时录音价格、火山方舟标准文本档与视频分辨率表、两款 DeepSeek 的双档六行、三张蚂蚁数科模型卡和 TypeSafe 活动页做结构化比价。查看 JSON 中的 current 和 proposed。火山方舟官方 Markdown 不可读时复核同站 HTML 表。截止前七天以及过期后提示复核。 |
 | unchanged-evidence / review | 其他页面按型号附近的可见数字、计费词和币种摘要比较。摘要相同只说明所采片段一致，无法证明页面所有报价正确。变更需核对原文和条件，证据摘要在 catalog/pricing/evidence.json 逐条审阅更新。待核型号持续显示在报告中。 |
 | failed / needs-baseline | 排查上游访问、改版、单位和型号。补足官方证据后手动审查新摘要。禁止把空页面或读价失败当作免费。 |
 
