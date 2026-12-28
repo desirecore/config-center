@@ -93,3 +93,14 @@ test('方舟同一原厂页面备用入口需匹配同版单价和分辨率', as
   assert.throws(() => compare(m,table.replace('720p','1080p')))
   assert.equal(compare(m,table.replace('14.00','11.00')).status,'difference')
 })
+
+test('方舟 Markdown 返回空壳时核对同站可见表，跳过导航中的同名视频链接', async () => {
+  const m = data.models.find(x=>x.source.endsWith('model-pricing.md') && x.modelId.includes('seedance') && x.variants.length===5)
+  const html = '<nav>Doubao-Seedance-2.0 视频教程</nav><table><tr><th>元/M token</th><td>Doubao-Seedance-2.0</td>' +
+    '<td>480p、720p</td><td>46</td><td>28</td><td>1080p</td><td>51</td><td>31</td><td>4K</td><td>26</td><td>16</td></tr></table> 补充说明'
+  const [entry] = await audit([m],{},async url => url === m.source ? '<div>Loading...</div>' : html)
+  assert.equal(entry.status,'matched')
+  assert.equal(entry.proposed.length,6)
+  assert.equal(compare(m,html.replace('>16<','>18<')).status,'difference')
+  assert.throws(() => compare(m,html.replace('元/M token','美元/秒')))
+})
