@@ -3337,6 +3337,37 @@ var require_utils = __commonJS({
       }
       return output.join("");
     }
+    function removeDotSegmentsRelative(path) {
+      if (path === "" || path[0] === "/") {
+        return removeDotSegments(path);
+      }
+      const segments = path.split("/");
+      const last = segments.length - 1;
+      const output = [];
+      let trailingDirectory = false;
+      for (let i = 0; i <= last; i++) {
+        const segment = segments[i];
+        if (segment === "." || segment === "..") {
+          if (segment === "..") {
+            if (output.length !== 0 && output[output.length - 1] !== "..") {
+              output.pop();
+            } else {
+              output.push("..");
+            }
+          }
+          trailingDirectory = i === last;
+        } else {
+          output.push(segment);
+        }
+      }
+      if (trailingDirectory && output[output.length - 1] !== "..") {
+        output.push("");
+      }
+      if (output.length === 0 || output[0] === "" || output[0].includes(":")) {
+        output.unshift(".");
+      }
+      return output.join("/");
+    }
     var HOST_DELIMS = { "@": "%40", "/": "%2F", "?": "%3F", "#": "%23", ":": "%3A" };
     var HOST_DELIM_RE = /[@/?#:]/g;
     var HOST_DELIM_NO_COLON_RE = /[@/?#]/g;
@@ -3597,6 +3628,7 @@ var require_utils = __commonJS({
       encodeFragment,
       escapePreservingEscapes,
       removeDotSegments,
+      removeDotSegmentsRelative,
       isIPv4,
       isUUID,
       normalizeIPv6,
@@ -3820,16 +3852,18 @@ var require_schemes = __commonJS({
 var require_fast_uri = __commonJS({
   "node_modules/fast-uri/index.js"(exports2, module2) {
     "use strict";
-    var { normalizeIPv6, removeDotSegments, recomposeAuthority, normalizePercentEncoding, normalizePathEncoding, serializePathEncoding, normalizeQueryFragmentEncoding, encodeQuery, encodeFragment, reescapeHostDelimiters, isIPv4, nonSimpleDomain } = require_utils();
+    var { normalizeIPv6, removeDotSegments, removeDotSegmentsRelative, recomposeAuthority, normalizePercentEncoding, normalizePathEncoding, serializePathEncoding, normalizeQueryFragmentEncoding, encodeQuery, encodeFragment, reescapeHostDelimiters, isIPv4, nonSimpleDomain } = require_utils();
     var { SCHEMES, getSchemeHandler } = require_schemes();
     var VALID_SCHEME = /^[A-Za-z][A-Za-z0-9+.-]*$/u;
     var MALFORMED_SCHEME_ERROR = "URI scheme is malformed.";
-    function decodeValidScheme(scheme) {
-      const decodedScheme = unescape(String(scheme));
-      if (!VALID_SCHEME.test(decodedScheme)) {
+    var MALFORMED_HOST_ERROR = "URI host is malformed.";
+    var FORBIDDEN_DOMAIN_HOST_CHARACTER = /[\0-\x20"#/:<>?@[\\\]^`{|}\x7F]/u;
+    function validateScheme(scheme) {
+      const stringScheme = String(scheme);
+      if (!VALID_SCHEME.test(stringScheme)) {
         throw new TypeError(MALFORMED_SCHEME_ERROR);
       }
-      return decodedScheme;
+      return stringScheme;
     }
     function normalize(uri, options) {
       if (typeof uri === "string") {
@@ -3866,6 +3900,9 @@ var require_fast_uri = __commonJS({
       const resolvedSchemeHandler = getSchemeHandler(options && options.scheme || resolved.scheme);
       const resolvedHost = resolved.host;
       const resolvedHostIsIP = resolvedHost !== void 0 && resolvedHost !== "" && (isIPv4(resolvedHost) || normalizeIPv6(resolvedHost).isIPV6);
+      if (hasForbiddenDomainHost(resolved, options || {}, resolvedSchemeHandler, resolvedHostIsIP)) {
+        throw new Error(MALFORMED_HOST_ERROR);
+      }
       canonicalizeHost(resolved, options || {}, resolvedSchemeHandler, resolvedHostIsIP);
       const encodedASCIIHost = resolvedHost && resolvedHost.indexOf("%") !== -1 && !new RegExp("\\P{ASCII}", "u").test(resolvedHost);
       if (resolved.error && !encodedASCIIHost) {
@@ -3907,14 +3944,15 @@ var require_fast_uri = __commonJS({
             if (relative2.path[0] === "/") {
               target.path = removeDotSegments(relative2.path);
             } else {
-              if ((base.userinfo !== void 0 || base.host !== void 0 || base.port !== void 0) && !base.path) {
+              const baseHasAuthority = base.userinfo !== void 0 || base.host !== void 0 || base.port !== void 0;
+              if (baseHasAuthority && !base.path) {
                 target.path = "/" + relative2.path;
               } else if (!base.path) {
                 target.path = relative2.path;
               } else {
                 target.path = base.path.slice(0, base.path.lastIndexOf("/") + 1) + relative2.path;
               }
-              target.path = removeDotSegments(target.path);
+              target.path = base.scheme === void 0 && !baseHasAuthority && target.path[0] !== "/" ? removeDotSegmentsRelative(target.path) : removeDotSegments(target.path);
             }
             target.query = relative2.query;
           }
@@ -3952,12 +3990,13 @@ var require_fast_uri = __commonJS({
       const options = Object.assign({}, opts);
       const uriTokens = [];
       if (component.scheme) {
-        component.scheme = decodeValidScheme(component.scheme);
+        component.scheme = validateScheme(component.scheme);
       }
       const schemeHandler = getSchemeHandler(options.scheme || component.scheme);
       if (schemeHandler && schemeHandler.serialize) schemeHandler.serialize(component, options);
       const hasAuthority = component.userinfo !== void 0 || component.host !== void 0 || component.port !== void 0;
-      const pathNoScheme = !options.skipEscape && component.scheme === void 0 && !hasAuthority;
+      const schemelessReference = (component.scheme === void 0 || options.reference === "suffix") && !hasAuthority;
+      const pathNoScheme = !options.skipEscape && schemelessReference;
       if (component.path !== void 0) {
         if (!options.skipEscape) {
           component.path = serializePathEncoding(component.path, pathNoScheme);
@@ -3966,7 +4005,7 @@ var require_fast_uri = __commonJS({
         }
       }
       if (options.reference !== "suffix" && component.scheme) {
-        component.scheme = decodeValidScheme(component.scheme);
+        component.scheme = validateScheme(component.scheme);
         uriTokens.push(component.scheme, ":");
       }
       const authority = recomposeAuthority(component);
@@ -3982,9 +4021,9 @@ var require_fast_uri = __commonJS({
       if (component.path !== void 0) {
         let s = component.path;
         if (!options.absolutePath && (!schemeHandler || !schemeHandler.absolutePath)) {
-          s = removeDotSegments(s);
+          s = schemelessReference && s[0] !== "/" ? removeDotSegmentsRelative(s) : removeDotSegments(s);
         }
-        if (pathNoScheme) {
+        if (schemelessReference) {
           s = serializePathEncoding(s, true);
         }
         if (authority === void 0 && s[0] === "/" && s[1] === "/") {
@@ -4031,15 +4070,33 @@ var require_fast_uri = __commonJS({
       return hasMalformedPercentEncoding(matches[3]) || host !== void 0 && !isIPLiteral(host) && hasMalformedPercentEncoding(host) || hasMalformedPercentEncoding(matches[6]) || hasMalformedPercentEncoding(matches[7]) || hasMalformedPercentEncoding(matches[8]);
     }
     function canonicalizeHost(parsed, options, schemeHandler, isIP) {
+      if (hasForbiddenDomainHost(parsed, options, schemeHandler, isIP)) {
+        parsed.error = parsed.error || MALFORMED_HOST_ERROR;
+        return true;
+      }
       if (!options.unicodeSupport && (!schemeHandler || !schemeHandler.unicodeSupport) && parsed.host && !isIPLiteral(parsed.host) && (options.domainHost || schemeHandler && schemeHandler.domainHost) && isIP === false && nonSimpleDomain(parsed.host)) {
+        let url;
         try {
-          parsed.host = new URL("http://" + parsed.host).hostname;
+          url = new URL("http://" + parsed.host);
         } catch (e) {
           parsed.error = parsed.error || "Host's domain name can not be converted to ASCII: " + e;
           return true;
         }
+        if (!isHostOnlyURL(url)) {
+          parsed.error = parsed.error || MALFORMED_HOST_ERROR;
+          return true;
+        }
+        parsed.host = url.hostname;
       }
       return false;
+    }
+    function hasForbiddenDomainHost(parsed, options, schemeHandler, isIP) {
+      return Boolean(
+        parsed.host && isIP === false && !isIPLiteral(parsed.host) && (options.domainHost || schemeHandler && schemeHandler.domainHost) && FORBIDDEN_DOMAIN_HOST_CHARACTER.test(parsed.host)
+      );
+    }
+    function isHostOnlyURL(url) {
+      return url.username === "" && url.password === "" && url.port === "" && url.pathname === "/" && url.search === "" && url.hash === "" && url.hostname !== "";
     }
     function parseWithStatus(uri, opts) {
       const options = Object.assign({}, opts);
@@ -4095,9 +4152,8 @@ var require_fast_uri = __commonJS({
         parsed.query = matches[7];
         parsed.fragment = matches[8];
         if (parsed.scheme !== void 0) {
-          const decodedScheme = unescape(parsed.scheme);
-          if (VALID_SCHEME.test(decodedScheme)) {
-            parsed.scheme = decodedScheme.toLowerCase();
+          if (VALID_SCHEME.test(parsed.scheme)) {
+            parsed.scheme = parsed.scheme.toLowerCase();
           } else {
             parsed.error = parsed.error || MALFORMED_SCHEME_ERROR;
             malformedScheme = true;
@@ -4125,7 +4181,7 @@ var require_fast_uri = __commonJS({
             malformedIPLiteral = hasIPLiteralBracket && (!bracketedIPLiteral || ipv6result.error === true);
             parsed.host = isIP ? ipv6result.host : ipv6result.host.toLowerCase();
             if (malformedIPLiteral) {
-              parsed.error = parsed.error || "URI host is malformed.";
+              parsed.error = parsed.error || MALFORMED_HOST_ERROR;
               malformedAuthorityOrPort = true;
             }
           } else {
@@ -4153,7 +4209,7 @@ var require_fast_uri = __commonJS({
           if (!isIP) {
             host = normalizePercentEncoding(host.toLowerCase());
           }
-          parsed.host = reescapeHostDelimiters(host, isIP);
+          parsed.host = isIP || options.scheme !== "null" ? reescapeHostDelimiters(host, isIP) : host;
         }
         if (!schemeHandler || schemeHandler && !schemeHandler.skipNormalize) {
           if (parsed.path) {
@@ -7230,19 +7286,28 @@ var createAjv = () => {
   return ajv2;
 };
 var ajv = createAjv();
+if (typeof __DESIRECORE_SHORT_LIVED_VALIDATORS__ !== "undefined" && __DESIRECORE_SHORT_LIVED_VALIDATORS__) {
+  ajv.opts.code.optimize = 0;
+}
+function describeAjvMessage(err) {
+  const message = err.message || "Unknown error";
+  if (err.keyword !== "additionalProperties") return message;
+  const property = err.params?.additionalProperty;
+  return typeof property === "string" ? `${message} ('${property}')` : message;
+}
 function toValidationError(err) {
   return {
     path: err.instancePath || "/",
-    message: err.message || "Unknown error",
+    message: describeAjvMessage(err),
     keyword: err.keyword,
     params: err.params,
     schemaPath: err.schemaPath
   };
 }
-function createValidator(schema) {
+function createValidator(schema, compile) {
   let validate;
   return (data) => {
-    validate ??= ajv.compile(schema);
+    validate ??= compile ? compile() : ajv.compile(schema);
     const valid = validate(data);
     if (valid) {
       return {
@@ -7440,6 +7505,9 @@ function validateConfigCenterRuntimeDirectory(dir) {
   return marker ? verifyEntries(marker, entries) : fail();
 }
 
+// packages/schemas/src/timing.ts
+var MAX_NODE_TIMER_DELAY_MS = 2147483647;
+
 // packages/schemas/src/agent-service/compute-availability.ts
 var modelAvailabilityPolicySchema = {
   $schema: "http://json-schema.org/draft-07/schema#",
@@ -7448,14 +7516,730 @@ var modelAvailabilityPolicySchema = {
   properties: {
     successFreshMs: { type: "integer", minimum: 1e3, maximum: 864e5, default: 18e5, description: "\u6210\u529F\u56DE\u6267\u4FDD\u6301\u8FD1\u671F\u53EF\u7528\u7684\u65F6\u957F\uFF1B\u8FC7\u671F\u56DE\u5230\u672A\u9A8C\u8BC1\uFF0C\u4E0D\u81EA\u52A8\u4ED8\u8D39\u63A2\u6D4B" },
     failureWindowMs: { type: "integer", minimum: 1e3, maximum: 36e5, default: 12e4, description: "\u8FDE\u7EED\u77AC\u65F6\u5931\u8D25\u7684\u7EDF\u8BA1\u7A97\u53E3" },
-    failureThreshold: { type: "integer", minimum: 1, maximum: 20, default: 3, description: "\u7A97\u53E3\u5185\u8FDE\u7EED\u77AC\u65F6\u5931\u8D25\u8FBE\u5230\u6B64\u503C\u624D\u6682\u505C\u5019\u9009" },
-    initialCooldownMs: { type: "integer", minimum: 1e3, maximum: 3e5, default: 3e4, description: "\u77AC\u65F6\u6545\u969C\u9996\u6B21\u6682\u505C\u65F6\u957F\uFF1B429 \u4F7F\u7528\u65E2\u6709\u5171\u4EAB\u914D\u989D\u51B7\u5374" },
-    maxCooldownMs: { type: "integer", minimum: 1e3, maximum: 36e5, default: 3e5, description: "\u91CD\u590D\u77AC\u65F6\u6545\u969C\u6307\u6570\u9000\u907F\u7684\u65F6\u957F\u4E0A\u9650" }
+    failureThreshold: { type: "integer", minimum: 1, maximum: 20, default: 3, description: "\u65E7\u914D\u7F6E\u517C\u5BB9\u5B57\u6BB5\uFF1B\u5F53\u524D\u4EC5\u4FDD\u7559\u5931\u8D25\u8BC1\u636E\uFF0C\u4E0D\u518D\u6309\u9608\u503C\u6682\u505C\u6A21\u578B" },
+    initialCooldownMs: { type: "integer", minimum: 1e3, maximum: 3e5, default: 3e4, description: "\u65E7\u914D\u7F6E\u517C\u5BB9\u5B57\u6BB5\uFF1B\u5F53\u524D\u4E0D\u521B\u5EFA\u6A21\u578B\u6682\u907F\u6216\u5171\u4EAB429\u51B7\u5374\uFF0C\u6B64\u503C\u4E0D\u4EA7\u751F\u7B49\u5F85" },
+    maxCooldownMs: { type: "integer", minimum: 1e3, maximum: 36e5, default: 3e5, description: "\u65E7\u914D\u7F6E\u517C\u5BB9\u5B57\u6BB5\uFF1B\u5F53\u524D\u4E0D\u521B\u5EFA\u6A21\u578B\u6682\u907F\uFF0C\u6B64\u503C\u4E0D\u4EA7\u751F\u7B49\u5F85" }
   },
   description: "\u771F\u5B9E\u8C03\u7528\u53EF\u7528\u6027\u7B56\u7565\uFF1B\u672A\u9A8C\u8BC1\u6A21\u578B\u6309\u65E2\u6709\u6A21\u578B\u4E0E Provider \u6392\u5E8F\u53C2\u4E0E\u8DEF\u7531"
 };
 
+// packages/schemas/src/agent-service/reasoning-effort.ts
+var reasoningEffortConfigSchema = {
+  type: "object",
+  required: ["supportedEfforts"],
+  properties: {
+    supportedEfforts: {
+      type: "array",
+      minItems: 1,
+      uniqueItems: true,
+      items: {
+        type: "string",
+        enum: ["none", "minimal", "low", "medium", "high", "xhigh", "max"]
+      },
+      description: "\u6B64\u63A5\u5165\u9762\u5B9E\u9645\u63A5\u53D7\u7684 OpenAI reasoning effort\uFF0C\u53EA\u80FD\u6536\u7D27\u7CBE\u786E ModelSpec.routing.reasoning \u5408\u540C\uFF0C\u4E0D\u80FD\u6269\u5F20\u3002none \u5728\u4EA7\u54C1\u5C42\u663E\u793A\u4E3A off\uFF1B\u4E0D\u8981\u586B\u5199 Codex Ultra\uFF0C\u56E0\u4E3A Ultra \u662F\u591A Agent \u7F16\u6392\u6A21\u5F0F\uFF0C\u4E0D\u662F\u8BF7\u6C42 effort\u3002"
+    },
+    defaultEffort: {
+      type: "string",
+      enum: ["minimal", "low", "medium", "high", "xhigh", "max"],
+      description: "\u6B64\u63A5\u5165\u9762\u63A8\u8350\u7684\u663E\u5F0F\u9ED8\u8BA4\u6863\u4F4D\uFF1B\u4EC5\u5F53\u4ECD\u5C5E\u4E8E ModelSpec \u5408\u540C\u65F6\u751F\u6548\uFF0C\u4E14\u5FC5\u987B\u540C\u65F6\u5B58\u5728\u4E8E supportedEfforts\u3002\u8FD0\u884C\u65F6\u5728\u6301\u4E45\u5316\u6863\u4F4D\u4E0D\u53D7\u652F\u6301\u65F6\u7528\u5B83\u786E\u5B9A\u6027\u56DE\u9000\u3002"
+    }
+  },
+  allOf: [
+    ...["minimal", "low", "medium", "high", "xhigh", "max"].map((effort) => ({
+      if: {
+        required: ["defaultEffort"],
+        properties: { defaultEffort: { const: effort } }
+      },
+      then: {
+        properties: {
+          supportedEfforts: { contains: { const: effort } }
+        }
+      }
+    }))
+  ],
+  additionalProperties: false
+};
+var resolvedReasoningEffortConfigSchema = {
+  ...reasoningEffortConfigSchema,
+  properties: {
+    ...reasoningEffortConfigSchema.properties,
+    supportedEfforts: {
+      ...reasoningEffortConfigSchema.properties.supportedEfforts,
+      minItems: 0,
+      description: "\u672C\u6B21 Run \u534F\u5546\u540E\u53EF\u53D1\u9001\u7684\u663E\u5F0F effort \u96C6\u5408\u3002\u7A7A\u96C6\u5408\u8868\u793A\u5DF2\u77E5\u53EA\u5141\u8BB8 auto\uFF0C\u4E0D\u5F97\u6062\u590D\u672A\u77E5\u63A5\u5165\u7684\u517C\u5BB9\u6863\u4F4D\uFF1B\u539F\u59CB Provider \u58F0\u660E\u4ECD\u8981\u6C42\u975E\u7A7A\u3002"
+    },
+    defaultMode: {
+      type: "string",
+      enum: ["auto", "off", "minimal", "low", "medium", "high", "xhigh", "max"],
+      description: "\u534F\u5546\u540E\u4ECD\u6709\u6548\u7684\u6A21\u5F0F\u9ED8\u8BA4\u503C\uFF0C\u4EC5\u5C5E\u4E8E\u672C\u6B21\u8FD0\u884C\u5408\u540C\u3002auto \u59CB\u7EC8\u53EF\u7528\uFF1Boff \u8981\u6C42 none\uFF0C\u5176\u4F59\u6863\u4F4D\u5FC5\u987B\u5728 supportedEfforts \u4E2D\u3002\u539F\u59CB\u63A5\u5165\u58F0\u660E\u4E0E\u4E91\u76EE\u5F55\u4E0D\u63A5\u53D7\u6B64\u5B57\u6BB5\u3002"
+    }
+  },
+  allOf: [
+    ...reasoningEffortConfigSchema.allOf,
+    ...["off", "minimal", "low", "medium", "high", "xhigh", "max"].map((mode) => ({
+      if: { required: ["defaultMode"], properties: { defaultMode: { const: mode } } },
+      then: { properties: { supportedEfforts: { contains: { const: mode === "off" ? "none" : mode } } } }
+    }))
+  ]
+};
+
+// packages/schemas/src/agent-service/managed-compute-provider.ts
+var MANAGED_PROVIDER_RESULT_MAX_BYTES = 256 * 1024;
+var contractVersion = {
+  type: "string",
+  pattern: "^1\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$",
+  description: "\u5951\u7EA6\u7248\u672C\uFF08semver\uFF09\u3002\u5F53\u524D\u4E3B\u7248\u672C 1\uFF1B\u4E3B\u7248\u672C\u4E0D\u540C\u7684\u5B9A\u4E49\u6216\u54CD\u5E94\u6574\u4EFD\u4F5C\u5E9F\u3002"
+};
+var managedProviderBrandSchema = {
+  type: "string",
+  enum: [
+    "openai",
+    "claude",
+    "anthropic",
+    "github-copilot",
+    "ollama",
+    "lm-studio",
+    "splash",
+    "baichuan",
+    "baidu",
+    "cohere",
+    "dashscope",
+    "deepseek",
+    "google",
+    "kling",
+    "minimax",
+    "mistral",
+    "moonshot",
+    "openrouter",
+    "perplexity",
+    "siliconflow",
+    "stability",
+    "tencent",
+    "volcengine",
+    "xai",
+    "xiaomi",
+    "xunfei",
+    "zhipu"
+  ],
+  description: "\u5361\u7247\u54C1\u724C\u56FE\u6807\uFF0C\u53EA\u80FD\u53D6 DesireCore \u5185\u7F6E\u54C1\u724C\u8868\u4E2D\u7684\u6807\u8BC6\u3002"
+};
+var managedProviderProtocolSchema = {
+  type: "string",
+  enum: ["anthropic-messages", "openai-responses", "openai-codex-responses", "openai-completions", "ollama"],
+  description: "\u6A21\u578B\u8BF7\u6C42\u534F\u8BAE\u3002openai-codex-responses \u4F7F\u7528\u539F\u751F\u8BA2\u9605\u4F20\u8F93\u3002ollama \u5199\u5165 Provider \u7684 apiFormat \u4E3A openai-completions\u3002"
+};
+var managedProviderWireProfileSchema = {
+  type: "object",
+  additionalProperties: false,
+  properties: {
+    temperature: { type: "string", enum: ["any", "default-only"], description: "default-only\uFF1A\u4E0D\u53D1\u9001\u975E\u9ED8\u8BA4\u7684\u91C7\u6837\u53C2\u6570\u3002\u7F3A\u7701 any\u3002" },
+    promptCache: { type: "string", enum: ["client-hints", "transport-managed"], description: "transport-managed\uFF1A\u4E0D\u53D1\u9001 cache_control\uFF0C\u7F13\u5B58\u7531\u63D2\u4EF6\u4FA7\u5904\u7406\u3002\u7F3A\u7701 client-hints\u3002" },
+    thinkingParameters: { type: "string", enum: ["client-rewrite", "transport-managed"], description: "transport-managed\uFF1A\u601D\u8003\u53C2\u6570\u7531\u63D2\u4EF6\u6539\u5199\uFF0CDesireCore \u53EA\u8868\u8FBE\u5F00\u5173\u4E0E\u5F3A\u5EA6\u3002\u7F3A\u7701 client-rewrite\u3002" },
+    turnContextWire: { type: "string", enum: ["system-notice", "omit"], description: "omit\uFF1A\u4E0D\u6CE8\u5165\u754C\u9762\u4E0A\u4E0B\u6587\uFF0C\u4E5F\u4E0D\u5411\u6A21\u578B\u66B4\u9732 GUI \u52A8\u4F5C\u5DE5\u5177\u3002\u7F3A\u7701 system-notice\u3002" },
+    serviceTier: { type: "string", enum: ["client", "omit"], description: "omit\uFF1A\u4E0A\u6E38\u4E0D\u652F\u6301\u670D\u52A1\u5C42\u7EA7\uFF0C\u4E0D\u53D1\u9001 service_tier\uFF0C\u754C\u9762\u4E0D\u663E\u793A\u901F\u5EA6\u6863\u4F4D\u4E0E\u5FEB\u901F\u6A21\u5F0F\uFF08ADR-398\uFF09\u3002\u7F3A\u7701 client\u3002\u65E7\u5BBF\u4E3B\u4E0D\u8BA4\u8BC6\u672C\u5B57\u6BB5\uFF0C\u4F1A\u62D2\u7EDD\u6574\u4EFD\u5B9A\u4E49\uFF1A\u58F0\u660E\u5B83\u7684\u63D2\u4EF6\u5E94\u5199 contractVersion 1.1.0 \u5E76\u58F0\u660E\u6700\u4F4E\u5BA2\u6237\u7AEF\u7248\u672C\u3002" }
+  },
+  description: "\u53EA\u80FD\u6536\u7D27\u7684\u63A5\u5165\u9762\u7EA6\u675F\uFF1B\u4E0D\u586B\u7684\u5B57\u6BB5\u53D6\u76F4\u8FDE\u9ED8\u8BA4\u503C\u3002\u51FA\u73B0\u5176\u4ED6\u5B57\u6BB5\uFF08\u542B transport\uFF09\u65F6\u6574\u4EFD\u5B9A\u4E49\u4F5C\u5E9F\u3002"
+};
+var computeProviderContributionDefinitionSchema = {
+  type: "object",
+  required: ["point", "serviceRef", "contractVersion", "providerKey", "displayName", "brand", "protocol", "endpointMode"],
+  additionalProperties: false,
+  properties: {
+    point: { const: "compute.providers", description: "\u7B97\u529B\u63D0\u4F9B\u65B9\u8D21\u732E\u70B9\uFF08ADR-376\uFF09\u3002" },
+    serviceRef: { type: "string", minLength: 1, maxLength: 200, pattern: "^[a-zA-Z0-9][a-zA-Z0-9._:-]*$", description: "\u63D0\u4F9B\u7BA1\u7406\u64CD\u4F5C\u7684\u5E38\u9A7B\u670D\u52A1\uFF1B\u5FC5\u987B\u7B49\u4E8E\u63D2\u4EF6\u8FD0\u884C\u63CF\u8FF0\u7684 serviceRef\uFF0C\u4E14\u8FD0\u884C\u63CF\u8FF0\u5E26 launch\u3002" },
+    contractVersion,
+    providerKey: { type: "string", minLength: 1, maxLength: 64, pattern: "^[a-z0-9][a-z0-9-]*$", description: "\u63D2\u4EF6\u5185\u552F\u4E00\u7684\u63D0\u4F9B\u65B9\u6807\u8BC6\uFF1BDesireCore \u751F\u6210\u7684 Provider ID \u662F\u5B83\u4E0E\u63D2\u4EF6\u5B9E\u4F8B\u7684\u7EC4\u5408\u3002" },
+    displayName: { type: "string", minLength: 1, maxLength: 40, description: "\u5361\u7247\u6807\u9898\uFF0C\u7EAF\u6587\u672C\u3002" },
+    brand: managedProviderBrandSchema,
+    protocol: managedProviderProtocolSchema,
+    endpointMode: { type: "string", enum: ["plugin-proxy", "upstream-direct"], description: "plugin-proxy\uFF1A\u6A21\u578B\u8BF7\u6C42\u53D1\u7ED9\u63D2\u4EF6\u81EA\u5DF1\u7684 loopback \u670D\u52A1\uFF1Bupstream-direct\uFF1A\u63D2\u4EF6\u53EA\u63D0\u4F9B\u4E0A\u6E38\u5730\u5740\u4E0E\u77ED\u671F\u4EE4\u724C\uFF0CDesireCore \u76F4\u8FDE\u4E0A\u6E38\u3002" },
+    credentialRecovery: { const: "same-lineage", description: "401 \u6062\u590D\u987B\u5411\u8FDE\u63A5\u5DE5\u5177\u63D0\u4EA4\u539F\u51ED\u636E\u4EE3\u6B21\uFF0C\u53EA\u6709\u63D2\u4EF6\u8BC1\u660E\u4EE4\u724C\u7531\u540C\u4E00\u4EFD\u767B\u5F55\u5237\u65B0\u65F6\u624D\u53EF\u91CD\u8BD5\u3002" },
+    wireProfile: managedProviderWireProfileSchema,
+    notice: {
+      type: "object",
+      required: ["title", "body"],
+      additionalProperties: false,
+      properties: {
+        title: { type: "string", minLength: 1, maxLength: 40, description: "\u63D0\u793A\u6807\u9898\uFF0C\u7EAF\u6587\u672C\u3002" },
+        body: { type: "string", minLength: 1, maxLength: 2e3, description: "\u63D0\u793A\u6B63\u6587\uFF0C\u7EAF\u6587\u672C\u3002" },
+        requireAcknowledgement: { type: "boolean", description: "true\uFF1A\u7528\u6237\u786E\u8BA4\u4E4B\u524D\u8FD9\u4E2A Provider \u4E0D\u4F1A\u542F\u7528\u3002" }
+      },
+      description: "\u4F7F\u7528\u524D\u5FC5\u987B\u5C55\u793A\u7684\u63D0\u793A\u3002"
+    },
+    replacesBuiltinCredentialSource: { type: "string", minLength: 1, maxLength: 64, pattern: "^[a-z0-9][a-z0-9-]*$", description: "\u672C\u63D2\u4EF6\u627F\u63A5\u54EA\u7C7B\u5185\u7F6E\u6258\u7BA1 Provider\uFF08\u5982 claude-oauth\uFF09\uFF0C\u7528\u4E8E\u5B58\u91CF\u8FC1\u79FB\u3002" },
+    instanceMode: {
+      const: "host-configured",
+      description: "\u5BBF\u4E3B\u6309\u73B0\u6709 Provider ID \u9010\u4E2A\u63D0\u4F9B\u7ECF\u6388\u6743\u7684\u8FDE\u63A5\u5730\u5740\u3002\u7701\u7565\u65F6\u6CBF\u7528\u4E00\u4E2A\u8D21\u732E\u751F\u6210\u4E00\u4E2A Provider \u7684\u6A21\u5F0F\u3002"
+    },
+    replacesBuiltinProviderKey: {
+      type: "string",
+      minLength: 1,
+      maxLength: 64,
+      pattern: "^[a-z0-9][a-z0-9-]*$",
+      description: "\u5BBF\u4E3B\u6279\u51C6\u63A5\u7BA1\u7684\u5185\u7F6E Provider \u7C7B\u578B\u6807\u8BC6\u3002\u8EAB\u4EFD\u6CBF\u7528\u6BCF\u6761\u65E2\u6709\u8BB0\u5F55\u7684 ID\u3002\u672C\u58F0\u660E\u4E0D\u6388\u4E88\u63D2\u4EF6\u9009\u5740\u3001\u521B\u5EFA\u8BB0\u5F55\u6216\u627F\u63A5\u5176\u4ED6\u63D2\u4EF6\u8BB0\u5F55\u7684\u6743\u9650\u3002"
+    },
+    pollIntervalSeconds: { type: "integer", minimum: 30, maximum: 3600, description: "\u72B6\u6001\u8F6E\u8BE2\u95F4\u9694\uFF0C\u7F3A\u7701 300\u3002" }
+  },
+  if: { required: ["instanceMode"] },
+  then: {
+    required: ["replacesBuiltinProviderKey"],
+    properties: { endpointMode: { const: "upstream-direct" } },
+    not: { anyOf: [{ required: ["replacesBuiltinCredentialSource"] }, { required: ["credentialRecovery"] }] }
+  },
+  else: { not: { required: ["replacesBuiltinProviderKey"] } },
+  description: "\u7B97\u529B\u63D0\u4F9B\u65B9\u63D2\u4EF6\u7684\u9759\u6001\u58F0\u660E\uFF1B\u968F\u5B89\u88C5\u6750\u6599\u6309\u6458\u8981\u6838\u9A8C\uFF0C\u8FD0\u884C\u671F\u95F4\u4E0D\u53EF\u53D8\u3002"
+};
+var MANAGED_HOST_ENDPOINT_MAX_LENGTH = 32 * 1024;
+var managedProviderHostInstanceSchema = {
+  type: "object",
+  required: ["providerId", "baseUrl"],
+  additionalProperties: false,
+  properties: {
+    providerId: { type: "string", minLength: 1, maxLength: 256, description: "\u5BBF\u4E3B\u9009\u4E2D\u7684\u7A33\u5B9A Provider ID\u3002\u63D2\u4EF6\u5FC5\u987B\u539F\u6837\u56DE\u663E\uFF0C\u4E0D\u5F97\u5206\u914D\u6216\u66FF\u6362\u3002" },
+    baseUrl: { type: "string", minLength: 1, maxLength: MANAGED_HOST_ENDPOINT_MAX_LENGTH, pattern: "^https?://", description: "\u5BBF\u4E3B\u5DF2\u6388\u6743\u7684\u89C4\u8303\u5316\u8FDE\u63A5\u5730\u5740\u3002\u5305\u542B\u5B9E\u9645\u65B9\u6848\u3001\u5730\u5740\u3001\u7AEF\u53E3\u548C\u8DEF\u5F84\uFF1B\u63D2\u4EF6\u4E0D\u5F97\u91CD\u5B9A\u5411\u6216\u6D3E\u751F\u522B\u7684\u7AEF\u70B9\u3002" }
+  },
+  description: "\u7531\u5BBF\u4E3B\u9009\u62E9\u7684\u4E00\u6761\u8FDE\u63A5\uFF0C\u4E0D\u4EE3\u8868\u5176\u5B83\u5730\u5740\u7684\u8BB8\u53EF\u3002"
+};
+var plainText = (maxLength, description) => ({ type: "string", maxLength, description });
+var managedProviderStateSchema = {
+  type: "string",
+  enum: ["ready", "expiring", "needs-login", "error", "unavailable"],
+  description: "ready \u53EF\u7528\uFF1Bexpiring \u53EF\u7528\u4F46\u5373\u5C06\u8FC7\u671F\uFF1Bneeds-login \u9700\u8981\u7528\u6237\u767B\u5F55\uFF1Berror \u51FA\u9519\u3001\u53EF\u91CD\u8BD5\uFF1Bunavailable \u672C\u673A\u6761\u4EF6\u4E0D\u6EE1\u8DB3\u3002"
+};
+var managedProviderActionSchema = {
+  type: "object",
+  required: ["id", "kind", "label"],
+  properties: {
+    id: { type: "string", minLength: 1, maxLength: 64, pattern: "^[a-zA-Z0-9][a-zA-Z0-9._:-]*$", description: "\u64CD\u4F5C ID\uFF0C\u6267\u884C\u65F6\u539F\u6837\u4EA4\u56DE\u63D2\u4EF6\u3002" },
+    kind: { type: "string", maxLength: 32, description: "\u64CD\u4F5C\u7C7B\u578B\uFF1B\u53D6\u503C\u89C1 managedProviderActionKindSchema\uFF0C\u672A\u77E5\u7C7B\u578B\u5FFD\u7565\u3002" },
+    label: plainText(40, "\u6309\u94AE\u6587\u5B57\uFF0C\u7EAF\u6587\u672C\u3002"),
+    confirm: plainText(200, "\u6267\u884C\u524D\u7684\u786E\u8BA4\u63D0\u793A\uFF08post \u7B49\uFF09\uFF0C\u7EAF\u6587\u672C\u3002"),
+    command: plainText(500, "command-hint \u8981\u663E\u793A\u7684\u547D\u4EE4\uFF0C\u7EAF\u6587\u672C\u3002"),
+    url: plainText(2048, "open-url \u8981\u6253\u5F00\u7684\u5730\u5740\uFF0C\u53EA\u5141\u8BB8 http(s)\u3002"),
+    secret: { type: "boolean", description: "input \u7C7B\uFF1Atrue \u65F6\u6309\u5BC6\u7801\u6846\u663E\u793A\uFF0C\u5185\u5BB9\u53EA\u4EA4\u7ED9\u63D2\u4EF6\uFF0CDesireCore \u4E0D\u4FDD\u5B58\u3002" },
+    placeholder: plainText(100, "input \u7C7B\u8F93\u5165\u6846\u7684\u5360\u4F4D\u6587\u5B57\u3002")
+  },
+  description: "\u5F53\u524D\u53EF\u6267\u884C\u7684\u4E00\u4E2A\u64CD\u4F5C\u3002"
+};
+var isoTime = { type: "string", format: "date-time", maxLength: 64 };
+var managedProviderConnectionDocumentSchema = {
+  type: "object",
+  required: ["contractVersion", "state", "summary"],
+  properties: {
+    contractVersion,
+    state: managedProviderStateSchema,
+    summary: { type: "string", minLength: 1, maxLength: 80, description: "\u5361\u7247\u72B6\u6001\u6587\u5B57\uFF0C\u7EAF\u6587\u672C\uFF1B\u4E0D\u5F97\u5305\u542B\u4EE4\u724C\u3002" },
+    detail: plainText(500, "\u8865\u5145\u8BF4\u660E\uFF0C\u7EAF\u6587\u672C\uFF1B\u4E0D\u5F97\u5305\u542B\u4EE4\u724C\u3002"),
+    account: {
+      type: "object",
+      additionalProperties: false,
+      properties: { label: plainText(120, "\u8D26\u53F7\u6807\u7B7E\u3002"), plan: plainText(40, "\u5957\u9910\u6807\u7B7E\u3002") },
+      description: "\u53EF\u9009\u7684\u8D26\u53F7\u4FE1\u606F\uFF0C\u7EAF\u6587\u672C\u3002"
+    },
+    retryAt: { anyOf: [isoTime, { type: "null" }], description: "\u4E0B\u6B21\u5141\u8BB8\u91CD\u8BD5\u7684\u65F6\u95F4\u3002" },
+    connection: {
+      type: "object",
+      required: ["baseUrl", "auth"],
+      additionalProperties: false,
+      properties: {
+        baseUrl: { type: "string", minLength: 1, maxLength: 2048, pattern: "^https?://", description: "\u6A21\u578B\u63A5\u53E3\u5730\u5740\uFF1Bplugin-proxy \u5FC5\u987B\u662F\u63D2\u4EF6\u81EA\u5DF1\u7684 loopback \u5730\u5740\u3002" },
+        auth: {
+          oneOf: [
+            { type: "object", required: ["type", "token"], additionalProperties: false, properties: {
+              type: { const: "bearer", description: "Bearer \u4EE4\u724C\u3002" },
+              token: { type: "string", minLength: 1, maxLength: 8192, description: "\u4EE4\u724C\uFF1A\u53EA\u5199\u8FDB DesireCore \u7684\u5BC6\u94A5\u5B58\u50A8\uFF0C\u4E0D\u8FDB\u914D\u7F6E\u6587\u4EF6\u3001\u65E5\u5FD7\u4E0E\u4E8B\u4EF6\u3002" },
+              generation: { type: "string", pattern: "^[a-f0-9]{64}$", description: "\u4EC5\u4F9B same-lineage \u6062\u590D\u7684\u51ED\u636E\u4EE3\u6B21\u6307\u7EB9\u3002\u4E0D\u5199\u5165\u914D\u7F6E\uFF0C\u4E0D\u5411\u754C\u9762\u53D1\u5E03\u3002" },
+              expiresAt: { anyOf: [isoTime, { type: "null" }], description: "\u5230\u671F\u65F6\u95F4\uFF1BDesireCore \u5728\u5230\u671F\u524D 2 \u5206\u949F\u91CD\u65B0\u8BFB\u53D6\u3002" }
+            } },
+            { type: "object", required: ["type"], additionalProperties: false, properties: {
+              type: { const: "none", description: "\u65E0\u9274\u6743\uFF08\u5982\u672C\u673A Ollama\uFF09\u3002" }
+            } }
+          ],
+          description: "\u6A21\u578B\u63A5\u53E3\u7684\u9274\u6743\u65B9\u5F0F\u3002"
+        },
+        headers: {
+          type: "object",
+          maxProperties: 16,
+          propertyNames: { type: "string", minLength: 1, maxLength: 64, pattern: "^(?![Aa][Uu][Tt][Hh][Oo][Rr][Ii][Zz][Aa][Tt][Ii][Oo][Nn]$)(?![Xx]-[Aa][Pp][Ii]-[Kk][Ee][Yy]$)[A-Za-z0-9-]+$" },
+          additionalProperties: { type: "string", maxLength: 1024 },
+          description: "upstream-direct \u624D\u53EF\u5E26\u7684\u534F\u8BAE\u5934\uFF1B\u4E0D\u5141\u8BB8 Authorization \u4E0E x-api-key\u3002\u53EA\u5728\u5185\u5B58\u4E2D\u4F7F\u7528\uFF0C\u4E0D\u843D\u76D8\u3002"
+        }
+      },
+      description: "state \u4E3A ready \u6216 expiring \u65F6\u5FC5\u586B\u3002"
+    },
+    models: {
+      type: "array",
+      maxItems: 500,
+      items: {
+        type: "object",
+        required: ["id"],
+        properties: {
+          id: { type: "string", minLength: 1, maxLength: 200, description: "\u6A21\u578B ID\u3002" },
+          name: plainText(120, "\u663E\u793A\u540D\u3002"),
+          contextWindow: { type: "integer", minimum: 1, maximum: 1e8, description: "\u4E0A\u4E0B\u6587\u7A97\u53E3\uFF08tokens\uFF09\u3002" },
+          maxOutputTokens: { type: "integer", minimum: 1, maximum: 1e7, description: "\u6700\u5927\u8F93\u51FA\uFF08tokens\uFF09\u3002" },
+          protocol: { ...managedProviderProtocolSchema, description: "\u8BE5\u6A21\u578B\u5355\u72EC\u6307\u5B9A\u7684\u8BF7\u6C42\u534F\u8BAE\u3002\u7701\u7565\u65F6\u4F7F\u7528\u63D0\u4F9B\u65B9\u534F\u8BAE\u3002" },
+          capabilities: {
+            type: "array",
+            minItems: 1,
+            uniqueItems: true,
+            items: { type: "string", enum: ["chat", "code", "tool_use", "vision", "reasoning"] },
+            description: "\u6A21\u578B\u76EE\u5F55\u660E\u786E\u58F0\u660E\u7684\u5BF9\u8BDD\u80FD\u529B\u3002\u7701\u7565\u65F6\u6CBF\u7528\u73B0\u6709\u8BB0\u5F55\u6216\u9ED8\u8BA4\u5BF9\u8BDD\u80FD\u529B\u3002"
+          },
+          supportedEfforts: {
+            type: "array",
+            minItems: 1,
+            uniqueItems: true,
+            items: { type: "string", enum: ["none", "minimal", "low", "medium", "high", "xhigh", "max"] },
+            description: "\u5F53\u524D\u6A21\u578B\u652F\u6301\u7684\u63A8\u7406\u6863\u4F4D\u3002\u7701\u7565\u65F6\u4E0D\u58F0\u660E\u6863\u4F4D\u3002"
+          },
+          billingMultiplier: { type: "number", minimum: 0, maximum: 1e3, description: "\u4E0A\u6E38\u58F0\u660E\u7684\u6A21\u578B\u7528\u91CF\u500D\u7387\u3002" },
+          isPremium: { type: "boolean", description: "\u4E0A\u6E38\u662F\u5426\u5C06\u8BE5\u6A21\u578B\u6807\u8BB0\u4E3A\u9AD8\u7EA7\u6A21\u578B\u3002" }
+        },
+        description: "\u53EF\u7528\u6A21\u578B\uFF1B\u53EF\u9009\u5B57\u6BB5\u63CF\u8FF0\u6A21\u578B\u7EA7\u534F\u8BAE\u3001\u80FD\u529B\u3001\u63A8\u7406\u548C\u989D\u5EA6\u4FE1\u606F\u3002"
+      },
+      description: "\u53EF\u7528\u6A21\u578B\u5217\u8868\uFF0C\u53D8\u5316\u65F6\u540C\u6B65\u5230 Provider\u3002"
+    },
+    sources: {
+      type: "object",
+      required: ["options"],
+      properties: {
+        selected: { type: "string", maxLength: 128, description: "\u5F53\u524D\u9009\u4E2D\u7684\u6765\u6E90 ID\u3002" },
+        options: { type: "array", maxItems: 32, items: {
+          type: "object",
+          required: ["id", "label", "available"],
+          properties: { id: { type: "string", minLength: 1, maxLength: 128 }, label: plainText(80, "\u6765\u6E90\u540D\u79F0\u3002"), available: { type: "boolean" }, detail: plainText(200, "\u6765\u6E90\u8BF4\u660E\u3002") }
+        } }
+      },
+      description: "\u53EF\u9009\u3002\u5B58\u5728\u65F6\u5361\u7247\u663E\u793A\u6765\u6E90\u9009\u62E9\u3002"
+    },
+    actions: { type: "array", maxItems: 16, items: managedProviderActionSchema, description: "\u5F53\u524D\u53EF\u6267\u884C\u7684\u64CD\u4F5C\uFF0C\u6309\u72B6\u6001\u52A8\u6001\u7ED9\u51FA\u3002" },
+    deviceCode: {
+      type: "object",
+      required: ["userCode", "verificationUri"],
+      properties: { userCode: plainText(32, "\u7528\u6237\u7801\u3002"), verificationUri: { type: "string", maxLength: 2048, pattern: "^https?://", description: "\u9A8C\u8BC1\u7F51\u5740\u3002" }, expiresAt: isoTime },
+      description: "device-code \u64CD\u4F5C\u7684\u7ED3\u679C\u3002"
+    },
+    openUrl: { type: "string", maxLength: 2048, pattern: "^https?://", description: "\u63D2\u4EF6\u5E0C\u671B\u6253\u5F00\u7684\u9875\u9762\u5730\u5740\u3002" }
+  },
+  description: "\u63D2\u4EF6\u8FD4\u56DE\u7684\u63D0\u4F9B\u65B9\u5F53\u524D\u72B6\u6001\uFF1B\u5B57\u6BB5\u4E0D\u5408\u6CD5\u65F6\u6574\u4EFD\u4F5C\u5E9F\u3002"
+};
+var connection = managedProviderConnectionDocumentSchema.properties.connection;
+var models = managedProviderConnectionDocumentSchema.properties.models;
+var managedProviderHostConnectionDocumentSchema = {
+  ...managedProviderConnectionDocumentSchema,
+  required: [...managedProviderConnectionDocumentSchema.required, "instance"],
+  properties: {
+    ...managedProviderConnectionDocumentSchema.properties,
+    instance: {
+      ...managedProviderHostInstanceSchema,
+      description: "host-configured \u8D21\u732E\u5FC5\u987B\u539F\u6837\u56DE\u663E\u672C\u6B21\u8F93\u5165\u7684\u5B9E\u4F8B\uFF0C\u5305\u62EC\u79BB\u7EBF\u54CD\u5E94\u3002"
+    },
+    connection: {
+      ...connection,
+      properties: {
+        ...connection.properties,
+        baseUrl: { ...connection.properties.baseUrl, maxLength: MANAGED_HOST_ENDPOINT_MAX_LENGTH }
+      }
+    },
+    models: {
+      ...models,
+      items: {
+        ...models.items,
+        properties: {
+          ...models.items.properties,
+          parameterSize: {
+            type: "string",
+            minLength: 1,
+            maxLength: 64,
+            description: "\u4E0A\u6E38\u6A21\u578B\u76EE\u5F55\u7684\u539F\u59CB\u91CF\u7EA7\uFF08\u5982 7B\uFF09\u3002\u5BBF\u4E3B\u9009\u62E9\u8DEF\u7531\u89C4\u5219\uFF0C\u91CF\u7EA7\u4E0D\u6388\u4E88\u5019\u9009\u8D44\u683C\u3002"
+          },
+          localModelDetails: {
+            type: "object",
+            additionalProperties: false,
+            properties: {
+              family: plainText(64, "\u76EE\u5F55\u58F0\u660E\u7684\u672C\u5730\u6A21\u578B\u5BB6\u65CF\u3002"),
+              quantizationLevel: plainText(64, "\u76EE\u5F55\u58F0\u660E\u7684\u91CF\u5316\u7B49\u7EA7\u3002"),
+              sizeBytes: { type: "integer", minimum: 0, maximum: Number.MAX_SAFE_INTEGER, description: "\u76EE\u5F55\u58F0\u660E\u7684\u6A21\u578B\u5927\u5C0F\uFF08\u5B57\u8282\uFF09\u3002" },
+              modelMaxContextWindow: { type: "integer", minimum: 1, maximum: 1e8, description: "\u6A21\u578B\u8BE6\u60C5\u58F0\u660E\u7684\u7406\u8BBA\u4E0A\u4E0B\u6587\u4E0A\u9650\u3002" },
+              configuredContextWindow: { type: "integer", minimum: 1, maximum: 1e8, description: "\u7528\u6237\u5728\u4E0A\u6E38\u8FD0\u884C\u914D\u7F6E\u4E2D\u663E\u5F0F\u6307\u5B9A\u7684\u4E0A\u4E0B\u6587\u7A97\u53E3\u3002" },
+              configuredMaxOutputTokens: { type: "integer", minimum: 1, maximum: 1e7, description: "\u7528\u6237\u5728\u4E0A\u6E38\u8FD0\u884C\u914D\u7F6E\u4E2D\u663E\u5F0F\u6307\u5B9A\u7684\u8F93\u51FA\u9884\u7B97\u3002" }
+            },
+            description: "\u672C\u5730\u76EE\u5F55\u539F\u59CB\u5C55\u793A\u4E8B\u5B9E\uFF0C\u4FDD\u7559\u7406\u8BBA\u4E0A\u9650\u4E0E\u5B9E\u9645\u914D\u7F6E\u7684\u533A\u5206\u3002\u8FD0\u884C\u4F7F\u7528\u6709\u6548 contextWindow \u548C maxOutputTokens\u3002"
+          },
+          serviceTypes: {
+            type: "array",
+            minItems: 1,
+            uniqueItems: true,
+            items: { type: "string", enum: ["chat", "vision", "embedding"] },
+            description: "\u6A21\u578B\u76EE\u5F55\u5B9E\u9645\u58F0\u660E\u7684\u670D\u52A1\u7C7B\u578B\u3002\u7F3A\u7701\u6CBF\u7528\u5BBF\u4E3B\u73B0\u6709\u63A8\u65AD\uFF1B\u6743\u9650\u548C\u8DEF\u7531\u7531\u5BBF\u4E3B\u51B3\u5B9A\u3002"
+          }
+        }
+      }
+    }
+  },
+  description: "\u5BBF\u4E3B\u9009\u5740\u7684\u8FDE\u63A5\u7ED3\u679C\u3002\u6240\u6709\u72B6\u6001\u90FD\u5305\u542B\u7CBE\u786E\u5339\u914D\u7684\u5BBF\u4E3B\u5B9E\u4F8B\u3002"
+};
+var managedProviderStatusSchema = {
+  type: "object",
+  required: ["providerId", "installationId", "contributionId", "displayName", "brand", "state", "summary", "serviceState", "actions", "updatedAt"],
+  additionalProperties: false,
+  properties: {
+    providerId: { type: "string", description: "DesireCore \u751F\u6210\u7684 Provider ID\u3002" },
+    installationId: { type: "string", description: "\u63D2\u4EF6\u7684\u7CBE\u786E\u5B89\u88C5\u5B9E\u4F8B\u3002" },
+    contributionId: { type: "string", description: "\u8D21\u732E ID\u3002" },
+    displayName: { type: "string", description: "\u5361\u7247\u6807\u9898\u3002" },
+    brand: managedProviderBrandSchema,
+    endpointMode: { type: "string", enum: ["plugin-proxy", "upstream-direct"], description: "\u6A21\u578B\u8BF7\u6C42\u7684\u53BB\u5411\u3002" },
+    state: { type: "string", enum: ["ready", "expiring", "needs-login", "error", "unavailable", "starting", "invalid"], description: "\u63D0\u4F9B\u65B9\u72B6\u6001\uFF1Bstarting\uFF1A\u670D\u52A1\u5C1A\u672A\u5C31\u7EEA\uFF1Binvalid\uFF1A\u63D2\u4EF6\u8FD4\u56DE\u4E86\u65E0\u6CD5\u8BC6\u522B\u7684\u72B6\u6001\u3002" },
+    summary: { type: "string", description: "\u72B6\u6001\u6587\u5B57\uFF08\u7EAF\u6587\u672C\uFF09\u3002" },
+    detail: { type: "string", description: "\u8865\u5145\u8BF4\u660E\uFF08\u7EAF\u6587\u672C\uFF09\u3002" },
+    account: { type: "object", additionalProperties: false, properties: { label: { type: "string" }, plan: { type: "string" } }, description: "\u8D26\u53F7\u6807\u7B7E\u3002" },
+    retryAt: { type: "string", description: "\u4E0B\u6B21\u5141\u8BB8\u91CD\u8BD5\u7684\u65F6\u95F4\u3002" },
+    sources: managedProviderConnectionDocumentSchema.properties.sources,
+    actions: { type: "array", items: managedProviderActionSchema, description: "\u53EF\u6267\u884C\u7684\u64CD\u4F5C\uFF08\u5DF2\u6EE4\u6389\u672A\u77E5\u7C7B\u578B\uFF09\u3002" },
+    deviceCode: managedProviderConnectionDocumentSchema.properties.deviceCode,
+    notice: computeProviderContributionDefinitionSchema.properties.notice,
+    noticeAcknowledged: { type: "boolean", description: "\u9700\u8981\u786E\u8BA4\u7684\u63D0\u793A\u662F\u5426\u5DF2\u88AB\u7528\u6237\u786E\u8BA4\u3002" },
+    serviceState: { type: "string", enum: ["starting", "ready", "backoff", "stopped"], description: "\u63D2\u4EF6\u5E38\u9A7B\u670D\u52A1\u7684\u72B6\u6001\u3002" },
+    providerCreated: { type: "boolean", description: "Provider \u8BB0\u5F55\u662F\u5426\u5DF2\u521B\u5EFA\uFF08\u9996\u6B21 ready \u4E4B\u540E\uFF09\u3002" },
+    updatedAt: { type: "string", description: "\u6700\u8FD1\u4E00\u6B21\u66F4\u65B0\u7684\u65F6\u95F4\u3002" }
+  },
+  description: "\u6258\u7BA1\u63D0\u4F9B\u65B9\u7684\u5F53\u524D\u72B6\u6001\u6295\u5F71\u3002"
+};
+var managedProviderOwnershipSchema = {
+  type: "object",
+  required: ["kind", "installationId", "contributionId", "appId", "providerKey"],
+  additionalProperties: false,
+  properties: {
+    kind: { const: "plugin", description: "\u7531\u63D2\u4EF6\u8D21\u732E\u6258\u7BA1\u3002" },
+    installationId: { type: "string", description: "\u63D2\u4EF6\u7684\u7CBE\u786E\u5B89\u88C5\u5B9E\u4F8B\u3002" },
+    contributionId: { type: "string", description: "`compute.providers` \u8D21\u732E ID\u3002" },
+    appId: { type: "string", description: "\u63D2\u4EF6\u4EA7\u54C1 ID\uFF08\u5C55\u793A\u4E0E\u6392\u969C\uFF09\u3002" },
+    providerKey: { type: "string", description: "\u63D2\u4EF6\u58F0\u660E\u7684 providerKey\u3002" },
+    noticeAcknowledged: { type: "boolean", description: "\u7528\u6237\u5DF2\u786E\u8BA4\u63D2\u4EF6\u58F0\u660E\u7684\u4F7F\u7528\u63D0\u793A\u3002" }
+  },
+  description: "\u63D2\u4EF6\u6258\u7BA1\u7684 Provider\uFF1A\u72B6\u6001\u3001\u4EE4\u724C\u4E0E\u6A21\u578B\u7531\u901A\u7528\u6258\u7BA1\u63D0\u4F9B\u65B9\u7EF4\u62A4\uFF1B\u63D2\u4EF6\u5378\u8F7D\u540E\u968F\u4E4B\u5220\u9664\u3002"
+};
+
+// packages/schemas/src/agent-service/openai-wire-compat.ts
+var OPENAI_THINKING_DIALECT_VALUES = [
+  "ollama",
+  "deepseek",
+  "qwen",
+  "qwen-chat-template",
+  "zai",
+  "glm",
+  "kimi",
+  "openrouter",
+  "generic"
+];
+var compatOverrideProperties = {
+  supportsDeveloperRole: {
+    type: "boolean",
+    description: "\u601D\u8003\u6A21\u578B\u7684 system prompt \u662F\u5426\u7528 developer \u89D2\u8272\u53D1\u9001\u3002\u591A\u6570\u975E OpenAI \u7AEF\u70B9\u4E0D\u63A5\u53D7 developer\uFF0C\u5E94\u4E3A false\u3002"
+  },
+  supportsReasoningEffort: {
+    type: "boolean",
+    description: "\u662F\u5426\u63A5\u53D7\u9876\u5C42 reasoning_effort \u53C2\u6570\u3002false \u65F6 pi-ai \u4E0D\u53D1\u9001\u5B83\uFF08\u601D\u8003\u5F00\u5173\u6539\u7531\u65B9\u8A00\u53C2\u6570\u8868\u8FBE\uFF09\u3002"
+  },
+  thinkingFormat: {
+    type: "string",
+    description: "pi-ai \u4EA7\u51FA\u57FA\u7840\u601D\u8003\u53C2\u6570\u7684\u683C\u5F0F\uFF08\u5982 deepseek\u3001qwen\u3001openrouter\u3001zai\uFF09\u3002\u672C\u5BA2\u6237\u7AEF\u4E0D\u8BA4\u8BC6\u7684\u503C\u539F\u6837\u4EA4\u7ED9 pi-ai\u3002"
+  },
+  kimiThinking: {
+    type: "boolean",
+    description: "Moonshot Kimi \u7684 thinking:{type} \u6269\u5C55\uFF1B\u4E3A true \u65F6\u5173\u95ED\u601D\u8003\u6309 kimi \u65B9\u8A00\u53D1\u9001\u3002"
+  }
+};
+var openAICompletionsCompatOverrideSchema = {
+  type: "object",
+  additionalProperties: false,
+  description: "\u8986\u76D6 pi-ai openai-completions \u7684 compat \u5224\u5B9A\uFF1B\u672A\u5199\u7684\u5B57\u6BB5\u6CBF\u7528 pi-ai \u6309 provider \u4E0E baseUrl \u7684\u9ED8\u8BA4\u8BC6\u522B\u3002",
+  properties: compatOverrideProperties
+};
+var providerWireCompatDeclarationSchema = {
+  type: "object",
+  description: "OpenAI Chat Completions \u63A5\u5165\u9762\u7684\u5382\u5546\u7EBF\u4E0A\u65B9\u8A00\u58F0\u660E\u3002\u53EA\u5BF9 apiFormat=openai-completions \u7684\u8BF7\u6C42\u751F\u6548\uFF1B\u7531 config-center \u9884\u7F6E Provider \u4E0B\u53D1\uFF0C\u5BA2\u6237\u7AEF\u6309 provider slug \u91C7\u7528\uFF0C\u5199\u4E86\u7684\u5B57\u6BB5\u4F18\u5148\u4E8E\u5BA2\u6237\u7AEF\u79CD\u5B50\u8868\uFF0C\u6CA1\u5199\u7684\u5B57\u6BB5\u4ECD\u6309\u79CD\u5B50\u8868\u8BC6\u522B\u3002\u540C\u4E00 slug \u5199\u4E86\u58F0\u660E\u7684\u9884\u7F6E\u8BB0\u5F55\u4E4B\u95F4\u5FC5\u987B\u4E00\u81F4\uFF08\u6CA1\u5199\u7684\u8BB0\u5F55\u4E0D\u8868\u6001\uFF09\uFF0C\u5426\u5219\u5BA2\u6237\u7AEF\u5FFD\u7565\u8BE5 slug \u7684\u58F0\u660E\u3002\u5BF9\u8C61\u4E0D\u9650\u5236\u989D\u5916\u952E\uFF1A\u5BA2\u6237\u7AEF\u53EA\u89E3\u91CA\u8FD9\u91CC\u767B\u8BB0\u7684\u5B57\u6BB5\uFF0C\u65B0\u5B57\u6BB5\u7531 config-center \u4E0B\u53D1\u65F6\u65E7\u5BA2\u6237\u7AEF\u5FFD\u7565\uFF0C\u4E0D\u4F1A\u6574\u4EFD\u62D2\u6536\u3002",
+  properties: {
+    compat: {
+      type: "object",
+      properties: compatOverrideProperties,
+      description: "\u672C\u6765\u6E90\u7684 compat \u8986\u76D6\uFF0C\u9010\u5B57\u6BB5\u8986\u76D6\u79CD\u5B50\u8868\u547D\u4E2D\u89C4\u5219\u7684\u540C\u540D\u5B57\u6BB5\uFF1B\u6CA1\u5199\u7684\u5B57\u6BB5\u4ECD\u6309\u79CD\u5B50\u8868\u4E0E\u57FA\u7840\u5B57\u6BB5\uFF08supportsStore=false\u3001maxTokensField=max_tokens\uFF09\u3002\u8981\u53D6\u6D88\u79CD\u5B50\u8868\u7684\u67D0\u4E2A\u5B57\u6BB5\uFF0C\u5199\u51FA\u5B83\u7684\u76F8\u53CD\u53D6\u503C\uFF08\u5982 kimiThinking=false\u3001thinkingFormat=openai\uFF09\u3002"
+    },
+    thinkingDialect: {
+      type: "string",
+      description: `\u672C\u6765\u6E90\u7684\u601D\u8003\u53C2\u6570\u65B9\u8A00\uFF08${OPENAI_THINKING_DIALECT_VALUES.join(" / ")}\uFF09\u3002\u5199\u4E86\u5B83\u5C31\u4E0D\u518D\u6309\u6A21\u578B ID \u5173\u952E\u5B57\u63A8\u65AD\uFF1B\u672C\u5BA2\u6237\u7AEF\u4E0D\u8BA4\u8BC6\u7684\u503C\u89C6\u540C\u672A\u5199\u3002`
+    },
+    reasoningContentReplay: {
+      type: "boolean",
+      description: "\u5386\u53F2 assistant \u6D88\u606F\u662F\u5426\u5FC5\u987B\u5E26 reasoning_content\uFF08DeepSeek \u601D\u8003\u6A21\u578B\u7684\u8981\u6C42\uFF09\u3002\u5199\u4E86\u5B83\u5C31\u4E0D\u518D\u6309\u79CD\u5B50\u8868\u63A8\u65AD\u3002"
+    }
+  }
+};
+var vendorIdPattern = "^[a-z][a-z0-9-]*$";
+var openAIWireCompatTableSchema = {
+  $schema: "http://json-schema.org/draft-07/schema#",
+  type: "object",
+  additionalProperties: false,
+  required: ["description", "vendors", "compatBase", "compatRules", "thinkingDialectRules", "reasoningContentReplay"],
+  description: "\u5382\u5546\u7EBF\u4E0A\u65B9\u8A00\u79CD\u5B50\u8868\u3002\u5382\u5546\u8BC6\u522B\u4FE1\u606F\u53EA\u767B\u8BB0\u4E00\u6B21\uFF08vendors\uFF09\uFF0C\u4E09\u7C7B\u4E8B\u5B9E\u5404\u81EA\u6309\u987A\u5E8F\u5F15\u7528\u5382\u5546\uFF1Acompat \u89C4\u5219\u53EA\u6309 provider slug \u4E0E baseUrl \u57DF\u540D\u5339\u914D\uFF1B\u65B9\u8A00\u89C4\u5219\u6309\u884C\u4F9D\u6B21\u6BD4 slug\u3001\u57DF\u540D\u3001\u6A21\u578B ID \u5173\u952E\u5B57\uFF1Breasoning_content \u56DE\u586B\u4EFB\u4E00\u5382\u5546\u547D\u4E2D\u5373\u542F\u7528\u3002\u6240\u6709\u6BD4\u8F83\u4E0D\u533A\u5206\u5927\u5C0F\u5199\uFF0C\u57DF\u540D\u4E0E\u5173\u952E\u5B57\u6309\u5B50\u4E32\u5339\u914D\u3002",
+  properties: {
+    description: { type: "string", description: "\u672C\u6587\u4EF6\u7684\u7528\u9014\u8BF4\u660E\uFF0C\u4F9B\u4EBA\u4E0E Agent \u9605\u8BFB\u3002" },
+    vendors: {
+      type: "object",
+      description: "\u5382\u5546\u8BC6\u522B\u4FE1\u606F\uFF0C\u952E\u4E3A\u5382\u5546 ID\uFF08\u53EA\u5728\u672C\u6587\u4EF6\u5185\u88AB\u89C4\u5219\u5F15\u7528\uFF09\u3002",
+      propertyNames: { pattern: vendorIdPattern },
+      additionalProperties: {
+        type: "object",
+        additionalProperties: false,
+        required: ["description", "providers", "domains", "modelIdHints"],
+        properties: {
+          description: { type: "string", description: "\u5382\u5546\u8BF4\u660E\u4E0E\u767B\u8BB0\u7406\u7531\u3002" },
+          providers: {
+            type: "array",
+            items: { type: "string", minLength: 1 },
+            uniqueItems: true,
+            description: "Provider \u8BB0\u5F55\u7684 provider \u5B57\u6BB5\uFF08\u6765\u6E90 slug\uFF09\u7CBE\u786E\u5339\u914D\u3002"
+          },
+          domains: {
+            type: "array",
+            items: { type: "string", minLength: 1 },
+            uniqueItems: true,
+            description: "baseUrl \u5305\u542B\u5176\u4E00\u5373\u547D\u4E2D\u3002\u5F15\u64CE\u8DEF\u5F84\u7684 baseUrl \u53EF\u80FD\u5DF2\u88AB compat-proxy \u6362\u6210 127.0.0.1\uFF0C\u6B64\u65F6\u57DF\u540D\u4E0D\u8D77\u4F5C\u7528\u3002"
+          },
+          modelIdHints: {
+            type: "array",
+            items: { type: "string", minLength: 1 },
+            uniqueItems: true,
+            description: "\u6A21\u578B ID \u5305\u542B\u5176\u4E00\u5373\u547D\u4E2D\uFF1B\u53EA\u7528\u4E8E\u65B9\u8A00\u4E0E\u56DE\u586B\uFF0C\u4E0D\u7528\u4E8E compat\u3002"
+          }
+        }
+      }
+    },
+    compatBase: {
+      type: "object",
+      additionalProperties: false,
+      required: ["supportsStore", "maxTokensField"],
+      description: "\u6240\u6709 openai-completions \u6A21\u578B\u90FD\u5E26\u7684\u57FA\u7840 compat \u5B57\u6BB5\u3002",
+      properties: {
+        supportsStore: { type: "boolean", description: "\u662F\u5426\u53D1\u9001 store \u53C2\u6570\u3002" },
+        maxTokensField: { type: "string", enum: ["max_tokens", "max_completion_tokens"], description: "\u8F93\u51FA\u4E0A\u9650\u5B57\u6BB5\u540D\u3002" }
+      }
+    },
+    compatRules: {
+      type: "array",
+      description: "\u6309\u987A\u5E8F\u53D6\u7B2C\u4E00\u6761\u547D\u4E2D\uFF08slug \u6216\u57DF\u540D\uFF09\u7684\u89C4\u5219\uFF0C\u628A compat \u53E0\u52A0\u5728 compatBase \u4E0A\uFF1B\u90FD\u4E0D\u547D\u4E2D\u65F6\u53EA\u7528 compatBase\u3002",
+      items: {
+        type: "object",
+        additionalProperties: false,
+        required: ["vendor", "compat", "reason"],
+        properties: {
+          vendor: { type: "string", pattern: vendorIdPattern, description: "\u5F15\u7528 vendors \u4E2D\u7684\u5382\u5546 ID\u3002" },
+          compat: openAICompletionsCompatOverrideSchema,
+          reason: { type: "string", description: "\u4E3A\u4EC0\u4E48\u9700\u8981\u8986\u76D6 pi-ai \u7684\u9ED8\u8BA4\u5224\u5B9A\uFF08\u4FEE\u590D\u8BB0\u5F55\u6216\u4E0A\u6E38\u884C\u4E3A\uFF09\u3002" }
+        }
+      }
+    },
+    thinkingDialectRules: {
+      type: "array",
+      description: "\u6309\u987A\u5E8F\u9010\u884C\u5339\u914D\uFF1A\u6BCF\u884C\u4F9D\u6B21\u6BD4 slug\u3001\u57DF\u540D\u3001\u6A21\u578B ID \u5173\u952E\u5B57\uFF0C\u4EFB\u4E00\u547D\u4E2D\u5373\u53D6\u8BE5\u884C\u65B9\u8A00\uFF1B\u90FD\u4E0D\u547D\u4E2D\u4E3A generic\u3002",
+      items: {
+        type: "object",
+        additionalProperties: false,
+        required: ["vendor", "dialect", "description"],
+        properties: {
+          vendor: { type: "string", pattern: vendorIdPattern, description: "\u5F15\u7528 vendors \u4E2D\u7684\u5382\u5546 ID\u3002" },
+          dialect: { type: "string", enum: [...OPENAI_THINKING_DIALECT_VALUES], description: "\u547D\u4E2D\u540E\u4F7F\u7528\u7684\u601D\u8003\u53C2\u6570\u65B9\u8A00\u3002" },
+          legacyDeclarations: { type: "array", items: { type: "string" }, description: "\u4EC5\u6309\u63A5\u5165 slug \u547D\u4E2D\u65F6\uFF0C\u5C06\u5DF2\u53D1\u5E03\u7684\u8FD9\u4E9B\u65E7\u58F0\u660E\u503C\u89E3\u91CA\u4E3A\u672C\u884C\u5F53\u524D\u5408\u540C\uFF1B\u4E0D\u6539\u5199\u914D\u7F6E\uFF0C\u4E5F\u4E0D\u8986\u76D6\u5176\u4ED6\u660E\u786E\u58F0\u660E\u3002" },
+          description: { type: "string", description: "\u8BE5\u65B9\u8A00\u7684\u7EBF\u4E0A\u53C2\u6570\u5F62\u6001\u3002" },
+          thinkTagParsing: { type: "boolean", description: "\u8BE5\u65B9\u8A00\u7684\u601D\u8003\u5185\u5BB9\u4EE5 <think> \u6807\u7B7E\u6DF7\u5165\u6B63\u6587\uFF0C\u4EE3\u7406\u9700\u8981\u6807\u7B7E\u89E3\u6790\u3002" }
+        }
+      }
+    },
+    reasoningContentReplay: {
+      type: "object",
+      additionalProperties: false,
+      required: ["vendors", "description"],
+      description: "\u5386\u53F2 assistant \u6D88\u606F\u56DE\u586B reasoning_content \u7684\u8BC6\u522B\u6761\u4EF6\uFF08\u53E6\u5916 compat.thinkingFormat=deepseek \u6216 requiresReasoningContentOnAssistantMessages \u4E5F\u542F\u7528\uFF09\u3002",
+      properties: {
+        vendors: {
+          type: "array",
+          items: { type: "string", pattern: vendorIdPattern },
+          uniqueItems: true,
+          description: "\u4EFB\u4E00\u5382\u5546\u6309 slug\u3001\u57DF\u540D\u6216\u6A21\u578B ID \u5173\u952E\u5B57\u547D\u4E2D\u5373\u542F\u7528\uFF0C\u4E0E\u65B9\u8A00\u89C4\u5219\u7684\u884C\u5E8F\u65E0\u5173\u3002"
+        },
+        description: { type: "string", description: "\u56DE\u586B\u7684\u539F\u56E0\u3002" }
+      }
+    }
+  }
+};
+
+// packages/schemas/src/agent-service/media-generation.ts
+var protocolProperties = {
+  protocol: {
+    type: "string",
+    pattern: "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+    description: "\u7A33\u5B9A\u7684\u5A92\u4F53\u8BF7\u6C42\u4E0E\u54CD\u5E94\u534F\u8BAE\u65CF\u3002\u578B\u53F7\u5C0F\u7248\u672C\u3001\u6E20\u9053\u540D\u79F0\u548C\u51ED\u636E\u53D8\u5316\u4E0D\u6539\u53D8\u534F\u8BAE\u6807\u8BC6\u3002"
+  },
+  protocolVersion: {
+    type: "string",
+    pattern: "^[1-9][0-9]*$",
+    description: "\u534F\u8BAE\u7684\u4E0D\u517C\u5BB9\u7248\u672C\u53F7\u3002\u8BF7\u6C42\u7ED3\u6784\u3001\u54CD\u5E94\u6216\u4F5C\u4E1A\u72B6\u6001\u5408\u540C\u53D1\u751F\u4E0D\u517C\u5BB9\u53D8\u66F4\u65F6\u9012\u589E\u3002"
+  }
+};
+var videoInputNames = ["first_frame", "last_frame", "images", "reference_videos", "reference_audios", "reference_file", "reference_link"];
+var videoInputGroupSchema = {
+  type: "array",
+  minItems: 1,
+  uniqueItems: true,
+  items: { type: "string", enum: [...videoInputNames] }
+};
+var imageMediaGenerationProfile = {
+  type: "object",
+  required: ["kind", "protocol", "protocolVersion", "modes"],
+  properties: {
+    ...protocolProperties,
+    kind: { const: "image", description: "\u540C\u6B65\u56FE\u50CF\u751F\u6210\u670D\u52A1\u3002" },
+    modes: {
+      type: "array",
+      minItems: 1,
+      uniqueItems: true,
+      items: { type: "string", enum: ["text-to-image", "image-to-image"] },
+      description: "\u5DF2\u786E\u8BA4\u652F\u6301\u7684\u56FE\u50CF\u751F\u6210\u6A21\u5F0F\u3002\u591A\u56FE\u878D\u5408\u5C5E\u4E8E image-to-image\u3002"
+    },
+    capabilities: {
+      type: "object",
+      properties: {
+        nativeTransparentBackground: {
+          type: "boolean",
+          description: "\u6B64\u534F\u8BAE\u4E0E\u578B\u53F7\u53EF\u63A5\u6536\u539F\u751F\u900F\u660E\u80CC\u666F\u8BF7\u6C42\u3002\u4EA4\u4ED8\u524D\u4ECD\u9700\u68C0\u67E5\u5B9E\u9645 alpha\u3002"
+        },
+        maxForwardedReferenceImages: {
+          type: "integer",
+          minimum: 0,
+          description: "\u9002\u914D\u5668\u5411\u4E0A\u6E38\u8F6C\u53D1\u7684\u53C2\u8003\u56FE\u6570\u91CF\u4E0A\u9650\u30020 \u8868\u793A\u4E0D\u8F6C\u53D1\u3002\u5DE5\u5177\u7684\u672C\u5730\u8F93\u5165\u4E0A\u9650\u7531\u5DE5\u5177\u5951\u7EA6\u51B3\u5B9A\u3002"
+        }
+      },
+      additionalProperties: false,
+      description: "\u8BE5\u5A92\u4F53\u534F\u8BAE\u4E0E\u578B\u53F7\u5DF2\u9A8C\u8BC1\u7684\u56FE\u50CF\u80FD\u529B\u3002\u672A\u58F0\u660E\u7684\u80FD\u529B\u6CA1\u6709\u786E\u8BA4\u4E8B\u5B9E\u3002"
+    }
+  },
+  additionalProperties: false
+};
+var videoMediaGenerationProfile = {
+  type: "object",
+  required: ["kind", "protocol", "protocolVersion", "modes"],
+  properties: {
+    ...protocolProperties,
+    kind: { const: "video", description: "\u5F02\u6B65\u89C6\u9891\u751F\u6210\u670D\u52A1\u3002" },
+    modes: {
+      type: "array",
+      minItems: 1,
+      uniqueItems: true,
+      items: { type: "string", enum: ["text-to-video", "image-to-video", "reference-to-video"] },
+      description: "\u5DF2\u786E\u8BA4\u652F\u6301\u7684\u6587\u751F\u89C6\u9891\u3001\u9996\u5C3E\u5E27\u751F\u89C6\u9891\u6216\u591A\u7D20\u6750\u53C2\u8003\u751F\u89C6\u9891\u6A21\u5F0F\u3002"
+    },
+    capabilities: {
+      type: "object",
+      properties: {
+        allowMediaOnly: {
+          type: "boolean",
+          description: "\u81F3\u5C11\u63D0\u4F9B\u4E00\u79CD\u53D7\u652F\u6301\u7684\u6709\u6548\u7D20\u6750\u65F6\u662F\u5426\u5141\u8BB8\u7701\u7565 prompt\u3002"
+        },
+        lastFrame: { type: "boolean", description: "\u8BE5\u534F\u8BAE\u4E0E\u578B\u53F7\u662F\u5426\u63A5\u53D7\u5C3E\u5E27\u8F93\u5165\u3002" },
+        maxReferenceImages: { type: "integer", minimum: 0, description: "\u672C\u5730\u63A5\u53D7\u7684\u53C2\u8003\u56FE\u6570\u91CF\u4E0A\u9650\u30020 \u8868\u793A\u62D2\u7EDD\u8BE5\u7C7B\u7D20\u6750\u3002" },
+        maxReferenceVideos: { type: "integer", minimum: 0, description: "\u672C\u5730\u63A5\u53D7\u7684\u53C2\u8003\u89C6\u9891\u6570\u91CF\u4E0A\u9650\u30020 \u8868\u793A\u62D2\u7EDD\u8BE5\u7C7B\u7D20\u6750\u3002" },
+        maxReferenceAudios: { type: "integer", minimum: 0, description: "\u672C\u5730\u63A5\u53D7\u7684\u53C2\u8003\u97F3\u9891\u6570\u91CF\u4E0A\u9650\u30020 \u8868\u793A\u62D2\u7EDD\u8BE5\u7C7B\u7D20\u6750\u3002" },
+        referenceFileSchemes: {
+          type: "array",
+          minItems: 1,
+          uniqueItems: true,
+          items: { type: "string", enum: ["http", "https", "oss"] },
+          description: "\u53C2\u8003\u6587\u4EF6\u63A5\u53D7\u7684 URL scheme\u3002\u7701\u7565\u8868\u793A\u672A\u58F0\u660E\u53C2\u8003\u6587\u4EF6\u80FD\u529B\u3002"
+        },
+        referenceLinkSchemes: {
+          type: "array",
+          minItems: 1,
+          uniqueItems: true,
+          items: { type: "string", enum: ["http", "https"] },
+          description: "\u53C2\u8003\u7F51\u9875\u63A5\u53D7\u7684 URL scheme\u3002\u7701\u7565\u8868\u793A\u672A\u58F0\u660E\u53C2\u8003\u7F51\u9875\u80FD\u529B\u3002"
+        },
+        incompatibleInputs: {
+          type: "array",
+          minItems: 1,
+          uniqueItems: true,
+          items: {
+            type: "object",
+            required: ["left", "right"],
+            additionalProperties: false,
+            properties: {
+              left: { ...videoInputGroupSchema, description: "\u7B2C\u4E00\u7EC4\u7D20\u6750\u53C2\u6570\u3002\u7EC4\u5185\u4EFB\u4F55\u4E00\u9879\u5B58\u5728\u5C31\u53C2\u4E0E\u4E92\u65A5\u5224\u65AD\u3002" },
+              right: { ...videoInputGroupSchema, description: "\u4E0E\u7B2C\u4E00\u7EC4\u4E92\u65A5\u7684\u7D20\u6750\u53C2\u6570\u3002" }
+            }
+          },
+          description: "\u7D20\u6750\u4E92\u65A5\u89C4\u5219\u3002\u89C4\u5219\u4E24\u4FA7\u5404\u6709\u81F3\u5C11\u4E00\u9879\u7D20\u6750\u65F6\u62D2\u7EDD\uFF0C\u7EC4\u5185\u7D20\u6750\u4ECD\u53EF\u6DF7\u7528\u3002"
+        },
+        duration: {
+          type: "object",
+          required: ["minimum", "maximum"],
+          additionalProperties: false,
+          properties: {
+            minimum: { type: "integer", minimum: 1, description: "\u4EE5\u79D2\u4E3A\u5355\u4F4D\u7684\u6700\u77ED\u666E\u901A\u65F6\u957F\uFF0C\u542B\u8FB9\u754C\u3002" },
+            maximum: { type: "integer", minimum: 1, description: "\u4EE5\u79D2\u4E3A\u5355\u4F4D\u7684\u6700\u957F\u666E\u901A\u65F6\u957F\uFF0C\u542B\u8FB9\u754C\u3002" },
+            automaticValues: {
+              type: "array",
+              minItems: 1,
+              uniqueItems: true,
+              items: { type: "integer", maximum: -1 },
+              description: "\u53EF\u9009\u7684\u81EA\u52A8\u65F6\u957F\u53D6\u503C\uFF0C\u4F8B\u5982 -1 \u7531\u4E0A\u6E38\u51B3\u5B9A\u65F6\u957F\u3002"
+            }
+          },
+          description: "\u672C\u5730\u652F\u6301\u7684\u6574\u6570\u65F6\u957F\u89C4\u5219\u3002\u672A\u58F0\u660E\u65F6\u6CBF\u7528\u8BE5\u8C03\u7528\u8DEF\u5F84\u7684\u73B0\u6709\u65F6\u957F\u5904\u7406\u3002"
+        },
+        seed: {
+          type: "object",
+          required: ["minimum", "maximum"],
+          additionalProperties: false,
+          properties: {
+            minimum: { type: "integer", minimum: 0, description: "\u968F\u673A\u79CD\u5B50\u7684\u6700\u5C0F\u503C\uFF0C\u542B\u8FB9\u754C\u3002" },
+            maximum: { type: "integer", minimum: 0, description: "\u968F\u673A\u79CD\u5B50\u7684\u6700\u5927\u503C\uFF0C\u542B\u8FB9\u754C\u3002" }
+          },
+          description: "\u6A21\u578B\u539F\u751F\u63A5\u53D7\u7684\u6574\u6570\u79CD\u5B50\u8303\u56F4\u3002"
+        },
+        queryOriginalJob: {
+          type: "boolean",
+          description: "\u8BE5\u63A5\u5165\u7684\u534F\u8BAE\u662F\u5426\u58F0\u660E\u539F\u89C6\u9891\u4F5C\u4E1A\u67E5\u8BE2\u80FD\u529B\u3002\u4EC5\u5728\u672C\u5730\u9002\u914D\u5668\u652F\u6301\u4E14\u539F\u6388\u6743\u4ECD\u6709\u6548\u65F6\u53EF\u7528\u3002"
+        }
+      },
+      additionalProperties: false,
+      description: "\u8BE5\u5A92\u4F53\u534F\u8BAE\u4E0E\u578B\u53F7\u5DF2\u9A8C\u8BC1\u7684\u672C\u5730\u89C6\u9891\u89C4\u5219\u3002\u672A\u58F0\u660E\u7684\u89C4\u5219\u4E0D\u6784\u6210\u5BF9\u4E0A\u6E38\u80FD\u529B\u7684\u627F\u8BFA\u3002"
+    }
+  },
+  additionalProperties: false
+};
+var mediaGenerationProfileSchema = {
+  $schema: "http://json-schema.org/draft-07/schema#",
+  type: "object",
+  required: ["kind"],
+  // The compute.json compatibility reader strips unknown fields. Only evaluate the active kind.
+  if: { properties: { kind: { const: "image" } } },
+  then: imageMediaGenerationProfile,
+  else: videoMediaGenerationProfile,
+  description: "\u5A92\u4F53\u751F\u6210\u7684\u5B9E\u9645\u8BF7\u6C42\u534F\u8BAE\u4E0E\u578B\u53F7\u80FD\u529B\u3002\u534F\u8BAE\u3001\u7248\u672C\u548C\u670D\u52A1\u79CD\u7C7B\u5171\u540C\u8BC6\u522B\u672C\u5730\u9002\u914D\u5668\u3002"
+};
+
 // packages/schemas/src/agent-service/compute.ts
+var providerRequestSchedulingSchema = {
+  type: "object",
+  additionalProperties: false,
+  description: "\u8BF7\u6C42\u8C03\u5EA6\uFF1A\u4E3B\u4EFB\u52A1\u4F18\u5148\uFF0C\u53EF\u5EF6\u671F\u8F85\u52A9\u5206\u6790\u5171\u4EAB\u603B\u5E76\u53D1\u4E0A\u9650\uFF0C\u4E0D\u62A2\u5360\u5DF2\u7ECF\u53D1\u51FA\u7684\u8BF7\u6C42\u3002",
+  properties: {
+    backgroundMaxConcurrentRequests: { type: "integer", minimum: 1, maximum: 1e4, default: 1, description: "\u53EF\u5EF6\u671F\u5206\u6790\u5728\u8BE5 Provider \u5185\u6700\u591A\u5360\u7528\u7684\u5E76\u53D1\u69FD\uFF0C\u8BA1\u5165\u603B\u5E76\u53D1\u3002" },
+    backgroundAgingMs: { type: "integer", minimum: 0, maximum: 36e5, default: 6e4, description: "\u540E\u53F0\u8BF7\u6C42\u7B49\u5F85\u8FBE\u5230\u6B64\u65F6\u957F\u540E\u6309\u539F\u5165\u961F\u987A\u5E8F\u53C2\u4E0E\u51C6\u5165\uFF0C\u907F\u514D\u6301\u7EED\u4E3B\u4EFB\u52A1\u5BFC\u81F4\u9965\u997F\uFF1B\u4E0D\u4FDD\u8BC1\u5B8C\u6210\u671F\u9650\u3002" },
+    backgroundQueueTimeoutMs: { type: "integer", minimum: 0, maximum: 36e5, default: 3e5, description: "\u53EF\u5EF6\u671F\u5206\u6790\u6700\u957F\u8D44\u6E90\u6392\u961F\u65F6\u95F4\uFF0C0\u4E0D\u9650\uFF1B\u4E0EProvider\u6392\u961F\u4E0A\u9650\u53D6\u975E\u96F6\u8F83\u5C0F\u503C\uFF0C\u72EC\u7ACB\u4E8E\u6267\u884C\u9884\u7B97\u3002" }
+  }
+};
 var cloudSearchProviderSchema = {
   type: "object",
   required: ["code", "name", "apiFormat", "endpointPath", "effectiveUnitPrice", "unit"],
@@ -7508,9 +8292,24 @@ var forcedToolChoiceUnsupportedSchema = {
   type: "boolean",
   description: "\u6A21\u578B\u662F\u5426\u62D2\u7EDD\u5F3A\u5236\u5DE5\u5177\u9009\u62E9\uFF08\u5982 Claude Fable 5.1 / Mythos 5.1\uFF1Atool_choice.type \u4E3A any \u6216 tool \u5373 400\uFF09\u3002true \u65F6\u5BA2\u6237\u7AEF\u628A\u5F3A\u5236\u5DE5\u5177\u9009\u62E9\u964D\u7EA7\u4E3A auto\uFF08Anthropic \u7684 any / tool\u3001OpenAI \u7684 required / \u6307\u5B9A\u51FD\u6570\uFF09\uFF0CAnthropic \u8BF7\u6C42\u4FDD\u7559 disable_parallel_tool_use\uFF0Cnone \u4E0E auto \u4E0D\u53D7\u5F71\u54CD\uFF1Bfalse \u6216\u7F3A\u7701\u65F6\u6309\u8C03\u7528\u65B9\u8981\u6C42\u53D1\u9001\uFF0C\u5BA2\u6237\u7AEF\u4E0D\u6309\u6A21\u578B ID \u63A8\u65AD\u3002\u53EA\u63CF\u8FF0\u6A21\u578B\u56FA\u6709\u5C5E\u6027\uFF1A\u7CBE\u786E\u547D\u4E2D\u7684 ModelSpec \u4F1A\u8865\u5168\u5230\u5404\u63A5\u5165\u9762\u7684\u540C\u540D\u6A21\u578B\uFF0Cfamily \u515C\u5E95\u4E0D\u7EE7\u627F\uFF1B\u4F5C\u7528\u4E8E Agent \u5F15\u64CE\u53D1\u51FA\u7684\u6A21\u578B\u8BF7\u6C42\uFF0CClaude \u8BA2\u9605\uFF08claude-oauth\uFF09\u8BF7\u6C42\u7531 Claude CLI \u81EA\u5EFA\u3001\u4E0D\u53D7\u672C\u5B57\u6BB5\u5F71\u54CD\u3002"
 };
+var progressIdleMaxMsDeclarationSchema = {
+  description: "\u672C\u63A5\u5165\u9762\u7684\u5355\u6BB5\u65E0\u6709\u6548\u8FDB\u5C55\u4E0A\u9650\uFF08\u6BEB\u79D2\uFF0C\u6B63\u6574\u6570\uFF09\uFF1A\u8FD0\u884C\u65F6 assistant \u4E8B\u4EF6\u7A97\u53E3\u3001compat-proxy \u9996\u6BB5\u5185\u5BB9\u7A97\u53E3\u4E0E Claude SDK \u8BED\u4E49\u7A97\u53E3\u5171\u7528\u7684\u653E\u5BBD\u58F0\u660E\u3002\u6B63\u6587\u3001\u63A8\u7406\u3001\u5DE5\u5177\u53C2\u6570\u771F\u5B9E\u589E\u91CF\u53CA SDK \u9690\u85CF\u63A8\u7406 token \u771F\u5B9E\u589E\u957F\u53EF\u4EE5\u7EED\u671F\uFF0C\u91CD\u590D\u72B6\u6001\u6216\u7A7A\u589E\u91CF\u4E0D\u80FD\u7EED\u671F\u3002\u53EA\u80FD\u653E\u5BBD\uFF1A\u751F\u6548\u503C\u53D6\u5B83\u4E0E\u5168\u5C40 network-health.json \u7684 detection.progressIdleMaxMs \u4E2D\u8F83\u5927\u8005\uFF0C\u7528\u4E8E\u5DF2\u77E5\u957F\u65F6\u95F4\u9690\u85CF\u63A8\u7406\u6216\u7F13\u51B2\u4FDD\u6D3B\u7684\u63A5\u5165\u9762\uFF1B\u4ECD\u4E0D\u4F4E\u4E8E\u4E24\u4E2A\u4E8B\u4EF6\u7A97\u53E3\uFF08eventIdleTimeoutMs\xD72\uFF09\u4E0E\u9996\u5B57\u8282\u7A97\u53E3\uFF08firstByteTimeoutMs\uFF09\u3002\u5168\u5C40\u8BBE\u4E3A 0\uFF08\u4E0D\u8BBE\u4E0A\u9650\uFF09\u6216\u7F51\u7EDC\u68C0\u6D4B\u603B\u5F00\u5173\u5173\u95ED\u65F6\u4E0D\u751F\u6548\uFF1B\u7528\u6237\u628A\u4E0A\u6E38\u6A21\u578B ID \u8986\u5199\u6210\u522B\u7684\u6A21\u578B\u65F6\u4E0D\u91C7\u4FE1\u3002SDK \u4ECE query \u53D1\u8D77\u8BA1\u65F6\uFF0C\u4E0D\u4EE3\u8868\u5DF2\u89C2\u6D4B\u771F\u5B9E\u8FDC\u7AEF HTTP \u51FA\u7AD9\uFF0C\u6D3B\u52A8\u68C0\u6D4B\u4ECD\u72EC\u7ACB\u3002\u8FD0\u884C\u65F6\u4E25\u683C\u89E3\u6790\uFF1A0\u3001\u8D1F\u6570\u3001\u5C0F\u6570\u3001\u5B57\u7B26\u4E32\u7B49\u4E0D\u5408\u6CD5\u53D6\u503C\u4E0D\u751F\u6548\uFF08\u6309\u5168\u5C40\u503C\uFF09\uFF0C\u4E0D\u5F71\u54CD\u8BE5 Provider \u7684\u5176\u5B83\u914D\u7F6E\u3002\u7531\u9884\u7F6E\u6570\u636E\u6E90\uFF08config-center\uFF09\u6216\u7528\u6237\u81EA\u52A0\u7684\u6A21\u578B\u6761\u76EE\u58F0\u660E\uFF1Bdesirecore-cloud \u6A21\u578B\u7684 extra \u968F\u6BCF\u6B21\u540C\u6B65\u6309\u670D\u52A1\u7AEF\u4E0B\u53D1\u91CD\u5EFA\uFF0C\u672C\u5B57\u6BB5\u5C1A\u65E0\u670D\u52A1\u7AEF\u4E0B\u53D1\u3002"
+};
 var thinkingDefaultSchema = {
   type: "boolean",
-  description: "\u6A21\u578B\u9ED8\u8BA4\u5F00\u542F\u601D\u8003\uFF08\u955C\u50CF\u4E0A\u6E38 reasoning.default_enabled\uFF09\u3002\u7EAF\u8BB0\u5F55\u6027\u5B57\u6BB5\uFF1A\u5BA2\u6237\u7AEF\u4E0D\u6D88\u8D39\uFF0C\u4E5F\u4E0D\u6539\u53D8\u8BF7\u6C42\u5185\u5BB9\u2014\u2014auto \u6863\u672C\u5C31\u662F\u300C\u4E0D\u53D1\u601D\u8003\u53C2\u6570\u3001\u8DDF\u968F\u4E0A\u6E38\u9ED8\u8BA4\u300D\u3002\u4E0D\u8981\u636E\u6B64\u671F\u5F85\u884C\u4E3A\u5DEE\u5F02\u3002"
+  description: "\u9ED8\u8BA4\u5F00\u542F\u601D\u8003\uFF08\u955C\u50CF reasoning.default_enabled\uFF09\uFF0C\u63CF\u8FF0\u6A21\u578B\u6216\u7CBE\u786E\u63A5\u5165\u9762\u7684\u9ED8\u8BA4\u751F\u6210\u884C\u4E3A\uFF1Bauto \u4E0D\u53D1\u9001\u601D\u8003\u5F00\u5173\u3002\u8BE5\u5B57\u6BB5\u4E0D\u53C2\u4E0E\u5386\u53F2\u5DE5\u5177\u6D88\u606F\u7F3A\u5757\u8865\u9F50\u7684\u51C6\u5165\uFF0C\u8865\u5757\u7531\u7CBE\u786E\u63A5\u5165\u9762\u7684 anthropicMissingToolThinking \u72EC\u7ACB\u58F0\u660E\u3002"
+};
+var speechAdapterIdentity = { type: "string", minLength: 1, maxLength: 200, pattern: "^[a-zA-Z0-9][a-zA-Z0-9._:-]*$" };
+var speechAdapterRefSchema = {
+  type: "object",
+  required: ["sourceId", "appId", "contributionId"],
+  additionalProperties: false,
+  properties: {
+    sourceId: { ...speechAdapterIdentity, description: "\u63D0\u4F9B\u8BED\u97F3\u6269\u5C55\u7684\u7CBE\u786E\u6765\u6E90\u3002" },
+    appId: { ...speechAdapterIdentity, description: "\u63D0\u4F9B\u8BED\u97F3\u6269\u5C55\u7684\u4EA7\u54C1 ID\u3002" },
+    contributionId: { ...speechAdapterIdentity, description: "\u4EA7\u54C1\u5185\u7684\u8BED\u97F3\u9002\u914D\u5668\u8D21\u732E ID\u3002" }
+  },
+  description: "\u6E20\u9053\u6A21\u578B\u660E\u786E\u6307\u5B9A\u7684\u8BED\u97F3\u6269\u5C55\uFF0C\u4E0D\u80FD\u6309\u540C\u540D\u534F\u8BAE\u66FF\u6362\u5176\u4ED6\u6765\u6E90\u6216\u6388\u4E88\u6743\u9650\u3002"
 };
 var speechVoiceSchema = {
   type: "object",
@@ -7590,71 +8389,14 @@ var speechModelProfileSchema = {
   },
   additionalProperties: false
 };
-var reasoningEffortConfigSchema = {
-  type: "object",
-  required: ["supportedEfforts"],
-  properties: {
-    supportedEfforts: {
-      type: "array",
-      minItems: 1,
-      uniqueItems: true,
-      items: {
-        type: "string",
-        enum: ["none", "minimal", "low", "medium", "high", "xhigh", "max"]
-      },
-      description: "\u6B64\u63A5\u5165\u9762\u5B9E\u9645\u63A5\u53D7\u7684 OpenAI reasoning effort\uFF0C\u53EA\u80FD\u6536\u7D27\u7CBE\u786E ModelSpec.routing.reasoning \u5408\u540C\uFF0C\u4E0D\u80FD\u6269\u5F20\u3002none \u5728\u4EA7\u54C1\u5C42\u663E\u793A\u4E3A off\uFF1B\u4E0D\u8981\u586B\u5199 Codex Ultra\uFF0C\u56E0\u4E3A Ultra \u662F\u591A Agent \u7F16\u6392\u6A21\u5F0F\uFF0C\u4E0D\u662F\u8BF7\u6C42 effort\u3002"
-    },
-    defaultEffort: {
-      type: "string",
-      enum: ["minimal", "low", "medium", "high", "xhigh", "max"],
-      description: "\u6B64\u63A5\u5165\u9762\u63A8\u8350\u7684\u663E\u5F0F\u9ED8\u8BA4\u6863\u4F4D\uFF1B\u4EC5\u5F53\u4ECD\u5C5E\u4E8E ModelSpec \u5408\u540C\u65F6\u751F\u6548\uFF0C\u4E14\u5FC5\u987B\u540C\u65F6\u5B58\u5728\u4E8E supportedEfforts\u3002\u8FD0\u884C\u65F6\u5728\u6301\u4E45\u5316\u6863\u4F4D\u4E0D\u53D7\u652F\u6301\u65F6\u7528\u5B83\u786E\u5B9A\u6027\u56DE\u9000\u3002"
-    }
-  },
-  allOf: [
-    ...["minimal", "low", "medium", "high", "xhigh", "max"].map((effort) => ({
-      if: {
-        required: ["defaultEffort"],
-        properties: { defaultEffort: { const: effort } }
-      },
-      then: {
-        properties: {
-          supportedEfforts: { contains: { const: effort } }
-        }
-      }
-    }))
-  ],
-  additionalProperties: false
-};
-var resolvedReasoningEffortConfigSchema = {
-  ...reasoningEffortConfigSchema,
-  properties: {
-    ...reasoningEffortConfigSchema.properties,
-    supportedEfforts: {
-      ...reasoningEffortConfigSchema.properties.supportedEfforts,
-      minItems: 0,
-      description: "\u672C\u6B21 Run \u534F\u5546\u540E\u53EF\u53D1\u9001\u7684\u663E\u5F0F effort \u96C6\u5408\u3002\u7A7A\u96C6\u5408\u8868\u793A\u5DF2\u77E5\u53EA\u5141\u8BB8 auto\uFF0C\u4E0D\u5F97\u6062\u590D\u672A\u77E5\u63A5\u5165\u7684\u517C\u5BB9\u6863\u4F4D\uFF1B\u539F\u59CB Provider \u58F0\u660E\u4ECD\u8981\u6C42\u975E\u7A7A\u3002"
-    },
-    defaultMode: {
-      type: "string",
-      enum: ["auto", "off", "minimal", "low", "medium", "high", "xhigh", "max"],
-      description: "\u534F\u5546\u540E\u4ECD\u6709\u6548\u7684\u6A21\u5F0F\u9ED8\u8BA4\u503C\uFF0C\u4EC5\u5C5E\u4E8E\u672C\u6B21\u8FD0\u884C\u5408\u540C\u3002auto \u59CB\u7EC8\u53EF\u7528\uFF1Boff \u8981\u6C42 none\uFF0C\u5176\u4F59\u6863\u4F4D\u5FC5\u987B\u5728 supportedEfforts \u4E2D\u3002\u539F\u59CB\u63A5\u5165\u58F0\u660E\u4E0E\u4E91\u76EE\u5F55\u4E0D\u63A5\u53D7\u6B64\u5B57\u6BB5\u3002"
-    }
-  },
-  allOf: [
-    ...reasoningEffortConfigSchema.allOf,
-    ...["off", "minimal", "low", "medium", "high", "xhigh", "max"].map((mode) => ({
-      if: { required: ["defaultMode"], properties: { defaultMode: { const: mode } } },
-      then: { properties: { supportedEfforts: { contains: { const: mode === "off" ? "none" : mode } } } }
-    }))
-  ]
-};
+var reasoningEffortConfigSchema2 = reasoningEffortConfigSchema;
 var versionedReasoningEffortConfigSchema = {
-  ...reasoningEffortConfigSchema,
+  ...reasoningEffortConfigSchema2,
   required: ["version", "supportedEfforts"],
   properties: {
-    ...reasoningEffortConfigSchema.properties,
+    ...reasoningEffortConfigSchema2.properties,
     supportedEfforts: {
-      ...reasoningEffortConfigSchema.properties.supportedEfforts,
+      ...reasoningEffortConfigSchema2.properties.supportedEfforts,
       minItems: 0,
       description: "\u670D\u52A1\u7AEF\u5BF9\u8BE5\u6388\u6743\u6A21\u578B\u5728\u5F53\u524D\u534F\u8BAE\u4E0E\u7AEF\u70B9\u63A5\u53D7\u7684\u663E\u5F0F effort \u96C6\u5408\u3002\u7248\u672C1\u7684\u7A7A\u96C6\u5408\u660E\u786E\u53EA\u5141\u8BB8 auto\uFF0C\u4E0D\u8868\u793A\u80FD\u529B\u672A\u77E5\uFF1Bnone \u5728\u4EA7\u54C1\u5C42\u6620\u5C04\u4E3A off\u3002"
     },
@@ -7665,7 +8407,7 @@ var versionedReasoningEffortConfigSchema = {
     }
   }
 };
-var thinkingRoundTripConfigSchema = {
+var legacyThinkingRoundTripConfigSchema = {
   type: "object",
   required: ["enabled", "protocol", "allowEmptySignature", "scope"],
   properties: {
@@ -7694,6 +8436,23 @@ var thinkingRoundTripConfigSchema = {
     else: { properties: { scope: { const: "active-tool-turn" } } }
   }],
   additionalProperties: false
+};
+var anthropicMissingToolThinkingSchema = {
+  type: "string",
+  enum: ["preserve", "empty-block"],
+  description: "Anthropic \u7CBE\u786E\u63A5\u5165\u9762\u7684\u7F3A\u5757\u5904\u7406\uFF1Apreserve \u4FDD\u7559\u539F\u7ED3\u6784\uFF1Bempty-block \u4EC5\u7ED9\u53EF\u4FE1\u539F\u59CB\u5C31\u6CA1\u6709 thinking \u7684\u5F53\u524D\u5DE5\u5177\u94FE\u6D88\u606F\u8865\u7A7A\u534F\u8BAE\u5757\uFF0C\u4E0D\u4F9D\u8D56 thinkingDefault \u6216\u672C\u6B21\u8BF7\u6C42\u7684\u601D\u8003\u5F00\u5173\uFF0C\u4E14\u4E0D\u4FEE\u6539\u8BE5\u5F00\u5173\u3002\u4E0D\u5F97\u636E\u6B64\u4F2A\u9020\u539F\u751F\u63A8\u7406\u6216\u7B7E\u540D\u3001\u6269\u5927\u5386\u53F2\u56DE\u653E\u3002\u4EC5\u5728\u5305\u62EC\u5173\u95ED\u601D\u8003\u573A\u666F\u7684\u771F\u5B9E\u7EED\u8F6E\u9A8C\u8BC1\u901A\u8FC7\u540E\u542F\u7528\u3002"
+};
+var thinkingRoundTripPolicySchema = {
+  type: "object",
+  required: ["enabled", "allowEmptySignature"],
+  properties: {
+    enabled: { type: "boolean", default: false, description: "\u662F\u5426\u56DE\u4F20\u5F53\u524D\u6D3B\u52A8\u5DE5\u5177\u8F6E\u7684 Provider \u539F\u751F thinking\uFF1B\u4E0D\u6539\u53D8\u601D\u8003\u5F00\u5173\u6216\u6DF1\u5EA6\u3002" },
+    allowEmptySignature: { type: "boolean", default: true, description: "\u662F\u5426\u5141\u8BB8 Provider \u539F\u6837\u8FD4\u56DE\u7684\u7A7A\u7B7E\u540D\uFF1B\u7981\u6B62\u4F2A\u9020\u7B7E\u540D\u3002\u5173\u95ED\u56DE\u4F20\u65F6\u4ECD\u4FDD\u7559\u8BE5\u7B56\u7565\u3002" }
+  },
+  additionalProperties: false
+};
+var thinkingRoundTripConfigSchema = {
+  oneOf: [thinkingRoundTripPolicySchema, legacyThinkingRoundTripConfigSchema]
 };
 var thinkingToolTurnValidationSchema = {
   type: "string",
@@ -7746,7 +8505,7 @@ var inferredRoutingSchema = {
     },
     eligibleForAgent: {
       type: "boolean",
-      description: "\u662F\u5426\u5141\u8BB8\u4F5C\u4E3A Agent \u4E3B\u6A21\u578B\u81EA\u52A8\u5019\u9009\uFF1B\u4EC5\u5F53 Ollama /api/show \u771F\u5B9E\u4E0A\u62A5\u7684 capabilities \u542B tools\uFF08\u6620\u5C04\u4E3A model.capabilities \u7684 tool_use\uFF09\u65F6\u4E3A true\uFF0C\u7EDD\u4E0D\u7531\u53C2\u6570\u91CF\u7EA7\u731C\u6D4B\u3002"
+      description: "\u662F\u5426\u5141\u8BB8\u4F5C\u4E3A Agent \u4E3B\u6A21\u578B\u81EA\u52A8\u5019\u9009\uFF1B\u4EC5\u5F53\u670D\u52A1\u771F\u5B9E\u4E0A\u62A5\u652F\u6301\u5DE5\u5177\u8C03\u7528\uFF08\u6620\u5C04\u4E3A model.capabilities \u7684 tool_use\uFF09\u65F6\u4E3A true\uFF0C\u7EDD\u4E0D\u7531\u53C2\u6570\u91CF\u7EA7\u731C\u6D4B\u3002"
     },
     routingPriority: {
       type: "integer",
@@ -7762,7 +8521,7 @@ var inferredRoutingSchema = {
     ruleId: {
       type: "string",
       minLength: 1,
-      description: "\u4EA7\u751F\u8BE5\u63A8\u65AD\u7684\u89C4\u5219\u96C6\u6807\u8BC6\uFF0C\u5BF9\u5E94 defaults/ollama-tier-heuristics.json#ruleId\u3002"
+      description: "\u4EA7\u751F\u8BE5\u63A8\u65AD\u7684\u89C4\u5219\u96C6\u6807\u8BC6\uFF0C\u5BF9\u5E94 defaults/local-model-tier-heuristics.json#ruleId\u3002"
     },
     paramsB: {
       type: "number",
@@ -7787,7 +8546,7 @@ var providerModelSchema = {
     serviceType: {
       type: ["string", "array"],
       items: { type: "string" },
-      description: "\u65E7\u5BA2\u6237\u7AEF\u517C\u5BB9\u7684\u63A5\u5165\u9762\u670D\u52A1\u58F0\u660E\uFF1B\u65B0 Smart \u8DEF\u5F84\u4EE5 ModelSpec.spec \u4E3A\u80FD\u529B\u4E8B\u5B9E\u3002\u652F\u6301\u5355\u4E2A\u5B57\u7B26\u4E32\u6216\u6570\u7EC4\u3002\u5DF2\u77E5\u7C7B\u578B\uFF1Achat\uFF08\u5BF9\u8BDD\uFF09\u3001reasoning\uFF08\u63A8\u7406\uFF09\u3001fast\uFF08\u5FEB\u901F\uFF09\u3001responses\uFF08OpenAI Responses\uFF09\u3001translation\uFF08\u7FFB\u8BD1\uFF09\u3001tts\uFF08\u8BED\u97F3\u5408\u6210\uFF09\u3001asr\uFF08\u8BED\u97F3\u8BC6\u522B\uFF09\u3001voice_clone\uFF08\u58F0\u97F3\u590D\u523B\uFF09\u3001realtime_voice\uFF08\u5B9E\u65F6\u8BED\u97F3\uFF09\u3001simultaneous_interpret\uFF08\u540C\u58F0\u4F20\u8BD1\uFF09\u3001vision\uFF08\u89C6\u89C9\u7406\u89E3\uFF09\u3001ocr\uFF08\u6587\u5B57\u8BC6\u522B\uFF09\u3001image_gen\uFF08\u56FE\u50CF\u751F\u6210\uFF09\u3001video_gen\uFF08\u89C6\u9891\u751F\u6210\uFF09\u3001embedding\uFF08\u5411\u91CF\u5316\uFF09\u3001rerank\uFF08\u91CD\u6392\u5E8F\uFF09\u3001omni\uFF08\u5168\u80FD\u591A\u6A21\u6001\uFF09\u3001computer_use\uFF08\u684C\u9762\u64CD\u63A7\uFF09\u7B49"
+      description: "\u65E7\u5BA2\u6237\u7AEF\u517C\u5BB9\u7684\u63A5\u5165\u9762\u670D\u52A1\u58F0\u660E\uFF1B\u65B0 Smart \u8DEF\u5F84\u4EE5 ModelSpec.spec \u4E3A\u80FD\u529B\u4E8B\u5B9E\u3002\u652F\u6301\u5355\u4E2A\u5B57\u7B26\u4E32\u6216\u6570\u7EC4\u3002\u5DF2\u77E5\u7C7B\u578B\uFF1Achat\uFF08\u5BF9\u8BDD\uFF09\u3001reasoning\uFF08\u63A8\u7406\uFF09\u3001fast\uFF08\u5FEB\u901F\uFF09\u3001responses\uFF08OpenAI Responses\uFF09\u3001translation\uFF08\u7FFB\u8BD1\uFF09\u3001tts\uFF08\u8BED\u97F3\u5408\u6210\uFF09\u3001asr\uFF08\u8BED\u97F3\u8BC6\u522B\uFF09\u3001voice_clone\uFF08\u58F0\u97F3\u590D\u523B\uFF09\u3001realtime_voice\uFF08\u5B9E\u65F6\u8BED\u97F3\uFF09\u3001simultaneous_interpret\uFF08\u540C\u58F0\u4F20\u8BD1\uFF09\u3001vision\uFF08\u89C6\u89C9\u7406\u89E3\uFF09\u3001ocr\uFF08\u6587\u5B57\u8BC6\u522B\uFF09\u3001image_gen\uFF08\u56FE\u50CF\u751F\u6210\uFF09\u3001video_gen\uFF08\u89C6\u9891\u751F\u6210\uFF09\u3001embedding\uFF08\u5411\u91CF\u5316\uFF09\u3001rerank\uFF08\u91CD\u6392\u5E8F\uFF09\u3001decision\uFF08\u7C7B\u578B\u5316\u51B3\u7B56\uFF09\u3001omni\uFF08\u5168\u80FD\u591A\u6A21\u6001\uFF09\u3001computer_use\uFF08\u684C\u9762\u64CD\u63A7\uFF09\u7B49"
     },
     description: {
       type: "string",
@@ -7795,7 +8554,7 @@ var providerModelSchema = {
     },
     contextWindow: {
       type: "number",
-      description: "\u65E7\u5BA2\u6237\u7AEF\u517C\u5BB9\u526F\u672C\uFF1BSmart \u4EE5 ModelSpec.spec.contextWindow \u4E3A\u6A21\u578B\u4E8B\u5B9E\uFF0C\u672C\u5730\u63A5\u5165\u9762\u8986\u76D6\u53EA\u80FD\u6536\u7D27\u3002",
+      description: "\u63A5\u5165\u9762\u58F0\u660E\u7684\u4E0A\u4E0B\u6587\u7A97\u53E3\u4E0A\u9650\uFF1A\u4F1A\u8BDD\u4E0E Smart \u9009\u8DEF\u53D6\u5B83\u3001ModelSpec.spec.contextWindow \u4E0E\u7528\u6237\u8986\u76D6\u4E2D\u8F83\u5C0F\u7684\u503C\uFF0C\u89C4\u683C\u66F4\u5927\u65F6\u4E0D\u653E\u5BBD\u5B83\uFF1B\u51FA\u7AD9\u51C6\u5165\u5728\u5206\u8BCD\u5668\u786E\u5B9A\u65F6\u636E\u6B64\u62D2\u7EDD\u8D85\u957F\u8F93\u5165\u3002",
       minimum: 0
     },
     catalogAdmission: { type: "object", required: ["allowed", "reasons", "manualOnly"], properties: { allowed: { type: "boolean" }, selectable: { type: "boolean", description: "\u662F\u5426\u53EF\u4F5C\u4E3A\u9ED8\u8BA4/\u9009\u62E9\u5019\u9009\uFF1B\u8F6F\u4E0B\u7EBFfalse\u4E0D\u4EE3\u8868\u539F\u5382\u5DF2\u505C\u6B62\u624B\u52A8\u8C03\u7528" }, reasons: { type: "array", items: { type: "string" } }, manualOnly: { type: "boolean" }, retiredAt: { type: "string", description: "\u5B98\u7F51\u786E\u8BA4\u7684UTC\u9000\u5F79\u65E5\uFF0C\u8C03\u7528\u65F6\u5B9E\u65F6\u751F\u6548" }, modelRef: { type: ["string", "null"] } }, additionalProperties: false, description: "V2\u7CBE\u786E\u7ED1\u5B9A\u4E0E\u534F\u8BAE\u51C6\u5165\u8BCA\u65AD\uFF1B\u4E0D\u80FD\u7531\u7528\u6237\u8986\u5199\u89E3\u9664\uFF0CmanualOnly\u4E0D\u53C2\u4E0ESmart\u63A8\u65AD" },
@@ -7806,7 +8565,7 @@ var providerModelSchema = {
     adapterRequiredClientVersion: { type: "string", description: "\u8C03\u7528\u6B64\u578B\u53F7\u534F\u8BAE\u9002\u914D\u5668\u7684\u6700\u4F4E\u5BA2\u6237\u7AEF\u7248\u672C" },
     maxOutputTokens: {
       type: "number",
-      description: "\u65E7\u5BA2\u6237\u7AEF\u517C\u5BB9\u526F\u672C\uFF1B\u65B0\u6A21\u578B\u89C4\u683C\u4EE5 ModelSpec.spec.maxOutputTokens \u4E3A\u51C6\u3002",
+      description: "\u63A5\u5165\u9762\u58F0\u660E\u7684\u5355\u6B21\u8F93\u51FA\u4E0A\u9650\uFF1A\u51FA\u7AD9\u51C6\u5165\u6309\u5B83\u4E0E\u7528\u6237\u8986\u76D6\u4E2D\u8F83\u5C0F\u7684\u503C\u62D2\u7EDD\u8D85\u9650\u8BF7\u6C42\uFF0C\u4F1A\u8BDD\u53D6\u5B83\u4E0E ModelSpec.spec.maxOutputTokens \u4E2D\u8F83\u5C0F\u7684\u503C\uFF1B\u89C4\u683C\u66F4\u5927\u65F6\u4E0D\u4F1A\u653E\u5BBD\u5B83\u3002",
       minimum: 0
     },
     capabilities: {
@@ -7894,7 +8653,7 @@ var providerModelSchema = {
     },
     extra: {
       type: "object",
-      description: "\u63A5\u5165\u9762\u7279\u5B9A\u5F00\u653E\u914D\u7F6E\uFF1BmodelOrigin \u63CF\u8FF0\u771F\u5B9E\u539F\u5382\u8EAB\u4EFD\uFF0Cspeech \u63CF\u8FF0\u53EF\u8DE8\u6A21\u578B\u7248\u672C\u590D\u7528\u7684\u8BED\u97F3\u534F\u8BAE\u80FD\u529B\uFF0Creasoning \u53EA\u80FD\u6536\u7D27 ModelSpec \u5408\u540C\uFF0CthinkingRoundTrip \u58F0\u660E Provider \u539F\u751F\u56DE\u653E\u7B56\u7565\uFF08Anthropic \u5F53\u524D\u5DE5\u5177\u8F6E\u6216 Responses \u540C\u6743\u5A01\u5386\u53F2\uFF09\uFF0CthinkingToolTurnValidation \u662F\u4EC5\u517C\u5BB9\u8BFB\u53D6\u4E14\u88AB\u8FD0\u884C\u65F6\u5FFD\u7565\u7684\u65E7\u5B57\u6BB5\uFF0CserverSideWebSearch \u58F0\u660E\u63A5\u5165\u9762\u662F\u5426\u652F\u6301 LLM API \u670D\u52A1\u7AEF WebSearch\uFF08desirecore-cloud \u7531 /me/models \u9010\u6A21\u578B\u4E0B\u53D1\uFF09\uFF0CthinkingOnly \u7531 ModelSpec enrich \u590D\u5236\u800C\u6765\u3001\u63CF\u8FF0\u6A21\u578B\u662F\u5426\u5F3A\u5236\u601D\u8003\uFF0CadaptiveThinking \u63CF\u8FF0 Anthropic \u6A21\u578B\u662F\u5426\u53EA\u63A5\u53D7 adaptive thinking \u7EBF\u4E0A\u5F62\u6001\uFF0CsamplingParametersDeprecated / forcedToolChoiceUnsupported \u63CF\u8FF0\u6A21\u578B\u62D2\u7EDD\u91C7\u6837\u53C2\u6570 / \u5F3A\u5236\u5DE5\u5177\u9009\u62E9\uFF0CinferredRouting \u662F\u672C\u5730 Provider \u672A\u547D\u4E2D\u7CBE\u786E\u89C4\u683C\u65F6\u7684\u91CF\u7EA7\u542F\u53D1\u5F0F\u5F71\u5B50\u8DEF\u7531\u4FE1\u606F\u3002",
+      description: "\u63A5\u5165\u9762\u7279\u5B9A\u5F00\u653E\u914D\u7F6E\uFF1BmodelOrigin \u63CF\u8FF0\u771F\u5B9E\u539F\u5382\u8EAB\u4EFD\uFF0Cspeech \u63CF\u8FF0\u53EF\u8DE8\u6A21\u578B\u7248\u672C\u590D\u7528\u7684\u8BED\u97F3\u534F\u8BAE\u80FD\u529B\uFF0Creasoning \u53EA\u80FD\u6536\u7D27 ModelSpec \u5408\u540C\uFF0CthinkingRoundTrip \u63A5\u53D7\u540E\u53F0\u4E24\u5B57\u6BB5\u56DE\u4F20\u7B56\u7565\uFF08\u534F\u8BAE\u7EE7\u627F\u6A21\u578B\uFF09\u6216\u65E7\u56DB\u5B57\u6BB5 Provider \u56DE\u653E\u5408\u540C\uFF08Anthropic \u5F53\u524D\u5DE5\u5177\u8F6E\u6216 Responses \u540C\u6743\u5A01\u5386\u53F2\uFF09\uFF0CthinkingToolTurnValidation \u662F\u4EC5\u517C\u5BB9\u8BFB\u53D6\u4E14\u88AB\u8FD0\u884C\u65F6\u5FFD\u7565\u7684\u65E7\u5B57\u6BB5\uFF0CserverSideWebSearch \u58F0\u660E\u63A5\u5165\u9762\u662F\u5426\u652F\u6301 LLM API \u670D\u52A1\u7AEF WebSearch\uFF08desirecore-cloud \u7531 /me/models \u9010\u6A21\u578B\u4E0B\u53D1\uFF09\uFF0CthinkingOnly \u7531 ModelSpec enrich \u590D\u5236\u800C\u6765\u3001\u63CF\u8FF0\u6A21\u578B\u662F\u5426\u5F3A\u5236\u601D\u8003\uFF0CadaptiveThinking \u63CF\u8FF0 Anthropic \u6A21\u578B\u662F\u5426\u53EA\u63A5\u53D7 adaptive thinking \u7EBF\u4E0A\u5F62\u6001\uFF0CsamplingParametersDeprecated / forcedToolChoiceUnsupported \u63CF\u8FF0\u6A21\u578B\u62D2\u7EDD\u91C7\u6837\u53C2\u6570 / \u5F3A\u5236\u5DE5\u5177\u9009\u62E9\uFF0CinferredRouting \u662F\u672C\u5730 Provider \u672A\u547D\u4E2D\u7CBE\u786E\u89C4\u683C\u65F6\u7684\u91CF\u7EA7\u542F\u53D1\u5F0F\u5F71\u5B50\u8DEF\u7531\u4FE1\u606F\uFF0CprogressIdleMaxMs \u4E3A\u672C\u63A5\u5165\u9762\u653E\u5BBD\u5355\u6BB5\u65E0\u6709\u6548\u8FDB\u5C55\u4E0A\u9650\uFF08\u53D6\u4E0E\u5168\u5C40 network-health \u503C\u4E2D\u8F83\u5927\u8005\uFF09\u3002",
       properties: {
         apiFormatOverride: { type: "string", description: "Model-specific wire protocol; takes precedence over the provider protocol." },
         endpointPath: { type: "string", pattern: "^/[^/\\\\\\s]\\S*$", description: "Exact cloud request path, appended to gateway baseUrl by compat-proxy. Absent preserves legacy SDK routing." },
@@ -7904,21 +8663,29 @@ var providerModelSchema = {
           required: ["supportedEfforts"],
           if: { required: ["version"] },
           then: versionedReasoningEffortConfigSchema,
-          else: reasoningEffortConfigSchema,
+          else: reasoningEffortConfigSchema2,
           description: "\u7CBE\u786E\u63A5\u5165\u9762\u7684 reasoning effort \u58F0\u660E\u3002\u65E7\u7248\u65E0\u7248\u672C\u58F0\u660E\u5FC5\u987B\u975E\u7A7A\uFF1B\u4E91\u76EE\u5F55 version 1 \u53EF\u7528\u7A7A\u96C6\u5408\u660E\u786E\u53EA\u5141\u8BB8 auto\uFF0C\u4E0D\u80FD\u628A\u672A\u77E5\u6216\u574F\u7248\u672C\u964D\u56DE\u65E7\u58F0\u660E\u3002"
         },
+        anthropicMissingToolThinking: anthropicMissingToolThinkingSchema,
         thinkingRoundTrip: thinkingRoundTripConfigSchema,
         thinkingToolTurnValidation: thinkingToolTurnValidationSchema,
         serverSideWebSearch: serverSideWebSearchConfigSchema,
         modelOrigin: modelOriginSchema,
         speech: speechModelProfileSchema,
+        speechAdapter: speechAdapterRefSchema,
+        mediaGeneration: mediaGenerationProfileSchema,
         // 运行时（resolver / smart-routing / 前端档位胶囊）读的就是这一份副本
         thinkingOnly: thinkingOnlySchema,
         adaptiveThinking: adaptiveThinkingSchema,
         samplingParametersDeprecated: samplingParametersDeprecatedSchema,
         forcedToolChoiceUnsupported: forcedToolChoiceUnsupportedSchema,
+        compactBrowserActSchema: {
+          type: "boolean",
+          description: "\u5F53\u524D Anthropic Messages \u63A5\u5165\u9762\u662F\u5426\u9700\u8981\u7D27\u51D1\u7684\u5185\u7F6E BrowserAct \u5DE5\u5177\u58F0\u660E\u3002true \u5C06\u6309\u9700\u52A8\u4F5C\u7684\u67E5\u8BE2\u79FB\u5165\u8BF4\u660E\u5E76\u5C55\u5F00\u6EDA\u8F6E\u6761\u4EF6\uFF0Cfalse \u4FDD\u6301\u6807\u51C6\u58F0\u660E\uFF0C\u7F3A\u7701\u53EA\u5728\u5DF2\u9A8C\u8BC1\u7684\u5B98\u65B9\u4E91\u7EBF\u8DEF\u542F\u7528\u3002\u4E0A\u6E38\u6A21\u578B ID \u88AB\u8986\u5199\u65F6\u4E0D\u6CBF\u7528\u3002\u6267\u884C\u6821\u9A8C\u4FDD\u6301\u5B8C\u6574\u3002"
+        },
         thinkingDefault: thinkingDefaultSchema,
-        inferredRouting: inferredRoutingSchema
+        inferredRouting: inferredRoutingSchema,
+        progressIdleMaxMs: progressIdleMaxMsDeclarationSchema
       },
       additionalProperties: true
     },
@@ -7936,6 +8703,10 @@ var providerModelSchema = {
       type: "object",
       description: "\u7528\u6237\u624B\u52A8\u8986\u5199\u7684\u5B57\u6BB5\u503C\u3002\u540C\u6B65\u65F6\u4E0D\u4F1A\u88AB pi-ai \u6570\u636E\u8986\u76D6\u3002\u4EC5\u5305\u542B\u7528\u6237\u5B9E\u9645\u4FEE\u6539\u8FC7\u7684\u5B57\u6BB5\u3002",
       properties: {
+        codexFastMode: {
+          type: "boolean",
+          description: "\u5BF9\u5F53\u524D\u6A21\u578B\u542F\u7528 Codex \u5FEB\u901F\u6A21\u5F0F\uFF0C\u4F7F\u7528\u539F\u751F priority \u670D\u52A1\u5C42\u7EA7\u5E76\u589E\u52A0\u5957\u9910\u989D\u5EA6\u6D88\u8017\uFF1B\u4EC5 openai-codex-responses \u63A5\u5165\u751F\u6548\uFF0C\u7F3A\u7701\u5173\u95ED\u3002\u4E0E\u63A8\u7406\u6DF1\u5EA6\u72EC\u7ACB\uFF0C\u5177\u4F53\u53EF\u7528\u6027\u7531\u4E0A\u6E38\u5957\u9910\u548C\u6A21\u578B\u51B3\u5B9A\u3002"
+        },
         apiModelId: {
           type: "string",
           description: "\u7528\u6237\u81EA\u5B9A\u4E49\u7684 API \u6A21\u578B ID\uFF0C\u5B9E\u9645\u4F20\u9012\u7ED9\u4E0A\u6E38 API \u7684 model \u53C2\u6570\u3002\u8BBE\u7F6E\u540E\u66FF\u4EE3 modelName \u4F5C\u4E3A API \u8C03\u7528\u53C2\u6570\u3002"
@@ -7997,6 +8768,17 @@ var providerModelSchema = {
   },
   additionalProperties: false
 };
+var providerRequestTimeoutsSchema = {
+  type: "object",
+  description: "\u8BE5\u63A5\u5165\u5B9E\u4F8B\u7684\u8BF7\u6C42\u8D85\u65F6\u8986\u76D6\uFF1B\u7701\u7565\u5B57\u6BB5\u7EE7\u627F\u5168\u5C40\u7F51\u7EDC\u5065\u5EB7\u914D\u7F6E\uFF0C0 \u8868\u793A\u4E0D\u8BBE\u8BE5\u9636\u6BB5\u4E0A\u9650\u3002\u4E0D\u4F1A\u63D0\u9AD8\u6A21\u578B\u5B9E\u9645\u5E76\u53D1\u80FD\u529B\uFF0C\u4E5F\u4E0D\u4F1A\u8986\u76D6\u4E0A\u6E38\u7F51\u5173\u81EA\u8EAB\u7684\u8D85\u65F6\u3002",
+  properties: {
+    upstreamHeadersTimeoutMs: { type: "integer", minimum: 0, maximum: MAX_NODE_TIMER_DELAY_MS, description: "\u7B49\u5F85\u4E0A\u6E38\u54CD\u5E94\u5934\u7684\u4E0A\u9650\uFF08\u6BEB\u79D2\uFF09\uFF1B0 \u5173\u95ED\u6574\u4E2A\u54CD\u5E94\u5934\u9636\u6BB5\u7A97\u53E3\uFF1B\u4E0D\u6539\u53D8\u6536\u5230\u54CD\u5E94\u5934\u540E\u7684\u9996\u5B57\u8282\u7A97\u53E3\u3002" },
+    firstByteTimeoutMs: { type: "integer", minimum: 0, maximum: MAX_NODE_TIMER_DELAY_MS, description: "\u6536\u5230\u54CD\u5E94\u5934\u540E\u7B49\u5F85\u9996\u5B57\u8282\u7684\u4E0A\u9650\uFF08\u6BEB\u79D2\uFF09\uFF1B0 \u4E0D\u9650\u3002\u9996\u6BB5\u6709\u6548\u5185\u5BB9\u53E6\u53D7 progressIdleMaxMs \u7EA6\u675F\u3002" },
+    streamIdleTimeoutMs: { type: "integer", minimum: 0, maximum: MAX_NODE_TIMER_DELAY_MS, description: "\u6D41\u5F0F\u5B57\u8282\u95F4\u9694\u4E0A\u9650\uFF08\u6BEB\u79D2\uFF09\uFF1B0 \u4E0D\u9650\uFF0C\u8BED\u4E49\u8FDB\u5C55\u4E0A\u9650\u72EC\u7ACB\u3002" },
+    progressIdleMaxMs: { type: "integer", minimum: 0, maximum: MAX_NODE_TIMER_DELAY_MS, description: "\u8FDE\u7EED\u6CA1\u6709\u6709\u6548\u6A21\u578B\u8FDB\u5C55\u7684\u4E0A\u9650\uFF08\u6BEB\u79D2\uFF09\uFF1B0 \u4E0D\u9650\u3002\u663E\u5F0F\u914D\u7F6E\u4F18\u5148\u4E8E\u6A21\u578B extra \u7684\u653E\u5BBD\u58F0\u660E\uFF1B\u4E0D\u5173\u95ED\u65AD\u7EBF\u68C0\u6D4B\u548C\u7528\u6237\u53D6\u6D88\u3002" }
+  },
+  additionalProperties: false
+};
 var computeProviderSchema = {
   type: "object",
   required: ["id", "provider", "label", "baseUrl", "apiKeyRef", "apiKeyVerified", "enabled", "status", "services", "models"],
@@ -8019,7 +8801,7 @@ var computeProviderSchema = {
     },
     apiFormat: {
       type: "string",
-      description: "API \u534F\u8BAE\u683C\u5F0F\uFF0C\u51B3\u5B9A HTTP \u8BF7\u6C42\u7684 URL \u8DEF\u5F84\u548C body \u7ED3\u6784\u3002\u5E38\u89C1\u503C\uFF1Aopenai-completions\u3001anthropic-messages\u3001openai-responses\u3001google-generative-ai",
+      description: "API \u534F\u8BAE\u683C\u5F0F\uFF0C\u51B3\u5B9A HTTP \u8BF7\u6C42\u7684 URL \u8DEF\u5F84\u548C body \u7ED3\u6784\u3002\u5E38\u89C1\u503C\uFF1Aopenai-completions\u3001anthropic-messages\u3001openai-responses\u3001google-generative-ai\u3001system-one\uFF08\u7C7B\u578B\u5316\u51B3\u7B56\uFF09",
       default: "openai-completions"
     },
     maxConcurrentRequests: {
@@ -8034,11 +8816,13 @@ var computeProviderSchema = {
       maximum: 1e4,
       description: "\u8BE5 Provider \u5B9E\u4F8B\u8FBE\u5230\u5E76\u53D1\u4E0A\u9650\u540E\u5141\u8BB8\u7B49\u5F85\u7684 LLM \u8BF7\u6C42\u6570\u30020 \u8868\u793A\u4E0D\u6392\u961F\u3001\u6EE1\u8F7D\u65F6\u7ACB\u5373\u8FD4\u56DE\u7ED3\u6784\u5316\u9650\u6D41\u9519\u8BEF\uFF1B\u672A\u8BBE\u7F6E\u9ED8\u8BA4 100\u3002\u4EC5\u5728 maxConcurrentRequests \u4E3A\u6B63\u6574\u6570\u65F6\u751F\u6548\u3002"
     },
+    requestScheduling: providerRequestSchedulingSchema,
+    requestTimeouts: providerRequestTimeoutsSchema,
     requestQueueTimeoutMs: {
       type: "integer",
-      minimum: 1e3,
+      minimum: 0,
       maximum: 36e5,
-      description: "\u8BE5 Provider \u5B9E\u4F8B\u7684\u5355\u4E2A LLM \u8BF7\u6C42\u6700\u957F\u6392\u961F\u65F6\u95F4\uFF08\u6BEB\u79D2\uFF09\u3002\u8D85\u65F6\u540E\u8BF7\u6C42\u4F1A\u7ACB\u5373\u51FA\u961F\u5E76\u8FD4\u56DE\u7ED3\u6784\u5316\u9650\u6D41\u9519\u8BEF\uFF1B\u672A\u8BBE\u7F6E\u9ED8\u8BA4 120000\u3002\u4EC5\u5728 maxConcurrentRequests \u4E3A\u6B63\u6574\u6570\u65F6\u751F\u6548\u3002"
+      description: "\u8BE5 Provider \u5B9E\u4F8B\u7684\u5355\u4E2A LLM \u8BF7\u6C42\u6700\u957F\u6392\u961F\u65F6\u95F4\uFF08\u6BEB\u79D2\uFF09\uFF0C0 \u8868\u793A\u4E0D\u9650\u7B49\u5F85\u3001\u4ECD\u53EF\u53D6\u6D88\u3002\u8D85\u65F6\u540E\u8BF7\u6C42\u4F1A\u7ACB\u5373\u51FA\u961F\u5E76\u8FD4\u56DE\u7ED3\u6784\u5316\u9650\u6D41\u9519\u8BEF\uFF1B\u672A\u8BBE\u7F6E\u9ED8\u8BA4 120000\u3002\u4EC5\u5728 maxConcurrentRequests \u4E3A\u6B63\u6574\u6570\u65F6\u751F\u6548\u3002"
     },
     apiKeyRef: {
       type: "string",
@@ -8047,7 +8831,7 @@ var computeProviderSchema = {
     credentialMode: {
       type: "string",
       enum: ["required", "none", "managed"],
-      description: "\u51ED\u636E\u6A21\u5F0F\uFF1Arequired \u8868\u793A\u5FC5\u987B\u914D\u7F6E API Key\uFF1Bnone \u8868\u793A\u672C\u5730/\u65E0\u9274\u6743\u670D\u52A1\u65E0\u9700\u5BC6\u94A5\uFF1Bmanaged \u8868\u793A\u51ED\u636E\u7531\u767B\u5F55\u6001\u6216\u5916\u90E8\u8FD0\u884C\u65F6\u6258\u7BA1\u3002\u65E7\u914D\u7F6E\u672A\u58F0\u660E\u65F6\uFF0COllama \u81EA\u52A8\u6309 none \u517C\u5BB9\uFF0C\u5B58\u5728 credentialSource \u7684 Provider \u81EA\u52A8\u6309 managed \u517C\u5BB9\uFF0C\u5176\u4F59\u6309 required\u3002"
+      description: "\u51ED\u636E\u6A21\u5F0F\uFF1Arequired \u8868\u793A\u5FC5\u987B\u914D\u7F6E API Key\uFF1Bnone \u8868\u793A\u672C\u5730/\u65E0\u9274\u6743\u670D\u52A1\u65E0\u9700\u5BC6\u94A5\uFF1Bmanaged \u8868\u793A\u51ED\u636E\u7531\u767B\u5F55\u6001\u6216\u5916\u90E8\u8FD0\u884C\u65F6\u6258\u7BA1\u3002\u65E7\u914D\u7F6E\u672A\u58F0\u660E\u65F6\uFF0COllama \u4E0E\u672C\u5730 Whisper \u81EA\u52A8\u6309 none \u517C\u5BB9\uFF0C\u5B58\u5728 credentialSource \u7684 Provider \u81EA\u52A8\u6309 managed \u517C\u5BB9\uFF0C\u5176\u4F59\u6309 required\u3002"
     },
     apiKeyVerified: {
       type: "boolean",
@@ -8060,7 +8844,7 @@ var computeProviderSchema = {
     userEnablement: {
       type: "string",
       enum: ["enabled", "disabled"],
-      description: "\u7528\u6237\u5BF9\u542F\u505C\u7684\u660E\u786E\u9009\u62E9\uFF0C\u53EA\u7531\u7528\u6237\u52A8\u4F5C\u5199\u5165\uFF1A\u663E\u5F0F\u542F\u505C\uFF08PUT /api/compute/providers/:id \u643A\u5E26 enabled\uFF0C\u8D44\u6E90\u9762\u677F\u6258\u7BA1 Provider \u8BE6\u60C5\u9875\u7684\u542F\u505C\u5F00\u5173\u5373\u8D70\u6B64\u7AEF\u70B9\uFF1BManageCompute set_enabled\uFF09\u4E0E\u5E94\u7528\u5185\u4E3B\u52A8\u767B\u5F55\uFF08Claude \u515C\u5E95 OAuth / setup-token\u3001Copilot \u767B\u5F55\uFF0C\u6E05\u9664 disabled\uFF09\uFF1B\u68C0\u6D4B\u5468\u671F\u4E0E\u9884\u7F6E\u5408\u5E76\u90FD\u4E0D\u6539\u5199\u3002\u7F3A\u7701\u8868\u793A\u7528\u6237\u672A\u8868\u6001\uFF1A\u51ED\u636E\u6258\u7BA1\u7684 Provider\uFF08\u6709 credentialSource\uFF09\u51ED\u636E\u53EF\u7528\u5373\u81EA\u52A8\u542F\u7528\u3001\u5931\u6548\u5373\u505C\u7528\u3002disabled\uFF1A\u68C0\u6D4B\u5468\u671F\u4E0D\u518D\u81EA\u52A8\u542F\u7528\uFF0C\u76F4\u5230\u7528\u6237\u91CD\u65B0\u542F\u7528\u3002enabled\uFF1A\u51ED\u636E\u5931\u6548\u65F6\u4ECD\u6682\u65F6\u505C\u7528\uFF0C\u6062\u590D\u540E\u81EA\u52A8\u542F\u7528\uFF0C\u4E0E\u7F3A\u7701\u76F8\u540C\uFF1B\u51ED\u636E\u672A\u8FDE\u63A5\u65F6\u663E\u5F0F\u542F\u7528\u53EA\u8BB0\u5F55\u672C\u5B57\u6BB5\uFF0Cenabled \u4FDD\u6301 false\uFF0C\u7531\u68C0\u6D4B\u5468\u671F\u5728\u51ED\u636E\u53EF\u7528\u540E\u542F\u7528\u3002\u53EA\u63CF\u8FF0\u610F\u56FE\uFF0C\u4E0D\u4EE3\u8868\u51ED\u636E\u662F\u5426\u53EF\u7528\uFF1B\u53EF\u7528\u6027\u770B status"
+      description: "\u7528\u6237\u5BF9\u542F\u505C\u7684\u660E\u786E\u9009\u62E9\uFF0C\u53EA\u7531\u7528\u6237\u52A8\u4F5C\u5199\u5165\uFF1A\u663E\u5F0F\u542F\u505C\uFF08PUT /api/compute/providers/:id \u643A\u5E26 enabled\uFF0C\u8D44\u6E90\u9762\u677F\u6258\u7BA1 Provider \u8BE6\u60C5\u9875\u7684\u542F\u505C\u5F00\u5173\u5373\u8D70\u6B64\u7AEF\u70B9\uFF1BManageCompute set_enabled\uFF09\uFF1B\u6258\u7BA1\u65B9\u7684\u72B6\u6001\u540C\u6B65\u4E0E\u9884\u7F6E\u5408\u5E76\u90FD\u4E0D\u6539\u5199\u3002\u7F3A\u7701\u8868\u793A\u7528\u6237\u672A\u8868\u6001\uFF1A\u51ED\u636E\u6258\u7BA1\u7684 Provider\uFF08\u6709 credentialSource\uFF09\u51ED\u636E\u53EF\u7528\u5373\u81EA\u52A8\u542F\u7528\u3001\u5931\u6548\u5373\u505C\u7528\u3002disabled\uFF1A\u68C0\u6D4B\u5468\u671F\u4E0D\u518D\u81EA\u52A8\u542F\u7528\uFF0C\u76F4\u5230\u7528\u6237\u91CD\u65B0\u542F\u7528\u3002enabled\uFF1A\u51ED\u636E\u5931\u6548\u65F6\u4ECD\u6682\u65F6\u505C\u7528\uFF0C\u6062\u590D\u540E\u81EA\u52A8\u542F\u7528\uFF0C\u4E0E\u7F3A\u7701\u76F8\u540C\uFF1B\u51ED\u636E\u672A\u8FDE\u63A5\u65F6\u663E\u5F0F\u542F\u7528\u53EA\u8BB0\u5F55\u672C\u5B57\u6BB5\uFF0Cenabled \u4FDD\u6301 false\uFF0C\u7531\u68C0\u6D4B\u5468\u671F\u5728\u51ED\u636E\u53EF\u7528\u540E\u542F\u7528\u3002\u53EA\u63CF\u8FF0\u610F\u56FE\uFF0C\u4E0D\u4EE3\u8868\u51ED\u636E\u662F\u5426\u53EF\u7528\uFF1B\u53EF\u7528\u6027\u770B status"
     },
     status: {
       type: "string",
@@ -8249,6 +9033,7 @@ var computeProviderSchema = {
       description: "Cloud model codes omitted due to unsupported explicit protocols or invalid endpoints. Explicit requests must fail without protocol fallback."
     },
     cloudAccountId: { type: "string", maxLength: 256, description: "\u540E\u53F0\u6388\u6743\u8D26\u53F7\u7684\u4E0D\u900F\u660E\u6807\u8BC6\uFF0C\u4EC5\u5173\u8054\u540C\u8D26\u53F7\u914D\u989D\uFF0C\u4E0D\u662F\u51ED\u636E" },
+    cloudCredentialOwner: { type: "string", description: "\u672C\u673A\u5DF2\u63A5\u53D7\u4E91\u51ED\u636E\u7684\u767B\u5F55owner\u4E0D\u900F\u660E\u8EAB\u4EFD\uFF1B\u540C\u503Ctoken\u91CD\u65B0\u767B\u5F55\u4E5F\u53D8\u5316\uFF0C\u7528\u4E8E\u9632\u6B62\u7A7AKey\u5019\u9009\u590D\u7528\u5176\u4ED6\u8EAB\u4EFD\u7684\u65E7\u51ED\u636E" },
     cloudCatalog: {
       type: "object",
       additionalProperties: false,
@@ -8284,7 +9069,33 @@ var computeProviderSchema = {
       // 新类型都必须先发支持它的客户端，否则老客户端把「已知字段的非法枚举值」判为结构性错误而
       // 拒绝整份预设合并（"毒丸"）。开放集下，客户端遇到不认识的值时该 provider 优雅降级即可。
       type: "string",
-      description: "\u51ED\u8BC1\u6258\u7BA1\u6765\u6E90\uFF08\u5F00\u653E\u96C6\uFF0C\u4E0D\u786C\u679A\u4E3E\u4EE5\u4FDD\u5411\u540E\u517C\u5BB9\uFF09\u3002\u5DF2\u77E5\u503C\uFF1Acodex-cli\uFF08\u5BC6\u94A5\u7531\u672C\u5730 Codex CLI \u51ED\u8BC1\u68C0\u6D4B\u5668\u6258\u7BA1\uFF1A\u8BFB\u53D6 ~/.codex/auth.json\uFF0C\u81EA\u52A8\u5237\u65B0\u5E76\u5199\u56DE\uFF0Cfresh access token \u540C\u6B65\u5230 secrets.json\uFF09\uFF1Bclaude-oauth\uFF08Claude \u8BA2\u9605\u63A5\u5165\uFF0C\u7531 claude-auth \u68C0\u6D4B\u5668\u6258\u7BA1\u2014\u2014\u9996\u9009\u590D\u7528\u672C\u673A Claude Code \u767B\u5F55\uFF08SDK \u81EA\u8BFB\uFF0C\u4E0D\u5199\u4E0D\u5237\u65B0\uFF09\uFF0C\u6216\u5E94\u7528\u5185 OAuth / setup-token \u515C\u5E95\uFF08\u51ED\u8BC1\u5B58 DesireCore \u6570\u636E\u6839\u76EE\u5F55\u4E0B\u7684 config/claude-oauth.json\uFF09\uFF1B\u6A21\u578B\u8C03\u7528\u7ECF compat-proxy \u5185 claude-sdk-backend \u8D70 @anthropic-ai/claude-agent-sdk\uFF0C\u4E0D\u76F4\u8FDE\uFF09\uFF1Bgithub-copilot\uFF08GitHub Copilot \u8BA2\u9605\u63A5\u5165\uFF0C\u7531 copilot-auth \u68C0\u6D4B\u5668\u6258\u7BA1\u2014\u2014GitHub Device Flow \u767B\u5F55\uFF0C\u957F\u671F GitHub OAuth token \u5B58 config/copilot-oauth.json\uFF0C\u5B9A\u671F\u4EA4\u6362\u7EA6 30 \u5206\u949F\u6709\u6548\u7684 Copilot session token \u5199\u5165 secrets.json\uFF1B\u6A21\u578B\u8C03\u7528\u5E26 Copilot \u534F\u8BAE headers \u76F4\u8FDE\u4EA4\u6362\u54CD\u5E94 endpoints.api \u6307\u5B9A\u57DF\u540D\uFF0C\u6A21\u578B\u5217\u8868\u7531 /models \u52A8\u6001\u53D1\u73B0\uFF09\u3002\u4E09\u8005 UI \u5747\u9690\u85CF apiKey \u8F93\u5165\u6846\u4E0E\u7F16\u8F91\u5165\u53E3\uFF0C\u53EA\u5728\u8BE6\u60C5\u9875\u4FDD\u7559\u542F\u505C\u5F00\u5173\uFF08\u5199 userEnablement\uFF0C\u5F00\u5173\u4F4D\u7F6E\u8868\u793A\u7528\u6237\u610F\u56FE\uFF0C\u51ED\u636E\u8FDE\u63A5\u72B6\u6001\u5355\u72EC\u5C55\u793A\uFF09\uFF1Bstatus \u7531\u68C0\u6D4B\u5668\u7EF4\u62A4\uFF0C\u4E0D\u4ECE secrets.json \u6B8B\u7559\u5BC6\u94A5\u91CD\u7B97\uFF1Bkey-verifier \u8DF3\u8FC7 HTTP \u63A2\u9488\u3002\u65B0\u51ED\u636E\u6E90\u7C7B\u578B\u4F1A\u6301\u7EED\u589E\u52A0\uFF1A\u5BA2\u6237\u7AEF SUPPORTED_CREDENTIAL_SOURCES \u672A\u8986\u76D6\u7684\u503C \u2192 \u8BE5 provider \u4F18\u96C5\u964D\u7EA7\uFF08\u524D\u7AEF\u6807\u300C\u9700\u66F4\u65B0\u5BA2\u6237\u7AEF\u300D\u3001\u4E0D\u8FDB\u6A21\u578B\u9009\u62E9\u5668\uFF09\uFF0C\u4E0D\u5D29\u6E83\u3001\u4E0D\u963B\u65AD\u6574\u4EFD\u9884\u8BBE\u5408\u5E76"
+      description: "\u51ED\u8BC1\u6258\u7BA1\u6765\u6E90\uFF08\u5F00\u653E\u96C6\uFF0C\u4E0D\u786C\u679A\u4E3E\u4EE5\u4FDD\u5411\u540E\u517C\u5BB9\uFF09\u3002\u5DF2\u77E5\u503C\uFF1Aplugin:<Provider ID>\uFF08\u63D2\u4EF6\u6258\u7BA1\u7684 Provider\uFF0C\u7531\u901A\u7528\u6258\u7BA1\u63D0\u4F9B\u65B9\u7EF4\u62A4\uFF0CADR-376\uFF1B\u968F\u5305\u7684 GitHub Copilot \u4E0E ChatGPT Codex \u8BA2\u9605\u63D2\u4EF6\u4E5F\u8D70\u8FD9\u6761\uFF0CADR-378\uFF09\uFF1Bclaude-oauth\u3001github-copilot\u3001codex-cli\uFF08\u5DF2\u9000\u5F79\u7684\u5185\u7F6E\u8BA2\u9605\u6765\u6E90\uFF1A\u5BF9\u5E94\u5B9E\u73B0\u5DF2\u79FB\u51FA\u672C\u4F53\uFF0C\u5B58\u91CF\u6761\u76EE\u542F\u52A8\u65F6\u505C\u7528\uFF0C\u7B49\u5F85\u58F0\u660E replacesBuiltinCredentialSource \u7684\u63D2\u4EF6\u627F\u63A5\uFF0C\u51FA\u7AD9 fail closed\uFF09\u3002\u6258\u7BA1\u6765\u6E90\u7684 UI \u5747\u9690\u85CF apiKey \u8F93\u5165\u6846\u4E0E\u7F16\u8F91\u5165\u53E3\uFF0C\u53EA\u5728\u8BE6\u60C5\u9875\u4FDD\u7559\u542F\u505C\u5F00\u5173\uFF08\u5199 userEnablement\uFF0C\u5F00\u5173\u4F4D\u7F6E\u8868\u793A\u7528\u6237\u610F\u56FE\uFF0C\u51ED\u636E\u8FDE\u63A5\u72B6\u6001\u5355\u72EC\u5C55\u793A\uFF09\uFF1Bstatus \u7531\u6258\u7BA1\u65B9\u7EF4\u62A4\uFF0C\u4E0D\u4ECE secrets.json \u6B8B\u7559\u5BC6\u94A5\u91CD\u7B97\uFF1Bkey-verifier \u8DF3\u8FC7 HTTP \u63A2\u9488\u3002\u65B0\u51ED\u636E\u6E90\u7C7B\u578B\u4F1A\u6301\u7EED\u589E\u52A0\uFF1A\u5BA2\u6237\u7AEF SUPPORTED_CREDENTIAL_SOURCES \u672A\u8986\u76D6\u7684\u503C \u2192 \u8BE5 provider \u4F18\u96C5\u964D\u7EA7\uFF08\u524D\u7AEF\u6807\u300C\u9700\u66F4\u65B0\u5BA2\u6237\u7AEF\u300D\u3001\u4E0D\u8FDB\u6A21\u578B\u9009\u62E9\u5668\uFF09\uFF0C\u4E0D\u5D29\u6E83\u3001\u4E0D\u963B\u65AD\u6574\u4EFD\u9884\u8BBE\u5408\u5E76"
+    },
+    wireCompat: providerWireCompatDeclarationSchema,
+    managedBy: managedProviderOwnershipSchema,
+    retiredReplacement: {
+      type: "object",
+      required: ["providerId", "migratedAt", "unmatched"],
+      additionalProperties: false,
+      properties: {
+        providerId: { type: "string", description: "\u627F\u63A5\u5B83\u7684\u63D2\u4EF6\u6258\u7BA1 Provider ID\u3002" },
+        migratedAt: { type: "string", description: "\u5B8C\u6210\u6539\u6307\u7684\u65F6\u95F4\uFF08ISO 8601\uFF09\u3002" },
+        unmatched: {
+          type: "array",
+          maxItems: 500,
+          items: {
+            type: "object",
+            required: ["scope", "model"],
+            additionalProperties: false,
+            properties: {
+              scope: { type: "string", description: "\u6CA1\u80FD\u81EA\u52A8\u6539\u6307\u7684\u7ED1\u5B9A\uFF1Aagent:<Agent ID> \u6216 default:<\u9ED8\u8BA4\u670D\u52A1\u952E>\u3002" },
+              model: { type: "string", description: "\u672A\u80FD\u6539\u6307\u7684\u539F\u6A21\u578B\u540D\u3002\u5386\u53F2\u8BB0\u5F55\u672A\u4FDD\u5B58\u6A21\u578B\u540D\u65F6\u53EF\u4E3A\u7A7A\u3002" }
+            }
+          },
+          description: "\u7F3A\u540C\u540D\u6A21\u578B\u6216\u5199\u5165\u53D7\u963B\u3001\u4ECD\u6307\u5411\u6B64\u65E7 Provider \u7684\u7ED1\u5B9A\uFF1B\u7528\u6237\u9700\u8981\u91CD\u65B0\u9009\u62E9\u6A21\u578B\u3002"
+        }
+      },
+      description: "\u9000\u5F79\u7684\u5185\u7F6E\u6258\u7BA1\u6765\u6E90\uFF08\u5982 claude-oauth\uFF09\u5DF2\u7531\u63D2\u4EF6\u627F\u63A5\uFF08ADR-376\uFF09\uFF1A\u53EA\u5728\u9000\u5F79\u6765\u6E90\u7684\u65E7 Provider \u4E0A\u51FA\u73B0\uFF0C\u8BB0\u5F55\u627F\u63A5\u7684\u65B0 Provider \u4E0E\u6CA1\u80FD\u81EA\u52A8\u6539\u6307\u7684\u7ED1\u5B9A\uFF1B\u5B58\u5728\u5373\u8868\u793A\u6539\u6307\u5DF2\u7ECF\u505A\u8FC7\uFF0C\u4E0D\u518D\u91CD\u590D\u3002"
     },
     requiredClientVersion: {
       // 故意不加 pattern：坏格式版本号不应让该 provider 在 merge salvage 中被整个丢弃（结构性错误）；
@@ -8322,6 +9133,17 @@ var serviceMapEntrySchema = {
   },
   additionalProperties: false
 };
+var localServiceMapEntrySchema = {
+  ...serviceMapEntrySchema,
+  properties: {
+    ...serviceMapEntrySchema.properties,
+    mediaSelection: {
+      type: "string",
+      enum: ["user", "automatic"],
+      description: "\u56FE\u7247\u548C\u89C6\u9891\u7684\u9ED8\u8BA4\u6765\u6E90\u3002user \u8868\u793A\u7528\u6237\u4E3B\u52A8\u9009\u5B9A\uFF08\u5305\u62EC\u4E0E\u9884\u7F6E\u540C\u503C\uFF09\uFF0Cautomatic \u8868\u793A\u6309\u8D26\u53F7\u76EE\u5F55\u81EA\u52A8\u7ED1\u5B9A\u3002\u65E7\u6570\u636E\u7F3A\u7701\u65F6\u4E0E\u9884\u7F6E\u5FEB\u7167\u53CA\u65E7\u81EA\u52A8\u7ED1\u5B9A\u6BD4\u8F83\u3002"
+    }
+  }
+};
 var smartProviderPrioritiesSchema = {
   $schema: "http://json-schema.org/draft-07/schema#",
   type: "object",
@@ -8350,8 +9172,8 @@ var computeConfigSchema = {
     },
     defaultServiceMap: {
       type: "object",
-      description: "\u9ED8\u8BA4\u670D\u52A1\u6620\u5C04\uFF1A\u6309\u670D\u52A1\u7C7B\u578B\uFF08\u5982 chat\u3001reasoning\uFF09\u81EA\u52A8\u9009\u62E9\u6A21\u578B\u548C\u63D0\u4F9B\u5546",
-      additionalProperties: serviceMapEntrySchema
+      description: "\u9ED8\u8BA4\u670D\u52A1\u6620\u5C04\uFF1A\u6309\u7528\u9014\u9009\u62E9\u6A21\u578B\u548C\u63D0\u4F9B\u5546\u3002decision \u663E\u5F0F\u7ED1\u5B9A\u901A\u7528\u51B3\u7B56\u6A21\u578B\uFF0C\u7F3A\u7701\u65F6 AI \u5BA1\u6279\u6CBF\u7528 chat \u6A21\u578B",
+      additionalProperties: localServiceMapEntrySchema
     },
     smartProviderPriorities: smartProviderPrioritiesSchema,
     modelAvailabilityPolicy: modelAvailabilityPolicySchema,
@@ -8372,6 +9194,14 @@ var computeConfigSchema = {
     _cloudChatDefault: {
       ...serviceMapEntrySchema,
       description: "\uFF08\u5185\u90E8\uFF09cloud \u540C\u6B65\u4E0A\u6B21\u81EA\u52A8\u5E94\u7528\u7684\u9ED8\u8BA4 chat \u6A21\u578B\uFF08= /api/v1/me/models \u7684 isDefault\uFF09\u3002\u7528\u4E8E\u533A\u5206\u300C\u7528\u6237\u624B\u52A8\u9009\u7684 chat \u9ED8\u8BA4\u300D\u4E0E\u300C\u6211\u4EEC\u81EA\u52A8\u5E94\u7528\u7684\u300D\uFF1A\u5F53 defaultServiceMap.chat \u4ECD\u7B49\u4E8E\u672C\u5B57\u6BB5\uFF08\u6216\u7B49\u4E8E _presetServiceMap.chat / \u672A\u8BBE\u7F6E\uFF09\u65F6\u89C6\u4E3A\u672A\u624B\u52A8\u914D\u7F6E\uFF0C\u4E0B\u6B21\u540C\u6B65\u8DDF\u968F isDefault \u66F4\u65B0\uFF1B\u5426\u5219\u4FDD\u7559\u7528\u6237\u9009\u62E9"
+    },
+    _cloudAsrDefault: {
+      ...serviceMapEntrySchema,
+      description: "\uFF08\u5185\u90E8\uFF09\u5B98\u65B9\u7B97\u529B\u4E0A\u6B21\u81EA\u52A8\u5E94\u7528\u7684\u9ED8\u8BA4\u8BED\u97F3\u8BC6\u522B\u6A21\u578B\u3002\u5B98\u65B9\u540C\u6B65\u53EA\u8865\u9F50\u672A\u8BBE\u7F6E\u6216\u5DF2\u4E0D\u53EF\u7528\u7684\u9884\u7F6E\u548C\u81EA\u52A8\u6620\u5C04\uFF0C\u4FDD\u7559\u53EF\u7528\u7ED1\u5B9A\u53CA\u7528\u6237\u53E6\u9009\u7684\u7ED1\u5B9A\u3002"
+    },
+    _imageGenAutoDefault: {
+      ...serviceMapEntrySchema,
+      description: "\uFF08\u5185\u90E8\uFF09\u9884\u7F6E\u4E0D\u53EF\u7528\u65F6\u81EA\u52A8\u9009\u62E9\u7684\u517C\u5BB9\u4E91\u56FE\u7247\u578B\u53F7\uFF0C\u4E5F\u7528\u4E8E\u8BC6\u522B\u65E7\u7248\u6CA1\u6709\u9009\u62E9\u6765\u6E90\u7684\u6620\u5C04\u3002"
     }
   },
   additionalProperties: false
@@ -8429,7 +9259,7 @@ var createModelSchema = {
       description: "\u8F93\u51FA\u4EF7\u683C\uFF08\u6BCF\u767E\u4E07 token\uFF09\uFF0C\u8D27\u5E01\u5355\u4F4D\u7531\u6240\u5C5E Provider \u7684 priceCurrency \u51B3\u5B9A"
     },
     reasoningEffort: {
-      ...reasoningEffortConfigSchema,
+      ...reasoningEffortConfigSchema2,
       description: "\u8BE5\u7528\u6237\u65B0\u589E\u6A21\u578B\u5728\u5F53\u524D Provider \u63A5\u5165\u9762\u5B9E\u9645\u63A5\u53D7\u7684 reasoning_effort\u3002\u4FDD\u5B58\u65F6\u5199\u5165 models[].extra.reasoning\uFF1B\u7F3A\u7701\u8868\u793A\u6CBF\u7528\u65E7\u7248\u517C\u5BB9\u6620\u5C04\u3002"
     }
   },
@@ -8603,6 +9433,8 @@ function createGitContext(gitBinary) {
   const scratch = (0, import_node_fs2.mkdtempSync)((0, import_node_path2.join)((0, import_node_os.tmpdir)(), "dc-config-runtime-publisher-"));
   const home = (0, import_node_path2.join)(scratch, "home"), template = (0, import_node_path2.join)(scratch, "template"), hooks = (0, import_node_path2.join)(scratch, "hooks");
   for (const path of [home, template, hooks]) (0, import_node_fs2.mkdirSync)(path);
+  const emptyFile = (0, import_node_path2.join)(scratch, "empty");
+  (0, import_node_fs2.writeFileSync)(emptyFile, "", { flag: "wx", mode: 384 });
   const env = Object.fromEntries(
     ["PATH", "Path", "SystemRoot", "windir", "TEMP", "TMP", "TMPDIR"].flatMap((key) => process.env[key] === void 0 ? [] : [[key, process.env[key]]])
   );
@@ -8610,8 +9442,8 @@ function createGitContext(gitBinary) {
     HOME: home,
     USERPROFILE: home,
     XDG_CONFIG_HOME: home,
-    GIT_CONFIG_GLOBAL: import_node_os.devNull,
-    GIT_CONFIG_SYSTEM: import_node_os.devNull,
+    GIT_CONFIG_GLOBAL: emptyFile,
+    GIT_CONFIG_SYSTEM: emptyFile,
     GIT_CONFIG_NOSYSTEM: "1",
     GIT_TEMPLATE_DIR: template,
     GIT_OPTIONAL_LOCKS: "0",
@@ -8640,9 +9472,9 @@ function createGitContext(gitBinary) {
     "-c",
     "maintenance.auto=false",
     "-c",
-    `core.excludesFile=${import_node_os.devNull}`,
+    `core.excludesFile=${emptyFile}`,
     "-c",
-    `core.attributesFile=${import_node_os.devNull}`,
+    `core.attributesFile=${emptyFile}`,
     "-c",
     "protocol.allow=never"
   ];
@@ -8770,7 +9602,8 @@ function publishConfigCenterRuntime(options) {
     const commonDir = plainDirectory(context.run([...sourceGit, "rev-parse", "--path-format=absolute", "--git-common-dir"]).toString("utf8").trim());
     if (overlaps(commonDir, outputDir)) throw new Error("config_center_runtime_output_overlaps_source");
     const assertSource = () => {
-      if (context.run([...sourceGit, "rev-parse", "--show-toplevel"]).toString("utf8").trim() !== sourceDir || context.run([...sourceGit, "rev-parse", "--show-object-format"]).toString("utf8").trim() !== "sha1" || context.run([...sourceGit, "rev-parse", "HEAD"]).toString("utf8").trim() !== options.sourceCommit || context.run([...sourceGit, "status", "--porcelain", "-z", "--untracked-files=all", "--ignore-submodules=all"]).length !== 0) {
+      const topLevel = context.run([...sourceGit, "rev-parse", "--show-toplevel"]).toString("utf8").trim();
+      if (!(0, import_node_path2.isAbsolute)(topLevel) || (0, import_node_path2.resolve)(topLevel) !== sourceDir || context.run([...sourceGit, "rev-parse", "--show-object-format"]).toString("utf8").trim() !== "sha1" || context.run([...sourceGit, "rev-parse", "HEAD"]).toString("utf8").trim() !== options.sourceCommit || context.run([...sourceGit, "status", "--porcelain", "-z", "--untracked-files=all", "--ignore-submodules=all"]).length !== 0) {
         throw new Error("config_center_runtime_source_not_fixed_clean_head");
       }
     };

@@ -31,3 +31,5 @@
 Beta 任务先用可信提交里的 `derive-media-beta.cjs` 改写临时检出：把 `catalog/v2/media-profiles.beta.json` 合并进 V2 目录，重算摘要和版本，再以来源提交的作者与时间生成一个本地提交交给发布工具。这个提交的父提交就是已校验的 main SHA，不会推送到仓库。派生脚本只使用 Node 内建模块，由 `__tests__/media-beta.test.mjs` 覆盖。
 
 Profile 的登记规则见 [`catalog/v2/README.md`](../../catalog/v2/README.md#标准版-beta-的媒体-profile)。
+
+在 Windows 运行发布测试时，Git 使用临时目录中的空配置文件隔离全局配置。Git for Windows 会把盘符路径输出为正斜杠形式，发布器用当前平台的路径规则核对仓库根目录。

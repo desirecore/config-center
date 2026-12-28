@@ -1,8 +1,8 @@
 {
   "formatVersion": 1,
   "profile": "config-center-runtime-publisher-node-cjs-v1",
-  "sourceCommit": "ef8dae564f553bddb6d04f2f4708154c7565d7bf",
-  "sha256": "32cefa568a04801c184f3b3c237cf84c6781aa54f032c665080d828afb984f96",
+  "sourceCommit": "c1eb140d106ea55958869990a839f9e4bbfe3b31",
+  "sha256": "7f62e1ed50543b8a796e88d5f5986ecec79d9bcdfd65b1aa5cc89e625c7e2b85",
   "inputs": [
     {
       "path": "node_modules/ajv-formats/dist/formats.js",
@@ -274,7 +274,7 @@
     },
     {
       "path": "node_modules/fast-uri/index.js",
-      "sha256": "62876e5094b43ba2ba90374613dab4576fd337063dad20b4b07cc5e3a7e2303b"
+      "sha256": "528ad63bf9d97d888d716ea0c7fff01b5d7054980bb671f0353065b7a7e093f4"
     },
     {
       "path": "node_modules/fast-uri/lib/schemes.js",
@@ -282,7 +282,7 @@
     },
     {
       "path": "node_modules/fast-uri/lib/utils.js",
-      "sha256": "610a6cfa7b1c9d5689443b3a3d14af4c24afed51ef5852495ae1489ae455a9f4"
+      "sha256": "f97791a6c193027083b654d7428e0101aa2aaf5c2ab07a813cb8c1bf71d4ceb6"
     },
     {
       "path": "node_modules/json-schema-traverse/index.js",
@@ -290,19 +290,43 @@
     },
     {
       "path": "packages/schemas/src/agent-service/compute-availability.ts",
-      "sha256": "bd1e2b1a940a043f179a634bc863f9aeb4cea8ec7ecb56393c9d0ec69d944ef9"
+      "sha256": "f3711d647287f0383ce6b8cf52c127eaaf6b154e9ea848557a63c59907fb5f96"
     },
     {
       "path": "packages/schemas/src/agent-service/compute.ts",
-      "sha256": "ed8975dc6df3b408e971d4512e674a26db4bbd3d4e38356dd7898485c084296f"
+      "sha256": "78833888f04048607979b3d3a964aaf124f15a8538a39aa32e9b735e36cc773e"
     },
     {
       "path": "packages/schemas/src/agent-service/config-center-runtime.ts",
       "sha256": "92cc8f8deb8cdc8bafb2f5d8fb71ce8026479a8dbf657bf179a864eb03745085"
     },
     {
+      "path": "packages/schemas/src/agent-service/host-configured-provider.ts",
+      "sha256": "ba1946d767bd1abcd8c1b4fb09469430392415537f159f03278fbe976f17c176"
+    },
+    {
+      "path": "packages/schemas/src/agent-service/managed-compute-provider.ts",
+      "sha256": "ac7034808600add788bff77a90d011a47c35ff23453d8092afa273800ebca633"
+    },
+    {
+      "path": "packages/schemas/src/agent-service/media-generation.ts",
+      "sha256": "21862b90e5be8fcf8101712f6a00fe724804c89043ed850cefe03f334ab939a4"
+    },
+    {
+      "path": "packages/schemas/src/agent-service/openai-wire-compat.ts",
+      "sha256": "2a53a7dcc28cda53ca79828ec366319a27bdbfa124659393418d73e40818b00e"
+    },
+    {
+      "path": "packages/schemas/src/agent-service/reasoning-effort.ts",
+      "sha256": "d0d2b861a0568f90fa7ba56390c5dc2168394e3bb3db7aaad3dcaddd0c31400b"
+    },
+    {
+      "path": "packages/schemas/src/timing.ts",
+      "sha256": "310548be44ace0b8f8385a13ad1d078cd2af0b618f2f0929bb7603d5a080933e"
+    },
+    {
       "path": "packages/schemas/src/validation.ts",
-      "sha256": "79476b931fabdc7049e72f21f1687a2e1f2e667483b9956baf86d57c1ee600ee"
+      "sha256": "79a41aaecd905bc599956804975a8ca1fed0813b85df41a1e1fe324f6a3e81da"
     },
     {
       "path": "packages/shared/src/config-center-runtime.ts",
@@ -314,7 +338,7 @@
     },
     {
       "path": "scripts/sync/config-center-runtime-publisher.ts",
-      "sha256": "9ea3292bc97b8eca5a6629136d356efbe4a4a5874e2614357a22a5ea5809a982"
+      "sha256": "12f94185c117500cda4123ac54c68272cc4a60e10c7ede8b24cfe1fe9fda1f55"
     },
     {
       "path": "scripts/sync/config-center-runtime-standalone-entry.ts",
