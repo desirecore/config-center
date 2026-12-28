@@ -1,5 +1,7 @@
 # 原生协议适配核查决定
 
+文本决策连接的九个候选型号、旧客户端路径差异和下发验收见[文本决策连接](SYSTEM-ONE.md)。
+
 本次是源码注册/真实派发路径核查，未作账号或媒体生成实测。机器明细：[ADAPTER-DECISIONS.json](ADAPTER-DECISIONS.json)。
 
 openai-responses/openai-completions只声明通用对话协议。Realtime WebSocket/实时翻译、原生图像/视频任务、批量ASR/TTS各有不同endpoint、请求/响应和流式状态机；同域/Bearer认证或同名apiFormat不证明模型协议适配。
