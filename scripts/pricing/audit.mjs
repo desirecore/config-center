@@ -50,6 +50,40 @@ function deepseek(text, modelId) {
   return tiers
 }
 
+function xiaomi(model, text) {
+  if (!text.includes('国内：元 / 百万 tokens')) throw Error('国内计价口径变化')
+  const rows = text.split(model.modelId + ' ¥').slice(1)
+  if (model.unit === 'hour') {
+    const price = rows[0]?.match(/^(\d+(?:\.\d+)?)\s*\/小时/)
+    if (!price) throw Error('缺少录音小时价格')
+    return [{inputPrice:Number(price[1])}]
+  }
+  if (rows.length !== 2 || !text.includes('批量推理')) throw Error('未读取完整的实时和批量两档')
+  return rows.map(row => {
+    const quote = row.match(/^([\d.]+) ¥([\d.]+) ¥([\d.]+)(?:\s|$)/)
+    if (!quote || !quote.slice(1).every(n => Number.isFinite(Number(n)))) throw Error('单价表格式变化')
+    return {cacheHitPrice:Number(quote[1]),inputPrice:Number(quote[2]),outputPrice:Number(quote[3])}
+  })
+}
+
+const arkMarkdown = 'https://docs.volcengine.com/docs/zh/ark/model-pricing.md'
+const arkHtml = 'https://docs.volcengine.com/docs/ark/model-pricing?lang=zh'
+
+function ark(model, text) {
+  const title = model.modelId.replace(/-\d{6}$/, '').replace(/-(\d)-(\d)/, '-$1.$2')
+  const table = text.replaceAll('\\-', '-').replace(/[|\s]+/g, ' ').toLowerCase()
+  const row = table.split(' ' + title + ' ')[1]
+  if (!row || !table.includes('元/m token')) throw Error('方舟型号或单位变化')
+  if (model.rates.inputPrice != null) {
+    const amounts = row.match(/^输入长度 \[0, 256\] ([\d.]+) - ([\d.]+) - ([\d.]+) /)
+    if (!amounts) throw Error('方舟输入长度档位变化')
+    return [{inputPrice:Number(amounts[1]), cacheHitPrice:Number(amounts[2]), outputPrice:Number(amounts[3])}]
+  }
+  const amounts = row.match(/^480p、720p ([\d.]+) ([\d.]+)(?: 1080p ([\d.]+) ([\d.]+) 4k ([\d.]+) ([\d.]+))? /)
+  if (!amounts) throw Error('视频分辨率或输入条件变更')
+  return amounts.slice(1).filter(Boolean).map(price => ({outputPrice:Number(price)}))
+}
+
 export function compare(model, body, baseline) {
   let current, proposed
   if (model.provider === 'antdigital') {
@@ -80,18 +114,21 @@ export function compare(model, body, baseline) {
       return {status: regular === proposed.regular && active === proposed.current ? 'matched' : 'difference',
         current:{regular,current:active}, proposed}
     }
+    if (model.source === arkMarkdown || model.provider === 'xiaomi') {
+      const proposed = model.source === arkMarkdown ? ark(model, content) : xiaomi(model, content)
+      const extras = model.source === arkMarkdown && model.rates.inputPrice ? [] : model.variants ?? []
+      const current = [model.rates, ...extras.map(v => v.rates)]
+      return {status:isDeepStrictEqual(current, proposed) ? 'matched' : 'difference', current, proposed}
+    }
     if (model.provider === 'deepseek') {
       current = model.pricingSchedule.tiers
       proposed = deepseek(content, model.modelId)
     } else {
       // 通用网页只比较可见正文里的计价证据，标点和样式变化不能确认调价。
       let title = model.modelId
-      let pricing = content
+      const pricing = content
       if (model.provider === 'anthropic') title = title.replace('claude-opus-', 'Claude Opus ').replace('-', '.')
-      if (model.provider === 'volcengine') {
-        pricing = content.replaceAll('\\-', '-')
-        title = title.replace(/-\d{6}$/, '').replace(/-(\d)-(\d)/, '-$1.$2')
-      }
+
       const lower = pricing.toLowerCase()
       const index = model.source.includes('/docs/models/') ? lower.lastIndexOf(title.toLowerCase()) : lower.indexOf(title.toLowerCase())
       if (index < 0) throw Error('未找到精确型号，可能为动态页面')
@@ -117,13 +154,26 @@ export async function audit(models, baselines, get = download, now = new Date())
       const url = urls.shift()
       const group = models.filter(m => m.source === url)
       let body
-      try { body = await get(url) } catch (error) {
+      let fetched = url
+      try {
+        try {
+          body = await get(url)
+        } catch (error) {
+          if (url !== arkMarkdown) throw error
+          fetched = arkHtml
+          try {
+            body = await get(fetched)
+          } catch (alternative) {
+            throw Error('方舟两种原文都不可读：' + [error, alternative].map(e => e.cause?.code ?? e.message).join(' / '))
+          }
+        }
+      } catch (error) {
         for (const m of group) entries.push({modelId:m.modelId, provider:m.provider, source:url, status:'failed', reason:error.message})
         continue
       }
       for (const m of group) {
         const key = m.provider + '/' + m.modelId
-        const row = {provider:m.provider, modelId:m.modelId, source:url}
+        const row = {provider:m.provider, modelId:m.modelId, source:url, fetched}
         try {
           const until = m.pricingSchedule?.promotionEndsAt
           const comparison = compare(m, body, baselines[key])

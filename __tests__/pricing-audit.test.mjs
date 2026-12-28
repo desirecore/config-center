@@ -43,7 +43,7 @@ test('提价、活动到期和单页故障保留独立差异，现行数据只�
 })
 
 test('正文变化只进复核，壳页、错误域名及缺少金额拒绝', () => {
-  const m = data.models.find(m => m.provider === 'xiaomi' && m.rates)
+  const m = data.models.find(m => m.provider === 'zhipu' && m.rates)
   const body = m.modelId + ' 每百万 token 0.05 元'
   const {evidence} = compare(m,body)
   assert.equal(compare(m,body,evidence).status,'unchanged-evidence')
@@ -66,4 +66,30 @@ test('真实价目及投影约束档位、日历、常价和重复身份', () =>
     mutate(copy)
     assert.throws(() => check(copy))
   }
+})
+
+test('小米只读境内实时和批量，海外价格不同、无价和多列均不混用', () => {
+  const m = data.models.find(x => x.provider === 'xiaomi' && x.variants)
+  const row = '国内：元 / 百万 tokens 实时推理 ' + m.modelId + ' ¥0.02 ¥1.00 ¥2.00 批量推理 ' +
+    m.modelId + ' ¥0.01 ¥0.50 ¥1.00 海外 ' + m.modelId + ' $1.00'
+  assert.equal(compare(m,row).status,'matched')
+  assert.equal(compare(m,row.replace('¥0.01','¥0.012')).status,'difference')
+  assert.throws(() => compare(m,row.split('批量')[0]))
+  assert.throws(() => compare(m,row + ' ' + m.modelId + ' ¥0.09'))
+})
+
+test('方舟同一原厂页面备用入口需匹配同版单价和分辨率', async () => {
+  const m = data.models.find(x => x.source.endsWith('model-pricing.md') && x.modelId.includes('mini'))
+  const table = '元/M token |Doubao-Seedance-2.0-mini |480p、720p |<br>23.00<br> | 14.00 |'
+  const calls = []
+  const [row] = await audit([m],{},async url => {
+    calls.push(url)
+    if (url === m.source) throw Error('timeout')
+    return table
+  })
+  assert.equal(calls.length,2)
+  assert.equal(new URL(row.fetched).hostname,new URL(m.source).hostname)
+  assert.equal(row.status,'matched')
+  assert.throws(() => compare(m,table.replace('720p','1080p')))
+  assert.equal(compare(m,table.replace('14.00','11.00')).status,'difference')
 })
