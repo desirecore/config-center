@@ -72,9 +72,10 @@ export function importCatalog(repoRoot, consumers={}) {
       const spec=candidates.length===1?candidates[0]:null;
       const dynamic=/latest$|^auto$/.test(model.modelName);
       const next={apiModelId:model.modelName,modelRef:spec?.modelRef ?? null,binding:{kind:spec?'exact':dynamic?'dynamic':'access-local',reason:spec?'exact-id-or-declared-alias':'no-proven-exact-identity'},overrides:{},request:{},billing:[],lifecycle:{status:'unknown'},metadata:{attributes:{},recordedExtra:{},projection:{modelKeys:Object.keys(model),extraKeys:Object.keys(model.extra ?? {})},sourceRecord:`${access.metadata.sourceFile}#${model.modelName}`}};
-      if(data.requiredClientVersion)next.requiredClientVersion=data.requiredClientVersion;
+      const minimumClient=model.requiredClientVersion ?? data.requiredClientVersion;
+      if(minimumClient)next.requiredClientVersion=minimumClient;
       for(const [key,value] of Object.entries(model)) {
-        if(key==='modelName'||key==='extra')continue;
+        if(key==='modelName'||key==='extra'||key==='requiredClientVersion')continue;
         if(key==='apiModelId'){next.request.upstreamModelId=value;continue;}
         if(['inputPrice','outputPrice'].includes(key)){next.billing.push({sourceKey:key,amount:value,currency:data.priceCurrency ?? 'unknown',unit:'million-tokens',direction:key==='inputPrice'?'input':'output',verification:'inherited-not-reverified'});continue;}
         if(FACT_KEYS.includes(key)) {if(!spec||!equal(spec.facts[key],value))next.overrides[key]={value:clone(value),reason:'preserved-access-contract',evidence:next.metadata.sourceRecord,verification:'inherited-not-reverified'};} else next.metadata.attributes[key]=clone(value);

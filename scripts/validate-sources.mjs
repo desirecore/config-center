@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { pendingSourceFiles } from './catalog-v2/pending-decisions.mjs'
 import { readFileSync, readdirSync, existsSync } from 'node:fs'
 import { join, resolve, relative, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -12,6 +13,8 @@ export const OFFICIAL_HOSTS = {
   deepseek: ['huggingface.co', 'api-docs.deepseek.com'],
   desirecore: ['docs.desirecore.com'],
   alibaba: ['huggingface.co', 'help.aliyun.com', 'www.alibabacloud.com'],
+  antdigital: ['maas.antdigital.com'],
+  bocha: ['docs.bocha.cn'],
   volcengine: ['docs.volcengine.com', 'www.volcengine.com'],
   moonshot: ['huggingface.co', 'platform.kimi.com', 'platform.kimi.ai', 'www.kimi.com', 'platform.moonshot.cn', 'platform.moonshot.ai'],
   zhipu: ['docs.bigmodel.cn', 'open.bigmodel.cn', 'docs.z.ai'],
@@ -164,7 +167,7 @@ const get = (row, path) => path.split('.').reduce((value, key) => value?.[key], 
 const dateValid = (value) => /^\d{4}-\d{2}-\d{2}$/.test(value ?? '') && !Number.isNaN(Date.parse(value)) && new Date(value).toISOString().slice(0, 10) === value
 const configSupplier = (config) => {
   const name = config.split('/').at(-1).replace(/\.json$/, '')
-  const aliases = { 'openai-codex': 'openai', 'local-whisper': 'openai', 'anthropic-claude': 'anthropic', dashscope: 'alibaba', qwen: 'alibaba', wan: 'alibaba', happyhorse: 'alibaba', 'dashscope-coding': 'alibaba', 'dashscope-token-plan': 'alibaba', 'zhipu-embedding': 'zhipu', 'tencent-token': 'tencent', 'tencent-tokenhub': 'tencent', 'tencent-tokenhub-plan': 'tencent', 'xunfei-x2': 'xunfei', 'moorethread-coding': 'moorethread', 'moorethread-kuae-coding': 'moorethread' }
+  const aliases = { 'bailian-decision': 'alibaba', 'bocha-jev': 'bocha', 'openai-codex': 'openai', 'local-whisper': 'openai', 'anthropic-claude': 'anthropic', dashscope: 'alibaba', qwen: 'alibaba', wan: 'alibaba', happyhorse: 'alibaba', 'dashscope-coding': 'alibaba', 'dashscope-token-plan': 'alibaba', 'zhipu-embedding': 'zhipu', 'tencent-token': 'tencent', 'tencent-tokenhub': 'tencent', 'tencent-tokenhub-plan': 'tencent', 'xunfei-x2': 'xunfei', 'moorethread-coding': 'moorethread', 'moorethread-kuae-coding': 'moorethread' }
   return aliases[name] ?? name.replace(/-coding$/, '')
 }
 
@@ -194,12 +197,17 @@ export function parseSourcePage(text) {
 }
 
 export function validateSources(root = ROOT) {
+  const staged = pendingSourceFiles(root)
   const errors = [], inventory = new Map(), documented = new Set(), configurations = new Map(), checkedConfigs = new Set()
   for (const [folder, key, idKey] of [['providers', 'models', 'modelName'], ['coding-plans', 'models', 'modelName'], ['model-specs', 'specs', 'id']]) {
     const index = JSON.parse(readFileSync(join(root, 'compute', folder, '_index.json'), 'utf8'))
-    for (const name of index.order) {
+    const names = new Set(index.order)
+    for (const file of Object.keys(staged)) {
+      if (file.startsWith('compute/' + folder + '/')) names.add(file.split('/').pop().slice(0, -5))
+    }
+    for (const name of names) {
       const config = `compute/${folder}/${name}.json`
-      const data = JSON.parse(readFileSync(join(root, config), 'utf8'))
+      const data = staged[config] ?? JSON.parse(readFileSync(join(root, config), 'utf8'))
       configurations.set(config, data)
       for (const row of data[key]) {
         const address = `${config}#${row[idKey]}`

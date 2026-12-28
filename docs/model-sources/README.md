@@ -100,14 +100,20 @@ providers/<supplier>/
 
 复核百炼、OpenAI、小米、智谱与方舟的 16 条原厂按量计价说明，补录 HappyWan、MiniMax H3 视频与图片的原厂报价来源。模型基础单价、订阅和接入范围不变。美元换算调整见[计价策略](../data-sources/policies/pricing.md)。
 
+## 2026-12-28 批次 167
+
+新增[百炼](providers/alibaba/access/providers--bailian-decision.md)、[硅基流动](providers/siliconflow/access/providers--siliconflow.md)、[蚂蚁数科](providers/antdigital/README.md)、[火山方舟](providers/volcengine/access/providers--volcengine.md)、[博查](providers/bocha/README.md)共九个文本决策入口。仅供本地预览，发布前须复核[客户端协议与版本](../plans/catalog-contract-migration/ADAPTER-DECISIONS.md#decision-v167)。
+
 ## 供应商导航
 
 | 供应商 | 模型文件 | 接入面文件 |
 | --- | ---: | ---: |
-| [阿里云百炼 / Qwen / Wan / HappyHorse](providers/alibaba/README.md) | 75 | 6 |
+| [阿里云百炼 / Qwen / Wan / HappyHorse](providers/alibaba/README.md) | 76 | 8 |
+| [蚂蚁数科 DTMaaS](providers/antdigital/README.md) | 4 | 2 |
 | [Anthropic](providers/anthropic/README.md) | 15 | 3 |
 | [百川](providers/baichuan/README.md) | 4 | 2 |
 | [百度千帆](providers/baidu/README.md) | 17 | 3 |
+| [博查 AI](providers/bocha/README.md) | 1 | 2 |
 | [Cohere](providers/cohere/README.md) | 12 | 2 |
 | [TypeSafe Jev](providers/typesafe/README.md) | 3 | 2 |
 | [DeepSeek](providers/deepseek/README.md) | 9 | 2 |
@@ -125,11 +131,11 @@ providers/<supplier>/
 | [OpenAI](providers/openai/README.md) | 59 | 4 |
 | [OpenRouter](providers/openrouter/README.md) | 45 | 1 |
 | [Perplexity](providers/perplexity/README.md) | 3 | 2 |
-| [硅基流动](providers/siliconflow/README.md) | 4 | 1 |
+| [硅基流动](providers/siliconflow/README.md) | 6 | 1 |
 | [Stability AI](providers/stability/README.md) | 2 | 2 |
 | [匿名模型历史兼容](providers/stealth/README.md) | 1 | 1 |
 | [腾讯混元](providers/tencent/README.md) | 21 | 5 |
-| [火山引擎](providers/volcengine/README.md) | 54 | 3 |
+| [火山引擎](providers/volcengine/README.md) | 55 | 3 |
 | [xAI](providers/xai/README.md) | 7 | 2 |
 | [小米 MiMo](providers/xiaomi/README.md) | 15 | 2 |
 | [讯飞星火](providers/xunfei/README.md) | 2 | 3 |

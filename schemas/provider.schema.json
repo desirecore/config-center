@@ -199,6 +199,7 @@
       "type": "object",
       "required": ["modelName", "displayName", "serviceType", "capabilities"],
       "properties": {
+        "requiredClientVersion": { "type": "string", "description": "仅限制该模型的最低客户端版本，不影响同接入面的其他服务。" },
         "modelName": {
           "type": "string",
           "description": "此 Provider 接入面实际接受的模型 ID，用于 API 调用并与 ModelSpec 的精确/受控别名匹配（如 gpt-5-mini、claude-sonnet-4）。",

@@ -20,12 +20,14 @@
 
 无该类记录。
 
-## 已有部分参数证明，仍需区分未证明字段（2 条）
+## 已有部分参数证明，仍需区分未证明字段（4 条）
 
 | 模型 | 接入面 | 未登记证明的关键字段 | 官网入口/读取结果 |
 | --- | --- | --- | --- |
 | [`BAAI/bge-m3`](../../model-sources/providers/siliconflow/models/baai--bge-m3.md) | [`compute/providers/siliconflow.json`](../../../compute/providers/siliconflow.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [siliconflow](../../model-sources/providers/siliconflow/SOURCES.md#siliconflow)：fetched；[sf-price-v151](../../model-sources/providers/siliconflow/SOURCES.md#sf-price-v151)：fetched；[sf-live-v151](../../model-sources/providers/siliconflow/SOURCES.md#sf-live-v151)：fetched；[sf-m3-catalog-v158](../../model-sources/providers/siliconflow/SOURCES.md#sf-m3-catalog-v158)：fetched |
+| [`Kev-4b`](../../model-sources/providers/siliconflow/models/kev-4b.md) | [`compute/providers/siliconflow.json`](../../../compute/providers/siliconflow.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [siliconflow-decision-cn](../../model-sources/providers/siliconflow/SOURCES.md#siliconflow-decision-cn)：fetched；[siliconflow-key-upgrade](../../model-sources/providers/siliconflow/SOURCES.md#siliconflow-key-upgrade)：fetched |
 | [`Qwen/Qwen3.8-27B`](../../model-sources/providers/siliconflow/models/qwen--qwen3.8-27b.md) | [`compute/providers/siliconflow.json`](../../../compute/providers/siliconflow.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [sf-live-v151](../../model-sources/providers/siliconflow/SOURCES.md#sf-live-v151)：fetched；[sf-price-v151](../../model-sources/providers/siliconflow/SOURCES.md#sf-price-v151)：fetched |
+| [`SemIf`](../../model-sources/providers/siliconflow/models/semif.md) | [`compute/providers/siliconflow.json`](../../../compute/providers/siliconflow.json) | 已登记关键字段都有证明；其他合同限制仍按原记录复核 | [siliconflow-decision-cn](../../model-sources/providers/siliconflow/SOURCES.md#siliconflow-decision-cn)：fetched；[siliconflow-key-upgrade](../../model-sources/providers/siliconflow/SOURCES.md#siliconflow-key-upgrade)：fetched |
 
 ## 历史身份/参数不证明当前可用性（0 条）
 
