@@ -1,0 +1,38 @@
+{
+  "id": "provider-bailian-decision-001",
+  "provider": "bailian-decision",
+  "label": "阿里云百炼 · 决策（北京体验）",
+  "baseUrl": "https://trial.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+  "apiKeyRef": "bailian-decision",
+  "apiKeyVerified": false,
+  "enabled": false,
+  "status": "unconfigured",
+  "accessMode": "api",
+  "priceCurrency": "CNY",
+  "requiredClientVersion": "10.0.236",
+  "services": [
+    "decision"
+  ],
+  "apiFormat": "system-one",
+  "credentialMode": "required",
+  "models": [
+    {
+      "modelName": "decision-model",
+      "displayName": "百炼 Decision Model",
+      "capabilities": [
+        "decision"
+      ],
+      "serviceType": [
+        "decision"
+      ],
+      "contextWindow": 268288,
+      "description": "原生结构化决策，支持是非、单选和评分。每次最多 16 题。北京体验域名仅供调试，生产使用业务空间专属域名。",
+      "inputPrice": 0.3,
+      "outputPrice": 0,
+      "extra": {
+        "pricingNotes": "北京每百万输入 token 0.30 元，仅按输入计费。"
+      },
+      "requiredClientVersion": "10.0.236"
+    }
+  ]
+}
