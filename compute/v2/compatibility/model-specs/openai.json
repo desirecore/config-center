@@ -273,36 +273,6 @@
       }
     },
     {
-      "displayName": "Luna Reserve",
-      "match": {
-        "exact": [
-          "gpt-reserve"
-        ]
-      },
-      "id": "gpt-reserve",
-      "spec": {
-        "capabilities": [
-          "chat"
-        ],
-        "serviceType": [
-          "chat"
-        ],
-        "description": "Luna Reserve，仅在符合条件的账号常规额度用尽时临时使用，不应固定为默认模型。可用性和推理档位由当前会话决定。"
-      },
-      "routing": {
-        "tier": "lightweight",
-        "routingPriority": 10,
-        "eligibleForAgent": false,
-        "defaultReference": false,
-        "reasoning": {
-          "supportedModes": [
-            "auto"
-          ],
-          "defaultMode": "auto"
-        }
-      }
-    },
-    {
       "displayName": "GPT Image 2",
       "match": {
         "exact": [

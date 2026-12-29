@@ -8,10 +8,10 @@
 - 未取得可读官网证据：**0 条**。
 - 入口有读取记录，但本条模型无字段证明：**0 条**。
 - 仅确认 ID，参数来源未登记：**0 条**。
-- 已有部分参数证明，仍需区分未证明字段：**540 条**。
+- 已有部分参数证明，仍需区分未证明字段：**538 条**。
 - 历史身份/参数不证明当前可用性：**116 条**。
 
-总计 656 条：前四类需要补证；partial 类逐条列出已有数据中尚未登记证明的关键字段，不能全部当作数据已核；historical 另列。
+总计 654 条：前四类需要补证；partial 类逐条列出已有数据中尚未登记证明的关键字段，不能全部当作数据已核；historical 另列。
 
 其中 0 条尚无 ID 以外的参数证明，涉及 0 条接入和 0 条共享规格。仅凭缺证不能认定参数错误。
 
@@ -61,7 +61,7 @@
 | [moonshot](providers/moonshot.md) | 0 | 0 | 0 | 0 | 12 | 7 |
 | [moorethread](providers/moorethread.md) | 0 | 0 | 0 | 0 | 1 | 0 |
 | [ollama](providers/ollama.md) | 0 | 0 | 0 | 0 | 1 | 0 |
-| [openai](providers/openai.md) | 0 | 0 | 0 | 0 | 69 | 23 |
+| [openai](providers/openai.md) | 0 | 0 | 0 | 0 | 67 | 23 |
 | [openrouter](providers/openrouter.md) | 0 | 0 | 0 | 0 | 42 | 0 |
 | [perplexity](providers/perplexity.md) | 0 | 0 | 0 | 0 | 6 | 0 |
 | [siliconflow](providers/siliconflow.md) | 0 | 0 | 0 | 0 | 4 | 0 |
