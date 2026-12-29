@@ -2,7 +2,7 @@
 
 [供应商索引](../README.md) · [官网证据](../SOURCES.md)
 
-## 2026-12-28 待发布文本决策
+## 2026-12-28 文本决策
 
 博查结构化文本决策，支持是非、单选和评分。每请求最多 32 题，每题上限 32,768 tokens。单题限制不代表整次请求的总窗口。官方当前仅统计 token，不执行扣费。后续以平台公告为准。 [bocha-jev-api](../SOURCES.md#bocha-jev-api)
 
@@ -10,7 +10,7 @@
 
 ### compute/model-specs/bocha-jev.json
 
-[博查 Jev 规格预演](../../../../../catalog/v2/catalog.json) · [接入面说明](../access/model-specs--bocha-jev.md)
+[博查 Jev 规格投影](../../../../../compute/model-specs/bocha-jev.json) · [接入面说明](../access/model-specs--bocha-jev.md)
 
 <!-- source-details: {"config":"compute/model-specs/bocha-jev.json","id":"bocha-jev-v1"} -->
 ```json
@@ -36,7 +36,7 @@
 
 ### compute/providers/bocha-jev.json
 
-[博查 Jev 接入预演](../../../../../catalog/v2/catalog.json) · [接入面说明](../access/providers--bocha-jev.md)
+[博查 Jev 接入投影](../../../../../compute/providers/bocha-jev.json) · [接入面说明](../access/providers--bocha-jev.md)
 
 <!-- source-details: {"config":"compute/providers/bocha-jev.json","id":"bocha-jev-v1"} -->
 ```json

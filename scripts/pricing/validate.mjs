@@ -40,7 +40,7 @@ export function checkPrices(prices, catalog, calendar, version) {
       assert.deepEqual(s.holidays, years.flatMap(y => calendar.years[y].holidays))
     }
   }
-  for (const access of [...catalog.accesses, ...catalog.metadata.pendingDecisions.accesses]) {
+  for (const access of catalog.accesses) {
     const provider = access.metadata.sourceFile.split('/').at(-1).replace('.json','')
     for (const m of access.models) {
       const s = m.billing.find(b => b.sourceKey === 'extra.pricingSchedule')

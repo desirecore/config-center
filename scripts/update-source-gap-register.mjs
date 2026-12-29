@@ -1,4 +1,3 @@
-import { pendingSourceFiles } from './catalog-v2/pending-decisions.mjs'
 import { readFileSync, readdirSync, writeFileSync, mkdirSync, existsSync } from 'node:fs'
 import { join, relative, dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -27,7 +26,6 @@ export function missingFactFields(row, proofs) {
 }
 function emptyCounts() { return Object.fromEntries(Object.keys(titles).map(key => [key, 0])) }
 export function renderRegister(root = ROOT) {
-  const staged = pendingSourceFiles(root)
   const pages = new Map(), total = emptyCounts(), supplierStats = []
   const routes = JSON.parse(readFileSync(join(root, 'compute/service-map.json'), 'utf8'))
   const defaults = []
@@ -44,7 +42,7 @@ export function renderRegister(root = ROOT) {
       const modelDoc = `${dir}/models/${name}`, text = readFileSync(join(root, modelDoc), 'utf8')
       if (!text.includes('<!-- source-metadata:start -->')) continue
       for (const record of parseSourcePage(text).records) {
-        const config = staged[record.config] ?? JSON.parse(readFileSync(join(root, record.config), 'utf8'))
+        const config = JSON.parse(readFileSync(join(root, record.config), 'utf8'))
         const row = (config.models ?? config.specs).find(item => (item.modelName ?? item.id) === record.id)
         if (!row) throw new Error(`${modelDoc}: 配置中缺少 ${record.config}#${record.id}`)
         const entry = { ...record, modelDoc, gap: classifyGap(record, sources), missingFields: missingFactFields(row, record.fieldSources) }

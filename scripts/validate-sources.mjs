@@ -1,5 +1,4 @@
 #!/usr/bin/env node
-import { pendingSourceFiles } from './catalog-v2/pending-decisions.mjs'
 import { readFileSync, readdirSync, existsSync } from 'node:fs'
 import { join, resolve, relative, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
@@ -197,17 +196,12 @@ export function parseSourcePage(text) {
 }
 
 export function validateSources(root = ROOT) {
-  const staged = pendingSourceFiles(root)
   const errors = [], inventory = new Map(), documented = new Set(), configurations = new Map(), checkedConfigs = new Set()
   for (const [folder, key, idKey] of [['providers', 'models', 'modelName'], ['coding-plans', 'models', 'modelName'], ['model-specs', 'specs', 'id']]) {
     const index = JSON.parse(readFileSync(join(root, 'compute', folder, '_index.json'), 'utf8'))
-    const names = new Set(index.order)
-    for (const file of Object.keys(staged)) {
-      if (file.startsWith('compute/' + folder + '/')) names.add(file.split('/').pop().slice(0, -5))
-    }
-    for (const name of names) {
+    for (const name of index.order) {
       const config = `compute/${folder}/${name}.json`
-      const data = staged[config] ?? JSON.parse(readFileSync(join(root, config), 'utf8'))
+      const data = JSON.parse(readFileSync(join(root, config), 'utf8'))
       configurations.set(config, data)
       for (const row of data[key]) {
         const address = `${config}#${row[idKey]}`

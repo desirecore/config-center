@@ -2,7 +2,7 @@
 
 [供应商索引](../README.md) · [官网证据](../SOURCES.md)
 
-## 2026-12-28 待发布文本决策
+## 2026-12-28 文本决策
 
 原生结构化决策，支持是非、单选和评分。每次最多 16 题。北京体验域名仅供调试，生产使用业务空间专属域名。北京每百万输入 token 0.30 元，仅按输入计费。 [bailian-decision-api](../SOURCES.md#bailian-decision-api) [bailian-decision-price](../SOURCES.md#bailian-decision-price) [bailian-decision-regions](../SOURCES.md#bailian-decision-regions)
 
@@ -10,7 +10,7 @@
 
 ### compute/model-specs/bailian-decision.json
 
-[百炼决策规格预演](../../../../../catalog/v2/catalog.json) · [接入面说明](../access/model-specs--bailian-decision.md)
+[百炼决策规格投影](../../../../../compute/model-specs/bailian-decision.json) · [接入面说明](../access/model-specs--bailian-decision.md)
 
 <!-- source-details: {"config":"compute/model-specs/bailian-decision.json","id":"decision-model"} -->
 ```json
@@ -37,7 +37,7 @@
 
 ### compute/providers/bailian-decision.json
 
-[百炼决策接入预演](../../../../../catalog/v2/catalog.json) · [接入面说明](../access/providers--bailian-decision.md)
+[百炼决策接入投影](../../../../../compute/providers/bailian-decision.json) · [接入面说明](../access/providers--bailian-decision.md)
 
 <!-- source-details: {"config":"compute/providers/bailian-decision.json","id":"decision-model"} -->
 ```json

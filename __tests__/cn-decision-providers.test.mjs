@@ -3,13 +3,11 @@ import { readFileSync } from 'node:fs'
 import test from 'node:test'
 import Ajv from 'ajv'
 import { resolveEffectiveModel } from '../scripts/catalog-v2/effective-model.mjs'
-import { previewDecisions } from '../scripts/catalog-v2/pending-decisions.mjs'
 import { compileCatalog } from '../scripts/catalog-v2/compile.mjs'
 
 const read = file => JSON.parse(readFileSync(new URL('../' + file, import.meta.url), 'utf8'))
 const catalog = read('catalog/v2/catalog.json')
-const active = compileCatalog(catalog)
-const { output, projection, resolverParity } = compileCatalog(previewDecisions(catalog))
+const { output, projection, resolverParity } = compileCatalog(catalog)
 const validate = new Ajv({strict: false}).compile(read('schemas/provider.schema.json'))
 const registered = read('compute/providers/_index.json').order
 const endpoints = {
@@ -31,16 +29,9 @@ for (const [name, expected] of Object.entries(ids)) {
   test(name + ' exposes decision-only models and keeps the candidate V2 adapter disabled', () => {
     const provider = projection['compute/providers/' + name + '.json']
     assert.ok(validate(provider), JSON.stringify(validate.errors))
-    const live = active.projection['compute/providers/' + name + '.json']
-    if (catalog.metadata.pendingDecisions) {
-      assert.equal(registered.includes(name), Boolean(live))
-      assert.equal(live?.services.includes('decision') ?? false, false)
-      assert.deepEqual(provider.models.filter(m => !expected.includes(m.modelName)), live?.models ?? [])
-      assert.equal(active.output.metadata.pendingDecisions, undefined)
-      assert.equal(active.output.accesses.some(a => a.id === provider.id && a.models.some(m => expected.includes(m.apiModelId))), false)
-    } else {
-      assert.ok(registered.includes(name))
-    }
+    assert.ok(registered.includes(name))
+    assert.deepEqual(read('compute/providers/' + name + '.json'), provider)
+    assert.equal(output.metadata.pendingDecisions, undefined)
     assert.equal(provider.baseUrl, endpoints[name])
     assert.ok(provider.services.includes('decision'))
     assert.equal(provider.enabled, false)
@@ -49,7 +40,9 @@ for (const [name, expected] of Object.entries(ids)) {
     assert.deepEqual(decisions.map(model => model.modelName), expected)
     const mixed = name === 'siliconflow' || name === 'volcengine'
     if (mixed) {
-      if (catalog.metadata.pendingDecisions) assert.equal(provider.requiredClientVersion, live.requiredClientVersion)
+      assert.equal(provider.requiredClientVersion, undefined)
+      assert.ok(provider.models.filter(model => model.serviceType.includes('chat'))
+        .every(model => model.requiredClientVersion !== '10.0.236'))
       assert.equal(provider.apiFormat, 'openai-completions')
       assert.ok(provider.models.some(model => model.serviceType?.includes('chat')))
       assert.equal(provider.apiKeyRef, name)
@@ -73,7 +66,7 @@ for (const [name, expected] of Object.entries(ids)) {
       assert.equal(model.requiredClientVersion, '10.0.236')
       assert.equal(entry.requiredClientVersion, model.requiredClientVersion)
       const spec = output.specs.find(s => s.modelRef === entry.modelRef)
-      for (const clientVersion of ['10.0.235', '10.0.236']) {
+      for (const clientVersion of ['10.0.235', '10.0.236', '10.0.238']) {
         const result = resolveEffectiveModel(spec, entry, {
           connection: access.connection, clientVersion, requiredClientVersion: '0.0.0', publicationState: 'published',
         })

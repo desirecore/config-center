@@ -2,7 +2,7 @@
 
 [供应商索引](../README.md) · [官网证据](../SOURCES.md)
 
-## 2026-12-28 待发布文本决策
+## 2026-12-28 文本决策
 
 蚂蚁数科多模态结构化决策模型，支持文本与图片的单选判断。本接入仅核实文本单选。每百万输入 token 标准价 0.20 元，2027-01-01 10:00（北京时间）前优惠价 0.10 元。 [lingdt-api-vl](../SOURCES.md#lingdt-api-vl) [lingdt-price](../SOURCES.md#lingdt-price)
 
@@ -10,7 +10,7 @@
 
 ### compute/model-specs/antdigital.json
 
-[蚂蚁数科规格预演](../../../../../catalog/v2/catalog.json) · [接入面说明](../access/model-specs--antdigital.md)
+[蚂蚁数科规格投影](../../../../../compute/model-specs/antdigital.json) · [接入面说明](../access/model-specs--antdigital.md)
 
 <!-- source-details: {"config":"compute/model-specs/antdigital.json","id":"lingdt-decision-vl-1.0-4b"} -->
 ```json
@@ -36,7 +36,7 @@
 
 ### compute/providers/antdigital.json
 
-[蚂蚁数科接入预演](../../../../../catalog/v2/catalog.json) · [接入面说明](../access/providers--antdigital.md)
+[蚂蚁数科接入投影](../../../../../compute/providers/antdigital.json) · [接入面说明](../access/providers--antdigital.md)
 
 <!-- source-details: {"config":"compute/providers/antdigital.json","id":"lingdt-decision-vl-1.0-4b"} -->
 ```json
