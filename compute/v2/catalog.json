@@ -5392,41 +5392,6 @@
       }
     },
     {
-      "modelRef": "openai:gpt-reserve",
-      "identity": {
-        "vendor": "openai",
-        "canonicalModelId": "gpt-reserve"
-      },
-      "facts": {
-        "capabilities": [
-          "chat"
-        ],
-        "serviceType": [
-          "chat"
-        ],
-        "description": "Luna Reserve，仅在符合条件的账号常规额度用尽时临时使用，不应固定为默认模型。可用性和推理档位由当前会话决定。"
-      },
-      "routing": {
-        "tier": "lightweight",
-        "routingPriority": 10,
-        "eligibleForAgent": false,
-        "defaultReference": false,
-        "reasoning": {
-          "supportedModes": [
-            "auto"
-          ],
-          "defaultMode": "auto"
-        }
-      },
-      "lifecycle": {
-        "status": "unknown"
-      },
-      "metadata": {
-        "recordedExtra": {},
-        "sourceFile": "compute/model-specs/openai.json"
-      }
-    },
-    {
       "modelRef": "openai:gpt-image-2",
       "identity": {
         "vendor": "openai",
@@ -21384,7 +21349,8 @@
           "gpt-5.3-codex-spark",
           "gpt-5.5",
           "gpt-5.6-sol",
-          "gpt-5.6-terra"
+          "gpt-5.6-terra",
+          "gpt-reserve"
         ]
       },
       "models": [
@@ -21693,32 +21659,6 @@
             },
             "recordedExtra": {},
             "sourceRecord": "compute/providers/openai-codex.json#gpt-6-astra"
-          }
-        },
-        {
-          "apiModelId": "gpt-reserve",
-          "modelRef": "openai:gpt-reserve",
-          "binding": {
-            "kind": "exact",
-            "reason": "exact-id-or-declared-alias"
-          },
-          "overrides": {},
-          "request": {},
-          "billing": [],
-          "lifecycle": {
-            "status": "unknown",
-            "selectable": false,
-            "deprecated": true,
-            "deprecationNotice": "Luna Reserve 仅在普通额度用尽且 Codex 服务授权当前会话时临时使用。请在常规模型中选型，恢复后回到原模型。"
-          },
-          "metadata": {
-            "attributes": {
-              "displayName": "Luna Reserve",
-              "description": "Codex 会话的临时文本对话路由，仅普通额度耗尽且获得服务端授权后临时生效，不能作为常规手选型号。",
-              "source": "preset"
-            },
-            "recordedExtra": {},
-            "sourceRecord": "compute/providers/openai-codex.json#gpt-reserve"
           }
         },
         {
@@ -35163,5 +35103,5 @@
     "authority": "catalog/v2/catalog.json",
     "verification": "migration-preserves-existing-evidence"
   },
-  "digest": "25b0b7fa07c88e2fce258bcb2871a4d77fb778ae8c3af129208e7d763e9e8979"
+  "digest": "286fce825db440474f4fc20567f852f35f25ffd64b5c032c999fa857dc7ec737"
 }
