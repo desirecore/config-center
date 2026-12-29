@@ -16,7 +16,7 @@
 以上是配置快照，不能据此宣布该端点或账号已实际验收。核查地域、套餐支持、凭据来源及协议时，对照官网证据目录并记录结论。
 
 <!-- source-config: compute/providers/openai-codex.json -->
-<!-- source-config-fingerprint: 924c8c73059d39dec0821ee144c6e38ba6245b7513265d7be572ff1a0cb74163 -->
+<!-- source-config-fingerprint: 9124c1dcd330874c900a8824f317e78fdc5d96deca3fee83ea44bf01c58a14eb -->
 
 ## 2026-12-26 批次 151
 
@@ -44,7 +44,6 @@
 - [`gpt-6-sol`](../models/gpt-6-sol.md)
 - [`gpt-6-luna`](../models/gpt-6-luna.md)
 - [`gpt-6-astra`](../models/gpt-6-astra.md)
-- [`gpt-reserve`](../models/gpt-reserve.md)
 - [`gpt-5.6-luna`](../models/gpt-5.6-luna.md)
 
 ## 已退出订阅目录的模型
@@ -52,6 +51,8 @@
 根据 OpenAI 公布的 ChatGPT 登录范围，将 GPT-5.4、GPT-5.4 mini、GPT-5.3-Codex-Spark 和 GPT-5.5 加入此接入的退役名单。导入预置更新时会移除旧的预置模型。2026-11-30，Windows 上的真实订阅请求确认 GPT-5.4 被上游拒绝，GPT-6.1 Sol 可通过原生 Responses 执行工具调用并接收结果。参见[官网退役记录](../SOURCES.md#openai-codex-retirements-20261130)。
 
 2026-12-26 根据 [Codex 迁移公告](../SOURCES.md#codex-20261226)，从通用订阅预置中移除 [GPT-5.6 Sol](../models/gpt-5.6-sol.md) 和 [GPT-5.6 Terra](../models/gpt-5.6-terra.md)，登记两个原 ID。保留 Luna、例外账户可能用到的共享规格及 API 配置。
+
+2026-12-29 批次 169 从本仓订阅预置撤下 `gpt-reserve`，登记同名 tombstone，供客户端同步时清理该入口的旧预设模型。OpenAI 账号服务仍按其额度规则处理临时路由。 [历史记录及源码](../models/gpt-reserve.md#2026-12-29-批次-169-移除预设)
 
 ## 更新前检查
 

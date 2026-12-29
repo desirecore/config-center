@@ -105,7 +105,7 @@ describe('真实数据全量校验', () => {
         if (spec.routing) routed.push(spec)
       }
     }
-    assert.equal(routed.length, 94)
+    assert.equal(routed.length, 93)
     assert.ok(!routed.some(spec => spec.id === 'desirecore-flash'))
     assert.equal(routed.filter(spec => spec.routing.eligibleForAgent).length, 35)
     assert.equal(routed.find(spec => spec.id === 'deepseek-v4-flash').routing.eligibleForAgent, false)

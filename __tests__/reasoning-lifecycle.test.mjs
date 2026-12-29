@@ -19,10 +19,7 @@ test('verified API effort fields are client-readable and Pro defaults remain dis
   assert.equal(rows.find((x) => x.modelName === 'gpt-5.4-pro').extra.reasoning.defaultEffort, 'medium')
   assert.equal(rows.find((x) => x.modelName === 'gpt-5.5-pro').extra.reasoning.defaultEffort, 'high')
 })
-test('provisional and historical identities cannot become automatic official models', () => {
-  const reserve = read('compute/model-specs/openai.json').specs.find((x) => x.id === 'gpt-reserve')
-  assert.ok(reserve)
-  assert.equal(reserve.routing.eligibleForAgent, false)
+test('Ox Alpha keeps its exact aliases and leaves the original model identity unset', () => {
   const ox = read('compute/model-specs/stealth.json').specs.find((x) => x.id === 'ox-alpha')
   assert.deepEqual(ox.match.exact, ['ox-alpha', 'stealth/ox-alpha'])
   assert.equal(ox.spec.extra.modelOrigin, undefined)

@@ -66,7 +66,6 @@
 - [`gpt-realtime-2.1`](models/gpt-realtime-2.1.md)
 - [`gpt-realtime-2.1-mini`](models/gpt-realtime-2.1-mini.md)
 - [`gpt-realtime-translate`](models/gpt-realtime-translate.md)
-- [`gpt-reserve`](models/gpt-reserve.md)
 - [`o3`](models/o3.md)
 - [`o3-mini`](models/o3-mini.md)
 - [`o3-pro`](models/o3-pro.md)
@@ -78,3 +77,7 @@
 - [`gpt-transcribe`](models/gpt-transcribe.md)
 - [`whisper-1`](models/whisper-1.md)
 - [`whisper-large-v3`](models/whisper-large-v3.md)
+
+## 已撤下预设和规格
+
+- [`gpt-reserve`](models/gpt-reserve.md)

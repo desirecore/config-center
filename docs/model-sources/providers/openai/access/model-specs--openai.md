@@ -19,6 +19,10 @@
 
 对应直连接入已撤下，旧规格按精确标识保留，未将其他供应商的同名服务判定为退役。[原厂公告](../SOURCES.md#o-deprecations-v151)
 
+## 2026-12-29 批次 169
+
+已移除 `gpt-reserve` 的共享规格和精确匹配。 [历史来源](../models/gpt-reserve.md)
+
 ## 关联模型
 
 - [`gpt-6.2-cyber`](../models/gpt-6.2-cyber.md)
@@ -41,7 +45,6 @@
 - [`gpt-6-sol`](../models/gpt-6-sol.md)
 - [`gpt-6-luna`](../models/gpt-6-luna.md)
 - [`gpt-6-astra`](../models/gpt-6-astra.md)
-- [`gpt-reserve`](../models/gpt-reserve.md)
 - [`gpt-image-2`](../models/gpt-image-2.md)
 - [`gpt-5.5`](../models/gpt-5.5.md)
 - [`gpt-5.4`](../models/gpt-5.4.md)

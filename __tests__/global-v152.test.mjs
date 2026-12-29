@@ -37,35 +37,21 @@ test('Mistral Large 浮动名称使用 Large 4 的原厂合同，固定 Large 3 
   assert.equal(projected('mistral', 'mistral-large-2512'), undefined)
 })
 
-test('Codex Luna Reserve 只保留临时会话的显式 ID，不能从常规菜单选取或固定推理档', () => {
+test('Codex Luna Reserve 从预设和共享规格移除，清理标识限定于原订阅入口', () => {
   const id = 'gpt-reserve'
-  const legacy = projected('openai-codex', id)
-  assert.equal(legacy.displayName, 'Luna Reserve')
-  assert.match(legacy.description, /额度.*临时/)
-  assert.deepEqual(spec('openai:' + id).metadata.legacyIdentity.match, { exact: [id] })
-  const result = resolve('openai-codex', id)
-  const route = entry('openai-codex', id)
-  assert.equal(result.selectable, false)
-  assert.equal(result.eligibleForCall, true)
-  assert.equal(result.apiModelId, id)
-  assert.equal(route.lifecycle.selectable, false)
-  assert.equal(route.lifecycle.status, 'unknown')
-  assert.equal(route.lifecycle.deprecated, true)
-  assert.equal(legacy.extra.deprecated, route.lifecycle.deprecated)
-  assert.equal(legacy.extra.deprecationNotice, route.lifecycle.deprecationNotice)
-  assert.match(legacy.extra.deprecationNotice, /授权当前会话/)
-  assert.doesNotMatch(legacy.extra.deprecationNotice, /已下线|停服|退役/)
-  assert.ok(!provider('openai-codex').tombstones?.includes(id))
-  assert.equal(result.eligibleForAutoRouting, false)
-  assert.equal(spec('openai:' + id).routing.defaultReference, false)
-  assert.equal(result.request.reasoning, undefined)
-  assert.equal(legacy.extra?.reasoning, undefined)
-  for (const row of [legacy, result.facts]) {
-    assert.equal(row.contextWindow, undefined)
-    assert.equal(row.maxOutputTokens, undefined)
-    assert.deepEqual(row.capabilities, ['chat'])
-  }
-  assert.equal(projected('openai', id), undefined)
+  const modelRef = 'openai:' + id
+  assert.equal(spec(modelRef), undefined)
+  assert.ok(catalog.accesses.every(a => a.models.every(m => m.apiModelId !== id && m.modelRef !== modelRef)))
+  assert.deepEqual(
+    catalog.accesses.filter(a => a.connection.tombstones?.includes(id)).map(a => a.id),
+    ['provider-openai-codex-plan-001'],
+  )
+  assert.equal(projected('openai-codex', id), undefined)
+  assert.ok(provider('openai-codex').tombstones.includes(id))
+  assert.ok(!provider('openai').tombstones?.includes(id))
+  const shared = JSON.parse(read('compute/model-specs/openai.json')).specs
+  assert.ok(shared.every(row => row.id !== id && !row.match?.exact?.includes(id)))
+  assert.deepEqual(parseSourcePage(read('docs/model-sources/providers/openai/models/gpt-reserve.md')).records, [])
 })
 
 test('GPT-5.6 Pro 的完整托管名只匹配对应规格，不增加 OpenAI 和 Codex 同名入口', () => {
@@ -154,21 +140,9 @@ test('Realtime 无后缀旧预设退出目录后仅作精确历史匹配，保�
   assert.ok(spec('openai:gpt-4o-realtime-preview'))
 })
 
-test('Codex 会话和 Claude 家族的补证限于文本对话，不能推定其他参数或渠道授权', () => {
+test('Claude 家族的补证限于文本对话', () => {
   const sources = (vendor, id) =>
     parseSourcePage(read(`docs/model-sources/providers/${vendor}/models/${id}.md`)).records
-  const reserve = sources('openai', 'gpt-reserve')
-  assert.equal(reserve.length, 2)
-  for (const record of reserve) {
-    const shared = record.config === 'compute/model-specs/openai.json'
-    const prefix = shared ? 'spec.' : ''
-    assert.equal(record.status, 'partial')
-    assert.deepEqual(record.fieldSources.map(f => [f.field, f.source]), [
-      [shared ? 'id' : 'modelName', 'reserve-id-v152'],
-      [prefix + 'serviceType.0', 'reserve-input-v155'],
-      [prefix + 'capabilities.0', 'reserve-turn-v154'],
-    ])
-  }
   for (const id of ['claude-opus', 'claude-sonnet']) {
     const family = spec('anthropic:' + id)
     assert.deepEqual(family.metadata.legacyIdentity, { family: id })

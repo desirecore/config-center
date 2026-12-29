@@ -1275,18 +1275,6 @@
     },
     {
       "accessId": "provider-openai-codex-plan-001",
-      "apiModelId": "gpt-reserve",
-      "digest": "75e1aae83f17c3efd2e68df625048f8463ca4bdbc9ddb8095d67faceaeb4a8fa",
-      "selectable": false,
-      "effectiveApiFormat": "openai-codex-responses",
-      "effectiveApiModelId": "gpt-reserve",
-      "eligibleForCall": true,
-      "eligibleForAutoRouting": false,
-      "manualOnly": false,
-      "blockedReasons": []
-    },
-    {
-      "accessId": "provider-openai-codex-plan-001",
       "apiModelId": "gpt-5.6-luna",
       "digest": "088be2c28c9cdb1d82143b4c2f32da2a1aeeeeab6d67b866b6f0ba0212c35473",
       "selectable": true,

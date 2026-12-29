@@ -5,6 +5,10 @@
 - 精确模型 ID：`gpt-reserve`。
 - 2026-10-03 迁移时保留原记录，后续仅复核下列字段。
 
+## 2026-12-29 批次 169 移除预设
+
+本仓撤下 Codex 订阅预设及共享规格，在该订阅入口登记原 ID 用于清理存量预设。复核 OpenAI 官方 Codex 源码，Luna Reserve 由服务端在常规额度用尽且 Reserve 可用时触发。此处记录本仓预设移除，原厂账号服务由 OpenAI 管理。此前的配置、字段证明和指纹仅作历史记录。 [额度提示](../SOURCES.md#reserve-banner-v155) · [精确 ID](../SOURCES.md#reserve-id-v152)
+
 ## 2026-12-26 批次 155 核查
 
 **选择边界**　服务端确认线程设置后客户端才采用临时路由。会话中的“继续”操作不能用于主动申请资格。V1 借用既有弃用提示隐藏普通手选，V2 候选同时关闭选择资格。保留用户显式配置的兼容解析，未判定停服，也未证明本仓客户端可自动获得授权。
@@ -38,7 +42,7 @@
 - [compute/providers/openai-codex.json](../access/providers--openai-codex.md)
 - [compute/model-specs/openai.json](../access/model-specs--openai.md)
 
-## 字段级来源记录
+## 历史字段级来源记录
 
 各接入面分开记录；价格为 inputPrice/outputPrice 快照，具体单位和限制看配置及引用官网。partial 只确认已列字段，不代表全部参数、平台可用性或账号调用已验收。
 
@@ -46,9 +50,9 @@
 
 [查看配置](../../../../../compute/providers/openai-codex.json) · [接入面说明](../access/providers--openai-codex.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+批次 168 配置快照，仅列出此前登记的字段证明。
 
-<!-- source-details: {"config":"compute/providers/openai-codex.json","id":"gpt-reserve"} -->
+<!-- historical-source-details: {"config":"compute/providers/openai-codex.json","id":"gpt-reserve"} -->
 ```json
 {
   "displayName": "Luna Reserve",
@@ -65,9 +69,9 @@
   }
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/providers/openai-codex.json -->
+<!-- historical-source-config: compute/providers/openai-codex.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -77,9 +81,9 @@
 
 [查看配置](../../../../../compute/model-specs/openai.json) · [接入面说明](../access/model-specs--openai.md)
 
-当前配置详情（不是全部官网确认值；routing 是本仓策略）：
+批次 168 配置快照，routing 记录当时的本仓策略。
 
-<!-- source-details: {"config":"compute/model-specs/openai.json","id":"gpt-reserve"} -->
+<!-- historical-source-details: {"config":"compute/model-specs/openai.json","id":"gpt-reserve"} -->
 ```json
 {
   "displayName": "Luna Reserve",
@@ -111,15 +115,15 @@
   }
 }
 ```
-<!-- source-details:end -->
+<!-- historical-source-details:end -->
 
-<!-- source-config: compute/model-specs/openai.json -->
+<!-- historical-source-config: compute/model-specs/openai.json -->
 
 | 模型 ID | 上下文 / 输出 | 计价 | 已核字段→来源 | 来源入口 | 状态 | 数据指纹 |
 | --- | --- | --- | --- | --- | --- | --- |
 | `gpt-reserve` | 未声明 / 未声明 | 非计价主数据 | `id`→[reserve-id-v152](../SOURCES.md#reserve-id-v152)、`spec.serviceType.0`→[reserve-input-v155](../SOURCES.md#reserve-input-v155)、`spec.capabilities.0`→[reserve-turn-v154](../SOURCES.md#reserve-turn-v154) | [openai-models](../SOURCES.md#openai-models)、[o-gpt-reserve-v151](../SOURCES.md#o-gpt-reserve-v151)、[o-reserve-v151](../SOURCES.md#o-reserve-v151)、[o-git-v151](../SOURCES.md#o-git-v151)、[o-code-v151](../SOURCES.md#o-code-v151)、[o-alias-v151](../SOURCES.md#o-alias-v151)、[reserve-id-v152](../SOURCES.md#reserve-id-v152)、[reserve-picker-v152](../SOURCES.md#reserve-picker-v152)、[reserve-session-v152](../SOURCES.md#reserve-session-v152)、[reserve-turn-v154](../SOURCES.md#reserve-turn-v154)、[reserve-input-v155](../SOURCES.md#reserve-input-v155)、[reserve-scope-v155](../SOURCES.md#reserve-scope-v155)、[reserve-banner-v155](../SOURCES.md#reserve-banner-v155)、[reserve-account-v155](../SOURCES.md#reserve-account-v155) | partial | `c05a9ed2bd0154724fa4ba3c2944c6d85a3580cf1913fba52e9ac9bc3dd66408` |
 
-## 下次更新核查
+## 原核查计划存档
 
 - 对照官网核查精确 ID／别名、是否仍列出、上下文／输入／输出限制及单位。
 - 分别核查推理档位、默认值、是否可关闭思考、采样和强制工具选择限制、多模态输入／输出。
