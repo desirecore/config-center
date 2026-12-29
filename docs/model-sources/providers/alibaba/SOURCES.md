@@ -674,7 +674,7 @@ Qwen Code 官方扩展固定提交的页面在 `github.com` 返回 HTTP 200，�
 
 [官方原文](https://help.aliyun.com/zh/model-studio/explicit-cache-qwen4) · 2026-12-28 · `fetched`。Qwen4 可选择 5 分钟或 1 小时有效期。该页仅列约数，北京精确缓存价格仍待确认。
 
-## 2026-12-28 待发布文本决策
+## 2026-12-28 文本决策
 
 默认使用北京体验域名。生产环境请替换为 https://{WorkspaceId}.cn-beijing.maas.aliyuncs.com/compatible-mode/v1，使用所属业务空间的 API Key。原 DashScope 连接和凭据不变。 仅核对官方公开材料与预设投影，未验证真实账号的权限、可用性或账单。
 

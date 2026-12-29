@@ -102,7 +102,7 @@ providers/<supplier>/
 
 ## 2026-12-28 批次 167
 
-新增[百炼](providers/alibaba/access/providers--bailian-decision.md)、[硅基流动](providers/siliconflow/access/providers--siliconflow.md)、[蚂蚁数科](providers/antdigital/README.md)、[火山方舟](providers/volcengine/access/providers--volcengine.md)、[博查](providers/bocha/README.md)共九个文本决策入口。仅供本地预览，发布前须复核[客户端协议与版本](../plans/catalog-contract-migration/ADAPTER-DECISIONS.md#decision-v167)。
+新增[百炼](providers/alibaba/access/providers--bailian-decision.md)、[硅基流动](providers/siliconflow/access/providers--siliconflow.md)、[蚂蚁数科](providers/antdigital/README.md)、[火山方舟](providers/volcengine/access/providers--volcengine.md)、[博查](providers/bocha/README.md)共九个文本决策入口。批次 168 下发，最低客户端版本为 10.0.236。详见[客户端协议与版本](../plans/catalog-contract-migration/ADAPTER-DECISIONS.md#decision-v167)。
 
 ## 供应商导航
 

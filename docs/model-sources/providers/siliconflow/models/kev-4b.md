@@ -2,7 +2,7 @@
 
 [供应商索引](../README.md) · [官网证据](../SOURCES.md)
 
-## 2026-12-28 待发布文本决策
+## 2026-12-28 文本决策
 
 硅基流动国内站 System One 文本决策，支持是非、单选和评分。Alpha 接口可能调整或停用。国内托管型号仅在该接入面有效，不据此声明原厂规格。国内 Alpha 测试期间暂免费，正式计费另行公告。 [siliconflow-decision-cn](../SOURCES.md#siliconflow-decision-cn) [siliconflow-key-upgrade](../SOURCES.md#siliconflow-key-upgrade)
 

@@ -2184,6 +2184,34 @@
       "blockedReasons": []
     },
     {
+      "accessId": "provider-siliconflow-001",
+      "apiModelId": "Kev-4b",
+      "digest": "0a30a51d40d850e43e238af53774880eb795788d9727dd19beafde98c3544a3f",
+      "selectable": false,
+      "effectiveApiFormat": "openai-completions",
+      "effectiveApiModelId": "Kev-4b",
+      "eligibleForCall": false,
+      "eligibleForAutoRouting": false,
+      "manualOnly": true,
+      "blockedReasons": [
+        "unknown-adapter"
+      ]
+    },
+    {
+      "accessId": "provider-siliconflow-001",
+      "apiModelId": "SemIf",
+      "digest": "9bce292e1df4185673cf569560f8ec41a3bd2491c2825cd99edb6fc32182a6ea",
+      "selectable": false,
+      "effectiveApiFormat": "openai-completions",
+      "effectiveApiModelId": "SemIf",
+      "eligibleForCall": false,
+      "eligibleForAutoRouting": false,
+      "manualOnly": true,
+      "blockedReasons": [
+        "unknown-adapter"
+      ]
+    },
+    {
       "accessId": "provider-tencent-tokenhub-001",
       "apiModelId": "hy4",
       "digest": "8c8347ea0998602a12981ccad264e1155896850e118d343df430a038f4eab41e",
@@ -2302,6 +2330,20 @@
       "eligibleForAutoRouting": false,
       "manualOnly": false,
       "blockedReasons": []
+    },
+    {
+      "accessId": "provider-volcengine-001",
+      "apiModelId": "doubao-seed-2-1-lite-260915-decision",
+      "digest": "c72bfa51d3ed8249a4f5cc3be82839b2d394f7cc60e6d5f1de80d66545d2664e",
+      "selectable": false,
+      "effectiveApiFormat": "openai-completions",
+      "effectiveApiModelId": "doubao-seed-2-1-lite-260915",
+      "eligibleForCall": false,
+      "eligibleForAutoRouting": false,
+      "manualOnly": true,
+      "blockedReasons": [
+        "unknown-adapter"
+      ]
     },
     {
       "accessId": "provider-xai-001",
@@ -3353,6 +3395,84 @@
       "digest": "90fb1253f7fab8750aa87c80ee48b1fcbc51aa73a8d751f7bc350a5166839d86",
       "selectable": false,
       "effectiveApiModelId": "jev-1.13.0",
+      "eligibleForCall": false,
+      "eligibleForAutoRouting": false,
+      "manualOnly": false,
+      "blockedReasons": [
+        "unknown-adapter"
+      ]
+    },
+    {
+      "accessId": "provider-bailian-decision-001",
+      "apiModelId": "decision-model",
+      "digest": "5b477766da288e17110c052d70a9e3548b585d30dea68afb2f5cf25de373682f",
+      "selectable": false,
+      "effectiveApiModelId": "decision-model",
+      "eligibleForCall": false,
+      "eligibleForAutoRouting": false,
+      "manualOnly": false,
+      "blockedReasons": [
+        "unknown-adapter"
+      ]
+    },
+    {
+      "accessId": "provider-bocha-jev-001",
+      "apiModelId": "bocha-jev-v1",
+      "digest": "5f61c2a011b05458a724ab54514cd599f88340af8c1cb231ab19e176670ede65",
+      "selectable": false,
+      "effectiveApiModelId": "bocha-jev-v1",
+      "eligibleForCall": false,
+      "eligibleForAutoRouting": false,
+      "manualOnly": false,
+      "blockedReasons": [
+        "unknown-adapter"
+      ]
+    },
+    {
+      "accessId": "provider-antdigital-001",
+      "apiModelId": "lingdt-decision-1.1-4b",
+      "digest": "dd0cc6d0b71bc80c29b409e0b8a333bb21d3befc3a5b1dd9f102d0fc49cc6d83",
+      "selectable": false,
+      "effectiveApiModelId": "lingdt-decision-1.1-4b",
+      "eligibleForCall": false,
+      "eligibleForAutoRouting": false,
+      "manualOnly": false,
+      "blockedReasons": [
+        "unknown-adapter"
+      ]
+    },
+    {
+      "accessId": "provider-antdigital-001",
+      "apiModelId": "lingdt-decision-1.1-27b",
+      "digest": "53d419c5e3be9ab43806d05f2296a761b228a6d89bff72e1389fce1d0cbd5a91",
+      "selectable": false,
+      "effectiveApiModelId": "lingdt-decision-1.1-27b",
+      "eligibleForCall": false,
+      "eligibleForAutoRouting": false,
+      "manualOnly": false,
+      "blockedReasons": [
+        "unknown-adapter"
+      ]
+    },
+    {
+      "accessId": "provider-antdigital-001",
+      "apiModelId": "lingdt-decision-vl-1.0-4b",
+      "digest": "91641b1b90991b82c766c6823e54f8859c3ee93d159ff14e91d0b1a0af654493",
+      "selectable": false,
+      "effectiveApiModelId": "lingdt-decision-vl-1.0-4b",
+      "eligibleForCall": false,
+      "eligibleForAutoRouting": false,
+      "manualOnly": false,
+      "blockedReasons": [
+        "unknown-adapter"
+      ]
+    },
+    {
+      "accessId": "provider-antdigital-001",
+      "apiModelId": "lingdt-decision-fast-1.0",
+      "digest": "00f1eafee624a64ad20826f35c090a10a4a5060e7bc2dd4dbb41c9b8e7080131",
+      "selectable": false,
+      "effectiveApiModelId": "lingdt-decision-fast-1.0",
       "eligibleForCall": false,
       "eligibleForAutoRouting": false,
       "manualOnly": false,

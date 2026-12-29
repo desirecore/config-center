@@ -32,11 +32,11 @@ Seed 2.0 Lite、Mini 的按量请求使用[260428 长期支持版](../SOURCES.md
 
 [方舟视频文档](../SOURCES.md#ark-video-v163) 支持四个 2.6、2.5 日期版本。直连视频列表优先列出 2.6 标准和 Flash 版，保留 2.0 精确 ID。选择具体型号时还需确认账号已开通。
 
-## 2026-12-28 待发布文本决策
+## 2026-12-28 文本决策
 
 沿用北京方舟的 API 凭据。仅决策型号使用 POST https://ark.cn-beijing.volces.com/api/v1/systemone 和 ark-beta-systemone-api: true，由客户端适配器处理。聊天等原服务继续使用 /api/v3。 [ark-decision-beta](../SOURCES.md#ark-decision-beta)
 
-连接沿用原版本要求。新增决策型号各自暂设最低版本 10.0.236，正式版发布并核实逐模型协议覆盖后再下发。现行 V1 仅登记 `decision` 用途。候选 V2 的协议枚举尚不支持 System One，保持 unknown 并禁止调用和自动路由。仅核对官方公开材料与预设投影，未验证真实账号的权限、可用性或账单。
+连接沿用原版本要求。仅新增的决策型号要求客户端 10.0.236 或更高版本，原有聊天型号沿用原门槛。现行 V1 仅登记 `decision` 用途。候选 V2 的协议枚举尚不支持 System One，保持 unknown 并禁止调用和自动路由。仅核对官方公开材料与预设投影，未验证真实账号的权限、可用性或账单。
 
 ## 关联模型
 

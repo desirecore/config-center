@@ -422,7 +422,7 @@
 
 [官方原文](https://docs.volcengine.com/docs/zh/ark/model-pricing.md) · 2026-12-28 · `fetched`。方舟北京按量视频生成。按输出分辨率和是否输入视频选价，使用成功任务返回的 completion_tokens 结算。
 
-## 2026-12-28 待发布文本决策
+## 2026-12-28 文本决策
 
 沿用北京方舟的 API 凭据。仅决策型号使用 POST https://ark.cn-beijing.volces.com/api/v1/systemone 和 ark-beta-systemone-api: true，由客户端适配器处理。聊天等原服务继续使用 /api/v3。 仅核对官方公开材料与预设投影，未验证真实账号的权限、可用性或账单。
 

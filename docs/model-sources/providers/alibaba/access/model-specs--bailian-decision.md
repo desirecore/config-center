@@ -2,9 +2,9 @@
 
 [供应商索引](../README.md) · [官网证据](../SOURCES.md)
 
-[百炼决策规格预演](../../../../../catalog/v2/catalog.json)
+[百炼决策规格投影](../../../../../compute/model-specs/bailian-decision.json)
 
-## 2026-12-28 待发布文本决策
+## 2026-12-28 文本决策
 
 仅用精确模型 ID 匹配原厂能力。实际权限、端点、协议和计费以 [独立 API 接入面](providers--bailian-decision.md) 为准。
 

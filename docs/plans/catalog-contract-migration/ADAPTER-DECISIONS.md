@@ -65,10 +65,12 @@ ASR/TTS额外12条由实际recognize/synthesize → resolveSpeechCompute → res
 
 <a id="decision-v167"></a>
 
-## 待发布文本决策协议与发布复核
+## 批次 168 文本决策协议与客户端版本
 
 百炼北京体验域名、博查 Jev 和蚂蚁数科使用各自的密钥引用与独立连接，由 `metadata.v1Connection` 向 V1 投影 `system-one`。硅基流动、火山方舟保留原连接和版本要求，只在决策型号的 `metadata.recordedExtra` 中声明 `apiFormatOverride`。方舟另需配套客户端切换到北京的 `/api/v1/systemone` 并携带 `ark-beta-systemone-api: true`。这些型号仅声明 decision 用途。V2 冻结协议枚举仍缺该适配器，维持 `unknown`、禁止调用与自动路由。
 
-九个型号各自声明 `requiredClientVersion`，三条独立连接同样声明。10.0.236 是基于已发布 10.0.235 的候选下界。五家记录只存在于作者目录的 `metadata.pendingDecisions`。来源核验使用预演投影，常规编译会从 V2 元数据移除暂存区，V1 和两个发布分支均只包含在用条目。TypeSafe Jev 沿用原门槛。
+九个型号各自声明 `requiredClientVersion`，百炼、博查和蚂蚁数科的三条独立连接也声明 10.0.236。硅基流动与方舟只在决策型号上设置门槛。TypeSafe Jev 沿用原门槛。批次 168 将五家预置从 #164 的暂存区移到正式作者目录，来源校验直接读取编译后的 V1 文件。
 
-正式晋级先核实稳定发行标签、可下载的桌面安装包和 desirecore#10059 的适配代码，复查旧版阻止调用、新版能逐型号切换协议。以实际首个兼容正式版统一更新九个型号和三个独立连接的版本及来源指纹。使用 `scripts/catalog-v2/pending-decisions.mjs` 的 `previewDecisions` 将预演结果写回作者目录，补齐 Provider 和 ModelSpec 索引、按最新清单递增批次，执行 `npm run catalog:compile`、来源校验和全量配置中心测试后走发布 PR。若正式版缺少适配器或可用产物，保持暂存。
+2026-12-29 核验首个兼容正式版 [v10.0.236](https://github.com/desirecore/desirecore/releases/tag/v10.0.236) 已包含 [客户端适配 #10059](https://github.com/desirecore/desirecore/pull/10059)，对应提交 `fd494c734ab`。核对了 [三平台发行产物](https://github.com/desirecore/agent-os/releases/tag/v10.0.236) 和更新清单，通过范围请求确认安装包可下载。发布复核时主备 stable 通道均启用，Windows、macOS 与 Linux 的目标为 10.0.238，比例 100%。逐型号门槛以首个支持版本为准。
+
+使用正式标签中的客户端可用性判断核对九个型号，10.0.235 全部返回 `client-update-required`，10.0.236 和 10.0.238 均通过版本门槛。用两个新版标签的服务识别和传输适配器逐条检查用途、路径及方舟请求头，并对照混合连接中的旧型号。未向供应商发起计费请求。老客户端可能同步到目录记录，客户端在选择和执行时按版本拦截。离线客户端在后台同步成功后才会看到更新。

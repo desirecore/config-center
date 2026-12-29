@@ -1,0 +1,81 @@
+{
+  "description": "蚂蚁数科 DTMaaS结构化决策模型的精确 ID，仅用于决策用途。",
+  "specs": [
+    {
+      "displayName": "LingDT Decision 1.1 4B",
+      "family": "lingdt-decision-1.1-4b",
+      "match": {
+        "exact": [
+          "lingdt-decision-1.1-4b"
+        ]
+      },
+      "id": "lingdt-decision-1.1-4b",
+      "spec": {
+        "capabilities": [
+          "decision"
+        ],
+        "serviceType": [
+          "decision"
+        ],
+        "description": "蚂蚁数科结构化决策，支持是非、单选、评分及多选。单次最多 32 题，总预算 64K、单题 32K。"
+      }
+    },
+    {
+      "displayName": "LingDT Decision 1.1 27B",
+      "family": "lingdt-decision-1.1-27b",
+      "match": {
+        "exact": [
+          "lingdt-decision-1.1-27b"
+        ]
+      },
+      "id": "lingdt-decision-1.1-27b",
+      "spec": {
+        "capabilities": [
+          "decision"
+        ],
+        "serviceType": [
+          "decision"
+        ],
+        "description": "蚂蚁数科结构化决策，支持是非、单选、评分及多选。单次最多 32 题，总预算 64K、单题 32K。"
+      }
+    },
+    {
+      "displayName": "LingDT Decision VL 1.0 4B",
+      "family": "lingdt-decision-vl-1.0-4b",
+      "match": {
+        "exact": [
+          "lingdt-decision-vl-1.0-4b"
+        ]
+      },
+      "id": "lingdt-decision-vl-1.0-4b",
+      "spec": {
+        "capabilities": [
+          "decision"
+        ],
+        "serviceType": [
+          "decision"
+        ],
+        "description": "蚂蚁数科多模态结构化决策模型，支持文本与图片的单选判断。"
+      }
+    },
+    {
+      "displayName": "LingDT Decision Fast 1.0",
+      "family": "lingdt-decision-fast-1.0",
+      "match": {
+        "exact": [
+          "lingdt-decision-fast-1.0"
+        ]
+      },
+      "id": "lingdt-decision-fast-1.0",
+      "spec": {
+        "capabilities": [
+          "decision"
+        ],
+        "serviceType": [
+          "decision"
+        ],
+        "description": "蚂蚁数科快速结构化决策模型，支持是非、单选、评分、多选和信息抽取。"
+      }
+    }
+  ]
+}

@@ -21485,6 +21485,254 @@
         },
         "recordedExtra": {}
       }
+    },
+    {
+      "modelRef": "alibaba:decision-model",
+      "identity": {
+        "vendor": "alibaba",
+        "canonicalModelId": "decision-model"
+      },
+      "facts": {
+        "capabilities": [
+          "decision"
+        ],
+        "serviceType": [
+          "decision"
+        ],
+        "contextWindow": 268288,
+        "description": "原生结构化决策，支持是非、单选和评分。每次最多 16 题。"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "projection": {
+          "specKeys": [
+            "capabilities",
+            "serviceType",
+            "contextWindow",
+            "description"
+          ],
+          "extraKeys": []
+        },
+        "sourceFile": "compute/model-specs/bailian-decision.json",
+        "legacyIdentity": {
+          "displayName": "百炼 Decision Model",
+          "family": "decision-model",
+          "match": {
+            "exact": [
+              "decision-model"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "modelRef": "bocha:bocha-jev-v1",
+      "identity": {
+        "vendor": "bocha",
+        "canonicalModelId": "bocha-jev-v1"
+      },
+      "facts": {
+        "capabilities": [
+          "decision"
+        ],
+        "serviceType": [
+          "decision"
+        ],
+        "description": "博查结构化文本决策，支持是非、单选和评分。每请求最多 32 题，每题上限 32,768 tokens。"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "projection": {
+          "specKeys": [
+            "capabilities",
+            "serviceType",
+            "description"
+          ],
+          "extraKeys": []
+        },
+        "sourceFile": "compute/model-specs/bocha-jev.json",
+        "legacyIdentity": {
+          "displayName": "Bocha Jev V1",
+          "family": "bocha-jev-v1",
+          "match": {
+            "exact": [
+              "bocha-jev-v1"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "modelRef": "antdigital:lingdt-decision-1.1-4b",
+      "identity": {
+        "vendor": "antdigital",
+        "canonicalModelId": "lingdt-decision-1.1-4b"
+      },
+      "facts": {
+        "capabilities": [
+          "decision"
+        ],
+        "serviceType": [
+          "decision"
+        ],
+        "description": "蚂蚁数科结构化决策，支持是非、单选、评分及多选。单次最多 32 题，总预算 64K、单题 32K。"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "projection": {
+          "specKeys": [
+            "capabilities",
+            "serviceType",
+            "description"
+          ],
+          "extraKeys": []
+        },
+        "sourceFile": "compute/model-specs/antdigital.json",
+        "legacyIdentity": {
+          "displayName": "LingDT Decision 1.1 4B",
+          "family": "lingdt-decision-1.1-4b",
+          "match": {
+            "exact": [
+              "lingdt-decision-1.1-4b"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "modelRef": "antdigital:lingdt-decision-1.1-27b",
+      "identity": {
+        "vendor": "antdigital",
+        "canonicalModelId": "lingdt-decision-1.1-27b"
+      },
+      "facts": {
+        "capabilities": [
+          "decision"
+        ],
+        "serviceType": [
+          "decision"
+        ],
+        "description": "蚂蚁数科结构化决策，支持是非、单选、评分及多选。单次最多 32 题，总预算 64K、单题 32K。"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "projection": {
+          "specKeys": [
+            "capabilities",
+            "serviceType",
+            "description"
+          ],
+          "extraKeys": []
+        },
+        "sourceFile": "compute/model-specs/antdigital.json",
+        "legacyIdentity": {
+          "displayName": "LingDT Decision 1.1 27B",
+          "family": "lingdt-decision-1.1-27b",
+          "match": {
+            "exact": [
+              "lingdt-decision-1.1-27b"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "modelRef": "antdigital:lingdt-decision-vl-1.0-4b",
+      "identity": {
+        "vendor": "antdigital",
+        "canonicalModelId": "lingdt-decision-vl-1.0-4b"
+      },
+      "facts": {
+        "capabilities": [
+          "decision"
+        ],
+        "serviceType": [
+          "decision"
+        ],
+        "description": "蚂蚁数科多模态结构化决策模型，支持文本与图片的单选判断。"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "projection": {
+          "specKeys": [
+            "capabilities",
+            "serviceType",
+            "description"
+          ],
+          "extraKeys": []
+        },
+        "sourceFile": "compute/model-specs/antdigital.json",
+        "legacyIdentity": {
+          "displayName": "LingDT Decision VL 1.0 4B",
+          "family": "lingdt-decision-vl-1.0-4b",
+          "match": {
+            "exact": [
+              "lingdt-decision-vl-1.0-4b"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "modelRef": "antdigital:lingdt-decision-fast-1.0",
+      "identity": {
+        "vendor": "antdigital",
+        "canonicalModelId": "lingdt-decision-fast-1.0"
+      },
+      "facts": {
+        "capabilities": [
+          "decision"
+        ],
+        "serviceType": [
+          "decision"
+        ],
+        "description": "蚂蚁数科快速结构化决策模型，支持是非、单选、评分、多选和信息抽取。"
+      },
+      "routing": {},
+      "lifecycle": {
+        "status": "active"
+      },
+      "metadata": {
+        "recordedExtra": {},
+        "projection": {
+          "specKeys": [
+            "capabilities",
+            "serviceType",
+            "description"
+          ],
+          "extraKeys": []
+        },
+        "sourceFile": "compute/model-specs/antdigital.json",
+        "legacyIdentity": {
+          "displayName": "LingDT Decision Fast 1.0",
+          "family": "lingdt-decision-fast-1.0",
+          "match": {
+            "exact": [
+              "lingdt-decision-fast-1.0"
+            ]
+          }
+        }
+      }
     }
   ],
   "accesses": [
@@ -37841,7 +38089,8 @@
         "priceCurrency": "CNY",
         "services": [
           "chat",
-          "embedding"
+          "embedding",
+          "decision"
         ],
         "tombstones": [
           "Qwen/Qwen3-Coder-480B-A35B-Instruct",
@@ -37998,6 +38247,180 @@
             "sourceRecord": "compute/providers/siliconflow.json#BAAI/bge-m3",
             "automaticRouting": false
           }
+        },
+        {
+          "apiModelId": "Kev-4b",
+          "modelRef": null,
+          "binding": {
+            "kind": "access-local",
+            "reason": "国内托管 ID，不推断原厂规格或国际站别名。"
+          },
+          "overrides": {
+            "serviceType": {
+              "value": [
+                "decision"
+              ],
+              "reason": "System One 文本决策专用，隔离对话和一般生成能力。",
+              "evidence": "compute/providers/siliconflow.json#Kev-4b",
+              "verification": "officially-verified-access-contract"
+            },
+            "capabilities": {
+              "value": [
+                "decision"
+              ],
+              "reason": "System One 文本决策专用，隔离对话和一般生成能力。",
+              "evidence": "compute/providers/siliconflow.json#Kev-4b",
+              "verification": "officially-verified-access-contract"
+            }
+          },
+          "request": {},
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 0,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 0,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "国内 Alpha 测试期间暂免费，正式计费另行公告。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "preview"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "Kev-4b（硅基流动）",
+              "description": "硅基流动国内站 System One 文本决策，支持是非、单选和评分。Alpha 接口可能调整或停用。"
+            },
+            "recordedExtra": {
+              "apiFormatOverride": "system-one"
+            },
+            "projection": {
+              "modelKeys": [
+                "modelName",
+                "displayName",
+                "capabilities",
+                "serviceType",
+                "description",
+                "inputPrice",
+                "outputPrice",
+                "extra",
+                "requiredClientVersion"
+              ],
+              "extraKeys": [
+                "apiFormatOverride",
+                "pricingNotes"
+              ]
+            },
+            "sourceRecord": "compute/providers/siliconflow.json#Kev-4b"
+          },
+          "protocol": {
+            "state": "unknown",
+            "reason": "冻结的 V2 协议枚举不含 system-one，当前仅投影到 V1，候选 V2 不执行。"
+          },
+          "requiredClientVersion": "10.0.236"
+        },
+        {
+          "apiModelId": "SemIf",
+          "modelRef": null,
+          "binding": {
+            "kind": "access-local",
+            "reason": "国内托管 ID，不推断原厂规格或国际站别名。"
+          },
+          "overrides": {
+            "serviceType": {
+              "value": [
+                "decision"
+              ],
+              "reason": "System One 文本决策专用，隔离对话和一般生成能力。",
+              "evidence": "compute/providers/siliconflow.json#SemIf",
+              "verification": "officially-verified-access-contract"
+            },
+            "capabilities": {
+              "value": [
+                "decision"
+              ],
+              "reason": "System One 文本决策专用，隔离对话和一般生成能力。",
+              "evidence": "compute/providers/siliconflow.json#SemIf",
+              "verification": "officially-verified-access-contract"
+            }
+          },
+          "request": {},
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 0,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 0,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "国内 Alpha 测试期间暂免费，正式计费另行公告。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "preview"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "SemIf（硅基流动）",
+              "description": "硅基流动国内站 System One 文本决策，支持是非、单选和评分。Alpha 接口可能调整或停用。"
+            },
+            "recordedExtra": {
+              "apiFormatOverride": "system-one"
+            },
+            "projection": {
+              "modelKeys": [
+                "modelName",
+                "displayName",
+                "capabilities",
+                "serviceType",
+                "description",
+                "inputPrice",
+                "outputPrice",
+                "extra",
+                "requiredClientVersion"
+              ],
+              "extraKeys": [
+                "apiFormatOverride",
+                "pricingNotes"
+              ]
+            },
+            "sourceRecord": "compute/providers/siliconflow.json#SemIf"
+          },
+          "protocol": {
+            "state": "unknown",
+            "reason": "冻结的 V2 协议枚举不含 system-one，当前仅投影到 V1，候选 V2 不执行。"
+          },
+          "requiredClientVersion": "10.0.236"
         }
       ],
       "metadata": {
@@ -38305,7 +38728,8 @@
           "reasoning",
           "vision",
           "image_gen",
-          "video_gen"
+          "video_gen",
+          "decision"
         ],
         "tombstones": [
           "doubao-seedream-4-0-250828",
@@ -38969,6 +39393,69 @@
             },
             "sourceRecord": "compute/providers/volcengine.json#doubao-seed-2-2-turbo-261215"
           }
+        },
+        {
+          "apiModelId": "doubao-seed-2-1-lite-260915-decision",
+          "modelRef": null,
+          "binding": {
+            "kind": "access-local",
+            "reason": "独立的决策调用入口，不继承同名对话或套餐能力。"
+          },
+          "overrides": {
+            "serviceType": {
+              "value": [
+                "decision"
+              ],
+              "reason": "System One 文本决策专用，隔离对话和一般生成能力。",
+              "evidence": "compute/providers/volcengine.json#doubao-seed-2-1-lite-260915-decision",
+              "verification": "officially-verified-access-contract"
+            },
+            "capabilities": {
+              "value": [
+                "decision"
+              ],
+              "reason": "System One 文本决策专用，隔离对话和一般生成能力。",
+              "evidence": "compute/providers/volcengine.json#doubao-seed-2-1-lite-260915-decision",
+              "verification": "officially-verified-access-contract"
+            }
+          },
+          "request": {
+            "upstreamModelId": "doubao-seed-2-1-lite-260915"
+          },
+          "billing": [],
+          "lifecycle": {
+            "status": "preview"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "豆包 Seed 2.1 Lite（决策）",
+              "description": "火山方舟结构化决策评估（Beta），文本是非、单选和评分。"
+            },
+            "recordedExtra": {
+              "apiFormatOverride": "system-one"
+            },
+            "projection": {
+              "modelKeys": [
+                "modelName",
+                "displayName",
+                "apiModelId",
+                "capabilities",
+                "serviceType",
+                "description",
+                "extra",
+                "requiredClientVersion"
+              ],
+              "extraKeys": [
+                "apiFormatOverride"
+              ]
+            },
+            "sourceRecord": "compute/providers/volcengine.json#doubao-seed-2-1-lite-260915-decision"
+          },
+          "protocol": {
+            "state": "unknown",
+            "reason": "冻结的 V2 协议枚举不含 system-one，当前仅投影到 V1，候选 V2 不执行。"
+          },
+          "requiredClientVersion": "10.0.236"
         }
       ],
       "metadata": {
@@ -46070,6 +46557,565 @@
           "credentialMode": "required"
         }
       }
+    },
+    {
+      "id": "provider-bailian-decision-001",
+      "category": "providers",
+      "connection": {
+        "id": "provider-bailian-decision-001",
+        "provider": "bailian-decision",
+        "label": "阿里云百炼 · 决策（北京体验）",
+        "baseUrl": "https://trial.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
+        "apiKeyRef": "bailian-decision",
+        "apiKeyVerified": false,
+        "enabled": false,
+        "status": "unconfigured",
+        "accessMode": "api",
+        "priceCurrency": "CNY",
+        "requiredClientVersion": "10.0.236",
+        "services": [
+          "decision"
+        ]
+      },
+      "models": [
+        {
+          "apiModelId": "decision-model",
+          "modelRef": "alibaba:decision-model",
+          "binding": {
+            "kind": "exact",
+            "reason": "exact-official-api-model-id"
+          },
+          "overrides": {},
+          "request": {},
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 0.3,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 0,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "北京每百万输入 token 0.30 元，仅按输入计费。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "百炼 Decision Model",
+              "description": "原生结构化决策，支持是非、单选和评分。每次最多 16 题。北京体验域名仅供调试，生产使用业务空间专属域名。"
+            },
+            "recordedExtra": {},
+            "projection": {
+              "modelKeys": [
+                "modelName",
+                "displayName",
+                "capabilities",
+                "serviceType",
+                "contextWindow",
+                "description",
+                "inputPrice",
+                "outputPrice",
+                "extra",
+                "requiredClientVersion"
+              ],
+              "extraKeys": [
+                "pricingNotes"
+              ]
+            },
+            "sourceRecord": "compute/providers/bailian-decision.json#decision-model"
+          },
+          "protocol": {
+            "state": "unknown",
+            "reason": "冻结的 V2 协议枚举不含 system-one，当前仅投影到 V1，候选 V2 不执行。"
+          },
+          "requiredClientVersion": "10.0.236"
+        }
+      ],
+      "metadata": {
+        "sourceFile": "compute/providers/bailian-decision.json",
+        "v1Connection": {
+          "apiFormat": "system-one",
+          "credentialMode": "required"
+        }
+      }
+    },
+    {
+      "id": "provider-bocha-jev-001",
+      "category": "providers",
+      "connection": {
+        "id": "provider-bocha-jev-001",
+        "provider": "bocha-jev",
+        "label": "博查 AI · 决策",
+        "baseUrl": "https://jev.bocha.cn/v1",
+        "apiKeyRef": "bocha-jev",
+        "apiKeyVerified": false,
+        "enabled": false,
+        "status": "unconfigured",
+        "accessMode": "api",
+        "priceCurrency": "CNY",
+        "requiredClientVersion": "10.0.236",
+        "services": [
+          "decision"
+        ]
+      },
+      "models": [
+        {
+          "apiModelId": "bocha-jev-v1",
+          "modelRef": "bocha:bocha-jev-v1",
+          "binding": {
+            "kind": "exact",
+            "reason": "exact-official-api-model-id"
+          },
+          "overrides": {},
+          "request": {},
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 0,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 0,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "官方当前仅统计 token，不执行扣费。后续以平台公告为准。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "Bocha Jev V1",
+              "description": "博查结构化文本决策，支持是非、单选和评分。每请求最多 32 题，每题上限 32,768 tokens。"
+            },
+            "recordedExtra": {},
+            "projection": {
+              "modelKeys": [
+                "modelName",
+                "displayName",
+                "capabilities",
+                "serviceType",
+                "description",
+                "inputPrice",
+                "outputPrice",
+                "extra",
+                "requiredClientVersion"
+              ],
+              "extraKeys": [
+                "pricingNotes"
+              ]
+            },
+            "sourceRecord": "compute/providers/bocha-jev.json#bocha-jev-v1"
+          },
+          "protocol": {
+            "state": "unknown",
+            "reason": "冻结的 V2 协议枚举不含 system-one，当前仅投影到 V1，候选 V2 不执行。"
+          },
+          "requiredClientVersion": "10.0.236"
+        }
+      ],
+      "metadata": {
+        "sourceFile": "compute/providers/bocha-jev.json",
+        "v1Connection": {
+          "apiFormat": "system-one",
+          "credentialMode": "required"
+        }
+      }
+    },
+    {
+      "id": "provider-antdigital-001",
+      "category": "providers",
+      "connection": {
+        "id": "provider-antdigital-001",
+        "provider": "antdigital",
+        "label": "蚂蚁数科 DTMaaS",
+        "baseUrl": "https://maas-api.antdigital.com/v1",
+        "apiKeyRef": "antdigital",
+        "apiKeyVerified": false,
+        "enabled": false,
+        "status": "unconfigured",
+        "accessMode": "api",
+        "priceCurrency": "CNY",
+        "requiredClientVersion": "10.0.236",
+        "services": [
+          "decision"
+        ]
+      },
+      "models": [
+        {
+          "apiModelId": "lingdt-decision-1.1-4b",
+          "modelRef": "antdigital:lingdt-decision-1.1-4b",
+          "binding": {
+            "kind": "exact",
+            "reason": "exact-official-api-model-id"
+          },
+          "overrides": {},
+          "request": {},
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 0.2,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 0,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "每百万输入 token 标准价 0.20 元，2027-01-01 10:00（北京时间）前优惠价 0.10 元。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingSchedule",
+              "amount": {
+                "timeZone": "Asia/Shanghai",
+                "promotionEndsAt": "2027-01-01T10:00:00+08:00",
+                "tiers": {
+                  "idle": {
+                    "inputPrice": 0.1,
+                    "outputPrice": 0
+                  }
+                },
+                "regularTiers": {
+                  "idle": {
+                    "inputPrice": 0.2,
+                    "outputPrice": 0
+                  }
+                }
+              },
+              "currency": "CNY",
+              "unit": "tiered-source-unit",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "LingDT Decision 1.1 4B",
+              "description": "蚂蚁数科结构化决策，支持是非、单选、评分及多选。单次最多 32 题，总预算 64K、单题 32K。本接入仅支持文本是非、单选和评分。"
+            },
+            "recordedExtra": {},
+            "projection": {
+              "modelKeys": [
+                "modelName",
+                "displayName",
+                "capabilities",
+                "serviceType",
+                "description",
+                "inputPrice",
+                "outputPrice",
+                "extra",
+                "requiredClientVersion"
+              ],
+              "extraKeys": [
+                "pricingNotes",
+                "pricingSchedule"
+              ]
+            },
+            "sourceRecord": "compute/providers/antdigital.json#lingdt-decision-1.1-4b"
+          },
+          "protocol": {
+            "state": "unknown",
+            "reason": "冻结的 V2 协议枚举不含 system-one，当前仅投影到 V1，候选 V2 不执行。"
+          },
+          "requiredClientVersion": "10.0.236"
+        },
+        {
+          "apiModelId": "lingdt-decision-1.1-27b",
+          "modelRef": "antdigital:lingdt-decision-1.1-27b",
+          "binding": {
+            "kind": "exact",
+            "reason": "exact-official-api-model-id"
+          },
+          "overrides": {},
+          "request": {},
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 0.4,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 0,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "每百万输入 token 标准价 0.40 元，2027-01-01 10:00（北京时间）前优惠价 0.20 元。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingSchedule",
+              "amount": {
+                "timeZone": "Asia/Shanghai",
+                "promotionEndsAt": "2027-01-01T10:00:00+08:00",
+                "tiers": {
+                  "idle": {
+                    "inputPrice": 0.2,
+                    "outputPrice": 0
+                  }
+                },
+                "regularTiers": {
+                  "idle": {
+                    "inputPrice": 0.4,
+                    "outputPrice": 0
+                  }
+                }
+              },
+              "currency": "CNY",
+              "unit": "tiered-source-unit",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "LingDT Decision 1.1 27B",
+              "description": "蚂蚁数科结构化决策，支持是非、单选、评分及多选。单次最多 32 题，总预算 64K、单题 32K。本接入仅支持文本是非、单选和评分。"
+            },
+            "recordedExtra": {},
+            "projection": {
+              "modelKeys": [
+                "modelName",
+                "displayName",
+                "capabilities",
+                "serviceType",
+                "description",
+                "inputPrice",
+                "outputPrice",
+                "extra",
+                "requiredClientVersion"
+              ],
+              "extraKeys": [
+                "pricingNotes",
+                "pricingSchedule"
+              ]
+            },
+            "sourceRecord": "compute/providers/antdigital.json#lingdt-decision-1.1-27b"
+          },
+          "protocol": {
+            "state": "unknown",
+            "reason": "冻结的 V2 协议枚举不含 system-one，当前仅投影到 V1，候选 V2 不执行。"
+          },
+          "requiredClientVersion": "10.0.236"
+        },
+        {
+          "apiModelId": "lingdt-decision-vl-1.0-4b",
+          "modelRef": "antdigital:lingdt-decision-vl-1.0-4b",
+          "binding": {
+            "kind": "exact",
+            "reason": "exact-official-api-model-id"
+          },
+          "overrides": {},
+          "request": {},
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 0.2,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 0,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "每百万输入 token 标准价 0.20 元，2027-01-01 10:00（北京时间）前优惠价 0.10 元。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingSchedule",
+              "amount": {
+                "timeZone": "Asia/Shanghai",
+                "promotionEndsAt": "2027-01-01T10:00:00+08:00",
+                "tiers": {
+                  "idle": {
+                    "inputPrice": 0.1,
+                    "outputPrice": 0
+                  }
+                },
+                "regularTiers": {
+                  "idle": {
+                    "inputPrice": 0.2,
+                    "outputPrice": 0
+                  }
+                }
+              },
+              "currency": "CNY",
+              "unit": "tiered-source-unit",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "LingDT Decision VL 1.0 4B",
+              "description": "蚂蚁数科多模态结构化决策模型，支持文本与图片的单选判断。本接入仅核实文本单选。"
+            },
+            "recordedExtra": {},
+            "projection": {
+              "modelKeys": [
+                "modelName",
+                "displayName",
+                "capabilities",
+                "serviceType",
+                "description",
+                "inputPrice",
+                "outputPrice",
+                "extra",
+                "requiredClientVersion"
+              ],
+              "extraKeys": [
+                "pricingNotes",
+                "pricingSchedule"
+              ]
+            },
+            "sourceRecord": "compute/providers/antdigital.json#lingdt-decision-vl-1.0-4b"
+          },
+          "protocol": {
+            "state": "unknown",
+            "reason": "冻结的 V2 协议枚举不含 system-one，当前仅投影到 V1，候选 V2 不执行。"
+          },
+          "requiredClientVersion": "10.0.236"
+        },
+        {
+          "apiModelId": "lingdt-decision-fast-1.0",
+          "modelRef": "antdigital:lingdt-decision-fast-1.0",
+          "binding": {
+            "kind": "exact",
+            "reason": "exact-official-api-model-id"
+          },
+          "overrides": {},
+          "request": {},
+          "billing": [
+            {
+              "sourceKey": "inputPrice",
+              "amount": 0.2,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "input",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "outputPrice",
+              "amount": 0,
+              "currency": "CNY",
+              "unit": "million-tokens",
+              "direction": "output",
+              "verification": "officially-verified-access-contract"
+            },
+            {
+              "sourceKey": "extra.pricingNotes",
+              "amount": "每百万输入 token 标准价 0.20 元，核验时模型卡显示折后 0 元，未声明优惠结束时间。",
+              "currency": "CNY",
+              "unit": "annotation",
+              "verification": "officially-verified-access-contract"
+            }
+          ],
+          "lifecycle": {
+            "status": "active"
+          },
+          "metadata": {
+            "attributes": {
+              "displayName": "LingDT Decision Fast 1.0",
+              "description": "蚂蚁数科快速结构化决策模型，支持是非、单选、评分、多选和信息抽取。本接入仅支持文本是非、单选和评分。"
+            },
+            "recordedExtra": {},
+            "projection": {
+              "modelKeys": [
+                "modelName",
+                "displayName",
+                "capabilities",
+                "serviceType",
+                "description",
+                "inputPrice",
+                "outputPrice",
+                "extra",
+                "requiredClientVersion"
+              ],
+              "extraKeys": [
+                "pricingNotes"
+              ]
+            },
+            "sourceRecord": "compute/providers/antdigital.json#lingdt-decision-fast-1.0"
+          },
+          "protocol": {
+            "state": "unknown",
+            "reason": "冻结的 V2 协议枚举不含 system-one，当前仅投影到 V1，候选 V2 不执行。"
+          },
+          "requiredClientVersion": "10.0.236"
+        }
+      ],
+      "metadata": {
+        "sourceFile": "compute/providers/antdigital.json",
+        "v1Connection": {
+          "apiFormat": "system-one",
+          "credentialMode": "required"
+        }
+      }
     }
   ],
   "retirements": [],
@@ -46152,1080 +47198,16 @@
       },
       "typesafe.json": {
         "description": "TypeSafe Jev 固定版本结构化决策模型规格，官方默认上下文分别为每请求 64k、每问题 32k；当前数值字段仅记录可准确映射的事实。"
-      }
-    },
-    "pendingDecisions": {
-      "specFiles": {
-        "bailian-decision.json": {
-          "description": "阿里云百炼结构化决策模型的精确 ID，仅用于决策用途。"
-        },
-        "bocha-jev.json": {
-          "description": "博查 AI结构化决策模型的精确 ID，仅用于决策用途。"
-        },
-        "antdigital.json": {
-          "description": "蚂蚁数科 DTMaaS结构化决策模型的精确 ID，仅用于决策用途。"
-        }
       },
-      "specs": [
-        {
-          "modelRef": "alibaba:decision-model",
-          "identity": {
-            "vendor": "alibaba",
-            "canonicalModelId": "decision-model"
-          },
-          "facts": {
-            "capabilities": [
-              "decision"
-            ],
-            "serviceType": [
-              "decision"
-            ],
-            "contextWindow": 268288,
-            "description": "原生结构化决策，支持是非、单选和评分。每次最多 16 题。"
-          },
-          "routing": {},
-          "lifecycle": {
-            "status": "active"
-          },
-          "metadata": {
-            "recordedExtra": {},
-            "projection": {
-              "specKeys": [
-                "capabilities",
-                "serviceType",
-                "contextWindow",
-                "description"
-              ],
-              "extraKeys": []
-            },
-            "sourceFile": "compute/model-specs/bailian-decision.json",
-            "legacyIdentity": {
-              "displayName": "百炼 Decision Model",
-              "family": "decision-model",
-              "match": {
-                "exact": [
-                  "decision-model"
-                ]
-              }
-            }
-          }
-        },
-        {
-          "modelRef": "bocha:bocha-jev-v1",
-          "identity": {
-            "vendor": "bocha",
-            "canonicalModelId": "bocha-jev-v1"
-          },
-          "facts": {
-            "capabilities": [
-              "decision"
-            ],
-            "serviceType": [
-              "decision"
-            ],
-            "description": "博查结构化文本决策，支持是非、单选和评分。每请求最多 32 题，每题上限 32,768 tokens。"
-          },
-          "routing": {},
-          "lifecycle": {
-            "status": "active"
-          },
-          "metadata": {
-            "recordedExtra": {},
-            "projection": {
-              "specKeys": [
-                "capabilities",
-                "serviceType",
-                "description"
-              ],
-              "extraKeys": []
-            },
-            "sourceFile": "compute/model-specs/bocha-jev.json",
-            "legacyIdentity": {
-              "displayName": "Bocha Jev V1",
-              "family": "bocha-jev-v1",
-              "match": {
-                "exact": [
-                  "bocha-jev-v1"
-                ]
-              }
-            }
-          }
-        },
-        {
-          "modelRef": "antdigital:lingdt-decision-1.1-4b",
-          "identity": {
-            "vendor": "antdigital",
-            "canonicalModelId": "lingdt-decision-1.1-4b"
-          },
-          "facts": {
-            "capabilities": [
-              "decision"
-            ],
-            "serviceType": [
-              "decision"
-            ],
-            "description": "蚂蚁数科结构化决策，支持是非、单选、评分及多选。单次最多 32 题，总预算 64K、单题 32K。"
-          },
-          "routing": {},
-          "lifecycle": {
-            "status": "active"
-          },
-          "metadata": {
-            "recordedExtra": {},
-            "projection": {
-              "specKeys": [
-                "capabilities",
-                "serviceType",
-                "description"
-              ],
-              "extraKeys": []
-            },
-            "sourceFile": "compute/model-specs/antdigital.json",
-            "legacyIdentity": {
-              "displayName": "LingDT Decision 1.1 4B",
-              "family": "lingdt-decision-1.1-4b",
-              "match": {
-                "exact": [
-                  "lingdt-decision-1.1-4b"
-                ]
-              }
-            }
-          }
-        },
-        {
-          "modelRef": "antdigital:lingdt-decision-1.1-27b",
-          "identity": {
-            "vendor": "antdigital",
-            "canonicalModelId": "lingdt-decision-1.1-27b"
-          },
-          "facts": {
-            "capabilities": [
-              "decision"
-            ],
-            "serviceType": [
-              "decision"
-            ],
-            "description": "蚂蚁数科结构化决策，支持是非、单选、评分及多选。单次最多 32 题，总预算 64K、单题 32K。"
-          },
-          "routing": {},
-          "lifecycle": {
-            "status": "active"
-          },
-          "metadata": {
-            "recordedExtra": {},
-            "projection": {
-              "specKeys": [
-                "capabilities",
-                "serviceType",
-                "description"
-              ],
-              "extraKeys": []
-            },
-            "sourceFile": "compute/model-specs/antdigital.json",
-            "legacyIdentity": {
-              "displayName": "LingDT Decision 1.1 27B",
-              "family": "lingdt-decision-1.1-27b",
-              "match": {
-                "exact": [
-                  "lingdt-decision-1.1-27b"
-                ]
-              }
-            }
-          }
-        },
-        {
-          "modelRef": "antdigital:lingdt-decision-vl-1.0-4b",
-          "identity": {
-            "vendor": "antdigital",
-            "canonicalModelId": "lingdt-decision-vl-1.0-4b"
-          },
-          "facts": {
-            "capabilities": [
-              "decision"
-            ],
-            "serviceType": [
-              "decision"
-            ],
-            "description": "蚂蚁数科多模态结构化决策模型，支持文本与图片的单选判断。"
-          },
-          "routing": {},
-          "lifecycle": {
-            "status": "active"
-          },
-          "metadata": {
-            "recordedExtra": {},
-            "projection": {
-              "specKeys": [
-                "capabilities",
-                "serviceType",
-                "description"
-              ],
-              "extraKeys": []
-            },
-            "sourceFile": "compute/model-specs/antdigital.json",
-            "legacyIdentity": {
-              "displayName": "LingDT Decision VL 1.0 4B",
-              "family": "lingdt-decision-vl-1.0-4b",
-              "match": {
-                "exact": [
-                  "lingdt-decision-vl-1.0-4b"
-                ]
-              }
-            }
-          }
-        },
-        {
-          "modelRef": "antdigital:lingdt-decision-fast-1.0",
-          "identity": {
-            "vendor": "antdigital",
-            "canonicalModelId": "lingdt-decision-fast-1.0"
-          },
-          "facts": {
-            "capabilities": [
-              "decision"
-            ],
-            "serviceType": [
-              "decision"
-            ],
-            "description": "蚂蚁数科快速结构化决策模型，支持是非、单选、评分、多选和信息抽取。"
-          },
-          "routing": {},
-          "lifecycle": {
-            "status": "active"
-          },
-          "metadata": {
-            "recordedExtra": {},
-            "projection": {
-              "specKeys": [
-                "capabilities",
-                "serviceType",
-                "description"
-              ],
-              "extraKeys": []
-            },
-            "sourceFile": "compute/model-specs/antdigital.json",
-            "legacyIdentity": {
-              "displayName": "LingDT Decision Fast 1.0",
-              "family": "lingdt-decision-fast-1.0",
-              "match": {
-                "exact": [
-                  "lingdt-decision-fast-1.0"
-                ]
-              }
-            }
-          }
-        }
-      ],
-      "accesses": [
-        {
-          "id": "provider-bailian-decision-001",
-          "category": "providers",
-          "connection": {
-            "id": "provider-bailian-decision-001",
-            "provider": "bailian-decision",
-            "label": "阿里云百炼 · 决策（北京体验）",
-            "baseUrl": "https://trial.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
-            "apiKeyRef": "bailian-decision",
-            "apiKeyVerified": false,
-            "enabled": false,
-            "status": "unconfigured",
-            "accessMode": "api",
-            "priceCurrency": "CNY",
-            "requiredClientVersion": "10.0.236",
-            "services": [
-              "decision"
-            ]
-          },
-          "models": [
-            {
-              "apiModelId": "decision-model",
-              "modelRef": "alibaba:decision-model",
-              "binding": {
-                "kind": "exact",
-                "reason": "exact-official-api-model-id"
-              },
-              "overrides": {},
-              "request": {},
-              "billing": [
-                {
-                  "sourceKey": "inputPrice",
-                  "amount": 0.3,
-                  "currency": "CNY",
-                  "unit": "million-tokens",
-                  "direction": "input",
-                  "verification": "officially-verified-access-contract"
-                },
-                {
-                  "sourceKey": "outputPrice",
-                  "amount": 0,
-                  "currency": "CNY",
-                  "unit": "million-tokens",
-                  "direction": "output",
-                  "verification": "officially-verified-access-contract"
-                },
-                {
-                  "sourceKey": "extra.pricingNotes",
-                  "amount": "北京每百万输入 token 0.30 元，仅按输入计费。",
-                  "currency": "CNY",
-                  "unit": "annotation",
-                  "verification": "officially-verified-access-contract"
-                }
-              ],
-              "lifecycle": {
-                "status": "active"
-              },
-              "metadata": {
-                "attributes": {
-                  "displayName": "百炼 Decision Model",
-                  "description": "原生结构化决策，支持是非、单选和评分。每次最多 16 题。北京体验域名仅供调试，生产使用业务空间专属域名。"
-                },
-                "recordedExtra": {},
-                "projection": {
-                  "modelKeys": [
-                    "modelName",
-                    "displayName",
-                    "capabilities",
-                    "serviceType",
-                    "contextWindow",
-                    "description",
-                    "inputPrice",
-                    "outputPrice",
-                    "extra",
-                    "requiredClientVersion"
-                  ],
-                  "extraKeys": [
-                    "pricingNotes"
-                  ]
-                },
-                "sourceRecord": "compute/providers/bailian-decision.json#decision-model"
-              },
-              "protocol": {
-                "state": "unknown",
-                "reason": "冻结的 V2 协议枚举不含 system-one，当前仅投影到 V1，候选 V2 不执行。"
-              },
-              "requiredClientVersion": "10.0.236"
-            }
-          ],
-          "metadata": {
-            "sourceFile": "compute/providers/bailian-decision.json",
-            "v1Connection": {
-              "apiFormat": "system-one",
-              "credentialMode": "required"
-            }
-          }
-        },
-        {
-          "id": "provider-bocha-jev-001",
-          "category": "providers",
-          "connection": {
-            "id": "provider-bocha-jev-001",
-            "provider": "bocha-jev",
-            "label": "博查 AI · 决策",
-            "baseUrl": "https://jev.bocha.cn/v1",
-            "apiKeyRef": "bocha-jev",
-            "apiKeyVerified": false,
-            "enabled": false,
-            "status": "unconfigured",
-            "accessMode": "api",
-            "priceCurrency": "CNY",
-            "requiredClientVersion": "10.0.236",
-            "services": [
-              "decision"
-            ]
-          },
-          "models": [
-            {
-              "apiModelId": "bocha-jev-v1",
-              "modelRef": "bocha:bocha-jev-v1",
-              "binding": {
-                "kind": "exact",
-                "reason": "exact-official-api-model-id"
-              },
-              "overrides": {},
-              "request": {},
-              "billing": [
-                {
-                  "sourceKey": "inputPrice",
-                  "amount": 0,
-                  "currency": "CNY",
-                  "unit": "million-tokens",
-                  "direction": "input",
-                  "verification": "officially-verified-access-contract"
-                },
-                {
-                  "sourceKey": "outputPrice",
-                  "amount": 0,
-                  "currency": "CNY",
-                  "unit": "million-tokens",
-                  "direction": "output",
-                  "verification": "officially-verified-access-contract"
-                },
-                {
-                  "sourceKey": "extra.pricingNotes",
-                  "amount": "官方当前仅统计 token，不执行扣费。后续以平台公告为准。",
-                  "currency": "CNY",
-                  "unit": "annotation",
-                  "verification": "officially-verified-access-contract"
-                }
-              ],
-              "lifecycle": {
-                "status": "active"
-              },
-              "metadata": {
-                "attributes": {
-                  "displayName": "Bocha Jev V1",
-                  "description": "博查结构化文本决策，支持是非、单选和评分。每请求最多 32 题，每题上限 32,768 tokens。"
-                },
-                "recordedExtra": {},
-                "projection": {
-                  "modelKeys": [
-                    "modelName",
-                    "displayName",
-                    "capabilities",
-                    "serviceType",
-                    "description",
-                    "inputPrice",
-                    "outputPrice",
-                    "extra",
-                    "requiredClientVersion"
-                  ],
-                  "extraKeys": [
-                    "pricingNotes"
-                  ]
-                },
-                "sourceRecord": "compute/providers/bocha-jev.json#bocha-jev-v1"
-              },
-              "protocol": {
-                "state": "unknown",
-                "reason": "冻结的 V2 协议枚举不含 system-one，当前仅投影到 V1，候选 V2 不执行。"
-              },
-              "requiredClientVersion": "10.0.236"
-            }
-          ],
-          "metadata": {
-            "sourceFile": "compute/providers/bocha-jev.json",
-            "v1Connection": {
-              "apiFormat": "system-one",
-              "credentialMode": "required"
-            }
-          }
-        },
-        {
-          "id": "provider-antdigital-001",
-          "category": "providers",
-          "connection": {
-            "id": "provider-antdigital-001",
-            "provider": "antdigital",
-            "label": "蚂蚁数科 DTMaaS",
-            "baseUrl": "https://maas-api.antdigital.com/v1",
-            "apiKeyRef": "antdigital",
-            "apiKeyVerified": false,
-            "enabled": false,
-            "status": "unconfigured",
-            "accessMode": "api",
-            "priceCurrency": "CNY",
-            "requiredClientVersion": "10.0.236",
-            "services": [
-              "decision"
-            ]
-          },
-          "models": [
-            {
-              "apiModelId": "lingdt-decision-1.1-4b",
-              "modelRef": "antdigital:lingdt-decision-1.1-4b",
-              "binding": {
-                "kind": "exact",
-                "reason": "exact-official-api-model-id"
-              },
-              "overrides": {},
-              "request": {},
-              "billing": [
-                {
-                  "sourceKey": "inputPrice",
-                  "amount": 0.2,
-                  "currency": "CNY",
-                  "unit": "million-tokens",
-                  "direction": "input",
-                  "verification": "officially-verified-access-contract"
-                },
-                {
-                  "sourceKey": "outputPrice",
-                  "amount": 0,
-                  "currency": "CNY",
-                  "unit": "million-tokens",
-                  "direction": "output",
-                  "verification": "officially-verified-access-contract"
-                },
-                {
-                  "sourceKey": "extra.pricingNotes",
-                  "amount": "每百万输入 token 标准价 0.20 元，2027-01-01 10:00（北京时间）前优惠价 0.10 元。",
-                  "currency": "CNY",
-                  "unit": "annotation",
-                  "verification": "officially-verified-access-contract"
-                },
-                {
-                  "sourceKey": "extra.pricingSchedule",
-                  "amount": {
-                    "timeZone": "Asia/Shanghai",
-                    "promotionEndsAt": "2027-01-01T10:00:00+08:00",
-                    "tiers": {
-                      "idle": {
-                        "inputPrice": 0.1,
-                        "outputPrice": 0
-                      }
-                    },
-                    "regularTiers": {
-                      "idle": {
-                        "inputPrice": 0.2,
-                        "outputPrice": 0
-                      }
-                    }
-                  },
-                  "currency": "CNY",
-                  "unit": "tiered-source-unit",
-                  "verification": "officially-verified-access-contract"
-                }
-              ],
-              "lifecycle": {
-                "status": "active"
-              },
-              "metadata": {
-                "attributes": {
-                  "displayName": "LingDT Decision 1.1 4B",
-                  "description": "蚂蚁数科结构化决策，支持是非、单选、评分及多选。单次最多 32 题，总预算 64K、单题 32K。本接入仅支持文本是非、单选和评分。"
-                },
-                "recordedExtra": {},
-                "projection": {
-                  "modelKeys": [
-                    "modelName",
-                    "displayName",
-                    "capabilities",
-                    "serviceType",
-                    "description",
-                    "inputPrice",
-                    "outputPrice",
-                    "extra",
-                    "requiredClientVersion"
-                  ],
-                  "extraKeys": [
-                    "pricingNotes",
-                    "pricingSchedule"
-                  ]
-                },
-                "sourceRecord": "compute/providers/antdigital.json#lingdt-decision-1.1-4b"
-              },
-              "protocol": {
-                "state": "unknown",
-                "reason": "冻结的 V2 协议枚举不含 system-one，当前仅投影到 V1，候选 V2 不执行。"
-              },
-              "requiredClientVersion": "10.0.236"
-            },
-            {
-              "apiModelId": "lingdt-decision-1.1-27b",
-              "modelRef": "antdigital:lingdt-decision-1.1-27b",
-              "binding": {
-                "kind": "exact",
-                "reason": "exact-official-api-model-id"
-              },
-              "overrides": {},
-              "request": {},
-              "billing": [
-                {
-                  "sourceKey": "inputPrice",
-                  "amount": 0.4,
-                  "currency": "CNY",
-                  "unit": "million-tokens",
-                  "direction": "input",
-                  "verification": "officially-verified-access-contract"
-                },
-                {
-                  "sourceKey": "outputPrice",
-                  "amount": 0,
-                  "currency": "CNY",
-                  "unit": "million-tokens",
-                  "direction": "output",
-                  "verification": "officially-verified-access-contract"
-                },
-                {
-                  "sourceKey": "extra.pricingNotes",
-                  "amount": "每百万输入 token 标准价 0.40 元，2027-01-01 10:00（北京时间）前优惠价 0.20 元。",
-                  "currency": "CNY",
-                  "unit": "annotation",
-                  "verification": "officially-verified-access-contract"
-                },
-                {
-                  "sourceKey": "extra.pricingSchedule",
-                  "amount": {
-                    "timeZone": "Asia/Shanghai",
-                    "promotionEndsAt": "2027-01-01T10:00:00+08:00",
-                    "tiers": {
-                      "idle": {
-                        "inputPrice": 0.2,
-                        "outputPrice": 0
-                      }
-                    },
-                    "regularTiers": {
-                      "idle": {
-                        "inputPrice": 0.4,
-                        "outputPrice": 0
-                      }
-                    }
-                  },
-                  "currency": "CNY",
-                  "unit": "tiered-source-unit",
-                  "verification": "officially-verified-access-contract"
-                }
-              ],
-              "lifecycle": {
-                "status": "active"
-              },
-              "metadata": {
-                "attributes": {
-                  "displayName": "LingDT Decision 1.1 27B",
-                  "description": "蚂蚁数科结构化决策，支持是非、单选、评分及多选。单次最多 32 题，总预算 64K、单题 32K。本接入仅支持文本是非、单选和评分。"
-                },
-                "recordedExtra": {},
-                "projection": {
-                  "modelKeys": [
-                    "modelName",
-                    "displayName",
-                    "capabilities",
-                    "serviceType",
-                    "description",
-                    "inputPrice",
-                    "outputPrice",
-                    "extra",
-                    "requiredClientVersion"
-                  ],
-                  "extraKeys": [
-                    "pricingNotes",
-                    "pricingSchedule"
-                  ]
-                },
-                "sourceRecord": "compute/providers/antdigital.json#lingdt-decision-1.1-27b"
-              },
-              "protocol": {
-                "state": "unknown",
-                "reason": "冻结的 V2 协议枚举不含 system-one，当前仅投影到 V1，候选 V2 不执行。"
-              },
-              "requiredClientVersion": "10.0.236"
-            },
-            {
-              "apiModelId": "lingdt-decision-vl-1.0-4b",
-              "modelRef": "antdigital:lingdt-decision-vl-1.0-4b",
-              "binding": {
-                "kind": "exact",
-                "reason": "exact-official-api-model-id"
-              },
-              "overrides": {},
-              "request": {},
-              "billing": [
-                {
-                  "sourceKey": "inputPrice",
-                  "amount": 0.2,
-                  "currency": "CNY",
-                  "unit": "million-tokens",
-                  "direction": "input",
-                  "verification": "officially-verified-access-contract"
-                },
-                {
-                  "sourceKey": "outputPrice",
-                  "amount": 0,
-                  "currency": "CNY",
-                  "unit": "million-tokens",
-                  "direction": "output",
-                  "verification": "officially-verified-access-contract"
-                },
-                {
-                  "sourceKey": "extra.pricingNotes",
-                  "amount": "每百万输入 token 标准价 0.20 元，2027-01-01 10:00（北京时间）前优惠价 0.10 元。",
-                  "currency": "CNY",
-                  "unit": "annotation",
-                  "verification": "officially-verified-access-contract"
-                },
-                {
-                  "sourceKey": "extra.pricingSchedule",
-                  "amount": {
-                    "timeZone": "Asia/Shanghai",
-                    "promotionEndsAt": "2027-01-01T10:00:00+08:00",
-                    "tiers": {
-                      "idle": {
-                        "inputPrice": 0.1,
-                        "outputPrice": 0
-                      }
-                    },
-                    "regularTiers": {
-                      "idle": {
-                        "inputPrice": 0.2,
-                        "outputPrice": 0
-                      }
-                    }
-                  },
-                  "currency": "CNY",
-                  "unit": "tiered-source-unit",
-                  "verification": "officially-verified-access-contract"
-                }
-              ],
-              "lifecycle": {
-                "status": "active"
-              },
-              "metadata": {
-                "attributes": {
-                  "displayName": "LingDT Decision VL 1.0 4B",
-                  "description": "蚂蚁数科多模态结构化决策模型，支持文本与图片的单选判断。本接入仅核实文本单选。"
-                },
-                "recordedExtra": {},
-                "projection": {
-                  "modelKeys": [
-                    "modelName",
-                    "displayName",
-                    "capabilities",
-                    "serviceType",
-                    "description",
-                    "inputPrice",
-                    "outputPrice",
-                    "extra",
-                    "requiredClientVersion"
-                  ],
-                  "extraKeys": [
-                    "pricingNotes",
-                    "pricingSchedule"
-                  ]
-                },
-                "sourceRecord": "compute/providers/antdigital.json#lingdt-decision-vl-1.0-4b"
-              },
-              "protocol": {
-                "state": "unknown",
-                "reason": "冻结的 V2 协议枚举不含 system-one，当前仅投影到 V1，候选 V2 不执行。"
-              },
-              "requiredClientVersion": "10.0.236"
-            },
-            {
-              "apiModelId": "lingdt-decision-fast-1.0",
-              "modelRef": "antdigital:lingdt-decision-fast-1.0",
-              "binding": {
-                "kind": "exact",
-                "reason": "exact-official-api-model-id"
-              },
-              "overrides": {},
-              "request": {},
-              "billing": [
-                {
-                  "sourceKey": "inputPrice",
-                  "amount": 0.2,
-                  "currency": "CNY",
-                  "unit": "million-tokens",
-                  "direction": "input",
-                  "verification": "officially-verified-access-contract"
-                },
-                {
-                  "sourceKey": "outputPrice",
-                  "amount": 0,
-                  "currency": "CNY",
-                  "unit": "million-tokens",
-                  "direction": "output",
-                  "verification": "officially-verified-access-contract"
-                },
-                {
-                  "sourceKey": "extra.pricingNotes",
-                  "amount": "每百万输入 token 标准价 0.20 元，核验时模型卡显示折后 0 元，未声明优惠结束时间。",
-                  "currency": "CNY",
-                  "unit": "annotation",
-                  "verification": "officially-verified-access-contract"
-                }
-              ],
-              "lifecycle": {
-                "status": "active"
-              },
-              "metadata": {
-                "attributes": {
-                  "displayName": "LingDT Decision Fast 1.0",
-                  "description": "蚂蚁数科快速结构化决策模型，支持是非、单选、评分、多选和信息抽取。本接入仅支持文本是非、单选和评分。"
-                },
-                "recordedExtra": {},
-                "projection": {
-                  "modelKeys": [
-                    "modelName",
-                    "displayName",
-                    "capabilities",
-                    "serviceType",
-                    "description",
-                    "inputPrice",
-                    "outputPrice",
-                    "extra",
-                    "requiredClientVersion"
-                  ],
-                  "extraKeys": [
-                    "pricingNotes"
-                  ]
-                },
-                "sourceRecord": "compute/providers/antdigital.json#lingdt-decision-fast-1.0"
-              },
-              "protocol": {
-                "state": "unknown",
-                "reason": "冻结的 V2 协议枚举不含 system-one，当前仅投影到 V1，候选 V2 不执行。"
-              },
-              "requiredClientVersion": "10.0.236"
-            }
-          ],
-          "metadata": {
-            "sourceFile": "compute/providers/antdigital.json",
-            "v1Connection": {
-              "apiFormat": "system-one",
-              "credentialMode": "required"
-            }
-          }
-        }
-      ],
-      "extensions": [
-        {
-          "id": "provider-siliconflow-001",
-          "models": [
-            {
-              "apiModelId": "Kev-4b",
-              "modelRef": null,
-              "binding": {
-                "kind": "access-local",
-                "reason": "国内托管 ID，不推断原厂规格或国际站别名。"
-              },
-              "overrides": {
-                "serviceType": {
-                  "value": [
-                    "decision"
-                  ],
-                  "reason": "System One 文本决策专用，隔离对话和一般生成能力。",
-                  "evidence": "compute/providers/siliconflow.json#Kev-4b",
-                  "verification": "officially-verified-access-contract"
-                },
-                "capabilities": {
-                  "value": [
-                    "decision"
-                  ],
-                  "reason": "System One 文本决策专用，隔离对话和一般生成能力。",
-                  "evidence": "compute/providers/siliconflow.json#Kev-4b",
-                  "verification": "officially-verified-access-contract"
-                }
-              },
-              "request": {},
-              "billing": [
-                {
-                  "sourceKey": "inputPrice",
-                  "amount": 0,
-                  "currency": "CNY",
-                  "unit": "million-tokens",
-                  "direction": "input",
-                  "verification": "officially-verified-access-contract"
-                },
-                {
-                  "sourceKey": "outputPrice",
-                  "amount": 0,
-                  "currency": "CNY",
-                  "unit": "million-tokens",
-                  "direction": "output",
-                  "verification": "officially-verified-access-contract"
-                },
-                {
-                  "sourceKey": "extra.pricingNotes",
-                  "amount": "国内 Alpha 测试期间暂免费，正式计费另行公告。",
-                  "currency": "CNY",
-                  "unit": "annotation",
-                  "verification": "officially-verified-access-contract"
-                }
-              ],
-              "lifecycle": {
-                "status": "preview"
-              },
-              "metadata": {
-                "attributes": {
-                  "displayName": "Kev-4b（硅基流动）",
-                  "description": "硅基流动国内站 System One 文本决策，支持是非、单选和评分。Alpha 接口可能调整或停用。"
-                },
-                "recordedExtra": {
-                  "apiFormatOverride": "system-one"
-                },
-                "projection": {
-                  "modelKeys": [
-                    "modelName",
-                    "displayName",
-                    "capabilities",
-                    "serviceType",
-                    "description",
-                    "inputPrice",
-                    "outputPrice",
-                    "extra",
-                    "requiredClientVersion"
-                  ],
-                  "extraKeys": [
-                    "apiFormatOverride",
-                    "pricingNotes"
-                  ]
-                },
-                "sourceRecord": "compute/providers/siliconflow.json#Kev-4b"
-              },
-              "protocol": {
-                "state": "unknown",
-                "reason": "冻结的 V2 协议枚举不含 system-one，当前仅投影到 V1，候选 V2 不执行。"
-              },
-              "requiredClientVersion": "10.0.236"
-            },
-            {
-              "apiModelId": "SemIf",
-              "modelRef": null,
-              "binding": {
-                "kind": "access-local",
-                "reason": "国内托管 ID，不推断原厂规格或国际站别名。"
-              },
-              "overrides": {
-                "serviceType": {
-                  "value": [
-                    "decision"
-                  ],
-                  "reason": "System One 文本决策专用，隔离对话和一般生成能力。",
-                  "evidence": "compute/providers/siliconflow.json#SemIf",
-                  "verification": "officially-verified-access-contract"
-                },
-                "capabilities": {
-                  "value": [
-                    "decision"
-                  ],
-                  "reason": "System One 文本决策专用，隔离对话和一般生成能力。",
-                  "evidence": "compute/providers/siliconflow.json#SemIf",
-                  "verification": "officially-verified-access-contract"
-                }
-              },
-              "request": {},
-              "billing": [
-                {
-                  "sourceKey": "inputPrice",
-                  "amount": 0,
-                  "currency": "CNY",
-                  "unit": "million-tokens",
-                  "direction": "input",
-                  "verification": "officially-verified-access-contract"
-                },
-                {
-                  "sourceKey": "outputPrice",
-                  "amount": 0,
-                  "currency": "CNY",
-                  "unit": "million-tokens",
-                  "direction": "output",
-                  "verification": "officially-verified-access-contract"
-                },
-                {
-                  "sourceKey": "extra.pricingNotes",
-                  "amount": "国内 Alpha 测试期间暂免费，正式计费另行公告。",
-                  "currency": "CNY",
-                  "unit": "annotation",
-                  "verification": "officially-verified-access-contract"
-                }
-              ],
-              "lifecycle": {
-                "status": "preview"
-              },
-              "metadata": {
-                "attributes": {
-                  "displayName": "SemIf（硅基流动）",
-                  "description": "硅基流动国内站 System One 文本决策，支持是非、单选和评分。Alpha 接口可能调整或停用。"
-                },
-                "recordedExtra": {
-                  "apiFormatOverride": "system-one"
-                },
-                "projection": {
-                  "modelKeys": [
-                    "modelName",
-                    "displayName",
-                    "capabilities",
-                    "serviceType",
-                    "description",
-                    "inputPrice",
-                    "outputPrice",
-                    "extra",
-                    "requiredClientVersion"
-                  ],
-                  "extraKeys": [
-                    "apiFormatOverride",
-                    "pricingNotes"
-                  ]
-                },
-                "sourceRecord": "compute/providers/siliconflow.json#SemIf"
-              },
-              "protocol": {
-                "state": "unknown",
-                "reason": "冻结的 V2 协议枚举不含 system-one，当前仅投影到 V1，候选 V2 不执行。"
-              },
-              "requiredClientVersion": "10.0.236"
-            }
-          ]
-        },
-        {
-          "id": "provider-volcengine-001",
-          "models": [
-            {
-              "apiModelId": "doubao-seed-2-1-lite-260915-decision",
-              "modelRef": null,
-              "binding": {
-                "kind": "access-local",
-                "reason": "独立的决策调用入口，不继承同名对话或套餐能力。"
-              },
-              "overrides": {
-                "serviceType": {
-                  "value": [
-                    "decision"
-                  ],
-                  "reason": "System One 文本决策专用，隔离对话和一般生成能力。",
-                  "evidence": "compute/providers/volcengine.json#doubao-seed-2-1-lite-260915-decision",
-                  "verification": "officially-verified-access-contract"
-                },
-                "capabilities": {
-                  "value": [
-                    "decision"
-                  ],
-                  "reason": "System One 文本决策专用，隔离对话和一般生成能力。",
-                  "evidence": "compute/providers/volcengine.json#doubao-seed-2-1-lite-260915-decision",
-                  "verification": "officially-verified-access-contract"
-                }
-              },
-              "request": {
-                "upstreamModelId": "doubao-seed-2-1-lite-260915"
-              },
-              "billing": [],
-              "lifecycle": {
-                "status": "preview"
-              },
-              "metadata": {
-                "attributes": {
-                  "displayName": "豆包 Seed 2.1 Lite（决策）",
-                  "description": "火山方舟结构化决策评估（Beta），文本是非、单选和评分。"
-                },
-                "recordedExtra": {
-                  "apiFormatOverride": "system-one"
-                },
-                "projection": {
-                  "modelKeys": [
-                    "modelName",
-                    "displayName",
-                    "apiModelId",
-                    "capabilities",
-                    "serviceType",
-                    "description",
-                    "extra",
-                    "requiredClientVersion"
-                  ],
-                  "extraKeys": [
-                    "apiFormatOverride"
-                  ]
-                },
-                "sourceRecord": "compute/providers/volcengine.json#doubao-seed-2-1-lite-260915-decision"
-              },
-              "protocol": {
-                "state": "unknown",
-                "reason": "冻结的 V2 协议枚举不含 system-one，当前仅投影到 V1，候选 V2 不执行。"
-              },
-              "requiredClientVersion": "10.0.236"
-            }
-          ]
-        }
-      ]
+      "bailian-decision.json": {
+        "description": "阿里云百炼结构化决策模型的精确 ID，仅用于决策用途。"
+      },
+      "bocha-jev.json": {
+        "description": "博查 AI结构化决策模型的精确 ID，仅用于决策用途。"
+      },
+      "antdigital.json": {
+        "description": "蚂蚁数科 DTMaaS结构化决策模型的精确 ID，仅用于决策用途。"
+      }
     }
   }
 }

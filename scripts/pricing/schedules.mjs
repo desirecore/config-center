@@ -23,9 +23,7 @@ const calendar = read('catalog/pricing/holidays-cn.json')
 validateCalendar(calendar)
 const years = Object.keys(calendar.years).sort()
 const catalog = read('catalog/v2/catalog.json')
-const active = catalog.accesses
-const pending = catalog.metadata.pendingDecisions.accesses
-const direct = active.find(a => a.id === 'provider-deepseek-001')
+const direct = catalog.accesses.find(a => a.id === 'provider-deepseek-001')
 for (const model of direct.models) {
   const prices = model.billing.find(b => b.sourceKey === 'extra.pricingTiers').amount
   projectSchedule(model, {
@@ -42,7 +40,7 @@ const prices = read('catalog/pricing/v1.json')
 const promotions = prices.models.filter(m => m.pricingSchedule?.promotionEndsAt)
 for (const {provider, modelId, pricingSchedule} of promotions) {
   const {promotionEndsAt, promotionStartsAt, tiers} = pricingSchedule
-  const access = [...active, ...pending].find(a => a.metadata.sourceFile === 'compute/providers/' + provider + '.json')
+  const access = catalog.accesses.find(a => a.metadata.sourceFile === 'compute/providers/' + provider + '.json')
   const model = access.models.find(m => m.apiModelId === modelId)
   const regular = Object.fromEntries(model.billing.filter(b => b.direction).map(b => [b.sourceKey, b.amount]))
   projectSchedule(model, {
